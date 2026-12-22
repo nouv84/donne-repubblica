@@ -12875,5 +12875,661 @@
   "camera": "https://storia.camera.it/deputato/tiziana-valpiana-19511121",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "modolo",
+  "nome": "Maria Antonia",
+  "cognome": "Modolo",
+  "nascita": "1929-07-29",
+  "morte": "2020-11-26",
+  "luogo": "Spoleto",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnava ai medici che la salute si difende prima della malattia.",
+  "biografia": "Da Spoleto andò a Roma a studiare medicina e nel 1953 a Londra, con una borsa dell’Organizzazione mondiale della sanità. A Perugia lavorò con Alessandro Seppilli, il suo maestro, e diventò professoressa di Igiene. Diresse il Centro sperimentale per l’educazione sanitaria e curò venticinque edizioni dei corsi estivi. Le sue idee sui servizi vicini alle persone entrarono nel dibattito che preparò la riforma sanitaria del 1978.",
+  "fonti": [
+   "senato-1611",
+   "om-modolo",
+   "mp-modolo",
+   "u24-modolo"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "molinari",
+  "nome": "Mafalda",
+  "cognome": "Molinari",
+  "nascita": "1923-10-04",
+  "morte": "2015-10-19",
+  "luogo": "Acuto",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Con il padre e i fratelli fece conoscere nel mondo la Sambuca Molinari.",
+  "biografia": "Era la prima di sei figli e in azienda la chiamavano «la signorina». Suo fratello Mario fu ucciso nel 1945 nell’eccidio di Cadibona. Dopo la morte del padre, nel 1975, continuò a occuparsi dell’amministrazione. Finita la legislatura non si ricandidò e tornò al lavoro. Nel 2006 creò una fondazione per la sanità e il sociale. Civitavecchia le ha dato la cittadinanza onoraria nel 2022, sette anni dopo la morte.",
+  "fonti": [
+   "senato-1616",
+   "it-molinari",
+   "fm-molinari"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pietra-lenzi",
+  "nome": "Enrica",
+  "cognome": "Pietra Lenzi",
+  "nascita": "1928-04-12",
+  "morte": "2022-05-23",
+  "luogo": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Da verificare",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Per quasi trent’anni fu la voce delle persone con disabilità di Bologna.",
+  "biografia": "Laureata in Medicina, guidò fino al 2009 l’Aias, l’associazione che assiste le persone con disabilità e le loro famiglie. Molti dei servizi che oggi esistono in città, scrive l’associazione, sono nati con il suo contributo. Si batté perché la legge sull’inserimento al lavoro fosse applicata davvero.",
+  "nota": "Il gruppo parlamentare è da verificare.",
+  "fonti": [
+   "senato-1874",
+   "bt-lenzi",
+   "rc-lenzi"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bruno-ganeri",
+  "nome": "Antonella",
+  "cognome": "Bruno Ganeri",
+  "nascita": "1938-11-03",
+  "vivente": true,
+  "luogo": "Paola",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 1994 al 2001",
+  "gruppo": "Da verificare",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "È stata sindaca di Paola, la sua città, e senatrice per due legislature.",
+  "biografia": "Nel 2025 ha scritto una lettera aperta per chiedere che la biblioteca comunale torni nel complesso di Sant’Agostino e porti il nome del poeta Attilio Romano. In quel luogo avrebbe voluto anche un museo fotografico della città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il gruppo parlamentare e gli anni da sindaca sono da verificare.",
+  "fonti": [
+   "senato-391",
+   "ci-ganeri"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "briccarello",
+  "nome": "Giovanna",
+  "cognome": "Briccarello",
+  "nascita": "1947-08-17",
+  "morte": "2024-10-27",
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Dirigente dei tribunali amministrativi, guidò poi un’azienda sanitaria di Torino.",
+  "biografia": "Giurista, lavorò in diversi Tar italiani. Fu segretaria generale di quello del Piemonte dal 1999 al 2000, dopo la legislatura passata in Senato. In seguito diventò direttrice generale dell’Asl To1.",
+  "fonti": [
+   "senato-374",
+   "sp-briccarello"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scopelliti",
+  "nome": "Francesca",
+  "cognome": "Scopelliti",
+  "nascita": "1951-01-20",
+  "vivente": true,
+  "luogo": "Nicotera",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 1994 al 2001",
+  "gruppo": "Da verificare",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Ha reso pubbliche le lettere che Enzo Tortora le scrisse dal carcere.",
+  "biografia": "Giornalista, era la compagna del conduttore di Portobello quando fu arrestato, nel giugno del 1983. Tortora era innocente e fu assolto. Lei ha tenuto le lettere in un cassetto per più di trent’anni, poi ne ha fatto un libro. Presiede la fondazione che porta il nome di Tortora e continua a parlare di errori giudiziari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il gruppo parlamentare è da verificare.",
+  "fonti": [
+   "senato-2227",
+   "ls-scopelliti",
+   "ca-scopelliti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dippolito-vitale",
+  "nome": "Ida",
+  "cognome": "D’Ippolito Vitale",
+  "nascita": "1948-03-07",
+  "vivente": true,
+  "luogo": "Lamezia Terme",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 1994 al 1996 e dal 2001 al 2006. Camera, dal 1996 al 2001 e dal 2006 al 2013",
+  "gruppo": "Forza Italia, Popolo della libertà, poi Unione di Centro",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Cinque legislature in Parlamento e due candidature a sindaca della sua città.",
+  "biografia": "Avvocata, laureata anche in lettere antiche, fu contattata nell’autunno del 1993, quando Forza Italia non esisteva ancora. Nel 1997 e poi una seconda volta provò a guidare Lamezia Terme, senza riuscirci. Alla Camera fu segretaria della Commissione Giustizia. Nel 2011 lasciò il partito: «la scelta più dolorosa», ha detto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-762",
+   "cc-dippolito"
+  ],
+  "camera": "https://storia.camera.it/deputato/ida-d-ippolito-19480307",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "siliquini",
+  "nome": "Maria Grazia",
+  "cognome": "Siliquini",
+  "nascita": "1948-04-15",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 1994 al 2006. Camera, dal 2006 al 2013",
+  "gruppo": "Alleanza Nazionale, Popolo della libertà, Futuro e libertà, Popolo e territorio",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Avvocata penalista, rimase in Parlamento diciannove anni.",
+  "biografia": "Dal 2001 al 2006 fu sottosegretaria all’Istruzione, all’università e alla ricerca. Passata alla Camera, nel 2010 cambiò gruppo più volte in pochi mesi. Nel 2011 le fu offerto un incarico in Poste Italiane: rinunciò e rimase deputata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il gruppo della prima legislatura è da verificare.",
+  "fonti": [
+   "senato-2272",
+   "post-siliquini"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-grazia-siliquini-19480415",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bedoni",
+  "nome": "Marisa",
+  "cognome": "Bedoni",
+  "nascita": "1944-07-19",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Nel giugno del 1993 fu nominata vicesindaca di Milano.",
+  "biografia": "Era stata eletta in Consiglio comunale con la Lega Nord e lasciò il seggio per entrare in giunta. L’anno dopo passò al Senato, dove rimase per una legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Un incarico di governo nella stessa legislatura è da verificare.",
+  "fonti": [
+   "senato-200",
+   "exc-milano"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "burani-procaccini",
+  "nome": "Maria",
+  "cognome": "Burani Procaccini",
+  "nascita": "1942-05-27",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1994 al 2006. Senato, dal 2006 al 2008",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Ha legato quattro legislature ai diritti dei bambini.",
+  "biografia": "Giornalista e scrittrice, dal 2001 al 2006 presiedette la Commissione parlamentare per l’infanzia, che indagò sui minori in stato di abbandono. Propose leggi sull’affidamento, sugli asili nido e per creare un garante dell’infanzia. Nel 2023 è stata nominata coordinatrice nazionale della Garanzia europea per l’infanzia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "lav-burani"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-burani-procaccini-19420527",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mazzuca",
+  "nome": "Carla",
+  "cognome": "Mazzuca Poggiolini",
+  "nascita": "1943-07-19",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1994 al 1996 e dal 2001 al 2006. Senato, dal 1996 al 2001",
+  "gruppo": "I Democratici e gruppo misto",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Guidò l’inchiesta della Camera sull’Acna di Cengio.",
+  "biografia": "Giornalista, dal luglio del 1995 al maggio del 1996 presiedette la commissione che ricostruì la vicenda della fabbrica chimica ligure. Passò poi al Senato per una legislatura e tornò alla Camera nel 2001, nella Commissione Affari sociali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il gruppo al Senato è da verificare.",
+  "fonti": [
+   "senato-1537"
+  ],
+  "camera": "https://storia.camera.it/deputato/carla-mazzuca-19430719",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cordoni",
+  "nome": "Elena Emma",
+  "cognome": "Cordoni",
+  "nascita": "1949-01-22",
+  "vivente": true,
+  "luogo": "Massa",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 1994 al 2008",
+  "gruppo": "Progressisti, poi Democratici di Sinistra e L’Ulivo",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la giuria del premio per i sessant’anni del voto alle donne.",
+  "biografia": "Ragioniera, lavorava alla Banca d’Italia. Alla Camera seguì il lavoro e le pensioni: guidò il suo gruppo in commissione dal 2001 al 2004 e poi presiedette la commissione che controlla gli enti di previdenza. Dopo il Parlamento, a Massa, ha sostenuto i cittadini contrari a un parcheggio per camion.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "va-cordoni"
+  ],
+  "camera": "https://storia.camera.it/deputato/elena-emma-cordoni-19490122",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "servodio",
+  "nome": "Giuseppina",
+  "cognome": "Servodio",
+  "nascita": "1950-03-19",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 1994 al 2001 e dal 2006 al 2013",
+  "gruppo": "Partito Popolare Italiano, poi Partito Democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Assistente sociale, è stata eletta quattro volte alla Camera.",
+  "biografia": "A Bari la chiamano Giusy. Fece parte dell’ufficio di presidenza della Camera dal 1996 al 2001 e, tornata in Parlamento, fu vicepresidente della Commissione Agricoltura. Nel 2007 coordinava la Margherita nella sua città. In seguito ha organizzato incontri pubblici per un’agenzia giornalistica barese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gm-servodio",
+   "fmo-servodio"
+  ],
+  "camera": "https://storia.camera.it/deputato/giuseppina-servodio-19500319",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "negri",
+  "nome": "Magda",
+  "cognome": "Negri",
+  "nascita": "1949-12-14",
+  "vivente": true,
+  "luogo": "Novara",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1994 al 1996. Senato, dal 2006 al 2013",
+  "gruppo": "Partito Democratico della Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "A ventitré anni lasciò Novara per fare politica a tempo pieno.",
+  "biografia": "Si era iscritta al Pci nel 1969 e si laureò con una tesi sulla partecipazione degli operai alla gestione delle fabbriche. Insegnò alla scuola di partito di Faggeto Lario, sul lago di Como, e nel 1975 fu chiamata a Torino. Fu consigliera provinciale. Nel 1999 fu tra i fondatori dell’associazione LibertàEguale. Dice che anche il femminismo fa parte della sua storia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Parte delle notizie viene dalla sua autobiografia.",
+  "fonti": [
+   "senato-1685",
+   "mn-negri"
+  ],
+  "camera": "https://storia.camera.it/deputato/magda-negri-19491214",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vascon",
+  "nome": "Antonietta",
+  "cognome": "Vascon",
+  "nascita": "1936-09-09",
+  "morte": "2024",
+  "luogo": "Capodistria",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Lasciò Capodistria in barca, accompagnata dal padre pescatore.",
+  "biografia": "Era il 1954 e la città passava alla Jugoslavia. A Trieste tutti la chiamavano Marucci. Lavorò a lungo nella televisione e nei documentari e fu tra le promotrici del comitato da cui nacque la Lista per Trieste. Alla Camera fu segretaria della Commissione Esteri e si occupò degli esuli e degli italiani rimasti in Istria. Presiedette due volte il Consiglio provinciale di Trieste.",
+  "nota": "Morì alla fine di maggio del 2024: il giorno esatto è da verificare.",
+  "fonti": [
+   "ta-vascon"
+  ],
+  "camera": "https://storia.camera.it/deputato/antonietta-vascon-19360909",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chiaromonte",
+  "nome": "Franca",
+  "cognome": "Chiaromonte",
+  "nascita": "1957-01-06",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 1994 al 1996 e dal 2001 al 2008. Senato, dal 2008 al 2013",
+  "gruppo": "Progressisti, poi Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Giornalista, ha unito la politica dei partiti e quella del femminismo.",
+  "biografia": "Laureata in filosofia, è figlia di Gerardo Chiaromonte, dirigente del Pci. In Senato lavorò nella Commissione Sanità e sostenne la battaglia per il testamento biologico. Con la collaboratrice Antonia Tomassini ha raccontato quegli anni in un libro dal titolo ironico, “Il Parlamento non è un pranzo di gala”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-580",
+   "da-chiaromonte"
+  ],
+  "camera": "https://storia.camera.it/deputato/franca-chiaromonte-19570106",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "amici",
+  "nome": "Sesa",
+  "cognome": "Amici",
+  "nascita": "1958-05-11",
+  "vivente": true,
+  "luogo": "Sezze",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1994 al 1996 e dal 2001 al 2018",
+  "gruppo": "Progressisti, poi Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Ha lavorato perché le donne fossero di più nei Comuni e nelle Regioni.",
+  "biografia": "Fu tra le firmatarie della proposta di legge sulla rappresentanza di genere negli enti locali. Dal maggio del 2013 fu sottosegretaria alla Presidenza del Consiglio con Letta, poi con Renzi e Gentiloni. «Se tutte le riunioni si fanno alle 20 di sera», ha osservato, le donne partecipano meno, perché su di loro resta il peso della famiglia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. All’anagrafe è Maria Teresa.",
+  "fonti": [
+   "lq-amici",
+   "mg-amici",
+   "ic-amici"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-teresa-amici-19580511",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "signorino",
+  "nome": "Elsa",
+  "cognome": "Signorino",
+  "nascita": "1950-11-23",
+  "vivente": true,
+  "luogo": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1995 al 2001",
+  "gruppo": "Progressisti, poi Democratici di Sinistra",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Dai banchi della Camera passò ai mosaici di Ravenna.",
+  "biografia": "Laureata in pedagogia, entrò alla Camera a legislatura iniziata e fu eletta di nuovo nel 1996. Presiedette la fondazione RavennAntica, che cura il patrimonio archeologico della città, fin dalla nascita. Lasciò l’incarico per diventare assessora alla Cultura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "rt-signorino",
+   "rt-ravennantica"
+  ],
+  "camera": "https://storia.camera.it/deputato/elsa-giuseppina-signorino-19501123",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "battaggia",
+  "nome": "Diana",
+  "cognome": "Battaggia",
+  "nascita": "1966-01-29",
+  "vivente": true,
+  "luogo": "Venezia",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Lega Nord, poi Federalisti e liberaldemocratici, Centro cristiano democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta a ventotto anni, ha poi lavorato per le Nazioni Unite.",
+  "biografia": "Laureata in scienze politiche, fece parte dell’ufficio di presidenza della Camera. In seguito ha diretto l’ufficio italiano dell’Unido, l’agenzia dell’Onu per lo sviluppo industriale. Nel 2013 l’Italia la candidò a guidare l’intera organizzazione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "mae-battaggia",
+   "aff-battaggia"
+  ],
+  "camera": "https://storia.camera.it/deputato/diana-battaggia-19660129",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cavanna-scirea",
+  "nome": "Mariella",
+  "cognome": "Cavanna Scirea",
+  "nascita": "1949-08-09",
+  "vivente": true,
+  "luogo": "Morsasco",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1994 al 2001",
+  "gruppo": "Forza Italia, poi Udr e gruppo misto",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la Commissione per l’infanzia e si batté contro la violenza negli stadi.",
+  "biografia": "Lavorava nelle pubbliche relazioni ed era vedova di Gaetano Scirea, capitano della Juventus. Dal dicembre del 1998 al 2001 presiedette la Commissione parlamentare per l’infanzia. Finita la legislatura lasciò la politica e tornò a occuparsi dei tifosi. Nel 2014, dopo alcuni cori razzisti, chiese di togliere il nome di Scirea dalla curva dello stadio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "uap-scirea"
+  ],
+  "camera": "https://storia.camera.it/deputato/mariella-maria-rita-cavanna-scirea-19490809",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "stanisci",
+  "nome": "Rosa",
+  "cognome": "Stanisci",
+  "nascita": "1960-06-04",
+  "vivente": true,
+  "luogo": "San Vito dei Normanni",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 1994 al 2001. Senato, dal 2001 al 2006",
+  "gruppo": "Progressisti, poi Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Senatrice",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Da sindaca sostenne i commercianti che dicevano no al pizzo.",
+  "biografia": "Cominciò giovanissima alla Camera del lavoro di San Vito dei Normanni, tra i braccianti. Guidò il Comune negli anni delle estorsioni e appoggiò l’Acias, che BrindisiReport ricorda come il primo comitato antiracket della Puglia. Dopo dodici anni in Parlamento fu nominata assessora regionale al Personale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Gli anni da sindaca sono da verificare.",
+  "fonti": [
+   "senato-2321",
+   "br-stanisci"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-stanisci-19600604",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cornacchione-milella",
+  "nome": "Magda",
+  "cognome": "Cornacchione Milella",
+  "nascita": "1945-02-19",
+  "vivente": true,
+  "luogo": "Picerno",
+  "regione": "Basilicata",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Progressisti",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Farmacista, fece crescere la bottega di famiglia da Tito a Potenza.",
+  "biografia": "Insegnava e lavorava in farmacia quando fu eletta alla Camera, nel 1994. La farmacia l’aveva aperta Rosa Marchesiello; lei la portò nel capoluogo e oggi continua Maria Rita Milella. Dopo il Parlamento si candidò ancora, a Potenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "fma-cornacchione",
+   "f33-cornacchione"
+  ],
+  "camera": "https://storia.camera.it/deputato/magda-cornacchione-19450219",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "commisso",
+  "nome": "Rita",
+  "cognome": "Commisso",
+  "nascita": "1950-02-06",
+  "vivente": true,
+  "luogo": "Locri",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Rifondazione comunista, poi gruppo misto",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante di lingue della Locride, portò la raccolta differenziata a scuola.",
+  "biografia": "Era il 2008. Tra i progetti fatti con gli studenti ricorda anche il Consiglio comunale dei ragazzi e le manifestazioni in memoria delle vittime innocenti della mafia. Dopo la legislatura del 1994 si è candidata di nuovo alla Camera, senza «calcare palcoscenici», come ha scritto agli elettori.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ll-commisso"
+  ],
+  "camera": "https://storia.camera.it/deputato/rita-commisso-19500206",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pistone",
+  "nome": "Gabriella",
+  "cognome": "Pistone",
+  "nascita": "1951-07-29",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1994 al 2006",
+  "gruppo": "Rifondazione comunista, poi Comunisti italiani",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Laureata in architettura, in Parlamento si occupò di conti pubblici.",
+  "biografia": "Per tutta la seconda legislatura fu segretaria di commissione, quasi sempre alle Finanze. Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera. È stata presidente onoraria del comitato nazionale per i cento anni dalla nascita di Lucio Libertini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "rif-libertini"
+  ],
+  "camera": "https://storia.camera.it/deputato/gabriella-pistone-19510729",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marin",
+  "nome": "Marilena",
+  "cognome": "Marin",
+  "nascita": "1947-07-24",
+  "vivente": true,
+  "luogo": "Conegliano",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Lega Nord, poi Federalisti e liberaldemocratici",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Secondo il marito, il nome Lega lo inventò lei.",
+  "biografia": "Insegnante laureata in pedagogia, fu eletta alla Camera nel 1994 e sedette anche al Parlamento europeo. Pochi mesi dopo il voto lasciò il gruppo della Lega Nord. Il marito è Franco Rocchetta, fondatore della Liga veneta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Le date del mandato europeo sono da verificare.",
+  "fonti": [
+   "ene-marin",
+   "lor-marin"
+  ],
+  "camera": "https://storia.camera.it/deputato/marilena-marin-19470724",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fuscagni",
+  "nome": "Stefania",
+  "cognome": "Fuscagni",
+  "nascita": "1944-07-22",
+  "vivente": true,
+  "luogo": "Vezzano sul Crostolo",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Partito Popolare Italiano, Centro cristiano democratico, poi Forza Italia",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Professoressa universitaria, dopo la Camera fu eletta in Toscana.",
+  "biografia": "Laureata in lettere, passò una legislatura a Montecitorio. Entrò poi nel Consiglio regionale della Toscana e vi rimase per due legislature, l’ottava e la nona.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "crt-fuscagni",
+   "crt-guida"
+  ],
+  "camera": "https://storia.camera.it/deputato/stefania-fuscagni-19440722",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

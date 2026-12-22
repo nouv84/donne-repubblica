@@ -4088,5 +4088,265 @@
   "titolo": "Tiziana Parenti, incarichi parlamentari",
   "ente": "Camera dei deputati, portale storico",
   "url": "https://storia.camera.it/deputato/tiziana-parenti-19500416"
+ },
+ "senato-1611": {
+  "titolo": "Maria Antonia Modolo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1611"
+ },
+ "om-modolo": {
+  "titolo": "In ricordo di Maria Antonia Modolo",
+  "ente": "Ordine dei medici di Perugia",
+  "url": "https://www.ordinemediciperugia.it/news/notizie/news-dall-ordine/292-in-ricordo-di-maria-antonia-modolo"
+ },
+ "mp-modolo": {
+  "titolo": "Controcorrente e battagliera, ricordando Maria Antonia Modolo",
+  "ente": "Micropolis Umbria",
+  "url": "https://www.micropolisumbria.it/controcorrente-e-battagliera-ricordando-maria-antonia-modolo-a-5-anni-dalla-sua-scomparsa/"
+ },
+ "u24-modolo": {
+  "titolo": "È morta la senatrice Modolo, figura di riferimento negli studi di Igiene",
+  "ente": "Umbria24",
+  "url": "https://www.umbria24.it/attualita/e-morta-maria-antonietta-modolo-senatrice-e-figura-di-riferimento-negli-studi-di-igiene/"
+ },
+ "senato-1616": {
+  "titolo": "Mafalda Molinari, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1616"
+ },
+ "it-molinari": {
+  "titolo": "È morta Mafalda, fondatrice della Molinari, 20 ottobre 2015",
+  "ente": "Il Tempo",
+  "url": "https://www.iltempo.it/politica/2015/10/20/news/e-morta-mafalda-fondatrice-della-molinari-991179/"
+ },
+ "fm-molinari": {
+  "titolo": "Mafalda Molinari",
+  "ente": "Fondazione Molinari",
+  "url": "https://www.fondazionemolinari.com/molinari-mafalda/"
+ },
+ "senato-1874": {
+  "titolo": "Enrica Pietra Lenzi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1874"
+ },
+ "bt-lenzi": {
+  "titolo": "Lutto nel mondo del terzo settore: morta Enrica Pietra Lenzi",
+  "ente": "BolognaToday",
+  "url": "https://www.bolognatoday.it/politica/enrica-pietra-lenzi-morta-funerali.html"
+ },
+ "rc-lenzi": {
+  "titolo": "Morta la senatrice Enrica Pietra Lenzi",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/morta-la-senatrice-enrica-pietra-lenzi-il-ricordo-del-comune-e-del-primo-cittadino-94df5aa1"
+ },
+ "senato-391": {
+  "titolo": "Antonella Bruno Ganeri, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/391"
+ },
+ "ci-ganeri": {
+  "titolo": "Nel ricordo del poeta Attilio Romano, 28 luglio 2025",
+  "ente": "Calabria Inchieste",
+  "url": "https://www.calabriainchieste.it/2025/07/28/nel-ricordo-del-poeta-attilio-romano-la-senatrice-bruno-ganeri-invoca-memoria-cultura-e-futuro-per-paola/"
+ },
+ "senato-374": {
+  "titolo": "Giovanna Briccarello, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/374"
+ },
+ "sp-briccarello": {
+  "titolo": "Briccarello a rapporto in assessorato",
+  "ente": "Lo Spiffero",
+  "url": "https://lospiffero.com/ls_article.php?id=18334"
+ },
+ "senato-2227": {
+  "titolo": "Francesca Scopelliti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2227"
+ },
+ "ls-scopelliti": {
+  "titolo": "Le lettere di Tortora a Francesca",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/lamore-il-carcere-e-la-battaglia-le-lettere-di-tortora-a-francesca/"
+ },
+ "ca-scopelliti": {
+  "titolo": "Presentazione del libro Lettere a Francesca, 22 ottobre 2023",
+  "ente": "Catanzaro Informa",
+  "url": "https://www.catanzaroinforma.it/cronaca/2023/10/22/catanzaro-presentazione-del-libro-lettere-a-francesca/304874/"
+ },
+ "senato-762": {
+  "titolo": "Ida D’Ippolito Vitale, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/762"
+ },
+ "cc-dippolito": {
+  "titolo": "Ida D’Ippolito racconta il Cav, 14 giugno 2023",
+  "ente": "Corriere della Calabria",
+  "url": "https://www.corrieredellacalabria.it/2023/06/14/la-chiamata-alle-armi-di-berlusconi-il-fuoco-amico-e-il-difficile-addio-a-forza-italia-ida-dippolito-racconta-il-cav/"
+ },
+ "senato-2272": {
+  "titolo": "Maria Grazia Siliquini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2272"
+ },
+ "post-siliquini": {
+  "titolo": "Il caso Siliquini, 13 aprile 2011",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2011/04/13/siliquini-poste-deputato/"
+ },
+ "senato-200": {
+  "titolo": "Marisa Bedoni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/200"
+ },
+ "exc-milano": {
+  "titolo": "Consiglieri comunali di Milano eletti dal 1990 al 2024",
+  "ente": "Associazione ex consiglieri comunali di Milano",
+  "url": "https://exconsigliericomunalimilano.org/wp-content/uploads/2025/03/Consiglieri-eletti-dal-1990-al-2024.pdf"
+ },
+ "lav-burani": {
+  "titolo": "Coordinatrice nazionale della Garanzia europea per l’infanzia",
+  "ente": "Ministero del Lavoro",
+  "url": "https://lavoro.gov.it/garanziainfanzia/coordinamento-nazionale/coordinatrice-nazionale/"
+ },
+ "senato-1537": {
+  "titolo": "Carla Mazzuca Poggiolini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1537"
+ },
+ "va-cordoni": {
+  "titolo": "Area Tir in via Massa-Avenza, l’esposto del comitato",
+  "ente": "La Voce Apuana",
+  "url": "https://www.voceapuana.com/?p=18683"
+ },
+ "gm-servodio": {
+  "titolo": "L’ex parlamentare e la Margherita, 5 dicembre 2014",
+  "ente": "La Gazzetta del Mezzogiorno",
+  "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/609462/anticipo-20mila-euro-ex-parlamentare-chiede-i-danni-alla-margherita.html"
+ },
+ "fmo-servodio": {
+  "titolo": "Piano casa, i sindaci sono preoccupati",
+  "ente": "Il blog di Fabio Modesti",
+  "url": "https://www.fabiomodesti.it/piano-casa-calabria-chiama-puglia-e-i-sindaci-sono-preoccupati/"
+ },
+ "senato-1685": {
+  "titolo": "Magda Negri, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1685"
+ },
+ "mn-negri": {
+  "titolo": "Note biografiche",
+  "ente": "Sito personale di Magda Negri",
+  "url": "https://www.magdanegri.it/note-biografiche/"
+ },
+ "ta-vascon": {
+  "titolo": "Il mondo degli esuli piange Marucci Vascon, 29 maggio 2024",
+  "ente": "Trieste All News",
+  "url": "https://www.triesteallnews.it/2024/05/il-mondo-degli-esuli-piange-marucci-vascon/"
+ },
+ "senato-580": {
+  "titolo": "Franca Chiaromonte, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/580"
+ },
+ "da-chiaromonte": {
+  "titolo": "La mia passione politica scorre nelle tue parole, aprile 2014",
+  "ente": "DeA, donne e altri",
+  "url": "https://www.donnealtri.it/2014/04/la-mia-passione-politica-scorre-nelle-tue-parole/"
+ },
+ "lq-amici": {
+  "titolo": "La politica impari dalle donne, Sesa Amici",
+  "ente": "Latina Quotidiano",
+  "url": "https://www.latinaquotidiano.it/la-politica-impari-dalle-donne-sesa-amici/"
+ },
+ "mg-amici": {
+  "titolo": "Democrazia paritaria con Sesa Amici ed Emilia De Biasi, 21 marzo 2012",
+  "ente": "Sito di Manuela Ghizzoni",
+  "url": "https://www.manuelaghizzoni.it/2012/03/21/democrazia-paritaria-con-le-parlamentari-sesa-amici-ed-emiliade-biasi/"
+ },
+ "ic-amici": {
+  "titolo": "Sesa Amici confermata sottosegretario",
+  "ente": "Il Caffè",
+  "url": "https://www.ilcaffe.tv/articolo/2552/l-onorevole-pontina-sesa-amici-confermata-sottosegretario-nel-governo-renzi"
+ },
+ "rt-signorino": {
+  "titolo": "Ravenna, ecco la giunta del sindaco Michele de Pascale",
+  "ente": "RavennaToday",
+  "url": "https://www.ravennatoday.it/politica/nuova-giunta-michele-pascale-sindaco-ravenna.html"
+ },
+ "rt-ravennantica": {
+  "titolo": "Fondazione RavennAntica, eletto il nuovo presidente",
+  "ente": "RavennaToday",
+  "url": "https://www.ravennatoday.it/cronaca/fondazione-ravennantica-eletto-il-nuovo-presidente.html"
+ },
+ "mae-battaggia": {
+  "titolo": "Sostegno alla candidatura di Diana Battaggia, 10 maggio 2013",
+  "ente": "Ministero degli Esteri",
+  "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/approfondimenti/2013/05/20130510_onu/"
+ },
+ "aff-battaggia": {
+  "titolo": "Oman, conclusa la missione di Unido Itpo Italy",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/milano/oman-conclusa-missione-unido-itpo-italy-799761.html"
+ },
+ "uap-scirea": {
+  "titolo": "Mariella Scirea, non solo la moglie del capitano",
+  "ente": "Un anno in Piemonte",
+  "url": "https://www.unannoinpiemonte.com/?p=32702"
+ },
+ "senato-2321": {
+  "titolo": "Rosa Stanisci, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2321"
+ },
+ "br-stanisci": {
+  "titolo": "Stanisci e Caroli nella giunta Vendola",
+  "ente": "BrindisiReport",
+  "url": "https://www.brindisireport.it/politica/la-stanisci-e-caroli-nella-giunta-vendola.html"
+ },
+ "fma-cornacchione": {
+  "titolo": "Chi siamo",
+  "ente": "Farmacia Marchesiello, Potenza",
+  "url": "https://farmaciamarchesiello.it/nuovo/index.php/chi-siamo"
+ },
+ "f33-cornacchione": {
+  "titolo": "Farmacisti candidati alle elezioni del 28 e 29 marzo",
+  "ente": "Farmacista33",
+  "url": "https://www.farmacista33.it/archivio-news/3479/ultimo-aggiornamento-candidati.html"
+ },
+ "ll-commisso": {
+  "titolo": "Rita Commisso candidata con Liberi e Uguali",
+  "ente": "Lente Locale",
+  "url": "https://www.lentelocale.it/home/siderno-rita-commisso-candidata-con-liberi-e-uguali-orgogliosa-di-rappresentare-la-mia-citta-il-mio-territorio-e-la-calabria/"
+ },
+ "rif-libertini": {
+  "titolo": "Insediato il comitato per il centenario di Lucio Libertini",
+  "ente": "Rifondazione comunista",
+  "url": "http://www.rifondazione.it/primapagina/?p=50717"
+ },
+ "ene-marin": {
+  "titolo": "Rocchetta: il sogno dell’autonomia non è morto, 22 marzo 2026",
+  "ente": "éNordEst",
+  "url": "https://www.enordest.it/2026/03/22/rocchetta-il-sogno-dellautonomia-non-e-morto-con-bossi/"
+ },
+ "lor-marin": {
+  "titolo": "Intervista a Franco Rocchetta, 2 marzo 2025",
+  "ente": "Il Mattino di Padova, dal sito di Stefano Lorenzetto",
+  "url": "https://www.stefanolorenzetto.it/articoli/Rocchetta_02032025.pdf"
+ },
+ "crt-fuscagni": {
+  "titolo": "Stefania Fuscagni, legislature",
+  "ente": "Consiglio regionale della Toscana",
+  "url": "http://www.consiglio.regione.toscana.it/consiglieri/scheda_consigliere?id=20"
+ },
+ "crt-guida": {
+  "titolo": "Guida del Consiglio regionale della Toscana",
+  "ente": "Consiglio regionale della Toscana",
+  "url": "https://www.consiglio.regione.toscana.it/upload/COCCOINA/documenti/guida(1).pdf"
+ },
+ "cam-scirea": {
+  "titolo": "Mariella Cavanna Scirea, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/mariella-maria-rita-cavanna-scirea-19490809"
  }
 }
