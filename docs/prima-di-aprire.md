@@ -9,3 +9,6 @@
 - [ ] Rilettura umana di tutte le biografie, fonti alla mano
 - [ ] Indirizzo per ricevere le segnalazioni e persona che le controlla
 - [ ] Mappa del sito inviata a Google Search Console
+
+- [ ] Condanne definitive legate all’incarico (art. 10 GDPR): far controllare al consulente la regola e le schede di Vincenzi e Appendino
+- [ ] Verificare la regola sui processi su tutte le schede di persone viventi, assoluzioni comprese

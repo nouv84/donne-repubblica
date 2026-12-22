@@ -15,6 +15,7 @@ Una persona diversa da chi propone controlla le fonti prima della pubblicazione.
 ## Testi
 
 - Fatti, date, luoghi, nomi. Niente aggettivi celebrativi.
+- Processi: solo sentenze definitive legate all’incarico pubblico, in una o due righe, con la fonte. Vale per tutte.
 - Nessun giudizio sui partiti. Il gruppo politico è un dato come gli altri.
 - Scrivi con parole tue: non copiare dalle fonti.
 - Leggi il testo ad alta voce. Se una frase starebbe bene in qualsiasi biografia, toglila.
