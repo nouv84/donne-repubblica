@@ -26,13 +26,13 @@ def segno(fiore,stelo,acc,n=9,r=104,d=11.5,interni=((1,.73,10),(2,.50,8.5)),sw=3
 def svg(n,w,h,c,t='Le Donne della Repubblica'):
   open(O+n+'.svg','w').write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w:.0f} {h}" role="img" aria-label="{t}">{c}</svg>\n')
 V,G,R,P='#2f4a1c','#f2b705','#b3123f','#fbf8e2'
-pal={'colore':(G,V,R,V),'su-giallo':(V,V,R,'#1d2612'),'su-scuro':('#ffd22e','#a9bd86','#ff6b8b',P),'nero':('#000','#000','#000','#000'),'bianco':('#fff','#fff','#fff','#fff')}
+pal={'colore':(G,V,R,V),'su-giallo':(V,V,R,'#1d2612'),'su-scuro':('#ffd22e','#a9bd86','#ff6b8b',P),'nero':('#000','#000','#000','#000'),'su-viola':('#ffd22e','#fff6e0','#ff8fa6','#fff6e0'),'bianco':('#fff','#fff','#fff','#fff')}
 for k,(a,b,c,t) in pal.items():
   m=segno(a,b,c);svg('simbolo-'+k,240,204,m)
   p1,x1=testo('Le Donne',268,98,92);p2,x2=testo('della Repubblica',268,180,92)
   svg('logo-'+k,max(x1,x2)+8,204,m+f'<path d="{p1}{p2}" fill="{t}"/>')
-ic2=segno(V,V,R,5,88,23,(),11)
-svg('icona',240,240,f'<rect width="240" height="240" rx="44" fill="#ffd22e"/><g transform="translate(0 12)">{ic2}</g>')
+ic2=segno('#ffd22e','#fff6e0','#ff8fa6',5,88,23,(),11)
+svg('icona',240,240,f'<rect width="240" height="240" rx="44" fill="#43195a"/><g transform="translate(0 12)">{ic2}</g>')
 
 # simbolo per la testata, con i colori del tema
 open('src/logo/testata.svg','w').write('<svg class="marchio" viewBox="0 0 240 204" aria-hidden="true">'+segno('var(--fiore)','var(--stelo)','var(--eletta2)')+'</svg>')
