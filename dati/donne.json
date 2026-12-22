@@ -21418,5 +21418,773 @@
   "camera": "https://storia.camera.it/deputato/marilena-parenti-19750316",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "giai",
+  "nome": "Mirella",
+  "cognome": "Giai",
+  "nascita": "1929-08-15",
+  "morte": "2023-04-20",
+  "luogo": "Trivero",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Gruppo Udc, Svp e Autonomie",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Emigrata in Argentina, aiutò molti giovani a lasciare il Paese durante la dittatura.",
+  "biografia": "Il padre Federico, emigrato in Argentina, tornò in Italia nel 1943 per combattere nelle brigate Garibaldi del Pinerolese, poi ripartì per Rosario. Lei guidò in Argentina l’Inca, il patronato della Cgil. Negli anni di Videla si accordò con il console italiano Enrico Calamai per procurare i documenti a chi rischiava la tortura e la morte. Eletta dagli italiani all’estero a settantotto anni, propose una banca dati del Dna per ritrovare i figli degli italiani scomparsi sotto la dittatura.",
+  "fonti": [
+   "senato-22792",
+   "eco-giai",
+   "inform-giai",
+   "ddl-32354",
+   "ddl-33533"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "poretti",
+  "nome": "Donatella",
+  "cognome": "Poretti",
+  "nascita": "1968-02-14",
+  "vivente": true,
+  "luogo": "Arezzo",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2006 al 2008; Senato, dal 2008 al 2013",
+  "gruppo": "Rosa nel pugno, poi Partito Democratico (delegazione radicale)",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Radicale, chiese case famiglia per le detenute con figli piccoli.",
+  "biografia": "Fu prima deputata e poi senatrice. Nell’agosto del 2008 i radicali visitarono le carceri: a Sollicciano, a Firenze, nel nido c’erano due bambini di sei e quattordici mesi. Con Marco Perduca chiese al governo quante madri fossero detenute con i figli e in quali istituti. In ottobre presentò il disegno di legge sulle case famiglia, insieme all’associazione Antigone. Al Senato fu nelle commissioni Sanità e Infanzia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23048",
+   "antigone-poretti",
+   "nove-poretti"
+  ],
+  "camera": "https://storia.camera.it/deputato/donatella-poretti-19680214",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-luca-cristina",
+  "nome": "Cristina",
+  "cognome": "De Luca",
+  "nascita": "1954-03-24",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 15 febbraio 2012 al 2013",
+  "gruppo": "Terzo polo",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Dagli scout al governo, si è occupata soprattutto di volontariato.",
+  "biografia": "Fu responsabile nazionale dell’Agesci, l’associazione degli scout cattolici, dal 1983 al 1988. Nel 2000 lavorò al centro che coordinava i volontari del Giubileo e da quell’esperienza fondò l’associazione Vola. Nel secondo governo Prodi fu sottosegretaria alla Solidarietà sociale. Entrò al Senato a legislatura avanzata e nel 2012 presentò un testo sulle entrate dello Stato dal gioco d’azzardo. Dal 2022 ha guidato il Centro di servizio per il volontariato del Lazio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23266",
+   "vita-deluca",
+   "meeting-deluca",
+   "ddl-38131"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "donaggio",
+  "nome": "Cecilia “Franca”",
+  "cognome": "Donaggio",
+  "nascita": "1947-01-29",
+  "morte": "2013-01-01",
+  "luogo": "Venezia",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2008 al 1º gennaio 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Sindacalista della Cgil, al Senato indagò sulle morti sul lavoro.",
+  "biografia": "Tutti la chiamavano Franca. Dopo gli anni nel sindacato, nel 2006 entrò nel secondo governo Prodi come sottosegretaria. Al Senato fu segretaria della commissione d’inchiesta sugli infortuni sul lavoro. Propose una commissione sulla condizione degli anziani e la ratifica della convenzione dell’Onu sui diritti delle persone con disabilità. Nel 2012 presentò una riforma delle leggi speciali per Venezia e la sua laguna. Morì nella sua casa di Mira pochi mesi prima della fine del mandato.",
+  "fonti": [
+   "senato-23267",
+   "nuova-donaggio",
+   "ddl-37929",
+   "ddl-32070",
+   "ddl-32033"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "della-monica",
+  "nome": "Silvia",
+  "cognome": "Della Monica",
+  "nascita": "1948-10-06",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Magistrata a Firenze, portò al Senato le norme contro lo sfruttamento del lavoro.",
+  "biografia": "Da pubblico ministero indagò sui delitti del cosiddetto mostro di Firenze. Nel settembre del 1985 l’assassino spedì proprio a lei una lettera. Al Senato fece parte delle commissioni Giustizia e Antimafia. Fra maggio e giugno del 2008 presentò due testi, uno contro le molestie e le violenze e uno contro il grave sfruttamento del lavoro. Nel 2011 ne firmò un altro sulla corruzione. Nel 2014 diventò vicepresidente della Commissione per le adozioni internazionali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23946",
+   "vita-dellamonica",
+   "nazione-dellamonica",
+   "ddl-30860",
+   "ddl-31627",
+   "ddl-37669"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "biondelli",
+  "nome": "Franca",
+  "cognome": "Biondelli",
+  "nascita": "1957-06-02",
+  "vivente": true,
+  "luogo": "Borgomanero",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2008 al 2013; Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Lavorava in ospedale ad Arona; per quattro anni fu sottosegretaria al Lavoro.",
+  "biografia": "Figlia di un partigiano, lavorò per l’azienda sanitaria di Novara nel presidio di Arona. Nel sindacato della Cisl guidò la categoria del pubblico impiego in provincia. Nel 2007 fu eletta in consiglio comunale a Borgomanero. Al Senato si occupò di sanità: propose un fondo per le persone con disabilità grave e norme sull’autismo. Dal 2014 al 2018 fu sottosegretaria al Lavoro nei governi Renzi e Gentiloni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25196",
+   "lavoro-biondelli",
+   "sole-biondelli",
+   "camera-biondelli",
+   "ddl-37874",
+   "ddl-36791"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bugnano",
+  "nome": "Patrizia",
+  "cognome": "Bugnano",
+  "nascita": "1962-06-04",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Italia dei Valori",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata, seguì per la Provincia di Torino lo sport negli anni delle Olimpiadi.",
+  "biografia": "Era assessora provinciale al Turismo e allo Sport durante i Giochi invernali del 2006. Al Senato fu segretaria della commissione Industria e lavorò nell’inchiesta sugli infortuni sul lavoro. Nel 2010 presentò un testo sulla parità di accesso ai consigli di amministrazione, assorbito nell’iter della legge approvata l’anno dopo. Propose anche una procura nazionale per la sicurezza sul lavoro e norme sulle pro loco.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25197",
+   "torino-bugnano",
+   "ttg-bugnano",
+   "ddl-35430",
+   "ddl-38349",
+   "ddl-32022"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rizzotti",
+  "nome": "Maria",
+  "cognome": "Rizzotti",
+  "nascita": "1953-11-08",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2008 al 2022",
+  "gruppo": "Popolo della libertà, poi Forza Italia",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Medica, è stata per anni vicepresidente della commissione Sanità.",
+  "biografia": "Specialista in chirurgia plastica, ha lavorato negli ospedali pubblici e come libera professionista. È stata eletta al Senato tre volte. Nel 2010 presentò un testo sugli asili nelle aziende e uno contro chi istiga all’anoressia e alla bulimia. Nella legislatura successiva intervenne con emendamenti sulla riforma degli ordini professionali e sulla legge dei vaccini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25198",
+   "enpam-rizzotti",
+   "ddl-35758",
+   "ddl-35747"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "adamo",
+  "nome": "Marilena",
+  "cognome": "Adamo",
+  "nascita": "1950-04-17",
+  "vivente": true,
+  "luogo": "Novara",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Dal consiglio comunale di Milano al Senato, propose la Città metropolitana.",
+  "biografia": "A Milano fu capogruppo in consiglio comunale dal 2006 al 2008. Al Senato fu segretaria della commissione Affari costituzionali. Nel 2009 presentò un testo per istituire la Città metropolitana di Milano e l’anno dopo uno sulla professione di mediatore familiare. Finito il mandato entrò nel consiglio di amministrazione delle Scuole civiche di Milano.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25201",
+   "giornale-adamo",
+   "ddl-33223",
+   "ddl-35444"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carlino",
+  "nome": "Giuliana",
+  "cognome": "Carlino",
+  "nascita": "1951-08-25",
+  "vivente": true,
+  "luogo": "Scontrone",
+  "regione": "Abruzzo",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Italia dei Valori",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Assessora alla Provincia di Milano, chiese regole sull’immagine delle donne in pubblicità.",
+  "biografia": "Fu eletta al Senato in Lombardia mentre era assessora provinciale. Nella commissione Lavoro ebbe l’incarico di segretaria e fece parte anche di quella per l’infanzia. Nel 2010 presentò un disegno di legge contro la discriminazione della donna nella pubblicità e nei mezzi di informazione. Nel 2012 propose di portare l’assistenza del pediatra fino ai diciotto anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25202",
+   "ddl-35476",
+   "ddl-37872"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mauro",
+  "nome": "Rosa Angela “Rosi”",
+  "cognome": "Mauro",
+  "nascita": "1962-07-21",
+  "vivente": true,
+  "luogo": "San Pietro Vernotico",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Lega Nord, poi gruppo misto",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Sindacalista, fu vicepresidente del Senato nella legislatura cominciata nel 2008.",
+  "biografia": "Nata in provincia di Brindisi, alla fine degli anni Ottanta faceva la sindacalista a Milano. Diventò poi segretaria del Sindacato padano, vicino alla Lega Nord. Fu eletta in consiglio comunale a Milano e in consiglio regionale. Al Senato fece parte delle commissioni Affari costituzionali e Lavoro. Nell’aprile del 2012 lasciò il gruppo della Lega e passò al misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25212",
+   "cinquantamila-mauro"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "blazina",
+  "nome": "Tamara",
+  "cognome": "Blazina",
+  "nascita": "1952-01-16",
+  "vivente": true,
+  "luogo": "San Dorligo della Valle",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2008 al 2013; Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Portò in Parlamento la voce della minoranza slovena.",
+  "biografia": "Il suo cognome in sloveno si scrive Blažina. Nel 2011 presentò un testo sulle scuole con lingua di insegnamento slovena; nel 2012 ne firmò uno per ratificare la Carta europea delle lingue regionali o minoritarie. Alla Camera fu nella commissione Cultura. Nell’aprile del 2017 andò dal presidente Mattarella con il senatore Lodovico Sonego: chiedevano che la nuova legge elettorale non chiudesse le porte agli eletti della minoranza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25220",
+   "friuli-blazina",
+   "piccolo-blazina",
+   "ddl-36360",
+   "ddl-37835"
+  ],
+  "camera": "https://storia.camera.it/deputato/tamara-blazina-19520116",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ghedini",
+  "nome": "Rita",
+  "cognome": "Ghedini",
+  "nascita": "1960-04-16",
+  "vivente": true,
+  "luogo": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2008 al 16 ottobre 2014",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Arrivò dalle cooperative sociali e alle cooperative tornò, lasciando il Senato.",
+  "biografia": "Dal 1987 lavorò alla Cadiai di Bologna, una cooperativa di servizi sociali ed educativi, e ne diventò presidente. Al Senato fu nella commissione Lavoro e nel 2011 presentò un testo contro la precarietà. Nel 2012 ne firmò un altro sui diritti di chi ha figli. Nel settembre del 2014 si dimise per guidare Legacoop Bologna. “Torno a fare il mio lavoro”, disse.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25225",
+   "fatto-ghedini",
+   "meeting-ghedini",
+   "ddl-36001",
+   "ddl-39163"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bertuzzi",
+  "nome": "Maria Teresa",
+  "cognome": "Bertuzzi",
+  "nascita": "1961-08-26",
+  "vivente": true,
+  "luogo": "Copparo",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca di Copparo, propose una banca delle terre per i giovani agricoltori.",
+  "biografia": "Laureata in economia, dal 1986 insegnò discipline aziendali nelle scuole del Ferrarese. A Copparo fu assessora alla Cultura, alla Scuola e ai Servizi sociali per quasi sette anni. Nel 2004 fu eletta sindaca. Al Senato lavorò dieci anni nella commissione Agricoltura. Nel 2011 presentò, preparato con i giovani del settore, un testo per creare la Banca delle terre agricole. L’idea entrò poi in un’altra legge e fu realizzata da Ismea.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25226",
+   "pd-bertuzzi",
+   "sole-bertuzzi",
+   "ddl-36729"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "granaiola",
+  "nome": "Manuela",
+  "cognome": "Granaiola",
+  "nascita": "1947-01-11",
+  "vivente": true,
+  "luogo": "Pescia",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2008 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Senatrice di Viareggio, chiese un’inchiesta sul disastro ferroviario del 2009.",
+  "biografia": "Dirigente dell’Inps, guidava a Viareggio l’Auser, l’associazione di volontariato degli anziani. Il 29 giugno 2009 un treno carico di gas deragliò nella stazione della sua città. Pochi mesi dopo propose una commissione parlamentare d’inchiesta; nel 2015 prese la parola sulla lettera dei familiari delle vittime al presidente Mattarella. Al Senato fu segretaria della commissione Sanità. Nel 2012 presentò un testo per un garante degli animali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25229",
+   "pdtoscana-granaiola",
+   "versilia-granaiola",
+   "ddl-34575",
+   "ddl-38579"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fioroni",
+  "nome": "Anna Rita",
+  "cognome": "Fioroni",
+  "nascita": "1968-03-18",
+  "vivente": true,
+  "luogo": "Perugia",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Si occupò delle professioni senza albo, dagli archeologi ai formatori.",
+  "biografia": "Avvocata, fino al 2008 fu dirigente in un gruppo umbro di grandi magazzini. Nel 2009 presentò un testo per dare un riconoscimento alle associazioni delle professioni non regolamentate e lo discusse a Perugia con chi quei mestieri li faceva. Fu poi assorbito in un altro disegno di legge. Ne firmò anche uno sui negozi di vicinato e uno sul lago Trasimeno. In seguito ha presieduto Confcommercio Professioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25231",
+   "apaform-fioroni",
+   "ana-fioroni",
+   "ddl-33443",
+   "ddl-38978",
+   "ddl-36614"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spadoni-urbani",
+  "nome": "Ada",
+  "cognome": "Spadoni Urbani",
+  "nascita": "1946-07-30",
+  "vivente": true,
+  "luogo": "Spoleto",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Dal consiglio regionale dell’Umbria passò al Senato e si occupò di lavoro.",
+  "biografia": "In consiglio regionale fu vicepresidente. Al Senato ebbe l’incarico di segretaria della commissione Lavoro e partecipò all’inchiesta sugli infortuni. Nel 2009 propose una legge per riconoscere gli ecomusei. Nel 2010 ne presentò una per togliere la pensione di reversibilità a chi ha ucciso la moglie o il marito.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25232",
+   "umbria-urbani",
+   "ddl-35665",
+   "ddl-33952"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-feo",
+  "nome": "Diana",
+  "cognome": "De Feo",
+  "nascita": "1937-03-09",
+  "morte": "2021-06-23",
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Giornalista della Rai, raccontò per anni l’arte e la cultura al Tg1.",
+  "biografia": "Era figlia di Italo De Feo, giornalista e storico, che aveva diretto l’ufficio stampa del Comitato di liberazione nazionale. Alla Rai collaborò all’Almanacco del giorno dopo e fu inviata speciale del Tg1. Nel 2008 fu eletta in Campania ed entrò nella commissione Istruzione e beni culturali. Presentò un testo contro il bullismo e uno per un garante degli animali domestici. Nel 2013 scelse di non ricandidarsi.",
+  "fonti": [
+   "senato-25247",
+   "giornale-defeo",
+   "formiche-defeo",
+   "ddl-35943",
+   "ddl-33300"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "armato",
+  "nome": "Teresa",
+  "cognome": "Armato",
+  "nascita": "1955-12-20",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Giornalista del Mattino, è stata assessora in Campania e a Napoli.",
+  "biografia": "Giornalista professionista dal 1982, fu caposervizio al Mattino. Nel 1987 entrò in consiglio regionale. Dal 1995 al 2000 fu vicepresidente della Provincia di Napoli, poi tornò in Regione come assessora: prima alla Sanità, quindi al Turismo e infine all’Università. Al Senato fece parte della commissione Antimafia e propose misure per le imprese delle donne e per il commercio equo. Dall’ottobre del 2021 è assessora al Turismo del Comune di Napoli.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25251",
+   "i2c-armato",
+   "napoli-armato",
+   "ddl-35380",
+   "ddl-36352"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "contini",
+  "nome": "Barbara",
+  "cognome": "Contini",
+  "nascita": "1961-09-22",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà, poi Futuro e libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Nel 2004 governò la provincia irachena di Nassiriya.",
+  "biografia": "Lavorò per l’Osce in Bosnia e per le Nazioni Unite in Asia. In Iraq arrivò nel luglio del 2003 come cooperante del Cesvi, per ricostruire scuole e un ospedale. Dalla fine di febbraio al 30 giugno 2004 fu governatrice della provincia di Dhi Qar per l’Autorità provvisoria della coalizione. Eletta al Senato in Campania, propose una commissione nazionale per i diritti umani, confluita in un testo unificato, e un garante per le persone detenute.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25257",
+   "vita-contini",
+   "gazzetta-contini",
+   "sky-contini",
+   "ddl-33348",
+   "ddl-33825"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vicari",
+  "nome": "Simona",
+  "cognome": "Vicari",
+  "nascita": "1967-03-17",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2008 al 2018",
+  "gruppo": "Popolo della libertà, poi Nuovo Centrodestra",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Sindaca",
+   "Consigliera regionale",
+   "Governo"
+  ],
+  "sintesi": "Architetta, fu sindaca di Cefalù per dieci anni.",
+  "biografia": "Entrò all’Assemblea regionale siciliana negli anni Novanta e ne fece parte per tre legislature. Dal 1997 al 2007 guidò il Comune di Cefalù. Al Senato fu segretaria di presidenza nella prima legislatura. Dal 2013 fu sottosegretaria allo Sviluppo economico, poi alle Infrastrutture, fino alle dimissioni nel 2017. Nel 2012 aveva proposto interventi per le donne vittime di violenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25270",
+   "treccani-vicari",
+   "ars-vicari",
+   "giglio-vicari",
+   "ddl-38719"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marinaro",
+  "nome": "Francesca Maria",
+  "cognome": "Marinaro",
+  "nascita": "1952-11-26",
+  "vivente": true,
+  "luogo": "Villarosa",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Emigrata in Belgio da bambina, nel 1984 fu eletta al Parlamento europeo.",
+  "biografia": "Il padre, contadino in provincia di Enna, aveva trovato lavoro in una fabbrica belga. Lei lo raggiunse nel 1963 con la madre e la sorella. Si pagò gli studi a Bruxelles facendo la donna delle pulizie e la commessa, e si laureò in lettere e filosofia. Dirigeva un giornale per gli emigrati quando il Pci la candidò: ebbe più di 88mila preferenze. A Strasburgo voleva portare uno statuto dei lavoratori emigranti. Al Senato seguì gli affari esteri e le politiche europee.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25296",
+   "friuli-marinaro",
+   "ddl-35574"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "antezza",
+  "nome": "Maria",
+  "cognome": "Antezza",
+  "nascita": "1965-11-10",
+  "vivente": true,
+  "luogo": "Matera",
+  "regione": "Basilicata",
+  "mandati": "Senato, dal 2008 al 2013; Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu la prima donna a presiedere il consiglio regionale della Basilicata.",
+  "biografia": "Guidò il consiglio regionale dal 2006 al 2008. Nel 2021, per i cinquant’anni della Regione, ricordò di essere ancora l’unica ad aver avuto quell’incarico e che in consiglio e in giunta non c’erano mai state più di tre donne. Al Senato fu nella commissione Agricoltura. Propose misure per chi coltiva la terra e la medaglia d’oro al valore civile per Matera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25298",
+   "sassilive-antezza",
+   "lucano-antezza",
+   "ddl-36533",
+   "ddl-34177"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-antezza-19651110",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "maraventano",
+  "nome": "Angela",
+  "cognome": "Maraventano",
+  "nascita": "1964-09-14",
+  "vivente": true,
+  "luogo": "San Benedetto del Tronto",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Vicesindaca"
+  ],
+  "sintesi": "Ristoratrice a Lampedusa, fu eletta con la Lega in Emilia-Romagna.",
+  "biografia": "Cominciò a farsi conoscere sull’isola chiedendo edifici decenti per le scuole. Aderì alla Lega Nord e diventò vicesindaca di Lampedusa e Linosa. Al Senato fece parte della commissione Antimafia e fu segretaria di quella d’inchiesta sugli infortuni sul lavoro. Nel 2008 propose una zona franca per Lampedusa e Linosa, nel 2012 misure per le imprese delle donne.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25300",
+   "foglio-maraventano",
+   "livesicilia-maraventano",
+   "ddl-32821",
+   "ddl-37837"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "aderenti",
+  "nome": "Irene",
+  "cognome": "Aderenti",
+  "nascita": "1955-02-21",
+  "morte": "2025-04-14",
+  "luogo": "Zurigo",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Senato, dal 2008 al 2013",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Maestra elementare nel Mantovano, al Senato si occupò di scuola.",
+  "biografia": "Nacque in Svizzera da genitori bresciani emigrati. Tornata in Italia, insegnò nelle elementari di Brescia, di Cavriana e di Castiglione delle Stiviere, dove si stabilì. Nel 2008 propose classi ponte per gli alunni stranieri che non conoscevano l’italiano. Il Senato approvò invece il suo testo per una medaglia alla memoria delle donne di Castiglione che nel 1859 soccorsero i feriti di Solferino e San Martino. Lasciò la Lega nel 2018.",
+  "fonti": [
+   "senato-25301",
+   "prima-aderenti",
+   "gazzetta-aderenti",
+   "ddl-33564",
+   "ddl-32316"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gallone",
+  "nome": "Maria Alessandra",
+  "cognome": "Gallone",
+  "nascita": "1966-09-02",
+  "vivente": true,
+  "luogo": "Bergamo",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal dicembre 2008 al 2013 e dal 2018 al 2022",
+  "gruppo": "Popolo della libertà, Fratelli d’Italia, poi Forza Italia",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Dal 2026 presiede l’Ispra, l’istituto per la ricerca sull’ambiente.",
+  "biografia": "Laureata in lingue e abilitata all’insegnamento, entrò al Senato alla fine del 2008. Lavorò a lungo nella commissione Ambiente. Nel 2009 propose di sostenere le gite scolastiche dedicate all’ambiente e alla vita civile, nel 2012 una giornata per le vittime del dovere. È stata consigliera dei ministri dell’Università e dell’Ambiente. Dal 25 febbraio 2026 guida l’Ispra.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-26539",
+   "ansa-gallone",
+   "bergamonews-gallone",
+   "ddl-33774",
+   "ddl-38100"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castiglione",
+  "nome": "Maria Giuseppa",
+  "cognome": "Castiglione",
+  "nascita": "1955-11-10",
+  "vivente": true,
+  "luogo": "San Vito Lo Capo",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 3 febbraio 2011 al 2013",
+  "gruppo": "Gruppo misto, poi Coesione nazionale",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "Neurologa, fu sindaca di San Vito Lo Capo e poi senatrice.",
+  "biografia": "Guidò il suo paese, quattromila abitanti in provincia di Trapani, dal 1991 al 1993. Fu poi eletta in consiglio provinciale. Nel 2011 entrò al Senato al posto di Salvatore Cuffaro. “È un risultato inimmaginabile”, disse allora. Fu nelle commissioni Sanità e Agricoltura. Nel 2012 presentò un testo per istituire il Giorno del dono.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-28068",
+   "gds-castiglione",
+   "ddl-38503",
+   "ddl-37118"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mancuso",
+  "nome": "Anna Maria",
+  "cognome": "Mancuso",
+  "nascita": "1960-03-10",
+  "vivente": true,
+  "luogo": "Zagarise",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 30 ottobre 2012 al 2013",
+  "gruppo": "Terzo polo",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Senatrice"
+  ],
+  "sintesi": "Ha fondato Salute Donna, associazione per la prevenzione e la cura dei tumori.",
+  "biografia": "Architetta, arrivò in Brianza dalla Calabria con la famiglia quando era bambina. Nel 1994 fondò Salute Donna all’Istituto dei tumori di Milano; oggi l’associazione ha sezioni in tutta Italia. Al Senato rimase pochi mesi. Creò un gruppo di parlamentari di partiti diversi per migliorare le leggi sui malati e su chi li assiste. Propose anche di rendere stabile il cinque per mille.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-28932",
+   "giorno-mancuso",
+   "sd-mancuso",
+   "brianza-mancuso",
+   "ddl-39062"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

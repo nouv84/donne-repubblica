@@ -9163,5 +9163,655 @@
   "titolo": "Legge 7 aprile 2017, n. 47",
   "ente": "Gazzetta Ufficiale",
   "url": "https://www.gazzettaufficiale.it/eli/id/2017/04/21/17G00062/sg"
+ },
+ "eco-giai": {
+  "titolo": "È morta in Argentina l’ex senatrice di origine pinerolese Mirella Giai, 29 aprile 2023",
+  "ente": "L’Eco del Chisone",
+  "url": "https://www.ecodelchisone.it/news/2023-04-29/morta-argentina-dove-viveva-ex-senatrice-origine-pinerolese-mirella-giai-47891"
+ },
+ "inform-giai": {
+  "titolo": "A colloquio con Mirella Giai, 2005",
+  "ente": "Comunicazione Inform",
+  "url": "http://comunicazioneinform.it/archivio/art/art_05/05n030a2.htm"
+ },
+ "ddl-32354": {
+  "titolo": "Banca dati del Dna dei figli di italiani scomparsi in Argentina, proposta di legge, 23 settembre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32354"
+ },
+ "ddl-33533": {
+  "titolo": "Rappresentanza degli italiani all’estero, proposta di legge, 2 aprile 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33533"
+ },
+ "senato-22792": {
+  "titolo": "Mirella Giai, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/22792"
+ },
+ "antigone-poretti": {
+  "titolo": "Mai più bambini in carcere, conferenza stampa del 23 ottobre 2008",
+  "ente": "Associazione Antigone",
+  "url": "https://www.antigone.it/news/76-archivio/2075-mai-pi-bambini-in-carcere"
+ },
+ "nove-poretti": {
+  "titolo": "Bambini nel carcere di Sollicciano: interrogazione di Donatella Poretti",
+  "ente": "Nove da Firenze",
+  "url": "https://www.nove.firenze.it/a808210001-bambini-nel-carcere-di-sollicciano-interrogazione-di-donatella-poretti-parlamentare-radicale-pd.htm"
+ },
+ "senato-23048": {
+  "titolo": "Donatella Poretti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/23048"
+ },
+ "vita-deluca": {
+  "titolo": "Cristina De Luca guiderà il Csv Lazio, 13 luglio 2022",
+  "ente": "Vita",
+  "url": "https://vita.it/it/article/2022/07/13/cristina-de-luca-guidera-il-csv-lazio/163543"
+ },
+ "meeting-deluca": {
+  "titolo": "De Luca Cristina",
+  "ente": "Meeting di Rimini",
+  "url": "https://www.meetingrimini.org/personaggi/de-luca-cristina/"
+ },
+ "ddl-38131": {
+  "titolo": "Entrate erariali relative ai giochi d’azzardo, proposta di legge, 19 marzo 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38131"
+ },
+ "senato-23266": {
+  "titolo": "Cristina De Luca, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/23266"
+ },
+ "nuova-donaggio": {
+  "titolo": "Il cordoglio di Schifani e Bersani per Franca Donaggio",
+  "ente": "La Nuova Venezia",
+  "url": "https://www.nuovavenezia.it/cronaca/arriva-il-cordoglio-di-schifani-e-bersani-per-franca-donaggio-qr4b5tuq"
+ },
+ "ddl-37929": {
+  "titolo": "Salvaguardia di Venezia e della laguna, proposta di legge, 8 febbraio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37929"
+ },
+ "ddl-32070": {
+  "titolo": "Ratifica della Convenzione sui diritti delle persone con disabilità, proposta di legge, 22 luglio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32070"
+ },
+ "ddl-32033": {
+  "titolo": "Commissione sulla condizione degli anziani, proposta di legge, 17 luglio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32033"
+ },
+ "senato-23267": {
+  "titolo": "Cecilia “Franca” Donaggio, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/23267"
+ },
+ "vita-dellamonica": {
+  "titolo": "Silvia Della Monica nuova vicepresidente della Cai, 2014",
+  "ente": "Vita",
+  "url": "https://www.vita.it/silvia-della-monica-nuova-vicepresidente-della-cai/"
+ },
+ "nazione-dellamonica": {
+  "titolo": "Silvia Della Monica, il magistrato che s’inventò un tranello, 22 ottobre 2025",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/firenze/cronaca/mostro-firenze-silvia-della-monica-jfeoxeo0"
+ },
+ "ddl-30860": {
+  "titolo": "Misure contro molestie e violenze, proposta di legge, 8 maggio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/30860"
+ },
+ "ddl-31627": {
+  "titolo": "Contrasto del grave sfruttamento del lavoro, proposta di legge, 10 giugno 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/31627"
+ },
+ "ddl-37669": {
+  "titolo": "Prevenzione e repressione della corruzione, proposta di legge, 29 novembre 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37669"
+ },
+ "senato-23946": {
+  "titolo": "Silvia Della Monica, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/23946"
+ },
+ "lavoro-biondelli": {
+  "titolo": "Franca Biondelli",
+  "ente": "Ministero del Lavoro e delle Politiche sociali",
+  "url": "https://lavoro.gov.it/ministro-e-ministero/sottosegretari/franca-biondelli/pagine/default"
+ },
+ "sole-biondelli": {
+  "titolo": "Franca Biondelli, sottosegretario al Lavoro, 28 febbraio 2014",
+  "ente": "Il Sole 24 Ore",
+  "url": "https://st.ilsole24ore.com/art/2014/2014-02-28/la-squadra-sottosegretari-e-viceministri-franca-biondelli-sottosegretario-lavoro-174639.shtml?uuid=AB3Zavz"
+ },
+ "camera-biondelli": {
+  "titolo": "Franca Biondelli, scheda della diciassettesima legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-303028"
+ },
+ "ddl-37874": {
+  "titolo": "Cura delle persone con autismo, proposta di legge, 26 gennaio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37874"
+ },
+ "ddl-36791": {
+  "titolo": "Fondo per le persone con disabilità grave, proposta di legge, 20 aprile 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36791"
+ },
+ "senato-25196": {
+  "titolo": "Franca Biondelli, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25196"
+ },
+ "torino-bugnano": {
+  "titolo": "Cronache da Palazzo Cisterna, 2006",
+  "ente": "Provincia di Torino",
+  "url": "https://www.cittametropolitana.torino.it/sites/default/files/comunicazione/Cronache/2006/dwd/impa7.pdf"
+ },
+ "ttg-bugnano": {
+  "titolo": "Firmato un protocollo d’intesa per le Città di charme",
+  "ente": "TTG Italia",
+  "url": "https://www.ttgitalia.com/incoming/27356-firmato-un-protocollo-dintesa-per-le-citt-di-charme-BTTG31012"
+ },
+ "ddl-35430": {
+  "titolo": "Parità di accesso agli organi delle società quotate, proposta di legge, 19 maggio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35430"
+ },
+ "ddl-38349": {
+  "titolo": "Procura nazionale per la sicurezza sul lavoro, proposta di legge, 10 maggio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38349"
+ },
+ "ddl-32022": {
+  "titolo": "Associazioni pro loco, proposta di legge, 16 luglio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32022"
+ },
+ "senato-25197": {
+  "titolo": "Patrizia Bugnano, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25197"
+ },
+ "enpam-rizzotti": {
+  "titolo": "L’équipe medica di Forza Italia al Senato, 2018",
+  "ente": "Enpam",
+  "url": "https://www.enpam.it/news/lequipe-medica-di-forza-italia-al-senato/"
+ },
+ "ddl-35758": {
+  "titolo": "Asili aziendali, proposta di legge, 2 agosto 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35758"
+ },
+ "ddl-35747": {
+  "titolo": "Istigazione all’anoressia e alla bulimia, proposta di legge, 29 luglio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35747"
+ },
+ "senato-25198": {
+  "titolo": "Maria Rizzotti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25198"
+ },
+ "giornale-adamo": {
+  "titolo": "Via alle nomine: la Adamo alle Scuole civiche",
+  "ente": "Il Giornale",
+  "url": "http://www.ilgiornale.it/news/milano/alle-nomine-adamo-pd-alle-scuole-civiche-913584.html"
+ },
+ "ddl-33223": {
+  "titolo": "Città metropolitana di Milano, proposta di legge, 11 febbraio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33223"
+ },
+ "ddl-35444": {
+  "titolo": "Professione di mediatore familiare, proposta di legge, 20 maggio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35444"
+ },
+ "senato-25201": {
+  "titolo": "Marilena Adamo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25201"
+ },
+ "ddl-35476": {
+  "titolo": "Contrasto alla discriminazione della donna nella pubblicità e nei media, proposta di legge, 26 maggio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35476"
+ },
+ "ddl-37872": {
+  "titolo": "Assistenza pediatrica fino a diciotto anni, proposta di legge, 25 gennaio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37872"
+ },
+ "senato-25202": {
+  "titolo": "Giuliana Carlino, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25202"
+ },
+ "cinquantamila-mauro": {
+  "titolo": "Rosi Mauro",
+  "ente": "Cinquantamila giorni, Corriere della Sera",
+  "url": "https://www.cinquantamila.it/storyTellerArticolo.php?storyId=4fc6b5415e8c3"
+ },
+ "senato-25212": {
+  "titolo": "Rosa Angela “Rosi” Mauro, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25212"
+ },
+ "friuli-blazina": {
+  "titolo": "Sonego e Blažina ricevuti dal presidente Mattarella, 24 aprile 2017",
+  "ente": "Il Friuli",
+  "url": "https://www.ilfriuli.it/articolo/politica/sonego-e-bla%C5%BEina-ricevuti-dal-presidente-mattarella/3/165866"
+ },
+ "piccolo-blazina": {
+  "titolo": "I neoparlamentari giuliani: parla Tamara Blazina",
+  "ente": "Il Piccolo",
+  "url": "https://www.ilpiccolo.it/cronaca/i-neo-parlamentari-giuliani-parla-tamara-blazina-pd-igrx2c2y"
+ },
+ "ddl-36360": {
+  "titolo": "Scuole con lingua di insegnamento slovena, proposta di legge, 27 gennaio 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36360"
+ },
+ "ddl-37835": {
+  "titolo": "Carta europea delle lingue regionali o minoritarie, proposta di legge, 18 gennaio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37835"
+ },
+ "senato-25220": {
+  "titolo": "Tamara Blazina, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25220"
+ },
+ "fatto-ghedini": {
+  "titolo": "Rita Ghedini lascia il Senato: sarà presidente di Legacoop Bologna, 2 ottobre 2014",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2014/10/02/pd-dimissioni-lampo-per-senatrice-ghedini-sara-presidente-legacoop-bologna/1140685/"
+ },
+ "meeting-ghedini": {
+  "titolo": "Ghedini Rita",
+  "ente": "Meeting di Rimini",
+  "url": "https://www.meetingrimini.org/personaggi/ghedini-rita/"
+ },
+ "ddl-36001": {
+  "titolo": "Contrasto alla precarietà del lavoro, proposta di legge, 28 ottobre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36001"
+ },
+ "ddl-39163": {
+  "titolo": "Sostegno alla genitorialità, proposta di legge, 12 dicembre 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/39163"
+ },
+ "senato-25225": {
+  "titolo": "Rita Ghedini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25225"
+ },
+ "pd-bertuzzi": {
+  "titolo": "Maria Teresa Bertuzzi",
+  "ente": "Senatori Pd",
+  "url": "https://senatoripd.it/senatori/maria-teresa-bertuzzi/"
+ },
+ "sole-bertuzzi": {
+  "titolo": "Terre ai giovani, una “banca” per l’acquisto a prezzi competitivi",
+  "ente": "Il Sole 24 Ore",
+  "url": "https://www.ilsole24ore.com/art/terre-giovani-banca-l-acquisto-prezzi-competitivi-AEzcjLn"
+ },
+ "ddl-36729": {
+  "titolo": "Ricambio generazionale in agricoltura e Banca delle terre agricole, proposta di legge, 6 aprile 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36729"
+ },
+ "senato-25226": {
+  "titolo": "Maria Teresa Bertuzzi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25226"
+ },
+ "pdtoscana-granaiola": {
+  "titolo": "Manuela Granaiola",
+  "ente": "Pd Toscana",
+  "url": "https://www.pdtoscana.it/biografie/manuela-granaiola/"
+ },
+ "versilia-granaiola": {
+  "titolo": "Granaiola: “Mattarella non sottovaluta la strage di Viareggio”, 4 agosto 2015",
+  "ente": "Versiliatoday",
+  "url": "https://www.versiliatoday.it/2015/08/04/granaiola-mattarella-non-sottovaluta-la-strage-di-viareggio-ne-sono-sicura/"
+ },
+ "ddl-34575": {
+  "titolo": "Commissione di inchiesta sul disastro ferroviario di Viareggio, proposta di legge, 19 novembre 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/34575"
+ },
+ "ddl-38579": {
+  "titolo": "Garante degli animali, proposta di legge, 28 giugno 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38579"
+ },
+ "senato-25229": {
+  "titolo": "Manuela Granaiola, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25229"
+ },
+ "apaform-fioroni": {
+  "titolo": "Fioroni Anna Rita",
+  "ente": "Apaform",
+  "url": "https://apaform.it/attivita-ed-eventi/fioroni-anna-rita"
+ },
+ "ana-fioroni": {
+  "titolo": "L’Ana incontra la senatrice Fioroni sulle professioni non regolamentate, 3 aprile 2009",
+  "ente": "Associazione nazionale archeologi",
+  "url": "https://www.archeologi.org/comunicazione/notizie/perugia-lana-incontra-la-sen-fioroni-sulla-questione-delle-professioni-non"
+ },
+ "ddl-33443": {
+  "titolo": "Professioni non regolamentate, proposta di legge, 19 marzo 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33443"
+ },
+ "ddl-38978": {
+  "titolo": "Lago Trasimeno, proposta di legge, 22 ottobre 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38978"
+ },
+ "ddl-36614": {
+  "titolo": "Negozi di vicinato, proposta di legge, 23 marzo 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36614"
+ },
+ "senato-25231": {
+  "titolo": "Anna Rita Fioroni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25231"
+ },
+ "umbria-urbani": {
+  "titolo": "Risposta all’interrogazione n. 587 dei consiglieri Spadoni Urbani e Sebastiani, 2006",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://leggi.alumbria.it/pdf/2006/N15062.PDF"
+ },
+ "ddl-35665": {
+  "titolo": "Esclusione dell’uxoricida dalla pensione di reversibilità, proposta di legge, 15 luglio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35665"
+ },
+ "ddl-33952": {
+  "titolo": "Riconoscimento e sviluppo degli ecomusei, proposta di legge, 8 luglio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33952"
+ },
+ "senato-25232": {
+  "titolo": "Ada Spadoni Urbani, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25232"
+ },
+ "giornale-defeo": {
+  "titolo": "Diana De Feo aveva 84 anni, 23 giugno 2021",
+  "ente": "Il Giornale",
+  "url": "https://www.ilgiornale.it/news/cronache/morta-moglie-emilio-fede-diana-de-feo-aveva-84-anni-1957092.html"
+ },
+ "formiche-defeo": {
+  "titolo": "Addio alla giornalista Diana de Feo, 23 giugno 2021",
+  "ente": "Formiche",
+  "url": "https://formiche.net/gallerie/diana-de-feo-foto-pizzi/"
+ },
+ "ddl-35943": {
+  "titolo": "Contrasto al bullismo, proposta di legge, 20 ottobre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35943"
+ },
+ "ddl-33300": {
+  "titolo": "Garante degli animali domestici, proposta di legge, 24 febbraio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33300"
+ },
+ "senato-25247": {
+  "titolo": "Diana De Feo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25247"
+ },
+ "i2c-armato": {
+  "titolo": "Intervista a Teresa Armato, 19 maggio 2023",
+  "ente": "Italy2California",
+  "url": "https://www.italy2california.com/2023/italia/stile-e-cultura/teresa-armato-napoli/"
+ },
+ "napoli-armato": {
+  "titolo": "Assessore al Turismo e alle Attività produttive",
+  "ente": "Comune di Napoli",
+  "url": "https://www.comune.napoli.it/incarico/assessore-al-turismo-e-alle-attivita-produttive/"
+ },
+ "ddl-35380": {
+  "titolo": "Sostegno all’imprenditoria femminile, proposta di legge, 10 maggio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35380"
+ },
+ "ddl-36352": {
+  "titolo": "Commercio equo e solidale, proposta di legge, 27 gennaio 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36352"
+ },
+ "senato-25251": {
+  "titolo": "Teresa Armato, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25251"
+ },
+ "vita-contini": {
+  "titolo": "Barbara Contini: “Amici delle ong, venite a Nassiriya”, 25 febbraio 2004",
+  "ente": "Vita",
+  "url": "http://www.vita.it/it/article/2004/02/25/barbara-contini-amici-delle-ong-venite-a-nassiriya/31661/"
+ },
+ "gazzetta-contini": {
+  "titolo": "Barbara Contini: “Non si doveva andar via dall’Iraq il 30 giugno”, 12 luglio 2004",
+  "ente": "La Gazzetta del Mezzogiorno",
+  "url": "https://www.lagazzettadelmezzogiorno.it/news/notizie-nascoste/17507/barbara-contini-non-si-doveva-andar-via-dall-iraq-il-30-giugno.html"
+ },
+ "sky-contini": {
+  "titolo": "Intervista a Barbara Contini, 9 febbraio 2011",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/2011/02/09/barbara_contini_futuro_e_liberta_donne_berlusconi"
+ },
+ "ddl-33348": {
+  "titolo": "Commissione nazionale per i diritti umani, proposta di legge, 5 marzo 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33348"
+ },
+ "ddl-33825": {
+  "titolo": "Garante delle persone detenute, proposta di legge, 17 giugno 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33825"
+ },
+ "senato-25257": {
+  "titolo": "Barbara Contini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25257"
+ },
+ "treccani-vicari": {
+  "titolo": "Vicari, Simona",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/simona-vicari/"
+ },
+ "ars-vicari": {
+  "titolo": "Vicari Simona, scheda della quattordicesima legislatura",
+  "ente": "Assemblea regionale siciliana",
+  "url": "https://www.ars.sicilia.it/deputati/vicari-simona"
+ },
+ "giglio-vicari": {
+  "titolo": "Simona Vicari, consiglio di amministrazione",
+  "ente": "Fondazione Istituto G. Giglio di Cefalù",
+  "url": "https://www.ospedalegiglio.it/personale/simona-vicari/"
+ },
+ "ddl-38719": {
+  "titolo": "Interventi a favore delle vittime di violenza o abuso, proposta di legge, 6 agosto 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38719"
+ },
+ "senato-25270": {
+  "titolo": "Simona Vicari, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25270"
+ },
+ "friuli-marinaro": {
+  "titolo": "Una donna emigrata a Strasburgo, n. 357, luglio 1984",
+  "ente": "Friuli nel mondo",
+  "url": "https://www.friulinelmondo.com/wp-content/uploads/assets/files/anni_80/357-07-1984.pdf"
+ },
+ "ddl-35574": {
+  "titolo": "Partecipazione dell’Italia al processo normativo dell’Unione europea, proposta di legge, 24 giugno 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/35574"
+ },
+ "senato-25296": {
+  "titolo": "Francesca Maria Marinaro, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25296"
+ },
+ "sassilive-antezza": {
+  "titolo": "50 anni di Regione Basilicata, intervento di Maria Antezza, 25 maggio 2021",
+  "ente": "SassiLive",
+  "url": "https://www.sassilive.it/cronaca/politica/50-anni-regione-basilicata-maria-antezza-italia-viva-carta-di-matera-e-presenza-femminile-nelle-istituzioni/"
+ },
+ "lucano-antezza": {
+  "titolo": "Maria Antezza: “50 anni di Regione Basilicata”, 25 maggio 2021",
+  "ente": "Il Corriere Lucano",
+  "url": "https://ilcorrierelucano.it/2021/05/25/maria-antezza-50-anni-di-regione-basilicata-carta-di-matera-e-presenza-femminile-nelle-istituzioni/"
+ },
+ "ddl-36533": {
+  "titolo": "Sostegno degli imprenditori agricoli e manutenzione del territorio rurale, proposta di legge, 9 marzo 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/36533"
+ },
+ "ddl-34177": {
+  "titolo": "Medaglia d’oro al valore civile per Matera, proposta di legge, 21 settembre 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/34177"
+ },
+ "senato-25298": {
+  "titolo": "Maria Antezza, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25298"
+ },
+ "foglio-maraventano": {
+  "titolo": "Storia e parabola di Angela, leghista di Lampedusa, 27 gennaio 2009",
+  "ente": "Il Foglio",
+  "url": "https://www.ilfoglio.it/articoli/2009/01/27/news/storia-e-parabola-di-angela-leghista-di-lampedusa-rigettata-da-lampedusa-69547/"
+ },
+ "livesicilia-maraventano": {
+  "titolo": "Lampedusa, intervista all’ex senatrice Maraventano",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/lampedusa-ex-senatrice-della-lega-salvini-chieda-scusa/"
+ },
+ "ddl-32821": {
+  "titolo": "Zona franca di Lampedusa e Linosa, proposta di legge, 26 novembre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32821"
+ },
+ "ddl-37837": {
+  "titolo": "Sostegno dell’imprenditoria femminile, proposta di legge, 18 gennaio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37837"
+ },
+ "senato-25300": {
+  "titolo": "Angela Maraventano, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25300"
+ },
+ "prima-aderenti": {
+  "titolo": "Addio a Irene Aderenti, 16 aprile 2025",
+  "ente": "Prima Mantova",
+  "url": "https://primadituttomantova.it/attualita/addio-a-irene-aderenti-fu-senatrice-per-la-lega-e-insegnante/"
+ },
+ "gazzetta-aderenti": {
+  "titolo": "Morta l’ex senatrice Irene Aderenti, 15 aprile 2025",
+  "ente": "Gazzetta di Mantova",
+  "url": "https://www.gazzettadimantova.it/territorio-mantovano/morta-irene-aderenti-1.12651466"
+ },
+ "ddl-33564": {
+  "titolo": "Medaglia alle donne di Castiglione delle Stiviere, proposta di legge, 16 aprile 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33564"
+ },
+ "ddl-32316": {
+  "titolo": "Classi ponte per gli studenti stranieri, proposta di legge, 17 settembre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/32316"
+ },
+ "senato-25301": {
+  "titolo": "Irene Aderenti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/25301"
+ },
+ "ansa-gallone": {
+  "titolo": "Maria Alessandra Gallone è la nuova presidente dell’Ispra, 25 febbraio 2026",
+  "ente": "Ansa",
+  "url": "https://www.ansa.it/lombardia/notizie/2026/02/25/maria-alessandra-gallone-e-la-nuova-presidente-dellispra_c432bd1f-ac29-45c8-b9cf-f50cb5892b84.html"
+ },
+ "bergamonews-gallone": {
+  "titolo": "La senatrice Gallone è la nuova presidente dell’Ispra, 27 febbraio 2026",
+  "ente": "BergamoNews",
+  "url": "https://www.bergamonews.it/2026/02/27/la-senatrice-gallone-e-la-nuova-presidente-dell-ispra/871561"
+ },
+ "ddl-33774": {
+  "titolo": "Visite d’istruzione a carattere civico e ambientale, proposta di legge, 9 giugno 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/33774"
+ },
+ "ddl-38100": {
+  "titolo": "Giornata in memoria delle vittime del dovere, proposta di legge, 9 marzo 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38100"
+ },
+ "senato-26539": {
+  "titolo": "Maria Alessandra Gallone, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/26539"
+ },
+ "gds-castiglione": {
+  "titolo": "L’ex sindaco di San Vito prende il posto di Cuffaro al Senato, 24 gennaio 2011",
+  "ente": "Giornale di Sicilia",
+  "url": "https://gds.it/articoli/politica/2011/01/24/l-ex-sindaco-di-san-vito-prende-il-posto-di-cuffaro-al-senato-144346-61e8d0a9-35b3-49b9-aaa9-113a10f226b7/"
+ },
+ "ddl-38503": {
+  "titolo": "Istituzione del “Giorno del Dono”, proposta di legge, 12 giugno 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/38503"
+ },
+ "ddl-37118": {
+  "titolo": "Modifiche in materia di sanità, proposta di legge, 7 luglio 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/37118"
+ },
+ "senato-28068": {
+  "titolo": "Maria Giuseppa Castiglione, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/28068"
+ },
+ "giorno-mancuso": {
+  "titolo": "Da Monza al Festival del cinema di Venezia",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/monza-brianza/cronaca/da-monza-al-festival-del-cd4826cb"
+ },
+ "sd-mancuso": {
+  "titolo": "Relazione di missione 2020",
+  "ente": "Salute Donna",
+  "url": "https://www.salutedonnaonlus.it/wp-content/uploads/public/RELAZIONE_DI_MISSIONE_2020.pdf"
+ },
+ "brianza-mancuso": {
+  "titolo": "Anna Mancuso, in un libro la sua vita",
+  "ente": "BrianzaPiù",
+  "url": "https://www.brianzapiu.it/anna-mancuso-in-un-libro-la-sua-vita-coraggiosa/"
+ },
+ "ddl-39062": {
+  "titolo": "Stabilizzazione del cinque per mille, proposta di legge, 15 novembre 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/39062"
+ },
+ "senato-28932": {
+  "titolo": "Anna Maria Mancuso, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/28932"
  }
 }
