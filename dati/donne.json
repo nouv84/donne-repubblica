@@ -9678,5 +9678,253 @@
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "rinaldi-alfonsina",
+  "nome": "Alfonsina",
+  "cognome": "Rinaldi",
+  "nascita": "1947-08-06",
+  "vivente": true,
+  "luogo": "Castelnuovo Rangone",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Modena",
+  "mandato": "Sindaca, dal 13 aprile 1987 al 2 gennaio 1992",
+  "titolo": "sindaca di Modena",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Sindaca",
+   "Deputata"
+  ],
+  "sintesi": "Lavorò alla legge che fa eleggere i sindaci dai cittadini.",
+  "biografia": "Figlia di un operaio delle fonderie e di una lavorante a domicilio, d’estate lavorava negli uffici del burrificio. Entrò in Consiglio comunale nel 1970. Alla Camera, dal 1992 al 1996, si occupò delle leggi elettorali e propose l’assistenza a casa per i malati terminali. Poi aprì uno studio che progetta servizi sociali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nel sommario l’inventario prolunga per errore il mandato al 2006: il testo e il Ministero dell’Interno lo fanno finire fra il 1991 e il 1992.",
+  "fonti": [
+   "cdd-rinaldi",
+   "min-1987"
+  ],
+  "camera": "https://storia.camera.it/deputato/alfonsina-rinaldi-19470806",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spaggiari",
+  "nome": "Antonella",
+  "cognome": "Spaggiari",
+  "nascita": "1957-04-27",
+  "vivente": true,
+  "luogo": "Reggio Emilia",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Reggio Emilia",
+  "mandato": "Sindaca, dal 14 giugno 1991 al 14 giugno 2004",
+  "titolo": "sindaca di Reggio Emilia",
+  "gruppo": "Partito Democratico della Sinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Ragioniera, guidò Reggio Emilia per tredici anni.",
+  "biografia": "Lavorò nelle cooperative e presiedette l’associazione provinciale delle cooperative di servizi. Fu la prima donna eletta sindaca della città. Finito il mandato, fu presidente della Fondazione Manodori fino al 2009. Quell’anno si ricandidò con una lista civica, senza vincere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1991",
+   "rc-spaggiari",
+   "cm-spaggiari"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "murru",
+  "nome": "Francesca Simonetta",
+  "cognome": "Murru",
+  "nascita": "1943-04-26",
+  "morte": "2024",
+  "luogo": "Nuoro",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Comune di Nuoro",
+  "mandato": "Sindaca, dal 18 luglio 1991 al 6 maggio 1992",
+  "titolo": "sindaca di Nuoro",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Sindacalista della Uil, fu la prima sindaca di Nuoro.",
+  "biografia": "La chiamavano Simonetta. Entrò in Consiglio comunale nel 1985 e fu anche vicesindaca. Il marito, Martino Corda, aveva guidato la città prima di lei, dal 1983 al 1985.",
+  "nota": "L’Unione Sarda, nel 2024, la indicava come prima e unica sindaca di Nuoro. L’articolo è del 3 aprile e non dice il giorno della morte.",
+  "fonti": [
+   "min-1991",
+   "us-murru"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calvo",
+  "nome": "Francesca",
+  "cognome": "Calvo",
+  "nascita": "1949-05-17",
+  "morte": "2003",
+  "luogo": "Torino",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Alessandria",
+  "mandato": "Sindaca, dal 7 dicembre 1993 all’11 giugno 2002",
+  "titolo": "sindaca di Alessandria",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Era sindaca da undici mesi quando il Tanaro allagò Alessandria.",
+  "biografia": "Fu la prima eletta direttamente dai cittadini e la prima donna alla guida della città. Nel novembre del 1994 affrontò l’alluvione e la ricostruzione. Alessandria le ha intitolato una via nel quartiere Europa.",
+  "nota": "I due primati li ricorda il figlio, allora vicesindaco, sul Piccolo. L’anno della morte è ricavato dall’articolo della Stampa.",
+  "fonti": [
+   "min-1993",
+   "pic-calvo",
+   "ls-calvo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fazzi-contigli",
+  "nome": "Emilia",
+  "cognome": "Fazzi Contigli",
+  "nascita": "1938-01-04",
+  "morte": "2016-10-10",
+  "luogo": "Carrara",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Comune di Carrara",
+  "mandato": "Sindaca, dal 14 luglio 1994 al 25 maggio 1998",
+  "titolo": "sindaca di Carrara",
+  "gruppo": "Partito Democratico della Sinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Fece pagare le concessioni a chi scavava il marmo.",
+  "biografia": "Insegnava all’istituto Zaccagna e fu poi preside. In città la chiamavano “l’Emilia”. Fu la prima donna sindaca di Carrara. Il regolamento sulle cave approvato durante il suo mandato rendeva le concessioni a pagamento e a termine.",
+  "nota": "Il Ministero la registra come Contigli Fazzi.",
+  "fonti": [
+   "min-1994",
+   "ln-fazzi",
+   "a3-fazzi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bastico",
+  "nome": "Mariangela",
+  "cognome": "Bastico",
+  "nascita": "1951-09-16",
+  "vivente": true,
+  "luogo": "Modena",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Modena",
+  "mandato": "Sindaca, dal 5 settembre 1994 al 24 aprile 1995",
+  "titolo": "sindaca di Modena",
+  "gruppo": "Partito Democratico della Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale",
+   "Assessora",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Prima della politica insegnò nelle classi serali di Carpi.",
+  "biografia": "I suoi studenti erano adulti che avevano dovuto lasciare la scuola. Cominciò a fare politica nel comitato di gestione della scuola d’infanzia del figlio. Guidò Modena per otto mesi. Da assessora regionale propose la legge sull’istruzione che chiamava “non uno di meno”. Fu viceministra della Pubblica istruzione dal 2006 al 2008, poi senatrice.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il percorso è quello che ha raccontato lei stessa nell’intervista del 2010.",
+  "fonti": [
+   "eri-bastico",
+   "min-1994"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mistrello-destro",
+  "nome": "Giustina",
+  "cognome": "Mistrello Destro",
+  "nascita": "1945-06-09",
+  "vivente": true,
+  "luogo": "Padova",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Comune di Padova",
+  "mandato": "Sindaca, dal 28 giugno 1999 al 14 giugno 2004",
+  "titolo": "sindaca di Padova",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Sindaca",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice, guidò Padova e poi andò alla Camera.",
+  "biografia": "Diplomata al liceo linguistico, lavorava nel settore degli impianti. Fu eletta deputata nel 2006 e di nuovo nel 2008.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1999"
+  ],
+  "camera": "https://storia.camera.it/deputato/giustina-mistrello-19450609",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-bello",
+  "nome": "Rossana",
+  "cognome": "Di Bello",
+  "nascita": "1956-08-28",
+  "morte": "2021-04-10",
+  "luogo": "Taranto",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Taranto",
+  "mandato": "Sindaca, dall’8 maggio 2000 al 25 febbraio 2006",
+  "titolo": "sindaca di Taranto",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Biologa, fu la prima sindaca di Taranto.",
+  "biografia": "Fu assessora regionale negli anni Novanta. Vinse il ballottaggio del 2000 con il 57,5 per cento dei voti e fu riconfermata al primo turno nel 2005. Si dimise nel febbraio del 2006. Morì di Covid all’ospedale Moscati.",
+  "nota": "",
+  "fonti": [
+   "min-2000",
+   "gio-dibello",
+   "bl-dibello"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "catizone",
+  "nome": "Eva",
+  "cognome": "Catizone",
+  "nascita": "1965-08-11",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "nataIn": "Calabria",
+  "regione": "Calabria",
+  "ente": "Comune di Cosenza",
+  "mandato": "Sindaca, dall’11 giugno 2002 al 21 febbraio 2006",
+  "titolo": "sindaca di Cosenza",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Traduttrice dal francese, fu la prima sindaca di Cosenza.",
+  "biografia": "Laureata in Lingue all’Università della Calabria, studiò poi a Bologna, Marsiglia e Parigi. Da sindaca lavorò alla riqualificazione della città e alla cultura. Si è definita prestata per qualche tempo alla politica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il Ministero la registra come Evelina.",
+  "fonti": [
+   "min-2002",
+   "fq-catizone",
+   "qs-catizone"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
