@@ -416,6 +416,18 @@
   ]
  },
  {
+  "anno": 1981,
+  "quando": "",
+  "titolo": "Una donna alla guida di una Regione",
+  "testo": "Anna Nenna D’Antonio diventa presidente dell’Abruzzo. È la prima in Italia.",
+  "donne": [
+   "d-antonio"
+  ],
+  "fonti": [
+   "cap-dantonio"
+  ]
+ },
+ {
   "anno": 1982,
   "quando": "8 gennaio",
   "titolo": "La prima senatrice a vita",
@@ -435,6 +447,31 @@
   ],
   "fonti": [
    "gov-fanfani5"
+  ]
+ },
+ {
+  "anno": 1991,
+  "quando": "10 aprile",
+  "titolo": "Le azioni positive nel lavoro",
+  "testo": "Vietare le discriminazioni non basta: la legge finanzia misure per correggerle.",
+  "donne": [
+   "cappiello"
+  ],
+  "fonti": [
+   "l-125",
+   "mad-cappiello"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "25 febbraio",
+  "titolo": "Fondi per le imprese delle donne",
+  "testo": "Lo Stato sostiene le aziende create e guidate da donne.",
+  "donne": [
+   "cappiello"
+  ],
+  "fonti": [
+   "l-215"
   ]
  }
 ]
