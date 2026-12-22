@@ -32,7 +32,7 @@ for k,(a,b,c,t) in pal.items():
   p1,x1=testo('Le Donne',268,98,92);p2,x2=testo('della Repubblica',268,180,92)
   svg('logo-'+k,max(x1,x2)+8,204,m+f'<path d="{p1}{p2}" fill="{t}"/>')
 ic2=segno('#ffd22e','#fff6e0','#ff8fa6',5,88,23,(),11)
-svg('icona',240,240,f'<rect width="240" height="240" rx="44" fill="#43195a"/><g transform="translate(0 12)">{ic2}</g>')
+svg('icona',240,240,f'<rect width="240" height="240" rx="44" fill="#6a3aa8"/><g transform="translate(0 12)">{ic2}</g>')
 
 # simbolo per la testata, con i colori del tema
 open('src/logo/testata.svg','w').write('<svg class="marchio" viewBox="0 0 240 204" aria-hidden="true">'+segno('var(--fiore)','var(--stelo)','var(--eletta2)')+'</svg>')
