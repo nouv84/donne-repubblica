@@ -3727,6 +3727,7 @@
   "ruoli": [
    "Sesta legislatura (1972–1976)",
    "Settima legislatura (1976–1979)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -4273,6 +4274,7 @@
    "Decima legislatura (1987–1992)",
    "Undicesima legislatura (1992–1994)",
    "Dodicesima legislatura (1994–1996)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Governo",
@@ -4304,6 +4306,7 @@
    "Ottava legislatura (1979–1983)",
    "Decima legislatura (1987–1992)",
    "Undicesima legislatura (1992–1994)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata",
    "Governo"
@@ -7019,6 +7022,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Governo"
@@ -7221,6 +7225,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Governo"
@@ -7383,6 +7388,7 @@
   "ruoli": [
    "Decima legislatura (1987–1992)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -7411,6 +7417,7 @@
    "Nona legislatura (1983–1987)",
    "Decima legislatura (1987–1992)",
    "Undicesima legislatura (1992–1994)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Governo"
   ],
@@ -7668,6 +7675,7 @@
    "Undicesima legislatura (1992–1994)",
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -7912,6 +7920,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Parlamento europeo"
@@ -7943,6 +7952,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata"
   ],
@@ -7995,6 +8005,7 @@
   "governo": "Pari opportunità (2008–2011), Sud e coesione territoriale (2021–2022)",
   "gruppo": "Forza Italia, Popolo della Libertà, Azione, poi Noi moderati",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata"
   ],
@@ -8021,6 +8032,7 @@
   "titolo": "presidente del Consiglio",
   "gruppo": "Alleanza Nazionale, Popolo della Libertà, poi Fratelli d’Italia",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Presidente del Consiglio",
    "Governo",
    "Deputata"
@@ -8048,6 +8060,7 @@
   "governo": "Istruzione, università e ricerca (2008–2011), Affari regionali (2021–2022)",
   "gruppo": "Popolo della Libertà, Forza Italia, Azione, poi Noi moderati",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -8315,6 +8328,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -8413,6 +8427,7 @@
   "governo": "Pubblica amministrazione (2018–2019)",
   "gruppo": "Alleanza Nazionale, Popolo della Libertà, Futuro e libertà, poi Lega",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -8658,6 +8673,7 @@
   "governo": "Politiche agricole (2019–2021)",
   "gruppo": "Democratici di Sinistra, Partito Democratico, poi Italia viva",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -8811,6 +8827,7 @@
   "gruppo": "Alleanza Nazionale, La Destra, Popolo della Libertà, poi Fratelli d’Italia",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -8916,6 +8933,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata"
   ],
@@ -8943,6 +8961,7 @@
   "governo": "Affari regionali (1998–2000), Pari opportunità (2000–2001)",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata"
   ],
@@ -8998,6 +9017,7 @@
   "regione": "Calabria",
   "governo": "Affari regionali e autonomie locali (2006–2008)",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata",
    "Senatrice"
@@ -9024,6 +9044,7 @@
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Governo",
    "Deputata"
   ],
@@ -9165,6 +9186,7 @@
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Presidente del Senato",
    "Governo",
    "Senatrice"
@@ -9481,6 +9503,7 @@
   "gruppo": "Forza Italia",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Presidente di Regione",
    "Deputata",
    "Governo"
@@ -9979,6 +10002,7 @@
   "titolo": "sindaca di Padova",
   "gruppo": "Forza Italia",
   "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
    "Sindaca",
    "Deputata"
   ],
@@ -11716,6 +11740,7 @@
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Contro la nuova base americana di Vicenza si oppose anche al governo che sosteneva.",
@@ -11963,6 +11988,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -12446,6 +12472,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -12631,6 +12658,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Portò l’ecologia nei congressi del suo partito.",
@@ -12815,6 +12843,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Governo",
    "Assessora"
@@ -12867,6 +12896,7 @@
   "gruppo": "Forza Italia",
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Parlamento europeo",
@@ -12899,6 +12929,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Preside piemontese di nascita, ha combattuto la ’ndrangheta in Calabria.",
@@ -12953,6 +12984,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -13130,6 +13162,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata"
   ],
@@ -13158,6 +13191,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata",
    "Governo"
@@ -13213,6 +13247,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -13267,6 +13302,7 @@
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Presiedette la giuria del premio per i sessant’anni del voto alle donne.",
@@ -13292,6 +13328,7 @@
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
    "Tredicesima legislatura (1996–2001)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Assistente sociale, è stata eletta quattro volte alla Camera.",
@@ -13317,6 +13354,7 @@
   "gruppo": "Partito Democratico della Sinistra, poi Partito Democratico",
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -13368,6 +13406,7 @@
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -13395,6 +13434,7 @@
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Governo"
   ],
@@ -13959,6 +13999,7 @@
   "ruoli": [
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Da ragazza guidò le giovani della Federazione giovanile comunista.",
@@ -14120,6 +14161,7 @@
   "ruoli": [
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Governo",
    "Presidente di Provincia"
@@ -14327,6 +14369,7 @@
   "ruoli": [
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata"
   ],
@@ -14354,6 +14397,7 @@
   "ruoli": [
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata"
   ],
@@ -14459,6 +14503,7 @@
   "gruppo": "Democratici di Sinistra, poi Sinistra democratica",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Assessora"
   ],
@@ -14510,6 +14555,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Governo",
@@ -14539,6 +14585,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Assessora"
   ],
@@ -14565,6 +14612,7 @@
   "gruppo": "Lega Nord",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Dal 2023 presiede il consiglio che governa i giudici tributari.",
@@ -14589,6 +14637,7 @@
   "gruppo": "Gruppo misto, Forza Italia, Popolo della libertà, Futuro e libertà",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Nel 2001 era la parlamentare più giovane della legislatura.",
@@ -14613,6 +14662,7 @@
   "gruppo": "Udc, Partito Democratico, Popolo della libertà, Alternativa popolare",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice",
    "Governo"
@@ -14641,6 +14691,7 @@
   "gruppo": "Rifondazione comunista",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Pacifista, scelse di lavorare nella commissione Difesa.",
@@ -14667,6 +14718,7 @@
   "gruppo": "Unione dei democratici cristiani e di centro",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Parlamento europeo"
   ],
@@ -14692,6 +14744,7 @@
   "gruppo": "Margherita, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Assessora"
   ],
@@ -14744,6 +14797,7 @@
   "gruppo": "Forza Italia, Popolo della libertà, Unione di centro",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Sindaca"
   ],
@@ -14770,6 +14824,7 @@
   "gruppo": "Forza Italia, Popolo della libertà, Unione di centro",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Sindaca"
   ],
@@ -14821,6 +14876,7 @@
   "gruppo": "Rifondazione comunista",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Indagò in Parlamento sui fatti del G8 di Genova.",
@@ -14845,6 +14901,7 @@
   "gruppo": "Forza Italia, poi Popolo della libertà, gruppo misto",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Avvocata penalista, nel 2023 fu indicata per il Consiglio superiore della magistratura.",
@@ -14870,6 +14927,7 @@
   "gruppo": "Democratici di Sinistra, poi Sinistra democratica",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Consigliera regionale"
   ],
@@ -14895,6 +14953,7 @@
   "gruppo": "Forza Italia, poi Popolo della libertà, di nuovo Forza Italia",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Fu eletta alla Camera per cinque legislature di fila.",
@@ -14920,6 +14979,7 @@
   "gruppo": "Verdi, poi Alleanza Verdi e Sinistra",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "È tornata alla Camera quattordici anni dopo l’ultimo mandato.",
@@ -14971,6 +15031,7 @@
   "gruppo": "Rifondazione comunista",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Impiegata alla Fiat Mirafiori, arrivò a guidare la Fiom di Torino.",
@@ -14996,6 +15057,7 @@
   "gruppo": "Democratici di Sinistra, Sinistra democratica, Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Entrò in carcere a Padova per parlare con i detenuti di vittime e di ascolto.",
@@ -15020,6 +15082,7 @@
   "gruppo": "Forza Italia",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Esperta di sviluppo, lavorò come consulente accreditata all’Onu.",
@@ -15071,6 +15134,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Governo",
    "Assessora",
@@ -15099,6 +15163,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Aveva un’azienda tessile e guidò gli artigiani dell’Emilia-Romagna.",
@@ -15122,6 +15187,7 @@
   "gruppo": "Democratici di Sinistra, poi Sinistra democratica",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -15149,6 +15215,7 @@
   "gruppo": "Forza Italia, poi Popolo della libertà",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Senatrice"
   ],
@@ -15174,6 +15241,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata",
    "Sindaca"
   ],
@@ -15200,6 +15268,7 @@
   "gruppo": "Rifondazione comunista",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Deputata"
   ],
   "sintesi": "Fondò Arcilesbica e la presiedette dal 1996 al 2002.",
@@ -15252,6 +15321,7 @@
   "gruppo": "Margherita, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Governo"
   ],
@@ -15279,6 +15349,7 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice"
   ],
   "sintesi": "Filosofa, scrisse alle “Care ragazze” un promemoria sui diritti.",
@@ -15304,6 +15375,7 @@
   "gruppo": "Gruppo misto",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice"
   ],
   "sintesi": "Premio Nobel per la medicina, fu senatrice a vita dai novantadue anni.",
@@ -15329,6 +15401,7 @@
   "gruppo": "Margherita, poi Partito Democratico",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice"
   ],
   "sintesi": "Avvocata, coordinò il Movimento per l’Ulivo.",
@@ -15354,6 +15427,7 @@
   "gruppo": "Margherita, Partito Democratico, poi Terzo polo",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice"
   ],
   "sintesi": "Nel 2009 presentò emendamenti per mettere in regola le badanti.",
@@ -15378,6 +15452,7 @@
   "gruppo": "Forza Italia, Popolo della libertà, Nuovo Centrodestra",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice"
   ],
   "sintesi": "Nel luglio 2016 diventò capogruppo di Area popolare al Senato.",
@@ -15429,6 +15504,7 @@
   "gruppo": "Verdi, poi Sinistra ecologia libertà e Liberi e uguali",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Assessora"
   ],
@@ -15455,6 +15531,7 @@
   "gruppo": "Margherita, Ulivo, poi Socialisti e radicali",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
+   "Quindicesima legislatura (2006–2008)",
    "Senatrice",
    "Deputata"
   ],
@@ -15489,6 +15566,1994 @@
   "fonti": [
    "senato-17585",
    "ce-ioannucci"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "schirru",
+  "nome": "Amalia",
+  "cognome": "Schirru",
+  "nascita": "1953-02-25",
+  "vivente": true,
+  "luogo": "San Sperate",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Sindaca",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "A ventisette anni era sindaca del paese dei murales.",
+  "biografia": "Quando fu eletta a San Sperate, scrive “La Nuova Sardegna”, era il sindaco più giovane d’Italia. Restò in municipio sette anni, poi coordinò le donne del Pci sardo, fu assessora alla Provincia di Cagliari e nel 1998 entrò in Consiglio regionale. Laureata in pedagogia, sedette alla Camera per due legislature. Nel 2017 si ricandidò a sindaca del suo paese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-schirru4",
+   "xv-schirru5"
+  ],
+  "camera": "https://storia.camera.it/deputato/amalia-schirru-19530225",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "filipponio",
+  "nome": "Angela",
+  "cognome": "Filipponio Tatarella",
+  "nascita": "1939-10-07",
+  "vivente": true,
+  "luogo": "Cerignola",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Professoressa ordinaria di diritto, arrivò alla Camera a sessantasei anni.",
+  "biografia": "Laureata in giurisprudenza, insegnava all’università. È stata a lungo nel consiglio di amministrazione della Fondazione intitolata a Giuseppe Tatarella, che era suo marito: vi compare nel 2013 e di nuovo nel 2023.",
+  "nota": "Alcune fonti scrivono Angiola: seguiamo il nome registrato dalla Camera. Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-filipponio5",
+   "xv-filipponio4"
+  ],
+  "camera": "https://storia.camera.it/deputato/angela-filipponio-19391007",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lombardi-angela",
+  "nome": "Angela",
+  "cognome": "Lombardi",
+  "nascita": "1969-05-09",
+  "vivente": true,
+  "luogo": "Rivello",
+  "regione": "Basilicata",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, guidava Rifondazione comunista in provincia di Potenza.",
+  "biografia": "Laureata in lettere, aveva militato nei movimenti pacifisti e tra i giovani comunisti. Alla Camera fu capogruppo in commissione Agricoltura. Le parlamentari lucane del 2006 erano due, lei e la senatrice Anna Maria Palermo, elette nello stesso partito.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-lombardi1"
+  ],
+  "camera": "https://storia.camera.it/deputato/angela-lombardi-19690509",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cardano",
+  "nome": "Anna Maria",
+  "cognome": "Cardano",
+  "nascita": "1960-02-09",
+  "vivente": true,
+  "luogo": "Galliate",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, ha ricostruito la persecuzione degli ebrei novaresi.",
+  "biografia": "Laureata in lettere moderne, entrò alla Camera nel giugno del 2006, poche settimane dopo l’inizio della legislatura. Il suo libro “Novara e la Shoah”, promosso dall’Istituto storico Fornara, segue le famiglie ebree della città dagli anni Trenta alle stragi del 1943.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-cardano1"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-maria-cardano-19600209",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "formisano",
+  "nome": "Anna Teresa",
+  "cognome": "Formisano",
+  "nascita": "1956-03-25",
+  "vivente": true,
+  "luogo": "Cassino",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Unione dei democratici cristiani e di centro",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Garante delle persone con disabilità nel Lazio dal 2026.",
+  "biografia": "Cominciò in Consiglio comunale a Cassino, la sua città. Dal 2002 fu assessora regionale ai servizi sociali, poi deputata per due legislature. Alla Camera seguì soprattutto le attività produttive. Nel 2015 pubblicò “Papà, avevi ragione tu”, nel 2024 “Politica. Storia di una ragazza”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-formisano1",
+   "xv-formisano2"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-teresa-formisano-19560325",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fontana-cinzia",
+  "nome": "Cinzia Maria",
+  "cognome": "Fontana",
+  "nascita": "1963-11-07",
+  "vivente": true,
+  "luogo": "Vailate",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008 e dal 2013 al 2018. Senato, dal 2008 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice",
+   "Sindaca",
+   "Vicesindaca"
+  ],
+  "sintesi": "Dopo dodici anni in Parlamento è tornata ad amministrare, da vicesindaca di Crema.",
+  "biografia": "Laureata in lingue, è stata dirigente sindacale e sindaca di Vailate, dov’è nata. In Parlamento ha fatto la spola: deputata, senatrice, di nuovo deputata. Nel 2022, a Crema, prese più preferenze di tutti e il sindaco le affidò anche il bilancio e il personale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22951",
+   "xv-fontana4"
+  ],
+  "camera": "https://storia.camera.it/deputato/cinzia-maria-fontana-19631107",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dioguardi",
+  "nome": "Daniela",
+  "cognome": "Dioguardi",
+  "nascita": "1949-12-11",
+  "vivente": true,
+  "luogo": "Trapani",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Iscritta all’Udi dal 1977, ne ha guidato la sede di Palermo.",
+  "biografia": "Ha insegnato lettere alle superiori e presieduto l’Udi palermitana dal 1986 al 1989. Alla Camera fu capogruppo in commissione Affari sociali e lavorò in quella per l’infanzia. Nel 2024 ha curato “Vietato a sinistra”, dieci interventi femministi su temi che dividono il movimento.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-dioguardi1",
+   "xv-dioguardi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-dioguardi-19491211",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lenzi",
+  "nome": "Donata",
+  "cognome": "Lenzi",
+  "nascita": "1956-06-29",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2006 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "È stata la relatrice alla Camera della legge sul testamento biologico.",
+  "biografia": "Laureata in giurisprudenza, lavorò in banca dal 1980 al 1995. Poi fu per nove anni assessora della Provincia di Bologna, con deleghe al lavoro e alla sanità. In Aula presentò il biotestamento come “un testo equilibrato”, una legge di princìpi e non un elenco di casi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-lenzi3",
+   "xv-lenzi4"
+  ],
+  "camera": "https://storia.camera.it/deputato/donata-lenzi-19560629",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "duranti",
+  "nome": "Donatella",
+  "cognome": "Duranti",
+  "nascita": "1960-12-19",
+  "vivente": true,
+  "luogo": "Busalla",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2006 al 2008 e dal 2013 al 2018",
+  "gruppo": "Rifondazione comunista, poi Sinistra Ecologia Libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Ha indagato sui militari ammalati dopo le missioni.",
+  "biografia": "Diplomata all’istituto magistrale e dipendente pubblica, in entrambe le legislature fu capogruppo in commissione Difesa. Dal dicembre 2015 fu vicepresidente della commissione d’inchiesta sull’uranio impoverito, che si occupava delle malattie e delle morti fra chi aveva lavorato nelle missioni all’estero, nei poligoni e nei depositi di munizioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-duranti1"
+  ],
+  "camera": "https://storia.camera.it/deputato/donatella-duranti-19601219",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mungo",
+  "nome": "Donatella",
+  "cognome": "Mungo",
+  "nascita": "1966-04-25",
+  "vivente": true,
+  "luogo": "Catanzaro",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Calabrese, vive a Imola dal 1989 e lì ha fatto l’assessora.",
+  "biografia": "Laureata in giurisprudenza, si iscrisse a Rifondazione nel 1995 e ne fu segretaria regionale in Emilia-Romagna. Alla Camera fu capogruppo e segretaria della commissione Finanze. Tornata a Imola, tenne in giunta il bilancio, i tributi, il personale e le pari opportunità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-mungo2"
+  ],
+  "camera": "https://storia.camera.it/deputato/donatella-mungo-19660425",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "donazzan",
+  "nome": "Elena",
+  "cognome": "Donazzan",
+  "nascita": "1972-06-22",
+  "vivente": true,
+  "luogo": "Bassano del Grappa",
+  "regione": "Veneto",
+  "mandati": "Camera, eletta nel 2006 e subito dimessa. Parlamento europeo, dal 2024",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Consigliera regionale",
+   "Assessora",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Eletta deputata, si dimise il primo giorno per restare in giunta.",
+  "biografia": "Era in Consiglio regionale dal 2000 e assessora del Veneto dal 2005. Le due cariche non si potevano tenere insieme e il 28 aprile 2006 lasciò la Camera. In Regione ha avuto a lungo la scuola, la formazione e il lavoro. Nel 2024 è stata eletta al Parlamento europeo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-donazzan1",
+   "xv-donazzan2"
+  ],
+  "camera": "https://storia.camera.it/deputato/elena-donazzan-19720622",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gardini",
+  "nome": "Elisabetta",
+  "cognome": "Gardini",
+  "nascita": "1956-06-03",
+  "vivente": true,
+  "luogo": "Padova",
+  "regione": "Veneto",
+  "mandati": "Camera, eletta nel 2006, nel 2008 e nel 2022. Parlamento europeo",
+  "gruppo": "Forza Italia, poi Fratelli d’Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Consigliera regionale",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Attrice e conduttrice di “Unomattina” e “Domenica In”, entrò in politica nel 2004.",
+  "biografia": "Si candidò alle Europee del 2004 e non fu eletta, ma diventò portavoce nazionale di Forza Italia. È stata consigliera regionale in Veneto, deputata ed europarlamentare, fino a guidare la delegazione del partito a Strasburgo. Nel 2019 passò a Fratelli d’Italia, con cui è tornata alla Camera nel 2022.",
+  "nota": "La data in cui lasciò la Camera per il Parlamento europeo è da verificare. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-gardini1",
+   "xv-gardini2"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-gardini-19560603",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rampi",
+  "nome": "Elisabetta",
+  "cognome": "Rampi",
+  "nascita": "1960-11-29",
+  "vivente": true,
+  "luogo": "Novara",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Lavorava in ferrovia ed era sindaca di Borgolavezzaro.",
+  "biografia": "Guidò il paese del Novarese dal 2004 al 2009, anche mentre era deputata. Nel 2011 chiese conto al ministro delle condizioni della Forestale di Novara: nella provincia erano state accertate 58 infrazioni legate ai rifiuti in un anno e gli agenti erano meno del previsto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-rampi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-rampi-19601129",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-biasi",
+  "nome": "Emilia Grazia",
+  "cognome": "De Biasi",
+  "nascita": "1958-02-06",
+  "morte": "2021-01-05",
+  "luogo": "San Severo",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2006 al 2013. Senato, dal 2013 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Pugliese di nascita e milanese d’adozione, guidò la commissione Sanità del Senato.",
+  "biografia": "Era stata consigliera comunale a Milano. Alla Camera si occupò di cultura: lo spettacolo dal vivo, il cinema, l’equo compenso ai giornalisti autonomi. Al Senato lavorò alle leggi sulle professioni sanitarie, sulla ricerca clinica e sulle disposizioni anticipate di trattamento. Nel dicembre 2020 era diventata presidente del consiglio di indirizzo del Golgi Redaelli.",
+  "nota": "Morì nella notte fra il 4 e il 5 gennaio 2021.",
+  "fonti": [
+   "senato-22917",
+   "xv-debiasi1",
+   "xv-debiasi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/emilia-grazia-de-biasi-19580206",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossi-gasparrini",
+  "nome": "Federica",
+  "cognome": "Rossi Gasparrini",
+  "nascita": "1937-05-01",
+  "vivente": true,
+  "luogo": "Stagno Lombardo",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Italia dei Valori, poi Popolari-Udeur",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Laureata in geologia, è tra le fondatrici della Federcasalinghe.",
+  "biografia": "L’associazione lavora dal 1982 per chi si occupa della casa e della famiglia. Fra le sue battaglie ci sono l’assicurazione sugli infortuni domestici, l’assegno di maternità alle disoccupate e la pensione delle casalinghe. È stata sottosegretaria al Lavoro. Alla Camera cambiò gruppo più volte e fu capogruppo in commissione Lavoro.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-gasparrini1",
+   "xv-gasparrini2"
+  ],
+  "camera": "https://storia.camera.it/deputato/federica-rossi-19370501",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ceccacci",
+  "nome": "Fiorella",
+  "cognome": "Ceccacci Rubino",
+  "nascita": "1965-08-18",
+  "vivente": true,
+  "luogo": "Latina",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Forza Italia, poi Popolo della libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Attrice, dopo due legislature è tornata al suo primo lavoro.",
+  "biografia": "Diplomata al liceo artistico, recitava prima dell’elezione. Restò alla Camera fino al 2013 e fu portavoce del gruppo che si occupava dei diritti degli animali. Nel 2014 rifiutò la candidatura alle Europee: stava provando uno spettacolo. La politica, disse, “non è e non deve essere un mestiere, ma un servizio”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-ceccacci1"
+  ],
+  "camera": "https://storia.camera.it/deputato/fiorella-ceccacci-19650818",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "perina",
+  "nome": "Flavia",
+  "cognome": "Perina",
+  "nascita": "1958-04-02",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà e Futuro e libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Con il “Secolo d’Italia” fu la prima donna a dirigere un quotidiano nazionale.",
+  "biografia": "È giornalista. Così la presentano il suo editore e il Festival del giornalismo, che ricordano anche le sue campagne sull’integrazione e sulla promozione delle donne. Nel 2010 lasciò il Popolo della libertà per Futuro e libertà. Nel 2016 ha pubblicato il romanzo “Le lupe”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-perina1",
+   "xv-perina2"
+  ],
+  "camera": "https://storia.camera.it/deputato/flavia-perina-19580402",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cosenza",
+  "nome": "Giulia",
+  "cognome": "Cosenza",
+  "nascita": "1968-01-25",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2006 al 2013. Senato, dal 2022",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà e Fratelli d’Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Imprenditrice del turismo, è tornata in Parlamento nove anni dopo.",
+  "biografia": "Laureata in giurisprudenza, fu deputata fino al 2013; fra il 2010 e il 2011 passò qualche mese con Futuro e libertà. Dal 2022 è senatrice. Fa parte delle commissioni sull’infanzia e sul femminicidio e dal giugno 2025 è vicepresidente della commissione Cultura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22910",
+   "xv-cosenza1"
+  ],
+  "camera": "https://storia.camera.it/deputato/giulia-cosenza-19680125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castiello",
+  "nome": "Giuseppina",
+  "cognome": "Castiello",
+  "nascita": "1971-01-30",
+  "vivente": true,
+  "luogo": "Afragola",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2006 al 2022",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà e Lega",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo",
+   "Consigliera regionale",
+   "Vicesindaca"
+  ],
+  "sintesi": "Dal 2022 è sottosegretaria ai rapporti con il Parlamento.",
+  "biografia": "Laureata in lettere al Suor Orsola Benincasa, cominciò dal Consiglio comunale di Afragola, dov’è nata, e nel 2000 entrò in quello regionale. È stata deputata per quattro legislature e capogruppo nella commissione d’inchiesta sulla nave Moby Prince. Era già stata sottosegretaria nel primo governo Conte e, dal 2021, vicesindaca della sua città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-castiello1"
+  ],
+  "camera": "https://storia.camera.it/deputato/giuseppina-castiello-19710130",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fasciani",
+  "nome": "Giuseppina",
+  "cognome": "Fasciani",
+  "nascita": "1953-04-21",
+  "vivente": true,
+  "luogo": "Capistrello",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "L’Ulivo",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Finito il mandato, raccontò su Facebook quanto costa Montecitorio.",
+  "biografia": "Formata all’Accademia di belle arti e funzionaria pubblica, era stata dirigente della Cgil a Pescara. Nel 2011 mise in rete stipendi e benefici dei deputati, spiegando di non avere maturato il vitalizio: “ho il mio lavoro che bene o male mi darà la mia pensione”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-fasciani1"
+  ],
+  "camera": "https://storia.camera.it/deputato/giuseppina-fasciani-19530421",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "francescato",
+  "nome": "Grazia",
+  "cognome": "Francescato",
+  "nascita": "1946-11-23",
+  "vivente": true,
+  "luogo": "Paruzzaro",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, ha presieduto il Wwf Italia e poi i Verdi.",
+  "biografia": "Fu corrispondente dell’Ansa e condusse “Geo” su Rai Tre. Fu eletta alla Camera in Friuli-Venezia Giulia e si occupò di ambiente e rifiuti. Ha scritto saggi sul legame fra natura e spiritualità e collabora con le religioni sul clima. In un’intervista del 2022 rimpiange la dimensione collettiva della politica: oggi, dice, “il gesto più diffuso è il selfie”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "leg15-302041",
+   "xv-francescato1",
+   "xv-francescato2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "froner",
+  "nome": "Laura",
+  "cognome": "Froner",
+  "nascita": "1960-11-30",
+  "vivente": true,
+  "luogo": "Borgo Valsugana",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Borgo Valsugana, è poi tornata a dirigere una scuola.",
+  "biografia": "Fu eletta nel 2000, il mandato si interruppe per le dimissioni dei consiglieri di minoranza e nel 2002 gli elettori la confermarono con il 56,8 per cento. Vinse ancora nel 2005. Laureata in lingue, alla Camera fu vicepresidente della commissione Attività produttive.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-froner1",
+   "xv-froner2"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-froner-19601130",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ravetto",
+  "nome": "Laura",
+  "cognome": "Ravetto",
+  "nascita": "1971-01-25",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2006",
+  "gruppo": "Forza Italia, poi Popolo della libertà, Lega e Futuro Nazionale",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Avvocata, è alla Camera da cinque legislature.",
+  "biografia": "Nel 2010 fu sottosegretaria ai rapporti con il Parlamento. Dal 2013 al 2018 presiedette il comitato parlamentare che controlla l’applicazione dell’accordo di Schengen. Lasciò Forza Italia per la Lega nel 2020 e la Lega per Futuro Nazionale nel maggio 2026.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-ravetto2"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-ravetto-19710125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-torre",
+  "nome": "Letizia",
+  "cognome": "De Torre",
+  "nascita": "1954-08-18",
+  "vivente": true,
+  "luogo": "Cervignano del Friuli",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante di matematica alle medie, fu sottosegretaria all’Istruzione.",
+  "biografia": "Friulana di nascita, è stata assessora comunale a Trento. Entrò nel secondo governo Prodi e nella legislatura successiva fu segretaria della commissione Cultura. Ha presieduto il centro internazionale del Movimento politico per l’unità, nato nell’ambito dei Focolari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-detorre1",
+   "xv-detorre2"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-letizia-de-torre-19540818",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "codurelli",
+  "nome": "Lucia",
+  "cognome": "Codurelli",
+  "nascita": "1950-07-23",
+  "vivente": true,
+  "luogo": "Teglio",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Operaia in un tubettificio, si dimise dopo aver votato una manovra che non condivideva.",
+  "biografia": "Aveva la licenza media ed era stata delegata Cgil di fabbrica. Nel dicembre 2011 votò la manovra del governo Monti e poi consegnò la lettera di dimissioni: colpiva, disse, “gli operai alla catena, le donne, chi ha iniziato a lavorare a 15 anni”. Le ritirò alla fine di gennaio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-codurelli1",
+   "xv-codurelli2"
+  ],
+  "camera": "https://storia.camera.it/deputato/lucia-codurelli-19500723",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santolini",
+  "nome": "Luisa",
+  "cognome": "Capitanio Santolini",
+  "nascita": "1940-02-25",
+  "vivente": true,
+  "luogo": "Gondar",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Unione dei democratici cristiani e di centro",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Nata in Etiopia, ha presieduto il Forum delle associazioni familiari.",
+  "biografia": "Laureata in scienze biologiche, insegnava alle superiori. Alla Camera fu vicepresidente della commissione Affari sociali. Nel 2013 guidava la Fondazione sublacense “Vita e famiglia” e lamentava che nel nuovo governo la famiglia non avesse nemmeno una delega.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-santolini1"
+  ],
+  "camera": "https://storia.camera.it/deputato/luisa-capitanio-19400225",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-centa",
+  "nome": "Manuela",
+  "cognome": "Di Centa",
+  "nascita": "1963-01-31",
+  "vivente": true,
+  "luogo": "Paluzza",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Forza Italia, poi Popolo della libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Cinque medaglie in cinque gare ai Giochi di Lillehammer, poi l’Everest.",
+  "biografia": "Nel 1994 la fondista carnica vinse due ori, due argenti e un bronzo. In tutto ha sette medaglie olimpiche e due Coppe del Mondo. Nel 2003 fu la prima italiana in cima all’Everest, dove piantò la bandiera a cinque cerchi. Fece parte del Comitato olimpico internazionale dal 1999 al 2010. Alla Camera fu segretaria della commissione Attività produttive.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-dicenta3",
+   "xv-dicenta5"
+  ],
+  "camera": "https://storia.camera.it/deputato/manuela-di-centa-19630131",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ghizzoni",
+  "nome": "Manuela",
+  "cognome": "Ghizzoni",
+  "nascita": "1961-09-04",
+  "vivente": true,
+  "luogo": "Carpi",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2006 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Storica del Medioevo, presiede la Fondazione che custodisce il campo di Fossoli.",
+  "biografia": "Ricercatrice all’Università di Bologna, dal 2004 fu assessora a Carpi con la delega al “Progetto memoria”. Alla Camera si occupò di scuola e università e nel 2012 diventò presidente della commissione Cultura. È stata vicepresidente dell’Istituto nazionale Ferruccio Parri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-ghizzoni1",
+   "xv-ghizzoni2"
+  ],
+  "camera": "https://storia.camera.it/deputato/manuela-ghizzoni-19610904",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "incostante",
+  "nome": "Maria Fortuna",
+  "cognome": "Incostante",
+  "nascita": "1952-07-10",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2006 al 2008. Senato, dal 2008 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Maestra e sociologa, aprì lo Sportello Donna alla Provincia di Napoli.",
+  "biografia": "Fu eletta in Consiglio provinciale nel 1985 con il Pci. Diventò poi assessora al Comune, dal 1995, e alla Regione, dal 2000. Nel marzo 2005 organizzò “La Città delle Donne”. Sedette una legislatura alla Camera e una al Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22980",
+   "xv-incostante1"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-fortuna-incostante-19520710",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lagana",
+  "nome": "Maria Grazia",
+  "cognome": "Laganà Fortugno",
+  "nascita": "1959-05-17",
+  "vivente": true,
+  "luogo": "Locri",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Medica, entrò in politica dopo l’uccisione del marito, Francesco Fortugno.",
+  "biografia": "Fortugno era vicepresidente del Consiglio regionale della Calabria e fu assassinato a Locri nell’ottobre del 2005. Sei mesi dopo lei era deputata. Ogni anno, con la famiglia, organizza la giornata che lo ricorda. Ha partecipato agli Stati generali dell’antimafia e ha ricevuto il premio della Fondazione Caponnetto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-lagana1",
+   "xv-lagana2"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-grazia-lagana-19590517",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "germontani",
+  "nome": "Maria Ida",
+  "cognome": "Germontani",
+  "nascita": "1945-08-19",
+  "vivente": true,
+  "luogo": "Merate",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008. Senato, dal 2008 al 2013",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "È stata la relatrice al Senato della legge sulle donne nei consigli di amministrazione.",
+  "biografia": "Laureata in giurisprudenza, dirigeva l’ufficio legale di gruppi multinazionali. Nel marzo 2011 il governo si oppose ai tempi della legge e poi cedette: passò il suo emendamento, che chiedeva un quinto di donne nei consigli delle società quotate dal 2012 e un terzo dal 2015.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-21978",
+   "xv-germontani1"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-ida-germontani-19450819",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "leddi",
+  "nome": "Maria",
+  "cognome": "Leddi",
+  "nascita": "1953-10-05",
+  "vivente": true,
+  "luogo": "San Sebastiano Curone",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2006 al 2008. Senato, dal 2008 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Dirigeva la Fondazione Cassa di risparmio di Torino.",
+  "biografia": "Ha due lauree, in pedagogia e in giurisprudenza, e ha insegnato scienze politiche a Torino. In Parlamento fu segretaria della commissione per la semplificazione delle leggi. Ha poi fatto parte dei consigli di amministrazione di società finanziarie e del Teatro La Fenice.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22988",
+   "xv-leddi1"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-leddi-19531005",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "merloni",
+  "nome": "Maria Paola",
+  "cognome": "Merloni",
+  "nascita": "1963-10-13",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2013. Senato, dal 2013 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Ha scritto la vita del padre, l’industriale Vittorio Merloni, e ha vinto il Premio Biella.",
+  "biografia": "Sedeva nel consiglio di amministrazione della Indesit e dal 2004 al 2006 presiedette Confindustria Marche. Poi passò dodici anni in Parlamento, prima alla Camera e poi al Senato. Il libro, “Oggi è già domani”, ha vinto nel 2020 il premio che Biella dedica alla letteratura e all’industria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23008",
+   "xv-merloni1",
+   "xv-merloni2"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-paola-merloni-19631013",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bocciardo",
+  "nome": "Mariella",
+  "cognome": "Bocciardo",
+  "nascita": "1949-08-21",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Forza Italia, poi Popolo della libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese regole più strette sugli psicofarmaci ai bambini.",
+  "biografia": "Nel 2007 presentò una proposta di legge per limitare le sostanze psicotrope ai minori e vietare i test psicologici a scuola fatti senza avvertire i genitori. Disse che non era contro i medici né contro gli insegnanti. Sedeva in commissione Affari sociali e in quella per l’infanzia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-bocciardo1"
+  ],
+  "camera": "https://storia.camera.it/deputato/mariella-bocciardo-19490821",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "samperi",
+  "nome": "Marilena",
+  "cognome": "Samperi",
+  "nascita": "1947-02-04",
+  "vivente": true,
+  "luogo": "Caltagirone",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Già sindaca di Caltagirone, a settantanove anni è tornata in giunta.",
+  "biografia": "Avvocata, ha presieduto l’agenzia per lo sviluppo del Calatino. Alla Camera lavorò in commissione Giustizia. Nel marzo 2026 ha preso la delega al welfare: degli anni da sindaca ha detto che “restano fra i più belli della mia vita”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "leg15-302066",
+   "xv-samperi1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "intrieri",
+  "nome": "Marilina",
+  "cognome": "Intrieri",
+  "nascita": "1955-01-01",
+  "vivente": true,
+  "luogo": "Crotone",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "È stata garante per l’infanzia della Calabria.",
+  "biografia": "Suo padre, preside, era stato sindaco reggente di Crotone. Alla Camera si occupò di giustizia, di Europa e di infanzia; è stata anche consigliera regionale. Giornalista pubblicista, nel 2024 ha detto di avvertire da anni una minaccia alla libertà di stampa dove è forte la criminalità organizzata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "leg15-301518",
+   "xv-intrieri1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nicchi",
+  "nome": "Marisa",
+  "cognome": "Nicchi",
+  "nascita": "1954-09-13",
+  "vivente": true,
+  "luogo": "Grosseto",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2006 al 2008 e dal 2013 al 2018",
+  "gruppo": "L’Ulivo, poi Sinistra democratica e Sinistra Ecologia Libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "In Parlamento ha lavorato sul diritto di famiglia e sulla salute.",
+  "biografia": "Alla Camera fu capogruppo in commissione Affari sociali e poi in Cultura. Nel 2015 la rete dei centri antiviolenza la intervistò sulla legge che accorciava i tempi del divorzio. Continua a scrivere di autodeterminazione e di maternità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-nicchi1",
+   "xv-nicchi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/marisa-nicchi-19540913",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bafile",
+  "nome": "Mariza",
+  "cognome": "Bafile",
+  "nascita": "1953-12-19",
+  "vivente": true,
+  "luogo": "Caracas",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Italo-venezuelana, fu eletta dagli italiani dell’America meridionale.",
+  "biografia": "I genitori venivano dall’Aquila. Laureata alla Sapienza, studiò cinema e drammaturgia a Caracas e fece la giornalista. Nel 2006 si votava per la prima volta con la circoscrizione estero. Alla Camera fu segretaria di presidenza e chiese un assegno per gli italiani anziani in difficoltà fuori dal Paese. Nel 2014 ha fondato a New York la rivista “ViceVersa Magazine”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-bafile1"
+  ],
+  "camera": "https://storia.camera.it/deputato/mariza-antonietta-giuditta-bafile-19531219",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frias",
+  "nome": "Mercedes Lourdes",
+  "cognome": "Frias",
+  "nascita": "1962-10-28",
+  "vivente": true,
+  "luogo": "Santo Domingo",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Prima donna nera eletta nel Parlamento italiano.",
+  "biografia": "Geografa, arrivò a Prato nel 1990 e lavorò come mediatrice culturale nelle scuole. Nel 2004, ottenuta la cittadinanza, diventò assessora a Empoli. Alla Camera seguì l’immigrazione e i diritti di rom e sinti. Nel 2013 presiedeva “Prendiamo la parola”, un’associazione nazionale di immigrati e profughi.",
+  "nota": "La Camera la dice nata a Santo Domingo, BlackPast a San Antonio de Guerra. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-frias1",
+   "xv-frias2",
+   "xv-frias3"
+  ],
+  "camera": "https://storia.camera.it/deputato/mercedes-lourdes-frias-19621028",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "biancofiore",
+  "nome": "Michaela",
+  "cognome": "Biancofiore",
+  "nascita": "1970-12-28",
+  "vivente": true,
+  "luogo": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2006 al 2022. Senato, dal 2022",
+  "gruppo": "Forza Italia, poi Popolo della libertà, Coraggio Italia e Noi Moderati",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Bolzanina, siede in Parlamento dal 2006.",
+  "biografia": "Si iscrisse a Forza Italia nel 1994, l’anno in cui il partito nacque. Nel 2013 fu per pochi mesi sottosegretaria alla Pubblica amministrazione nel governo Letta. Dopo quattro legislature alla Camera è passata al Senato, dove dal 2023 guida il gruppo Civici d’Italia – Noi Moderati.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22871",
+   "xv-biancofiore1"
+  ],
+  "camera": "https://storia.camera.it/deputato/michaela-biancofiore-19701228",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "balducci",
+  "nome": "Paola",
+  "cognome": "Balducci",
+  "nascita": "1949-11-14",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Penalista, ha fatto parte del Consiglio superiore della magistratura.",
+  "biografia": "Avvocata, ha insegnato procedura penale all’Università del Salento ed esecuzione penale alla Luiss. Aveva lavorato nella commissione ministeriale per il nuovo codice di procedura penale. Entrò alla Camera nel luglio 2006 e fu capogruppo in commissione Giustizia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-balducci2"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-balducci-19491114",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frassinetti",
+  "nome": "Paola",
+  "cognome": "Frassinetti",
+  "nascita": "1956-05-02",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2006 al 2013 e dal 2018",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà e Fratelli d’Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo",
+   "Assessora"
+  ],
+  "sintesi": "Si occupa di scuola da quando era assessora in Provincia.",
+  "biografia": "Avvocata, fu eletta in Consiglio provinciale a Milano nel 1997 e dal 2001 al 2004 ebbe l’istruzione e l’edilizia scolastica. Alla Camera è stata due volte vicepresidente della commissione Cultura. Dal novembre 2022 è sottosegretaria all’Istruzione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-frassinetti1"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-frassinetti-19560502",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "goisis",
+  "nome": "Paola",
+  "cognome": "Goisis",
+  "nascita": "1946-06-08",
+  "morte": "2026-11-25",
+  "luogo": "Livorno",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante di lettere, passò diciassette anni nel Consiglio comunale di Este.",
+  "biografia": "Entrò nella Lega Nord nel 1995 e in Comune fu anche assessora. Nel 2011 mancò di poco l’elezione a sindaca. Alla Camera propose una legge per portare a scuola la storia e le tradizioni locali, che si fermò al Senato. Vicina a Umberto Bossi, fu espulsa dal partito nel 2013 e continuò con altri movimenti.",
+  "fonti": [
+   "xv-goisis1",
+   "xv-goisis2"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-goisis-19460608",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pelino",
+  "nome": "Paola",
+  "cognome": "Pelino",
+  "nascita": "1954-11-20",
+  "vivente": true,
+  "luogo": "Sulmona",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 2006 al 2013. Senato, dal 2013 al 2018",
+  "gruppo": "Forza Italia, poi Popolo della libertà",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Viene dalla famiglia dei confetti di Sulmona.",
+  "biografia": "È contitolare della fabbrica Pelino, che ospita un museo con le macchine per fare i confetti e un laboratorio settecentesco ricostruito. Diplomata all’istituto magistrale, alla Camera fu segretaria della commissione Lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23035",
+   "xv-pelino1",
+   "xv-pelino2"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-pelino-19541120",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sentinelli",
+  "nome": "Patrizia",
+  "cognome": "Sentinelli",
+  "nascita": "1949-06-30",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Viceministra agli Esteri, seguiva la cooperazione e l’Africa subsahariana.",
+  "biografia": "Laureata in economia, aveva insegnato alle superiori, fatto la dirigente sindacale della scuola e la consigliera comunale a Roma. Fu nel secondo governo Prodi. Ha poi presieduto AltraMente, un’associazione che organizza scuole di democrazia e invita alla lettura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-sentinelli1"
+  ],
+  "camera": "https://storia.camera.it/deputato/patrizia-sentinelli-19490630",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "suppa",
+  "nome": "Rosa",
+  "cognome": "Suppa",
+  "nascita": "1959-07-10",
+  "vivente": true,
+  "luogo": "Maddaloni",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "L’Ulivo",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Avvocata, era stata consigliera regionale in Campania.",
+  "biografia": "Alla Camera fu segretaria della commissione Giustizia. A Maddaloni ha ricordato in pubblico l’ex sindaco Franco Lombardi, per il quale, disse, la politica “non era il mezzo, ma il fine”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-suppa1",
+   "xv-suppa2"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-suppa-19590710",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "benzoni",
+  "nome": "Rosalba",
+  "cognome": "Benzoni",
+  "nascita": "1942-08-18",
+  "vivente": true,
+  "luogo": "Como",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "L’Ulivo",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Direttrice didattica, seguì in Parlamento la battaglia dei presidi.",
+  "biografia": "Laureata in pedagogia, incontrò i sindacati della scuola che chiedevano per i dirigenti scolastici lo stesso trattamento degli altri dirigenti dello Stato. Nel dicembre 2026, ad Albate, ha dialogato in pubblico con l’autore di un libro sulla solidarietà.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-benzoni3",
+   "xv-benzoni2"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosalba-benzoni-19420818",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cesini",
+  "nome": "Rosalba",
+  "cognome": "Cesini",
+  "nascita": "1950-03-01",
+  "vivente": true,
+  "luogo": "Ancona",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Comunisti italiani",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Dopo il Parlamento ha presieduto l’Anpi di Jesi.",
+  "biografia": "Funzionaria di partito, alla Camera fu capogruppo in commissione Agricoltura. Nel 2024 è intervenuta a Jesi in un incontro su che cosa voglia dire essere antifascisti oggi: per lei, prima di tutto difendere e attuare la Costituzione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-cesini1"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosalba-cesini-19500301",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "siniscalchi",
+  "nome": "Sabina",
+  "cognome": "Siniscalchi",
+  "nascita": "1952-07-17",
+  "vivente": true,
+  "luogo": "Caronno Pertusella",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Superò la selezione per la carriera diplomatica e scelse il volontariato.",
+  "biografia": "Laureata in scienze politiche, lavorò a Mani Tese dal 1978 al 2002, gli ultimi dieci anni da segretaria nazionale. Partecipò ai vertici dell’Onu sullo sviluppo e alle campagne contro il lavoro minorile. Prima dell’elezione dirigeva la Fondazione culturale di Banca Etica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-siniscalchi1",
+   "xv-siniscalchi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/sabina-siniscalchi-19520717",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cioffi",
+  "nome": "Sandra",
+  "cognome": "Cioffi",
+  "nascita": "1944-08-06",
+  "vivente": true,
+  "luogo": "Zogno",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Popolari-Udeur",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Dal 2020 ha guidato il Consiglio nazionale degli utenti.",
+  "biografia": "L’organismo difende chi usa la televisione, il telefono e la rete. Per venticinque anni si era occupata della comunicazione del Consiglio regionale campano. Alla Camera fu capogruppo in commissione Esteri. È stata vicepresidente di Telefono Azzurro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-cioffi1",
+   "xv-cioffi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/sandra-cioffi-19440806",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mura",
+  "nome": "Silvana",
+  "cognome": "Mura",
+  "nascita": "1958-07-22",
+  "vivente": true,
+  "luogo": "Chiari",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2013",
+  "gruppo": "Italia dei Valori",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Aveva aperto quattro negozi di abbigliamento prima di fare politica.",
+  "biografia": "Ragioniera, nel 1999 vendette l’azienda per lavorare con Antonio Di Pietro alla nascita dell’Italia dei Valori, di cui fu tesoriera. Nel 2004 entrò nella giunta comunale di Bologna. Alla Camera fu segretaria di presidenza in entrambe le legislature.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-mura3"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvana-mura-19580722",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "velo",
+  "nome": "Silvia",
+  "cognome": "Velo",
+  "nascita": "1967-05-02",
+  "vivente": true,
+  "luogo": "Campiglia Marittima",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2006 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Sindaca",
+   "Governo"
+  ],
+  "sintesi": "Farmacista, fu sindaca della sua città e sottosegretaria all’Ambiente.",
+  "biografia": "Laureata a Pisa, guidò il Comune di Campiglia Marittima. Alla Camera fu vicepresidente della commissione Trasporti. Restò al ministero dell’Ambiente dal 2014 al 2018, con i governi Renzi e Gentiloni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "xv-velo1",
+   "xv-velo3"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvia-velo-19670502",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "craxi",
+  "nome": "Stefania",
+  "cognome": "Craxi",
+  "nascita": "1960-10-25",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2013. Senato, dal 2018",
+  "gruppo": "Forza Italia, poi Popolo della libertà, di nuovo Forza Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Produttrice televisiva, nel 2000 creò la fondazione intitolata al padre Bettino.",
+  "biografia": "Lasciò la televisione dopo la morte del padre, che era stato presidente del Consiglio. Dal 2008 fu sottosegretaria agli Esteri. Al Senato ha presieduto la commissione Esteri e Difesa e dal 26 marzo 2026 è capogruppo di Forza Italia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22914",
+   "xv-craxi1"
+  ],
+  "camera": "https://storia.camera.it/deputato/stefania-gabriella-anastasia-craxi-19601025",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-salvo",
+  "nome": "Titti",
+  "cognome": "Di Salvo",
+  "nascita": "1955-06-23",
+  "vivente": true,
+  "luogo": "Gonzaga",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2006 al 2008 e dal 2013 al 2018",
+  "gruppo": "L’Ulivo, poi Sinistra democratica, Sinistra Ecologia Libertà e Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Fu la relatrice della legge contro le dimissioni in bianco.",
+  "biografia": "Nel 1987 fondò con altre, a Torino, Sindacato Donna. Nel 1999 fu la prima segretaria generale della Cgil piemontese, poi passò alla segreteria nazionale. La legge 188 del 2007 voleva impedire che si facesse firmare una lettera di dimissioni senza data al momento dell’assunzione. Dal maggio 2007 guidò il gruppo di Sinistra democratica. Ha presieduto il consiglio di vigilanza dell’Enpals, l’ente di previdenza dello spettacolo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "leg15-301576",
+   "xv-disalvo1",
+   "xv-disalvo2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palermi",
+  "nome": "Manuela",
+  "cognome": "Palermi",
+  "nascita": "1942-11-26",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Verdi – Comunisti italiani",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Giornalista, guidò il gruppo dei Verdi e dei Comunisti italiani al Senato.",
+  "biografia": "Presiedette il gruppo dal maggio 2006. In quella veste incontrò il sindacato dei giornalisti e chiese di mettere fine al lavoro precario nelle redazioni.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-12608",
+   "xv-palermi3"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "alfonzi",
+  "nome": "Daniela",
+  "cognome": "Alfonzi",
+  "nascita": "1957-02-06",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Nel 2021 fu capolista a Torino in un elenco di oltre centoventi candidati.",
+  "biografia": "Era stata senatrice di Rifondazione comunista. Alle comunali torinesi sostenne lo storico Angelo d’Orsi in una lista che metteva insieme operai, precari e professori universitari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22703",
+   "xv-alfonzi1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "allegrini",
+  "nome": "Laura",
+  "cognome": "Allegrini",
+  "nascita": "1960-07-23",
+  "vivente": true,
+  "luogo": "Viterbo",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2006 al 2013",
+  "gruppo": "Alleanza Nazionale, poi Popolo della libertà e Fratelli d’Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Al Senato firmò un testo unico contro la dipendenza dal gioco.",
+  "biografia": "Laureata in giurisprudenza, prima fu consigliera regionale per due mandati. Il suo testo chiedeva di curare la ludopatia nei livelli essenziali di assistenza, come l’alcolismo e la tossicodipendenza. Nel 2018 entrò nella giunta di Viterbo con i lavori pubblici e il centro storico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22704",
+   "xv-allegrini1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "amati",
+  "nome": "Silvana",
+  "cognome": "Amati",
+  "nascita": "1947-08-31",
+  "vivente": true,
+  "luogo": "Senigallia",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2006 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Prima donna a presiedere il Consiglio regionale delle Marche.",
+  "biografia": "Biologa, insegnò a Medicina ad Ancona e si occupò di microscopia elettronica. In Regione guidò la scrittura del nuovo Statuto regionale. Al Senato fu la prima firmataria del disegno di legge contro il negazionismo della Shoah, approvato dall’aula nel febbraio 2015. “Un inaccettabile abuso di diritto”, lo definì, che non può nascondersi dietro la libertà di espressione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22706",
+   "xv-amati1",
+   "xv-amati2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bassoli",
+  "nome": "Fiorenza",
+  "cognome": "Bassoli",
+  "nascita": "1948-08-09",
+  "morte": "2020-07-05",
+  "luogo": "Reggiolo",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2006 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Sindaca",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Nel 1984 fu la prima sindaca di Sesto San Giovanni.",
+  "biografia": "Si era iscritta ragazza alla Federazione giovanile comunista e nel 1970 era già consigliera comunale. Da sindaca affrontò la crisi delle grandi fabbriche e la perdita di migliaia di posti di lavoro. In Regione fu vicepresidente del Consiglio e si batté per la sanità di territorio. Poi vennero le due legislature al Senato.",
+  "fonti": [
+   "senato-22711",
+   "xv-bassoli1",
+   "xv-bassoli2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "binetti",
+  "nome": "Paola",
+  "cognome": "Binetti",
+  "nascita": "1943-03-29",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2006 al 2008 e dal 2018 al 2022. Camera, dal 2008 al 2018",
+  "gruppo": "L’Ulivo, poi Unione di centro",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Neuropsichiatra infantile, ha guidato i parlamentari impegnati sulle malattie rare.",
+  "biografia": "Ha insegnato storia della medicina al Campus Bio-Medico di Roma e ha fatto parte del Comitato nazionale per la bioetica. È rimasta in Parlamento per quattro legislature, lavorando soprattutto su sanità, infanzia e diritti umani. È autrice di oltre trecento pubblicazioni.",
+  "nota": "Nell’ultima legislatura era iscritta al gruppo di Forza Italia. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22712",
+   "xv-binetti1",
+   "xv-binetti2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boccia",
+  "nome": "Maria Luisa",
+  "cognome": "Boccia",
+  "nascita": "1945-06-20",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Filosofa della politica, cominciò nel 1974 con un collettivo di donne a Firenze.",
+  "biografia": "Dal collettivo Rosa nacque una rivista. Ne seguirono altre, che contribuì a creare: “Memoria”, “Orsaminore”, “Reti”. Ha insegnato all’Università di Siena e presieduto il Centro per la Riforma dello Stato. Tra i suoi libri “La differenza politica” e “Le parole e i corpi”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22714",
+   "xv-boccia2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonfrisco",
+  "nome": "Anna Cinzia",
+  "cognome": "Bonfrisco",
+  "nascita": "1962-10-12",
+  "vivente": true,
+  "luogo": "Riva del Garda",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Senato, dal 2006 al 2019. Parlamento europeo, eletta nel 2019",
+  "gruppo": "Forza Italia, poi Popolo della libertà e Lega",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Cominciò nel Partito socialista, a venticinque anni era in Consiglio comunale.",
+  "biografia": "Dal 1988 al 1992 sedette nel Consiglio di Riva del Garda, dov’è nata. In Senato fu segretaria di presidenza. Lasciò Palazzo Madama nel luglio 2019 per il Parlamento europeo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22717",
+   "xv-bonfrisco1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "menapace",
+  "nome": "Lidia",
+  "cognome": "Menapace",
+  "nascita": "1924-04-03",
+  "morte": "2020-12-07",
+  "luogo": "Novara",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Democrazia Cristiana, poi il manifesto e Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Resistenza",
+   "Assessora"
+  ],
+  "sintesi": "Staffetta con il nome di Bruna, non volle mai toccare le armi.",
+  "biografia": "Si chiamava Lidia Brisca. Fu partigiana in val d’Ossola e a fine guerra rifiutò il grado di sottotenente e il compenso: ciò che aveva fatto, spiegava, non si paga. Si laureò a ventun anni alla Cattolica. A Bolzano, nel 1964, fu la prima donna eletta in Consiglio provinciale e la prima in giunta, con la Dc. Perse l’insegnamento all’università per essersi detta marxista e nel 1969 partecipò alla nascita del “manifesto”. Entrò in Senato a ottantadue anni.",
+  "fonti": [
+   "senato-22719",
+   "xv-menapace1",
+   "xv-menapace2",
+   "xv-menapace3"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "capelli",
+  "nome": "Giovanna",
+  "cognome": "Capelli",
+  "nascita": "1945-05-26",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Preside nelle periferie milanesi, ha scritto “Passare con il semaforo rosso”.",
+  "biografia": "Insegnante di lettere, era stata consigliera comunale a Cologno Monzese. Il libro racconta “quasi come un romanzo” gli anni dal 1968 al 1976 e un circolo di San Giuliano. Nel 2023, a settantotto anni, si candidò a Monza con Unione Popolare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22723",
+   "xv-capelli1",
+   "xv-capelli2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carloni-anna-maria",
+  "nome": "Anna Maria",
+  "cognome": "Carloni",
+  "nascita": "1955-07-24",
+  "vivente": true,
+  "luogo": "Appignano",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2006 al 2013. Camera, dal 2014 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Prima nella Cgil, poi con l’associazione Emily, ha lavorato per portare le donne in politica.",
+  "biografia": "Marchigiana di nascita, è stata eletta in Parlamento tre volte, la prima con i Democratici di sinistra. È sposata con Antonio Bassolino, ex sindaco di Napoli: quando pensò di ricandidarsi, ha raccontato, lei e i figli fecero “non poca resistenza”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22725",
+   "xv-carloni2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "emprin",
+  "nome": "Erminia",
+  "cognome": "Emprin Gilardini",
+  "nascita": "1952-07-14",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Torinese, fu eletta senatrice nelle Marche.",
+  "biografia": "Nel 1998 scriveva su “Liberazione” di lavoro, famiglia e stato sociale. Nel 2020 ha ricordato la giornalista Marina Pivetta sul “Paese delle donne”: per lei era “sorella-maestra nella vita come nella politica”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22736",
+   "xv-emprin1",
+   "xv-emprin2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gagliardi",
+  "nome": "Rina",
+  "cognome": "Gagliardi",
+  "nascita": "1947-11-15",
+  "morte": "2010-06-27",
+  "luogo": "Pisa",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Arrivò al “manifesto” nel 1971 e ne diventò direttrice.",
+  "biografia": "Laureata alla Normale di Pisa, aveva vissuto il Sessantotto in quella città. Al quotidiano rimase venticinque anni, poi fu condirettrice di “Liberazione” con Sandro Curzi. Con Fausto Bertinotti e Ritanna Armeni firmò il libro “Devi augurarti che la strada sia lunga”.",
+  "nota": "Sul giorno della morte le fonti non coincidono: seguiamo il Senato.",
+  "fonti": [
+   "senato-22747",
+   "xv-gagliardi1",
+   "xv-gagliardi2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mongiello",
+  "nome": "Colomba",
+  "cognome": "Mongiello",
+  "nascita": "1961-02-13",
+  "vivente": true,
+  "luogo": "Foggia",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2006 al 2013. Camera, dal 2013 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "La legge che protegge l’olio italiano porta il suo nome.",
+  "biografia": "Fu approvata il 19 dicembre 2012, all’ultimo momento utile. Inasprisce le sanzioni per le frodi e fissa regole per le etichette e i marchi ingannevoli. Nel 2017 ha raccontato i cinque anni di lavoro nel libro “In nome dell’olio italiano”, con la prefazione del magistrato Gian Carlo Caselli.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22763",
+   "xv-mongiello5",
+   "xv-mongiello4"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palermo",
+  "nome": "Anna Maria",
+  "cognome": "Palermo",
+  "nascita": "1960-04-04",
+  "vivente": true,
+  "luogo": "Potenza",
+  "regione": "Basilicata",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante di matematica, ha guidato Libera in Basilicata.",
+  "biografia": "Lavorava all’istituto d’arte di Potenza, veniva dal movimento femminista e dai Cobas della scuola. Nel 2011 l’assemblea regionale dell’associazione antimafia la scelse per succedere a don Marcello Cozzi, che la guidava dalla nascita.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22764",
+   "xv-lombardi1",
+   "xv-palermo1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pignedoli",
+  "nome": "Leana",
+  "cognome": "Pignedoli",
+  "nascita": "1956-05-06",
+  "vivente": true,
+  "luogo": "Castelnovo ne’ Monti",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2006 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante di musica, portò in Senato l’Appennino reggiano.",
+  "biografia": "Dal 1995 al 2004 fu sindaca del suo paese, poi presidente della Comunità montana. In Senato si occupò di agricoltura e nel 2015 propose di insegnare a scuola il valore del cibo. La musica, ha scritto, le è servita in politica: insegna l’elasticità e l’armonia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22770",
+   "xv-pignedoli1",
+   "xv-pignedoli2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rame",
+  "nome": "Franca",
+  "cognome": "Rame",
+  "nascita": "1929-07-18",
+  "morte": "2013-05-29",
+  "luogo": "Parabiago",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Italia dei Valori, poi gruppo misto",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Attrice da neonata, nella compagnia dei genitori.",
+  "biografia": "Con il marito Dario Fo fece per decenni teatro comico e politico. Nel 1970 fondò Soccorso Rosso, a sostegno di chi veniva arrestato nelle manifestazioni. Curò l’archivio della coppia, ordinato e messo in rete. In Senato si occupò degli sprechi dello Stato e delle famiglie colpite dall’uranio impoverito, senza ottenere risposte. Nel gennaio 2008 spedì la lettera di dimissioni e ne ricavò un libro, “In fuga dal Senato”.",
+  "fonti": [
+   "senato-22775",
+   "xv-rame1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossa-sabina",
+  "nome": "Sabina",
+  "cognome": "Rossa",
+  "nascita": "1962-12-02",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2006 al 2008. Camera, dal 2008 al 2013",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Insegnava educazione fisica in due licei genovesi.",
+  "biografia": "È la figlia di Guido Rossa, l’operaio e sindacalista ucciso dalle Brigate rosse a Genova. Accettò la candidatura in pochi giorni: non aveva esperienza di partito, spiegò, ma era cresciuta “in una famiglia operaia dove la politica permeava il quotidiano”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22777",
+   "xv-rossa1",
+   "xv-rossa2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rubinato",
+  "nome": "Simonetta",
+  "cognome": "Rubinato",
+  "nascita": "1963-12-22",
+  "vivente": true,
+  "luogo": "Treviso",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2006 al 2008. Camera, dal 2008 al 2018",
+  "gruppo": "Margherita, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Prima sindaca di Roncade, dal 2004 al 2014.",
+  "biografia": "Avvocata, sostiene da sempre l’autonomia del Veneto: sul referendum del 2017 ha scritto “La spallata”. In Senato sedette nel gruppo Per le Autonomie. Lasciato il Parlamento, ha fondato l’associazione Veneto Vivo e dal 2022 presiede le scuole dell’infanzia paritarie della Fism di Treviso.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22778",
+   "xv-rubinato1",
+   "xv-rubinato2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vano",
+  "nome": "Olimpia",
+  "cognome": "Vano",
+  "nascita": "1961-08-01",
+  "vivente": true,
+  "luogo": "Potenza",
+  "regione": "Basilicata",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Nata a Potenza, fu eletta senatrice in Campania.",
+  "biografia": "Entrò a Palazzo Madama con Rifondazione comunista. Nel settembre 2025, ad Agropoli, ha intervistato in pubblico Fausto Bertinotti sulla storia della sinistra.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22786",
+   "xv-vano1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calipari",
+  "nome": "Rosa Maria",
+  "cognome": "Villecco Calipari",
+  "nascita": "1958-11-24",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2006 al 2008. Camera, dal 2008 al 2018",
+  "gruppo": "L’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Lavorava alla presidenza del Consiglio quando entrò in Senato.",
+  "biografia": "Laureata in scienze economiche e sociali, era stata nove anni funzionaria del ministero delle Finanze. È vedova di Nicola Calipari, l’agente dei servizi morto in Iraq dopo la liberazione della giornalista Giuliana Sgrena. Alla Camera fu eletta nella sua Calabria, sedette in commissione Difesa e fu vicepresidente dei deputati del Pd.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22787",
+   "xv-calipari1"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-maria-villecco-19581124",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rebuzzi",
+  "nome": "Antonella",
+  "cognome": "Rebuzzi",
+  "nascita": "1954-07-29",
+  "morte": "2018-06-30",
+  "luogo": "Alzano Lombardo",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Aveva un ristorante a Mosca e rappresentò gli italiani d’Europa.",
+  "biografia": "Fu eletta nella circoscrizione estero, alla prima occasione in cui gli emigrati potevano scegliere i propri parlamentari. Finito il mandato diventò presidente onoraria di Ciao Italia 2.0, un’associazione di ristoratori italiani nel mondo.",
+  "fonti": [
+   "senato-22791",
+   "xv-rebuzzi1"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "monacelli",
+  "nome": "Sandra",
+  "cognome": "Monacelli",
+  "nascita": "1964-02-01",
+  "vivente": true,
+  "luogo": "Gualdo Tadino",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Unione dei democratici cristiani e di centro",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice",
+   "Consigliera regionale",
+   "Vicesindaca"
+  ],
+  "sintesi": "Umbra, dopo il Senato guidò il gruppo Udc in Regione.",
+  "biografia": "Era stata vicesindaca di Gualdo Tadino. Da consigliera regionale scrisse ai Salesiani e al vescovo perché non chiudessero l’istituto e l’oratorio della città, un luogo che riteneva prezioso per i ragazzi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22813",
+   "xv-monacelli1",
+   "xv-monacelli2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giuliani",
+  "nome": "Haidi",
+  "cognome": "Gaggio Giuliani",
+  "nascita": "1944-05-11",
+  "vivente": true,
+  "luogo": "Sant’Ambrogio di Valpolicella",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Senatrice"
+  ],
+  "sintesi": "Maestra elementare, entrò in Senato cinque anni dopo la morte del figlio.",
+  "biografia": "Carlo Giuliani fu ucciso da un carabiniere a Genova, in piazza Alimonda, il 20 luglio 2001, durante le proteste contro il G8. Lei diventò senatrice il 12 ottobre 2006, da indipendente. Chiedeva una commissione d’inchiesta su quei giorni. Ha accompagnato altre madri e sorelle in cerca di verità.",
+  "nota": "All’anagrafe Adelaide. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-23212",
+   "xv-giuliani1"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
