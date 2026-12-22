@@ -1,7 +1,6 @@
 {
-const $=i=>document.getElementById(i),lista=$('lista');
+const $=i=>document.getElementById(i),lista=$('lista'),pulito=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'").toLowerCase();
 if(lista){
- const pulito=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'").toLowerCase();
  const schede=[...lista.children],totale=schede.length,
   primo=matchMedia('(max-width:700px)').matches?8:24;let quante=history.state?.quante||primo,viste=[];
  const mostra=()=>{const q=pulito($('q').value.trim()),r=$('reg').value,u=$('ruo').value,t=$('tem').value;viste=[];
@@ -18,6 +17,32 @@ if(lista){
  $('via').addEventListener('click',()=>{['q','reg','ruo','tem'].forEach(i=>$(i).value='');quante=primo;mostra()});
  $('filtri').hidden=false;mostra();
  document.querySelectorAll('#aula a').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>$('nome').textContent=a.getAttribute('aria-label'))));
+}
+const linea=$('linea');
+if(linea){
+ const parole=t=>' '+pulito(t).replace(/[^a-z0-9]+/g,' ').trim(),
+  date=[...linea.querySelectorAll('.tempo>li')].map(li=>({li,d:li.querySelector('details'),testo:parole(li.innerHTML.replace(/<[^>]*>/g,' '))})),
+  decenni=[...linea.querySelectorAll('.decennio')].map(s=>({s,a:linea.querySelector(`.decenni a[href="#${s.id}"]`),n:s.querySelector('h2').textContent}));let viste=date;
+ const scritta=()=>{$('l-tutte').textContent=viste.length&&viste.every(x=>x.d.open)?'Chiudi tutte':'Apri tutte'};
+ const mostra=()=>{const q=parole($('l-q').value),t=$('l-tema').value;
+  viste=date.filter(x=>(!t||x.li.dataset.temi.split('|').includes(t))&&x.testo.includes(q));
+  // Se la ricerca trova poche date si aprono da sole: la parola può stare nel testo
+  const apri=q.length>3&&viste.length<=10;date.forEach(x=>{x.li.hidden=!viste.includes(x);x.d.open=apri&&!x.li.hidden});
+  const conte=decenni.map(x=>x.s.querySelectorAll('.tempo>li:not([hidden])').length),max=Math.max(1,...conte);
+  decenni.forEach((x,i)=>{const n=conte[i];x.s.hidden=!n;x.a.firstElementChild.style.height=Math.round(n/max*28)+'px';x.a.setAttribute('aria-label',`${x.n}, ${n} ${n===1?'data':'date'}`);n?x.a.setAttribute('href','#'+x.s.id):x.a.removeAttribute('href')});
+  const n=viste.length;$('l-tot').textContent=n?`${n} ${n===1?'data':'date'} su ${date.length}`:'Nessuna data corrisponde. Prova con un’altra parola o un altro tema.';
+  $('l-caso').disabled=$('l-tutte').disabled=!n;scritta()};
+ ['l-q','l-tema'].forEach(i=>$(i).addEventListener('input',mostra));
+ $('l-tutte').addEventListener('click',()=>{const apri=!viste.every(x=>x.d.open);viste.forEach(x=>x.d.open=apri);scritta()});
+ const porta=x=>{x.d.open=true;scritta();x.d.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});x.d.firstElementChild.focus({preventScroll:true})};
+ let ultima;$('l-caso').addEventListener('click',()=>{const l=viste.length>1?viste.filter(x=>x!==ultima):viste;ultima=l[Math.floor(Math.random()*l.length)];porta(ultima)});
+ // La data aperta finisce nell’indirizzo: si può condividere e si ritrova tornando indietro
+ date.forEach(x=>{x.d.addEventListener('toggle',scritta);x.d.firstElementChild.addEventListener('click',()=>{if(!x.d.open)history.replaceState(history.state,'','#'+x.d.id)})});
+ const daIndirizzo=()=>{const x=date.find(x=>'#'+x.d.id===location.hash);if(x){if(x.li.hidden){$('l-q').value=$('l-tema').value='';mostra()}x.d.open=true;x.d.scrollIntoView({block:'center'})}};
+ // Il decennio che si sta leggendo resta segnato nella barra
+ const occhio=new IntersectionObserver(v=>v.forEach(o=>{const a=decenni.find(x=>x.s===o.target).a;o.isIntersecting?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}),{rootMargin:'-20% 0px -80% 0px'});
+ decenni.forEach(x=>occhio.observe(x.s));
+ $('l-filtri').hidden=false;mostra();addEventListener('hashchange',daIndirizzo);daIndirizzo();
 }
 const m=$('modulo');
 if(m){m.addEventListener('submit',async e=>{e.preventDefault();
