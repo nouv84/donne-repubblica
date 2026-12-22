@@ -553,7 +553,8 @@
    "senato-elette",
    "camera-21",
    "dbi-gotelli",
-   "edd-gotelli"
+   "edd-gotelli",
+   "gazzetta-gotelli"
   ],
   "camera": "https://storia.camera.it/deputato/angela-gotelli-19050228",
   "stato": "dati-verificati",
@@ -585,6 +586,13 @@
      "Fu deputata fino al 1963 e sottosegretaria alla Sanità e al Lavoro. Negli stessi anni, dal 1951 al 1958, faceva la sindaca di Albareto: si occupò delle strade, dei trasporti e delle scuole. Per dieci anni presiedette l’Opera nazionale maternità e infanzia. Si ritirò nei primi anni Settanta e tornò a vivere al paese."
     ]
    }
+  ],
+  "frase": {
+   "testo": "Eravamo tutte donne con esperienze e sofferenze proprie, eravamo balzate un po’ in fretta, un po’ di colpo, all’elettorato attivo e all’elettorato passivo, unite nel desiderio di ricostruire la patria devastata.",
+   "dove": "Sulle ventuno costituenti. Riportata dalla “Gazzetta di Parma”"
+  },
+  "letture": [
+   "Nicola Carozza, “Angela Gotelli. Democristiana, costituente, antesignana delle politiche di welfare”, Rubbettino, 2023"
   ]
  },
  {
@@ -1454,13 +1462,14 @@
    "Sindaca"
   ],
   "sintesi": "Casalinga, a 57 anni fu la prima sindaca della Toscana.",
-  "biografia": "Era l’unica donna della lista e raccolse 412 voti, tre meno di Santi Fiacchini, candidato con lei. Il Consiglio scelse lei come sindaca. Durante il mandato si riparò il territorio danneggiato dalla guerra e si riorganizzò il personale del Comune. Porta la sua firma l’atto del 1º gennaio 1948 sull’entrata in vigore della Costituzione. Fece realizzare il monumento ai 14 civili uccisi alla Fontaccia nel 1944. Nel luglio 1949 i consiglieri si dimisero e il Comune fu commissariato. Non ebbe altri incarichi. Dal 2018 la biblioteca del paese porta il suo nome.",
+  "biografia": "Era l’unica donna della lista e raccolse 412 voti, tre meno di Santi Fiacchini, candidato con lei. Il Consiglio scelse lei come sindaca. Durante il mandato si riparò il territorio danneggiato dalla guerra e si riorganizzò il personale del Comune. Porta la sua firma l’atto del 1º gennaio 1948 sull’entrata in vigore della Costituzione. Fece realizzare il monumento ai 14 civili uccisi alla Fontaccia nel 1944. Nel luglio 1949 i consiglieri si dimisero e il Comune fu commissariato. Non ebbe altri incarichi. Dal 2018 la biblioteca del paese porta il suo nome. Nel 2025 la Regione Toscana ha appeso il suo ritratto nella propria sede.",
   "nota": "Per la nomina ArezzoNotizie riporta due date: 24 marzo e 7 aprile 1946. Il Comune ha celebrato l’anniversario il 7 aprile. Resta da controllare il verbale.",
   "fonti": [
    "toscana-carloni",
    "arezzo-carloni",
    "arezzo-80",
-   "avvenire-13"
+   "avvenire-13",
+   "nazione-carloni"
   ],
   "raccolta": "sindache-1946",
   "stato": "dati-verificati"
@@ -1469,9 +1478,9 @@
   "id": "damiani-prampolini",
   "nome": "Elsa",
   "cognome": "Damiani Prampolini",
-  "nascita": "",
-  "morte": "",
-  "luogo": "",
+  "nascita": "1899-04-26",
+  "morte": "1992-10-18",
+  "luogo": "Milano",
   "regione": "Umbria",
   "comune": "Spello",
   "mandato": "Dal 12 agosto 1946 al novembre 1960",
@@ -1481,14 +1490,41 @@
    "Sindaca"
   ],
   "sintesi": "Nominata dal prefetto, poi confermata dal Consiglio: guidò Spello per 14 anni.",
-  "biografia": "Il prefetto la nominò sindaca il 12 agosto 1946. Dopo le elezioni del 10 novembre, il Consiglio comunale la confermò nella seduta del 24, con una maggioranza di socialisti e comunisti. Restò in carica per tre legislature, fino al novembre 1960, e in Consiglio fino al 1964. Le sue amministrazioni intervennero a favore degli indigenti e contro la disoccupazione e seguirono da vicino le associazioni del paese.",
-  "nota": "Le date di nascita e morte non compaiono nelle fonti consultate finora.",
+  "biografia": "A Spello la chiamavano “la medichessa di Milano”. Ci era arrivata alla fine del 1938 per mettere al riparo la famiglia. Ne diventò sindaca e lo rimase quattordici anni.",
+  "nota": "L’Istituto per la storia dell’Umbria contemporanea dà due date di morte: 18 ottobre 1992, a Pisa, nel comunicato del 2016 e 10 ottobre nel catalogo della mostra. Anche gli anni delle riconferme cambiano: 1952 e 1956 nel primo, 1948, 1952 e 1958 nel secondo.",
   "fonti": [
    "isuc-damiani",
-   "avvenire-13"
+   "avvenire-13",
+   "isuc-mostra",
+   "isuc-giornata"
   ],
   "raccolta": "sindache-1946",
-  "stato": "date-mancanti"
+  "stato": "date-mancanti",
+  "capitoli": [
+   {
+    "titolo": "La medichessa",
+    "testo": [
+     "Suo padre, un perito elettrotecnico di Spello, aveva lavorato in Uruguay alla prima centrale elettrica del paese. Pensava che l’università non fosse cosa da donne. Lei si iscrisse a Medicina lo stesso e si laureò nel 1924 a Milano. Due anni dopo sposò Giacomo Prampolini, che cominciava allora la carriera letteraria. Neanche lui era contento che lei esercitasse; lei continuò e aderì alla Società Umanitaria.",
+     "Nel 1938, durante un viaggio in Germania, si convinse che la guerra fosse vicina. Entro la fine dell’anno convinse il marito a trasferirsi in Umbria."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "Non era una militante. Dopo il 25 luglio 1943 accettò di occuparsi degli sfollati, dicendo apertamente che con la caduta di Mussolini l’Italia sarebbe cambiata. All’inizio del 1944 quelle parole le costarono l’arresto e la minaccia della deportazione a Mauthausen."
+    ]
+   },
+   {
+    "titolo": "Quattordici anni in municipio",
+    "testo": [
+     "Il prefetto la nominò sindaca il 12 agosto 1946. Il 10 novembre si votò: il Partito comunista la mise capolista, anche se non era iscritta, ed ebbe 1.967 preferenze su 2.651 votanti. La tessera la prese dopo.",
+     "Le sue amministrazioni aiutarono gli indigenti e cercarono lavoro per i disoccupati. L’invasione dell’Ungheria, nel 1956, la deluse; restò nel partito per non creare scosse in Comune. Lasciò la carica nel 1960 e il Consiglio nel 1964. Dal 2016 la sala consiliare di Spello porta il suo nome."
+    ]
+   }
+  ],
+  "letture": [
+   "Fabiana Abbati, “Una donna alla guida del Comune di Spello: Elsa Damiani Prampolini sindaco (1946–1960)”, tesi di laurea, Università di Perugia, 1999–2000"
+  ]
  },
  {
   "id": "toraldo-serra",
@@ -1614,7 +1650,8 @@
    "governo-1946",
    "sardegnalive-sanna",
    "unione-date",
-   "avvenire-13"
+   "avvenire-13",
+   "unione-sanna-en"
   ],
   "raccolta": "sindache-1946",
   "stato": "dati-verificati"
@@ -1623,9 +1660,9 @@
   "id": "bartoli",
   "nome": "Ninetta",
   "cognome": "Bartoli",
-  "nascita": "1896",
+  "nascita": "1896-09-24",
   "morte": "1978",
-  "luogo": "",
+  "luogo": "Borutta",
   "regione": "Sardegna",
   "comune": "Borutta",
   "mandato": "1946–1958",
@@ -1635,13 +1672,14 @@
    "Sindaca"
   ],
   "sintesi": "Ebbe 332 voti su 372. Portò acqua ed elettricità nelle case di Borutta.",
-  "biografia": "Vicina all’Azione cattolica, fu eletta quasi all’unanimità. Durante la sua amministrazione arrivarono in paese l’acqua potabile e la corrente elettrica, si sistemarono le fogne e si costruirono la scuola elementare e l’asilo. Fondò una cooperativa di pastori per migliorare la produzione dei formaggi. Con denaro proprio contribuì al restauro dell’abbazia di San Pietro di Sorres, dove nel 1955 tornarono i benedettini. Perse le elezioni del 1958 contro Nino Solinas, del suo stesso partito.",
-  "nota": "L’Unione Sarda indica come giorno dell’elezione il 10 marzo 1946 in un articolo e l’11 marzo in un altro. Il luogo di nascita non è documentato nelle fonti consultate.",
+  "biografia": "Di famiglia agiata, studiò a Sassari in collegio e tornò al paese decisa a non sposarsi. Vicina all’Azione cattolica, fu eletta quasi all’unanimità e il giorno dell’insediamento si fece fotografare in costume sardo. Durante la sua amministrazione arrivarono in paese l’acqua potabile e la corrente elettrica, si sistemarono le fogne e si costruirono la scuola elementare e l’asilo. Fondò una cooperativa di pastori per migliorare la produzione dei formaggi. Con denaro proprio contribuì al restauro dell’abbazia di San Pietro di Sorres, dove nel 1955 tornarono i benedettini. Perse le elezioni del 1958 contro Nino Solinas, del suo stesso partito.",
+  "nota": "L’Unione Sarda indica per l’elezione tre date diverse: il 10 marzo, l’11 marzo e l’aprile del 1946.",
   "fonti": [
    "governo-1946",
    "unione-bartoli",
    "unione-date",
-   "avvenire-13"
+   "avvenire-13",
+   "unione-bartoli-2"
   ],
   "raccolta": "sindache-1946",
   "stato": "dati-verificati"
@@ -1876,7 +1914,7 @@
   "attiva": "Roma e Firenze",
   "formazione": "Divisione Giustizia e Libertà; Movimento cristiano sociale",
   "sintesi": "Archivista a Firenze, perse il lavoro per le leggi razziali. Tenne i contatti tra la Resistenza di Roma e quella toscana.",
-  "biografia": "Lavorava all’Archivio di Stato di Firenze. Nel 1939 fu licenziata perché il padre, docente universitario, era ebreo. Trovò posto alla Biblioteca Vaticana, dove conobbe diversi antifascisti cattolici. Dopo l’8 settembre 1943 entrò nella Resistenza con il fratello Enzo. Aiutò militari sbandati e perseguitati, collegò i gruppi toscani e collaborò con Radio CORA, che trasmetteva informazioni agli Alleati. Nel maggio 1944 un uomo si presentò da lei fingendosi un soldato in cerca di rifugio e la fece arrestare insieme alla madre. A Villa Triste la torturarono per giorni senza ottenere nulla. Il 12 giugno fu fucilata a Cercina, sul greto del Mugnone, con altri prigionieri.",
+  "biografia": "Si laureò in Lettere a Firenze e nel 1933 prese il diploma di archivista. Lavorava all’Archivio di Stato. Nel 1939 fu licenziata perché il padre, docente universitario, era ebreo. Giorgio La Pira e il cardinale Elia Dalla Costa parlarono di lei a monsignor Montini, il futuro Paolo VI, che la fece assumere alla Biblioteca Vaticana. Lì conobbe diversi antifascisti cattolici. Dopo l’8 settembre 1943 entrò nella Resistenza con il fratello Enzo. Aiutò militari sbandati e perseguitati, collegò i gruppi toscani e collaborò con Radio CORA, che trasmetteva informazioni agli Alleati. Nel maggio 1944 un uomo si presentò da lei fingendosi un soldato in cerca di rifugio e la fece arrestare insieme alla madre. A Villa Triste la torturarono per giorni senza ottenere nulla. Il 12 giugno fu fucilata a Cercina, sul greto del Mugnone, con altri prigionieri. La scuola per archivisti di Firenze, dove si era diplomata, dal 2005 porta il suo nome.",
   "nota": "La motivazione della medaglia è stata letta nel catalogo dell’ANPI: la pagina del Gruppo delle Medaglie d’oro non è stata ancora trovata.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -1885,7 +1923,8 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "rt-enriques"
+   "rt-enriques",
+   "toscana-plurale"
   ],
   "stato": "dati-verificati"
  },
@@ -1901,7 +1940,7 @@
   "formazione": "Brigata Giustizia e Libertà",
   "battaglia": "Tina",
   "sintesi": "Superò tre volte la linea del fuoco a Firenze per portare ordini. Alla successiva fu presa.",
-  "biografia": "Il padre Giovanni, trentino e amico di Cesare Battisti, insegnava all’università. Lei studiava al Magistero e si arruolò come infermiera volontaria. Dopo l’armistizio procurò medicine, viveri e armi ai partigiani fiorentini e organizzò la fuga all’estero di ebrei e perseguitati politici, viaggiando fino a Milano. Durante la battaglia di Firenze attraversò tre volte le linee per raggiungere il comando d’Oltrarno. Catturata da una pattuglia tedesca e chiusa in una villa, tentò di scappare e fu colpita mentre scavalcava la recinzione. Quella mattina morì anche il padre, che cercava di ottenere uno scambio di prigionieri. Piero Calamandrei la ricordò all’Assemblea Costituente il 4 marzo 1947.",
+  "biografia": "Il padre Giovanni, trentino e amico di Cesare Battisti, insegnava all’università. Lei studiava al Magistero e si arruolò come infermiera volontaria. Dopo l’armistizio procurò medicine, viveri e armi ai partigiani fiorentini e trovò documenti e carte annonarie false a ebrei e perseguitati politici che cercavano di passare in Svizzera. Alcuni li accompagnò di persona nel Nord Italia. Durante la battaglia di Firenze attraversò tre volte le linee per raggiungere il comando d’Oltrarno. Catturata da una pattuglia tedesca e chiusa in una villa, tentò di scappare e fu colpita mentre scavalcava la recinzione. Quella mattina morì anche il padre, che cercava di ottenere uno scambio di prigionieri. Piero Calamandrei la ricordò all’Assemblea Costituente il 4 marzo 1947.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -1910,7 +1949,8 @@
   "fonti": [
    "anpi-decorate",
    "movm-lorenzoni",
-   "anpi-lorenzoni"
+   "anpi-lorenzoni",
+   "toscana-plurale"
   ],
   "stato": "dati-verificati"
  },
@@ -1926,7 +1966,7 @@
   "formazione": "Battaglione “Matteotti”, Brigata Garibaldi “Roveda”",
   "battaglia": "Anty",
   "sintesi": "Modista e pittrice, fu vicecomandante di un battaglione sull’Appennino modenese.",
-  "biografia": "Crebbe a La Spezia, dove il padre ferroviere fu licenziato nel 1923. L’anno dopo lasciò la scuola per lavorare come modista e poi come vetrinista. Suonava la fisarmonica, dipingeva e frequentò un corso all’Accademia di Carrara. Conosceva Sestola perché ci andava a curarsi, e lì cominciò ad aiutare i partigiani. Combatté a Montefiorino. Arrestata mentre cercava un ospedale per un compagno ferito, fu condannata alla deportazione, evase e tornò al suo reparto. La ripresero a Benedello, rimasta senza munizioni. Fu fucilata a Pavullo nel tardo pomeriggio del giorno stesso della condanna. Prima di morire scrisse alla sorella Palmira.",
+  "biografia": "In famiglia la chiamavano Paggetto, in montagna Anty. Era modista e pittrice; diventò vicecomandante di un battaglione partigiano.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -1935,9 +1975,41 @@
   "fonti": [
    "anpi-decorate",
    "movm-marchiani",
-   "anpi-marchiani"
+   "anpi-marchiani",
+   "ul-marchiani-1",
+   "ul-marchiani-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Cappelli, vetrine, colori",
+    "testo": [
+     "Crebbe a La Spezia. Nel 1923 il padre ferroviere fu licenziato e l’anno dopo lei lasciò la scuola. Lavorò come modista e poi come vetrinista. Suonava la fisarmonica, dipingeva e frequentò un corso all’Accademia di Carrara."
+    ]
+   },
+   {
+    "titolo": "“Sono una creatura d’azione”",
+    "testo": [
+     "A Sestola andava per curarsi, e lì cominciò ad aiutare i partigiani. Il 10 agosto 1944 scrisse al fratello Piero che si era unita a una formazione. Gli raccontò le parole del comandante: “donne non mi sarei mai sognato di assumere, ma tu sì”. E spiegò: “l’immobilità non è fatta per me”."
+    ]
+   },
+   {
+    "titolo": "Montefiorino e Benedello",
+    "testo": [
+     "Combatté a Montefiorino. Fu arrestata mentre cercava un ospedale per un compagno ferito e condannata alla deportazione. Evase e tornò al reparto. La ripresero a Benedello, rimasta senza munizioni."
+    ]
+   },
+   {
+    "titolo": "La prigione di Pavullo",
+    "testo": [
+     "Il 26 novembre 1944 scrisse alla sorella: “muoio sicura di aver fatto quanto mi era possibile affinché la libertà trionfasse”. Sotto la firma aggiunse che voleva essere seppellita a Sestola. La fucilarono nel tardo pomeriggio di quello stesso giorno."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Saprò fare il mio dovere, se Iddio mi lascierà il dono della vita sarò felice, se diversamente non piangere e non piangete per me.",
+   "dove": "Lettera al fratello Piero, Sestola, 10 agosto 1944"
+  }
  },
  {
   "id": "marighetto",
@@ -1996,14 +2068,14 @@
   "nome": "Norma",
   "cognome": "Pratelli Parenti",
   "nascita": "1921-06-01",
-  "morte": "1944-06-22",
+  "morte": "1944-06-23",
   "luogo": "Monterotondo Marittimo",
   "regione": "Toscana",
   "attiva": "Massa Marittima",
   "formazione": "3ª Brigata Garibaldi",
-  "sintesi": "Fece seppellire un partigiano lasciato in piazza come monito. Due settimane dopo uccisero lei.",
-  "biografia": "Il padre, muratore, era schedato come socialista. Lei era iscritta all’Azione cattolica e pensò di farsi suora, finché un’operazione al ginocchio cambiò i suoi progetti. Sposò Mario Pratelli nel marzo del 1943; il figlio Alberto Mario nacque a dicembre, quando il marito era già in contatto con i partigiani. A Massa Marittima raccolse informazioni e rifornimenti, nascose ebrei e ricercati e indicò la strada della montagna a chi fuggiva. L’8 giugno 1944, con altre donne, si occupò della sepoltura di Guido Radi, il cui corpo era stato esposto davanti al Duomo. La notte del 22 giugno, a pochi giorni dalla liberazione della zona, fu portata via dalla trattoria della madre e uccisa.",
-  "nota": "Il cognome di nascita è Parenti, Pratelli quello del marito. Le fonti usano entrambe le forme.",
+  "sintesi": "Fece seppellire un partigiano lasciato in piazza come monito. Sei settimane dopo uccisero lei.",
+  "biografia": "Nella trattoria di famiglia, a Massa Marittima, convinceva i soldati tedeschi a disertare. Aveva ventitré anni e un bambino di sei mesi.",
+  "nota": "Il cognome di nascita è Parenti, Pratelli quello del marito. Per la morte seguiamo la deposizione della madre e il volume degli istituti storici toscani (23 giugno); altre fonti indicano il 22. La sepoltura di Guido Radi è di maggio per lo stesso volume e per “Avvenire”; altre biografie la collocano a giugno.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2011,9 +2083,44 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "movm-parenti"
+   "movm-parenti",
+   "toscana-plurale",
+   "avvenire-parenti"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il ginocchio e il matrimonio",
+    "testo": [
+     "Il padre, muratore, era schedato come socialista. Lei era iscritta all’Azione cattolica e pensò di farsi suora, finché un’operazione al ginocchio cambiò i suoi progetti. Nel marzo 1943 sposò Mario Pratelli. Il figlio Alberto Maria nacque a dicembre, quando il marito era già in contatto con i partigiani."
+    ]
+   },
+   {
+    "titolo": "La carrozzina",
+    "testo": [
+     "Distribuiva volantini e portava viveri e armi. Si muoveva a piedi e di giorno, spesso con il carico nascosto nella carrozzina del bambino. Diede rifugio a ricercati, ebrei e disertori."
+    ]
+   },
+   {
+    "titolo": "Guido Radi",
+    "testo": [
+     "L’8 maggio 1944 il partigiano Guido Radi fu torturato e ucciso, e il corpo lasciato nella piazza del Duomo. Seppellirlo era vietato. Norma e altre donne lo ricomposero e gli fecero il funerale. In paese tutti sapevano chi era stato."
+    ]
+   },
+   {
+    "titolo": "La notte del 23 giugno",
+    "testo": [
+     "Verso le dieci di sera una decina di soldati tedeschi bussò alla trattoria e chiese di lei. Portarono via anche la madre, Roma Camerini, che rilasciarono poco dopo. Norma fu uccisa fuori città. Il giorno dopo gli americani entrarono a Massa Marittima."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non sono in grado di sapere per quale motivo la detta mia figlia sia stata fucilata.",
+   "dove": "La madre, Roma Camerini, ai carabinieri di Massa Marittima, 20 ottobre 1944"
+  },
+  "letture": [
+   "Antonella Cocolli, Nadia Pagni, Anna Rita Tiezzi, “Norma Parenti. Testimonianze e memorie”, Effigi, 2014"
+  ]
  },
  {
   "id": "rosani",
@@ -2061,7 +2168,8 @@
   "fonti": [
    "anpi-decorate",
    "movm-rossi-modesta",
-   "anpi-rossi-modesta"
+   "anpi-rossi-modesta",
+   "toscana-plurale"
   ],
   "stato": "dati-verificati"
  },
@@ -2104,8 +2212,8 @@
   "formazione": "Gruppo di Manfredo Bertini, missione “Rosa”",
   "battaglia": "Rosa",
   "sintesi": "Con una radio nascosta nel bagaglio fece arrivare 65 lanci di rifornimenti ai partigiani toscani.",
-  "biografia": "Diplomata maestra, lavorava in banca. Il 14 settembre 1943 partì da Viareggio per cercare gli Alleati e in due settimane passò il fronte, in Irpinia. I servizi americani la addestrarono e le affidarono la missione “Rosa”: sbarcata sulla costa toscana, il 19 gennaio 1944 era di nuovo a casa con la ricetrasmittente. Il primo radiotelegrafista non fece il suo lavoro e lei andò a Milano a procurarsene un altro, Mario Robello. Insieme trasmisero oltre trecento messaggi. Il 2 luglio i tedeschi scoprirono la postazione: i due distrussero i codici e fuggirono, poi ripresero a trasmettere dalla Lunigiana. Dopo la guerra si sposarono.",
-  "nota": "Il catalogo dell’ANPI indica l’addestramento a Taranto e lo sbarco vicino a Orbetello. ResistenzaToscana scrive Napoli e Castiglione della Pescaia. Della morte le fonti danno solo il mese.",
+  "biografia": "Minuta e claudicante per una poliomielite, sembrava la persona meno sospetta. Attraversò il fronte e tornò con una radio che fece arrivare 65 lanci di rifornimenti.",
+  "nota": "Il volume degli istituti storici toscani e il catalogo dell’ANPI indicano l’addestramento a Taranto e lo sbarco vicino a Orbetello; ResistenzaToscana scrive Napoli e Castiglione della Pescaia. La radio fu scoperta il 2 luglio secondo il rapporto di Vera Vassalle, il 12 secondo il profilo pubblicato nello stesso volume. Della morte le fonti danno solo il mese.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2115,9 +2223,41 @@
    "anpi-decorate",
    "rt-vassalle",
    "movm-vassalle",
-   "anpi-vassalle"
+   "anpi-vassalle",
+   "toscana-plurale"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In treno verso gli Alleati",
+    "testo": [
+     "Terza di quattro figli, si era diplomata maestra a Pisa. Per continuare a studiare mancavano i soldi e trovò posto in banca. Dopo l’8 settembre 1943 il gruppo del cognato Manfredo Bertini aveva bisogno di armi e di un contatto con gli Alleati. Scelsero lei. Partì da Viareggio il 14 settembre e in due settimane passò le linee."
+    ]
+   },
+   {
+    "titolo": "La valigetta",
+    "testo": [
+     "I servizi segreti americani la addestrarono. Nel gennaio 1944 sbarcò di nascosto sulla costa toscana e il 19 era di nuovo a Viareggio, con una ricetrasmittente in una valigetta. Il primo radiotelegrafista non sapeva fare il suo lavoro. Andò a Milano a trovarne un altro, Mario Robello, detto Santa."
+    ]
+   },
+   {
+    "titolo": "Radio Rosa",
+    "testo": [
+     "Insieme inviarono oltre trecento messaggi. Lei raccoglieva a Viareggio le informazioni degli agenti: mappe delle fortificazioni, depositi, movimenti di truppe. Fece preparare quattordici campi per i paracadute.",
+     "Il 2 luglio 1944 i tedeschi circondarono la casa da cui Robello stava trasmettendo. Lui si aprì la strada sparando. Lei guardava dalla finestra di una casa vicina e fuggì con tutti i documenti. In settembre li consegnò agli Alleati."
+    ]
+   },
+   {
+    "titolo": "Di nuovo maestra",
+    "testo": [
+     "Dopo la guerra sposò Robello. Andarono a vivere a Cavi di Lavagna, dove insegnò alle elementari e fece politica nel Partito comunista. Nel 1946 ebbe la Medaglia d’oro."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io intanto ero riuscita a fuggire, portando con me tutta la documentazione inerente al servizio.",
+   "dove": "Rapporto alle autorità alleate, Siena, 14 settembre 1944"
+  }
  },
  {
   "id": "versari",
