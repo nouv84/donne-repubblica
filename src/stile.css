@@ -67,3 +67,19 @@ path.m0{fill:light-dark(#e9e8dc,#2a2e20)}path.m1{fill:light-dark(#ffe58a,#4a4a1a
 .presenta>div{display:flex;flex-direction:column;align-items:flex-start}.testa .credito{font-size:14px;line-height:1.4;margin-top:auto;padding-top:14px;overflow-wrap:anywhere}
 .mini{float:right;width:76px;height:95px;object-fit:cover;object-position:50% 20%;border-radius:4px;margin:2px 0 6px 16px;background:var(--riga)}#lista article{display:flow-root}
 @media(max-width:560px){.presenta,.presenta.piccola{grid-template-columns:116px minmax(0,1fr);gap:16px}.presenta h1{font-size:34px}.presenta p{font-size:17px}.presenta .credito{font-size:13px}}
+
+.casa .band{padding-bottom:26px}.casa nav{margin-bottom:clamp(20px,3vw,40px)}
+.casa h1{font-size:clamp(60px,10.6vw,134px);line-height:.92;letter-spacing:-.01em}
+.invito{display:flex;flex-wrap:wrap;gap:18px 48px;align-items:center;justify-content:space-between;margin-top:18px}.invito p:first-child{font-size:20px;max-width:54ch}
+.tasti{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:700;align-items:center}.tasti a{min-height:48px;display:inline-flex;align-items:center}
+.tasti a:first-child{background:var(--ink);color:var(--sole);text-decoration:none;padding:8px 20px;border-radius:4px}
+.casa nav b a{font-size:0;gap:0}.casa .marchio{width:84px;height:72px}
+.volti{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr))}
+.volti a{display:block;height:100%;padding:0 6px 10px 10px;text-decoration:none;font-size:14px;line-height:1.25;font-weight:700;overflow-wrap:break-word}
+.posa{display:block;margin:0 -6px 7px -10px;background:#ffd34d;isolation:isolate;overflow:hidden}.volti li:nth-child(3n+2) .posa{background:#fff3bd}.volti li:nth-child(3n) .posa{background:#cbdc8c}
+.posa img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;filter:grayscale(1) brightness(1.12);mix-blend-mode:multiply}
+.volti a:hover .posa img,.volti a:focus-visible .posa img{filter:none;mix-blend-mode:normal}.volti a:focus-visible{outline-offset:-3px}
+.crediti{max-width:none;padding:4px max(5vw,16px) 14px;font-size:14px}
+.aula{--seggio:#5f7d3c;--eletta:#ffd22e;--ink:#fbf8e2}
+@media(max-width:1000px){.volti{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:560px){.volti{grid-template-columns:repeat(3,minmax(0,1fr))}.volti li:nth-child(even){display:none}.casa nav{gap:0 20px}.invito p:first-child{font-size:18px}}
