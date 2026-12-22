@@ -11880,7 +11880,7 @@
   "nome": "Angela Eugenia",
   "cognome": "Nonnis",
   "nascita": "1958-12-30",
-  "vivente": true,
+  "morte": "2019-05-11",
   "luogo": "Desulo",
   "nataIn": "Sardegna",
   "regione": "Sardegna",
@@ -11893,13 +11893,14 @@
    "Assessora"
   ],
   "sintesi": "Medica, lasciò il Comune di Oristano per la giunta regionale.",
-  "biografia": "Lavorò al nuovo piano urbanistico, su cui la maggioranza si divise. Nell’estate del 2011 il tribunale amministrativo annullò la giunta regionale sarda perché mancavano le donne. Il presidente Ugo Cappellacci ne chiamò tre: a lei affidò i Lavori pubblici. Annunciando le dimissioni si disse «non particolarmente felice» di andare a Cagliari, ma promise la stessa «caparbietà» con cui aveva fatto la sindaca.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "biografia": "Lavorò al nuovo piano urbanistico, su cui la maggioranza si divise. Nell’estate del 2011 il tribunale amministrativo annullò la giunta regionale sarda perché mancavano le donne. Il presidente Ugo Cappellacci ne chiamò tre: a lei affidò i Lavori pubblici. Annunciando le dimissioni si disse «non particolarmente felice» di andare a Cagliari, ma promise la stessa «caparbietà» con cui aveva fatto la sindaca. Morì a Milano a sessant’anni. Nel novembre del 2020 Oristano le ha intitolato l’hospice.",
   "fonti": [
    "min-2007",
    "bl-nonnis",
    "bl-nonnis2",
-   "us-nonnis"
+   "us-nonnis",
+   "ansa-nonnis",
+   "orn-nonnis"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -15502,8 +15503,8 @@
    "Deputata",
    "Parlamento europeo"
   ],
-  "sintesi": "Secondo il marito, il nome Lega lo inventò lei.",
-  "biografia": "Insegnante laureata in pedagogia, fu eletta alla Camera nel 1994 e sedette anche al Parlamento europeo. Pochi mesi dopo il voto lasciò il gruppo della Lega Nord. Il marito è Franco Rocchetta, fondatore della Liga veneta. Nel 2025 ha raccontato che Umberto Bossi voleva chiamare il nuovo partito Alleanza Nord e che fu lei a proporre Lega Nord.",
+  "sintesi": "Eletta alla Camera nel 1994, sedette anche al Parlamento europeo.",
+  "biografia": "Era insegnante, laureata in pedagogia. Pochi mesi dopo il voto lasciò il gruppo della Lega Nord. Il marito è Franco Rocchetta, fondatore della Liga veneta. Nel 2025 ha raccontato che Umberto Bossi voleva chiamare il nuovo partito Alleanza Nord e che fu lei a proporre Lega Nord.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Le date del mandato europeo sono da verificare.",
   "fonti": [
    "ene-marin",
@@ -19301,7 +19302,7 @@
    "Deputata"
   ],
   "sintesi": "Prima nella Cgil, poi con l’associazione Emily, ha lavorato per portare le donne in politica.",
-  "biografia": "Marchigiana di nascita, è stata eletta in Parlamento tre volte, la prima con i Democratici di sinistra. Al Senato fu segretaria della commissione Bilancio e poi, dal 2012, vicepresidente. Nel 2021, quando il marito Antonio Bassolino volle ricandidarsi a sindaco di Napoli, ha raccontato che lei e i figli fecero “non poca resistenza”. In quell’intervista osservò che i candidati erano tutti maschi: “un vero ritorno al passato”.",
+  "biografia": "Marchigiana di nascita, è stata eletta in Parlamento tre volte, la prima con i Democratici di sinistra. Al Senato fu segretaria della commissione Bilancio e poi, dal 2012, vicepresidente. Nel 2021, quando il marito Antonio Bassolino volle ricandidarsi a sindaco di Napoli, commentò la campagna in un’intervista. Osservò che i candidati erano tutti maschi: “un vero ritorno al passato”.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22725",
@@ -19700,7 +19701,7 @@
    "Deputata"
   ],
   "sintesi": "Giornalista, arrivò a Montecitorio a trentadue anni.",
-  "biografia": "Laureata in lettere e filosofia, in due anni presentò o firmò 44 proposte di legge. Poi lavorò alla Rai. Portò l’azienda in tribunale per una dequalificazione, e nel novembre 2016 il giudice del lavoro di Milano le diede ragione.",
+  "biografia": "Laureata in lettere e filosofia, in due anni presentò o firmò 44 proposte di legge. Poi lavorò alla Rai.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "f36-faverio"
@@ -22184,6 +22185,244 @@
    "brianza-mancuso",
    "ddl-39062"
   ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rizza",
+  "nome": "Antonietta",
+  "cognome": "Rizza",
+  "nascita": "1955-03-22",
+  "vivente": true,
+  "luogo": "Palazzolo Acreide",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 1994 al 2001",
+  "gruppo": "Partito Democratico della Sinistra, poi Democratici di Sinistra",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "La legge del 1998 contro lo sfruttamento sessuale dei minori porta la sua prima firma.",
+  "biografia": "Dirigente d’azienda, sedette per due legislature nella commissione Attività produttive. Il 9 maggio 1996, primo giorno della legislatura, depositò un articolo da aggiungere al codice penale per punire chi sfrutta sessualmente i minori. Il testo passò più volte fra Camera e Senato e diventò la legge 269 del 3 agosto 1998, che considera la prostituzione, la pornografia e il turismo sessuale con i minori nuove forme di schiavitù. Propose anche di cancellare dall’elenco dei protesti chi aveva pagato i propri debiti: la sua proposta confluì nella legge 235 del 2000.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-290",
+   "ddl-293",
+   "ddl-1251"
+  ],
+  "camera": "https://storia.camera.it/deputato/antonietta-rizza-19550322",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carazzi",
+  "nome": "Maria",
+  "cognome": "Carazzi",
+  "nascita": "1943-05-28",
+  "vivente": true,
+  "luogo": "Como",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1994 al 2001",
+  "gruppo": "Rifondazione comunista, poi gruppo Comunista",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Docente universitaria, per cinque anni fu segretaria della commissione Bilancio.",
+  "biografia": "Laureata in lettere, lavorò sui conti dello Stato per due legislature. Dal 1996 fu anche nella giunta che controlla le elezioni e vicepresidente del suo gruppo. Quando la legislatura finì aveva presentato o firmato 78 progetti di legge. Fra i testi che sottoscrisse ci sono quelli sul riordino del Consiglio nazionale delle ricerche, sull’obiezione di coscienza e sul voto degli italiani all’estero.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-1908",
+   "ddl-1255",
+   "ddl-3541"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-carazzi-19430528",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santandrea",
+  "nome": "Daniela",
+  "cognome": "Santandrea",
+  "nascita": "1958-04-07",
+  "vivente": true,
+  "luogo": "Faenza",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1996 al 2001",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese fondi per il Museo delle ceramiche di Faenza, la sua città.",
+  "biografia": "Dipendente di un’azienda privata, alla Camera fece parte della commissione Cultura e di quella per l’infanzia. In cinque anni presentò o firmò 342 progetti di legge. Alcuni riguardavano la sua terra: il museo faentino nel 1997, la villa romana di Russi nel 2000. Nel 1999 propose uno statuto di autonomia per le province di Ravenna e di Bologna.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-4426",
+   "ddl-12527",
+   "ddl-6186"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-santandrea-19580407",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gambato",
+  "nome": "Franca",
+  "cognome": "Gambato",
+  "nascita": "1969-08-31",
+  "vivente": true,
+  "luogo": "Mirano",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1996 al 2001",
+  "gruppo": "Lega Nord, poi gruppo misto",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta a ventisei anni, quando era ancora studentessa universitaria.",
+  "biografia": "Lavorò nella commissione Giustizia, poi agli Esteri, e per qualche mese in quella per l’infanzia. Nel settembre 1998 lasciò il gruppo della Lega Nord. Propose di permettere l’adozione anche a chi non è sposato, di vietare il fumo nei locali pubblici e di regolare le “casse peote”, le associazioni di risparmio fra amici.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-5148",
+   "ddl-3116",
+   "ddl-5149"
+  ],
+  "camera": "https://storia.camera.it/deputato/franca-gambato-19690831",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santoli",
+  "nome": "Emiliana",
+  "cognome": "Santoli",
+  "nascita": "1941-04-25",
+  "vivente": true,
+  "luogo": "Bolognano",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 1996 al 2001",
+  "gruppo": "Rifondazione comunista, poi gruppo Comunista",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Logopedista, entrò alla Camera a legislatura iniziata, nel luglio del 1996.",
+  "biografia": "Aveva un diploma universitario in ortofrenia e logopedia, il lavoro di chi aiuta a parlare meglio, ed era in pensione. Prese il posto di Lucio Manisco. Cambiò più commissioni: Trasporti, Cultura, Bilancio. Firmò con altri le proposte per dare in prestito i libri alle superiori e per limitare l’inquinamento luminoso, che nasconde le stelle.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "camera-gruppo-com13",
+   "ddl-2529",
+   "ddl-1133"
+  ],
+  "camera": "https://storia.camera.it/deputato/emiliana-santoli-19410425",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piloni",
+  "nome": "Ornella",
+  "cognome": "Piloni",
+  "nascita": "1947-04-08",
+  "morte": "2023-08-28",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 1996 al 2006",
+  "gruppo": "Partito Comunista Italiano, poi Democratici di Sinistra",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Quattordicesima legislatura (2001–2006)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Consigliera comunale a Milano, poi senatrice e sottosegretaria al Lavoro.",
+  "biografia": "Fu eletta in Consiglio comunale nel 1990 con il Pci. In Senato si occupò di lavoro e previdenza per due legislature: dal 2001 al 2006 fu vicepresidente della commissione. Fra il 1996 e il 2000 fu segretaria della commissione che vigila sulla Rai. Nel governo Amato, fra il 2000 e il 2001, fu sottosegretaria al Lavoro. Firmò un testo sulla diagnosi precoce della sordità nei bambini.",
+  "fonti": [
+   "senato-3849",
+   "gov-amato2",
+   "exc-milano",
+   "ddl-10395"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "perugia",
+  "nome": "Maria Cristina",
+  "cognome": "Perugia",
+  "nascita": "1952-09-03",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2006 al 2008",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Quindicesima legislatura (2006–2008)",
+   "Deputata"
+  ],
+  "sintesi": "Architetta, alla Camera si occupò di case e di centri storici.",
+  "biografia": "Dirigente di partito, entrò in carica il 21 aprile 2006. Nella commissione Ambiente e lavori pubblici seguì soprattutto la casa: nel dicembre del 2006 parlò in aula sulla legge per chi rischiava di restare senza alloggio, nell’ottobre del 2007 sul recupero dei centri storici. Firmò le proposte del suo gruppo per riscrivere le regole degli affitti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "leg15-301522",
+   "ddl-25685",
+   "ddl-25736"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-cristina-perugia-19520903",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valetto-bitelli",
+  "nome": "Maria Pia",
+  "cognome": "Valetto Bitelli",
+  "nascita": "1964-12-05",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1996 al 2001",
+  "gruppo": "Popolari e democratici - L’Ulivo",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Propose un marchio per riconoscere i prodotti fatti senza il lavoro dei bambini.",
+  "biografia": "Imprenditrice, laureata in lettere moderne, entrò alla Camera a trentun anni. Per tutta la legislatura fece parte della commissione Lavoro e dal novembre 1998 anche di quella per l’infanzia. Il marchio etico è del marzo 1999. Firmò inoltre le proposte per il Museo del cinema della sua Torino e per insegnare la storia locale alle medie.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-5957",
+   "ddl-532",
+   "ddl-2454"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-pia-valetto-bitelli-19641205",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-luca-anna-maria",
+  "nome": "Anna Maria",
+  "cognome": "De Luca",
+  "nascita": "1950-05-14",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1996 al 2001",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di cambiare l’articolo 51 della Costituzione per favorire l’accesso delle donne alle cariche elettive.",
+  "biografia": "Presentò la proposta sull’articolo 51 nel settembre 1999 e una seconda nel febbraio 2001. Lavorò nella commissione Lavoro, poi in quella Finanze, e fu vicepresidente del comitato che controllava l’accordo di Schengen. Nel marzo 1999 depositò tre testi con incentivi al lavoro delle donne: per la formazione, per le assunzioni e per chi lavora in proprio. Un altro riguardava la maternità delle lavoratrici autonome.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-6471",
+   "ddl-13092",
+   "ddl-5918",
+   "ddl-6074"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-maria-de-luca-19500514",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }
