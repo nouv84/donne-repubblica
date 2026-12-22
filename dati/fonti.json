@@ -4633,5 +4633,445 @@
   "titolo": "Morta l’ex senatrice Adriana Pasquali, 22 aprile 2020",
   "ente": "ANSA",
   "url": "https://www.ansa.it/trentino/notizie/2020/04/22/morta-lex-senatrice-adriana-pasquali_fd6e1e3f-5ce0-4232-b2ad-d4c257090d9d.html"
+ },
+ "fpa-sasso": {
+  "titolo": "Alba Sasso, profilo",
+  "ente": "Forum PA",
+  "url": "https://www.forumpa.it/archivio/speaker/12257-alba-sasso/"
+ },
+ "cidi-sasso": {
+  "titolo": "Per un’idea condivisa di scuola e di futuro, 8 marzo 2021",
+  "ente": "Cidi",
+  "url": "https://www.cidi.it/articoli/primo-piano/idea-condivisa-scuola-futuro"
+ },
+ "ts-sasso": {
+  "titolo": "Alba Sasso: le prove Invalsi sono utili alle scuole",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/alba-sasso-le-prove-invalsi-sono-utili-alle-scuole"
+ },
+ "ar-leone": {
+  "titolo": "La rivoluzione delle poltrone",
+  "ente": "L’Arena",
+  "url": "https://www.larena.it/argomenti/la-rivoluzione-delle-poltrone-confermato-solo-paternoster-1.2928948"
+ },
+ "senato-17692": {
+  "titolo": "Beatrice Magnolfi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17692"
+ },
+ "k4b-magnolfi": {
+  "titolo": "Who is who: Beatrice Magnolfi, 17 maggio 2006",
+  "ente": "Key4biz",
+  "url": "https://www.key4biz.it/Players-Who-is-who-M-Magnolfi-Beatrice-160586/57189/"
+ },
+ "na-magnolfi": {
+  "titolo": "Beatrice Magnolfi alla guida del Politeama, 9 luglio 2020",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/prato/cronaca/beatrice-magnolfi-alla-guida-del-politeama-eirtxuso"
+ },
+ "spi-motta": {
+  "titolo": "Motta Carmen, archivio della memoria",
+  "ente": "Spi Cgil Parma",
+  "url": "https://www.spiparma.it/archiviomemoria/scheda/Motta_Carmen/index.php"
+ },
+ "isrec-motta": {
+  "titolo": "Organismi direttivi",
+  "ente": "Istituto storico della Resistenza di Parma",
+  "url": "https://www.istitutostoricoparma.it/istituto/organismi-direttivi"
+ },
+ "gn-lussana": {
+  "titolo": "Giustizia tributaria, Lussana presidente dell’organo di autogoverno, 14 novembre 2023",
+  "ente": "Giustizia News24",
+  "url": "https://www.giustizianews24.it/2023/11/14/giustizia-tributaria-lex-deputato-lussana-presidente-dellorgano-di-autogoverno-ferri-e-tuccillo-i-vice/"
+ },
+ "post-moroni": {
+  "titolo": "La trentaquattresima, 5 agosto 2010",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2010/08/05/chiara-moroni/"
+ },
+ "senato-17846": {
+  "titolo": "Dorina Bianchi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17846"
+ },
+ "qs-bianchi": {
+  "titolo": "Le biografie dei “sanitari” eletti alla Camera",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=16533"
+ },
+ "mic-bianchi": {
+  "titolo": "Il sottosegretario Bianchi alla tavola rotonda con i Cavalieri del turismo",
+  "ente": "Ministero della Cultura",
+  "url": "https://cultura.gov.it/comunicato/sottosegretario-bianchi-stasera-alla-tavola-rotonda-con-i-cavalieri-del-turismo"
+ },
+ "sl-deiana": {
+  "titolo": "È morta Elettra Deiana, 4 febbraio 2023",
+  "ente": "Sardegna Live",
+  "url": "https://www.sardegnalive.net/news/politica/408930/e-morta-elettra-deiana-fratoianni-dirigente-comunista-intellettuale-femminista-e-amica"
+ },
+ "mo-deiana": {
+  "titolo": "Morta Elettra Deiana, pacifista e femminista",
+  "ente": "Il Mondo",
+  "url": "https://ilmondo-rivista.it/elettra-deiana/"
+ },
+ "crs-deiana": {
+  "titolo": "La rivoluzione dell’esistenza di Elettra Deiana",
+  "ente": "Centro per la riforma dello Stato",
+  "url": "https://centroriformastato.it/la-rivoluzione-dellesistenza-di-elettra-deiana/"
+ },
+ "rr-deiana": {
+  "titolo": "Elettra Deiana, un ricordo, 1000 ricordi",
+  "ente": "Rosa Rossa",
+  "url": "https://www.rosarossaonline.it/2023/02/04/elettra-deiana-un-ricordo-1000-ricordi/"
+ },
+ "epp-mazzoni": {
+  "titolo": "Erminia Mazzoni",
+  "ente": "Gruppo PPE, Parlamento europeo",
+  "url": "https://www.eppgroup.eu/who-we-are/our-members/erminia-mazzoni"
+ },
+ "cec-bimbi": {
+  "titolo": "A casa di Elena Cornaro, 24 novembre 2020",
+  "ente": "Centro Elena Cornaro, Università di Padova",
+  "url": "https://centroelenacornaro.unipd.it/sites/centroelenacornaro.unipd.it/files/A%20casa%20di%20Elena%20Cornaro_seminario%20Bimbi_24%20novembre%202020.pdf"
+ },
+ "cnr-bimbi": {
+  "titolo": "Franca Bimbi, curriculum",
+  "ente": "Consiglio nazionale delle ricerche",
+  "url": "https://www.urp.cnr.it/copertine/formazione/form_concorsi/concorsi2013/CV_364_172/CV_364_172_Franca_Bimbi.pdf"
+ },
+ "qs-martini": {
+  "titolo": "Intervista a Francesca Martini",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/intervista-a-martini-lega-la-priorit-risolvere-le-voragini-delle-regioni-in-deficit/"
+ },
+ "blitz-carlucci": {
+  "titolo": "Margherita di Savoia, Gabriella Carlucci: “Il popolo mi vuole sindaco”, 12 marzo 2010",
+  "ente": "Blitz Quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/gabriella-carlucci-margherita-di-savoia-281859"
+ },
+ "dilei-carlucci": {
+  "titolo": "Che fine ha fatto Gabriella Carlucci",
+  "ente": "DiLei",
+  "url": "https://dilei.it/vip/che-fine-ha-fatto-gabriella-carlucci/525363/"
+ },
+ "ml-mondello": {
+  "titolo": "Gabriella Mondello presenta “Una prof al Rischiatutto”, 3 dicembre 2026",
+  "ente": "Mentelocale",
+  "url": "https://www.mentelocale.it/genova/149557-gabriella-mondello-presenta-una-prof-al-rischiatutto.htm"
+ },
+ "ib-reduzzi": {
+  "titolo": "L’onorevole Giuliana Reduzzi, 2005",
+  "ente": "Infobergamo",
+  "url": "http://www.infobergamo.it/bergamo/articoli/2005/8reduzz1.htm"
+ },
+ "eco-reduzzi": {
+  "titolo": "Ponte San Pietro, torna Giuliana Reduzzi, 29 maggio 2006",
+  "ente": "L’Eco di Bergamo",
+  "url": "https://www.ecodibergamo.it/stories/cronaca/29_PonteSanPietro/"
+ },
+ "gi-mascia": {
+  "titolo": "È morta la ex deputata Graziella Mascia, 11 marzo 2018",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/legnano/cronaca/graziella-mascia-morta-69021720"
+ },
+ "mi-mascia": {
+  "titolo": "Addio a Graziella Mascia, militante politica al servizio degli esclusi",
+  "ente": "Micciacorta",
+  "url": "https://www.micciacorta.it/2018/03/24256/"
+ },
+ "mt-bertolini": {
+  "titolo": "Consiglio superiore della magistratura, scelti i modenesi Aimi e Bertolini, 17 gennaio 2023",
+  "ente": "ModenaToday",
+  "url": "https://www.modenatoday.it/politica/aimi-bertolitni-consiglio-superiore-magistratura-2023.html"
+ },
+ "gr-bertolini": {
+  "titolo": "I modenesi Aimi e Bertolini verso il Csm, 17 gennaio 2023",
+  "ente": "Gazzetta di Reggio",
+  "url": "https://www.gazzettadireggio.it/speciale/2023/01/17/news/i-modenesi-enrico-aimi-e-isabella-bertolini-verso-il-consiglio-superiore-della-magistratura-1.100225138"
+ },
+ "rer-zanotti": {
+  "titolo": "Consiglio regionale, quinta legislatura",
+  "ente": "Regione Emilia-Romagna",
+  "url": "https://www.regione.emilia-romagna.it/storia/v-legislatura/consiglio-regionale"
+ },
+ "po-milanato": {
+  "titolo": "Presentata la lista di Forza Italia, 29 aprile 2017",
+  "ente": "PadovaOggi",
+  "url": "https://www.padovaoggi.it/politica/elezioni/amministrative-2017-padova-lista-forza-italia-massimo-bitonci-29-apriule-2017.html"
+ },
+ "mp-milanato": {
+  "titolo": "Inaugurata la sede di Forza Italia, 11 febbraio 2018",
+  "ente": "Il Mattino di Padova",
+  "url": "https://mattinopadova.gelocal.it/padova/cronaca/2018/02/11/news/inaugurata-la-sede-di-forza-italia-1.16464898"
+ },
+ "eco-zanella": {
+  "titolo": "L’isola di Sant’Andrea rimanga di proprietà demaniale",
+  "ente": "Ecoseven",
+  "url": "https://www.ecoseven.net/?p=200012"
+ },
+ "cam-zanella": {
+  "titolo": "Luana Zanella, XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-300469"
+ },
+ "ti-genazzano": {
+  "titolo": "Storico delle elezioni comunali di Genazzano",
+  "ente": "Tuttitalia",
+  "url": "https://www.tuttitalia.it/lazio/95-genazzano/storico-elezioni-comunali/"
+ },
+ "cl-coluccini": {
+  "titolo": "I nostri paesi, febbraio 2004",
+  "ente": "Controluce",
+  "url": "https://www.controluce.it/notizie-old-html/giornali/a13n02/13-inostripaesi.htm"
+ },
+ "mir-provera": {
+  "titolo": "Fare la differenza: l’Intercategoriale donne di Torino 1975–1986, le testimonianze",
+  "ente": "Mirafiori, accordi e lotte",
+  "url": "https://www.mirafiori-accordielotte.org/wp-content/uploads/2012/12/testimonianze-intercategoriale.pdf"
+ },
+ "spi-provera": {
+  "titolo": "Eletta la nuova segreteria, 27 febbraio 2019",
+  "ente": "Spi Cgil Torino",
+  "url": "https://www.spicgiltorino.it/news/eletta-la-nuova-segreteria-dello-spi-cgil-torino/"
+ },
+ "ro-dantona": {
+  "titolo": "Incontro con Olga D’Antona, gennaio 2007",
+  "ente": "Ristretti Orizzonti",
+  "url": "http://www.ristretti.it/interviste/incontri/antona.htm"
+ },
+ "qn-tangheroni": {
+  "titolo": "Patrizia Paoletti Tangheroni nello staff di Conti, 16 agosto 2018",
+  "ente": "QuiNews Pisa",
+  "url": "https://www.quinewspisa.it/pisa-patrizia-paoletti-tangheroni-nello-staff-sindaco-michele-conti.htm"
+ },
+ "av-tangheroni": {
+  "titolo": "Sul ritardo del volo Alitalia Roma-Pisa",
+  "ente": "Avionews",
+  "url": "https://www.avionews.it/item/33738-patrizia-paoletti-tangheroni-fi-su-ritardo-volo-alitalia-roma-pisa.html"
+ },
+ "eui-baldi": {
+  "titolo": "Baldi, Monica",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/isaar/662"
+ },
+ "eui-baldi-carte": {
+  "titolo": "Deposito dei documenti privati di Monica Baldi, 20 luglio 2020",
+  "ente": "Istituto universitario europeo",
+  "url": "https://www.eui.eu/Research/ArchivesHistoriquesDeUE/Nouveautes/2020/07-20-Deposito-dei-documenti-privati-dellex-deputata-europea-Monica-Baldi"
+ },
+ "mae-sereni": {
+  "titolo": "Marina Sereni, biografia",
+  "ente": "Ministero degli Affari esteri",
+  "url": "https://www.esteri.it/mae/resource/doc/2019/10/allegato_a_biografia_marina_sereni_sito_maeci.pdf"
+ },
+ "sky-sereni": {
+  "titolo": "Sereni: non mi candido, è la scelta giusta, 1 agosto 2022",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/perugia/2022/08/01/elezioni-sereni-non-mi-candido-e-la-scelta-giusta"
+ },
+ "blitz-ottone": {
+  "titolo": "Morta Rosella Ottone, ex parlamentare e dirigente Cna, 14 novembre 2011",
+  "ente": "Blitz Quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/morta-rosella-ottone-ex-parlamentare-pd-e-dirigente-cna-1016486"
+ },
+ "senato-17751": {
+  "titolo": "Silvana Pisa, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17751"
+ },
+ "dis-pisa": {
+  "titolo": "Stop alle cluster bomb?",
+  "ente": "Rete italiana per il disarmo",
+  "url": "http://www.disarmo.org/rete/a/24118.html"
+ },
+ "fic-pisa": {
+  "titolo": "L’intervento della senatrice Pisa sul caso Visco-Speciale",
+  "ente": "Ficiesse",
+  "url": "http://www.ficiesse.it/home-page/1598/l%E2%80%99intervento-in-aula-della-senatrice-silvana-pisa-nel-dibattito-sul-caso-viscospeciale_-la-frustrazione-e-il-disagio-dei-militari-va-risolto-con-una-riforma-innovativa-della-rappresentanza-militare"
+ },
+ "senato-17715": {
+  "titolo": "Simonetta Licastro Scardino, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17715"
+ },
+ "na-mariani": {
+  "titolo": "Aree interne e paesaggi",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/lucca/cronaca/aree-interne-e-paesaggi-a2cdd11b"
+ },
+ "na-geal": {
+  "titolo": "San Romano batte Lucca",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/lucca/cronaca/san-romano-batte-lucca-e-linizio-della-guerra-per-geal-3866a36a"
+ },
+ "cas-desimone": {
+  "titolo": "De Simone, Titti",
+  "ente": "Centro di documentazione Flavia Madaschi, Cassero",
+  "url": "https://centrodocumentazionecassero.it/en/oggetti/13277-de-simone-titti"
+ },
+ "fq-desimone": {
+  "titolo": "Titti De Simone",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/autori/tdsimone/"
+ },
+ "tig-beccalossi": {
+  "titolo": "Viviana Beccalossi",
+  "ente": "The Innovation Group",
+  "url": "https://www.theinnovationgroup.it/speakers/viviana-beccalossi/?lang=it"
+ },
+ "vita-beccalossi": {
+  "titolo": "Sindaci, chiedete i dati ai Monopoli!, 2 agosto 2017",
+  "ente": "Vita",
+  "url": "https://www.vita.it/azzardo-beccalossi-regione-lombardia-sindaci-chiedete-i-dati-ai-monopoli/"
+ },
+ "senato-4696": {
+  "titolo": "Albertina Soliani, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/4696"
+ },
+ "rc-soliani": {
+  "titolo": "Albertina Soliani: l’imperativo morale, 26 aprile 2025",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/albertina-soliani-limperativo-morale-resistere-4a3f1fbc"
+ },
+ "rc-cervi": {
+  "titolo": "Istituto trasformato in un patrimonio vivo, 19 novembre 2025",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/mammi-e-de-pascale-istituto-d6b9b2f3"
+ },
+ "anpi-soliani": {
+  "titolo": "Pagliarulo presidente, Soliani vicepresidente, 31 ottobre 2020",
+  "ente": "ANPI Reggio Emilia",
+  "url": "https://www.anpireggioemilia.it/wp-content/uploads/2020/10/comunicato-Anpi-Pagliarulo-Soliani.pdf"
+ },
+ "senato-17633": {
+  "titolo": "Vittoria Franco, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17633"
+ },
+ "ao-franco": {
+  "titolo": "“Care ragazze, non arretrate”, 10 ottobre 2022",
+  "ente": "Alley Oop, Il Sole 24 Ore",
+  "url": "https://alleyoop.ilsole24ore.com/2022/10/10/vittoria-franco-care-ragazze-non-arretrate-custodite-i-diritti-per-espanderli/"
+ },
+ "mf-franco": {
+  "titolo": "Vittoria Franco, cure fraterne contro il male del mondo",
+  "ente": "il manifesto",
+  "url": "https://ilmanifesto.it/vittoria-franco-cure-fraterne-contro-il-male-del-mondo"
+ },
+ "senato-18431": {
+  "titolo": "Rita Levi-Montalcini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/18431"
+ },
+ "post-levi": {
+  "titolo": "È morta Rita Levi Montalcini, 30 dicembre 2012",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2012/12/30/e-morta-rita-levi-montalcini/"
+ },
+ "sky-levi": {
+  "titolo": "È morta Rita Levi Montalcini, 30 dicembre 2012",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/cronaca/2012/12/30/rita_levi_montalcini_morta"
+ },
+ "inaf-levi": {
+  "titolo": "È morta Rita Levi Montalcini, 30 dicembre 2012",
+  "ente": "Media Inaf",
+  "url": "https://www.media.inaf.it/2012/12/30/e-morta-rita-levi-montalcini/"
+ },
+ "senato-17597": {
+  "titolo": "Marina Magistrelli, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17597"
+ },
+ "ca-magistrelli": {
+  "titolo": "«Il problema di Ancona è il suo peso specifico»",
+  "ente": "Corriere Adriatico",
+  "url": "https://www.corriereadriatico.it/marche/ancona_capitale_cultura_beffa_procida_marina_magistrelli_peso_specifico_politica_ultime_notizie-5712772.html"
+ },
+ "fo-magistrelli": {
+  "titolo": "Magistrelli, De Castro e Papini, 18 marzo 2026",
+  "ente": "Il Foglio",
+  "url": "https://www.ilfoglio.it/politica/2026/03/18/news/la-slavina-prodiana-magistrelli-de-castro-e-papini-gli-ulivisti-per-il-si--8798617/"
+ },
+ "senato-17541": {
+  "titolo": "Emanuela Baio, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17541"
+ },
+ "blitz-baio": {
+  "titolo": "“Sulle badanti il governo spinge le famiglie a illegalità”, 16 settembre 2009",
+  "ente": "Blitz Quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/agenzie/dl-crisi-baio-sulle-badanti-il-governo-berlusconi-spinge-le-famiglie-a-illegalita-101890"
+ },
+ "senato-17552": {
+  "titolo": "Laura Bianconi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17552"
+ },
+ "tr-bianconi": {
+  "titolo": "La cesenate Bianconi nuovo capogruppo in Senato, 21 luglio 2016",
+  "ente": "Teleromagna",
+  "url": "https://teleromagna.it/it/politica/2016/7/21/roma-la-cesenate-bianconi-nuovo-capogruppo-ap-ncd-in-senato"
+ },
+ "rc-bianconi": {
+  "titolo": "I trent’anni di Forza Italia a Cesena",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/cesena/cronaca/i-30-anni-di-forza-italia-fedele-dal-primo-giorno-tornati-forti-dopo-lesodo-ee62278e"
+ },
+ "senato-17554": {
+  "titolo": "Rossana Boldi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17554"
+ },
+ "cam-boldi": {
+  "titolo": "Rossana Boldi, XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-300506"
+ },
+ "pic-boldi": {
+  "titolo": "La Lega in festa coi suoi 3 eletti, 5 marzo 2018",
+  "ente": "Il Piccolo di Alessandria",
+  "url": "https://www.ilpiccolo.net/2018/03/05/la-lega-in-festa-coi-suoi-3-eletti"
+ },
+ "senato-17578": {
+  "titolo": "Loredana De Petris, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17578"
+ },
+ "tr-depetris": {
+  "titolo": "De Petris, Loredana",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/loredana-de-petris/"
+ },
+ "gm-depetris": {
+  "titolo": "Loredana De Petris",
+  "ente": "Gruppo misto del Senato",
+  "url": "https://archivio18.gruppomistosenato.it/senatrice/loredana-de-petris/"
+ },
+ "senato-8208": {
+  "titolo": "Cinzia Dato, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/8208"
+ },
+ "eur-dato": {
+  "titolo": "Cinzia Dato",
+  "ente": "Eurispes",
+  "url": "https://eurispes.eu/en/?p=25486"
+ },
+ "do-dato": {
+  "titolo": "Cinzia Dato, profilo",
+  "ente": "Domani",
+  "url": "https://www.editorialedomani.it/autore/cinzia-dato-d7bro71e"
+ },
+ "senato-17585": {
+  "titolo": "Maria Claudia Ioannucci, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/17585"
+ },
+ "ce-ioannucci": {
+  "titolo": "Ex senatrice azionista dell’Unità, 4 gennaio 2014",
+  "ente": "Il Centro",
+  "url": "https://www.ilcentro.it/l-aquila/ex-senatrice-fi-azionista-dell-unit%C3%A0-1.234020"
  }
 }
