@@ -1409,16 +1409,47 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Maestra a Massa Fermana, ne fu sindaca per 13 anni e deputata per una legislatura.",
-  "biografia": "Il padre Giuseppe, sindaco socialista del paese, fu picchiato dagli squadristi nel 1922. Lei si diplomò maestra e insegnò ad Apezzana di Loro Piceno, da dove scendeva a piedi per prendere la corriera e studiare Legge a Macerata. Si laureò, e intanto insegnava a leggere ai contadini. Dopo l’8 settembre 1943 combatté con i partigiani del Maceratese. Da sindaca aprì le colonie per i bambini delle famiglie povere e fece nascere una cooperativa di lavoratrici della paglia. Alla Camera dal 1948 al 1953, sostenne le operaie marchigiane che chiedevano contratti regolari. Per questa attività fu processata e assolta.",
+  "biografia": "Per tutti era “la maestra Ada”. La polizia fascista la schedò come sovversiva pericolosa; i compaesani la vollero sindaca per tredici anni.",
   "nota": "L’ANPI colloca l’elezione nel 1945. L’Unione Sarda, sulla base di documenti comunali, indica il 31 marzo 1946, data compatibile con le prime elezioni amministrative.",
   "fonti": [
    "anpi-natali",
    "unione-date",
-   "avvenire-13"
+   "avvenire-13",
+   "donnaalgiorno-natali"
   ],
   "camera": "https://storia.camera.it/deputato/ada-natali-18980305",
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Figlia del sindaco",
+    "testo": [
+     "Il padre Giuseppe, sarto, era stato sindaco socialista di Massa Fermana. Nel 1922 gli squadristi lo picchiarono a sangue. La madre, Argia Germani, era maestra, e maestra diventò anche lei."
+    ]
+   },
+   {
+    "titolo": "A piedi fino alla corriera",
+    "testo": [
+     "Si iscrisse a Legge a Macerata e chiese una scuola non troppo lontana dall’università. La mandarono ad Apezzana di Loro Piceno, dove non c’erano strade. Per andare a lezione scendeva a piedi per i sentieri fino alla corriera. Si laureò lo stesso, e intanto insegnava a leggere ai contadini.",
+     "Dopo l’8 settembre 1943 fu con i partigiani del Maceratese, negli scontri di Pian di Pieca e di San Ginesio."
+    ]
+   },
+   {
+    "titolo": "Le colonie e le paglierine",
+    "testo": [
+     "Da sindaca aprì le colonie per i bambini delle famiglie più povere: voleva dire un piatto di minestra al giorno. Fece nascere una cooperativa di lavoratrici della paglia. Quando le operaie dei cappelli di Montappone si riunirono in assemblea permanente, al freddo, fece raccogliere la legna per scaldarle. Finì a processo e fu assolta."
+    ]
+   },
+   {
+    "titolo": "Roma, e una Natività da salvare",
+    "testo": [
+     "Nel 1948 era l’unica candidata comunista delle Marche e fu eletta alla Camera. Da sindaca vendette alcuni oggetti del Comune per salvare una Natività del pittore Vincenzo Pagani. Seguì un altro processo, e un’altra assoluzione. Cattolica praticante, rimase in buoni rapporti con i preti del paese fino alla fine. Massa Fermana le ha dedicato una via."
+    ]
+   }
+  ],
+  "letture": [
+   "Roberto Tesei, “Onorevole Sindaca. Biografia politica di Ada Natali”, Affinità Elettive, 2026"
+  ]
  },
  {
   "id": "tosetti",
@@ -1542,7 +1573,7 @@
    "Sindaca"
   ],
   "sintesi": "Avvocata, si laureò con una tesi sul voto alle donne. Fu sindaca di Tropea fino al 1960.",
-  "biografia": "Figlia del deputato Nicola Serra, si laureò a Roma a 23 anni con Vittorio Emanuele Orlando e lavorò nello studio legale del padre. Nel 1933 sposò Pasquale Toraldo e si trasferì a Tropea. Fu eletta in Consiglio con 1.358 voti e nominata sindaca all’unanimità due settimane dopo. Aveva quattro figli: la più piccola, di tre mesi, la seguiva in municipio. Si occupò soprattutto delle famiglie povere e fece aprire una scuola pubblica e un lido. Una parte del paese la accusava di decidere da sola. Esclusa dalla lista della Democrazia Cristiana, si ripresentò con una propria e vinse. Terminò il mandato in anticipo, dopo un’ispezione che contestò irregolarità amministrative. Restò poi in Consiglio all’opposizione.",
+  "biografia": "Avvocata, laureata con una tesi sul voto alle donne. I poveri di Tropea la chiamavano “a mammicea nostra”; i notabili la accusavano di comandare da sola.",
   "fonti": [
    "icsaic-toraldo",
    "sissco-toraldo",
@@ -1550,7 +1581,38 @@
    "governo-1946"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La tesi",
+    "testo": [
+     "Il padre Nicola Serra, avvocato, era deputato e fu sottosegretario. Lei si laureò a Roma a ventitré anni con Vittorio Emanuele Orlando, e lavorò nello studio di famiglia a Cosenza. Nel 1933 sposò l’ingegnere Pasquale Toraldo e si trasferì a Tropea. Ebbero quattro figli."
+    ]
+   },
+   {
+    "titolo": "Il 1946",
+    "testo": [
+     "Alle prime elezioni ebbe 1.358 preferenze, sette meno del cognato Giuseppe, candidato nella stessa lista. Il partito litigò due settimane sul nome del sindaco. Decise l’intervento del vescovo e il Consiglio la nominò all’unanimità l’8 aprile. La figlia più piccola aveva tre mesi e la seguiva in municipio."
+    ]
+   },
+   {
+    "titolo": "“Regime feudale”",
+    "testo": [
+     "Nei primi anni lavorò soprattutto per le famiglie povere. Convocava poco il Consiglio e decideva di persona; i colleghi parlavano di “regime feudale”. Nel 1952 i suoi voti salirono a 1.929, ma pochi mesi dopo undici consiglieri su diciannove chiesero le dimissioni.",
+     "Nel 1954 la Democrazia cristiana la escluse dalla lista. Lei ne presentò una sua, “Giustizia”, e vinse. Fu espulsa dal partito."
+    ]
+   },
+   {
+    "titolo": "La scuola e il lido",
+    "testo": [
+     "Fece aprire la scuola pubblica e si inimicò chi aveva interessi in quella privata. Fece costruire uno stabilimento balneare e si inimicò il clero. Un’ispezione che contestò irregolarità amministrative chiuse in anticipo il mandato, nel 1960.",
+     "Restò in Consiglio all’opposizione. Dopo il 1964 lasciò la politica, scrisse per il quotidiano “Roma” e dipinse. I suoi quadri sono ancora nel palazzo di famiglia."
+    ]
+   }
+  ],
+  "letture": [
+   "“Lydia Toraldo Serra. E altre sindache democristiane nell’Italia della Ricostruzione”"
+  ]
  },
  {
   "id": "tufarelli-palumbo",
@@ -1644,7 +1706,7 @@
    "Sindaca"
   ],
   "sintesi": "Le negarono un posto in banca, divenne maestra. Nel 1943 fu arrestata, nel 1946 eletta sindaca.",
-  "biografia": "Terza di otto figli di una famiglia di pastori, si diplomò in contabilità a 26 anni. Aveva diritto a un impiego in banca, che andò a un uomo arrivato dopo di lei in graduatoria. Prese allora il diploma di maestra. Nel 1943, accusata di spionaggio a favore degli inglesi, passò due mesi nel carcere di Buoncammino, a Cagliari. Da sindaca fece costruire un lavatoio vicino all’abitato, un ambulatorio pediatrico e un asilo, e aprì la mensa scolastica. Fu anche assessora provinciale all’Assistenza. Lasciò l’incarico nel 1966 per motivi di salute. Carlo Levi la ricorda in «Tutto il miele è finito».",
+  "biografia": "Carlo Levi la vide uscire dal municipio avvolta in uno scialle da contadina: “era il sindaco di Orune”. In paese era “sa sindachessa”.",
   "nota": "Del giorno della morte, avvenuta a Orune, le fonti consultate non danno notizia.",
   "fonti": [
    "governo-1946",
@@ -1654,7 +1716,41 @@
    "unione-sanna-en"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il posto in banca",
+    "testo": [
+     "Terza di otto figli di una famiglia di pastori, prese il diploma di contabile a ventisei anni. In graduatoria le spettava un impiego in banca. Lo diedero a un uomo arrivato dopo di lei. Andò a Cagliari, studiò ancora e nel 1935 diventò maestra: era quello che voleva fare da sempre."
+    ]
+   },
+   {
+    "titolo": "Due mesi a Buoncammino",
+    "testo": [
+     "Come dipendente pubblica dovette iscriversi al Partito fascista, nel 1939. Il regime la teneva comunque fra gli oppositori del Nuorese. Nel 1943 fu accusata di spiare per gli inglesi e passò due mesi in cella a Cagliari."
+    ]
+   },
+   {
+    "titolo": "Il lavatoio",
+    "testo": [
+     "Fu eletta il 7 aprile 1946. Fece costruire un lavatoio vicino alle case, perché le donne non dovessero allontanarsi troppo. Poi vennero un ambulatorio per i bambini, un asilo e la mensa scolastica. Con il veterinario Ennio Delogu creò una cooperativa di pastori. Fece piantare la pineta di Cucumache."
+    ]
+   },
+   {
+    "titolo": "La siccità",
+    "testo": [
+     "Nel gennaio 1955 il giornalista Giuseppe Fiori trovò i pascoli gialli e la sindaca preoccupata: “Il bestiame è affamato, e da fame nasce fame”. Dal 1956 fu consigliera provinciale e assessora all’Assistenza. Guidò di nuovo Orune dal 1964 al 1966, quando si dimise per motivi di salute."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La siccità non fa chiasso, è flagello poco appariscente. Fosse frana o terremoto, i giornali ne scriverebbero, saremmo aiutati.",
+   "dove": "A Giuseppe Fiori, gennaio 1955. Da “La società del malessere”, 1968, riportata da Sardegna Live"
+  },
+  "letture": [
+   "“Sa Sindachessa Margherita Sanna”, Comune di Orune, 2008",
+   "Carlo Levi, “Tutto il miele è finito”, 1964"
+  ]
  },
  {
   "id": "bartoli",
@@ -1672,17 +1768,46 @@
    "Sindaca"
   ],
   "sintesi": "Ebbe 332 voti su 372. Portò acqua ed elettricità nelle case di Borutta.",
-  "biografia": "Di famiglia agiata, studiò a Sassari in collegio e tornò al paese decisa a non sposarsi. Vicina all’Azione cattolica, fu eletta quasi all’unanimità e il giorno dell’insediamento si fece fotografare in costume sardo. Durante la sua amministrazione arrivarono in paese l’acqua potabile e la corrente elettrica, si sistemarono le fogne e si costruirono la scuola elementare e l’asilo. Fondò una cooperativa di pastori per migliorare la produzione dei formaggi. Con denaro proprio contribuì al restauro dell’abbazia di San Pietro di Sorres, dove nel 1955 tornarono i benedettini. Perse le elezioni del 1958 contro Nino Solinas, del suo stesso partito.",
+  "biografia": "In paese la chiamavano Mamai Nine’, “perché era la mamma di tutti”. In Regione, raccontava la nipote, la temevano.",
   "nota": "L’Unione Sarda indica per l’elezione tre date diverse: il 10 marzo, l’11 marzo e l’aprile del 1946.",
   "fonti": [
    "governo-1946",
    "unione-bartoli",
    "unione-date",
    "avvenire-13",
-   "unione-bartoli-2"
+   "unione-bartoli-2",
+   "unione-bartoli-3",
+   "unione-sanna-en"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La signorina Bartoli",
+    "testo": [
+     "Di famiglia nobile e agiata, studiò in collegio a Sassari. Detestava i lavori considerati femminili. Preferiva andare per poveri e malati con il missionario Giovanni Battista Manzella. Tornò a Borutta, ereditò il patrimonio di casa e scelse di non sposarsi."
+    ]
+   },
+   {
+    "titolo": "332 voti su 372",
+    "testo": [
+     "Nel 1945 era segretaria della Democrazia cristiana del paese. L’anno dopo, alla prima tornata delle elezioni comunali, ebbe quasi tutti i voti. Il giorno dell’insediamento si fece fotografare in costume tradizionale, con il corpetto bianco e il velo."
+    ]
+   },
+   {
+    "titolo": "Acqua, luce, scuola",
+    "testo": [
+     "Girava in carrozza fra Borutta e Sassari, e si piazzava davanti alle porte di presidenti e assessori finché non la ricevevano. In dodici anni arrivarono l’acqua e l’elettricità nelle case, le fogne, la scuola elementare, l’asilo e una casa di riposo. Fondò una cooperativa di pastori.",
+     "Con soldi suoi aiutò a restaurare l’abbazia romanica di San Pietro di Sorres, ridotta in rovina. Nel 1955 vi tornarono i benedettini."
+    ]
+   },
+   {
+    "titolo": "La sconfitta",
+    "testo": [
+     "Alle sue cene erano passati Antonio Segni, Giuseppe Saragat e un giovane Francesco Cossiga. Fu proprio la nuova generazione del suo partito a metterla da parte. Nel 1958 la batté Nino Solinas, democristiano come lei. Lasciò la politica e continuò a occuparsi del paese."
+    ]
+   }
+  ]
  },
  {
   "id": "fontana",
@@ -1722,7 +1847,7 @@
   "formazione": "7ª Brigata GAP",
   "battaglia": "Mimma",
   "sintesi": "Portava armi ai partigiani bolognesi. Presa e torturata per sei giorni, non fece nomi.",
-  "biografia": "Veniva da una famiglia benestante e antifascista: il padre era capomastro. Dopo l’armistizio il fidanzato, militare, fu catturato a Creta e risultò disperso. Lei cominciò ad aiutare i soldati sbandati, poi entrò nella Resistenza attraverso uno studente di medicina conosciuto a Funo, dove andava a trovare i parenti. Il 7 agosto 1944 consegnò delle armi a Castel Maggiore. La sera stessa fu arrestata in casa dello zio. La interrogarono per sei giorni e sei notti, mentre i familiari la cercavano in questura e nelle caserme. Fu uccisa al Meloncello e lasciata sulla strada. Già in quell’estate una formazione partigiana bolognese prese il suo nome.",
+  "biografia": "Figlia di una famiglia benestante, portava armi ai partigiani bolognesi. Presa e torturata per sei giorni, non fece nomi.",
   "nota": "La motivazione della medaglia parla di una cattura in combattimento da parte delle SS. Il catalogo dell’ANPI ricostruisce invece un arresto in casa e attribuisce le torture a un reparto fascista, la Compagnia autonoma speciale.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -1731,9 +1856,30 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "movm-bandiera"
+   "movm-bandiera",
+   "bologna-bandiera"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Federico",
+    "testo": [
+     "Il padre Angelo era capomastro e antifascista. In città la ricordavano elegante. Il fidanzato Federico, militare a Creta, fu catturato dopo l’armistizio. La nave che lo trasportava fu bombardata al Pireo e di lui non si seppe più nulla. La famiglia lo cercò anche attraverso il Vaticano."
+    ]
+   },
+   {
+    "titolo": "Mimma",
+    "testo": [
+     "Cominciò aiutando i soldati sbandati. A Funo, dove andava a trovare i parenti, conobbe lo studente di medicina Dino Cipollani, partigiano, ed entrò nella Resistenza. Scelse il nome di battaglia Mimma. Il 7 agosto 1944 consegnò delle armi a Castel Maggiore. La sera la arrestarono in casa dello zio."
+    ]
+   },
+   {
+    "titolo": "Sei giorni",
+    "testo": [
+     "La madre e la sorella Nastia la cercarono nelle caserme, in questura, al comando tedesco. Il 14 agosto qualcuno andò ad avvertirle. Era stata uccisa al Meloncello e lasciata per un giorno sulla strada, come monito. È sepolta alla Certosa. Già quell’estate una formazione partigiana prese il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "bedeschi",
@@ -1747,8 +1893,8 @@
   "formazione": "Comando unificato militare Emilia-Romagna",
   "battaglia": "Bruna",
   "sintesi": "Collegava in bicicletta i comandi partigiani della regione. Fu fucilata sul Po a un mese dalla Liberazione.",
-  "biografia": "Ottava di nove figli di una famiglia contadina, lasciò la scuola dopo le elementari per lavorare nei campi. Il padre era socialista e la famiglia aveva subito più volte violenze fasciste. Dalla primavera del 1944 fece la staffetta per il comando regionale: da Conselice pedalava fino a Ravenna, Rimini, Forlì e Bologna con circolari e testi per la tipografia clandestina. Imparò a scrivere a macchina e la sera batteva le relazioni. Quando i sospetti si fecero troppo forti si trasferì nel Parmense. Arrestata il 23 febbraio 1945, fu torturata per oltre un mese. La uccisero con Gavino Cherchi e Alceste Benoldi. I corpi, gettati nel fiume, non furono ritrovati.",
-  "nota": "Il catalogo dell’ANPI, del 2025, indica la nascita il 31 agosto 1914. La biografia sul sito della stessa associazione riporta il 1911. Seguiamo la data completa, da controllare all’anagrafe di Conselice.",
+  "biografia": "Collegava in bicicletta i comandi partigiani della regione. Arrestata, ripeteva alle compagne e ai compagni di cella: “Non ho parlato e non parlerò”.",
+  "nota": "Sull’anno di nascita le fonti si dividono: 31 agosto 1914 per il catalogo dell’ANPI del 2025, 31 agosto 1911 per la mostra di Ravenna, 1911 per la biografia sul sito dell’ANPI. Resta da controllare l’anagrafe di Conselice.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -1757,9 +1903,30 @@
   "fonti": [
    "anpi-decorate",
    "movm-bedeschi",
-   "anpi-bedeschi"
+   "anpi-bedeschi",
+   "ravenna-bedeschi"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Conselice",
+    "testo": [
+     "Ottava di nove figli di una famiglia contadina, lasciò la scuola dopo le elementari per i campi. Il padre era socialista e in casa la violenza fascista era arrivata più volte. Dopo l’armistizio quella casa diventò un luogo d’incontro dei partigiani."
+    ]
+   },
+   {
+    "titolo": "Bruna",
+    "testo": [
+     "Dall’aprile 1944 fu staffetta del comando militare dell’Emilia-Romagna. Prendeva la stampa clandestina a Conselice e pedalava fino a Ravenna, Rimini, Forlì, Bologna. Imparò a scrivere a macchina e la sera batteva lei stessa relazioni e circolari."
+    ]
+   },
+   {
+    "titolo": "Sul Po",
+    "testo": [
+     "In Romagna i sospetti erano ormai troppi. La trasferirono nel Parmense e continuò lì. La arrestarono il 23 febbraio 1945 e la torturarono per più di un mese. Il 28 marzo fu fucilata a Mezzano Rondani, sulla riva del Po, con Gavino Cherchi e Alceste Benoldi. I corpi finirono nel fiume e non furono ritrovati."
+    ]
+   }
+  ]
  },
  {
   "id": "bianchi-livia",
@@ -1773,7 +1940,7 @@
   "formazione": "52ª Brigata Garibaldi “Luigi Clerici”",
   "battaglia": "Franca",
   "sintesi": "Le offrirono la grazia. La rifiutò per restare con i compagni.",
-  "biografia": "Si era sposata a sedici anni. Con il marito prigioniero di guerra e un figlio piccolo, alla fine del 1942 raggiunse i genitori nel Vercellese e lavorò a giornata in risaia. Dopo l’armistizio affidò loro il bambino ed entrò nella Resistenza. Sulle montagne tra il lago di Lugano e il Lario portò ordini, combatté e si travestì da mendicante per procurare il cibo. Nell’inverno del 1944 un grande rastrellamento costrinse il suo gruppo a nascondersi in una baita. A metà gennaio, sfiniti, scesero a Cima di Porlezza, dove furono traditi e circondati. Dopo lo scontro li portarono al muro del cimitero. È sepolta a Melara, dove era nata.",
+  "biografia": "Bracciante in risaia, combatté sui monti sopra il lago di Lugano. Le offrirono la grazia e la rifiutò.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -1784,7 +1951,27 @@
    "movm-bianchi-livia",
    "anpi-bianchi-livia"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il bambino dai nonni",
+    "testo": [
+     "Si era sposata a sedici anni. Con il marito prigioniero e un figlio piccolo, alla fine del 1942 raggiunse i genitori nel Vercellese e andò a giornata in risaia. Dopo l’armistizio affidò loro il bambino ed entrò nella Resistenza."
+    ]
+   },
+   {
+    "titolo": "Vestita da mendicante",
+    "testo": [
+     "Con la formazione “Ugo Ricci” si mosse sulle montagne fra il Lario e il lago di Lugano. Portava ordini, combatteva e si travestiva da mendicante per procurare il cibo. Nell’inverno del 1944 un grande rastrellamento costrinse il gruppo a nascondersi in una baita."
+    ]
+   },
+   {
+    "titolo": "Il muro del cimitero",
+    "testo": [
+     "A metà gennaio, sfiniti, scesero a Cima di Porlezza. Qualcuno li tradì. Spararono fino all’ultima cartuccia, poi si arresero. Davanti al muro del cimitero il comandante si accorse che fra loro c’era una donna e le disse che poteva andarsene. Lei rimase con gli altri. Era il 21 gennaio 1945."
+    ]
+   }
+  ]
  },
  {
   "id": "borellini",
@@ -1800,7 +1987,7 @@
   "gruppo": "Partito Comunista Italiano",
   "camera": "https://storia.camera.it/deputato/gina-borellini-19191024",
   "sintesi": "Mondina, staffetta, poi per quindici anni alla Camera. Fu la prima deputata modenese.",
-  "biografia": "Figlia di piccoli coltivatori, si fermò alla quinta elementare e sposò a sedici anni il falegname Antichiano Martini. Nel Novarese fu tra le organizzatrici di uno sciopero delle mondine. Dopo l’armistizio trasportò armi e ordini e ospitò riunioni clandestine. Arrestata con il marito e torturata, fu rilasciata; lui fu fucilato il 19 marzo 1945. Il 12 aprile rimase ferita in uno scontro a San Possidonio, si legò la gamba con la cintura della giacca e raggiunse l’ospedale di Carpi, dove gliela amputarono. Nel 1946 fu eletta nel Consiglio comunale di Concordia. Deputata dal 1948 al 1963, si occupò di maternità, parità di salario e assistenza all’infanzia.",
+  "biografia": "Mondina e staffetta, nome di battaglia Kira. Perse il marito e una gamba nell’ultima primavera di guerra; tre anni dopo entrò alla Camera.",
   "nota": "Il catalogo dell’ANPI data l’arresto al 22 febbraio 1944, l’Istituto storico di Modena al 22 febbraio 1945. La seconda data si accorda meglio con la fucilazione del marito, avvenuta il 19 marzo 1945.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -1814,9 +2001,43 @@
   "fonti": [
    "anpi-decorate",
    "modena-borellini",
-   "movm-borellini"
+   "movm-borellini",
+   "patria-borellini"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le risaie",
+    "testo": [
+     "I genitori coltivavano un piccolo podere e lei si fermò alla quinta elementare. A sedici anni sposò il falegname Antichiano Martini. Fu tra le organizzatrici di uno sciopero delle mondine nel Novarese."
+    ]
+   },
+   {
+    "titolo": "Kira",
+    "testo": [
+     "Dopo l’armistizio aiutò i soldati sbandati, portò armi e ordini e organizzò i Gruppi di difesa della donna. Il 22 febbraio 1945 la arrestarono con il marito e la torturarono. La rilasciarono. Lui fu fucilato il 19 marzo. Lei tornò con i partigiani."
+    ]
+   },
+   {
+    "titolo": "Il rifugio sotto il campo",
+    "testo": [
+     "Vivevano in diciotto in un buco scavato di notte in un podere di San Possidonio. All’alba del 12 aprile uno di loro li tradì. Uscirono uno alla volta sotto il fuoco. Nella confusione lei non trovò una scarpa. Una pallottola le spezzò la gamba. Disse agli altri di andarsene, rimase immobile nel grano finché i fascisti non si allontanarono e si strinse la ferita con la cintura della giacca. All’ospedale di Carpi gliela amputarono. La polizia fascista la trovò anche lì: la salvò la Liberazione."
+    ]
+   },
+   {
+    "titolo": "Le fotografie in Aula",
+    "testo": [
+     "Nel 1948 fu la prima modenese eletta alla Camera, con 71.776 preferenze, e ci rimase fino al 1963. Si occupò di maternità, di paghe uguali e di bambini. Il 9 gennaio 1950, a Modena, la polizia aveva ucciso sei operai: in Aula lanciò le loro fotografie verso il banco del governo. Presiedette per trent’anni i mutilati di guerra modenesi."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io ormai ferita e in quello stato non potevo permettere che gli altri affrontassero un pericolo tanto grande. Così i compagni si allontanarono e io rimasi sola.",
+   "dove": "Sul 12 aprile 1945, dal suo racconto pubblicato da “Patria indipendente”, 2007"
+  },
+  "letture": [
+   "Caterina Liotti e Mariagiulia Sandonà, “Un paltò per l’onorevole. Gina Borellini, Medaglia d’oro della Resistenza”, Centro documentazione donna, 2009"
+  ]
  },
  {
   "id": "capponi",
@@ -1862,7 +2083,7 @@
   "formazione": "Brigata Osoppo",
   "battaglia": "Rita, Giovanna d’Arco",
   "sintesi": "Maestra e crocerossina, vide passare i treni dei deportati e scelse la Resistenza.",
-  "biografia": "Quarta di sette figli, insegnò alle elementari di Castions di Strada. Nel 1942 seguì con la sorella i corsi per infermiera volontaria. Nel settembre del 1943, al posto di soccorso della stazione, vide i carri bestiame pieni di militari, ebrei e prigionieri politici. Da allora curò i partigiani feriti e aiutò i radiotelegrafisti di una missione alleata a tenere i contatti con le formazioni. Il 6 gennaio 1945, denunciata, riuscì a sfuggire a un pedinamento, ma tornò a casa: temeva che se la prendessero con i suoi. Un cappellano andò ad avvertirla e lei rimase. Dopo tre mesi nel carcere di Trieste fu uccisa alla Risiera di San Sabba.",
+  "biografia": "Maestra e crocerossina, vide passare da Udine i treni dei deportati. Avvertita che stavano per prenderla, restò a casa per proteggere i suoi.",
   "nota": "Le pagine dell’ANPI indicano il 26 ottobre 1914. Un libro citato nella loro bibliografia porta nel titolo la data del 25 ottobre.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -1872,9 +2093,34 @@
   "fonti": [
    "anpi-decorate",
    "movm-deganutti",
-   "anpi-deganutti"
+   "anpi-deganutti",
+   "zanella-deganutti"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Una profuga di tre anni",
+    "testo": [
+     "Quarta di sette figli di un geometra, aveva tre anni quando la famiglia scappò dopo la rotta di Caporetto, prima su un carro e poi su un treno che fu bombardato. Vissero da profughi in Campania. Da grande insegnò nelle scuole di montagna di Davestra e poi a Castions di Strada."
+    ]
+   },
+   {
+    "titolo": "La stazione di Udine",
+    "testo": [
+     "Nel 1942 seguì con la sorella Lorenzina i corsi da infermiera volontaria. Un anno dopo, al posto di soccorso della stazione, vide i carri bestiame pieni di militari, ebrei e prigionieri politici.",
+     "Entrò nella brigata Osoppo. Curava i feriti e aiutava i radiotelegrafisti di una missione alleata. Usava due nomi: Rita Bernardi e Giovanna d’Arco."
+    ]
+   },
+   {
+    "titolo": "L’attesa",
+    "testo": [
+     "Il 6 gennaio 1945 riuscì a sfuggire a chi la seguiva e tornò a casa. Un cappellano partigiano, don Giorgio Vale, andò a dirle di fuggire. Rifiutò: avrebbero preso i genitori al suo posto. Dopo tre mesi di carcere a Trieste fu uccisa alla Risiera di San Sabba, mercoledì 4 aprile 1945. Non aveva fatto nomi."
+    ]
+   }
+  ],
+  "letture": [
+   "Patrizio Zanella, “Cecilia Deganutti. Una pagina di storia della Resistenza friulana”, Edizioni Messaggero Padova, 2026"
+  ]
  },
  {
   "id": "del-din",
@@ -1889,7 +2135,7 @@
   "formazione": "Gruppo divisioni Osoppo Friuli",
   "battaglia": "Renata",
   "sintesi": "Attraversò il fronte a piedi con documenti per gli Alleati e tornò in Friuli con il paracadute.",
-  "biografia": "Laureata in Lettere a Padova, entrò nella Resistenza con il fratello Renato, che morì a Tolmezzo pochi mesi dopo in un attacco a una caserma. Lei proseguì come staffetta e informatrice e raggiunse Firenze, già liberata, con documenti destinati al comando alleato. Chiese allora di seguire il corso per paracadutisti. Partecipò a undici voli di guerra e si lanciò sul Friuli alla vigilia della Liberazione, consegnando i documenti alla missione alleata. Finita la guerra studiò all’Università della Pennsylvania e insegnò nelle scuole medie. È stata presidente nazionale della Federazione italiana volontari della libertà. Preferisce essere chiamata patriota, non partigiana.",
+  "biografia": "Attraversò il fronte con documenti per gli Alleati e tornò in Friuli con il paracadute. Preferisce essere chiamata patriota.",
   "nota": "La scheda riguarda una persona vivente secondo il catalogo dell’ANPI, consultato a dicembre 2026. Riporta soltanto notizie sulla sua attività pubblica già presenti nelle fonti citate.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -1899,9 +2145,34 @@
   "fonti": [
    "anpi-decorate",
    "movm-del-din",
-   "anpi-del-din"
+   "anpi-del-din",
+   "zanella-deganutti"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Renata",
+    "testo": [
+     "Si era appena laureata in Lettere a Padova quando, con il fratello Renato, entrò nella Resistenza. Lui morì pochi mesi dopo a Tolmezzo, nell’attacco a una caserma. Lei scelse come nome di battaglia Renata."
+    ]
+   },
+   {
+    "titolo": "Il paracadute",
+    "testo": [
+     "Portò documenti importanti fino a Firenze, già liberata. Per tornare chiese di seguire il corso da paracadutista e fu addestrata a San Vito dei Normanni. Fece undici voli di guerra. Alla vigilia della Liberazione si lanciò sul Friuli, si ruppe una caviglia nell’atterraggio e consegnò ugualmente i documenti."
+    ]
+   },
+   {
+    "titolo": "A scuola",
+    "testo": [
+     "Vinse una borsa di studio e si specializzò all’Università della Pennsylvania. Poi insegnò nelle scuole medie. Ha ricevuto la Medaglia d’oro nel 1957 e ha presieduto la Federazione italiana volontari della libertà. Nel 2026 ha firmato la presentazione di un libro su Cecilia Deganutti."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Ecco perché penso che Cecilia abbia meritato la massima ricompensa al valor militare più di me che non avevo mai dovuto subire privazioni della libertà […].",
+   "dove": "Presentazione di “Cecilia Deganutti” di Patrizio Zanella, 2026"
+  }
  },
  {
   "id": "enriques-agnoletti",
@@ -2023,8 +2294,8 @@
   "formazione": "Battaglione “Gherlenda”, Brigata “Gramsci”",
   "battaglia": "Ora",
   "sintesi": "Salì in montagna a diciassette anni con l’amica Clorinda Menguzzato. Ne aveva appena compiuti diciotto quando fu uccisa.",
-  "biografia": "Di famiglia contadina, finì le elementari e aiutò in campagna. Nel 1943 andò con la sorella a fare la mondina nel Pavese. Il fratello Celestino, fuggito dalla caserma dopo l’armistizio, si unì ai partigiani; lei lo seguì nel 1944. Faceva i turni di guardia da sola e partecipò all’assalto alla caserma del Corpo di sicurezza trentino, in cui furono presi 55 prigionieri. Il 19 febbraio 1945 una pattuglia sorprese il suo gruppo sulla neve. Non riuscì a mettersi gli sci e corse verso valle. Fu raggiunta, interrogata e uccisa.",
-  "nota": "Secondo la motivazione della medaglia si rifugiò su un albero e sparò fino a finire le munizioni. Nel racconto del catalogo dell’ANPI a nascondersi sull’albero fu il compagno “Raul”, che si salvò.",
+  "biografia": "Salì in montagna a diciassette anni con il fratello. Nel Tesino un sentiero segue la sua ultima corsa nella neve.",
+  "nota": "Secondo la motivazione della medaglia si rifugiò su un albero e sparò fino a finire le munizioni. Nel racconto del catalogo dell’ANPI a nascondersi sull’albero fu il compagno “Raul”, che si salvò. L’ANPI del Trentino, nel 2025, racconta che si nascosero entrambi sugli alberi.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2033,9 +2304,36 @@
   "fonti": [
    "anpi-decorate",
    "movm-marighetto",
-   "anpi-marighetto"
+   "anpi-marighetto",
+   "trento-gherlenda",
+   "anpi-ora",
+   "adige-ora"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Pascoli e risaie",
+    "testo": [
+     "Di famiglia contadina, finì le elementari e lavorò in campagna. Nel 1943 andò con la sorella a fare la mondina nel Pavese. Il fratello Celestino lasciò la caserma dopo l’armistizio per non finire con i tedeschi, e si unì ai partigiani."
+    ]
+   },
+   {
+    "titolo": "Ora",
+    "testo": [
+     "Lo raggiunse nel 1944, con l’amica Clorinda Menguzzato. Il comandante esitò, poi le affidò un mitra e una pistola. Faceva da sola i turni di guardia di notte. Partecipò all’assalto alla caserma di Castello Tesino, in cui furono presi 55 prigionieri. Poco dopo i tedeschi fucilarono suo padre Giacomo."
+    ]
+   },
+   {
+    "titolo": "Malga Valarica",
+    "testo": [
+     "Quando il battaglione si sciolse, in ottobre, lei rimase sui monti con il fratello e pochi altri. Il 19 febbraio 1945 una pattuglia li sorprese in una malga. Fuggì nella neve verso il Col del Toc. La raggiunsero e la interrogarono; non rispose. Fu uccisa. Aveva compiuto diciotto anni da tre settimane. Il larice dove morì porta il suo nome di battaglia."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Ammazzatemi, ma non tradirò i miei fratelli.",
+   "dove": "A chi la interrogava, 19 febbraio 1945. Riportata dall’ANPI"
+  }
  },
  {
   "id": "menguzzato",
@@ -2049,8 +2347,8 @@
   "formazione": "Battaglione “Gherlenda”, Brigata “Gramsci”",
   "battaglia": "Veglia, Garibaldina",
   "sintesi": "Venditrice ambulante di cappelli, raccoglieva i biglietti lanciati dai treni dei soldati deportati.",
-  "biografia": "Lavorava con il padre vendendo cappelli. Dopo l’armistizio, alla stazione di Trento, raccolse i messaggi che i militari italiani diretti nei campi tedeschi lasciavano cadere dai vagoni perché arrivassero alle famiglie. Nell’estate del 1944 entrò tra i partigiani come infermiera e staffetta. Cambiò due volte nome di battaglia per ragioni di sicurezza e prese parte all’assalto alla caserma di Castello Tesino, di cui parlò anche Radio Londra. Fu catturata l’8 ottobre 1944 mentre cercava rifugio con il vicecomandante Gastone Velo. Subì violenze e torture e non rivelò dove si trovavano i compagni. Le mancavano pochi giorni per compiere vent’anni.",
-  "nota": "La motivazione della medaglia e il catalogo dell’ANPI datano la morte al 10 ottobre 1944. La biografia sul sito dell’ANPI indica l’11.",
+  "biografia": "Vendeva cappelli con il padre. Alla stazione di Trento raccoglieva i biglietti che i soldati deportati lanciavano dai treni.",
+  "nota": "La motivazione della medaglia e il catalogo dell’ANPI datano la morte al 10 ottobre 1944. La biografia sul sito dell’ANPI e “l’Adige” indicano l’11, giorno in cui, secondo il Consiglio provinciale di Trento, fu ritrovato il corpo.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2059,9 +2357,35 @@
   "fonti": [
    "anpi-decorate",
    "movm-menguzzato",
-   "anpi-menguzzato"
+   "anpi-menguzzato",
+   "trento-gherlenda",
+   "adige-ora"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I biglietti",
+    "testo": [
+     "Dopo l’armistizio i militari italiani diretti nei campi tedeschi lasciavano cadere dai vagoni messaggi per le famiglie. Lei li raccoglieva perché arrivassero a destinazione."
+    ]
+   },
+   {
+    "titolo": "Veglia",
+    "testo": [
+     "Nell’estate del 1944 entrò nel battaglione Gherlenda come infermiera e staffetta. Cambiò nome di battaglia: prima Garibaldina, poi Veglia. Con altri del paese fornì la piantina e le notizie per l’assalto alla caserma di Castello Tesino. Ne parlò anche Radio Londra. Ai funerali del comandante, in settembre, montò la guardia alla bara con il fucile in spalla."
+    ]
+   },
+   {
+    "titolo": "Quattro giorni a ottobre",
+    "testo": [
+     "Durante il rastrellamento non volle lasciare Gastone Velo, il fidanzato, ferito a un piede. Li presero insieme l’8 ottobre. Fu torturata e non disse nemmeno chi fosse lui. La uccisero pochi giorni prima dei vent’anni. Le donne del posto la rivestirono con il costume tradizionale, come una sfida."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Quando non potrò più sopportare le vostre torture, mi mozzerò la lingua pur di non parlare.",
+   "dove": "Parole che le sono attribuite. Riportate dall’ANPI"
+  }
  },
  {
   "id": "parenti",
@@ -2133,7 +2457,7 @@
   "attiva": "Verona e Valpolicella",
   "formazione": "Banda “Aquila”",
   "sintesi": "Maestra ebrea di Trieste, convinse la famiglia a nascondersi e andò a combattere nel Veronese.",
-  "biografia": "I genitori, ebrei originari della Moravia, si chiamavano Rosenzweig. Il cognome fu cambiato nel 1927. Nel 1938 le leggi razziali la esclusero dalla scuola che frequentava: finì gli studi nelle classi organizzate dalla comunità ebraica, dove poi insegnò, e assistette i profughi. Il fidanzato Giacomo Nagler fu internato e morì dopo la deportazione ad Auschwitz. Dopo l’8 settembre 1943 trovò per i suoi un rifugio in Friuli. Nel Veronese contribuì a formare una piccola banda, che arrivò a una quindicina di persone. Circondati sul monte Comun da oltre cento soldati, i compagni le proposero di mettersi in salvo. Uscì per prima, con il moschetto.",
+  "biografia": "Maestra ebrea di Trieste, mise in salvo i genitori e andò a combattere sui monti di Verona. Quando le proposero di scappare, rispose con una battuta e uscì per prima.",
   "nota": "L’ANPI colloca il monte Comun a Grezzana nel catalogo e a Negrar nella biografia sul sito.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -2145,7 +2469,32 @@
    "movm-rosani",
    "anpi-rosani"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Esclusa da scuola",
+    "testo": [
+     "I genitori venivano dalla Moravia e si chiamavano Rosenzweig; il cognome fu cambiato nel 1927. Nel 1938 le leggi razziali la cacciarono da scuola. Finì gli studi nelle classi organizzate dalla comunità ebraica e poi vi insegnò. Il fidanzato, Giacomo Nagler, fu internato e morì dopo la deportazione ad Auschwitz."
+    ]
+   },
+   {
+    "titolo": "Quattro persone",
+    "testo": [
+     "Dopo l’8 settembre 1943 convinse i suoi a nascondersi in un paese del Friuli, e li salvò. Lei andò nel Veronese. La banda che contribuì a formare, l’“Aquila”, all’inizio aveva quattro componenti, lei compresa. Per mesi si mosse tra la Valpolicella e Zevio e arrivò a una quindicina."
+    ]
+   },
+   {
+    "titolo": "Monte Comun",
+    "testo": [
+     "Il 17 settembre 1944 più di cento soldati circondarono la baita. Resistettero per ore, poi decisero di tentare un’uscita. I compagni le dissero di allontanarsi dalla parte opposta. Non volle. Ferita e catturata, fu uccisa da un ufficiale fascista. Aveva ventitré anni.",
+     "All’ingresso della sinagoga di Verona una lapide in ebraico riprende un verso della Bibbia: “Molte donne si sono comportate valorosamente, ma tu le superi tutte”."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Vuialtri g’avì voia de schersàr.",
+   "dove": "“Voi avete voglia di scherzare”: ai compagni, sul monte Comun. Riportata dall’ANPI"
+  }
  },
  {
   "id": "rossi-modesta",
@@ -2186,8 +2535,8 @@
   "battaglia": "Luisa",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "A undici anni cuciva per mantenere i fratelli. A Tolone aprì la sua casa agli esuli italiani.",
-  "biografia": "Il padre, operaio edile, morì sul lavoro. Lei fece la sarta, poi l’assistente in un ospedale infantile del Lido di Venezia. Dal 1930 militò nel partito comunista clandestino e nel 1934 emigrò in Francia, dove sposò Pietro Zampollo e ospitò perseguitati politici in arrivo dal Friuli. Tornata nel 1943, organizzò una manifestazione di donne contro la guerra e fu arrestata; uscì dopo la caduta di Mussolini. Raccolse fondi, scrisse e distribuì stampa clandestina, fondò Gruppi di difesa della donna e tenne i contatti con Milano. Il 19 settembre 1944 fu presa mentre portava documenti da Udine a Trieste. Fu torturata e uccisa alla Risiera di San Sabba.",
-  "nota": "La motivazione della medaglia parla di venti giorni di torture. Le date dell’arresto e della morte, 19 e 29 settembre, corrispondono a dieci, come scrive anche il catalogo dell’ANPI.",
+  "biografia": "Sarta a undici anni, poi infermiera. A Tolone la sua casa era il primo indirizzo per gli esuli che arrivavano dal Friuli.",
+  "nota": "La motivazione della medaglia parla di venti giorni di torture. Le date dell’arresto e della morte, 19 e 29 settembre, corrispondono a dieci, come scrive anche il catalogo dell’ANPI. Per l’emigrazione in Francia le fonti indicano il 1933 o il 1934.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2198,7 +2547,28 @@
    "movm-tonelli",
    "anpi-tonelli"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ago e corsia",
+    "testo": [
+     "Il padre, operaio edile, morì sul lavoro. Per aiutare la madre a crescere i fratelli cominciò a cucire a undici anni. Alternava la sartoria e l’assistenza ai malati. Poi, per avere uno stipendio fisso, lavorò quattro anni all’ospedale infantile del Lido di Venezia. Dal 1930 militava nel Partito comunista clandestino."
+    ]
+   },
+   {
+    "titolo": "Tolone",
+    "testo": [
+     "Negli anni Trenta emigrò in Francia. Sposò Pietro Zampollo, che aveva combattuto in Spagna con le Brigate internazionali. Fino al 1943 ospitarono perseguitati politici e dirigenti del partito."
+    ]
+   },
+   {
+    "titolo": "Luisa",
+    "testo": [
+     "Tornò a Castelnovo all’inizio del 1943 e in giugno, con il fascismo ancora al potere, portò in piazza un gruppo di donne contro la guerra. Fu arrestata e uscì dopo la caduta di Mussolini. Dopo l’armistizio scrisse e distribuì stampa clandestina, raccolse fondi, fondò Gruppi di difesa della donna e fece la spola con Milano.",
+     "All’alba del 19 settembre 1944 fu presa con Wilma Tominez Padovan mentre portava documenti da Udine a Trieste. La torturarono per dieci giorni e non parlò. Morì alla Risiera di San Sabba il 29 settembre."
+    ]
+   }
+  ]
  },
  {
   "id": "vassalle",
@@ -2270,7 +2640,7 @@
   "attiva": "Appennino forlivese",
   "formazione": "Banda Corbari",
   "sintesi": "Ferita e circondata, coprì l’uscita dei compagni.",
-  "biografia": "Terza di cinque figli, da ragazza andò a servizio presso famiglie benestanti. Nel 1943 i suoi ospitarono un gruppo di partigiani: qualche mese dopo la casa fu bruciata e i familiari arrestati. Lei riuscì a fuggire e nel 1944 entrò nella banda guidata da Silvio Corbari, a cui era legata. Presero parte a molte azioni tra Forlì e Ravenna, compresa l’uccisione del dirigente fascista Gustavo Marabini. Il 18 agosto, in una casa di Cornia, furono traditi e accerchiati. Iris aveva una gamba ferita e non poteva muoversi. Sparò per dare tempo agli altri di uscire e morì nella casa. I compagni furono presi poco dopo.",
+  "biografia": "Contadina e ragazza a servizio, entrò nella banda di Silvio Corbari. Ferita e circondata, spinse i compagni a fuggire.",
   "nota": "Secondo la motivazione della medaglia si tolse la vita per non essere catturata.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -2280,9 +2650,33 @@
   "fonti": [
    "anpi-decorate",
    "movm-versari",
-   "anpi-versari"
+   "anpi-versari",
+   "carlino-cornio"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il podere Tramonto",
+    "testo": [
+     "Terza di cinque figli, da ragazza fu mandata a servizio da una famiglia benestante di Forlì. Poi tornò a lavorare la terra con i suoi, a Tredozio. Dopo l’armistizio nel loro podere si raccolse una delle prime bande partigiane del Forlivese. Qualche mese dopo la casa fu bruciata e i familiari arrestati."
+    ]
+   },
+   {
+    "titolo": "La banda Corbari",
+    "testo": [
+     "Lei riuscì a scappare. Era staffetta e nel 1944 diventò combattente, accanto a Silvio Corbari, a cui era legata. Presero parte a molte azioni tra Forlì e Ravenna, compresa l’uccisione del dirigente fascista Gustavo Marabini."
+    ]
+   },
+   {
+    "titolo": "Ca’ Cornio",
+    "testo": [
+     "Il 18 agosto 1944 erano in quattro in una casa colonica. Volevano liberare dal carcere Tonino Spazzoli, ma l’azione non si era fatta. Si erano fermati perché Iris, con una gamba ferita, camminava a fatica. Furono traditi e circondati. Lei esortò gli altri ad andarsene, sparò per coprirli e morì nella casa. Corbari, Adriano Casadei e Arturo Spazzoli furono presi e uccisi. Un istituto professionale di Cesena porta il suo nome."
+    ]
+   }
+  ],
+  "letture": [
+   "Sandra Bellini, “Iris Versari. Una biografia partigiana”, 2022"
+  ]
  },
  {
   "id": "degli-esposti",
@@ -2296,7 +2690,7 @@
   "formazione": "Quarta Zona",
   "battaglia": "Balella",
   "sintesi": "Portò in piazza centinaia di donne contro la guerra. Fu fucilata mentre aspettava il terzo figlio.",
-  "biografia": "Terza di sei fratelli, aveva la licenza elementare. Nel 1931 si trasferì a Castelfranco Emilia, dove sposò Bruno Reverberi, antifascista. Dal 9 settembre 1943 la loro casa diventò una base dei partigiani. Lei compì azioni di sabotaggio e contribuì a organizzare i primi Gruppi di difesa della donna. Nel luglio del 1944 guidò le donne del paese davanti al podestà, per protestare contro la guerra e la mancanza di cibo. «Un giorno ti pentirai di avere portato le donne in piazza», le disse lui. A dicembre le SS la presero in casa, davanti alla figlia Savina, e la torturarono per sapere dove fosse il marito. Fu uccisa sul greto del Panaro, a San Cesario, con altri otto partigiani. Un distaccamento formato da donne prese il suo nome.",
+  "biografia": "Portò in piazza centinaia di donne contro la guerra e la fame. Fu fucilata mentre aspettava il terzo figlio.",
   "nota": "Il catalogo dell’ANPI data l’arresto al 13 dicembre 1944, Storia e Memoria di Bologna al 14. I compagni uccisi con lei sono otto in entrambe le ricostruzioni, che ne riportano i nomi; il testo della motivazione trascritto dall’ANPI dice invece dieci.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -2308,7 +2702,27 @@
    "bologna-degli-esposti",
    "anpi-degli-esposti"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Balella",
+    "testo": [
+     "Terza di sei fratelli, veniva da una famiglia contadina di idee socialiste. A Castelfranco Emilia sposò Bruno Reverberi, antifascista. Dal 9 settembre 1943 la loro casa fu una base dei partigiani. Lei, nome di battaglia Balella, partecipò a sabotaggi e contribuì a organizzare i primi Gruppi di difesa della donna."
+    ]
+   },
+   {
+    "titolo": "Luglio 1944",
+    "testo": [
+     "Il 13 e il 29 luglio le donne di Castelfranco scesero in piazza: mancava il cibo e non volevano più la guerra. Gabriella era alla testa. “Un giorno ti pentirai di avere portato le donne in piazza”, le disse il podestà."
+    ]
+   },
+   {
+    "titolo": "Sul Panaro",
+    "testo": [
+     "A dicembre le SS andarono a prenderla in casa, davanti alla figlia Savina. Volevano sapere dove fosse il marito. Non lo disse, nemmeno sotto tortura. Il 17 dicembre 1944 la uccisero a San Cesario, sul greto del fiume, con altri partigiani. L’“Avanti!” clandestino ne diede notizia due mesi dopo. Un distaccamento formato da donne prese il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "barbolini",
