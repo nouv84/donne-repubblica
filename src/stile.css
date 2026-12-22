@@ -92,3 +92,5 @@ path.m0{fill:light-dark(#f3eff8,#2a1e33)}path.m1{fill:light-dark(#eadcf7,#4b3360
 .intro p+p{margin-top:12px}.intro p{font-size:19px}.intro .vai{font-size:17px;margin-top:18px}.capo{margin:34px 0 22px}.gruppo{margin:0 0 36px}.gruppo h2{margin-bottom:18px}
 @media(max-width:700px){.temi{grid-template-columns:minmax(0,1fr)}}
 .altre{border-top:2px solid var(--ink);padding-top:18px;margin:0;max-width:none}.altre button{width:100%}@media(min-width:701px){.altre button{width:auto;padding-inline:28px}}
+.trappola{position:absolute;left:-9999px;width:1px;height:1px;min-height:0;padding:0}
+#c-inviata:not(:empty){margin:16px 0;font-weight:700}

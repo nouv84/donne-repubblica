@@ -20,10 +20,18 @@ if(lista){
  document.querySelectorAll('#aula a').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>$('nome').textContent=a.getAttribute('aria-label'))));
 }
 const m=$('modulo');
-if(m){m.addEventListener('submit',e=>{e.preventDefault();
+if(m){m.addEventListener('submit',async e=>{e.preventDefault();
  const a=m.dataset.a,v=i=>$(i).value.trim(),t=['Donna: '+v('c-donna'),'Tipo: '+$('c-tipo').value,'','Informazione:',v('c-info'),'','Fonte:',v('c-fonte')].join('\n');
  const u='mailto:'+a+'?subject='+encodeURIComponent('Segnalazione: '+v('c-donna'))+'&body=',b=encodeURIComponent(t.replace(/\n/g,'\r\n')),lungo=u.length+b.length>1900;
- $('c-testo').value=t;$('c-ok').textContent='';$('c-esito').hidden=false;
+ $('c-testo').value=t;
+ if(m.action.startsWith('https://submit-form.com/')){
+  const k=m.querySelector('button'),s=$('c-inviata'),d=Object.fromEntries(new FormData(m));if(k.disabled)return;
+  if(!d.email)delete d.email;d._email={subject:'Segnalazione: '+v('c-donna')};
+  k.disabled=true;s.textContent='Invio in corso…';$('c-esito').hidden=true;
+  try{const x=await fetch(m.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d),signal:AbortSignal.timeout(15000)});if(!x.ok)throw 0;m.reset();s.textContent='Grazie, la segnalazione è arrivata. La controlliamo sulla fonte.'}
+  catch{s.textContent='';$('c-ok').textContent='';$('c-esito').hidden=false;$('c-msg').textContent='L’invio non è riuscito. Copia il testo e mandalo a '+a+'.'}
+  k.disabled=false;return}
+ $('c-ok').textContent='';$('c-esito').hidden=false;
  $('c-msg').textContent=lungo?'Il testo è lungo: copialo e incollalo nell’email che si è aperta, indirizzata a '+a+'.':'Se l’email non si è aperta, copia il testo e mandalo a '+a+'.';
  location.href=u+(lungo?'':b)});
 $('c-copia').addEventListener('click',async()=>{const t=$('c-testo');t.select();let ok=false;
