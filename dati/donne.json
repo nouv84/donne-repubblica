@@ -5883,5 +5883,130 @@
   ],
   "raccolta": "resistenza",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "vuillerminaz",
+  "nome": "Aurora",
+  "cognome": "Vuillerminaz",
+  "nascita": "1922-02-25",
+  "morte": "1944-10-16",
+  "luogo": "Saint-Vincent",
+  "regione": "Valle d’Aosta",
+  "battaglia": "Lola",
+  "attiva": "Cogne e i passi verso la Svizzera",
+  "formazione": "87ª Brigata Garibaldi",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’argento al valor militare"
+  ],
+  "sintesi": "Ballerina e poi bigliettaia sul treno per Torino, guidava i partigiani attraverso le montagne fra la Svizzera e Cogne.",
+  "biografia": "Emigrò in Francia con la famiglia e tornò con la madre a Châtillon. Ballava in una compagnia quando conobbe Adolfo Giulio Ourlaz, operaio della Cogne, che sposò nel 1941. Dal luglio del 1944 fu staffetta: passava il confine a piedi e riportava in valle notizie e uomini. Nell’ottobre accompagnava un gruppo di antifascisti usciti dai campi d’internamento svizzeri. Li presero vicino a Villeneuve. Interrogata, non fece nomi. La fucilarono all’alba con i compagni al cimitero di Villeneuve. Uno solo, Raimondo Lazzari, si salvò e raccontò quella notte. Ad Aosta, nel quartiere Cogne, una via porta il suo nome.",
+  "nota": "La medaglia non compare nell’elenco dell’ANPI che usiamo per le altre decorate. La motivazione è riportata da due fonti, che datano il conferimento al 1982 e al 1983. Anche il numero dei compagni catturati con lei cambia: quattro secondo alcune fonti, cinque secondo altre.",
+  "fonti": [
+   "vv-vuillerminaz",
+   "anpivda-vuillerminaz",
+   "vallee-vuillerminaz"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "viglino",
+  "nome": "Maria Ida",
+  "cognome": "Viglino",
+  "nascita": "1915-04-18",
+  "luogo": "Gignod",
+  "regione": "Valle d’Aosta",
+  "ente": "Consiglio regionale della Valle d’Aosta",
+  "mandato": "1946, assessora tecnica nel 1954, poi eletta dal 1973",
+  "gruppo": "Rassemblement Valdôtain, poi Union Valdôtaine",
+  "ruoli": [
+   "Consigliera regionale",
+   "Assessora",
+   "Resistenza"
+  ],
+  "sintesi": "Il 10 gennaio 1946 era l’unica donna fra i 25 componenti del primo Consiglio della Valle.",
+  "biografia": "Insegnava matematica e poi fu preside. Partecipò alla Resistenza e nel maggio del 1945 andò a Torino e a Milano con la delegazione che chiedeva l’autonomia per la Valle. Il Comitato di Liberazione la nominò nel primo Consiglio regionale, ma lasciò l’incarico per tornare a scuola. Fu chiamata come assessora tecnica all’istruzione negli ultimi mesi della prima legislatura. Rientrò in Consiglio da eletta e resse l’istruzione per due legislature, fino al 1983. I valdostani la chiamavano Mademoiselle Viglino. Le è dedicato il salone del palazzo regionale di Aosta.",
+  "nota": "Non abbiamo ancora letto una fonte affidabile sulla data di morte. Per il ritorno in Consiglio il giornale indica il 1972, la pubblicazione del Consiglio regionale il 1973: seguiamo la seconda.",
+  "fonti": [
+   "vda-brochure",
+   "gm-viglino"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ronc-desaymonet",
+  "nome": "Anaïs",
+  "cognome": "Ronc Désaymonet",
+  "nascita": "1890",
+  "morte": "1955",
+  "luogo": "Aosta",
+  "regione": "Valle d’Aosta",
+  "ente": "Consiglio regionale della Valle d’Aosta",
+  "mandato": "1949–1955",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Consigliera regionale"
+  ],
+  "sintesi": "Maestra e poetessa, tutti la conoscevano come Tanta Neïsse. Nel 1949 fu l’unica eletta in Consiglio regionale.",
+  "biografia": "Negli anni Venti insegnava a Cogne. Vide che il pizzo al tombolo stava scomparendo e lo rilanciò, facendolo conoscere ai turisti. Scrisse tre libri di lettura per le elementari, un opuscolo sulle leggende di Cogne e le poesie di «Poésie campagnarde», nate dalla vita nei campi. Nel 1948 fu fra i fondatori del Comité des Traditions Valdôtaines. L’anno dopo entrò in Consiglio regionale; fu rieletta nel 1954 e morì l’anno seguente.",
+  "nota": "Delle date di nascita e di morte conosciamo solo l’anno. La fonte sul patois scrive “Aosta 1890 - 1955”: leggiamo Aosta come luogo di nascita.",
+  "fonti": [
+   "vda-brochure",
+   "patois-ronc"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "perruchon-chanoux",
+  "nome": "Marie-Céleste",
+  "cognome": "Perruchon Chanoux",
+  "nascita": "1911",
+  "morte": "2002",
+  "luogo": "Valsavarenche",
+  "regione": "Valle d’Aosta",
+  "ente": "Consiglio regionale della Valle d’Aosta",
+  "mandato": "Cinque legislature, fino al 1978",
+  "gruppo": "Union Valdôtaine, poi Union Valdôtaine Progressiste",
+  "ruoli": [
+   "Consigliera regionale"
+  ],
+  "sintesi": "Restò in Consiglio per cinque legislature e ne fu la prima vicepresidente donna.",
+  "biografia": "Nel 1932 sposò il notaio Émile Chanoux, che difendeva l’autonomia della Valle e la lingua francese. Quando i fascisti lo arrestarono portarono in carcere anche lei, incinta, per alcuni giorni. Il marito morì prigioniero; il bambino ebbe il nome del padre. Aderì all’Union Valdôtaine e fu eletta in Consiglio regionale, dove si occupò di sanità, assistenza e istruzione. Nel 1972 fu tra i fondatori dell’Union Valdôtaine Progressiste.",
+  "nota": "Delle date di nascita e di morte conosciamo solo l’anno. La pubblicazione del Consiglio fa cominciare il suo incarico nel 1953, ma la seconda legislatura fu eletta nel 1954.",
+  "fonti": [
+   "vda-brochure",
+   "chanoux-perruchon",
+   "istoreco-chanoux"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santomassimo",
+  "nome": "Maria Ippolita",
+  "cognome": "Santomassimo",
+  "nascita": "1941-12-19",
+  "morte": "2025-09-06",
+  "luogo": "Aliano",
+  "regione": "Basilicata",
+  "comune": "Aliano",
+  "mandato": "1973–1978",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Nel 1973 vinse le elezioni ad Aliano, il paese del confino di Carlo Levi. L’avversario era suo cognato.",
+  "biografia": "Il padre le ripeteva che il paese non l’avrebbe votata: era una donna e si presentava con la falce e il martello. Si votò il 18 e il 19 novembre 1973 e ne parlarono radio e giornali. Le fonti locali la ricordano come la prima sindaca della Basilicata. L’anno dopo incontrò Carlo Levi e il 12 dicembre 1974 lo accolse ad Aliano, nel suo ultimo viaggio. Quando lo scrittore morì, si batté con Francesco Esposito perché fosse sepolto nel cimitero del paese. Negli ultimi anni voleva scrivere la sua storia. Cominciava così: “Sono nata ad Aliano il 19/12/1941. Secondo il racconto di mia madre, nevicava”.",
+  "nota": "Le notizie della sua morte la dicono di 84 anni. Con la data di nascita indicata da lei stessa ne aveva 83. Un ricordo pubblicato in quei giorni colloca la morte la sera prima, venerdì 5 settembre.",
+  "fonti": [
+   "usb-santomassimo",
+   "gm1-santomassimo",
+   "gm2-santomassimo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]

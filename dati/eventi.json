@@ -61,6 +61,16 @@
  },
  {
   "anno": 1946,
+  "quando": "10 gennaio",
+  "titolo": "Una donna nel primo Consiglio della Valle d’Aosta",
+  "testo": "I 25 componenti li nomina il Comitato di Liberazione. Maria Ida Viglino è la sola donna.",
+  "donne": [
+   "viglino"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1946,
   "quando": "Primavera",
   "titolo": "Il primo voto e le prime sindache",
   "testo": "Le italiane votano per la prima volta nelle elezioni comunali. In alcuni paesi, da Massa Fermana a Borutta, il Consiglio sceglie una sindaca.",
@@ -295,6 +305,16 @@
   "testo": "Tullia Romagnoli Carettoni entra nella presidenza dell’assemblea e ci resta fino al 1979.",
   "donne": [
    "romagnoli-carettoni"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1973,
+  "quando": "18 e 19 novembre",
+  "titolo": "Una sindaca nel paese di Carlo Levi",
+  "testo": "Aliano elegge Maria Ippolita Santomassimo. Le fonti locali la indicano come la prima sindaca della Basilicata.",
+  "donne": [
+   "santomassimo"
   ],
   "fonti": []
  },
