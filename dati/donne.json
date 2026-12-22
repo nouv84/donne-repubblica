@@ -6102,13 +6102,15 @@
   "gruppo": "Partito Comunista Italiano",
   "ruoli": [
    "Nona legislatura (1983–1987)",
-   "Deputata"
+   "Deputata",
+   "Consigliera regionale"
   ],
-  "sintesi": "Guidò il movimento femminile del suo partito ad Ancona.",
-  "biografia": "Sposò Emilio Ferretti, comandante partigiano e poi assessore alla Sanità della Provincia di Ancona. Nella città si stabilirono nel 1962. Alla Camera sedette per tutta la legislatura nella Commissione Sanità.",
-  "nota": "Finora l’abbiamo trovata soprattutto nella biografia del marito. Cerchiamo notizie sul suo lavoro nelle Marche.",
+  "sintesi": "Fu la prima donna eletta nel Consiglio regionale delle Marche.",
+  "biografia": "Guidò il movimento femminile del suo partito ad Ancona, dove viveva dal 1962. Alla Camera sedette per tutta la legislatura nella Commissione Sanità. Il marito, Emilio Ferretti, era stato comandante partigiano; la sorella Annamaria fu sindaca di Chiaravalle.",
+  "nota": "Cerchiamo le date del suo mandato regionale.",
   "fonti": [
-   "anpi-ferretti"
+   "anpi-ferretti",
+   "ca-amadei"
   ],
   "camera": "https://storia.camera.it/deputato/malgari-amadei-19301012",
   "raccolta": "parlamento",
@@ -6904,11 +6906,13 @@
    "Assessora",
    "Vicesindaca"
   ],
-  "sintesi": "Presiedette un gruppo parlamentare guidato da sole donne.",
+  "sintesi": "Presiedette un gruppo parlamentare con un direttivo di sole donne.",
   "biografia": "Prima dell’università lavorò dieci anni nella ditta del padre e fece l’indossatrice. Si laureò in Lettere, con una tesi sui ruoli e il lavoro dei due sessi. A Torino partecipò all’occupazione della clinica Sant’Anna, organizzata dal movimento delle donne. Fu tra i fondatori dei Verdi. Tra le due legislature fu consigliera, assessora all’Ambiente e vicesindaca di Moncalieri. Per dieci anni fu consigliera di parità della provincia di Torino.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La biografia viene dal suo sito: cerchiamo una fonte indipendente.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
-   "sito-cima"
+   "sito-cima",
+   "gio-cima",
+   "lvl-cima"
   ],
   "camera": "https://storia.camera.it/deputato/laura-cima-19420804",
   "raccolta": "parlamento",
@@ -7276,10 +7280,11 @@
    "Senatrice"
   ],
   "sintesi": "Medica ospedaliera, portò il suo lavoro nella Commissione Affari sociali.",
-  "biografia": "Era aiuto in ospedale. Alla Camera sedette per tutta la legislatura nella Commissione Affari sociali, che si occupa anche di sanità. Quattro anni dopo tornò in Parlamento, al Senato. Dal 1998 fece parte della nuova Commissione parlamentare per l’infanzia.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "biografia": "Lavorava all’ospedale San Gerardo di Monza e fu consigliera comunale nella sua città. Alla Camera sedette per tutta la legislatura nella Commissione Affari sociali. Quattro anni dopo tornò in Parlamento, al Senato. Dal 1998 fece parte della nuova Commissione parlamentare per l’infanzia.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
-   "senato-231"
+   "senato-231",
+   "are-bernasconi"
   ],
   "camera": "https://storia.camera.it/deputato/anna-maria-bernasconi-19450104",
   "raccolta": "parlamento",
@@ -7640,13 +7645,15 @@
   "ruoli": [
    "Decima legislatura (1987–1992)",
    "Deputata",
-   "Senatrice"
+   "Senatrice",
+   "Sindaca"
   ],
-  "sintesi": "Funzionaria amministrativa, seguì i conti dello Stato nella Commissione Bilancio.",
-  "biografia": "Restò in quella commissione per tutta la legislatura e fino al 1989 ne fu segretaria. Nel 1992 passò al Senato, dove rimase per due anni.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "sintesi": "Sindaca di un paese di concerie, in Parlamento seguì i conti dello Stato.",
+  "biografia": "Negli anni Ottanta guidò Santa Croce sull’Arno. Alla Camera restò nella Commissione Bilancio per tutta la legislatura e fino al 1989 ne fu segretaria. Nel 1992 passò al Senato, dove rimase per due anni. Il suo Comune l’ha poi premiata insieme ad altre sette donne.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le date del suo mandato da sindaca sono da verificare.",
   "fonti": [
-   "senato-2348"
+   "senato-2348",
+   "qn-taddei"
   ],
   "camera": "https://storia.camera.it/deputato/maria-taddei-19460908",
   "raccolta": "parlamento",
@@ -7710,7 +7717,7 @@
   "vivente": true,
   "luogo": "Monterado",
   "regione": "Marche",
-  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 1996",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 1996. Sindaca di Senigallia, dal 2000 al 2010",
   "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
   "ruoli": [
    "Decima legislatura (1987–1992)",
@@ -7718,12 +7725,15 @@
    "Senatrice",
    "Sindaca"
   ],
-  "sintesi": "Insegnante marchigiana, dopo il Parlamento fu sindaca di Senigallia.",
-  "biografia": "Alla Camera restò per cinque anni nella Commissione Ambiente, territorio e lavori pubblici. Nello stesso periodo entrò nella commissione per le questioni regionali, dove continuò a lavorare da senatrice.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Non abbiamo ancora letto una fonte ufficiale con le date del suo mandato da sindaca.",
+  "sintesi": "Fu la prima donna alla guida di Senigallia.",
+  "biografia": "Era insegnante elementare. Alla Camera si occupò di ambiente e lavori pubblici; nella commissione per le questioni regionali continuò a lavorare anche da senatrice. Nell’aprile del 2000 fu eletta sindaca e cinque anni dopo la confermarono. Nel 2001 istituì in città il Consiglio delle Donne.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-83",
-   "car-cinciari"
+   "car-cinciari",
+   "min-2005",
+   "sen-sindaci",
+   "vs-primati"
   ],
   "camera": "https://storia.camera.it/deputato/luana-angeloni-19520313",
   "raccolta": "parlamento",
@@ -8281,8 +8291,8 @@
   "id": "fedeli",
   "nome": "Valeria",
   "cognome": "Fedeli",
-  "nascita": "1949",
-  "morte": "2026",
+  "nascita": "1949-07-29",
+  "morte": "2026-01",
   "luogo": "Treviglio",
   "regione": "Lombardia",
   "governo": "Istruzione, università e ricerca (2016–2018)",
@@ -8293,10 +8303,11 @@
   ],
   "sintesi": "Per dieci anni guidò le lavoratrici e i lavoratori tessili della Cgil.",
   "biografia": "Diplomata assistente sociale, fece una lunga carriera sindacale. Dal 2001 al 2012 presiedette il sindacato tessile europeo. Entrò al Senato nel 2013 e ne fu vicepresidente vicaria. Si occupò di lavoro, industria e libertà delle donne. Rimase senatrice fino al 2022.",
-  "nota": "La Treccani indica solo l’anno di nascita e quello di morte: cerchiamo le date complete.",
+  "nota": "La notizia della morte è del 14 gennaio 2026: il giorno esatto è da verificare.",
   "fonti": [
    "tre-fedeli",
-   "gov-gentiloni"
+   "gov-gentiloni",
+   "dire-fedeli"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -10850,6 +10861,564 @@
    "sio-massidda"
   ],
   "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boselli",
+  "nome": "Milvia",
+  "cognome": "Boselli",
+  "nascita": "1943-09-21",
+  "vivente": true,
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Biologa, ha studiato l’acqua della valle dell’Everest.",
+  "biografia": "Alla Camera si occupò di lavori pubblici e poi di ambiente, per due legislature. A Padova è stata consigliera comunale e assessora. Ha insegnato Igiene all’università e ha lavorato al progetto Ev-K2-CNR, che in Nepal misura la qualità dell’acqua e i suoi effetti sulla salute. Ha messo in rete associazioni e istituzioni padovane contro la violenza sulle donne.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera la registra anche come Anna Boselli.",
+  "fonti": [
+   "nat-boselli"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-boselli-19430921",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calvanese",
+  "nome": "Flora",
+  "cognome": "Calvanese",
+  "nascita": "1954-07-16",
+  "vivente": true,
+  "luogo": "Sarno",
+  "regione": "Campania",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Entrò alla Camera a ventotto anni, ne uscì a trentasette.",
+  "biografia": "Laureata in giurisprudenza, funzionaria pubblica, dal 1987 al 1988 fu segretaria della Commissione Affari costituzionali. Finito il mandato entrò nel Consiglio comunale di Cava de’ Tirreni, dove poi fu assessora. In città ha rappresentato l’associazione di donne La Rosa di Gerico.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "mds-voto",
+   "por-lady",
+   "pos-gerico"
+  ],
+  "camera": "https://storia.camera.it/deputato/flora-calvanese-19540716",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ceci",
+  "nome": "Adriana",
+  "cognome": "Ceci Bonifazi",
+  "nascita": "1942-12-09",
+  "vivente": true,
+  "luogo": "Barletta",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 1983 almeno fino all’ottobre 1989",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Pediatra, ha lavorato perché i farmaci siano provati anche per i bambini.",
+  "biografia": "Insegnava all’università. Alla Camera seguì la sanità: dal 1987 all’ottobre del 1989 fu vicepresidente della Commissione Affari sociali. In seguito ha guidato la Fondazione Gianni Benzi, che si occupa di ricerca sui farmaci, e ha preso parte alle reti europee per gli studi clinici sui più piccoli.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il suo ultimo incarico alla Camera si chiude il 18 ottobre 1989: la data in cui lasciò il seggio è da verificare.",
+  "fonti": [
+   "c4c-ceci",
+   "ben-ceci"
+  ],
+  "camera": "https://storia.camera.it/deputato/adriana-ceci-19421209",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cecchetto",
+  "nome": "Alessandra",
+  "cognome": "Cecchetto Coco",
+  "nascita": "1950-03-28",
+  "vivente": true,
+  "luogo": "Venezia",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1989 al 1992",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Ginecologa, arrivò alla Camera a legislatura iniziata.",
+  "biografia": "Entrò nel gruppo dei Verdi nel febbraio del 1989 e in dicembre ne diventò vicepresidente. In tre anni firmò più di quattrocento atti di indirizzo e controllo. Nel 2020 si è ricandidata, a Venezia e in Regione, con una lista ecologista.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "eco-cecchetto"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessandra-cecchetto-19500328",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "filippini-giovanna",
+  "nome": "Giovanna",
+  "cognome": "Filippini",
+  "nascita": "1952-01-17",
+  "vivente": true,
+  "luogo": "Cattolica",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1983 al 1990",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Consigliera comunale a ventitré anni, diresse la rivista “Donne-Parlamento-Società”.",
+  "biografia": "Cominciò nel Consiglio comunale di Cattolica, nel 1975. Alla Camera si occupò di turismo, cultura e spettacolo e sedette nella commissione di vigilanza sulla Rai. Nel maggio del 1990 passò al Consiglio regionale dell’Emilia-Romagna, dove lavorò alla nascita del polo universitario di Rimini. Dal 1996 al 1999 fu assessora comunale alla Scuola e all’Università.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "isal-filippini",
+   "min-reg-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/giovanna-filippini-19520117",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "montanari-fornari",
+  "nome": "Nanda",
+  "cognome": "Montanari Fornari",
+  "nascita": "1934-02-17",
+  "morte": "2023-02-14",
+  "luogo": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Con la licenza media arrivò alla Camera e propose di mettere al bando l’amianto.",
+  "biografia": "Era funzionaria del suo partito a Piacenza, dove fu anche consigliera comunale e assessora provinciale. In Parlamento presentò una proposta per vietare l’amianto: la legge arrivò nel 1992. Presiedette poi l’associazione Ambiente e Lavoro.",
+  "fonti": [
+   "pc24-montanari",
+   "ilp-montanari",
+   "lib-montanari"
+  ],
+  "camera": "https://storia.camera.it/deputato/nanda-montanari-fornari-19340217",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grosso",
+  "nome": "Gloria",
+  "cognome": "Grosso",
+  "nascita": "1936-04-09",
+  "vivente": true,
+  "luogo": "Colleferro",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Verdi, poi Partito Socialista Democratico Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Nel maggio del 1988 tirò fuori in aula una cicogna uccisa da un cacciatore.",
+  "biografia": "Alla Camera si discuteva di riforme istituzionali. «Questa è la caccia», disse, e chiese di abolirla. Rosa Filippini precisò che non era una sceneggiata. Grosso lavorò soprattutto nella Commissione Agricoltura. Nell’aprile del 1990 lasciò i Verdi per il gruppo socialdemocratico.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera la registra come Maria Teresa Grosso.",
+  "fonti": [
+   "unita-cicogna",
+   "mich-caccia"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-teresa-grosso-19360409",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mammone",
+  "nome": "Natia",
+  "cognome": "Mammone",
+  "nascita": "1954-09-20",
+  "vivente": true,
+  "luogo": "Sora",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Da giovane segretaria di partito organizzò un convegno sui licenziamenti alla Fiat.",
+  "biografia": "Guidava allora il Pci della provincia di Frosinone. Nell’ottobre del 1989, da deputata, firmò con altri dieci colleghi una proposta per vendere agli inquilini le case degli enti pubblici. Decenni dopo è tornata a parlare in pubblico della storia operaia del Cassinate.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "unita-case-1989",
+   "mess-mammone",
+   "cdsc-mammone"
+  ],
+  "camera": "https://storia.camera.it/deputato/natia-mammone-19540920",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "migliasso",
+  "nome": "Teresa Angela",
+  "cognome": "Migliasso",
+  "nascita": "1942-03-25",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Assessora a Torino a trentatré anni, tornò in giunta alla Regione a sessantatré.",
+  "biografia": "Fu consigliera comunale e, dal 1975 al 1983, assessora nella sua città. Alla Camera fu segretaria della commissione speciale per la riforma delle pensioni. Dal 2005 al 2010 fece parte della giunta regionale del Piemonte, con le deleghe al welfare e al lavoro.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le fonti la chiamano anche Angela Migliasso.",
+  "fonti": [
+   "to-consiglio",
+   "min-reg-2005",
+   "polo-migliasso",
+   "rp-2006"
+  ],
+  "camera": "https://storia.camera.it/deputato/teresa-migliasso-19420325",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "minozzi",
+  "nome": "Rosanna",
+  "cognome": "Minozzi",
+  "nascita": "1942-06-18",
+  "vivente": true,
+  "luogo": "Dire Daua",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "«Il Pci era come una chiesa», ha raccontato: «io ero solo un prete di campagna».",
+  "biografia": "Impiegata, fu eletta nella circoscrizione di Firenze e Pistoia. Nel 1985 partecipò all’elezione di Francesco Cossiga al Quirinale: ricorda i corazzieri in alta uniforme e un’aria quasi sacra. Per tutta la seconda legislatura fu segretaria della Commissione Attività produttive. A quasi ottant’anni andava ancora nella sede del partito, a Prato, a discutere di politica.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "naz-minozzi"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosanna-minozzi-19420618",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bassi-montanari",
+  "nome": "Franca",
+  "cognome": "Bassi Montanari",
+  "nascita": "1956-01-20",
+  "vivente": true,
+  "luogo": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Fu relatrice della legge che vietò di uccidere i cani randagi.",
+  "biografia": "Fino al 1991 i cani catturati per strada si potevano sopprimere dopo tre giorni. La proposta per cambiare era di Annamaria Procacci, firmata da altri settantuno deputati. Bassi Montanari seguì il testo per tre anni. Il randagismo, ha ricordato, «veniva visto come un problema per la salute dell’uomo e per l’economia». In una legislatura firmò 840 atti di indirizzo e controllo.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "enpa-281",
+   "dog-281"
+  ],
+  "camera": "https://storia.camera.it/deputato/franca-bassi-montanari-19560120",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonfatti-paini",
+  "nome": "Marisa",
+  "cognome": "Bonfatti Paini",
+  "nascita": "1947-11-03",
+  "vivente": true,
+  "luogo": "Mantova",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Architetta, arrivò alla Camera mentre sedeva nel consiglio del suo Ordine.",
+  "biografia": "Era consigliera dell’Ordine degli architetti di Mantova. In Parlamento restò una legislatura e firmò 78 proposte di legge.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie sono poche: cerchiamo testimonianze sul suo lavoro in Parlamento e a Mantova.",
+  "fonti": [
+   "arch-mantova"
+  ],
+  "camera": "https://storia.camera.it/deputato/marisa-bonfatti-paini-19471103",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "capecchi",
+  "nome": "Maria Teresa",
+  "cognome": "Capecchi Pallini",
+  "nascita": "1948-03-07",
+  "vivente": true,
+  "luogo": "Pistoia",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata, fu segretaria della Commissione Difesa per cinque anni.",
+  "biografia": "Fu eletta due volte alla Camera. Il posto nella presidenza della Commissione Difesa lo ebbe nell’agosto del 1987 e lo tenne fino alla fine della legislatura. A Pistoia ha continuato a prendere parte alla vita pubblica della città.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie sono poche: cerchiamo testimonianze sul suo lavoro.",
+  "fonti": [
+   "naz-capecchi"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-teresa-capecchi-19480307",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pinto",
+  "nome": "Roberta",
+  "cognome": "Pinto",
+  "nascita": "1948-12-03",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Nel 1989 firmò una proposta per vendere agli inquilini le case degli enti pubblici.",
+  "biografia": "In quegli anni gli enti possedevano a Roma oltre sessantamila alloggi. La proposta dei deputati comunisti del Lazio prevedeva sconti, mutui agevolati e la garanzia di restare in affitto per chi non comprava. Nel 1987 aveva sottoscritto un progetto di riforma della scuola di base.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera la registra anche come Roberta Pinto Renda. Cerchiamo altre testimonianze.",
+  "fonti": [
+   "unita-case-1989"
+  ],
+  "camera": "https://storia.camera.it/deputato/roberta-pinto-19481203",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-prisco",
+  "nome": "Elisabetta",
+  "cognome": "Di Prisco",
+  "nascita": "1950-03-26",
+  "vivente": true,
+  "luogo": "Verona",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Diplomata all’accademia, insegnante, sedette nella commissione che vigila sulla Rai.",
+  "biografia": "Della commissione di vigilanza fu segretaria dall’ottobre del 1992 alla fine della legislatura. In sette anni firmò più di quattrocento atti di indirizzo e controllo. Nell’estate del 1992 incontrò le associazioni di volontariato alla Festa dell’Unità.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Sul giornale è chiamata Betty Di Prisco. Cerchiamo altre testimonianze.",
+  "fonti": [
+   "unita-reggio-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-di-prisco-19500326",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "romani",
+  "nome": "Daniela",
+  "cognome": "Romani",
+  "nascita": "1956-02-09",
+  "vivente": true,
+  "luogo": "Monterotondo",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Deputata a trentun anni, firmò la proposta per vendere le case pubbliche agli inquilini.",
+  "biografia": "La presentarono undici deputati comunisti del Lazio nell’ottobre del 1989: chi non voleva comprare sarebbe rimasto in affitto. Tre mesi prima, in aula, aveva criticato il viavai dei decreti-legge, uno «spettacolo certamente avvilente» per il Parlamento.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Cerchiamo altre testimonianze.",
+  "fonti": [
+   "unita-case-1989",
+   "cam-sed321"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-romani-19560209",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "umidi",
+  "nome": "Neide",
+  "cognome": "Umidi Sala",
+  "nascita": "1948-12-21",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1983 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata milanese, fu tra le deputate che si occuparono di fisco.",
+  "biografia": "Fu segretaria della Commissione Finanze per tutta la decima legislatura e firmò più di cinquecento atti di indirizzo e controllo. Nel giugno del 1988, a Milano, partecipò con parlamentari, scrittrici e giornaliste di partiti diversi alla presentazione di un appello per applicare la legge 194.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Cerchiamo altre testimonianze.",
+  "fonti": [
+   "unita-194-1988"
+  ],
+  "camera": "https://storia.camera.it/deputato/neide-umidi-19481221",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sangiorgio",
+  "nome": "Maria Luisa",
+  "cognome": "Sangiorgio",
+  "nascita": "1947-09-23",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "A meno di trent’anni era assessora all’Educazione di Milano.",
+  "biografia": "Prima aveva diretto la Casa della Cultura. Restò assessora fino al 1985 e in Consiglio comunale fino al 1990. Alla Camera fu segretaria della Commissione Cultura e poi dell’assemblea, e lavorò alla riforma della radio e della televisione. Dal 1994 al 2010 presiedette l’organo che in Lombardia controlla le comunicazioni.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera indica una laurea in lettere, il profilo di Key4biz una in lingue e letterature straniere.",
+  "fonti": [
+   "k4b-sangiorgio",
+   "unita-194-1988"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-luisa-sangiorgio-19470923",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bertone",
+  "nome": "Giuseppina",
+  "cognome": "Bertone",
+  "nascita": "1938-10-21",
+  "vivente": true,
+  "luogo": "Rivoli",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Sinistra indipendente",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Dirigente delle Acli torinesi, nel 1987 si candidò nelle liste del Pci.",
+  "biografia": "In quella campagna elettorale le Acli di Torino, l’associazione dei lavoratori cristiani, difesero il voto libero dei credenti: lo sostenevano dal congresso del 1969. Alla Camera entrò nel gruppo della Sinistra indipendente e per cinque anni lavorò nella Commissione Affari sociali.",
+  "nota": "Non abbiamo ancora una fonte sicura sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il giornale la chiama Pinuccia Bertone.",
+  "fonti": [
+   "unita-acli-1987"
+  ],
+  "camera": "https://storia.camera.it/deputato/giuseppina-bertone-19381021",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ferraguti",
+  "nome": "Isa",
+  "cognome": "Ferraguti",
+  "nascita": "1942-12-02",
+  "vivente": true,
+  "luogo": "Carpi",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Dopo il Senato presiedette la cooperativa che pubblica “Noi Donne”.",
+  "biografia": "Fu senatrice per una legislatura. Nel 2009 guidava la cooperativa Libera Stampa, editrice della storica rivista delle donne. In quell’estate chiese alle iscritte del suo partito perché non si fossero riunite per scegliere una candidata alla segreteria.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-955",
+   "nd-ferraguti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "moltisanti",
+  "nome": "Marisa",
+  "cognome": "Moltisanti",
+  "nascita": "1939-11-29",
+  "vivente": true,
+  "luogo": "Ispica",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 1983 al 1996",
+  "gruppo": "Movimento Sociale Italiano, poi Alleanza Nazionale",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnava educazione fisica. Restò al Senato per quattro legislature.",
+  "biografia": "Il padre, Dionisio Moltisanti, era stato sindaco di Ispica e senatore. Lei entrò a Palazzo Madama nel 1983 e ne uscì tredici anni dopo. Dal dicembre del 1995 fu vicepresidente del suo gruppo.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-1618",
+   "ri-moltisanti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "senesi",
+  "nome": "Giovanna",
+  "cognome": "Senesi",
+  "nascita": "1945-11-17",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 1987 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Impiegata, al Senato si occupò di trasporti.",
+  "biografia": "Nel 1988 firmò sull’Unità un’analisi della legge che pagava autobus e metropolitane, varata sette anni prima. I soldi, scriveva, arrivavano alle aziende in ritardo e con criteri diversi da Regione a Regione. Dal 1987 fece parte del direttivo del suo gruppo.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. L’articolo è firmato Gianna Senesi.",
+  "fonti": [
+   "senato-2244",
+   "unita-trasporti-1988"
+  ],
+  "raccolta": "parlamento",
   "stato": "dati-verificati"
  }
 ]
