@@ -9948,5 +9948,70 @@
   "titolo": "Tutela della maternità nel lavoro autonomo e nella libera professione, proposta di legge, 21 aprile 1999",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/ddl/6074"
+ },
+ "min-prov-1993": {
+  "titolo": "Amministratori provinciali in carica al 31 dicembre 1993",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-1993"
+ },
+ "min-reg-1993": {
+  "titolo": "Amministratori regionali in carica al 31 dicembre 1993",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-1993"
+ },
+ "pdl-1392": {
+  "titolo": "Norme per la difesa dei boschi dagli incendi, proposta di legge, 5 ottobre 1994",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/documenti/progetti-legge/19941005-1392-benetto-ravetto-ed-altri-norme"
+ },
+ "pdl-1489": {
+  "titolo": "Norme per la ricostruzione della Torre Civica di Pavia, proposta di legge, 20 ottobre 1994",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/documenti/progetti-legge/19941020-1489-sgarbi-ed-altri-norme-ricostruzione"
+ },
+ "pdl-563": {
+  "titolo": "Modifica dell’articolo 13 dello Statuto del Friuli-Venezia Giulia, proposta di legge costituzionale, 19 maggio 1994",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/documenti/progetti-legge/19940519-563-cartelli-ed-altri-proposta-legge"
+ },
+ "senato-2557": {
+  "titolo": "Angiola Zilli",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2557"
+ },
+ "senato-1693": {
+  "titolo": "Carla Federica Nespolo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1693"
+ },
+ "senato-26041": {
+  "titolo": "Valeria Fedeli, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/26041"
+ },
+ "senato-136": {
+  "titolo": "Orietta Baldelli",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/136"
+ },
+ "at-baldelli": {
+  "titolo": "Orietta Baldelli: “Il Made in Italy va salvato”, 13 aprile 2026",
+  "ente": "AnconaToday",
+  "url": "https://www.anconatoday.it/attualita/marche-dsp-democrazia-sovrana-popolare-made-in-italy-pmi-orietta-baldelli-2.html"
+ },
+ "senato-134": {
+  "titolo": "Antonella Baioletti",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/134"
+ },
+ "u7-baioletti": {
+  "titolo": "“La città ha bisogno anche di chi faccia opposizione”, settembre 2024",
+  "ente": "Umbria7",
+  "url": "https://umbria7.it/2024/09/la-citta-ha-bisogno-anche-di-chi-faccia-opposizione/"
+ },
+ "rs-bracci": {
+  "titolo": "Maria Alfano nuova dirigente dell’Usp di Pisa, 8 maggio 2010",
+  "ente": "ReporterScuola",
+  "url": "https://www.reporterscuola.it/site/Notizie-dal-MIUR/maria-alfano-nuova-dirigente-dellusp-di-pisa.html"
  }
 }
