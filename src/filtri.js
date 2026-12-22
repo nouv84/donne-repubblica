@@ -14,8 +14,13 @@ if(lista){
  document.querySelectorAll('#aula a').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>$('nome').textContent=a.getAttribute('aria-label'))));
 }
 const m=$('modulo');
-if(m)m.addEventListener('submit',async e=>{e.preventDefault();
- const t=['Donna: '+$('c-donna').value,'Tipo: '+$('c-tipo').value,'Informazione: '+$('c-info').value,'Fonte: '+$('c-fonte').value].join('\n');
- $('c-testo').value=t;$('c-esito').hidden=false;
- try{await navigator.clipboard.writeText(t);$('c-msg').textContent='Segnalazione copiata.'}catch{$('c-msg').textContent='Seleziona il testo e copialo.';$('c-testo').select()}});
+if(m){m.addEventListener('submit',e=>{e.preventDefault();
+ const a=m.dataset.a,v=i=>$(i).value.trim(),t=['Donna: '+v('c-donna'),'Tipo: '+$('c-tipo').value,'','Informazione:',v('c-info'),'','Fonte:',v('c-fonte')].join('\n');
+ const u='mailto:'+a+'?subject='+encodeURIComponent('Segnalazione: '+v('c-donna'))+'&body=',b=encodeURIComponent(t.replace(/\n/g,'\r\n')),lungo=u.length+b.length>1900;
+ $('c-testo').value=t;$('c-ok').textContent='';$('c-esito').hidden=false;
+ $('c-msg').textContent=lungo?'Il testo è lungo: copialo e incollalo nell’email che si è aperta, indirizzata a '+a+'.':'Se l’email non si è aperta, copia il testo e mandalo a '+a+'.';
+ location.href=u+(lungo?'':b)});
+$('c-copia').addEventListener('click',async()=>{const t=$('c-testo');t.select();let ok=false;
+ try{await navigator.clipboard.writeText(t.value);ok=true}catch{try{ok=document.execCommand('copy')}catch{}}
+ $('c-ok').textContent=ok?'Testo copiato.':'Il testo è selezionato: copialo dalla tastiera o dal menu.'})}
 }
