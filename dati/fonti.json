@@ -3023,5 +3023,170 @@
   "titolo": "Elezioni comunali a Piacenza 2022: i sei candidati",
   "ente": "Sky TG24",
   "url": "https://tg24.sky.it/politica/2022/05/27/candidati-elezioni-piacenza-2022"
+ },
+ "min-2026": {
+  "titolo": "Amministratori comunali in carica, dati aggiornati al 24 agosto 2026",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/ammcom.csv"
+ },
+ "min-2019": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2019",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2019"
+ },
+ "ita-limardo": {
+  "titolo": "Elezioni comunali in Calabria, maggio 2019",
+  "ente": "Italpress",
+  "url": "https://www.italpress.com/?p=93920"
+ },
+ "sky-limardo": {
+  "titolo": "Elezioni comunali a Vibo Valentia 2024: i candidati",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/2024/05/21/candidati-elezioni-comunali-vibo-valentia-2024"
+ },
+ "and-bruno": {
+  "titolo": "Giovanna Bruno, curriculum depositato per le elezioni comunali del 2026",
+  "ente": "Comune di Andria",
+  "url": "https://cloud.municipiumapp.it/s3/234/allegati/documenti-pubblici/elezioni2026/azionecalenda/split/bruno-giovanna-cv.pdf"
+ },
+ "open-2026": {
+  "titolo": "Comunali 2026, le donne candidate e quelle elette, 26 maggio 2026",
+  "ente": "Open",
+  "url": "https://www.open.online/2026/05/26/comunali-2026-candidate-elette-donne-sindaco-elezioni/"
+ },
+ "cun-manassero": {
+  "titolo": "Patrizia Manassero è la candidata a sindaco della coalizione di centrosinistra",
+  "ente": "Cuneodice",
+  "url": "https://cuneodice.it/politica/cuneo-e-valli/elezioni-cuneo-patrizia-manassero-e-la-candidata-a-sindaco-della-coalizione-di-centrosinistra_60411.html"
+ },
+ "cun-manassero2": {
+  "titolo": "Patrizia Manassero è il primo sindaco donna della città di Cuneo, 27 giugno 2022",
+  "ente": "Cuneodice",
+  "url": "https://www.cuneodice.it/politica/cuneo-e-valli/patrizia-manassero-e-il-primo-sindaco-donna-della-citta-di-cuneo-un-emozione-profonda_63910.html"
+ },
+ "rc-tarasconi": {
+  "titolo": "Katia Tarasconi, chi è il nuovo sindaco di Piacenza, 27 giugno 2022",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/politica/katia-tarasconi-piacenza-0710eb59"
+ },
+ "sky-tarasconi": {
+  "titolo": "Ballottaggio a Piacenza, il nuovo sindaco è Katia Tarasconi, 27 giugno 2022",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/2022/06/26/risultati-ballottaggio-elezioni-comunali-piacenza"
+ },
+ "naz-arrighi": {
+  "titolo": "Ballottaggi in Toscana, Serena Arrighi nuovo sindaco di Carrara, 27 giugno 2022",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/politica/ballottaggi-toscana-0f770427"
+ },
+ "naz-arrighi2": {
+  "titolo": "Serena Arrighi ambasciatrice, 20 settembre 2022",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/massa-carrara/cronaca/serena-arrighi-ambasciatrice-la-cerimonia-nei-giorni-veronesi-1.8096096"
+ },
+ "naz-arrighi3": {
+  "titolo": "Capitale dell’arte contemporanea, vince Gibellina, 1 novembre 2024",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/massa-carrara/cronaca/carrara-capitale-kas8k9ly"
+ },
+ "rc-frontini": {
+  "titolo": "I risultati dei ballottaggi a Viterbo e Frosinone, 26 giugno 2022",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/archive/ballottaggio-viterbo-frosinone-risultati-13f0fb70"
+ },
+ "open-frontini": {
+  "titolo": "La lettera minatoria alla sindaca Frontini, 28 febbraio 2024",
+  "ente": "Open",
+  "url": "https://www.open.online/2024/02/28/viterbo-lettera-minatoria-sindaca-chiara-frontini-intervista/"
+ },
+ "agi-castelletti": {
+  "titolo": "Laura Castelletti è la prima sindaca di Brescia, 16 maggio 2023",
+  "ente": "AGI",
+  "url": "https://www.agi.it/politica/news/2023-05-15/castelletti_sindaca_brescia_comunali-21399191/"
+ },
+ "naz-fabio": {
+  "titolo": "Ballottaggi in Toscana, Siena e Pisa, 29 maggio 2023",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/politica/risultati-ballottaggi-toscana-vtur0smr"
+ },
+ "lib-fabio": {
+  "titolo": "Siena, il sindaco Nicoletta Fabio, 1 giugno 2023",
+  "ente": "Libero",
+  "url": "https://www.liberoquotidiano.it/news/politica/35944826/siena-nicoletta-fabio-femministe-chiamatemi-sindaco/"
+ },
+ "agi-celentano": {
+  "titolo": "Latina ha scelto la sua prima donna sindaco, 15 maggio 2023",
+  "ente": "AGI",
+  "url": "https://www.agi.it/politica/news/2023-05-15/latina-sindaco-celentano-21397253/"
+ },
+ "post-celentano": {
+  "titolo": "Le elezioni a Latina, 12 maggio 2023",
+  "ente": "il Post",
+  "url": "https://www.ilpost.it/2023/05/12/damiano-coletta-elezioni-amministrative-latina/"
+ },
+ "post-episcopo": {
+  "titolo": "A Foggia ha vinto il centrosinistra, 24 ottobre 2023",
+  "ente": "il Post",
+  "url": "https://www.ilpost.it/2023/10/24/foggia-eletta-sindaca-maria-aida-episcopo-centrosinistra/"
+ },
+ "sky-episcopo": {
+  "titolo": "Foggia, la sindaca Episcopo si dimette, 9 giugno 2026",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/2026/06/09/foggia-sindaca-episcopo-dimissioni-campo-largo"
+ },
+ "bg-carnevali": {
+  "titolo": "Elena Carnevali, curriculum",
+  "ente": "Comune di Bergamo",
+  "url": "https://www.comune.bergamo.it/sites/default/files/webform/trasparenza_titolari_incarichi/41612/Elena-Carnevali-CV.pdf"
+ },
+ "ig-carnevali": {
+  "titolo": "La proclamazione a sindaco di Elena Carnevali, 12 giugno 2024",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/milano/cronaca/la-proclamazione-a-sindaco-carnevali-giornata-storica-io-prima-donna-qui-questa-fascia-e-un-onore-63434923"
+ },
+ "avv-cittadin": {
+  "titolo": "La nuova normalità delle sindache italiane",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/la-nuova-normalita-delle-sindache-italiane-la-politica-cambia-voce_78512"
+ },
+ "rc-cittadin": {
+  "titolo": "Le prime parole di Valeria Cittadin, 24 giugno 2024",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/rovigo/politica/valeria-cittadin-rovigo-ballottaggio-ab68a674"
+ },
+ "min-2009": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2009",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2009"
+ },
+ "naz-bugetti": {
+  "titolo": "Bugetti è la prima sindaca, 11 giugno 2024",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/prato/cronaca/bugetti-e-la-prima-sindaca-vince-il-pd-del-campo-largo-cenni-si-ferma-al-414-briciole-agli-altri-candidati-aef616fc"
+ },
+ "naz-bugetti2": {
+  "titolo": "Prato, festa per la sindaca Bugetti, 11 giugno 2024",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/prato/politica/bugetti-674ea898"
+ },
+ "naz-bugetti3": {
+  "titolo": "Prato commissariata, 12 luglio 2025",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/prato/cronaca/prato-commissariata-dopo-lo-choc-0db75062"
+ },
+ "io-nargi": {
+  "titolo": "Avellino, ex sindaci si sfidano per la poltrona, 20 maggio 2026",
+  "ente": "ItaliaOggi",
+  "url": "https://www.italiaoggi.it/economia-e-politica/attualita/avellino-ex-sindaci-ed-ex-pd-si-sfidano-per-la-poltrona-uo94bhhc"
+ },
+ "open-nargi": {
+  "titolo": "La richiesta del commissario di Avellino, 24 luglio 2025",
+  "ente": "Open",
+  "url": "https://www.open.online/2025/07/24/devolvete-il-5-per-mille-al-comune-la-dispereta-richiesta-del-commissario-di-avellino-per-risanare-il-debito/"
+ },
+ "qn-poli": {
+  "titolo": "Nuovo sindaco di Lecce: vince Adriana Poli Bortone, 24 giugno 2024",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/elezioni/ballottaggio-lecce-risultati-q24h15vc"
  }
 }

@@ -7114,12 +7114,14 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1994 fu ministra delle Risorse agricole.",
-  "biografia": "Docente universitaria, alla Camera lavorò per più di dieci anni nella Commissione Cultura. Nella primavera del 1994 fu per poche settimane vicepresidente dell’assemblea, poi entrò nel primo governo Berlusconi. Nel 1998 fu eletta sindaca di Lecce e l’anno dopo parlamentare europea.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Docente universitaria, alla Camera lavorò per più di dieci anni nella Commissione Cultura. Nella primavera del 1994 fu per poche settimane vicepresidente dell’assemblea, poi entrò nel primo governo Berlusconi. Nel 1998 fu eletta sindaca di Lecce e l’anno dopo parlamentare europea. Guidò la città fino al 2007. Nel giugno 2024, a ottant’anni, i leccesi l’hanno scelta di nuovo: aspettava il risultato giocando a burraco con le amiche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
   "fonti": [
    "gov-berlusconi1",
    "senato-1919",
-   "ency-poli"
+   "ency-poli",
+   "qn-poli",
+   "min-2026"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-poli-bortone-19430825",
   "raccolta": "parlamento",
@@ -10220,6 +10222,390 @@
    "min-1995",
    "sky-barbieri",
    "sky-barbieri2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "limardo",
+  "nome": "Maria",
+  "cognome": "Limardo",
+  "nascita": "1960-10-16",
+  "vivente": true,
+  "luogo": "Cessaniti",
+  "nataIn": "Calabria",
+  "regione": "Calabria",
+  "ente": "Comune di Vibo Valentia",
+  "mandato": "Sindaca, dal 31 maggio 2019 al 2024",
+  "titolo": "sindaca di Vibo Valentia",
+  "gruppo": "Centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, fu la prima sindaca di Vibo Valentia.",
+  "biografia": "Vinse al primo turno con 11.219 voti, quasi il 60 per cento. «Inizia una bella storia. Grazie Vibo», scrisse quella sera. Cinque anni dopo decise di non ricandidarsi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2019",
+   "ita-limardo",
+   "sky-limardo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bruno",
+  "nome": "Giovanna",
+  "cognome": "Bruno",
+  "nascita": "1975-06-28",
+  "vivente": true,
+  "luogo": "Andria",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Andria",
+  "mandato": "Sindaca dal 13 ottobre 2020, rieletta nel 2026",
+  "titolo": "sindaca di Andria",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata e mediatrice, guida Andria dal 2020.",
+  "biografia": "Al liceo classico Troya si diplomò con il massimo dei voti e una borsa di studio. Fu assessora ai Lavori pubblici e poi, per nove anni, consigliera comunale. Nel maggio 2026 è stata rieletta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "and-bruno",
+   "min-2026",
+   "open-2026"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "manassero",
+  "nome": "Patrizia",
+  "cognome": "Manassero",
+  "nascita": "1960-10-01",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Cuneo",
+  "mandato": "Sindaca dal 28 giugno 2022",
+  "titolo": "sindaca di Cuneo",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Senatrice"
+  ],
+  "sintesi": "Bancaria dal 1980, è la prima sindaca di Cuneo.",
+  "biografia": "Entrò in Consiglio comunale nel 2002 e fu assessora al Bilancio. Nel 2013 lasciò il Comune per il Senato. Finita la legislatura tornò a Cuneo come vicesindaca, e nel 2022 vinse il ballottaggio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "cun-manassero",
+   "cun-manassero2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tarasconi",
+  "nome": "Katia",
+  "cognome": "Tarasconi",
+  "nascita": "1973-10-05",
+  "vivente": true,
+  "luogo": "Piacenza",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Piacenza",
+  "mandato": "Sindaca dal 29 giugno 2022",
+  "titolo": "sindaca di Piacenza",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Laureata a Miami, ha lavorato come grafica prima della politica.",
+  "biografia": "Fu assessora al Commercio di Piacenza dal 2007 al 2015, poi consigliera regionale. Al ballottaggio del 2022 la sfida era con un’altra donna, la sindaca uscente Patrizia Barbieri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "rc-tarasconi",
+   "sky-tarasconi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "arrighi",
+  "nome": "Serena",
+  "cognome": "Arrighi",
+  "nascita": "1972-09-19",
+  "vivente": true,
+  "luogo": "Carrara",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Comune di Carrara",
+  "mandato": "Sindaca dal 28 giugno 2022",
+  "titolo": "sindaca di Carrara",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Nel 2022 l’associazione Le donne del marmo la nominò ambasciatrice.",
+  "biografia": "Vinse il ballottaggio con circa il 57 per cento dei voti. Candidò Carrara a Capitale italiana dell’arte contemporanea per il 2026. Quando fu scelta Gibellina, fece i complimenti alla città siciliana.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "naz-arrighi",
+   "naz-arrighi2",
+   "naz-arrighi3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frontini",
+  "nome": "Chiara",
+  "cognome": "Frontini",
+  "nascita": "1989-03-24",
+  "vivente": true,
+  "luogo": "Viterbo",
+  "nataIn": "Lazio",
+  "regione": "Lazio",
+  "ente": "Comune di Viterbo",
+  "mandato": "Sindaca dal 27 giugno 2022",
+  "titolo": "sindaca di Viterbo",
+  "gruppo": "Liste civiche",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Fu eletta a trentatré anni, al terzo tentativo.",
+  "biografia": "Guida un movimento civico, fuori dai partiti. Nel febbraio 2024 le vandalizzarono l’auto e le mandarono una lettera di minacce. Decise di pubblicarla.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "rc-frontini",
+   "open-frontini"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castelletti",
+  "nome": "Laura",
+  "cognome": "Castelletti",
+  "nascita": "1962-09-10",
+  "vivente": true,
+  "luogo": "Brescia",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Brescia",
+  "mandato": "Sindaca dal 19 maggio 2023",
+  "titolo": "sindaca di Brescia",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Tecnica di laboratorio, è la prima sindaca di Brescia.",
+  "biografia": "Fino al 1992 lavorò all’Istituto di Farmacologia dell’università. Era già consigliera comunale dal 1991. Presiedette il Consiglio per quasi dieci anni e fu poi vicesindaca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "agi-castelletti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fabio",
+  "nome": "Nicoletta",
+  "cognome": "Fabio",
+  "nascita": "1961-03-13",
+  "vivente": true,
+  "luogo": "Siena",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Comune di Siena",
+  "mandato": "Sindaca dal 19 giugno 2023",
+  "titolo": "sindaca di Siena",
+  "gruppo": "Centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Prima donna a guidare Siena, ha chiesto di essere chiamata sindaco.",
+  "biografia": "Insegnava italiano e latino alle superiori ed è giornalista. Al ballottaggio raccolse il 52,2 per cento dei voti. La sua avversaria era un’altra donna, Anna Ferretti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026. In queste pagine usiamo «sindaca» per tutte.",
+  "fonti": [
+   "min-2026",
+   "naz-fabio",
+   "lib-fabio"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "celentano",
+  "nome": "Matilde Eleonora",
+  "cognome": "Celentano",
+  "nascita": "1959-10-14",
+  "vivente": true,
+  "luogo": "Carbonia",
+  "nataIn": "Sardegna",
+  "regione": "Lazio",
+  "ente": "Comune di Latina",
+  "mandato": "Sindaca dal 17 maggio 2023",
+  "titolo": "sindaca di Latina",
+  "gruppo": "Fratelli d’Italia",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Medica, è la prima sindaca di Latina.",
+  "biografia": "Era stata più volte consigliera comunale. Nel settembre 2022 si dimise con altri consiglieri, e l’amministrazione cadde. Alle elezioni successive vinse con circa il 70 per cento dei voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "agi-celentano",
+   "post-celentano"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "episcopo",
+  "nome": "Maria Aida Tatiana",
+  "cognome": "Episcopo",
+  "nascita": "1963-03-31",
+  "vivente": true,
+  "luogo": "Foggia",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Foggia",
+  "mandato": "Sindaca dal 2023",
+  "titolo": "sindaca di Foggia",
+  "gruppo": "Centrosinistra, proposta dal Movimento 5 Stelle",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Dirigeva l’Ufficio scolastico di Foggia quando fu eletta sindaca.",
+  "biografia": "È la prima donna a guidare la città, che veniva da più di due anni di commissariamento per infiltrazioni mafiose. Nel giugno 2026 annunciò le dimissioni in Consiglio comunale. La legge dà venti giorni per ripensarci.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026. Non abbiamo trovato una fonte che racconti il ritiro delle dimissioni.",
+  "fonti": [
+   "min-2026",
+   "post-episcopo",
+   "sky-episcopo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carnevali",
+  "nome": "Elena",
+  "cognome": "Carnevali",
+  "nascita": "1964-08-30",
+  "vivente": true,
+  "luogo": "Bergamo",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Bergamo",
+  "mandato": "Sindaca dal 12 giugno 2024",
+  "titolo": "sindaca di Bergamo",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Deputata"
+  ],
+  "sintesi": "Ha insegnato fisioterapia, ed è la prima sindaca di Bergamo.",
+  "biografia": "Entrò in Consiglio comunale nel 1999 e fu assessora alle Politiche sociali. Deputata dal 2013 al 2022, si occupò di sanità e disabilità. Fu relatrice del rapporto sull’accoglienza dei minori migranti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "bg-carnevali",
+   "min-2026",
+   "ig-carnevali"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cittadin",
+  "nome": "Valeria",
+  "cognome": "Cittadin",
+  "nascita": "1965-06-16",
+  "vivente": true,
+  "luogo": "Rovigo",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Comune di Rovigo",
+  "mandato": "Sindaca dal 25 giugno 2024",
+  "titolo": "sindaca di Rovigo",
+  "gruppo": "Centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante e sindacalista, è la prima sindaca di Rovigo.",
+  "biografia": "È stata dirigente scolastica e segretaria provinciale della Cisl. Al primo turno sfiorò l’elezione con il 49,1 per cento e vinse al ballottaggio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
+  "fonti": [
+   "min-2026",
+   "avv-cittadin",
+   "rc-cittadin"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bugetti",
+  "nome": "Ilaria",
+  "cognome": "Bugetti",
+  "nascita": "1973-11-09",
+  "vivente": true,
+  "luogo": "Prato",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Comune di Prato",
+  "mandato": "Sindaca, dal 13 giugno 2024 al luglio 2025",
+  "titolo": "sindaca di Prato",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu la prima sindaca di Prato, dopo aver guidato Cantagallo.",
+  "biografia": "A Cantagallo, nell’Appennino pratese, fu eletta nel 2009. Passò poi al Consiglio regionale. A Prato vinse al primo turno con 42.946 voti. Si dimise dopo un anno e il Comune fu affidato a un commissario.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2024",
+   "min-2009",
+   "naz-bugetti",
+   "naz-bugetti2",
+   "naz-bugetti3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nargi",
+  "nome": "Laura",
+  "cognome": "Nargi",
+  "nascita": "1984-04-14",
+  "vivente": true,
+  "luogo": "Avellino",
+  "nataIn": "Campania",
+  "regione": "Campania",
+  "ente": "Comune di Avellino",
+  "mandato": "Sindaca, dal 9 luglio 2024 al luglio 2025",
+  "titolo": "sindaca di Avellino",
+  "gruppo": "Liste civiche",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata amministrativista, guidò Avellino per un anno.",
+  "biografia": "Era entrata in Consiglio comunale nel 2013. La sua amministrazione cadde quando il bilancio non fu approvato. Nel maggio 2026 si ricandidò.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2024",
+   "io-nargi",
+   "open-nargi"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
