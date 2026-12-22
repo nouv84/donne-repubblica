@@ -60,6 +60,18 @@
   "fonti": []
  },
  {
+  "anno": 1945,
+  "quando": "1º ottobre",
+  "titolo": "La prima voce a Montecitorio",
+  "testo": "Alla Consulta interviene Angela Maria Guidi Cingolani. È la prima volta che una donna parla in quell’aula.",
+  "donne": [
+   "guidi-cingolani"
+  ],
+  "fonti": [
+   "avvenire-guidi"
+  ]
+ },
+ {
   "anno": 1946,
   "quando": "10 gennaio",
   "titolo": "Una donna nel primo Consiglio della Valle d’Aosta",
@@ -123,6 +135,33 @@
   ],
   "fonti": [
    "senato-2026"
+  ]
+ },
+ {
+  "anno": 1947,
+  "quando": "8 marzo",
+  "titolo": "La giornata della donna in Aula",
+  "testo": "Nadia Gallico Spano chiede pace, lavoro e parità di diritti. Subito dopo parla Elisabetta Conci.",
+  "donne": [
+   "gallico-spano",
+   "conci"
+  ],
+  "fonti": [
+   "ac-055"
+  ]
+ },
+ {
+  "anno": 1947,
+  "quando": "22 maggio",
+  "titolo": "Via le “attitudini”",
+  "testo": "Il progetto di Costituzione ammette le donne agli uffici pubblici “conformemente alle loro attitudini”. Maria Federici, a nome delle costituenti, chiede di togliere quelle parole. Nel testo finale non ci sono più.",
+  "donne": [
+   "federici",
+   "nicotra"
+  ],
+  "fonti": [
+   "ac-129",
+   "dbi-nicotra"
   ]
  },
  {

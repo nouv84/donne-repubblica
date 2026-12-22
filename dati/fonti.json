@@ -6163,5 +6163,140 @@
   "titolo": "Laura Bianchini, scheda della mostra sulle madri costituenti",
   "ente": "Comune di Bresso",
   "url": "https://bresso-api.municipiumapp.it/s3/911/allegati/bianchini-laura.pdf"
+ },
+ "dbi-bei": {
+  "titolo": "Nadia Ciani, “Bei, Adele”, voce del Dizionario biografico degli italiani, 2016",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/adele-bei_(Dizionario-Biografico)/"
+ },
+ "edd-bei": {
+  "titolo": "Renata Borgato, “Adele Bei”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/adele-bei/"
+ },
+ "edd-bianchi": {
+  "titolo": "Graziella Gaballo, “Bianca Bianchi”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/bianca-bianchi/"
+ },
+ "ac-055": {
+  "titolo": "Resoconto stenografico, seduta dell’8 marzo 1947",
+  "ente": "Assemblea Costituente, Camera dei deputati",
+  "url": "http://legislature.camera.it/_dati/costituente/lavori/Assemblea/sed055/sed055.pdf"
+ },
+ "edd-conci": {
+  "titolo": "Graziella Gaballo, “Elisabetta Conci”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/elisabetta-conci/"
+ },
+ "ac-109": {
+  "titolo": "Resoconto stenografico, seduta pomeridiana del 3 maggio 1947",
+  "ente": "Assemblea Costituente, Camera dei deputati",
+  "url": "http://legislature.camera.it/_dati/costituente/lavori/Assemblea/sed109/sed109.pdf"
+ },
+ "bresso-de-unterrichter": {
+  "titolo": "Maria De Unterrichter, scheda della mostra sulle madri costituenti",
+  "ente": "Comune di Bresso",
+  "url": "https://bresso-api.municipiumapp.it/s3/911/allegati/de-unterrichter-maria.pdf"
+ },
+ "edd-delli-castelli": {
+  "titolo": "Graziella Gaballo, “Filomena Delli Castelli”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/filomena-delli-castelli/"
+ },
+ "ac-129": {
+  "titolo": "Resoconto stenografico, seduta del 22 maggio 1947",
+  "ente": "Assemblea Costituente, Camera dei deputati",
+  "url": "http://legislature.camera.it/_dati/costituente/lavori/Assemblea/sed129/sed129.pdf"
+ },
+ "edd-federici": {
+  "titolo": "Graziella Gaballo, “Maria Agamben Federici”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/maria-agamben-federici/"
+ },
+ "edd-gallico-spano": {
+  "titolo": "Renata Natili Micheli, “Nadia Gallico Spano”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/nadia-gallico-spano/"
+ },
+ "dbi-gotelli": {
+  "titolo": "Stefano Trinchese, “Gotelli, Angela”, voce del Dizionario biografico degli italiani, vol. 58, 2002",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/angela-gotelli_(Dizionario-Biografico)/"
+ },
+ "edd-gotelli": {
+  "titolo": "Graziella Gaballo, “Angela Gotelli”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/angela-gotelli/"
+ },
+ "dbi-guidi": {
+  "titolo": "Vanessa Roghi, “Guidi, Angela Maria”, voce del Dizionario biografico degli italiani, vol. 61, 2004",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/angela-maria-guidi_(Dizionario-Biografico)/"
+ },
+ "avvenire-guidi": {
+  "titolo": "Donne e politica, la pioniera Guidi Cingolani",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/agora/cultura/donne-e-politica-la-pioniera-guidi-cingolani_54211"
+ },
+ "edd-minella": {
+  "titolo": "Graziella Gaballo, “Angiola Minella Molinari”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/angiola-minella-molinari/"
+ },
+ "dbi-montagnana": {
+  "titolo": "Maria Casalini, “Montagnana, Rita”, voce del Dizionario biografico degli italiani, vol. 75, 2011",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/rita-montagnana_(Dizionario-Biografico)/"
+ },
+ "edd-montagnana": {
+  "titolo": "Graziella Gaballo, “Rita Montagnana”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/rita-montagnana/"
+ },
+ "dbi-nicotra": {
+  "titolo": "Cecilia Dau Novelli, “Nicotra, Maria”, voce del Dizionario biografico degli italiani, 2013",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-nicotra_(Dizionario-Biografico)/"
+ },
+ "dbi-noce": {
+  "titolo": "Marco Albeltaro, “Noce, Teresa”, voce del Dizionario biografico degli italiani, vol. 78, 2013",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/teresa-noce_(Dizionario-Biografico)/"
+ },
+ "edd-noce": {
+  "titolo": "Graziella Gaballo, “Teresa Noce”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/teresa-noce/"
+ },
+ "dbi-penna": {
+  "titolo": "Enza Pelleriti, “Penna Buscemi, Ottavia”, voce del Dizionario biografico degli italiani, vol. 82, 2015",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/ottavia-penna-buscemi_(Dizionario-Biografico)/"
+ },
+ "dbi-pollastrini": {
+  "titolo": "Maria Luisa Righi, “Pollastrini, Elettra”, voce del Dizionario biografico degli italiani, vol. 84, 2015",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/elettra-pollastrini_(Dizionario-Biografico)/"
+ },
+ "ac-306": {
+  "titolo": "Resoconto stenografico, seduta antimeridiana del 26 novembre 1947",
+  "ente": "Assemblea Costituente, Camera dei deputati",
+  "url": "http://legislature.camera.it/_dati/costituente/lavori/Assemblea/sed306/sed306.pdf"
+ },
+ "edd-rossi": {
+  "titolo": "Graziella Gaballo, “Maria Maddalena Rossi”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/maria-maddalena-rossi/"
+ },
+ "ac-138": {
+  "titolo": "Resoconto stenografico, seduta pomeridiana del 4 giugno 1947",
+  "ente": "Assemblea Costituente, Camera dei deputati",
+  "url": "http://legislature.camera.it/_dati/costituente/lavori/Assemblea/sed138/sed138.pdf"
+ },
+ "edd-titomanlio": {
+  "titolo": "Graziella Gaballo, “Vittoria Titomanlio”",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/vittoria-titomanlio/"
  }
 }

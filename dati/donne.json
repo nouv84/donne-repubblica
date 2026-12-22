@@ -20,14 +20,50 @@
    "Terza legislatura (1958–1963)"
   ],
   "sintesi": "Partigiana e sindacalista, tra le prime quattro senatrici.",
-  "biografia": "Lasciò l’Italia nel 1923 e dall’estero sostenne l’opposizione al fascismo. Rientrata clandestinamente, fu arrestata nel 1933: passò otto anni in carcere e due al confino a Ventotene. Partecipò alla Resistenza e alla nascita dell’Unione Donne Italiane. Alla Costituente fu segretaria della terza Commissione per l’esame dei disegni di legge. Sedette in Senato dal 1948 al 1953 e alla Camera fino al 1963. Dal 1952 al 1960 guidò il sindacato delle tabacchine.",
+  "biografia": "Terza di undici figli di un boscaiolo, a dodici anni lavorava nei campi. Fece otto anni di carcere, poi portò in Parlamento le mondine, le tabacchine e i detenuti.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-bei",
+   "edd-bei"
   ],
   "camera": "https://storia.camera.it/deputato/adele-bei-19040504",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Da Cantiano all’esilio",
+    "testo": [
+     "Il 29 ottobre 1922, il giorno dopo la marcia su Roma, sposò Domenico Ciufoli, uno dei fondatori del Partito comunista. L’anno dopo lasciarono l’Italia. In Belgio e in Lussemburgo nacquero i figli Angela e Ferrero; poi vennero la Francia, il lavoro da sarta e quello in una fabbrica di conserve. Nel 1931 si iscrisse anche lei al partito e cominciò a passare la frontiera di nascosto con i messaggi e la stampa clandestina."
+    ]
+   },
+   {
+    "titolo": "Diciotto anni di condanna",
+    "testo": [
+     "La arrestarono a Roma il 18 novembre 1933. Il Tribunale speciale le diede diciotto anni e lei non fece un nome. Ne scontò otto, quasi tutti nel carcere di Perugia, e poi due di confino a Ventotene, dove fece amicizia con Giuseppe Di Vittorio. I figli crescevano in Unione Sovietica, in un istituto per i bambini dei perseguitati politici. Li riabbracciò soltanto nel 1945.",
+     "Tornata libera nell’agosto 1943, organizzò a Roma i Gruppi di difesa della donna. Le riconobbero il grado di capitano e la Croce di guerra."
+    ]
+   },
+   {
+    "titolo": "Contro il suo stesso governo",
+    "testo": [
+     "Alla Consulta fu l’unica donna indicata da un sindacato, la Cgil, invece che da un partito. Alla Costituente, il 18 febbraio 1947, difese il ministero dell’Assistenza postbellica, che il governo voleva sopprimere con il consenso anche dei comunisti. Quell’anno, al congresso della Cgil, criticò l’accordo che fissava per le operaie una paga più bassa del 30 per cento."
+    ]
+   },
+   {
+    "titolo": "Le tabacchine",
+    "testo": [
+     "Nel 1948 entrò in Senato di diritto, come chi aveva scontato almeno cinque anni per una condanna del Tribunale speciale: fra i 106 nominati era la sola donna. Chiese la riforma delle carceri e l’abolizione dell’ergastolo.",
+     "Le tabacchine lavoravano in stanzoni a più di trenta gradi, con le mani sempre bagnate. Adele Bei guidò il loro sindacato dal 1952 al 1960 e fondò un giornale, “La Tabacchina”. Nel 1957 ottennero l’aumento e una previdenza simile a quella dell’industria. Fu deputata fino al 1963."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non pensate alla mia famiglia, qualcuno provvederà; pensate invece ai milioni di bambini che, per colpa vostra, stanno soffrendo la fame in Italia.",
+   "dove": "Ai giudici del Tribunale speciale, che le ricordavano i figli lontani. Riportata dall’Enciclopedia delle donne"
+  },
+  "nota": "Per l’anno della morte seguiamo il volume del Senato e la Provincia di Perugia (1976); il volume della Camera sulle 21 costituenti indica il 1974."
  },
  {
   "id": "bianchi",
@@ -46,15 +82,55 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Insegnante, in Aula si occupò di scuola e dei figli nati fuori dal matrimonio.",
-  "biografia": "Laureata in Filosofia e Pedagogia, era convinta che l’emancipazione passasse dalla scuola. Nella Resistenza aiutò partigiani e soldati alleati, poi assistette la popolazione toscana colpita dalla guerra. Eletta alla Camera nel 1948, presentò proposte su scuola, pensioni, occupazione e tutela dei figli nati fuori dal matrimonio. Dal 1953 al 1955 tenne una rubrica educativa su «La Nazione». Fu vicesindaca di Firenze dal 1970 al 1975.",
+  "biografia": "Professoressa socialista, nel 1946 prese a Firenze più voti di Sandro Pertini. I giornali parlavano dei suoi capelli; lei parlava di scuola, di pensioni e dei figli senza cognome.",
   "nota": "Un profilo ristampato nel volume del Senato del 2008 indica come anno di nascita il 1911. Qui seguiamo il portale storico della Camera e il volume del 2026, che riportano il 1914.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "edd-bianchi",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/bianca-bianchi-19140731",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il nonno contadino",
+    "testo": [
+     "Il padre, fabbro e segretario socialista del paese, morì quando lei aveva sette anni. Crebbe a Rufina in casa del nonno, un contadino antifascista che la faceva discutere di libri e di religione. Contro il parere della madre andò a studiare a Firenze e nel 1939 si laureò.",
+     "A scuola il suo modo di insegnare, fondato sul dialogo, non piaceva ai presidi del regime. Nel 1941 lasciò l’Italia per un posto in Bulgaria. Tornata, prese parte alla Resistenza: salvò soldati alleati e portò armi ai partigiani."
+    ]
+   },
+   {
+    "titolo": "La “Biondissima”",
+    "testo": [
+     "Nel 1946 il partito mise capolista Pertini. Lei ottenne il doppio delle sue preferenze: 15.384. In Aula, con Teresa Mattei, fece parte dell’Ufficio di presidenza. Un quotidiano descrisse l’abito color vinaccia e i capelli sciolti sulle spalle. A Montecitorio la chiamavano “la Biondissima”.",
+     "Per parlare dovette impuntarsi: alcuni compagni, e anche Lina Merlin, le rimproveravano di non avere il permesso del partito. Il 22 luglio 1946 parlò lo stesso, sulle pensioni e sulla scuola. Alla fine l’Assemblea si alzò ad applaudire."
+    ]
+   },
+   {
+    "titolo": "I figli di nessuno",
+    "testo": [
+     "Nell’aprile 1947 si oppose ai fondi statali per le scuole private e accusò molte di loro di regalare diplomi, con una “gestione mercantile”. Lo stesso anno seguì Giuseppe Saragat nel nuovo partito socialdemocratico.",
+     "Deputata dal 1948, propose di allargare la ricerca della paternità e di cancellare ogni differenza fra bambini nati dentro e fuori dal matrimonio. Raccontò al congresso delle donne di Amsterdam che in Italia “figlio di N. N.” si scriveva perfino sulle pagelle. La sua proposta fu respinta. La sigla sparì dai documenti con una legge del 1955."
+    ]
+   },
+   {
+    "titolo": "La Scuola d’Europa",
+    "testo": [
+     "Dopo il Parlamento curò per “La Nazione” la rubrica “Occhio ai ragazzi” e fondò a Montesenario la Scuola d’Europa, un centro dove si sperimentava un modo diverso di insegnare. Rientrò in politica nel 1970: per cinque anni fu vicesindaca di Firenze."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non siamo i rappresentanti di coloro che ci hanno dato il voto? Per loro parlerò.",
+   "dove": "Dalle sue memorie, riportate dall’Enciclopedia delle donne"
+  },
+  "letture": [
+   "Bianca Bianchi, “I figli di nessuno”, Edizioni di Comunità, 1951",
+   "Bianca Bianchi, “La storia è memoria. Ti racconto la mia vita”, Giorgi & Gambi, 1998"
+  ]
  },
  {
   "id": "bianchini",
@@ -147,14 +223,49 @@
    "Quarta legislatura (1963–1968)"
   ],
   "sintesi": "Lavorò al testo definitivo della Costituzione nella Commissione dei 18.",
-  "biografia": "Studiò a Roma, attiva tra gli universitari cattolici, poi tornò a Trento a insegnare. Alla Costituente fece parte della Commissione dei 18, incaricata di armonizzare il testo finale. Si occupò soprattutto di autonomie e di tutela delle minoranze nelle regioni di confine. Fu deputata per quattro legislature, dal 1948, e membro della delegazione italiana al Parlamento europeo. Tra le fondatrici dell’Unione femminile europea nel 1955, la presiedette dal 1959 al 1963.",
+  "biografia": "Per i suoi avversari era “la pasionaria bianca”. Trentina, cresciuta sotto l’Austria, lavorò perché le minoranze di confine trovassero posto nella Costituzione.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-055",
+   "edd-conci",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-conci-18950323",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Processata per italianità",
+    "testo": [
+     "Suo padre Enrico, avvocato, era deputato a Vienna e si batteva per l’autonomia del Trentino. Allo scoppio della guerra fu confinato a Linz con la famiglia. Lì la polizia trovò materiale di propaganda e mise sotto processo Elsa e la sorella Amelia per irredentismo. Un’amnistia, nel 1916, chiuse la faccenda prima della sentenza.",
+     "Studiò tre anni a Vienna e si laureò a Roma nel 1920. Aveva anche il diploma di pianoforte, come la madre."
+    ]
+   },
+   {
+    "titolo": "Quindici anni in cattedra",
+    "testo": [
+     "Nel 1923 vinse un posto al liceo di Pavia e lo rifiutò per non lasciare Trento. Insegnò tedesco in un istituto tecnico per quindici anni e aprì un doposcuola gratuito. Nel 1933 si iscrisse al Fascio femminile. Il suo diario degli anni 1938–1940 è però pieno di critiche al regime, prima per le leggi razziali e poi per la guerra."
+    ]
+   },
+   {
+    "titolo": "Il Trentino e l’Alto Adige",
+    "testo": [
+     "Nel 1946 fu la più votata dopo De Gasperi nella lista di Trento. Le amiche fecero a gara per rifarle il guardaroba prima della partenza per Roma. Entrò nel “Comitato dei 18”, che doveva mettere d’accordo i testi delle tre sottocommissioni. Sullo statuto speciale appoggiò molte richieste dei sudtirolesi, che trovarono in lei la loro interlocutrice. Così i comuni di Egna e Salorno passarono alla provincia di Bolzano. L’8 marzo 1947 chiese in Aula il salario familiare e limiti al lavoro delle donne: per lei la famiglia era il “primo compito”."
+    ]
+   },
+   {
+    "titolo": "L’Europa",
+    "testo": [
+     "Fu deputata per quattro legislature e dal 1954 al 1964 guidò il Movimento femminile della Democrazia cristiana. Nel 1955 fu tra le fondatrici dell’Unione femminile europea, che poi presiedette. Entrò in Aula per l’ultima volta il 4 maggio 1965, già malata. A ricordarla alla Camera fu anche Aldo Moro, allora presidente del Consiglio."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "È inumano, ingiusto, davvero degno della nostra tanto vantata civiltà!",
+   "dove": "Dal suo diario, 2 settembre 1938, sull’espulsione degli ebrei immigrati. Riportata dall’Enciclopedia delle donne"
+  }
  },
  {
   "id": "de-unterrichter-jervolino",
@@ -175,14 +286,49 @@
    "Terza legislatura (1958–1963)"
   ],
   "sintesi": "Pedagogista, guidò l’Opera nazionale Montessori per 28 anni.",
-  "biografia": "Laureata in Lettere a Roma e specializzata in Pedagogia, presiedette la federazione degli universitari cattolici dal 1925 al 1929. Alla Costituente fu nella Commissione per i Trattati internazionali. Deputata dal 1948 al 1963, si occupò di sviluppo del Mezzogiorno e fu sottosegretaria alla Pubblica istruzione nella seconda legislatura. Presiedette l’Opera nazionale Montessori dal 1947 al 1975 e lavorò con la Commissione italiana per l’UNESCO.",
+  "biografia": "Da ragazza leggeva Maria Montessori. Nel 1947 ne salutò in Aula il ritorno dall’esilio e per ventotto anni guidò l’ente che ne custodisce il metodo.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-109",
+   "perugia-costituenti",
+   "bresso-de-unterrichter"
   ],
   "camera": "https://storia.camera.it/deputato/maria-jervolino-19020820",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il cognome cambiato",
+    "testo": [
+     "Nacque in val di Sole, allora sotto l’Austria. Il cognome della famiglia era von Rechtenthal, prima che il fascismo ne imponesse un altro. Studiò Lettere a Roma e nel 1925 diventò presidente nazionale delle universitarie cattoliche. Frequentava don Giovanni Battista Montini, il futuro Paolo VI, ma anche giovani antifascisti di altre idee, come Guido Calogero e Maria Comandini.",
+     "Nel 1930 sposò l’avvocato napoletano Angelo Raffaele Jervolino. Nel 1946 furono eletti tutti e due alla Costituente. La figlia Rosa sarebbe diventata ministra e sindaca di Napoli."
+    ]
+   },
+   {
+    "titolo": "Il saluto a Maria Montessori",
+    "testo": [
+     "Alla Costituente fece parte della commissione per i trattati internazionali. Il 3 maggio 1947 chiese la parola per un motivo insolito: tornava in Italia Maria Montessori, il cui metodo era stato soffocato dal fascismo. Ringraziò il governo “a nome dei bimbi d’Italia; che noi pure pensiamo di rappresentare qui dentro”."
+    ]
+   },
+   {
+    "titolo": "Le scuole dei più piccoli",
+    "testo": [
+     "Dal 1947 al 1954 fu la delegata nazionale delle donne democristiane. Lasciò l’incarico per diventare sottosegretaria alla Pubblica istruzione, con la delega alle scuole materne ed elementari, alle accademie e alle biblioteche. Nel 1958, e di nuovo nel 1968, presiedette la commissione che scrisse gli orientamenti per le scuole materne statali."
+    ]
+   },
+   {
+    "titolo": "Un no al partito",
+    "testo": [
+     "Nel 1963 il partito insisteva perché si ricandidasse. Rifiutò e tornò a studiare. Fu vicepresidente mondiale dell’organizzazione per l’educazione prescolastica, eletta a Washington nel 1968 e confermata altre due volte. Restò presidente dell’Opera nazionale Montessori fino alla morte."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Chi non avesse troppa fiducia nell’attiva collaborazione della donna alla vita sociale, guardi a questa donna.",
+   "dove": "Su Maria Montessori, Assemblea Costituente, 3 maggio 1947"
+  }
  },
  {
   "id": "delli-castelli",
@@ -202,15 +348,54 @@
    "Prima legislatura (1948–1953)",
    "Seconda legislatura (1953–1958)"
   ],
-  "sintesi": "Deputata e sindaca di Montesilvano dal 1951 al 1955.",
-  "biografia": "Insegnante abruzzese, si laureò a Milano. Durante la Resistenza assistette i profughi e le popolazioni colpite dalla guerra. Alla Costituente seguì in particolare la tutela della famiglia. Alla Camera dal 1948 al 1953, vi tornò nel 1955 e lavorò su occupazione, previdenza e assistenza. Fu sindaca di Montesilvano, in provincia di Pescara. In seguito ebbe incarichi dirigenziali alla RAI.",
+  "sintesi": "Deputata e sindaca di Montesilvano negli anni Cinquanta.",
+  "biografia": "Per tutti era Memena. Nel 1946 girò l’Abruzzo casa per casa a spiegare come si votava, e le donne stendevano dai balconi le coperte più belle per salutarla.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "edd-delli-castelli",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/filomena-delli-castelli-19160928",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il padre in America",
+    "testo": [
+     "Suo padre era emigrato negli Stati Uniti e sognava di fare il jazzista. Lei crebbe a Città Sant’Angelo con la madre e il fratello. Per pagarsi l’Università Cattolica di Milano insegnava alle elementari. Si laureò nel 1940 con una tesi su santa Caterina da Bologna e tornò a insegnare nella scuola dove aveva studiato.",
+     "Durante l’occupazione tedesca fu crocerossina e si occupò dei profughi arrivati in massa nel Pescarese."
+    ]
+   },
+   {
+    "titolo": "La campagna delle coperte",
+    "testo": [
+     "Alla fine del 1945 la Democrazia cristiana la chiamò a Roma. Partì con la madre: “Mi seguiva sempre, io avevo 29 anni”. Fu Angela Guidi Cingolani a pensare a lei per la Costituente. Ai comizi usava parole semplici. Molte abruzzesi uscirono di casa la prima volta proprio per ascoltarla. Ebbe 24.211 preferenze.",
+     "In Aula parlò il 19 aprile 1947 sulla famiglia e sul diritto dei genitori a educare i figli."
+    ]
+   },
+   {
+    "titolo": "L’acqua a Montesilvano",
+    "testo": [
+     "Da sindaca di Montesilvano fece sistemare la rete idrica e costruire strade. Aveva pronto anche un piano per il turismo che rispettava il paesaggio. Rimase sulla carta, disse, “perché cominciavano i grossi interessi edilizi” e perché l’opposizione più dura le veniva dal suo stesso partito."
+    ]
+   },
+   {
+    "titolo": "Il cinema e la tv dei ragazzi",
+    "testo": [
+     "Deputata nella prima legislatura, chiese di portare la storia dell’arte in tutte le scuole superiori e di usare il cinema per insegnare. Rientrò alla Camera nel dicembre 1955 e ci rimase fino al 1958. Poi lavorò alla Rai, dove si occupò della tv dei ragazzi fino al 1975. Tornata a Pescara, riceveva ogni giorno chi voleva parlare di politica."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La pattuglia femminile della Costituente serrava i ranghi quando erano in discussione e da risolvere i problemi inerenti il lavoro, la famiglia, la scuola.",
+   "dove": "Riportata dall’Enciclopedia delle donne"
+  },
+  "letture": [
+   "Cinzia Maria Rossi e Giovanni Verna, “Filomena Delli Castelli, una donna abruzzese alla costituente repubblicana e al parlamento italiano”, Edigrafital, 2006"
+  ],
+  "nota": "Le fonti non concordano sugli anni da sindaca di Montesilvano: dal 1949 al 1953 per il volume della Camera, dal 1951 al 1955 per l’Enciclopedia delle donne e per la Provincia di Perugia."
  },
  {
   "id": "federici",
@@ -230,14 +415,53 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Relatrice della legge sulla tutela delle lavoratrici madri.",
-  "biografia": "Nata Anna Maria Agamben, si laureò in Lettere a Roma e insegnò nelle scuole medie e superiori. Fu attiva nella Resistenza e nelle ACLI fin dal 1944. Nella Commissione dei 75 lavorò alla terza Sottocommissione, sui rapporti economici e sociali, sostenendo uguaglianza, lavoro, istruzione e tutela della maternità. Deputata dal 1948, fu relatrice della legge a protezione delle lavoratrici madri. Nel 1950 fu tra le fondatrici del Comitato italiano di difesa morale e sociale della donna.",
+  "biografia": "Il 22 maggio 1947 smontò in Aula due righe della Costituzione che avrebbero chiuso alle donne gli uffici pubblici. Fu poi relatrice della legge sulle lavoratrici madri.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-129",
+   "edd-federici",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/maria-federici-18990919",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Sofia, l’Egitto, Parigi",
+    "testo": [
+     "Si chiamava Anna Maria Agamben ed era la prima di sei figli di una famiglia aquilana di origine armena. Insegnava italiano e storia. Nel 1929, con il marito Mario Federici, autore di teatro, lasciò l’Italia fascista. Insegnò negli istituti italiani di cultura in Bulgaria, in Egitto e a Parigi, dove conobbe gli esuli antifascisti. Rientrò nel 1939.",
+     "Durante l’occupazione di Roma aiutò i perseguitati politici. Nel 1944 fu la prima delegata femminile delle Acli e la prima presidente del Centro italiano femminile, nato per aprire asili, mense e colonie."
+    ]
+   },
+   {
+    "titolo": "Due barriere",
+    "testo": [
+     "Nella Commissione dei 75 lavorò alla relazione sulla famiglia e chiese che le donne potessero diventare magistrate: doveva contare solo il merito. Non bastò.",
+     "Il testo dell’articolo sugli uffici pubblici ammetteva le donne “conformemente alle loro attitudini”. Il 22 maggio 1947 lei prese la parola per le costituenti di tutti i partiti e chiese di togliere quella formula. Ricordò che nel Settecento un’accademia aveva discusso a lungo se le donne potessero studiare le scienze. Le “attitudini” sparirono dal testo."
+    ]
+   },
+   {
+    "titolo": "Le lavoratrici madri",
+    "testo": [
+     "Deputata dal 1948, fu relatrice della legge 860 del 1950, il primo intervento organico a tutela della maternità di chi lavora. Firmò anche le proposte sull’apprendistato e sulla stampa per ragazzi. Con Lina Merlin e altre fondò il comitato che aiutava chi voleva lasciare la prostituzione."
+    ]
+   },
+   {
+    "titolo": "Chi restava a casa",
+    "testo": [
+     "Nel 1947 aveva fondato l’Associazione nazionale famiglie emigrati. Pensava a chi partiva e anche alle mogli rimaste sole con i figli e la terra. Lasciò il Parlamento nel 1953; l’associazione la guidò fino al 1981, a più di ottant’anni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Poiché le attitudini non si provano se non col lavoro, escludere le donne da determinati lavori significherebbe non provare mai la loro attitudine a compierli.",
+   "dove": "Assemblea Costituente, 22 maggio 1947"
+  },
+  "letture": [
+   "Maria Federici, “Il cesto di lana”, Sales, 1957"
+  ]
  },
  {
   "id": "gallico-spano",
@@ -256,14 +480,49 @@
    "Seconda legislatura (1953–1958)"
   ],
   "sintesi": "L’8 marzo 1947 parlò in Aula a nome delle donne italiane.",
-  "biografia": "Nata a Tunisi da una famiglia di origine toscana, crebbe in un ambiente contrario al fascismo. Nel 1944 divenne responsabile nazionale dei gruppi femminili del suo partito e partecipò alla nascita dell’Unione Donne Italiane. Alla Costituente si occupò di pace, lavoro, maternità e infanzia. L’8 marzo 1947 prese la parola per chiedere che la Costituzione garantisse i diritti delle donne. Fu eletta alla Camera nel 1948 e di nuovo nel 1953.",
+  "biografia": "Antifascista a Tunisi, clandestina, poi direttrice di “Noi Donne” a ventotto anni. L’8 marzo 1947 parlò alla Costituente a nome delle italiane.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-055",
+   "edd-gallico-spano",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/nadia-gallico-19160602",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Tunisi",
+    "testo": [
+     "La madre Ketty, farmacista, è ricordata come la prima laureata del Nord Africa. Il padre Renato, avvocato, scriveva sui giornali antifascisti di lingua italiana. Nel 1939 Nadia sposò Velio Spano, dirigente comunista. Nel 1941 il tribunale militare francese la condannò; lei continuò in clandestinità, con la casa aperta alla Resistenza."
+    ]
+   },
+   {
+    "titolo": "“Noi Donne” e i bambini di Roma",
+    "testo": [
+     "Nel 1944 raggiunse il marito a Napoli. In luglio diresse i primi numeri di “Noi Donne” e poco dopo partecipò alla nascita dell’Udi. Con Teresa Noce lavorò alla campagna per la salvezza dell’infanzia: circa cinquemila bambini romani furono ospitati da famiglie dell’Emilia-Romagna."
+    ]
+   },
+   {
+    "titolo": "L’8 marzo in Aula",
+    "testo": [
+     "Alla Costituente entrò a trent’anni, insieme al marito. L’8 marzo 1947 si scusò di non essere in piazza con le altre e fece i nomi delle donne uccise nella Resistenza, da Irma Bandiera a Norma Pratelli Parenti. Chiese pace, lavoro, pensioni adeguate e la stessa indennità di contingenza degli uomini.",
+     "Un mese dopo, nel dibattito sulla famiglia, difese l’uguaglianza fra marito e moglie e la fine del marchio “N. N.” per i figli nati fuori dal matrimonio."
+    ]
+   },
+   {
+    "titolo": "La Sardegna",
+    "testo": [
+     "Fu eletta deputata a Cagliari nel 1948 e nel 1953. Andò a vivere sull’isola e, l’8 marzo 1952, organizzò il primo congresso delle donne sarde. Tornata a Roma nel 1958, lavorò alla sezione esteri del partito, soprattutto sull’Africa. Nel 2004, con Teresa Mattei, chiese al presidente Ciampi di ripristinare i fondi all’Anpi."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Nella cabina elettorale le donne per la prima volta hanno scelto a chi dare la fiducia o magari anche da chi farsi influenzare, ma hanno scelto. Sono state libere.",
+   "dove": "Sul voto del 1946, intervista a “Noi Donne”, riportata dalla Provincia di Perugia"
+  }
  },
  {
   "id": "gotelli",
@@ -287,15 +546,46 @@
    "Terza legislatura (1958–1963)"
   ],
   "sintesi": "Lavorò sui diritti e doveri dei cittadini nella prima Sottocommissione.",
-  "biografia": "Laureata a Genova, insegnante, nel 1929 assunse la presidenza della federazione degli universitari cattolici. Partecipò alla Resistenza ligure e alle riunioni da cui nacque il Codice di Camaldoli. Nella Commissione dei 75 lavorò sui diritti e doveri dei cittadini. Deputata dal 1948 al 1963, fu sottosegretaria alla Sanità e al Lavoro. Dal 1951 al 1958 fu sindaca di Albareto, il suo paese, e dal 1963 al 1973 presiedette l’Opera nazionale maternità e infanzia.",
+  "biografia": "Crocerossina, trattò con un reparto tedesco lo scambio di prigionieri che salvò i paesi della sua valle. Poi fu costituente, tre volte al governo e sindaca del suo paese.",
   "nota": "Per il giorno della morte seguiamo la Camera (20 novembre); altre biografie indicano il 21.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-gotelli",
+   "edd-gotelli"
   ],
   "camera": "https://storia.camera.it/deputato/angela-gotelli-19050228",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Ragazze e ragazzi insieme",
+    "testo": [
+     "Figlia del medico condotto di Albareto, studiò a La Spezia e a Genova e insegnò lettere al ginnasio di Trieste. Ogni fine settimana partiva per visitare i circoli studenteschi del Triveneto. Dal 1929 al 1933 guidò le universitarie cattoliche italiane. Difese l’idea che ragazze e ragazzi studiassero negli stessi gruppi, e per molti fu uno scandalo."
+    ]
+   },
+   {
+    "titolo": "Il bosco di Montegroppo",
+    "testo": [
+     "Durante la guerra servì come crocerossina a Brindisi. Dopo l’8 settembre 1943 si rifugiò ad Albareto e curò malati e feriti. Aprì la grande casa di famiglia agli sfollati e al comando partigiano, che ne fece la sua sede, e affrontò una perquisizione della X Mas.",
+     "Nel 1944 andò nel bosco di Montegroppo a trattare con i tedeschi: ostaggi civili contro prigionieri in mano ai partigiani. Lo scambio riuscì e la valle del Taro evitò la rappresaglia."
+    ]
+   },
+   {
+    "titolo": "La casa delle sorelle Portoghesi",
+    "testo": [
+     "Nel luglio 1943 era stata a Camaldoli, dove un gruppo di laureati cattolici discusse le idee del dopoguerra. A Roma frequentò la “Comunità del porcellino”, la casa in cui si ritrovavano Dossetti, La Pira, Fanfani e Laura Bianchini.",
+     "Eletta alla Costituente, dal febbraio 1947 sedette anche nella Commissione dei 75. Con Nilde Iotti e Maria Federici chiese che le donne potessero arrivare ai gradi più alti della magistratura."
+    ]
+   },
+   {
+    "titolo": "Roma e Albareto",
+    "testo": [
+     "Fu deputata fino al 1963 e sottosegretaria alla Sanità e al Lavoro. Negli stessi anni, dal 1951 al 1958, faceva la sindaca di Albareto: si occupò delle strade, dei trasporti e delle scuole. Per dieci anni presiedette l’Opera nazionale maternità e infanzia. Si ritirò nei primi anni Settanta e tornò a vivere al paese."
+    ]
+   }
+  ]
  },
  {
   "id": "guidi-cingolani",
@@ -316,15 +606,50 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Nel 1951 fu la prima donna in un governo italiano.",
-  "biografia": "Giornalista, fu tra le prime giovani cattoliche nel movimento per il voto alle donne. Dopo la Consulta nazionale entrò alla Costituente, dove lavorò alla legge elettorale del Senato e all’esame dei bozzetti per l’emblema della Repubblica. Nel 1951 divenne sottosegretaria all’Industria e al Commercio: nessuna donna aveva mai avuto un incarico di governo in Italia. Da sindaca di Palestrina, dal 1954 al 1965, seguì la ricostruzione della città.",
+  "biografia": "Fu la prima donna a parlare nell’aula di Montecitorio, il 1° ottobre 1945, e la prima al governo, nel 1951. Il voto alle donne lo chiedeva da ragazza.",
   "fonti": [
    "camera-21",
    "senato-2026",
    "senato-elette",
-   "ee-guidi"
+   "ee-guidi",
+   "dbi-guidi",
+   "ac-109",
+   "avvenire-guidi"
   ],
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "La tessera di don Sturzo",
+    "testo": [
+     "A Roma, a scuola dalle suore dorotee, incontrò la presidente delle donne cattoliche. Nel 1919 prese la prima tessera femminile del Partito popolare di don Luigi Sturzo: nel programma c’era il voto alle donne. Nel dopoguerra fondò cooperative di artigiane e di contadini e nel 1921 il comitato che le riuniva."
+    ]
+   },
+   {
+    "titolo": "L’ispettrice del lavoro",
+    "testo": [
+     "A metà degli anni Venti vinse il concorso da ispettrice del lavoro. Studiò il lavoro nelle risaie, nei tabacchifici e nelle fabbriche tessili. Nel 1930 il ministero le chiese un’inchiesta sul lavoro femminile; i risultati non piacquero al regime e non furono mai pubblicati. L’anno dopo se ne andò per un anno a Ginevra, all’Ufficio internazionale del lavoro.",
+     "Nel 1935 sposò Mario Cingolani, ex deputato popolare. Aspettando il figlio riprese l’università e si laureò in lingue slave. Nella loro casa romana si riuniva di nascosto il Comitato di liberazione nazionale."
+    ]
+   },
+   {
+    "titolo": "La prima voce",
+    "testo": [
+     "Il 1° ottobre 1945, alla Consulta, si alzò a parlare. Una donna in quell’aula non l’aveva mai fatto. Alla Costituente lavorò alla legge elettorale del Senato e fece parte della commissione che esaminava i bozzetti per l’emblema della Repubblica. Il 3 maggio 1947 legò gli articoli sul lavoro agli accordi internazionali appena discussi a Montréal."
+    ]
+   },
+   {
+    "titolo": "Gli artigiani e Palestrina",
+    "testo": [
+     "Dal luglio 1951 al luglio 1953 fu sottosegretaria all’Industria e al Commercio, con la delega all’artigianato: seguì i contributi per gli apprendisti, la previdenza e il credito alle botteghe. Non rieletta nel 1953, si dedicò a Palestrina, dove fu sindaca fino al 1965. Valorizzò gli scavi archeologici e fondò un’accademia dedicata al musicista Pierluigi da Palestrina."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Credo proprio di interpretare il pensiero di tutte noi Consultrici invitandovi a considerarci non come rappresentanti del solito sesso debole e gentile, oggetto di formali galanterie e di cavalleria di altri tempi, ma pregandovi di valutarci come espressione rappresentativa di quella metà del popolo italiano che ha pur qualcosa da dire […].",
+   "dove": "Consulta nazionale, 1° ottobre 1945. Riportata da “Avvenire”"
+  },
+  "nota": "L’inizio del mandato da sindaca di Palestrina è il 1952 per il volume della Camera e per Treccani; altre biografie indicano il 1954."
  },
  {
   "id": "iotti",
@@ -576,14 +901,52 @@
    "Quinta legislatura (1968–1972)"
   ],
   "sintesi": "Consigliera a Savona e costituente nello stesso anno, il 1946.",
-  "biografia": "Laureata in Lettere a Torino, insegnante, fu partigiana combattente. Nel marzo 1946, alle prime elezioni aperte alle donne, entrò nel Consiglio comunale di Savona; a giugno arrivò alla Costituente. Deputata nella prima e nella terza legislatura, nel 1955 divenne segretaria della Federazione democratica internazionale delle donne. In Senato dal 1963 al 1972, si dedicò alla sanità e propose il riordino della previdenza delle ostetriche.",
+  "biografia": "Compagna di banco di Gianni Agnelli, poi partigiana. A ventisei anni era assessora a Savona e deputata alla Costituente. In Parlamento si occupò di donatori di sangue, asili nido e ospedali.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "edd-minella",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/angiola-minella-19200203",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Lola",
+    "testo": [
+     "In famiglia la chiamavano Lola. Il padre Mario, ingegnere, fu ucciso sul pianerottolo di casa in un attentato fascista quando lei aveva dodici anni. Al liceo D’Azeglio di Torino annotò sul diario: “Il mio compagno di banco si chiama Gianni Agnelli”. Avrebbe voluto fare il medico. Per accontentare la madre si iscrisse a Lettere.",
+     "Durante la guerra seguì il corso della Croce Rossa e lavorò nell’ospedale di Bra. Nel 1944 entrò nella Resistenza con la sorella Maria Pia, prima in Piemonte e poi con i garibaldini di Savona. Ebbe la croce di guerra."
+    ]
+   },
+   {
+    "titolo": "I bambini in viaggio",
+    "testo": [
+     "Nel marzo 1946 fu eletta in Consiglio comunale a Savona, alle prime elezioni con le donne, e diventò assessora alla Beneficenza. Con Nadia Spano promosse la campagna per l’infanzia: famiglie di mezza Italia ospitarono bambini poveri o malati, li vestirono e li mandarono a scuola. Molti anni dopo quella storia diventò un libro."
+    ]
+   },
+   {
+    "titolo": "“L’onorevole Andreotti scantona”",
+    "testo": [
+     "Alla Costituente non fece discorsi. Presentò interrogazioni sui disoccupati, sulle pensioni, sulle paghe dei marinai prigionieri. Un giorno la polizia caricò gli operai romani in sciopero, e lei attraversò l’Aula fino al banco del governo per chiedere a Giulio Andreotti di fermarla. Da allora a Montecitorio si diceva: “L’onorevole Andreotti scantona, quando avanza l’onorevole Minella”."
+    ]
+   },
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Deputata nella prima e nella terza legislatura, negli anni di mezzo lavorò per la Federazione democratica internazionale delle donne, con sede a Berlino Est. Senatrice dal 1963 al 1972, firmò il disegno di legge sulla raccolta del sangue, che riconosceva le associazioni dei donatori, e quello per un piano decennale di asili nido. Negli ultimi anni riordinò l’archivio del partito a Genova."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Oggi è un giorno speciale! […] Dopo lotte e fatiche per guadagnarci i nostri diritti, ora anche noi donne avremo la libertà di esprimere il nostro parere. Non siamo più escluse.",
+   "dove": "Sul diritto di voto, riportata dalla Provincia di Perugia"
+  },
+  "letture": [
+   "Angiola Minella, Nadia Spano, Ferdinando Terranova, “Cari bambini, vi aspettiamo con gioia…”, Teti, 1980"
+  ],
+  "nota": "Le fonti non concordano sulla segreteria della Federazione democratica internazionale delle donne: dal 1953 per il volume della Camera, dal 1955 per il Senato e per l’Enciclopedia delle donne."
  },
  {
   "id": "montagnana",
@@ -601,14 +964,51 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Prima presidente dell’Unione Donne Italiane.",
-  "biografia": "Impegnata fin da giovanissima nelle lotte politiche e sindacali torinesi, nel 1920 fu a Mosca per la prima conferenza internazionale femminile comunista. Durante il fascismo operò in clandestinità. Eletta presidente dell’Unione Donne Italiane al congresso di Firenze del 1945, firmò il promemoria al governo Bonomi per il voto alle donne. Alla Costituente sostenne diritti sociali e tutela del lavoro femminile. Fu senatrice dal 1948 al 1953 e denunciò la scarsa presenza di donne nelle liste elettorali.",
+  "biografia": "Sarta a quattordici anni, clandestina per quasi venti. Tornata in Italia guidò l’Unione donne italiane nei mesi in cui si conquistava il voto.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-montagnana",
+   "edd-montagnana",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/rita-montagnana-18950106",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Le sarte di Torino",
+    "testo": [
+     "Era di una famiglia ebrea e socialista di Borgo San Paolo. I figli Montagnana avrebbero potuto vivere con qualche comodità; furono incoraggiati a imparare un mestiere. Rita entrò in sartoria a quattordici anni e scioperò subito, con le altre sarte torinesi. Nel 1917 era fra le organizzatrici delle proteste contro il carovita."
+    ]
+   },
+   {
+    "titolo": "Il “fenicottero”",
+    "testo": [
+     "Fu tra i fondatori del Partito comunista a Torino e nel 1921 andò a Mosca come delegata. Con Camilla Ravera lavorò a “Compagna”, il quindicinale delle comuniste. Nel 1924 sposò Palmiro Togliatti; l’anno dopo nacque Aldo.",
+     "Dall’esilio, fra Francia, Svizzera e Unione Sovietica, rientrava in Italia di nascosto con la stampa clandestina. Chi faceva quei viaggi era detto “fenicottero”. La polizia la cercò più volte e non la prese mai. Durante la guerra parlava agli italiani dai microfoni di Radio Mosca e di Radio Milano Libertà."
+    ]
+   },
+   {
+    "titolo": "L’Udi e il voto",
+    "testo": [
+     "Rientrata nel 1944, fu tra le fondatrici dell’Unione donne italiane e ne fu presidente fino al 1947. Aveva preparato una settimana di mobilitazione per il voto alle donne. Il decreto arrivò prima, alla fine di gennaio del 1945. Con Teresa Mattei è ricordata per la scelta della mimosa come fiore dell’8 marzo.",
+     "Alla Costituente entrò con 68.722 preferenze, prima della lista comunista a Bologna. In Aula non parlò. Presentò un’interrogazione per le mogli dei militari dispersi che chiedevano un posto da maestra."
+    ]
+   },
+   {
+    "titolo": "Il silenzio",
+    "testo": [
+     "Senatrice dal 1948 al 1953, rimproverò al suo partito di aver candidato poche donne e di averle “umiliate”. Finito il matrimonio con Togliatti, fu messa ai margini: le assegnarono il collegio di Biella, dove non poteva vincere. Tornò a Torino e si dedicò al figlio malato. L’ultimo incarico è del 1956."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Largo dunque fin da oggi alle donne nei posti di Governo, largo alle donne nell’Assemblea costituente, largo alle donne nelle Amministrazioni Comunali.",
+   "dove": "“L’Unità”, 9 maggio 1945. Riportata dal Dizionario biografico degli italiani"
+  },
+  "nota": "Per il giorno della morte seguiamo la Camera (18 luglio); Treccani indica il 17. Il viaggio a Mosca è del 1921 per la Camera e per Treccani; altre biografie scrivono 1920."
  },
  {
   "id": "nicotra",
@@ -626,15 +1026,48 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Firmò l’emendamento per aprire alle donne uffici e cariche pubbliche.",
-  "biografia": "Si formò nell’Azione Cattolica e nel volontariato. Alla Costituente fu tra le undici firmatarie dell’emendamento all’articolo 51 sull’accesso delle donne agli uffici pubblici e alle cariche elettive. Deputata dal 1948, fu l’unica donna nella commissione di vigilanza sulle condizioni dei detenuti e lavorò all’inchiesta sulla miseria. Dal 1960 al 1965 presiedette l’Istituto case popolari di Catania. Tra il 1975 e il 1976 guidò il Siracusa Calcio, prima donna alla testa di una società calcistica.",
+  "biografia": "Infermiera volontaria a Catania durante la guerra. Alla Camera fu la sola donna nella commissione sulle carceri; molti anni dopo presiedette una squadra di calcio.",
   "nota": "Per il giorno della morte seguiamo la Camera (15 luglio); altre biografie indicano il 14.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-nicotra",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/maria-nicotra-19130706",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Catania in guerra",
+    "testo": [
+     "Guidò le giovani dell’Azione cattolica di Catania dal 1940 al 1948. Durante la guerra fece l’infermiera volontaria della Croce Rossa e fu premiata con la medaglia d’oro. In quegli stessi anni contribuì a fondare in città l’associazione dei donatori di sangue. Seguì la nascita di una casa dello studente, di case per i lavoratori e di scuole per artigiani."
+    ]
+   },
+   {
+    "titolo": "Una firma",
+    "testo": [
+     "Furono le ragazze dell’Azione cattolica a proporla come candidata. Ebbe 22.838 preferenze. Alla Costituente non prese mai la parola. Lasciò una firma importante, con altre undici elette di partiti diversi: l’emendamento che apriva uffici pubblici e cariche elettive ai “cittadini dell’uno e dell’altro sesso”, in condizioni di uguaglianza."
+    ]
+   },
+   {
+    "titolo": "Le carceri e la miseria",
+    "testo": [
+     "Rieletta nel 1948 con quasi il doppio dei voti, sedette nella commissione che controllava le condizioni dei detenuti: era l’unica donna. Nel 1952 partecipò all’inchiesta sulla miseria. Con la delegazione visitò il Delta del Po, da Comacchio a Mesola, e molte province siciliane. I risultati riempirono quattordici volumi."
+    ]
+   },
+   {
+    "titolo": "Il Siracusa",
+    "testo": [
+     "Nel 1953 fu la prima dei non eletti. Lavorò per le donne del suo partito e dal 1960 al 1965 presiedette l’Istituto case popolari di Catania. Nel 1975 prese il posto del marito, Graziano Verzotto, alla guida del Siracusa. Una donna presidente di una società di calcio, in Italia, non s’era mai vista."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Se fosse una questione sentimentale, quella che oggi dobbiamo risolvere votando, non avremmo dubbi: voteremmo a favore di quel 100 per cento che darebbe alle madri lavoratrici maggiori possibilità di curarsi.",
+   "dove": "Camera dei deputati, 18 luglio 1950. Riportata dal Dizionario biografico degli italiani"
+  }
  },
  {
   "id": "noce",
@@ -655,14 +1088,56 @@
    "Seconda legislatura (1953–1958)"
   ],
   "sintesi": "Operaia, firmò i progetti di legge su maternità e parità di salario.",
-  "biografia": "Operaia e sindacalista, sotto il fascismo conobbe il carcere e la clandestinità. Durante la guerra fu deportata nei lager nazisti e tornò in Italia nel 1945. Nella Commissione dei 75 lavorò su tutela del lavoro, parità salariale e dignità sociale. Deputata dal 1948 al 1958, fu prima firmataria dei progetti di legge per la tutela della maternità e per la parità di retribuzione tra uomini e donne. Dal 1959 fu membro del CNEL.",
+  "biografia": "Tornitrice alla Fiat, “Estella” in Spagna, deportata a Ravensbrück. Tornata a casa, scrisse la proposta di legge che protesse le lavoratrici madri.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-noce",
+   "edd-noce",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/teresa-noce-19000729",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Sola, affamata e ribelle",
+    "testo": [
+     "Il padre se n’era andato, la madre viveva di lavori saltuari e gli sfratti erano la regola. Teresa voleva fare la maestra e dovette fermarsi alle elementari. Fece la fattorina di un fornaio, e leggeva i giornali con cui si incartavano i pacchi. A undici anni scioperò con le sarte. Poi fu operaia in un biscottificio e tornitrice alla Fiat Brevetti. Perse la madre, e il fratello morì in guerra nel 1918.",
+     "Nel 1921 era segretaria dei giovani comunisti di Torino. Lì conobbe Luigi Longo, studente di ingegneria. I genitori di lui non la volevano: “brutta, povera e comunista”, raccontò lei nelle memorie."
+    ]
+   },
+   {
+    "titolo": "Estella",
+    "testo": [
+     "Nel 1926 partirono per Mosca. Con il nome di Estella tornò più volte in Italia: nel 1931 fu tra chi organizzò lo sciopero delle mondine. A Parigi fondò con Xenia Sereni “Noi Donne”. In Spagna, durante la guerra civile, curava il giornale delle Brigate internazionali.",
+     "In Francia fu internata e poi si unì alla Resistenza. Arrestata a Parigi nel 1943, l’anno dopo finì a Ravensbrück e poi nel campo di Holleischen. Fu liberata nel 1945."
+    ]
+   },
+   {
+    "titolo": "La maternità è un fatto sociale",
+    "testo": [
+     "Nella Commissione dei 75 sostenne che la maternità ha un valore per tutta la società, e che lo Stato deve proteggere i bambini, nati dentro o fuori dal matrimonio. Chiese assistenza anche per le casalinghe, che non versavano contributi.",
+     "Guidava intanto il sindacato delle operaie e degli operai tessili. Fu lei a presentare la proposta da cui nacque la legge 860 del 1950 sulle lavoratrici madri, e si batté per la parità di salario."
+    ]
+   },
+   {
+    "titolo": "Rivoluzionaria di professione",
+    "testo": [
+     "Nel 1953 lesse sul “Corriere della Sera” che Longo aveva fatto annullare il matrimonio a San Marino. Si rivolse agli organi del partito, e il partito la escluse dalla direzione. Lo definì “grave e doloroso più del carcere, più della deportazione”. Dal 1959, al Cnel, si oppose ai licenziamenti delle donne che si sposavano. Raccontò la sua vita in un libro del 1974."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Proprio chi non ha altro deve conservare almeno la fierezza.",
+   "dove": "“Rivoluzionaria professionale”, 1974"
+  },
+  "letture": [
+   "Teresa Noce, “Gioventù senza sole”, 1937",
+   "Teresa Noce, “… ma domani farà giorno”, 1952",
+   "Teresa Noce, “Rivoluzionaria professionale”, 1974"
+  ]
  },
  {
   "id": "penna-buscemi",
@@ -679,14 +1154,52 @@
    "Commissione dei 75"
   ],
   "sintesi": "Candidata a capo provvisorio dello Stato nel 1946, ebbe 32 voti.",
-  "biografia": "Di famiglia aristocratica siciliana, cattolica e monarchica, rivendicò la parità dei diritti e l’emancipazione femminile. Il 28 giugno 1946 il suo gruppo la candidò a capo provvisorio dello Stato: arrivò terza, dopo Enrico De Nicola e Cipriano Facchinetti. Restò nella Commissione dei 75 soltanto pochi giorni, preferendo i lavori dell’Assemblea plenaria. Nel 1953 entrò nel Consiglio comunale di Caltagirone. Lasciata la politica, si dedicò all’assistenza dei poveri e dei giovani emarginati.",
+  "biografia": "Baronessa, monarchica, eletta con l’Uomo Qualunque. Nel giugno 1946 fu la prima donna votata per la guida dello Stato: 32 voti, terza dopo De Nicola e Facchinetti.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-penna",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/ottavia-penna-19070412",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il grano di notte",
+    "testo": [
+     "Era figlia di un barone e di una duchessa. Studiò prima con le istitutrici, poi nei collegi di Poggio Imperiale e di Trinità dei Monti. Nel 1933 sposò Filippo Buscemi, medico dell’ospedale di Caltagirone, ed ebbero tre figlie.",
+     "Durante la guerra, si racconta, usciva di notte a tagliare i sacchi di grano destinati al mercato nero. Con padre Quinci fondò “La città del ragazzo”, dove i ragazzi di strada imparavano la falegnameria, l’agricoltura e la stampa."
+    ]
+   },
+   {
+    "titolo": "Una scelta controcorrente",
+    "testo": [
+     "Nella città di don Sturzo e di Mario Scelba si candidò con il Fronte dell’Uomo Qualunque. Aveva contro il vescovo e buona parte dei notabili, e fu eletta con 11.765 preferenze. In Aula portava appuntato il nodo dei Savoia e si alzava malvolentieri quando si applaudiva il capo provvisorio dello Stato."
+    ]
+   },
+   {
+    "titolo": "Il voto e la Commissione",
+    "testo": [
+     "Il 28 giugno 1946 il suo gruppo la candidò a capo provvisorio dello Stato. In luglio fu nominata nella Commissione dei 75 e dopo cinque giorni si dimise. Non tenne discorsi, ma firmò emendamenti sull’istruzione professionale e sulle regioni.",
+     "Le colleghe la frequentavano poco. Angela Gotelli la ricordava come “una distinta signora con cui c’erano rapporti cortesi ma che non fece mai gruppo con noi”. Nel novembre 1947 ruppe con il fondatore del partito, Guglielmo Giannini, e cambiò gruppo."
+    ]
+   },
+   {
+    "titolo": "Lavoro, invece di elemosina",
+    "testo": [
+     "Nel gennaio 1948 Alcide De Gasperi le scrisse per i disoccupati siciliani. Lei rispose con un programma: riparare strade e case distrutte, aprire scuole di campagna, togliere i bambini dalla strada. Nel 1953 fu eletta in Consiglio comunale con i monarchici. Poi si ritirò nel palazzo di famiglia. Nel 2008 Caltagirone ha messo una lapide sulla sua casa natale."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "[Gli aiuti,] non essendo mai adeguati ai bisogni innumerevoli di chi li riceve, finiscono col sembrare elemosina, e per chi ha veramente voglia di lavorare, ciò è umiliante.",
+   "dove": "Sui sussidi, lettera ad Alcide De Gasperi, 9 gennaio 1948. Riportata dal volume della Camera"
+  },
+  "letture": [
+   "Concetta Alario, “Ottavia Penna: madre costituente. Storia di una singolare esperienza di vita”, 2009"
+  ]
  },
  {
   "id": "pollastrini",
@@ -707,14 +1220,44 @@
    "Seconda legislatura (1953–1958)"
   ],
   "sintesi": "Operaia in Francia, deportata in Germania, poi deputata per dieci anni.",
-  "biografia": "Cresciuta in una famiglia povera, emigrò giovanissima in Francia e lavorò in fabbrica. Arrestata e consegnata alle autorità italiane, fu confinata a Rieti, dove continuò l’attività clandestina. Per la partecipazione alla Resistenza fu deportata in Germania e condannata ai lavori forzati. Alla Costituente parlò soprattutto dei diritti delle lavoratrici. Deputata dal 1948 al 1958, mantenne un legame costante con il Reatino. Lavorò poi per cinque anni a Radio Budapest.",
+  "biografia": "Licenziata dalla Renault per uno sciopero, arrestata dai francesi, dagli italiani e dai tedeschi. Passò venti mesi ai lavori forzati e tornò per scrivere la Costituzione.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-pollastrini",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/elettra-pollastrini-19080715",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Operaia a Parigi",
+    "testo": [
+     "Il padre, impiegato, morì presto e la famiglia restò senza mezzi. Il fratello Olindo, aggredito dai fascisti, era emigrato in Francia. Nel 1924 Elettra e la madre lo raggiunsero. Fu assunta come perforatrice alla Renault e licenziata pochi anni dopo per aver scioperato. Dal 1930 correggeva compiti d’italiano per una scuola per corrispondenza."
+    ]
+   },
+   {
+    "titolo": "Myriam",
+    "testo": [
+     "Fu Teresa Noce ad avvicinarla al partito. Con il nome di Myriam scriveva per “La voce delle donne”, che sarebbe diventata “Noi Donne”. Nel 1937 portò in Spagna gli aiuti raccolti per la Repubblica.",
+     "La polizia francese la arrestò nel settembre 1939. Dal carcere della Roquette passò al campo di Rieucros, dove ritrovò Noce. Nel 1941 fu consegnata all’Italia e confinata a Rieti."
+    ]
+   },
+   {
+    "titolo": "I chiodi a quattro punte",
+    "testo": [
+     "Nell’ottobre 1943 la polizia tedesca la fermò a Roma mentre portava ai partigiani i chiodi per bucare le gomme dei camion. Un tribunale militare la condannò a tre anni di lavori forzati. Fu deportata ad Aichach, in Baviera, in un carcere di massima sicurezza. Gli Alleati la liberarono il 28 aprile 1945."
+    ]
+   },
+   {
+    "titolo": "L’acqua dei paesi",
+    "testo": [
+     "Consultrice, assessora a Rieti, costituente e poi deputata fino al 1958, si occupò molto della sua terra: chiese l’acqua per Poggio Mirteto, Montopoli e Salisano. Per dodici volte arrivò alla Camera la richiesta di processarla, quasi sempre per manifestazioni accanto a chi lavorava. Più tardi fu giornalista a Radio Budapest per cinque anni. Rieti le ha dedicato una strada."
+    ]
+   }
+  ]
  },
  {
   "id": "rossi",
@@ -735,14 +1278,52 @@
    "Terza legislatura (1958–1963)"
   ],
   "sintesi": "Chimica, arrestata nel 1942. Fu poi sindaca di Porto Venere.",
-  "biografia": "Laureata in Chimica a Pavia, negli anni Trenta entrò nell’opposizione clandestina. Fu arrestata nel 1942 e condannata al confino. Alla Costituente sostenne la parità sul lavoro e in famiglia e intervenne sul Trattato di Parigi. Deputata dal 1948 al 1963, si batté per le donne vittime di violenza, i figli nati fuori dal matrimonio e adozioni più semplici. Trasferitasi a Porto Venere, ne fu sindaca dal 1970 al 1975.",
+  "biografia": "Chimica, comunista clandestina, presidente dell’Udi. Nel 1952 portò alla Camera la storia delle donne violentate nel Lazio meridionale durante la guerra.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-306",
+   "edd-rossi",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/maria-maddalena-rossi-19060929",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il laboratorio e il confino",
+    "testo": [
+     "Laureata a Pavia nel 1930, lavorò in farmacia e poi alla Zambeletti di Milano. Con il marito Antonio Semproni, anche lui chimico, entrò nel Partito comunista clandestino e raccoglieva denaro per i detenuti politici. Nel 1942 fu arrestata e mandata al confino a Sant’Angelo in Vado.",
+     "Tornata libera nel 1943, passò in Svizzera a cercare fondi per i partigiani e a scrivere per gli italiani rinchiusi nei campi. Alla fine del 1944 era a Milano, nella redazione clandestina dell’“Unità”."
+    ]
+   },
+   {
+    "titolo": "Porzia in tribunale",
+    "testo": [
+     "Alla Costituente difese l’uguaglianza fra marito e moglie. Il 26 novembre 1947, mentre un collega parlava, lo interruppe: “La donna deve partecipare a tutti gli ordini e gradi della Magistratura”. Per sostenerlo citò “Il mercante di Venezia”: quando serve un giudice intelligente e umano, Shakespeare sceglie una donna, Porzia. Sul Trattato di pace disse che la pace dura solo se i popoli collaborano."
+    ]
+   },
+   {
+    "titolo": "Le donne del Lazio meridionale",
+    "testo": [
+     "Presiedette l’Udi dal 1947. Il 7 aprile 1952 parlò alla Camera delle donne stuprate nel Lazio meridionale durante la guerra: sessantamila pratiche di pensione e di indennizzo aspettavano ancora una risposta. Lo chiamò “uno dei drammi più angosciosi” del dopoguerra. Si occupò anche di adozioni, per renderle più semplici."
+    ]
+   },
+   {
+    "titolo": "Porto Venere",
+    "testo": [
+     "Nel 1963 lasciò il Parlamento e andò a vivere a Porto Venere, dove passava le estati. Fu consigliera, assessora ai lavori pubblici e, dal 1970 al 1975, sindaca. Al suo paese, Codevilla, ha lasciato i libri, i dischi e una raccolta di arte contemporanea."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Nessuna pensione di guerra potrà mai risarcire né vecchie né giovani per ciò che hanno subìto, nessun indennizzo potrà mai ricompensarle di ciò che hanno perduto.",
+   "dove": "Camera dei deputati, 7 aprile 1952. Riportata dalla Provincia di Perugia"
+  },
+  "letture": [
+   "Benedetta Sceresini, “Madre della Repubblica. Maria Maddalena Rossi nell’Italia del ’900”, Biblion, 2025"
+  ]
  },
  {
   "id": "titomanlio",
@@ -763,14 +1344,43 @@
    "Quarta legislatura (1963–1968)"
   ],
   "sintesi": "Maestra, in vent’anni alla Camera presentò 297 progetti di legge.",
-  "biografia": "Maestra elementare, viaggiò per l’Italia con l’Azione Cattolica per formare e assistere lavoratori e soprattutto lavoratrici. Alla Costituente difese l’autonomia regionale, che definì «conseguenza della libertà e della democrazia». Deputata dal 1948 al 1968, svolse 243 interventi. Di 60 progetti di legge fu prima firmataria, in particolare su scuola e previdenza. Ebbe incarichi di rilievo nelle associazioni degli artigiani.",
+  "biografia": "Maestra elementare, girò l’Italia per incontrare le operaie. Poi restò alla Camera vent’anni, quasi sempre a parlare di scuola e di botteghe artigiane.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "ac-138",
+   "edd-titomanlio",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/vittoria-titomanlio-18990422",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "La maestra in viaggio",
+    "testo": [
+     "Nata a Barletta, visse e insegnò a Napoli. Nel 1928 entrò nella Gioventù femminile di Azione cattolica. Dal 1932 fu propagandista nazionale: partiva per tenere corsi e incontri in altre regioni, soprattutto con le operaie. Dopo il 1943 fu segretaria provinciale delle Acli e delegata nazionale delle artigiane."
+    ]
+   },
+   {
+    "titolo": "Le Regioni",
+    "testo": [
+     "Fu eletta alla Costituente con 20.861 preferenze. Il 4 giugno 1947 intervenne a favore delle Regioni: ogni territorio ha esigenze e tradizioni proprie, e riconoscerle voleva dire libertà e democrazia. Nel gennaio 1948, nella discussione sulla legge sulla stampa, chiese che i giornali pubblicassero le rettifiche di chi era stato offeso nella dignità."
+    ]
+   },
+   {
+    "titolo": "Le botteghe",
+    "testo": [
+     "Rimase deputata dal 1948 al 1968, sempre eletta a Napoli; nel 1958 ebbe 54.027 preferenze. Lavorò nelle commissioni Istruzione e Industria. Seguì le norme sulle imprese artigiane e l’assicurazione obbligatoria contro le malattie per gli artigiani, e fece parte della commissione sui provvedimenti per Napoli.",
+     "Fuori dal Parlamento presiedette l’istituto per la formazione degli artigiani e le commissioni che ne tenevano gli albi. Fu perfino nel collegio dei sindaci del sindacato dei musicisti campani."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "L’autonomia può esistere, rispettando l’unità nazionale. Anzi, l’autonomia è una conseguenza della libertà e della democrazia.",
+   "dove": "Assemblea Costituente, 4 giugno 1947"
+  }
  },
  {
   "id": "natali",
