@@ -7,6 +7,23 @@
   "l": 120,
   "a": 174
  },
+ "abbondanzieri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marisa_Abbondanzieri.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "acciarini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-chiara-acciarini-19431001",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
  "aglietta": {
   "autore": "Unione europea, Parlamento europeo",
   "licenza": "Riuso con citazione della fonte",
@@ -22,6 +39,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:1657535672150_OP006_AGNELLI_008_MOBILE.jpg",
   "l": 330,
   "a": 493
+ },
+ "albanese": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Argia_Valeria_Albanese_XIII.jpg",
+  "l": 250,
+  "a": 346
  },
  "alberici": {
   "autore": "Senato della Repubblica",
@@ -63,6 +88,15 @@
   "l": 120,
   "a": 167
  },
+ "amici": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-teresa-amici-19580511",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "angeloni": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -71,6 +105,23 @@
   "l": 120,
   "a": 160
  },
+ "anselmi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/tina-anselmi-19270325",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "aprea": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Valentina_Aprea_XVIII.jpg",
+  "l": 250,
+  "a": 346
+ },
  "arian-levi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -78,6 +129,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Giorgina_Arian_Levi.jpg",
   "l": 120,
   "a": 148
+ },
+ "armosino": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Teresa_Armosino.jpg",
+  "l": 165,
+  "a": 228
  },
  "arnaboldi": {
   "autore": "Camera dei deputati",
@@ -126,6 +185,14 @@
   "l": 120,
   "a": 160
  },
+ "bafile": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariza_Bafile_dati_camera.jpg",
+  "l": 250,
+  "a": 346
+ },
  "balbo": {
   "autore": "Blackcat",
   "licenza": "CC BY-SA 4.0",
@@ -141,12 +208,38 @@
   "l": 330,
   "a": 452
  },
+ "baldi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/monica-stefania-baldi-19590426",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "balducci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/paola-balducci-19491114",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "bandiera": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Irmabandiera.jpg",
   "l": 250,
   "a": 295
+ },
+ "bandoli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fulvia_Bandoli.jpg",
+  "l": 250,
+  "a": 346
  },
  "barbarossa": {
   "autore": "Camera dei deputati",
@@ -163,6 +256,39 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Silvia_Barbieri.jpg",
   "l": 120,
   "a": 171
+ },
+ "bartolich": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/adria-bartolich-19581201",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "bassi-montanari": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Franca_Bassi_X_legislatura.jpg",
+  "l": 201,
+  "a": 283
+ },
+ "battaggia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diana_Battaggia_daticamera_XII.jpg",
+  "l": 200,
+  "a": 286
+ },
+ "beccalossi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Viviana_Beccalossi_XIV.jpg",
+  "l": 250,
+  "a": 346
  },
  "becchi-collida": {
   "autore": "Camera dei deputati",
@@ -195,6 +321,22 @@
   "l": 120,
   "a": 160
  },
+ "bellillo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Katia_Belillo_(2001).jpg",
+  "l": 250,
+  "a": 346
+ },
+ "benzoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosalba_Benzoni.jpg",
+  "l": 250,
+  "a": 346
+ },
  "bernasconi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -219,6 +361,15 @@
   "l": 420,
   "a": 507
  },
+ "bernini-lavezzo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ivana-bernini-lavezzo-19371119",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 144
+ },
  "bertani": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -226,6 +377,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Eletta_Bertani_daticamera.jpg",
   "l": 120,
   "a": 145
+ },
+ "bertolini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Isabella_Bertolini.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "bertone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giuseppina-bertone-19381021",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
  },
  "bevilacqua": {
   "autore": "Camera dei deputati",
@@ -250,6 +418,24 @@
   "l": 120,
   "a": 163
  },
+ "bianchi-clerici": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giovanna-bianchi-clerici-19580826",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "bianchi-dorina": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/dorina-bianchi-19660603",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "bianchi-livia": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
@@ -264,6 +450,23 @@
   "l": 370,
   "a": 560
  },
+ "biancofiore": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/michaela-biancofiore-19701228",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "bimbi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Franca_Bimbi.jpg",
+  "l": 250,
+  "a": 346
+ },
  "bindi": {
   "autore": "Rosy Bindi, su Flickr",
   "licenza": "CC BY 2.0",
@@ -271,6 +474,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Rosy_Bindi_-_Flickr_-_Rosy_Bindi.jpg",
   "l": 375,
   "a": 560
+ },
+ "biricotti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-maria-biricotti-19410220",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "bocciardo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariella_Bocciardo.jpg",
+  "l": 250,
+  "a": 346
  },
  "boffardi": {
   "autore": "Camera dei deputati",
@@ -288,6 +508,23 @@
   "l": 420,
   "a": 525
  },
+ "bolognesi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marida_Bolognesi_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "bonetti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/piera-bonetti-19420226",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
  "bonetti-elena": {
   "autore": "Governo Italiano",
   "licenza": "CC BY-SA 3.0",
@@ -295,6 +532,24 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Elena_Bonetti_2019.jpg",
   "l": 250,
   "a": 333
+ },
+ "bonfatti-paini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/marisa-bonfatti-paini-19471103",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "bonfietti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/daria-bonfietti-19450705",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
  },
  "bongiorno": {
   "autore": "Senato della Repubblica",
@@ -328,6 +583,15 @@
   "l": 120,
   "a": 165
  },
+ "bonsanti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/alessandra-bonsanti-19370601",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
  "bontade": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -336,6 +600,15 @@
   "l": 120,
   "a": 149
  },
+ "borellini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gina-borellini-19191024",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 152
+ },
  "boschi": {
   "autore": "Niccolò Caranti",
   "licenza": "CC BY-SA 4.0",
@@ -343,6 +616,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Elena_Boschi_-_Festival_Economia_2016.jpg",
   "l": 400,
   "a": 560
+ },
+ "boselli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Milvia_Boselli_daticamera.jpg",
+  "l": 203,
+  "a": 284
  },
  "bosi-maramotti": {
   "autore": "Camera dei deputati",
@@ -360,6 +641,15 @@
   "l": 120,
   "a": 172
  },
+ "brambilla": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/michela-vittoria-brambilla-19671026",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "branciforti": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -376,6 +666,50 @@
   "l": 120,
   "a": 172
  },
+ "buffo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gloria-buffo-19540914",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "burani-procaccini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Burani_Procaccini_daticamera_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "buttazzoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/paola-buttazzoni-19440801",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "cabrini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/emanuela-cabrini-19611115",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "calipari": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosa-maria-villecco-19581124",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "callari-galli": {
   "autore": "Dread83",
   "licenza": "CC BY-SA 4.0",
@@ -383,6 +717,41 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Matilde_Callari_Galli.jpg",
   "l": 250,
   "a": 301
+ },
+ "calvanese": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/flora-calvanese-19540716",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "camoirano": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maura-camoirano-19500418",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "capecchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-teresa-capecchi-19480307",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "capitelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Piera_Capitelli_dati_camera.jpg",
+  "l": 250,
+  "a": 346
  },
  "cappiello": {
   "autore": "Camera dei deputati",
@@ -400,6 +769,14 @@
   "l": 221,
   "a": 273
  },
+ "cardano": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Maria_Cardano.jpg",
+  "l": 165,
+  "a": 228
+ },
  "carfagna": {
   "autore": "Jennifer Jacquemart - Commissione europea",
   "licenza": "CC BY 4.0",
@@ -407,6 +784,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Mara_Carfagna_2021_(cropped).jpg",
   "l": 412,
   "a": 560
+ },
+ "carloni-andreucci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-teresa-carloni-19461003",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "carlucci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gabriella_Carlucci_daticamera_2008.jpg",
+  "l": 165,
+  "a": 228
  },
  "carrozza": {
   "autore": "Camera dei deputati",
@@ -424,6 +818,15 @@
   "l": 373,
   "a": 560
  },
+ "casadei": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/amelia-casadei-19300201",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 146
+ },
  "casapieri": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -440,6 +843,24 @@
   "l": 120,
   "a": 145
  },
+ "castellani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/carla-castellani-19440113",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "castelli-migali": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-maria-castelli-19511005",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
  "castellina": {
   "autore": "Unione europea, Parlamento europeo",
   "licenza": "Riuso con citazione della fonte",
@@ -447,6 +868,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:1657532230322_P150_Luciana_CASTELLINA_009_MOBILE.jpg",
   "l": 330,
   "a": 493
+ },
+ "castiello": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giuseppina-castiello-19710130",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "catalfo": {
   "autore": "Senato della Repubblica",
@@ -464,6 +894,14 @@
   "l": 120,
   "a": 147
  },
+ "cavanna-scirea": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariella_Cavanna_Scirea.jpg",
+  "l": 250,
+  "a": 346
+ },
  "cavigliasso": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -471,6 +909,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Cavigliasso.jpg",
   "l": 120,
   "a": 150
+ },
+ "ceccacci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fiorella_Ceccacci_Rubino.jpg",
+  "l": 165,
+  "a": 228
  },
  "ceccatelli": {
   "autore": "Nicknak",
@@ -480,12 +926,57 @@
   "l": 396,
   "a": 560
  },
+ "ceci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/adriana-ceci-19421209",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "cesini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosalba-cesini-19500301",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "chiarini": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Rina_Chiarini_SDE.jpg",
   "l": 395,
   "a": 560
+ },
+ "chiaromonte": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/franca-chiaromonte-19570106",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "chiavacci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/francesca-chiavacci-19610708",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "chieco-bianchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-bianchi-19040607",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
  },
  "chini-coccoli": {
   "autore": "Camera dei deputati",
@@ -503,6 +994,24 @@
   "l": 120,
   "a": 146
  },
+ "ciai-trivelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-maria-ciai-19261118",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "ciapusci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/elena-ciapusci-19591005",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "cima": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -510,6 +1019,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Laura_Cima_XIV_legislatura.jpg",
   "l": 120,
   "a": 166
+ },
+ "cioffi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sandra_Cioffi_XV.jpg",
+  "l": 165,
+  "a": 228
  },
  "cocco": {
   "autore": "Camera dei deputati",
@@ -542,6 +1059,15 @@
   "l": 120,
   "a": 167
  },
+ "codurelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/lucia-codurelli-19500723",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "colini-lombardi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -549,6 +1075,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Pia_Lombardi_daticamera.jpg",
   "l": 120,
   "a": 147
+ },
+ "colombini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leda_Colombini_daticamera.jpg",
+  "l": 200,
+  "a": 283
  },
  "colombo-svevo": {
   "autore": "Unione europea, Parlamento europeo",
@@ -558,6 +1092,15 @@
   "l": 306,
   "a": 560
  },
+ "coluccini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/margherita-coluccini-19630929",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "cominato": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -565,6 +1108,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Lucia_Cominato_daticamera.jpg",
   "l": 120,
   "a": 151
+ },
+ "commisso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rita_Commisso_daticamera.jpg",
+  "l": 200,
+  "a": 286
  },
  "conchiglia": {
   "autore": "Camera dei deputati",
@@ -589,6 +1140,15 @@
   "l": 120,
   "a": 168
  },
+ "coppi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ilia-coppi-19220906",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 146
+ },
  "cordati": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -596,6 +1156,22 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Luigia_Cordati_Rosaia.jpg",
   "l": 120,
   "a": 169
+ },
+ "cordoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elena_Emma_Cordoni_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "cornacchione-milella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Magda_Cornacchione_Milella.jpg",
+  "l": 198,
+  "a": 285
  },
  "corradi": {
   "autore": "Camera dei deputati",
@@ -605,6 +1181,22 @@
   "l": 120,
   "a": 148
  },
+ "cosenza": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giulia_Cosenza_daticamera_2006.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "cossutta-maura": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maura_Cossutta.jpg",
+  "l": 250,
+  "a": 346
+ },
  "costa": {
   "autore": "Foto-AG Gymnasium Melle",
   "licenza": "CC BY-SA 3.0",
@@ -612,6 +1204,24 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Costa,_Silvia-2550.jpg",
   "l": 373,
   "a": 560
+ },
+ "craxi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/stefania-gabriella-anastasia-craxi-19601025",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "d-antona": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/olga-di-serio-19461030",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "d-antonio": {
   "autore": "Camera dei deputati",
@@ -644,6 +1254,39 @@
   "l": 120,
   "a": 150
  },
+ "dalla-chiesa": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Simona_dalla_Chiesa.jpg",
+  "l": 197,
+  "a": 286
+ },
+ "dameri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Silvana_Dameri_XIII.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "dato": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cinzia_Dato_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "de-biasi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/emilia-grazia-de-biasi-19580206",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "de-girolamo": {
   "autore": "veDro - l’Italia al futuro",
   "licenza": "CC BY-SA 2.0",
@@ -651,6 +1294,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Nunzia_De_Girolamo_-_veDr%C3%B2_2012_(cropped).jpg",
   "l": 420,
   "a": 549
+ },
+ "de-lauro-matera": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-de-lauro-19090709",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 157
  },
  "de-micheli": {
   "autore": "Camera dei deputati",
@@ -660,6 +1312,31 @@
   "l": 120,
   "a": 166
  },
+ "de-simone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alberta_De_Simone.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "de-simone-titti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/caterina-de-simone-19700215",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "de-torre": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Letizia_De_Torre_XV.jpg",
+  "l": 165,
+  "a": 228
+ },
  "de-unterrichter-jervolino": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
@@ -667,12 +1344,71 @@
   "l": 361,
   "a": 560
  },
+ "de-zulueta": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/cayetana-de-zulueta-owtram-19511004",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "debiasio-calimani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/luisa-debiasio-calimani-19390330",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "dedoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Antonina_Dedoni_XIII_legislatura.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "deiana": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elettra_Deiana_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "del-vecchio-guelfi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ada-del-vecchio-19210409",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 152
+ },
  "delli-castelli": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Filomena_Delli_Castelli_official.jpg",
   "l": 375,
   "a": 560
+ },
+ "di-centa": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Manuela_Di_Centa_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "di-prisco": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elisabetta_Di_Prisco_X_legislatura.jpg",
+  "l": 201,
+  "a": 284
  },
  "di-vittorio": {
   "autore": "Senato della Repubblica",
@@ -706,6 +1442,23 @@
   "l": 120,
   "a": 169
  },
+ "dioguardi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Daniela_Dioguardi_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "dippolito-vitale": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ida-d-ippolito-19480307",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "donati": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -713,6 +1466,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Donati_XIV_legislatura.jpg",
   "l": 120,
   "a": 160
+ },
+ "duranti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/donatella-duranti-19601219",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "enriques-agnoletti": {
   "autore": "autore non noto",
@@ -753,6 +1515,14 @@
   "l": 120,
   "a": 165
  },
+ "fasciani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppina_Fasciani.jpg",
+  "l": 165,
+  "a": 228
+ },
  "fazio-longo": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -776,12 +1546,29 @@
   "l": 366,
   "a": 560
  },
+ "fei": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/sandra-fei-19571027",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "fibbi": {
   "autore": "Camera dei deputati",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Giulietta_Fibbi.jpg",
   "l": 120,
   "a": 149
+ },
+ "filippini-giovanna": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giovanna_Filippini_daticamera.jpg",
+  "l": 200,
+  "a": 281
  },
  "filippini-rosa": {
   "autore": "Camera dei deputati",
@@ -790,6 +1577,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Filippini_XI_legislatura.jpg",
   "l": 120,
   "a": 172
+ },
+ "filipponio": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Angela_Filipponio_Tatarella_daticamera.jpg",
+  "l": 165,
+  "a": 228
  },
  "fincato": {
   "autore": "Camera dei deputati",
@@ -807,6 +1602,33 @@
   "l": 420,
   "a": 525
  },
+ "floreanini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gisella-floreanini-19060403",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 152
+ },
+ "fontana-cinzia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/cinzia-maria-fontana-19631107",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "formisano": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-teresa-formisano-19560325",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "fornero": {
   "autore": "canale ufficiale di Open, su Flickr",
   "licenza": "CC BY-SA 2.0",
@@ -823,6 +1645,31 @@
   "l": 120,
   "a": 170
  },
+ "frassinetti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/paola-frassinetti-19560502",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "frias": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mercedes_Lourdes_Frias_(D301520).jpg",
+  "l": 165,
+  "a": 228
+ },
+ "froner": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laura_Froner.jpg",
+  "l": 165,
+  "a": 228
+ },
  "fronza-crepaz": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -830,6 +1677,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Lucia_Fronza_Crepaz_daticamera.jpg",
   "l": 120,
   "a": 181
+ },
+ "frosio-roncalli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/luciana-frosio-roncalli-19571111",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
  },
  "fumagalli-carulli": {
   "autore": "Camera dei deputati",
@@ -839,12 +1695,47 @@
   "l": 120,
   "a": 175
  },
+ "fuscagni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/stefania-fuscagni-19440722",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "gaiotti-de-biase": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Gaiotti_De_Biase_daticamera.jpg",
+  "l": 190,
+  "a": 280
+ },
+ "galli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-luisa-galli-19300806",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
  "gallico-spano": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Nadia_Gallico.jpg",
   "l": 366,
   "a": 560
+ },
+ "gallo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/elisabetta-gallo-19210501",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 142
  },
  "garavaglia": {
   "autore": "Senato della Repubblica",
@@ -853,6 +1744,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Mariapia_Garavaglia_2008.jpg",
   "l": 120,
   "a": 160
+ },
+ "gatti-caporaso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elena_Gatti_Caporaso.jpg",
+  "l": 120,
+  "a": 150
  },
  "gelli": {
   "autore": "Camera dei deputati",
@@ -877,6 +1776,24 @@
   "l": 120,
   "a": 150
  },
+ "germontani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-ida-germontani-19450819",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "gessi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/nives-gessi-19231223",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
  "gherbez": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -884,6 +1801,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Gabriella_Gherbez_VII_legislatura.jpg",
   "l": 120,
   "a": 153
+ },
+ "ghizzoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/manuela-ghizzoni-19610904",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "giannini": {
   "autore": "Camera dei deputati",
@@ -900,6 +1826,15 @@
   "l": 387,
   "a": 560
  },
+ "giovagnoli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/angela-giovagnoli-19450922",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "giugni-lattari": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -907,6 +1842,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Jole_Giugni_Lattari.jpg",
   "l": 120,
   "a": 148
+ },
+ "giuntella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laura_Rozza_daticamera.jpg",
+  "l": 194,
+  "a": 280
  },
  "giuntoli": {
   "autore": "Senato della Repubblica",
@@ -923,6 +1866,15 @@
   "l": 120,
   "a": 183
  },
+ "goisis": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/paola-goisis-19460608",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "gotelli": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
@@ -938,6 +1890,33 @@
   "l": 120,
   "a": 169
  },
+ "granati-caruso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-teresa-granati-19370930",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "gravina": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/carla-gravina-19410805",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "grignaffini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giovanna-grignaffini-19490820",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "grillo": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -945,6 +1924,31 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Giulia_Grillo_daticamera_2018.jpg",
   "l": 120,
   "a": 166
+ },
+ "gritta-grainer": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariangela_Gritta_Grainer.jpg",
+  "l": 201,
+  "a": 290
+ },
+ "grosso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gloria_Grosso_daticamera.jpg",
+  "l": 200,
+  "a": 283
+ },
+ "gruber-benco": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/aurelia-benco-19050622",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
  },
  "guidetti-serra": {
   "autore": "Camera dei deputati",
@@ -976,6 +1980,24 @@
   "l": 120,
   "a": 173
  },
+ "incostante": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-fortuna-incostante-19520710",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "ingrao": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/chiara-ingrao-19490425",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 176
+ },
  "iotti": {
   "autore": "Camera dei deputati",
   "licenza": "Pubblico dominio",
@@ -983,12 +2005,44 @@
   "l": 330,
   "a": 457
  },
+ "izzo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Francesca_Izzo_XIII.jpg",
+  "l": 250,
+  "a": 346
+ },
  "jervolino-russo": {
   "autore": "Ufficio stampa Arcigay, Stefano Bolognini",
   "licenza": "Uso libero con citazione dell’autore",
   "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Iervolino_at_Napoli_pride_2010_22.jpg",
   "l": 377,
   "a": 560
+ },
+ "labate": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grazia_Labate_XIII.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "lagana": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Grazia_Laganà_Fortugno_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "lagorio": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gina_Lagorio_daticamera.jpg",
+  "l": 200,
+  "a": 284
  },
  "lalli": {
   "autore": "autore non noto",
@@ -1020,6 +2074,60 @@
   "l": 120,
   "a": 138
  },
+ "lanzillotta": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/linda-lanzillotta-19480907",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "lauber": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/daniela-lauber-19660802",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "leddi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-leddi-19531005",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "lenti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-lenti-19411215",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "lenzi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/donata-lenzi-19560629",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "leone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-maria-leone-19450530",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
  "lezzi": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1027,6 +2135,22 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Barbara_Lezzi_datisenato_2018.jpg",
   "l": 120,
   "a": 160
+ },
+ "li-calzi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marianna_Li_Calzi.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "licastro-scardino": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Simonetta_Licastro_Scardino_daticamera.jpg",
+  "l": 250,
+  "a": 346
  },
  "lo-cascio": {
   "autore": "Camera dei deputati",
@@ -1051,6 +2175,33 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Adriana_Lodi_V_legislatura.jpg",
   "l": 120,
   "a": 150
+ },
+ "lodolini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/francesca-lodolini-19221117",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "lombardi-angela": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/angela-lombardi-19690509",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "lopedote": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosaria-lopedote-19491201",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
  },
  "lorenzetti": {
   "autore": "JSBach16853",
@@ -1083,6 +2234,22 @@
   "l": 120,
   "a": 160
  },
+ "lucidi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marcella_Lucidi.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "lussana": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carolina_Lussana.jpg",
+  "l": 165,
+  "a": 228
+ },
  "lussu": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
@@ -1114,6 +2281,14 @@
   "l": 120,
   "a": 160
  },
+ "mafai-miriam": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Miriam_Mafai_XII_legislatura.jpg",
+  "l": 199,
+  "a": 289
+ },
  "magnani-noya": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1122,11 +2297,54 @@
   "l": 120,
   "a": 150
  },
+ "magnolfi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beatrice_Maria_Magnolfi.jpg",
+  "l": 250,
+  "a": 346
+ },
  "mainardi": {
   "autore": "autore non noto",
   "licenza": "CC BY 4.0",
   "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Mainardi_Fava.jpg",
+  "l": 120,
+  "a": 167
+ },
+ "maiolo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/tiziana-maiolo-19410623",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "malavenda": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mara_Malavenda_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "mammone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/natia-mammone-19540920",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "mancina": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/claudia-mancina-19471103",
+  "da": "Portale storico della Camera",
   "l": 120,
   "a": 167
  },
@@ -1137,6 +2355,66 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Rosaria_Manieri_senato.jpg",
   "l": 120,
   "a": 160
+ },
+ "manzini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Manzini_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "marcellino": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/nella-marcellino-colombi-19230221",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 146
+ },
+ "marchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/enza-marchi-19290801",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
+ },
+ "mariani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Mariani_XIII_legislatura.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "mariani-raffaella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/raffaella-mariani-19600422",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "marin": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/marilena-marin-19470724",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 176
+ },
+ "marino-buccellato": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Franca_Marino_Buccellato_daticamera.jpg",
+  "l": 198,
+  "a": 285
  },
  "marinucci": {
   "autore": "Unione europea, Parlamento europeo",
@@ -1154,6 +2432,31 @@
   "l": 120,
   "a": 145
  },
+ "martini-fanoli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gina-martini-fanoli-19190206",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 142
+ },
+ "martini-francesca": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Francesca_Martini_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "mascia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Graziella_Mascia_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
  "masini": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1162,12 +2465,47 @@
   "l": 120,
   "a": 173
  },
+ "matarazzo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ida-matarazzo-19051201",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 152
+ },
  "mattei": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Teresa_Mattei.png",
   "l": 375,
   "a": 560
+ },
+ "mazzetto": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariella_Mazzetto_daticamera.jpg",
+  "l": 196,
+  "a": 281
+ },
+ "mazzoni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/erminia-mazzoni-19650428",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "mazzuca": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/carla-mazzuca-19430719",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
  },
  "mazzuconi": {
   "autore": "Camera dei deputati",
@@ -1177,6 +2515,15 @@
   "l": 120,
   "a": 170
  },
+ "melandri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giovanna-melandri-19620128",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "melucco-vaccaro": {
   "autore": "Blackcat",
   "licenza": "CC BY-SA 4.0",
@@ -1185,12 +2532,30 @@
   "l": 120,
   "a": 148
  },
+ "mendola": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/giuseppa-mendola-19451204",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
  "merlin": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Angelina_Merlin.jpg",
   "l": 373,
   "a": 560
+ },
+ "merloni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-paola-merloni-19631013",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "mezza": {
   "autore": "Camera dei deputati",
@@ -1200,12 +2565,48 @@
   "l": 120,
   "a": 147
  },
+ "migliasso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/teresa-migliasso-19420325",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "milanato": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/lorena-milanato-19620423",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "milano": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/vanda-milano-19381103",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
+ },
  "minella-molinari": {
   "autore": "Augusto Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Angiola_Minella_(higher_resolution).jpg",
   "l": 417,
   "a": 560
+ },
+ "minozzi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosanna-minozzi-19420618",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
  },
  "miotti-carli": {
   "autore": "Camera dei deputati",
@@ -1215,6 +2616,14 @@
   "l": 120,
   "a": 151
  },
+ "mistrello-destro": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giustina_Mistrello_dati_camera.jpg",
+  "l": 250,
+  "a": 346
+ },
  "mogherini": {
   "autore": "Christophe Licoppe - Unione europea",
   "licenza": "CC BY 4.0",
@@ -1223,12 +2632,46 @@
   "l": 330,
   "a": 496
  },
+ "moioli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariolina_Moioli_Viganò_daticamera.jpg",
+  "l": 201,
+  "a": 283
+ },
+ "molineri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosalba-molineri-19350331",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 150
+ },
+ "mondello": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gabriella_Mondello_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
  "montagnana": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Rita_Montagnana.jpg",
   "l": 361,
   "a": 560
+ },
+ "montanari-fornari": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/nanda-montanari-fornari-19340217",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
  },
  "montecchi": {
   "autore": "Camera dei deputati",
@@ -1254,6 +2697,46 @@
   "l": 120,
   "a": 160
  },
+ "moroni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosanna_Moroni_daticamera_XIII.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "moroni-chiara": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chiara_Moroni_daticamera_2008.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "motta": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carmen_Motta_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "mungo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Donatella_Mungo.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "mura": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Silvana_Mura_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
  "muscardini": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1262,12 +2745,56 @@
   "l": 120,
   "a": 170
  },
+ "mussolini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/alessandra-mussolini-19621230",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "musu": {
   "autore": "archivio storico dell’Unità",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Marisa_Musu1.jpg",
   "l": 330,
   "a": 434
+ },
+ "napoli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/angela-napoli-19451126",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "nardini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Celeste_Nardini.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "natali": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/ada-natali-18980305",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "negri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/magda-negri-19491214",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
  },
  "nenni": {
   "autore": "Senato della Repubblica",
@@ -1284,6 +2811,24 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Carla_Federica_Nespolo.jpg",
   "l": 120,
   "a": 160
+ },
+ "nicchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/marisa-nicchi-19540913",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "nicolosi-grasso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-nicolosi-grasso-19131101",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
  },
  "nicotra": {
   "autore": "Severino Crescente",
@@ -1306,6 +2851,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Maria_Nucci.jpg",
   "l": 330,
   "a": 357
+ },
+ "orlandi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/nicoletta-orlandi-19610131",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "ottone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosella_Ottone_daticamera.jpg",
+  "l": 250,
+  "a": 346
  },
  "pagliai": {
   "autore": "Camera dei deputati",
@@ -1331,12 +2893,47 @@
   "l": 120,
   "a": 157
  },
+ "paoletti-tangheroni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Patrizia_Paoletti_Tangheroni.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "papa-de-santis": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/cristina-papa-19480826",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 146
+ },
  "parenti": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Norma_Parenti_portrait.jpg",
   "l": 420,
   "a": 355
+ },
+ "parenti-tiziana": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/tiziana-parenti-19500416",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "pecchia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-augusta-pecchia-19380520",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
  },
  "pedrazzi": {
   "autore": "Camera dei deputati",
@@ -1345,6 +2942,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Maria_Pedrazzi.jpg",
   "l": 120,
   "a": 171
+ },
+ "pelino": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/paola-pelino-19541120",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "pellegatta": {
   "autore": "Senato della Repubblica",
@@ -1369,12 +2975,55 @@
   "l": 373,
   "a": 560
  },
+ "pennacchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laura_Pennacchi.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "perina": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/flavia-perina-19580402",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
  "pinotti": {
   "autore": "Presidenza della Repubblica",
   "licenza": "Uso libero con citazione dell’autore",
   "pagina": "https://commons.wikimedia.org/wiki/File:Roberta_Pinotti.jpg",
   "l": 120,
   "a": 180
+ },
+ "pinto": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/roberta-pinto-19481203",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 167
+ },
+ "pinto-gabriella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Gabriella_Pinto_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "pisa": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/silvana-pisa-19440128",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
  },
  "pisano": {
   "autore": "Lisbon Council",
@@ -1384,6 +3033,14 @@
   "l": 373,
   "a": 560
  },
+ "pistone": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Gabriella_Pistone_XIII.jpg",
+  "l": 250,
+  "a": 346
+ },
  "pivetti": {
   "autore": "Monelle Chiti",
   "licenza": "CC BY 2.0",
@@ -1391,6 +3048,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Irene_Pivetti_3.jpg",
   "l": 373,
   "a": 560
+ },
+ "pizzicara": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/roberta-pizzicara-19550202",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 176
  },
  "poli-bortone": {
   "autore": "Senato della Repubblica",
@@ -1406,6 +3072,32 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Elettra_Pollastrini_official.jpg",
   "l": 364,
   "a": 560
+ },
+ "pollastrini-barbara": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "polverini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/renata-polverini-19620514",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "pozza-tasca": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elisa_Pozza_Tasca_XIII_legislatura.jpg",
+  "l": 250,
+  "a": 346
  },
  "prestigiacomo": {
   "autore": "Camera dei deputati",
@@ -1423,6 +3115,14 @@
   "l": 120,
   "a": 176
  },
+ "provera": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marilde_Provera_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
  "pucci": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1431,6 +3131,14 @@
   "l": 120,
   "a": 147
  },
+ "pucci-elda": {
+  "autore": "Unione europea, Parlamento europeo",
+  "licenza": "Riuso con citazione della fonte",
+  "licenzaUrl": "https://www.europarl.europa.eu/legal-notice/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:1657531794425_NPC0253_Elda_PUCCI_001_MOBILE.jpg",
+  "l": 384,
+  "a": 512
+ },
  "quarenghi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1438,6 +3146,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Vittoria_Quarenghi.jpg",
   "l": 120,
   "a": 149
+ },
+ "rampi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/elisabetta-rampi-19601129",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "ravaioli": {
   "autore": "autore non indicato",
@@ -1454,6 +3171,31 @@
   "l": 330,
   "a": 462
  },
+ "ravetto": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/laura-ravetto-19710125",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "re": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppina_Re_V.jpg",
+  "l": 219,
+  "a": 271
+ },
+ "reduzzi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giuliana_Reduzzi_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
  "riga": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1461,6 +3203,32 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Grazia_Riga.jpg",
   "l": 120,
   "a": 142
+ },
+ "rinaldi-alfonsina": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/alfonsina-rinaldi-19470806",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "roccella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/eugenia-maria-roccella-19531115",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "rocchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carla_Rocchi.jpg",
+  "l": 250,
+  "a": 346
  },
  "rodano": {
   "autore": "Camera dei deputati",
@@ -1477,6 +3245,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:1655553379583_CARETTONI_ROMAGNOLI_Tullia_4_MOBILE.jpg",
   "l": 330,
   "a": 408
+ },
+ "romani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/daniela-romani-19560209",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
  },
  "rosolen": {
   "autore": "Vbertola",
@@ -1509,6 +3286,14 @@
   "l": 366,
   "a": 560
  },
+ "rossi-gasparrini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Federica_Rossi_Gasparrini_XV.jpg",
+  "l": 165,
+  "a": 228
+ },
  "ruhl-bonazzola": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1524,6 +3309,23 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Ersilia_Salvato.jpg",
   "l": 120,
   "a": 160
+ },
+ "samperi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marilena_Samperi_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "sangiorgio": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-luisa-sangiorgio-19470923",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
  },
  "sanna": {
   "autore": "MarcoRossi78",
@@ -1549,6 +3351,49 @@
   "l": 420,
   "a": 555
  },
+ "santelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/jole-santelli-19681228",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "santolini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Luisa_Capitanio_Santolini_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "sarri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/milena-sarri-19480221",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
+ },
+ "sartori": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/maria-antonietta-sartori-19471009",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
+ "sasso": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Alba_Sasso_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
  "savio": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1556,6 +3401,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Emanuela_Savio_IV.jpg",
   "l": 120,
   "a": 149
+ },
+ "sbarbati": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/luciana-sbarbati-19460510",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
  },
  "sbriziolo": {
   "autore": "Camera dei deputati",
@@ -1581,6 +3435,22 @@
   "l": 120,
   "a": 174
  },
+ "schirru": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Amalia_Schirru_daticamera.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "sentinelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Patrizia_Sentinelli_XV.jpg",
+  "l": 165,
+  "a": 228
+ },
  "serafini": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1588,6 +3458,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Maria_Serafini_datisenato.jpg",
   "l": 120,
   "a": 160
+ },
+ "sereni": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/marina-sereni-19600508",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "seroni": {
   "autore": "Camera dei deputati",
@@ -1597,12 +3476,79 @@
   "l": 120,
   "a": 145
  },
+ "serracchiani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/debora-serracchiani-19701110",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "servodio": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giuseppina_Servodio_daticamera_XVI.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "sestero": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Grazia_Sestero.jpg",
+  "l": 197,
+  "a": 282
+ },
+ "sestini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/grazia-sestini-19580501",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
  "severino": {
   "autore": "Presidenza della Repubblica",
   "licenza": "Uso libero con citazione dell’autore",
   "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Severino_-_Quirinale.jpg",
   "l": 330,
   "a": 447
+ },
+ "sgarbi-bompani": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/luciana-sgarbi-bompani-19300310",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 146
+ },
+ "signorino": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elsa_Signorino_daticamera.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "siliquini": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Grazia_Siliquini_daticamera_2008.jpg",
+  "l": 165,
+  "a": 228
+ },
+ "siniscalchi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sabina_Siniscalchi.jpg",
+  "l": 165,
+  "a": 228
  },
  "squarcialupi": {
   "autore": "Senato della Repubblica",
@@ -1620,6 +3566,24 @@
   "l": 120,
   "a": 171
  },
+ "stampacchia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/carla-stampacchia-19300203",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 170
+ },
+ "stanisci": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/rosa-stanisci-19600604",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
  "stefani": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1627,6 +3591,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Erika_Stefani.jpg",
   "l": 120,
   "a": 160
+ },
+ "suppa": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Suppa.jpg",
+  "l": 165,
+  "a": 228
  },
  "taddei": {
   "autore": "Camera dei deputati",
@@ -1675,6 +3647,15 @@
   "l": 330,
   "a": 508
  },
+ "thaler-ausserhofer": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/helga-thaler-19520413",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 159
+ },
  "tibaldi-chiesa": {
   "autore": "autore non noto",
   "licenza": "Pubblico dominio",
@@ -1688,6 +3669,15 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Vittoria_Titomanlio_official.jpg",
   "l": 365,
   "a": 560
+ },
+ "toia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/patrizia-toia-19500317",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
  },
  "tossi-brutti": {
   "autore": "Senato della Repubblica",
@@ -1712,6 +3702,14 @@
   "l": 330,
   "a": 429
  },
+ "trupia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lalla_Trupia.jpg",
+  "l": 250,
+  "a": 346
+ },
  "turco": {
   "autore": "Presidenza della Repubblica",
   "licenza": "Uso libero con citazione dell’autore",
@@ -1719,12 +3717,46 @@
   "l": 250,
   "a": 340
  },
+ "umidi": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Neide_Umidi_Sala.jpg",
+  "l": 201,
+  "a": 284
+ },
  "vagli": {
   "autore": "Camera dei deputati",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Rosalia_Vagli_daticamera.jpg",
   "l": 120,
   "a": 149
+ },
+ "valandro": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gigliola-valandro-19090109",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 152
+ },
+ "valpiana": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tiziana_Valpiana_XIV.jpg",
+  "l": 250,
+  "a": 346
+ },
+ "vascon": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/antonietta-vascon-19360909",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
  },
  "vecchio": {
   "autore": "Camera dei deputati",
@@ -1734,6 +3766,40 @@
   "l": 120,
   "a": 147
  },
+ "velo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/silvia-velo-19670502",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "viale": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Sonia_Viale_XII.jpg",
+  "l": 199,
+  "a": 286
+ },
+ "vietti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/anna-maria-vietti-19230223",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 148
+ },
+ "vigneri": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Adriana_Vigneri.jpg",
+  "l": 250,
+  "a": 346
+ },
  "viviani": {
   "autore": "Giuliano Longone",
   "licenza": "Pubblico dominio",
@@ -1741,6 +3807,32 @@
   "l": 385,
   "a": 560,
   "taglio": "50% 100%"
+ },
+ "zanella": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/luana-zanella-19501004",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 165
+ },
+ "zanferrari": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://storia.camera.it/deputato/gabriella-zanferrari-19510407",
+  "da": "Portale storico della Camera",
+  "l": 120,
+  "a": 173
+ },
+ "zanotti": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Katia_Zanotti_daticamera.jpg",
+  "l": 250,
+  "a": 346
  },
  "zanti-tondi": {
   "autore": "Senato della Repubblica",

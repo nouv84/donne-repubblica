@@ -7596,10 +7596,11 @@
    "Senatrice"
   ],
   "sintesi": "Sindacalista del Polesine, in Parlamento seguì il lavoro e le pensioni.",
-  "biografia": "Dal 1988 fece parte della Commissione Lavoro della Camera. Al Senato fu vicepresidente della commissione che controlla gli enti di previdenza.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "biografia": "Dal 1988 fece parte della Commissione Lavoro della Camera. Al Senato fu vicepresidente della commissione che controlla gli enti di previdenza. Nell’ottobre 2007 era capolista a Rovigo alle primarie da cui nacque il Partito Democratico.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
-   "senato-1818"
+   "senato-1818",
+   "f36-pellegatti"
   ],
   "camera": "https://storia.camera.it/deputato/ivana-pellegatti-19480516",
   "raccolta": "parlamento",
@@ -8458,12 +8459,14 @@
    "Vicesindaca"
   ],
   "sintesi": "Avvocata, cominciò nel Consiglio comunale di Trissino.",
-  "biografia": "Fu consigliera e poi vicesindaca del suo comune, nel Vicentino, con la delega all’urbanistica. È senatrice dal 2013. Fu ministra due volte, con incarichi diversi.",
+  "biografia": "Fu consigliera e poi vicesindaca del suo comune, nel Vicentino, con la delega all’urbanistica. È senatrice dal 2013. Fu ministra due volte, con incarichi diversi. Raccontò che Draghi, nel darle il secondo incarico, le disse: «Ricordi che ci sono le disabilità, non la disabilità».",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-stefani",
    "gov-conte1",
-   "gov-draghi"
+   "gov-draghi",
+   "f36-stefani",
+   "f36-stefani2"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -8546,7 +8549,7 @@
   "id": "grillo",
   "nome": "Giulia",
   "cognome": "Grillo",
-  "nascita": "1975",
+  "nascita": "1975-05-30",
   "vivente": true,
   "luogo": "Catania",
   "regione": "Sicilia",
@@ -8557,11 +8560,13 @@
    "Deputata"
   ],
   "sintesi": "Medica legale, si occupò di sanità prima alla Camera e poi al ministero.",
-  "biografia": "Entrò alla Camera nel 2013 e fece parte della Commissione Affari sociali. Guidò il gruppo del suo movimento in due legislature diverse.",
+  "biografia": "Si laureò in Medicina nel 1999. Nel 2008 si candidò alla Regione Siciliana, senza essere eletta. Entrò alla Camera nel 2013 e fece parte della Commissione Affari sociali. Fece approvare tre mozioni: sui farmaci, sulle assunzioni negli ospedali, sulle liste d’attesa. Guidò il gruppo del suo movimento in due legislature diverse.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-grillo",
-   "gov-conte1"
+   "gov-conte1",
+   "f36-grillo",
+   "f36-grillo3"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -8604,12 +8609,13 @@
    "Deputata"
   ],
   "sintesi": "Entrò alla Camera prima dei trent’anni.",
-  "biografia": "Laureata in Giurisprudenza a Torino, fu eletta nel 2013 e lavorò nella Commissione Affari costituzionali. Guidò due ministeri in due governi consecutivi.",
+  "biografia": "Laureata in Giurisprudenza a Torino, fu eletta nel 2013 e lavorò nella Commissione Affari costituzionali. Guidò due ministeri in due governi consecutivi. Da ministra dei giovani aprì un canale su Twitch, dove intervistava chi crea contenuti in rete.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-dadone",
    "gov-conte2",
-   "gov-draghi"
+   "gov-draghi",
+   "f36-dadone2"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -8732,12 +8738,13 @@
    "Governo",
    "Senatrice"
   ],
-  "sintesi": "Lavorò al disegno di legge sul reddito di cittadinanza.",
-  "biografia": "Per molti anni si occupò di orientamento e selezione del personale. Entrò al Senato nel 2013 e fu confermata nel 2018. L’anno dopo passò al ministero del Lavoro.",
+  "sintesi": "Fu la prima firmataria della proposta sul reddito di cittadinanza.",
+  "biografia": "Per quasi trent’anni si occupò di formazione, dispersione scolastica e ricerca del lavoro. Entrò al Senato nel 2013 e a giugno depositò la proposta sul reddito di cittadinanza. Fu confermata nel 2018 e l’anno dopo passò al ministero del Lavoro.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-catalfo",
-   "gov-conte2"
+   "gov-conte2",
+   "f36-catalfo"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -9072,10 +9079,11 @@
    "Deputata"
   ],
   "sintesi": "Dal ministero del Turismo alla commissione per l’infanzia.",
-  "biografia": "Entrò alla Camera nel 2008. Diventò ministra l’8 maggio 2009. Dal 2013 al 2018 presiedette la Commissione parlamentare per l’infanzia e l’adolescenza.",
+  "biografia": "Entrò alla Camera nel 2008. Diventò ministra l’8 maggio 2009. L’anno dopo chiese l’abolizione della caccia, e nel suo stesso partito ci fu chi ne pretese le dimissioni. Dal 2013 al 2018 presiedette la Commissione parlamentare per l’infanzia e l’adolescenza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "gov-berl4"
+   "gov-berl4",
+   "f36-brambilla"
   ],
   "camera": "https://storia.camera.it/deputato/michela-vittoria-brambilla-19671026",
   "raccolta": "governo",
@@ -10007,10 +10015,12 @@
    "Deputata"
   ],
   "sintesi": "Imprenditrice, guidò Padova e poi andò alla Camera.",
-  "biografia": "Diplomata al liceo linguistico, lavorava nel settore degli impianti. Fu eletta deputata nel 2006 e di nuovo nel 2008.",
+  "biografia": "Con il marito guidava un’azienda di cavi elettrici, passata da sette a centoquaranta dipendenti. Racconta di essere stata, nel 1993, la prima donna nella giunta nazionale di Confindustria. Vinse le comunali per 2.800 voti e negli anni del suo mandato si concluse il restauro della Cappella degli Scrovegni. Fu eletta deputata nel 2006 e di nuovo nel 2008. Dal 2023 presiede la fondazione di ricerca biomedica del Vimm.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "min-1999"
+   "min-1999",
+   "f36-destro",
+   "f36-destro2"
   ],
   "camera": "https://storia.camera.it/deputato/giustina-mistrello-19450609",
   "raccolta": "locali",
@@ -10959,13 +10969,15 @@
   "ruoli": [
    "Sindaca"
   ],
-  "sintesi": "Guidò Mantova per cinque anni.",
-  "biografia": "Nel 2010 si ricandidò e al primo turno fu la più votata, con il 40,9 per cento. Perse il ballottaggio con il 47,8.",
+  "sintesi": "Da sindaca ricevette una busta con diciassette proiettili.",
+  "biografia": "Si oppose alla lottizzazione di Lagocastello, duecento villette e un albergo sulla sponda del lago Inferiore. Il 5 agosto 2008, mentre era in carica, ricevette una lettera di minacce con diciassette proiettili. Nel 2010 si ricandidò e al primo turno fu la più votata, con il 40,9 per cento. Perse il ballottaggio con il 47,8.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2009",
    "vn-brioni",
-   "bl-brioni"
+   "bl-brioni",
+   "f36-brioni4",
+   "f36-brioni3"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -13828,10 +13840,11 @@
    "Deputata"
   ],
   "sintesi": "Entrò alla Camera a ventisette anni.",
-  "biografia": "Insegnante, era stata eletta nel Consiglio comunale di Milano nel 1993. L’anno dopo arrivò a Montecitorio, dove presentò o firmò cinquanta progetti di legge.",
+  "biografia": "Insegnante, era stata eletta nel Consiglio comunale di Milano nel 1993. L’anno dopo arrivò a Montecitorio, dove presentò o firmò cinquanta progetti di legge. Nel 2003 ha fondato a Milano l’associazione Aurlindin, che accompagna i malati alla fine della vita e le loro famiglie.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "exc-milano"
+   "exc-milano",
+   "f36-lauber"
   ],
   "camera": "https://storia.camera.it/deputato/daniela-lauber-19660802",
   "raccolta": "parlamento",
@@ -17555,6 +17568,55 @@
    "senato-23212",
    "xv-giuliani1"
   ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "matranga",
+  "nome": "Cristina",
+  "cognome": "Matranga",
+  "nascita": "1953-10-25",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 1994 al 2001",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Tredicesima legislatura (1996–2001)",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice palermitana, sedette alla Camera per due legislature.",
+  "biografia": "Presentò o firmò 88 proposte di legge e 205 fra interrogazioni e altri atti rivolti al governo. Nel 2001 non fu ricandidata. Raccontò la sua versione a Carmine Fotia nel libro intervista “Una donna contro”, uscito a giugno di quell’anno.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "f36-gaffi"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-cristina-matranga-19531025",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "faverio",
+  "nome": "Simonetta Maria",
+  "cognome": "Faverio",
+  "nascita": "1962-02-16",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, arrivò a Montecitorio a trentadue anni.",
+  "biografia": "Laureata in lettere e filosofia, in due anni presentò o firmò 44 proposte di legge. Poi lavorò alla Rai. Portò l’azienda in tribunale per una dequalificazione, e nel novembre 2016 il giudice del lavoro di Milano le diede ragione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "f36-faverio"
+  ],
+  "camera": "https://storia.camera.it/deputato/simonetta-maria-faverio-19620216",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }
