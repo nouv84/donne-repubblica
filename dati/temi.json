@@ -365,7 +365,8 @@
      "gnecchi": "Si occupò di pensioni e fu vicepresidente dell’Inps.",
      "donaggio": "Sindacalista, partecipò all’inchiesta sugli infortuni sul lavoro.",
      "fioroni": "Si occupò delle professioni senza albo.",
-     "piloni": "Vicepresidente della commissione Lavoro del Senato e sottosegretaria al Lavoro."
+     "piloni": "Vicepresidente della commissione Lavoro del Senato e sottosegretaria al Lavoro.",
+     "fabbri-camilla": "Guidò la commissione sugli infortuni e lavorò alle norme sull’amianto."
     }
    }
   ]
@@ -499,7 +500,9 @@
      "prisco": "Propose ordini di protezione contro chi maltratta i familiari.",
      "moroni": "Propose un fondo per i centri che accolgono le vittime.",
      "palermi": "Propose una legge organica contro la violenza sulle donne.",
-     "murer": "Propose un comitato nazionale sulla violenza di genere."
+     "murer": "Propose un comitato nazionale sulla violenza di genere.",
+     "puglisi": "Presiedette la commissione d’inchiesta sul femminicidio.",
+     "valente": "Dal 2019 presiedette la commissione sul femminicidio."
     }
    },
    {
@@ -727,7 +730,10 @@
      "de-pasquale": "Propose più autonomia per le scuole statali.",
      "pes": "Chiese più continuità per le scuole di montagna.",
      "blazina": "Presentò un testo sulle scuole con lingua di insegnamento slovena.",
-     "cattaneo-elena": "Insegna a Milano e studia le cellule staminali."
+     "cattaneo-elena": "Insegna a Milano e studia le cellule staminali.",
+     "donghia": "Al ministero seguì la riforma di accademie e conservatori.",
+     "iori": "Propose regole e una laurea per chi fa l’educatore.",
+     "malpezzi": "Insegnante, alla Camera lavorò nella commissione Cultura."
     }
    },
    {
@@ -757,7 +763,9 @@
      "funaro": "È stata assessora all’istruzione a Firenze.",
      "verrotti": "Da sindaca richiamava i genitori che non mandavano i figli a scuola.",
      "coscia": "Fu assessora alla Scuola di Roma per sette anni.",
-     "aderenti": "Insegnò nelle scuole elementari del Bresciano e del Mantovano."
+     "aderenti": "Insegnò nelle scuole elementari del Bresciano e del Mantovano.",
+     "di-giorgi": "A Firenze fu assessora alla Cultura e poi all’Educazione.",
+     "fasiolo": "Preside a Gorizia e a Monfalcone, aprì una classe di cinese."
     }
    },
    {
@@ -814,7 +822,8 @@
    "Una presidente per la Commissione infanzia",
    "Un’Autorità garante per l’infanzia",
    "Una legge per i ragazzi arrivati da soli",
-   "La legge contro il cyberbullismo"
+   "La legge contro il cyberbullismo",
+   "I legami nati con l’affido"
   ],
   "gruppi": [
    {
@@ -897,7 +906,8 @@
      "brambilla": "Presiedette la Commissione parlamentare per l’infanzia dal 2013 al 2018.",
      "giammanco": "Fu capogruppo nella commissione per l’infanzia.",
      "valetto-bitelli": "Propose un marchio per i prodotti fatti senza il lavoro dei bambini.",
-     "ferrara-elena": "Propose la legge del 2017 contro il cyberbullismo."
+     "ferrara-elena": "Propose la legge del 2017 contro il cyberbullismo.",
+     "puglisi": "Propose la legge del 2015 sui legami nati con l’affido."
     }
    }
   ]
@@ -921,7 +931,9 @@
    "L’Italia vieta l’amianto",
    "Una Nobel senatrice a vita",
    "Decidere sulle proprie cure",
-   "Una legge per le malattie rare"
+   "Una legge per le malattie rare",
+   "La legge sull’autismo",
+   "La medicina di genere entra in una legge"
   ],
   "gruppi": [
    {
@@ -993,7 +1005,10 @@
      "farina-coscioni": "Propose norme su cure palliative e terapia del dolore.",
      "zampa": "Fu sottosegretaria alla Salute nel primo anno della pandemia.",
      "dirindin": "Economista della sanità, lavorò nella commissione Sanità del Senato.",
-     "silvestro": "Infermiera, guidò per quindici anni la federazione della professione."
+     "silvestro": "Infermiera, guidò per quindici anni la federazione della professione.",
+     "boldrini-paola": "Propose la legge sulla medicina di genere.",
+     "padua": "Relatrice della legge sull’autismo.",
+     "bignami": "Lavorò per il riconoscimento di chi cura un familiare."
     }
    },
    {
@@ -1030,7 +1045,8 @@
      "viale": "Fu vicepresidente della Liguria con la delega alla sanità.",
      "lanzarin": "Fu assessora alla Sanità del Veneto durante la pandemia.",
      "mancuso": "Ha fondato Salute Donna all’Istituto dei tumori di Milano.",
-     "cattaneo-elena": "Studia la malattia di Huntington nel suo laboratorio di Milano."
+     "cattaneo-elena": "Studia la malattia di Huntington nel suo laboratorio di Milano.",
+     "bencini": "Infermiera a Careggi, lavorò in terapia intensiva durante il Covid."
     }
    },
    {
@@ -1049,7 +1065,9 @@
      "stefani": "Fu ministra per le Disabilità.",
      "locatelli": "Ha lavorato per anni in una comunità per persone con disabilità.",
      "ferdinandi": "Aprì un ristorante dove lavorano persone con disturbi psichiatrici.",
-     "biondelli": "Propose un fondo per le persone con disabilità grave."
+     "biondelli": "Propose un fondo per le persone con disabilità grave.",
+     "padua": "Seguì la legge del 2015 sull’autismo.",
+     "bignami": "Propose tutele per chi assiste un familiare non autosufficiente."
     }
    }
   ]
@@ -1071,7 +1089,8 @@
    "Una legge per parchi e riserve",
    "Nuove regole per la caccia",
    "L’Italia vieta l’amianto",
-   "L’ambiente nella Costituzione"
+   "L’ambiente nella Costituzione",
+   "Sappada passa al Friuli"
   ],
   "gruppi": [
    {
@@ -1123,7 +1142,8 @@
      "zanella": "Propose una legge per la salvaguardia di Venezia.",
      "zamparutti": "Propose una tassa sui combustibili fossili e più strade pedonali.",
      "cirinna": "A Roma si occupò dei diritti degli animali.",
-     "puppato": "Si oppose a un inceneritore e guidò una sezione del Wwf."
+     "puppato": "Si oppose a un inceneritore e guidò una sezione del Wwf.",
+     "fregolent": "Lavorò per l’assessorato all’Ambiente del Piemonte."
     }
    },
    {
@@ -1147,7 +1167,8 @@
      "beccalossi": "In Regione ebbe la delega al Territorio e all’urbanistica.",
      "de-micheli": "Fu commissaria alla ricostruzione dopo il terremoto del 2016.",
      "verrotti": "Fece progettare fontanini rurali e un acquedotto per le contrade.",
-     "pezzopane": "Guidava la Provincia dell’Aquila durante il terremoto del 2009."
+     "pezzopane": "Guidava la Provincia dell’Aquila durante il terremoto del 2009.",
+     "bellot": "Propose il passaggio di Sappada al Friuli e aiuti alla montagna."
     }
    }
   ]
@@ -1205,7 +1226,8 @@
      "siragusa": "Da assessora di Palermo smise di affittare aule dalle imprese mafiose.",
      "viale": "Fu segretaria della Commissione antimafia.",
      "santelli": "Fu vicepresidente della Commissione antimafia.",
-     "capacchione": "Seguì da cronista i processi ai Casalesi e vive sotto scorta."
+     "capacchione": "Seguì da cronista i processi ai Casalesi e vive sotto scorta.",
+     "albano": "Denunciò le infiltrazioni della ’ndrangheta a Bordighera."
     }
    },
    {
@@ -1372,7 +1394,8 @@
      "bergamini": "Ha fatto parte della delegazione al Consiglio d’Europa.",
      "centemero": "Presiedette la commissione sull’uguaglianza del Consiglio d’Europa.",
      "serracchiani": "Al Parlamento europeo lavorò su trasporti e turismo.",
-     "picierno": "È stata eletta vicepresidente del Parlamento europeo."
+     "picierno": "È stata eletta vicepresidente del Parlamento europeo.",
+     "gambaro": "Fu vicepresidente dell’assemblea del Consiglio d’Europa."
     }
    },
    {
@@ -1525,7 +1548,8 @@
      "casellati": "Presidente del Senato dal 2018 al 2022.",
      "boldrini": "Presidente della Camera dal 2013 al 2018.",
      "pivetti": "Presidente della Camera dal 1994 al 1996.",
-     "segre": "Nel 2022 guidò la prima seduta del Senato."
+     "segre": "Nel 2022 guidò la prima seduta del Senato.",
+     "di-giorgi": "Fu vicepresidente del Senato."
     }
    },
    {

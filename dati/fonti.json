@@ -10233,5 +10233,265 @@
   "titolo": "Laura Cantini, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/senatore/29060"
+ },
+ "lavoro-puglisi": {
+  "titolo": "Francesca Puglisi, sottosegretaria",
+  "ente": "Ministero del Lavoro",
+  "url": "https://lavoro.gov.it/ministro-e-ministero/sottosegretari/francesca-puglisi/pagine/default"
+ },
+ "gu-173-2015": {
+  "titolo": "Legge 19 ottobre 2015, n. 173",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2015/10/29/15G00187/sg"
+ },
+ "gu-134-2015": {
+  "titolo": "Legge 18 agosto 2015, n. 134",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2015/08/28/15G00139/sg"
+ },
+ "gu-3-2018": {
+  "titolo": "Legge 11 gennaio 2018, n. 3",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2018/1/31/18G00019/sg"
+ },
+ "isia-digiorgi": {
+  "titolo": "Curriculum di Rosa Maria Di Giorgi",
+  "ente": "Isia Design, Firenze",
+  "url": "https://www.isiadesign.fi.it/wp-content/uploads/2022-Di-Giorgi-CV.pdf"
+ },
+ "cam-digiorgi": {
+  "titolo": "Rosa Maria Di Giorgi, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-306383"
+ },
+ "int-valente": {
+  "titolo": "Curriculum di Valeria Valente",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/SENATO_ITALIA_20220925/candidati/CI15/CU1511/1349983/8030_1349983_valeria_valente_25092022_cv.pdf"
+ },
+ "blitz-malpezzi": {
+  "titolo": "Chi è Simona Malpezzi",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/tv/simona-malpezzi-chi-e-eta-dove-e-quando-e-nata-marito-figlie-vita-privata-sottosegretario-instagram-3380807"
+ },
+ "giorno-malpezzi": {
+  "titolo": "Simona Malpezzi nuovo capogruppo Pd al Senato",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/politica/simona-malpezzi-capogruppo-pd-senato-782b5fc9"
+ },
+ "unife-boldrini": {
+  "titolo": "Attiva la legge sulla medicina di genere",
+  "ente": "Università di Ferrara",
+  "url": "https://www.unife.it/it/notizie/primo-piano/2019/giugno/CsLeggeMedicinadiGenere.pdf"
+ },
+ "int-boldrini": {
+  "titolo": "Curriculum di Paola Boldrini",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/CAMERA_ITALIA_20220925/candidati/CI11/CU1132/1348287/8461_1348287_paola_boldrini_25092022_cv.pdf"
+ },
+ "itu-fregolent": {
+  "titolo": "Silvia Fregolent, profilo",
+  "ente": "Unione internazionale delle telecomunicazioni",
+  "url": "https://www.itu.int/en/ITU-T/Workshops-and-Seminars/Pages/201605/Bio-Abstracts-18-19May2016ForumSSC/Session6/FREGOLENT-Silvia.aspx"
+ },
+ "avv-iori": {
+  "titolo": "Iori: il testo mette ordine tra due ruoli",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/iori-pd-il-testo-mette-ordine-tra-due-ruoli-negli-stessi-ambiti_23584"
+ },
+ "ibleo-padua": {
+  "titolo": "Convegno sull’autismo a Scicli",
+  "ente": "Giornale Ibleo",
+  "url": "https://www.giornaleibleo.it/?p=13482"
+ },
+ "qs-fabbri": {
+  "titolo": "Amianto, presentato in Senato il testo unico",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/amianto-presentato-in-senato-il-testo-unico-fabbri-pd-d-certezza-giustizia-alle-vittime/"
+ },
+ "ssk-fasiolo": {
+  "titolo": "Profilo di Laura Fasiolo",
+  "ente": "Slovenska skupnost",
+  "url": "https://slovenskaskupnost.org/wp-content/uploads/2022/05/Laura_Fasiolo-CV.pdf"
+ },
+ "tds-donghia": {
+  "titolo": "Il consuntivo della sottosegretaria D’Onghia",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/il-consuntivo-dell-ex-sottosegretaria-al-miur-angela-d-onghia"
+ },
+ "tds-donghia2": {
+  "titolo": "Miur, D’Onghia si dimette",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/miur-donghia-si-dimette-sbatte-la-porta-delusa-amareggiata-fallita-la-riforma-dellafam"
+ },
+ "esp-albano": {
+  "titolo": "’Ndrangheta, le mani sulla Liguria",
+  "ente": "L’Espresso",
+  "url": "https://lespresso.it/c/attualita/2010/12/13/ndrangheta-le-mani-sulla-liguria/4558"
+ },
+ "blitz-albano": {
+  "titolo": "Ventimiglia, gli arresti della polizia",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/cronaca-italia/ventimiglia-arresti-polizia-attentati-macri-707944"
+ },
+ "cor-gambaro": {
+  "titolo": "Bufale online, stessi vincoli per stampa e web",
+  "ente": "Corriere Comunicazioni",
+  "url": "https://www.corrierecomunicazioni.it/digital-economy/bufale-online-consiglio-ue-stesse-vincoli-per-stampa-e-web"
+ },
+ "naz-bencini": {
+  "titolo": "L’infermiera-senatrice nell’inferno del Covid",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/pecore-elettriche/alessandra-bencini-51bcec86"
+ },
+ "cam-sappada": {
+  "titolo": "Il distacco del comune di Sappada",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/465?tema=Sappada"
+ },
+ "cam-sappada2": {
+  "titolo": "Distacco del comune di Sappada, dossier del 3 novembre 2017",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg17/dossier/PDF/AC0737a.pdf"
+ },
+ "post-bisinella": {
+  "titolo": "Le elezioni amministrative a Verona",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2017/06/09/guida-amministrative-verona/"
+ },
+ "aff-bisinella": {
+  "titolo": "Verona, verso il ballottaggio",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/politica/verona-elezioni-486211.html"
+ },
+ "qs-bignami": {
+  "titolo": "Presentato in Senato il disegno di legge sul caregiver familiare",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=42790"
+ },
+ "qs-bignami2": {
+  "titolo": "Legge di bilancio, un fondo per i caregiver familiari",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/legge-di-bilancio-stanziato-fondo-di-mln-in-anni-per-sostegno-ai-caregiver-familiari-emendamento-approvato-all-unanimit/"
+ },
+ "ddl-45930": {
+  "titolo": "Divieto della pubblicità per i giochi con vincite in denaro, disegno di legge, 28 luglio 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/45930"
+ },
+ "ddl-41910": {
+  "titolo": "Disposizioni fiscali per i lavoratori frontalieri, disegno di legge, 10 settembre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41910"
+ },
+ "ddl-46734": {
+  "titolo": "Zootecnia di montagna, disegno di legge, 12 aprile 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46734"
+ },
+ "ddl-46048": {
+  "titolo": "Cimitero delle vittime del Vajont, disegno di legge, 3 ottobre 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46048"
+ },
+ "ddl-47680": {
+  "titolo": "Manipolazione dell’informazione online, disegno di legge, 7 febbraio 2017",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47680"
+ },
+ "min-1990": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 1990",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-1990"
+ },
+ "senato-29165": {
+  "titolo": "Francesca Puglisi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29165"
+ },
+ "senato-29087": {
+  "titolo": "Rosa Maria Di Giorgi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29087"
+ },
+ "senato-29604": {
+  "titolo": "Valeria Valente, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29604"
+ },
+ "senato-29467": {
+  "titolo": "Simona Flavia Malpezzi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29467"
+ },
+ "senato-31143": {
+  "titolo": "Paola Boldrini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/31143"
+ },
+ "senato-29406": {
+  "titolo": "Silvia Fregolent, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29406"
+ },
+ "senato-29443": {
+  "titolo": "Vanna Iori, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29443"
+ },
+ "senato-29151": {
+  "titolo": "Venera Padua, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29151"
+ },
+ "senato-29092": {
+  "titolo": "Camilla Fabbri, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29092"
+ },
+ "senato-30914": {
+  "titolo": "Laura Fasiolo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/30914"
+ },
+ "senato-29089": {
+  "titolo": "Angela D’Onghia, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29089"
+ },
+ "senato-29035": {
+  "titolo": "Donatella Albano, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29035"
+ },
+ "senato-29104": {
+  "titolo": "Adele Gambaro, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29104"
+ },
+ "senato-29044": {
+  "titolo": "Alessandra Bencini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29044"
+ },
+ "senato-29043": {
+  "titolo": "Raffaela Bellot, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29043"
+ },
+ "senato-22551": {
+  "titolo": "Patrizia Bisinella, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/22551"
+ },
+ "senato-29120": {
+  "titolo": "Eva Longo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29120"
+ },
+ "senato-29048": {
+  "titolo": "Laura Bignami, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29048"
  }
 }

@@ -1494,6 +1494,32 @@
  },
  {
   "anno": 2015,
+  "quando": "18 agosto",
+  "titolo": "La legge sull’autismo",
+  "testo": "La legge 134 si occupa della diagnosi e della cura delle persone autistiche e dell’aiuto alle famiglie. In Senato la relatrice è Venera Padua.",
+  "donne": [
+   "padua"
+  ],
+  "fonti": [
+   "gu-134-2015",
+   "ibleo-padua"
+  ]
+ },
+ {
+  "anno": 2015,
+  "quando": "19 ottobre",
+  "titolo": "I legami nati con l’affido",
+  "testo": "Se un bambino in affido diventa adottabile, il tribunale deve tenere conto del rapporto con la famiglia che lo ha accolto. La prima firmataria della legge è Francesca Puglisi.",
+  "donne": [
+   "puglisi"
+  ],
+  "fonti": [
+   "gu-173-2015",
+   "lavoro-puglisi"
+  ]
+ },
+ {
+  "anno": 2015,
   "quando": "1º dicembre",
   "titolo": "Una legge per le varietà antiche",
   "testo": "Nasce l’anagrafe nazionale della biodiversità agricola e alimentare. La prima firma è di Susanna Cenni.",
@@ -1571,6 +1597,19 @@
  },
  {
   "anno": 2017,
+  "quando": "5 dicembre",
+  "titolo": "Sappada passa al Friuli",
+  "testo": "Una legge sposta il paese dal Veneto al Friuli-Venezia Giulia. Il testo unisce le proposte delle senatrici Isabella De Monte e Raffaela Bellot.",
+  "donne": [
+   "bellot"
+  ],
+  "fonti": [
+   "cam-sappada",
+   "cam-sappada2"
+  ]
+ },
+ {
+  "anno": 2017,
   "quando": "22 dicembre",
   "titolo": "Decidere sulle proprie cure",
   "testo": "Nessuna cura può cominciare senza consenso, salvo i casi previsti dalla legge. E si può scrivere in anticipo quali cure si vogliono. In Senato ci lavora Emilia Grazia De Biasi.",
@@ -1579,6 +1618,19 @@
   ],
   "fonti": [
    "l-219"
+  ]
+ },
+ {
+  "anno": 2018,
+  "quando": "11 gennaio",
+  "titolo": "La medicina di genere entra in una legge",
+  "testo": "La ricerca, la formazione dei medici e le cure devono tenere conto delle differenze fra donne e uomini. La proposta era partita dalla deputata Paola Boldrini.",
+  "donne": [
+   "boldrini-paola"
+  ],
+  "fonti": [
+   "gu-3-2018",
+   "unife-boldrini"
   ]
  },
  {

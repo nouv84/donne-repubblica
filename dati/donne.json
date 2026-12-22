@@ -22910,7 +22910,7 @@
   "luogo": "Perugia",
   "regione": "Umbria",
   "mandati": "Senato, dal 2013 al 2022",
-  "gruppo": "Partito Democratico",
+  "gruppo": "Partito Democratico, poi Italia Viva",
   "ruoli": [
    "Diciassettesima legislatura (2013–2018)",
    "Diciottesima legislatura (2018–2022)",
@@ -23052,5 +23052,487 @@
   "raccolta": "parlamento",
   "stato": "dati-verificati",
   "camera": "https://storia.camera.it/deputato/laura-cantini-19580108"
+ },
+ {
+  "id": "puglisi",
+  "nome": "Francesca",
+  "cognome": "Puglisi",
+  "nascita": "1969-07-07",
+  "vivente": true,
+  "luogo": "Fano",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Prima firmataria della legge del 2015 sui bambini in affido.",
+  "biografia": "Si laureò in economia e commercio a Bologna. È giornalista e ha lavorato a lungo nella comunicazione. A Bologna fu consigliera provinciale e comunale. In Senato presiedette la commissione d’inchiesta sul femminicidio. La legge 173 del 2015, di cui fu la prima firmataria, protegge i legami nati durante l’affido: se il bambino diventa adottabile, il tribunale tiene conto del rapporto con la famiglia che lo ha accolto. Lavorò anche alla riforma dei servizi da zero a sei anni. Dal 16 settembre 2019 fu sottosegretaria al Lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29165",
+   "lavoro-puglisi",
+   "gu-173-2015"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-giorgi",
+  "nome": "Rosa Maria",
+  "cognome": "Di Giorgi",
+  "nascita": "1955-08-11",
+  "vivente": true,
+  "luogo": "Reggio Calabria",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2013 al 2018; Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Ricercatrice di informatica giuridica, fu assessora a Firenze e vicepresidente del Senato.",
+  "biografia": "Entrò al Consiglio nazionale delle ricerche nel 1981. A Firenze si occupò di come usare i computer per le leggi e per gli uffici pubblici, e partecipò al progetto “Norme in rete”. Dal 1996 affiancò alla ricerca l’impegno in Comune: fu capo di gabinetto del sindaco Primicerio, poi assessora alla Cultura con Domenici e all’Educazione con Renzi. Fra il 2004 e il 2009 presiedette la fondazione dell’Orchestra della Toscana. In Senato fu segretaria della presidenza e poi vicepresidente dell’assemblea. Passata alla Camera, lavorò nella commissione Cultura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29087",
+   "isia-digiorgi",
+   "cam-digiorgi"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-maria-di-giorgi-19550811",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valente",
+  "nome": "Valeria",
+  "cognome": "Valente",
+  "nascita": "1976-09-16",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018; Senato, dal 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata, dal febbraio 2019 ha presieduto la commissione d’inchiesta sul femminicidio.",
+  "biografia": "Cominciò nell’Unione degli studenti, che coordinò a Napoli. Entrò in consiglio comunale nel 1997 e vi restò fino al 2006. Poi fu assessora al Turismo, agli Spettacoli e alle Pari opportunità, fino al 2010. Alla Camera guidò il comitato per le pari opportunità. Nel 2016 si candidò a sindaca di Napoli e tornò in consiglio comunale, dove rimase due anni. Al Senato, nella legislatura cominciata nel 2018, fu scelta per presiedere la commissione sul femminicidio e sulla violenza di genere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29604",
+   "int-valente",
+   "min-2016"
+  ],
+  "camera": "https://storia.camera.it/deputato/valeria-valente-19760916",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "malpezzi",
+  "nome": "Simona Flavia",
+  "cognome": "Malpezzi",
+  "nascita": "1972-08-22",
+  "vivente": true,
+  "luogo": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018; Senato, dal 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Insegnante, nel marzo 2021 fu eletta capogruppo del suo partito al Senato.",
+  "biografia": "Si laureò in lettere moderne alla Cattolica di Milano, con una tesi su Amintore Fanfani. Cominciò a insegnare nel 1997. Per un periodo ha vissuto in Germania, dove insegnava lingua e cultura italiana. Tornata nel 2009, due anni dopo entrò nel consiglio comunale di Pioltello. Alla Camera lavorò nella commissione Cultura. Con il secondo governo Conte diventò sottosegretaria ai Rapporti con il Parlamento, e fu confermata nel 2021. Lasciò l’incarico il 25 marzo di quell’anno, quando i senatori del Pd la elessero capogruppo all’unanimità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29467",
+   "blitz-malpezzi",
+   "giorno-malpezzi"
+  ],
+  "camera": "https://storia.camera.it/deputato/simona-flavia-malpezzi-19720822",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boldrini-paola",
+  "nome": "Paola",
+  "cognome": "Boldrini",
+  "nascita": "1960-08-08",
+  "vivente": true,
+  "luogo": "Occhiobello",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2015 al 2018; Senato, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Prima firmataria della proposta da cui sono nate le norme sulla medicina di genere.",
+  "biografia": "Lavorava all’università di Ferrara dal 1984: prima negli uffici delle cliniche, poi alla guida delle segreterie di dipartimento. Nel 1995 si laureò in pedagogia. Fu presidente di circoscrizione a Ferrara per dieci anni e nel 2014 diventò presidente dell’azienda che gestisce i servizi alla persona. Entrò alla Camera nel gennaio 2015. La medicina di genere studia come le malattie e le cure cambino fra donne e uomini: dal 2018 una legge chiede che se ne tenga conto nella ricerca, nella formazione dei medici e nelle cure. Al Senato fu vicepresidente della commissione Sanità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-31143",
+   "unife-boldrini",
+   "int-boldrini",
+   "gu-3-2018"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-boldrini-19600808",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fregolent",
+  "nome": "Silvia",
+  "cognome": "Fregolent",
+  "nascita": "1972-01-25",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2022; Senato, dal 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Prima di entrare alla Camera lavorò per l’assessorato all’Ambiente del Piemonte.",
+  "biografia": "Studiò legge all’università di Torino e superò l’esame da avvocata. Dal 2000 al 2005 si occupò di contratti per un’azienda, poi fu consulente per l’Ambiente alla Regione Piemonte fino al 2010. Intanto era stata consigliera locale, dal 2001 al 2006. Nel 2009 entrò nel consiglio provinciale di Torino. Alla Camera seguiva i temi economici per il gruppo del Pd, di cui fu vicepresidente dal dicembre 2014. Passò a Italia Viva nel settembre 2019. Nel 2022 fu eletta al Senato in Emilia-Romagna.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29406",
+   "itu-fregolent"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvia-fregolent-19720125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "iori",
+  "nome": "Vanna",
+  "cognome": "Iori",
+  "nascita": "1948-10-23",
+  "vivente": true,
+  "luogo": "Poviglio",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2018; Senato, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Professoressa di pedagogia, propose una legge sulla professione di educatore.",
+  "biografia": "Era professoressa ordinaria di discipline pedagogiche. Alla Camera presentò una proposta per definire chi è l’educatore e chi è il pedagogista, e dove possono lavorare. Il testo fu unito a quello di Paola Binetti e chiedeva la laurea a chi fa questo mestiere. Iori voleva togliere la possibilità “che chiunque s’improvvisi educatore”. Rispondeva così anche a chi temeva di perdere spazio. A sostegno della legge si erano dette le quattro maggiori associazioni di educatori e pedagogisti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29443",
+   "avv-iori"
+  ],
+  "camera": "https://storia.camera.it/deputato/vanna-iori-19481023",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "padua",
+  "nome": "Venera",
+  "cognome": "Padua",
+  "nascita": "1957-04-17",
+  "vivente": true,
+  "luogo": "Scicli",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Relatrice della legge del 2015 sull’autismo.",
+  "biografia": "La legge 134 del 2015 si occupa della diagnosi e della cura delle persone con disturbi dello spettro autistico e dell’aiuto alle loro famiglie. Padua la seguì in Senato come relatrice. Poi chiese che le stesse prestazioni entrassero nei livelli essenziali di assistenza, cioè nelle cure che il servizio sanitario deve garantire a tutti. A Scicli, la sua città, volle un convegno in una scuola, a cui partecipò il sottosegretario alla Salute. “Abbiamo ancora tanta strada da compiere”, disse in quell’occasione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29151",
+   "ibleo-padua",
+   "gu-134-2015"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fabbri-camilla",
+  "nome": "Camilla",
+  "cognome": "Fabbri",
+  "nascita": "1969-08-29",
+  "vivente": true,
+  "luogo": "Pesaro",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Presiedette la commissione d’inchiesta sugli infortuni sul lavoro.",
+  "biografia": "Guidò la commissione del Senato sugli infortuni e sulle malattie professionali. L’indagine portò i senatori anche ad Avellino, all’ex Isochimica, e a Casale Monferrato, due luoghi segnati dall’amianto. Da quel lavoro nacque un disegno di legge con la sua prima firma: 128 articoli per mettere insieme tutte le norme sull’amianto, scritti con l’aiuto dell’università di Milano. L’amianto era vietato dal 1992, ma secondo Fabbri le leggi erano ancora complicate e in contraddizione fra loro. Il testo fu presentato alle associazioni a Palazzo Giustiniani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29092",
+   "qs-fabbri"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fasiolo",
+  "nome": "Laura",
+  "cognome": "Fasiolo",
+  "nascita": "1947-07-28",
+  "vivente": true,
+  "luogo": "Gorizia",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2014 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Preside a Gorizia e a Monfalcone, aprì una classe per studiare il cinese.",
+  "biografia": "Ha diretto scuole a Gorizia e a Monfalcone. Fu lei a istituire la prima classe “Confucio” del Friuli-Venezia Giulia, dove si studiano la lingua e la cultura cinesi. Introdusse anche lo studio facoltativo dello sloveno e del tedesco, le lingue dei Paesi vicini. Negli anni della giunta Illy fece parte della commissione regionale per le pari opportunità. Entrò in Senato il 1º luglio 2014, a legislatura cominciata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-30914",
+   "ssk-fasiolo"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "donghia",
+  "nome": "Angela",
+  "cognome": "D’Onghia",
+  "nascita": "1962-01-26",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Eletta con la lista Con Monti per l’Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Sottosegretaria all’Istruzione, seguì accademie e conservatori.",
+  "biografia": "Veniva dal lavoro nel settore privato ed era al suo primo incarico politico. Al ministero dell’Istruzione la ministra Giannini le affidò la riforma delle accademie d’arte e dei conservatori, attesa dal 1999. La ministra Fedeli le confermò l’incarico. Alla fine di novembre del 2017 si dimise: la riforma, disse, non era arrivata in fondo. Rimase in Senato fino alla fine della legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29089",
+   "tds-donghia",
+   "tds-donghia2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "albano",
+  "nome": "Donatella",
+  "cognome": "Albano",
+  "nascita": "1958-01-21",
+  "vivente": true,
+  "luogo": "Bordighera",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Consigliera a Bordighera, denunciò le infiltrazioni della ’ndrangheta.",
+  "biografia": "Sedeva nel consiglio comunale di Bordighera. Dalle sue denunce partì un’inchiesta che portò alla richiesta di commissariare il Comune per infiltrazioni mafiose. Fu minacciata e le fu data una protezione. In Senato entrò nella commissione Antimafia e nell’ottobre 2017 diventò vicepresidente della commissione Agricoltura. Propose di vietare la pubblicità dei giochi con vincite in denaro e presentò un testo sulle tasse di chi abita in Italia e lavora oltre confine.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29035",
+   "esp-albano",
+   "blitz-albano",
+   "ddl-45930",
+   "ddl-41910"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gambaro",
+  "nome": "Adele",
+  "cognome": "Gambaro",
+  "nascita": "1964-07-24",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Alleanza Liberalpopolare-Autonomie",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Al Consiglio d’Europa scrisse un rapporto sulle notizie false in rete.",
+  "biografia": "Fu eletta in Emilia-Romagna. Oltre che al Senato lavorò nell’assemblea parlamentare del Consiglio d’Europa, di cui fu vicepresidente. Lì presentò il rapporto “Media online e giornalismo: sfide e responsabilità”, approvato nel gennaio 2017. Il testo chiedeva regole contro la manipolazione dell’informazione e un diritto di replica anche per quello che si pubblica su internet. Poche settimane dopo, il 7 febbraio, portò in Senato un disegno di legge sugli stessi temi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29104",
+   "cor-gambaro",
+   "ddl-47680"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bencini",
+  "nome": "Alessandra",
+  "cognome": "Bencini",
+  "nascita": "1969-02-05",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Infermiera, dopo il Senato è tornata a lavorare a Careggi.",
+  "biografia": "In Senato fece parte della commissione d’inchiesta sul rapimento e sulla morte di Aldo Moro. Nel 2018, finito il mandato, riprese il suo posto di infermiera di sala all’ospedale di Careggi, a Firenze. Dal marzo 2020 lavorò a più riprese nella terapia intensiva dei malati di Covid. Lo raccontò alla Nazione nella primavera del 2021: i parenti non potevano entrare, e così, oltre a essere un sanitario, “diventi anche un parente”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29044",
+   "naz-bencini"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bellot",
+  "nome": "Raffaela",
+  "cognome": "Bellot",
+  "nascita": "1965-03-08",
+  "vivente": true,
+  "luogo": "Feltre",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Lega Nord, poi Gruppo misto e Noi con l’Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Con Isabella De Monte propose la legge che ha portato Sappada in Friuli.",
+  "biografia": "Nell’ottobre 2013 presentò un disegno di legge per spostare Sappada dal Veneto al Friuli-Venezia Giulia. È un paese di montagna, allora in provincia di Belluno, dove si parla ancora un dialetto tedesco. Il suo testo fu unito a quello della senatrice De Monte e diventò legge nel dicembre 2017. Alla montagna dedicò altre proposte: una per sostenere gli allevamenti in quota, una per la cura del cimitero di Longarone, dove sono sepolte le vittime del Vajont.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29043",
+   "cam-sappada2",
+   "cam-sappada",
+   "ddl-46734",
+   "ddl-46048"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bisinella",
+  "nome": "Patrizia",
+  "cognome": "Bisinella",
+  "nascita": "1970-06-25",
+  "vivente": true,
+  "luogo": "Camposampiero",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Lega Nord, poi Gruppo misto (Fare!)",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Nel 2017 si candidò a sindaca di Verona e arrivò al ballottaggio.",
+  "biografia": "Fu eletta al Senato con la Lega Nord. Lasciò il partito nel marzo 2015. Il 22 luglio formò nel gruppo misto la componente “Fare!”, legata al movimento del sindaco di Verona Flavio Tosi. Due anni dopo si presentò alle elezioni comunali della città: al ballottaggio la sfida era con Federico Sboarina. Dal giugno 2017 sedette in consiglio comunale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-22551",
+   "post-bisinella",
+   "aff-bisinella",
+   "min-2017"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "longo-eva",
+  "nome": "Eva",
+  "cognome": "Longo",
+  "nascita": "1949-01-08",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Il Popolo della Libertà, poi Forza Italia, Conservatori e Riformisti e Alleanza Liberalpopolare-Autonomie",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu sindaca di Pellezzano, alle porte di Salerno, in tre mandati diversi.",
+  "biografia": "Fu sindaca per la prima volta nel luglio 1990 e restò in carica quasi cinque anni. Tornò a guidare il Comune nel 1999, fu rieletta nel 2004 e finì il secondo mandato nel 2009. Quell’anno rimase in giunta come vicesindaca. Nell’aprile 2010 entrò nel consiglio regionale della Campania. In Senato si occupò soprattutto di finanze e tesoro, nella commissione di cui fu segretaria e poi vicepresidente. Fece parte anche delle commissioni sul femminicidio e sulle minacce agli amministratori locali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29120",
+   "min-1990",
+   "min-1999",
+   "min-2004",
+   "min-2009",
+   "min-reg-2010"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bignami",
+  "nome": "Laura",
+  "cognome": "Bignami",
+  "nascita": "1969-10-07",
+  "vivente": true,
+  "luogo": "Legnano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Gruppo misto (Movimento X)",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Si occupò di chi assiste ogni giorno un familiare malato o disabile.",
+  "biografia": "Presentò un disegno di legge per dare un riconoscimento al caregiver familiare, cioè a chi cura gratis una persona cara che non è autosufficiente. Chiedeva contributi per la pensione, un’assicurazione e tutele come quelle previste per le malattie professionali. Lo firmarono senatori di gruppi diversi. Alla fine del 2017 il suo emendamento alla legge di bilancio fu approvato all’unanimità in commissione: nasceva un fondo di 60 milioni di euro in tre anni. “È un successo corale”, commentò.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29048",
+   "qs-bignami",
+   "qs-bignami2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
