@@ -12,7 +12,7 @@
  "camera-21": {
   "titolo": "Le 21 deputate all’Assemblea costituente",
   "ente": "Camera dei deputati",
-  "url": "https://visita.camera.it/sites/visita/files/media/documenti/Le21donnedellaCostituente.pdf"
+  "url": "https://giovani.camera.it/public/documenti/Le21donnedellaCostituente.pdf"
  },
  "avvenire-13": {
   "titolo": "Le prime sindache d’Italia elette 80 anni fa",
@@ -6123,5 +6123,45 @@
   "titolo": "Decreto del presidente della Giunta regionale, 5 novembre 2010, n. 69",
   "ente": "Regione Piemonte",
   "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2010/46/attach/dpgr_00069_670_05112010.pdf"
+ },
+ "anpi-mattei": {
+  "titolo": "G. B., “Ci ha lasciato Teresa Mattei, la partigiana Chicchi”, aprile 2013",
+  "ente": "Patria Indipendente, ANPI",
+  "url": "https://www.anpi.it/patria-indipendente/media/uploads/patria/2013/profili_teresamattei_aprile.pdf"
+ },
+ "perugia-costituenti": {
+  "titolo": "Le madri costituenti",
+  "ente": "Provincia di Perugia",
+  "url": "https://provincia.perugia.it/sites/default/files/2023-09/Le%20madri%20costituenti.pdf"
+ },
+ "dbi-merlin": {
+  "titolo": "Giuseppe Sircana, “Merlin, Angelina”, voce del Dizionario biografico degli italiani, vol. 73, 2009",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/angelina-merlin_(Dizionario-Biografico)/"
+ },
+ "dbi-iotti": {
+  "titolo": "Giuseppe Sircana, “Iotti, Leonilde”, voce del Dizionario biografico degli italiani, vol. 62, 2004",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/leonilde-iotti_(Dizionario-Biografico)/"
+ },
+ "ue-iotti": {
+  "titolo": "Nilde Iotti, pioniera dell’Unione",
+  "ente": "Unione europea",
+  "url": "https://european-union.europa.eu/principles-countries-history/history-eu/eu-pioneers/nilde-iotti_it"
+ },
+ "bs-bianchini": {
+  "titolo": "Laura Bianchini, “80 anni di Repubblica: Brescia alla Costituente”, 2026",
+  "ente": "Provincia di Brescia, con l’Università di Brescia",
+  "url": "https://www.provincia.brescia.it/output_allegato.php?id=78289"
+ },
+ "topo-bianchini": {
+  "titolo": "Rossana Laterza, “Laura Bianchini”, dalla mostra di Toponomastica femminile",
+  "ente": "imPagine",
+  "url": "https://www.impagine.it/toponomastica/laura-bianchini-dalla-mostra-di-toponomastica-femminile-le-madri-della-repubblica/"
+ },
+ "bresso-bianchini": {
+  "titolo": "Laura Bianchini, scheda della mostra sulle madri costituenti",
+  "ente": "Comune di Bresso",
+  "url": "https://bresso-api.municipiumapp.it/s3/911/allegati/bianchini-laura.pdf"
  }
 }

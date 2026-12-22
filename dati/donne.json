@@ -74,14 +74,59 @@
    "Prima legislatura (1948–1953)"
   ],
   "sintesi": "Ospitò in casa le prime riunioni del CLN di Brescia.",
-  "biografia": "Insegnante e pubblicista, fu attiva nella Resistenza tra Brescia e Milano, scrivendo molto per la stampa clandestina. Nella Consulta nazionale fu segretaria della Commissione Istruzione e belle arti. Alla Costituente difese il diritto allo studio e la funzione pubblica della scuola, e lavorò alla commissione nazionale d’inchiesta per la riforma scolastica. Deputata dal 1948, partecipò all’inchiesta parlamentare sulla miseria. Nel 1953 tornò a insegnare, nei licei di Roma, fino al 1973.",
+  "biografia": "Professoressa di filosofia, in casa sua si stampava un giornale clandestino. Alla Costituente parlò di scuola, poi tornò a farla: insegnò fino al 1973.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "bs-bianchini",
+   "topo-bianchini",
+   "bresso-bianchini"
   ],
   "camera": "https://storia.camera.it/deputato/laura-bianchini-19030823",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Maestra e redattrice",
+    "testo": [
+     "Nata in una famiglia modesta della provincia di Brescia, si laureò in filosofia. Fu maestra elementare, poi insegnante di storia e filosofia al liceo Arnaldo e preside dell’istituto magistrale. Per sette anni guidò le universitarie cattoliche della città. Lavorava anche per gli editori La Scuola e Morcelliana: traduceva dal francese e scriveva libri di lettura per i bambini."
+    ]
+   },
+   {
+    "titolo": "Penelope, Don Chisciotte, Battista",
+    "testo": [
+     "Dopo l’8 settembre 1943 aprì la sua casa alle prime riunioni del Comitato di liberazione di Brescia. Vi sistemò una piccola tipografia da cui uscì “Brescia libera”, il primo foglio della Resistenza bresciana. Il motto era: “Esce come può e quando può”.",
+     "Sospettata dalla polizia, si rifugiò a Milano, dove coordinò la stampa clandestina. Su “Il Ribelle”, il giornale dei partigiani cattolici, si firmava Penelope, Don Chisciotte o Battista. Portava aiuto ai detenuti di San Vittore e fece fuggire in Svizzera molte famiglie ebree."
+    ]
+   },
+   {
+    "titolo": "La casa di via della Chiesa Nuova",
+    "testo": [
+     "Nel 1945 fu fra le tredici donne chiamate alla Consulta nazionale. L’anno dopo entrò alla Costituente con 30.716 preferenze. A Roma viveva in via della Chiesa Nuova, nella casa delle sorelle Portoghesi, con Giorgio La Pira, Giuseppe Dossetti, Amintore Fanfani e Angela Gotelli. La chiamavano la “Comunità del porcellino”: era lei, nelle discussioni accese, a dare del porco a chi la contraddiceva."
+    ]
+   },
+   {
+    "titolo": "La scuola secondo lei",
+    "testo": [
+     "In Aula, il 21 e il 30 aprile 1947, disse che lo Stato deve promuovere l’istruzione e lasciare spazio anche alla famiglia, alla società e alla Chiesa. Le scuole private potevano ricevere aiuti, ma dalle famiglie e dai cittadini, non dallo Stato. Chiedeva una formazione professionale più forte, vicina al lavoro.",
+     "Rieletta nel 1948 con 45.628 preferenze, partecipò all’inchiesta parlamentare sulla miseria in Italia."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in classe",
+    "testo": [
+     "Nel 1953 lasciò il Parlamento e andò a insegnare al liceo Virgilio di Roma. Il giornalista Paolo Giuntella, che era stato suo allievo, la ricordava “scorbutica e scostante, burbera”, ma piena di vita e di passione civile. A volte invitava i ragazzi a casa per un’interrogazione in più, e finiva per fare lezione."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Nessuna società, in quanto tale, ha il diritto di subordinarsi le persone e di decidere sul loro destino.",
+   "dove": "Riportata dalla Provincia di Brescia"
+  },
+  "letture": [
+   "Daria Gabusi (a cura di), “Bianchini. L’educazione nella Resistenza e nella Costituzione”, Scholé, 2023"
+  ]
  },
  {
   "id": "conci",
@@ -312,14 +357,60 @@
    "Tredicesima legislatura (1996–2001)"
   ],
   "sintesi": "Prima donna presidente della Camera, dal 1979 al 1992.",
-  "biografia": "Laureata a Milano, insegnò nella sua Reggio Emilia. Nella Resistenza fu attiva nei gruppi di difesa della donna e aiutò le famiglie dei partigiani. Nella Commissione dei 75 lavorò sui diritti e doveri dei cittadini. Deputata per tredici legislature, presiedette la Camera per tredici anni. Si impegnò per i figli nati fuori dal matrimonio, le famiglie di fatto e l’introduzione del divorzio. Fu al Parlamento europeo dal 1969 al 1979 e nel 1993 guidò la commissione per le riforme istituzionali.",
+  "biografia": "Figlia di un ferroviere, rimase in Parlamento cinquantatré anni, dalla Costituente al novembre 1999. Dal 1979 al 1992 presiedette la Camera: nella storia della Repubblica nessuno l’ha guidata così a lungo.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-iotti",
+   "ue-iotti"
   ],
   "camera": "https://storia.camera.it/deputato/leonilde-iotti-19200410",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "La borsa di studio",
+    "testo": [
+     "Suo padre Egidio, ferroviere e socialista, fu licenziato nel 1923 e morì quando lei aveva quattordici anni. Una borsa di studio la portò all’Università Cattolica di Milano: per il padre, raccontava, era “meglio stare con i preti che con i fascisti”. Si laureò e tornò a insegnare a Reggio Emilia.",
+     "Nel 1943 entrò nei Gruppi di difesa della donna. Dopo la Liberazione diventò segretaria dell’Udi della sua città."
+    ]
+   },
+   {
+    "titolo": "La famiglia nella Costituzione",
+    "testo": [
+     "Il 2 giugno 1946 fu eletta come indipendente nelle liste del Partito comunista. Aveva ventisei anni. Nella Commissione dei 75 scrisse la relazione sui rapporti fra lo Stato e la famiglia, e intervenne sulla magistratura e sulle autonomie locali.",
+     "In quell’anno si iscrisse al partito e conobbe Palmiro Togliatti, che ne era il segretario ed era sposato. Vissero insieme fino alla morte di lui, nel 1964. Nel partito molti disapprovavano, e lei ne pagò il prezzo: entrò nel comitato centrale soltanto nel 1956."
+    ]
+   },
+   {
+    "titolo": "Il divorzio e il nuovo diritto di famiglia",
+    "testo": [
+     "Nel 1955 era stata la prima firmataria di una proposta per dare la pensione alle casalinghe. Dagli anni Sessanta lavorò per il divorzio, e il 24 novembre 1970 parlò alla Camera per la dichiarazione di voto. Difese la legge nel referendum del 1974 e l’anno dopo fu fra le protagoniste della riforma del diritto di famiglia.",
+     "Dal 1969 al 1979 sedette anche al Parlamento europeo. Chiedeva che fossero i cittadini a eleggerlo direttamente: accadde per la prima volta proprio nel 1979."
+    ]
+   },
+   {
+    "titolo": "Tredici anni alla presidenza",
+    "testo": [
+     "Il 20 giugno 1979 fu eletta presidente della Camera al primo scrutinio, con 433 voti. Fu confermata nel 1983 e nel 1987. Erano gli anni del terrorismo. Cambiò il regolamento per arginare l’ostruzionismo e scontentò a turno diversi gruppi, compreso il suo: nel 1984 i comunisti la criticarono perché lo applicava anche a loro.",
+     "Nel marzo 1987 il presidente Cossiga le affidò un incarico esplorativo per risolvere la crisi di governo. Il tentativo non riuscì e si andò a votare. Sotto la sua presidenza la biblioteca della Camera si trasferì a San Macuto e aprì al pubblico."
+    ]
+   },
+   {
+    "titolo": "L’ultimo voto",
+    "testo": [
+     "Nel 1993 guidò la commissione parlamentare per le riforme istituzionali. Nel novembre 1999, malata, si dimise da deputata. Per consuetudine l’Aula respinge le prime dimissioni. Quella volta le accolse subito, per alzata di mano. Morì sedici giorni dopo."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io stessa, non ve lo nascondo, vivo quasi in modo emblematico questo momento, avvertendo in esso un significato profondo che supera la mia persona e investe milioni di donne […].",
+   "dove": "Discorso di insediamento alla presidenza della Camera, 20 giugno 1979"
+  },
+  "letture": [
+   "“Nilde Iotti. Rassegna bibliografica”, a cura della Biblioteca della Camera dei deputati, 2021"
+  ]
  },
  {
   "id": "mattei",
@@ -336,14 +427,57 @@
    "Resistenza"
   ],
   "sintesi": "A 25 anni era la più giovane dell’Assemblea.",
-  "biografia": "Nel 1938 fu espulsa da tutte le scuole del Regno per essersi rifiutata di seguire le lezioni sulla difesa della razza. Fu staffetta e organizzatrice nella Resistenza. Con Teresa Noce e Rita Montagnana scelse la mimosa come simbolo della giornata della donna. Alla Costituente fu segretaria nell’Ufficio di Presidenza e sostenne l’accesso delle donne alla magistratura. Nel 1947 fondò con Maria Federici un ente per la tutela dei fanciulli. Negli anni Sessanta presiedette la Cooperativa di Monte Olimpino, che realizzava documentari per bambini e ragazzi con disabilità.",
+  "biografia": "Espulsa da scuola a diciassette anni, partigiana, poi segretaria di presidenza dell’Assemblea. Lasciata la politica dei partiti, passò il resto della vita a dare la parola ai bambini.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "anpi-mattei",
+   "perugia-costituenti"
   ],
   "camera": "https://storia.camera.it/deputato/teresa-mattei-19210201",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Fuori dall’aula",
+    "testo": [
+     "Nel 1938 un professore venne a parlare di razza al liceo Michelangelo di Firenze. Teresa si alzò: “Io esco perché non posso assistere a queste vergogne”. Fu radiata da tutte le scuole del Regno. Studiò da sola, diede l’esame di maturità da privatista e nel giugno 1944 si laureò in filosofia."
+    ]
+   },
+   {
+    "titolo": "La partigiana Chicchi",
+    "testo": [
+     "Entrò nel Partito comunista clandestino nel 1942 e fu fra le fondatrici dei Gruppi di difesa della donna. In una formazione garibaldina di Firenze diventò comandante di compagnia. Fu arrestata e torturata, e riuscì a fuggire. “Patria Indipendente”, la rivista dell’Anpi, ricorda anche la sua collaborazione all’attentato contro il filosofo Giovanni Gentile.",
+     "Suo fratello Gianfranco, chimico al Politecnico di Milano, si uccise nel carcere romano di via Tasso per non rivelare i nomi dei compagni."
+    ]
+   },
+   {
+    "titolo": "La più giovane dell’Assemblea",
+    "testo": [
+     "Il 2 giugno 1946 fu eletta con 5.299 preferenze. A venticinque anni sedeva nell’Ufficio di presidenza, come segretaria, e ci restò fino alla fine dei lavori. La chiamavano “la ragazza di Montecitorio”.",
+     "Il 18 marzo 1947 chiese che le donne potessero diventare magistrate e parlò del “diritto” e del “dovere” di lavorare. Il 10 maggio tornò sul lavoro dei minori e sui diritti delle lavoratrici. In magistratura le donne sarebbero entrate solo dopo una legge del 1963."
+    ]
+   },
+   {
+    "titolo": "Un fiore povero",
+    "testo": [
+     "La mimosa dell’8 marzo si deve a lei, con Teresa Noce e Rita Montagnana. “Scegliamo un fiore povero, facile da trovare nelle campagne”, suggerì al dirigente comunista Luigi Longo."
+    ]
+   },
+   {
+    "titolo": "La cinepresa ai bambini",
+    "testo": [
+     "Nel 1955 il suo dissenso dalla linea di Palmiro Togliatti la portò fuori dal partito. Negli anni Sessanta, con Marcello Piccardo e Bruno Munari, si dedicò al cinema fatto dai più piccoli: la Cooperativa di Monte Olimpino, che presiedeva, faceva girare documentari agli alunni delle elementari e ai ragazzi con disabilità.",
+     "Nel 1987 fondò a Ponsacco la Lega per il diritto dei bambini alla comunicazione, e a Pisa, con il figlio Rocco, “Radio Bambina”. Quando morì, a novantadue anni, era l’ultima delle ventuno."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La politica era per tutti noi non un’arena specializzata e riservata ad alcuni, ma lo strumento fondamentale per evitare di ricadere in vecchi costumi e abitudini che avevano portato i cittadini a essere esclusi dalla gestione reale della cosa pubblica.",
+   "dove": "Da un’intervista al sito Treccani, riportata da “Patria Indipendente”"
+  },
+  "nota": "Le fonti non concordano sulla mimosa: per la Camera la proposta è dell’8 marzo 1945, per la Provincia di Perugia del 1946."
  },
  {
   "id": "merlin",
@@ -366,14 +500,60 @@
    "Terza legislatura (1958–1963)"
   ],
   "sintesi": "Insegnante e antifascista, nel 1953 fu l’unica donna eletta al Senato.",
-  "biografia": "Insegnante di lingue, lasciò la cattedra nel 1926 rifiutando il giuramento fascista. Fu arrestata più volte e mandata al confino, poi fece parte del Comitato di Liberazione Nazionale per l’Alta Italia. Nella Commissione dei 75 sostenne i diritti del lavoro e l’uguaglianza tra donne e uomini. Senatrice dal 1948 al 1958, si adoperò per le popolazioni alluvionate del Polesine. Passata alla Camera, lavorò anche alla commissione d’inchiesta sulla mafia.",
+  "biografia": "Maestra, socialista, confinata in Sardegna. A lei si devono le parole “senza distinzione di sesso” nella Costituzione e la legge che nel 1958 chiuse le case di tolleranza.",
   "fonti": [
    "senato-2026",
-   "senato-elette"
+   "senato-elette",
+   "camera-21",
+   "dbi-merlin"
   ],
   "camera": "https://storia.camera.it/deputato/angelina-merlin-18871015",
   "stato": "dati-verificati",
-  "raccolta": "costituenti"
+  "raccolta": "costituenti",
+  "capitoli": [
+   {
+    "titolo": "Il giuramento rifiutato",
+    "testo": [
+     "Figlia di un segretario comunale e di un’insegnante, crebbe a Chioggia e nel 1907 prese il diploma di maestra. Si abilitò anche in francese, ma continuò a insegnare ai bambini. Si iscrisse al Partito socialista nel 1919 e scriveva sui suoi giornali del voto, del lavoro delle donne, della prostituzione.",
+     "Nel marzo 1926 rifiutò di giurare fedeltà al fascismo e perse il posto. In novembre fu condannata a cinque anni di confino. Li passò in Sardegna, fra Dorgali, Orune, Isili e Nuoro, finché una riduzione della pena la rimandò a casa."
+    ]
+   },
+   {
+    "titolo": "Milano, le lezioni private e la Resistenza",
+    "testo": [
+     "A Milano viveva di lezioni di francese. Nel 1933 sposò Dante Galliani, medico ed ex deputato socialista, e tre anni dopo restò vedova. La sua casa ospitava le riunioni clandestine di Sandro Pertini, Lelio Basso e Rodolfo Morandi. Nel novembre 1943 rappresentò i socialisti alla nascita dei Gruppi di difesa della donna. Fu poi fra le fondatrici dell’Udi e la presiedette tre volte."
+    ]
+   },
+   {
+    "titolo": "Tre parole nell’articolo 3",
+    "testo": [
+     "Alla Costituente fece parte della Commissione dei 75. Propose lei di scrivere, nell’articolo sull’uguaglianza, che i cittadini sono uguali “senza distinzione di sesso”. Nella relazione sulla famiglia sostenne che l’insicurezza economica era “il maggiore ostacolo alla libertà di ognuno di costituirsi una famiglia”, e chiese gli stessi diritti per i figli nati dentro e fuori dal matrimonio."
+    ]
+   },
+   {
+    "titolo": "Dieci anni per una legge",
+    "testo": [
+     "Il 6 agosto 1948, appena eletta senatrice, presentò il disegno di legge per abolire la prostituzione regolata dallo Stato. La discussione durò quasi dieci anni, fra insulti e sarcasmi, in Aula e sui giornali. La legge fu approvata il 20 febbraio 1958 e le case chiusero alla mezzanotte del 20 settembre.",
+     "Il testo finale era più povero del suo: aveva previsto centri di assistenza e una polizia femminile per aiutare chi voleva cambiare vita. Intanto, nel 1950, con quattro parlamentari democristiane aveva fondato un comitato che faceva proprio questo."
+    ]
+   },
+   {
+    "titolo": "Il Polesine e gli ultimi anni",
+    "testo": [
+     "Volle anche la legge che cancellò dai documenti la sigla “N. N.”, il marchio dei figli di genitori ignoti. Dopo l’alluvione del 1951 si batté per la bonifica del Polesine, che l’aveva eletta.",
+     "Nell’ottobre 1961, in contrasto con i dirigenti del partito, si dimise dal Psi. Nel 1963 lasciò la politica. Tornò a farsi sentire nel 1974, quando si schierò contro il divorzio nel referendum. La sua autobiografia, “La mia vita”, uscì dieci anni dopo la sua morte."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Quando la donna comprenderà ch’ella è parte, e non la meno trascurabile, della classe degli sfruttati, parteciperà alla lotta contro il regime che la opprime.",
+   "dove": "“L’Eco dei lavoratori”, 4 marzo 1922"
+  },
+  "letture": [
+   "Lina Merlin e C. Barberis (a cura di), “Lettere dalle case chiuse”, 1955",
+   "Lina Merlin, “La mia vita”, a cura di Elena Marinucci, 1989"
+  ],
+  "nota": "Le fonti non concordano sugli studi e sul ritorno dal confino. Per Treccani ebbe a Padova l’abilitazione in francese, per la Camera una laurea in lingue; il ritorno è del novembre 1929 per la prima, del 1930 per la seconda."
  },
  {
   "id": "minella-molinari",

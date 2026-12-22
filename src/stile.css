@@ -84,3 +84,4 @@ path.m0{fill:light-dark(#f3eff8,#2a1e33)}path.m1{fill:light-dark(#f0e6fc,#4b3360
 @media(max-width:1000px){.volti{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:560px){.volti{grid-template-columns:repeat(3,minmax(0,1fr))}.volti li:nth-child(even){display:none}.casa nav{gap:0 20px}.invito p:first-child{font-size:18px}}
 @media(max-width:560px){nav b{flex-basis:100%}}
+.corpo p+p{margin-top:12px}.corpo .attacco{font-size:21px;line-height:1.5}.corpo blockquote{margin:32px 0 6px;padding:4px 0 4px 20px;border-left:6px solid var(--filo)}.corpo blockquote p{font-size:23px;line-height:1.4}.corpo blockquote p::before{content:"“"}.corpo blockquote p::after{content:"”"}.corpo cite{display:block;margin-top:8px;font-style:normal;font-size:15px;color:var(--tenue)}
