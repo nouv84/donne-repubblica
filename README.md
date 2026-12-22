@@ -27,4 +27,6 @@ Le regole sono in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licenze
 
+Chi riusa testi e dati indichi come autore «Le Donne della Repubblica».
+
 Codice: MIT ([LICENSE](LICENSE)). Testi e dati: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it). Le foto non rientrano in questa licenza: ognuna ha la sua, indicata in `dati/foto.json`. Il carattere Sofia Sans ha licenza SIL OFL (`src/font/LICENSE`).

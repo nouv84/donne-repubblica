@@ -94,14 +94,14 @@ h:`${testa('Privacy','Il sito non usa cookie, statistiche o servizi di terzi.')}
 // Scrittura del sito
 fs.rmSync('pubblico',{recursive:true,force:true});for(const d of['pubblico/donne','pubblico/dati','anteprima'])fs.mkdirSync(d,{recursive:true});
 fs.cpSync('src/font','pubblico/font',{recursive:true});fs.copyFileSync('src/stile.css','pubblico/stile.css');fs.cpSync('src/logo','pubblico/logo',{recursive:true});fs.rmSync('pubblico/logo/testata.svg');fs.copyFileSync('src/filtri.js','pubblico/filtri.js');if(fs.existsSync('src/foto'))fs.cpSync('src/foto','pubblico/foto',{recursive:true});
-const piede=`<footer class="band sole piede"><div class="in"><a href="index.html">Schede</a><a href="temi.html">Temi</a><a href="mappa.html">Mappa</a><a href="linea-del-tempo.html">Linea del tempo</a><a href="contribuisci.html">Contribuisci</a><a href="metodo.html">Metodo e fonti</a><a href="privacy.html">Privacy</a>${cfg.repository?`<a href="${e(cfg.repository)}">Codice e dati</a>`:''}<p>Testi e dati: CC BY 4.0. Codice: MIT. Ogni foto ha la sua licenza, scritta accanto all’immagine.</p></div></footer>`;
+const piede=`<footer class="band sole piede"><div class="in"><a href="index.html">Schede</a><a href="temi.html">Temi</a><a href="mappa.html">Mappa</a><a href="linea-del-tempo.html">Linea del tempo</a><a href="contribuisci.html">Contribuisci</a><a href="metodo.html">Metodo e fonti</a><a href="privacy.html">Privacy</a>${cfg.repository?`<a href="${e(cfg.repository)}">Codice e dati</a>`:''}<p>© ${e(cfg.nome)}. Testi e dati: CC BY 4.0. Codice: MIT. Ogni foto ha la sua licenza, scritta accanto all’immagine.</p></div></footer>`;
 const url=f=>base+'/'+(f==='index.html'?'':f);
 for(const p of P){
  const su=p.f.includes('/')?'../':'',rel=h=>h.replace(/(href|src)="(?!https?:|mailto:|#)([^"]+)"/g,`$1="${su}$2"`);
  const ld=JSON.stringify({'@context':'https://schema.org','@graph':(p.ld||[{'@type':'WebPage',name:p.t}]).map(o=>base&&!o.url?{...o,url:url(p.f)}:o)}).replace(/</g,'\\u003c');
  fs.writeFileSync('pubblico/'+p.f,`<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>${e(p.t)} | ${e(cfg.nome)}</title><meta name="description" content="${e(p.d)}">
+<title>${e(p.t)} | ${e(cfg.nome)}</title><meta name="description" content="${e(p.d)}"><meta name="author" content="${e(cfg.nome)}">
 ${base?`<link rel="canonical" href="${url(p.f)}"><meta property="og:url" content="${url(p.f)}">`:'<meta name="robots" content="noindex">'}
 <meta property="og:title" content="${e(p.t)}"><meta property="og:description" content="${e(p.d)}"><meta property="og:type" content="${p.tipo||'website'}"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="${e(cfg.nome)}">
 <link rel="icon" href="${su}logo/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${su}logo/icona-180.png">
