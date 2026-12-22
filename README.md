@@ -1,0 +1,28 @@
+# Le Donne della Repubblica
+
+Archivio aperto sulle donne nella politica italiana, dalla Resistenza a oggi.
+
+Contiene le 19 Medaglie d'oro e 33 delle 36 Medaglie d'argento al valor militare della Resistenza, le 21 donne elette all'Assemblea Costituente, 13 sindache del 1946 e le parlamentari delle prime otto legislature (1948-1983). Sono previste le altre sindache, le partigiane e le staffette, poi le parlamentari successive, le ministre e le amministratrici locali.
+
+## Come funziona
+
+- `dati/donne.json`: le schede
+- `dati/fonti.json`: le fonti condivise
+- `dati/eventi.json`: la linea del tempo
+- `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
+- `sito.json`: nome, indirizzo e contatti
+- `costruisci.mjs`: genera il sito in `pubblico/`
+
+Serve solo Node.js 20 o successivo:
+
+    node costruisci.mjs
+
+La costruzione si ferma se una scheda ha meno di due fonti. Finché `indirizzo` in `sito.json` è vuoto, le pagine chiedono ai motori di ricerca di non indicizzarle.
+
+## Contribuire
+
+Le regole sono in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Licenze
+
+Codice: MIT ([LICENSE](LICENSE)). Testi e dati: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it). Il carattere Sofia Sans ha licenza SIL OFL (`src/font/LICENSE`).

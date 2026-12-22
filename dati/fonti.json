@@ -1,0 +1,1582 @@
+{
+ "senato-2026": {
+  "titolo": "Storie d’ingegno e di coraggio, sezione “Le Madri Costituenti”",
+  "ente": "Senato della Repubblica, 2026",
+  "url": "https://www.senato.it/sites/default/files/repository/ingegno_coraggio_2026_web.pdf"
+ },
+ "senato-elette": {
+  "titolo": "Le donne elette all’Assemblea Costituente e al Senato della Repubblica",
+  "ente": "Senato della Repubblica",
+  "url": "https://www.senato.it/documenti/repository/relazioni/libreria/Le%20donne%20in%20parlamento.pdf"
+ },
+ "camera-21": {
+  "titolo": "Le 21 deputate all’Assemblea costituente",
+  "ente": "Camera dei deputati",
+  "url": "https://visita.camera.it/sites/visita/files/media/documenti/Le21donnedellaCostituente.pdf"
+ },
+ "avvenire-13": {
+  "titolo": "Le prime sindache d’Italia elette 80 anni fa",
+  "ente": "Avvenire, 2026",
+  "url": "https://www.avvenire.it/attualita/lydia-anna-ketty-e-le-altre-10-le-prime-sindache-ditalia-elette-80-anni-fa_105596"
+ },
+ "unione-date": {
+  "titolo": "La prima donna sindaco in Italia? Un titolo che fa discutere",
+  "ente": "L’Unione Sarda, 2017",
+  "url": "https://www.unionesarda.it/cultura/la-prima-donna-sindaco-in-italia-un-titolo-che-fa-discutere-uqni1h0w"
+ },
+ "anpi-natali": {
+  "titolo": "Ada Natali",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/ada-natali"
+ },
+ "isuc-damiani": {
+  "titolo": "Dizionario dei sindaci: Damiani Prampolini Elsa",
+  "ente": "Istituto per la storia dell’Umbria contemporanea",
+  "url": "https://consiglio.regione.umbria.it/isuc/attivita/dizionario-sindaci/damiani-prampolini-elsa"
+ },
+ "modena-tosetti": {
+  "titolo": "Fanano intitola la sala consiliare a Elena Tosetti",
+  "ente": "Istituto storico di Modena",
+  "url": "https://www.istitutostorico.com/fanano-intitola-la-sala-consiliare-a-elena-tosetti"
+ },
+ "ppd-tosetti": {
+  "titolo": "Fanano, Palazzo comunale",
+  "ente": "Partecipare la democrazia",
+  "url": "https://parteciparelademocrazia.it/palazzo-comunale-di-fanano-modena"
+ },
+ "vv-tosetti": {
+  "titolo": "Roberta Pinelli, Il silenzio trova voce",
+  "ente": "Vitamine vaganti, 2026",
+  "url": "https://vitaminevaganti.com/2026/05/30/il-silenzio-trova-voce/"
+ },
+ "toscana-carloni": {
+  "titolo": "Apposizione della fotografia di Elisa Carloni",
+  "ente": "Consiglio regionale della Toscana, 2025",
+  "url": "https://www.consiglio.regione.toscana.it/cpo/vista.aspx?id=909"
+ },
+ "arezzo-carloni": {
+  "titolo": "Elisa e quei 412 che la vollero in Comune",
+  "ente": "ArezzoNotizie",
+  "url": "https://www.arezzonotizie.it/video/elisa-carloni-sindaca-castiglion-fibocchi.html"
+ },
+ "arezzo-80": {
+  "titolo": "Gli 80 anni dalla nomina di Elisa Carloni",
+  "ente": "ArezzoNotizie, 2026",
+  "url": "https://www.arezzonotizie.it/attualita/castiglion-fibocchi-elisa-carloni.html"
+ },
+ "sissco-toraldo": {
+  "titolo": "Recensione di “Lydia Toraldo Serra. E altre sindache democristiane nell’Italia della Ricostruzione”",
+  "ente": "Società italiana per lo studio della storia contemporanea",
+  "url": "https://www.sissco.it/recensione-annale/lydia-toraldo-serra-e-altre-sindache-democristiane-nellitalia-della-ricostruzione/"
+ },
+ "governo-1946": {
+  "titolo": "Le donne e il voto del 1946",
+  "ente": "Presidenza del Consiglio dei ministri",
+  "url": "https://www.settantesimo.governo.it/it/approfondimenti/le-donne-e-il-voto-del-1946/index.html"
+ },
+ "icsaic-tufarelli": {
+  "titolo": "Dizionario biografico: Tufarelli Palumbo, Caterina",
+  "ente": "Istituto calabrese per la storia dell’antifascismo e dell’Italia contemporanea",
+  "url": "https://www.icsaicstoria.it/dizionario/tufarelli-palumbo-caterina/"
+ },
+ "icsaic-nervi": {
+  "titolo": "Dizionario biografico: Nervi, Ines",
+  "ente": "Istituto calabrese per la storia dell’antifascismo e dell’Italia contemporanea",
+  "url": "https://www.icsaicstoria.it/nervi-ines/"
+ },
+ "icsaic-toraldo": {
+  "titolo": "Dizionario biografico: Serra Toraldo, Lydia",
+  "ente": "Istituto calabrese per la storia dell’antifascismo e dell’Italia contemporanea",
+  "url": "https://www.icsaicstoria.it/dizionario/serra-toraldo-lydia/"
+ },
+ "roccantica-montiroli": {
+  "titolo": "Piazzetta Anna Montiroli Coccia",
+  "ente": "Comune di Roccantica",
+  "url": "https://comune.roccantica.ri.it/luoghi/2314419/piazzetta-anna-montiroli-coccia-prima-sindaca-d"
+ },
+ "avvenire-montiroli": {
+  "titolo": "Le quattro vite di Anna",
+  "ente": "Avvenire, 2026",
+  "url": "https://www.avvenire.it/attualita/le-quattro-vite-di-anna-prima-sindaca-ditalia-la-votarono-tutte-le-donne-del-paese_105741"
+ },
+ "sardegnalive-sanna": {
+  "titolo": "Chi era Margherita Sanna",
+  "ente": "Sardegna Live, 2024",
+  "url": "https://www.sardegnalive.net/storie/chi-era-margherita-sanna-sindaca-sarda-citata-da-cazzullo-in-una-giornata-particolare-tn2x0vjz"
+ },
+ "unione-bartoli": {
+  "titolo": "Piera Serusi, Ninetta Bartoli, la madre delle sindache d’Italia",
+  "ente": "L’Unione Sarda, 2026",
+  "url": "https://www.unionesarda.it/3-minuti-con/ninetta-bartoli-la-madre-delle-sindache-ditalia-bmtqff4o"
+ },
+ "arena-fontana": {
+  "titolo": "Ottavia Fontana, la sindaca che inaugurò la Repubblica",
+  "ente": "L’Arena",
+  "url": "https://www.larena.it/territorio-veronese/bassa/ottavia-fontana-la-sindaca-che-inauguro-la-repubblica-1.5287503"
+ },
+ "anpi-decorate": {
+  "titolo": "Donne decorate della Resistenza",
+  "ente": "Associazione Nazionale Partigiani d’Italia, Coordinamento donne, 2025",
+  "url": "https://www.anpi.it/sites/default/files/attachments/2025-02/FILE%20UNICO%20MEDAGLIE.pdf"
+ },
+ "modena-borellini": {
+  "titolo": "Gina Borellini",
+  "ente": "Istituto storico di Modena",
+  "url": "https://www.istitutostorico.com/gina-borellini"
+ },
+ "rt-enriques": {
+  "titolo": "Biografia di Anna Maria Enriques Agnoletti",
+  "ente": "ResistenzaToscana",
+  "url": "https://resistenzatoscana.org/biografie/enriques_agnoletti_anna_maria/"
+ },
+ "rt-vassalle": {
+  "titolo": "Biografia di Vera Vassalle",
+  "ente": "ResistenzaToscana",
+  "url": "https://resistenzatoscana.org/biografie/vassalle_vera/"
+ },
+ "movm-bandiera": {
+  "titolo": "Motivazione della Medaglia d’oro: Irma Bandiera",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/bandiera-irma/"
+ },
+ "movm-bedeschi": {
+  "titolo": "Motivazione della Medaglia d’oro: Ines Bedeschi",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/bedeschi-ines-bruna/"
+ },
+ "anpi-bedeschi": {
+  "titolo": "Ines Bedeschi",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/ines-bedeschi"
+ },
+ "movm-bianchi-livia": {
+  "titolo": "Motivazione della Medaglia d’oro: Livia Bianchi",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/bianchi-livia-partigiana/"
+ },
+ "anpi-bianchi-livia": {
+  "titolo": "Livia Bianchi",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/livia-bianchi"
+ },
+ "movm-borellini": {
+  "titolo": "Motivazione della Medaglia d’oro: Gina Borellini",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/borellini-gina/"
+ },
+ "movm-capponi": {
+  "titolo": "Motivazione della Medaglia d’oro: Carla Capponi",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/capponi-carla/"
+ },
+ "anpi-capponi": {
+  "titolo": "Carla Capponi",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/carla-capponi"
+ },
+ "movm-deganutti": {
+  "titolo": "Motivazione della Medaglia d’oro: Cecilia Deganutti",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/deganutti-cecilia/"
+ },
+ "anpi-deganutti": {
+  "titolo": "Cecilia Deganutti",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/cecilia-deganutti"
+ },
+ "movm-del-din": {
+  "titolo": "Motivazione della Medaglia d’oro: Paola Del Din",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/del-din-in-carnielli-paola/"
+ },
+ "anpi-del-din": {
+  "titolo": "Paola Del Din",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/paola-del-din"
+ },
+ "movm-lorenzoni": {
+  "titolo": "Motivazione della Medaglia d’oro: Maria Assunta (Tina) Lorenzoni",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/lorenzoni-maria-assunta-tina/"
+ },
+ "anpi-lorenzoni": {
+  "titolo": "Maria Assunta (Tina) Lorenzoni",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/maria-assunta-lorenzoni"
+ },
+ "movm-marchiani": {
+  "titolo": "Motivazione della Medaglia d’oro: Irma Marchiani",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/marchiani-irma/"
+ },
+ "anpi-marchiani": {
+  "titolo": "Irma Marchiani",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/irma-marchiani"
+ },
+ "movm-marighetto": {
+  "titolo": "Motivazione della Medaglia d’oro: Ancilla Marighetto",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/marighetto-ancilla/"
+ },
+ "anpi-marighetto": {
+  "titolo": "Ancilla Marighetto",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/ancilla-marighetto"
+ },
+ "movm-menguzzato": {
+  "titolo": "Motivazione della Medaglia d’oro: Clorinda Menguzzato",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/menguzzato-clorinda/"
+ },
+ "anpi-menguzzato": {
+  "titolo": "Clorinda Menguzzato",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/clorinda-menguzzato"
+ },
+ "movm-parenti": {
+  "titolo": "Motivazione della Medaglia d’oro: Norma Pratelli Parenti",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/pratelli-parenti-norma/"
+ },
+ "movm-rosani": {
+  "titolo": "Motivazione della Medaglia d’oro: Rita Rosani",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/rosani-rita/"
+ },
+ "anpi-rosani": {
+  "titolo": "Rita Rosani",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/rita-rosani"
+ },
+ "movm-rossi-modesta": {
+  "titolo": "Motivazione della Medaglia d’oro: Modesta Rossi",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/rossi-modesta-in-polletti/"
+ },
+ "anpi-rossi-modesta": {
+  "titolo": "Modesta Rossi",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/modesta-rossi"
+ },
+ "movm-tonelli": {
+  "titolo": "Motivazione della Medaglia d’oro: Virginia Tonelli",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/tonelli-virginia/"
+ },
+ "anpi-tonelli": {
+  "titolo": "Virginia Tonelli",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/virginia-tonelli"
+ },
+ "movm-vassalle": {
+  "titolo": "Motivazione della Medaglia d’oro: Vera Vassalle",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/vassalle-vera/"
+ },
+ "anpi-vassalle": {
+  "titolo": "Vera Vassalle",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/vera-vassalle"
+ },
+ "movm-versari": {
+  "titolo": "Motivazione della Medaglia d’oro: Iris Versari",
+  "ente": "Gruppo delle Medaglie d’oro al valor militare d’Italia",
+  "url": "https://www.movm.it/decorato/versari-iris/"
+ },
+ "anpi-versari": {
+  "titolo": "Iris Versari",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/iris-versari"
+ },
+ "bologna-degli-esposti": {
+  "titolo": "Degli Esposti Gabriella",
+  "ente": "Storia e Memoria di Bologna",
+  "url": "https://www.storiaememoriadibologna.it/archivio/persone/degli-esposti-gabriella"
+ },
+ "anpi-degli-esposti": {
+  "titolo": "Gabriella Degli Esposti",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/gabriella-degli-esposti"
+ },
+ "anpi-barbolini": {
+  "titolo": "Norma Barbolini",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/norma-barbolini"
+ },
+ "anpi-bartolotti": {
+  "titolo": "Maria Bartolotti",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/maria-bartolotti"
+ },
+ "anpi-davoli": {
+  "titolo": "Lucia Davoli",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/lucia-davoli"
+ },
+ "anpi-de-cillia": {
+  "titolo": "Jole De Cillia",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/jole-de-cillia"
+ },
+ "anpi-guidetti": {
+  "titolo": "Valentina Guidetti",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/valentina-guidetti"
+ },
+ "anpi-lussu": {
+  "titolo": "Joyce Lussu",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/joyce-lussu"
+ },
+ "anpi-musu": {
+  "titolo": "Marisa Musu",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/marisa-musu"
+ },
+ "anpi-ottobrini": {
+  "titolo": "Lucia Ottobrini",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/lucia-ottobrini"
+ },
+ "anpi-gobetti": {
+  "titolo": "Ada Prospero Marchesini Gobetti",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/ada-prospero-marchesini-gobetti"
+ },
+ "anpi-sabbi": {
+  "titolo": "Diana Sabbi",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/diana-sabbi"
+ },
+ "anpi-terradura": {
+  "titolo": "Walkiria Terradura",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/walkiria-terradura"
+ },
+ "anpi-trombini": {
+  "titolo": "Norina Trombini",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/norina-trombini"
+ },
+ "pietre-barbolini": {
+  "titolo": "Stele alla comandante partigiana Norma Barbolini, Sassuolo",
+  "ente": "Pietre della Memoria",
+  "url": "https://www.pietredellamemoria.it/pietre/stele-alla-comandante-partigiana-norma-barbolini-sassuolo"
+ },
+ "anpire-becchi": {
+  "titolo": "Becchi Rosina “Anna”",
+  "ente": "ANPI Reggio Emilia",
+  "url": "https://www.anpireggioemilia.it/agenda-della-resistenza/la-resistenza-reggiana/decorati/becchi-rosina-anna-1918-1987/"
+ },
+ "anpire-cavriago": {
+  "titolo": "Resistenza a Cavriago",
+  "ente": "ANPI Reggio Emilia",
+  "url": "https://www.anpireggioemilia.it/resistenza-a-cavriago/"
+ },
+ "pietre-cavriago": {
+  "titolo": "Monumento in ricordo della Resistenza, Cavriago",
+  "ente": "Pietre della Memoria",
+  "url": "https://www.pietredellamemoria.it/pietre/monumento-in-ricordo-della-resistenza-cavriago"
+ },
+ "fivedabliu-bozzano": {
+  "titolo": "La Resistenza delle partigiane di Cornigliano",
+  "ente": "Fivedabliu, 25 aprile 2021",
+  "url": "https://www.fivedabliu.it/2021/04/25/la-resistenza-delle-partigiane-di-cornigliano/"
+ },
+ "erp-calzetta": {
+  "titolo": "Luisa Calzetta “Tigrona”",
+  "ente": "Enciclopedia della Resistenza Piacentina",
+  "url": "https://www.enciclopediaresistenzapc.it/wiki/luisa-calzetta-tigrona/"
+ },
+ "erp-macellari": {
+  "titolo": "Maria Macellari “Carma”",
+  "ente": "Enciclopedia della Resistenza Piacentina",
+  "url": "https://www.enciclopediaresistenzapc.it/wiki/maria-macellari-carma-1922-1945/"
+ },
+ "primamilano-campion": {
+  "titolo": "Lisetta Campion, la partigiana combattente riceverà una benemerenza alla memoria",
+  "ente": "Prima Milano Ovest, 23 aprile 2022",
+  "url": "https://primamilanoovest.it/attualita/lisetta-campion-la-partigiana-combattente-ricevera-una-benemerenza-alla-memoria/"
+ },
+ "vinciarese-chiarini": {
+  "titolo": "Rina Chiarini",
+  "ente": "Il Vinciarese, 27 gennaio 2024",
+  "url": "https://www.ilvinciarese.it/2024/01/27/rina-chiarini/"
+ },
+ "robadadonne-corradini": {
+  "titolo": "Clelia Corradini e quel “Sergio, vendicami” al figlio prima di essere uccisa",
+  "ente": "Roba da Donne, 2024",
+  "url": "https://news.robadadonne.it/clelia-corradini-e-quel-sergio-vendicami-al-figlio/"
+ },
+ "santalucia-denoni": {
+  "titolo": "La Resistenza e suor Carla De Noni",
+  "ente": "Santuario di Santa Lucia, Villanova Mondovì",
+  "url": "https://www.santuariosantalucia.com/la-resistenza-e-suor-carla-de-noni/"
+ },
+ "fedelta-denoni": {
+  "titolo": "Suor Carla De Noni",
+  "ente": "La Fedeltà, 14 dicembre 2018",
+  "url": "https://www.lafedelta.it/news/rubriche/3110/suor-carla-de-noni-01.html"
+ },
+ "anpire-guidetti": {
+  "titolo": "Valentina Guidetti, l’eroina di Pasqua",
+  "ente": "ANPI Reggio Emilia",
+  "url": "https://www.anpireggioemilia.it/memorie-al-tempo-di-covid19-valentina-guidetti-leroina-di-pasqua/"
+ },
+ "edd-lussu": {
+  "titolo": "Joyce Salvadori Lussu",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/joyce-salvadori-lussu/"
+ },
+ "vv-musu": {
+  "titolo": "La ragazza di via Orazio, Marisa Musu",
+  "ente": "Vitamine vaganti, 2022",
+  "url": "https://vitaminevaganti.com/2022/07/23/la-ragazza-di-via-orazio-marisa-musu/"
+ },
+ "vv-picech": {
+  "titolo": "Le medaglie al valore delle donne",
+  "ente": "Vitamine vaganti, 2021",
+  "url": "https://vitaminevaganti.com/2021/07/03/le-medaglie-al-valore-delle-donne/"
+ },
+ "osoppo-tarvisio": {
+  "titolo": "La resistenza delle Guardie alla frontiera a Tarvisio",
+  "ente": "Associazione Partigiani Osoppo",
+  "url": "https://www.partigianiosoppo.it/Eventi/la-resistenza-delle-guardie-alla-frontiera-a-tarvisio-il-9-settembre-1943/"
+ },
+ "anpiroma-ottobrini": {
+  "titolo": "In ricordo di Lucia Ottobrini",
+  "ente": "ANPI provinciale di Roma, 2020",
+  "url": "https://www.anpiroma.org/2020/09/?m=0"
+ },
+ "dbi-gobetti": {
+  "titolo": "Prospero, Ada",
+  "ente": "Dizionario Biografico degli Italiani, Treccani",
+  "url": "https://www.treccani.it/enciclopedia/ada-prospero_(Dizionario-Biografico)/"
+ },
+ "edd-gobetti": {
+  "titolo": "Ada Gobetti Marchesini",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/ada-gobetti"
+ },
+ "dbi-regard": {
+  "titolo": "Regard, Maria Teresa",
+  "ente": "Dizionario Biografico degli Italiani, Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-teresa-regard_(Dizionario-Biografico)/"
+ },
+ "bologna-sabbi": {
+  "titolo": "Sabbi Diana",
+  "ente": "Storia e Memoria di Bologna",
+  "url": "https://www.storiaememoriadibologna.it/archivio/persone/sabbi-diana"
+ },
+ "odg-terradura": {
+  "titolo": "Il nostro saluto a Walkiria Terradura",
+  "ente": "Osservatorio di Genere, 2023",
+  "url": "https://www.osservatoriodigenere.com/834-ciao-comandante-il-nostro-saluto-a-walkiria-"
+ },
+ "anpire-valeriani": {
+  "titolo": "Valeriani Lidia",
+  "ente": "ANPI Reggio Emilia",
+  "url": "https://www.anpireggioemilia.it/la-resistenza-reggiana/decorati/valeriani-lidia-1923/"
+ },
+ "istmo-valeriani": {
+  "titolo": "Lidia Valeriani",
+  "ente": "Istituto storico di Modena",
+  "url": "https://www.istitutostorico.com/memorie_solide_lidia_valeriani_sabotaggio.draft"
+ },
+ "dpo-verrotti": {
+  "titolo": "L’Italia delle donne, raccolta di biografie 2025",
+  "ente": "Presidenza del Consiglio, Dipartimento per le pari opportunità",
+  "url": "https://www.pariopportunita.gov.it/media/cs5dq3og/raccolta_biografie_italia_delle_donne_2025_iedizione.pdf"
+ },
+ "ilpescara-verrotti": {
+  "titolo": "Intitolata a Briseide Verrotti la stanza del sindaco di Pianella",
+  "ente": "IlPescara",
+  "url": "https://www.ilpescara.it/attualita/briseide-verrotti-intitolazione-stanza-sindaco-pianella.html"
+ },
+ "ee-gallo-elisabetta": {
+  "titolo": "Elisabetta Gallo",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/gallo-elisabetta/"
+ },
+ "ee-mole-elsa": {
+  "titolo": "Elsa Molè",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/mole-elsa/"
+ },
+ "ee-gennai-tonietti-erisia": {
+  "titolo": "Erisia Gennai Tonietti",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/gennai-tonietti-erisia/"
+ },
+ "ee-valandro-gigliola": {
+  "titolo": "Gigliola Valandro",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/valandro-gigliola/"
+ },
+ "ee-martini-fanoli-gina": {
+  "titolo": "Gina Martini Fanoli",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/martini-fanoli-gina/"
+ },
+ "ee-floreanini-gisella": {
+  "titolo": "Gisella Floreanini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/floreanini-gisella/"
+ },
+ "anpi-gisella-floreanini-della-porta": {
+  "titolo": "Gisella Floreanini Della Porta",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/gisella-floreanini-della-porta"
+ },
+ "edd-gisella-floreanini": {
+  "titolo": "Gisella Floreanini",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/gisella-floreanini"
+ },
+ "ee-nenni-giuliana": {
+  "titolo": "Giuliana Nenni",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/nenni-giuliana/"
+ },
+ "anpi-giuliana-nenni": {
+  "titolo": "Giuliana Nenni",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/giuliana-nenni"
+ },
+ "edd-giuseppina-re": {
+  "titolo": "Giuseppina Re, di Debora Migliucci",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/giuseppina-re"
+ },
+ "ee-giuntoli-grazia": {
+  "titolo": "Grazia Giuntoli",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/giuntoli-grazia/"
+ },
+ "ee-deste-ida": {
+  "titolo": "Ida D’Este",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/deste-ida/"
+ },
+ "anpi-ida-deste": {
+  "titolo": "Ida D’Este",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/ida-deste"
+ },
+ "ee-coppi-ilia": {
+  "titolo": "Ilia Coppi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/coppi-ilia/"
+ },
+ "ee-chini-coccoli-irene": {
+  "titolo": "Irene Chini Coccoli",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/chini-coccoli-irene/"
+ },
+ "ee-diaz-laura": {
+  "titolo": "Laura Diaz",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/diaz-laura/"
+ },
+ "anpi-laura-diaz": {
+  "titolo": "Laura Diaz",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/laura-diaz"
+ },
+ "ee-cecchini-lina": {
+  "titolo": "Lina Cecchini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/cecchini-lina/"
+ },
+ "ee-fittaioli-luciana": {
+  "titolo": "Luciana Fittaioli",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/fittaioli-luciana/"
+ },
+ "ee-viviani-luciana": {
+  "titolo": "Luciana Viviani",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/viviani-luciana/"
+ },
+ "ee-bontade-margherita": {
+  "titolo": "Margherita Bontade",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/bontade-margherita/"
+ },
+ "senato-6654": {
+  "titolo": "Maria Lisa Cinciari, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6654"
+ },
+ "ee-cinciari-rodano-marisa": {
+  "titolo": "Marisa Cinciari Rodano",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/cinciari-rodano-marisa/"
+ },
+ "edd-maria-lisa-cinciari-rodano": {
+  "titolo": "Maria Lisa Cinciari Rodano",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/maria-lisa-cinciari-rodano"
+ },
+ "ee-dal-canton-maria-pia": {
+  "titolo": "Maria Pia Dal Canton",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/dal-canton-maria-pia/"
+ },
+ "ee-pucci-maria": {
+  "titolo": "Maria Pucci",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/pucci-maria/"
+ },
+ "ee-tibaldi-chiesa-mary": {
+  "titolo": "Mary Tibaldi Chiesa",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/tibaldi-chiesa-mary/"
+ },
+ "ee-marcellino-nella": {
+  "titolo": "Nella Marcellino",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/marcellino-nella/"
+ },
+ "anpi-nella-marcellino": {
+  "titolo": "Nella Marcellino",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/nella-marcellino"
+ },
+ "edd-nella-marcellino": {
+  "titolo": "Nella Marcellino, di Lara Ghiglione",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/nella-marcellino"
+ },
+ "ee-giannini-olga": {
+  "titolo": "Olga Giannini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/giannini-olga/"
+ },
+ "ee-colini-lombardi-pia": {
+  "titolo": "Pia Colini Lombardi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/colini-lombardi-pia/"
+ },
+ "bertolini-fazio": {
+  "titolo": "Rosa Fazio Longo, di Barbara Bertolini",
+  "ente": "Donne protagoniste, con bibliografia",
+  "url": "https://donneprotagoniste.blogspot.com/2016/02/rosa-fazio-longo.html"
+ },
+ "edd-stella-vecchio": {
+  "titolo": "Stella Vecchio, di Bruno Casati",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/stella-vecchio"
+ },
+ "dbi-ravera": {
+  "titolo": "Ravera, Camilla",
+  "ente": "Dizionario Biografico degli Italiani, Treccani",
+  "url": "https://www.treccani.it/enciclopedia/camilla-ravera_(Dizionario-Biografico)/"
+ },
+ "ee-ravera-camilla": {
+  "titolo": "Camilla Ravera",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/ravera-camilla/"
+ },
+ "anpi-camilla-ravera": {
+  "titolo": "Camilla Ravera",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/camilla-ravera"
+ },
+ "senato-6863": {
+  "titolo": "Giuseppina Palumbo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6863"
+ },
+ "ee-palumbo-giuseppina": {
+  "titolo": "Giuseppina Palumbo",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/palumbo-giuseppina/"
+ },
+ "ee-capponi-carla": {
+  "titolo": "Carla Capponi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/capponi-carla/"
+ },
+ "ee-guidi": {
+  "titolo": "Angela Maria Guidi Cingolani",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/angela-maria-guidi-cingolani/"
+ },
+ "ars-siciliane": {
+  "titolo": "Le donne siciliane al Parlamento nazionale e regionale",
+  "ente": "Assemblea Regionale Siciliana, 2025",
+  "url": "https://www.ars.sicilia.it/sites/default/files/downloads/2026-05/RISTAMPA%20Le%20donne%20siciliane%20al%20parlamento%20nazionale%20e%20regionale%20aprile%202025%20%20con%20copertina.pdf"
+ },
+ "rer-madri": {
+  "titolo": "Madri della res publica",
+  "ente": "Regione Emilia-Romagna",
+  "url": "https://parita.regione.emilia-romagna.it/pubblicazioni/catalogo-madri-della-res-publica.pdf/@@download/file"
+ },
+ "ee-badaloni-maria": {
+  "titolo": "Maria Badaloni",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/badaloni-maria/"
+ },
+ "senato-9596": {
+  "titolo": "Luisa Gallotti Balboni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/9596"
+ },
+ "ee-gallotti-balboni-luisa": {
+  "titolo": "Luisa Gallotti Balboni",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/gallotti-balboni-luisa/"
+ },
+ "ee-chieco-bianchi-maria": {
+  "titolo": "Maria Chieco Bianchi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/chieco-bianchi-maria/"
+ },
+ "senato-6739": {
+  "titolo": "Elena Gatti Caporaso, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6739"
+ },
+ "ee-gatti-caporaso-elena": {
+  "titolo": "Elena Gatti Caporaso",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/gatti-caporaso-elena/"
+ },
+ "ee-cocco-maria-giulia": {
+  "titolo": "Maria Giulia Cocco",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/cocco-maria-giulia/"
+ },
+ "ee-nicolosi-grasso-anna": {
+  "titolo": "Anna Nicolosi Grasso",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/nicolosi-grasso-anna/"
+ },
+ "ee-del-vecchio-guelfi-ada": {
+  "titolo": "Ada Del Vecchio Guelfi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/del-vecchio-guelfi-ada/"
+ },
+ "ee-matarazzo-ida": {
+  "titolo": "Ida Matarazzo",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/matarazzo-ida/"
+ },
+ "ee-de-lauro-matera-anna": {
+  "titolo": "Anna De Lauro Matera",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/de-lauro-matera-anna/"
+ },
+ "ee-mezza-maria-vittoria": {
+  "titolo": "Maria Vittoria Mezza",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/mezza-maria-vittoria/"
+ },
+ "ee-miccolis-maria": {
+  "titolo": "Maria Miccolis",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/miccolis-maria/"
+ },
+ "ee-savio-emanuela": {
+  "titolo": "Emanuela Savio",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/savio-emanuela/"
+ },
+ "ee-longo-rosetta": {
+  "titolo": "Rosetta Longo",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/longo-rosetta/"
+ },
+ "ee-vecchio-stellina": {
+  "titolo": "Stellina Vecchio",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/vecchio-stellina/"
+ },
+ "l-voto": {
+  "titolo": "Decreto 1 febbraio 1945, n. 23, “Estensione alle donne del diritto di voto”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo.luogotenenziale:1945-02-01;23"
+ },
+ "l-madri": {
+  "titolo": "Legge 26 agosto 1950, n. 860, “Tutela fisica ed economica delle lavoratrici madri”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1950-08-26;860"
+ },
+ "l-merlin": {
+  "titolo": "Legge 20 febbraio 1958, n. 75, sull’abolizione della prostituzione regolamentata",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1958-02-20;75"
+ },
+ "l-matrimonio": {
+  "titolo": "Legge 9 gennaio 1963, n. 7, “Divieto di licenziamento delle lavoratrici per causa di matrimonio”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1963-01-09;7"
+ },
+ "l-uffici": {
+  "titolo": "Legge 9 febbraio 1963, n. 66, “Ammissione della donna ai pubblici uffici ed alle professioni”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1963-02-09;66"
+ },
+ "senato-9702": {
+  "titolo": "Dolores Abbiati, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/9702"
+ },
+ "ee-abbiati-dolores": {
+  "titolo": "Dolores Abbiati",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/abbiati-dolores/"
+ },
+ "ee-anselmi-tina": {
+  "titolo": "Tina Anselmi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/anselmi-tina/"
+ },
+ "ee-astolfi-maruzza": {
+  "titolo": "Maruzza Astolfi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/astolfi-maruzza/"
+ },
+ "ee-balconi-marcella": {
+  "titolo": "Marcella Balconi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/balconi-marcella/"
+ },
+ "ee-bernetic-maria": {
+  "titolo": "Maria Bernetic",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/bernetic-maria/"
+ },
+ "ee-boffardi-ines": {
+  "titolo": "Ines Boffardi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/boffardi-ines/"
+ },
+ "senato-6936": {
+  "titolo": "Ada Valeria Ruhl Bonazzola, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6936"
+ },
+ "ee-ruhl-bonazzola-ada-valeria": {
+  "titolo": "Ada Valeria Ruhl Bonazzola",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/ruhl-bonazzola-ada-valeria/"
+ },
+ "voce-casapieri": {
+  "titolo": "Articolo sui nomi femminili nelle strade di Settimo Torinese, giugno 2018",
+  "ente": "La Voce, nella rassegna di Toponomastica femminile",
+  "url": "https://toponomasticafemminile.com/sito/images/dicono-di-noi/rassegna-stampa/2018/doc/toponomastica_femminile/la%20voce_050618.pdf"
+ },
+ "giorno-cassanmagnago": {
+  "titolo": "Omaggio a Cassanmagnago, l’europeista vicina alla gente",
+  "ente": "Il Giorno, 11 maggio 2026",
+  "url": "https://www.ilgiorno.it/monza-brianza/cronaca/omaggio-a-cassanmagnago-leuropeista-vicina-58027a43"
+ },
+ "senato-6709": {
+  "titolo": "Baldina Di Vittorio, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6709"
+ },
+ "ee-di-vittorio-berti-balda-baldina": {
+  "titolo": "Baldina Di Vittorio Berti",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/di-vittorio-berti-balda-baldina/"
+ },
+ "senato-930": {
+  "titolo": "Franca Falcucci, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/930"
+ },
+ "ee-falcucci-franca": {
+  "titolo": "Franca Falcucci",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/falcucci-franca/"
+ },
+ "senato-6717": {
+  "titolo": "Ariella Farneti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6717"
+ },
+ "ee-farneti-ariella": {
+  "titolo": "Ariella Farneti",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/farneti-ariella/"
+ },
+ "ee-fibbi-giulietta-lina": {
+  "titolo": "Giulietta Fibbi, detta Lina",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/fibbi-giulietta-lina/"
+ },
+ "ee-gessi-nives": {
+  "titolo": "Nives Gessi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/gessi-nives/"
+ },
+ "ee-giugni-lattari-jole": {
+  "titolo": "Jole Giugni Lattari",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/giugni-lattari-jole/"
+ },
+ "ee-arian-levi-giorgina": {
+  "titolo": "Giorgina Arian Levi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/arian-levi-giorgina/"
+ },
+ "ee-lodi-faustini-fustini-adriana": {
+  "titolo": "Adriana Lodi Faustini Fustini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/lodi-faustini-fustini-adriana/"
+ },
+ "ee-macciocchi-maria-antonietta": {
+  "titolo": "Maria Antonietta Macciocchi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/macciocchi-maria-antonietta/"
+ },
+ "senato-1490": {
+  "titolo": "Maria Eletta Martini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1490"
+ },
+ "ee-martini-maria-eletta": {
+  "titolo": "Maria Eletta Martini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/martini-maria-eletta/"
+ },
+ "ee-massucco-costa-angiola": {
+  "titolo": "Angiola Massucco Costa",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/massucco-costa-angiola/"
+ },
+ "ee-miotti-carli-amalia-lia": {
+  "titolo": "Amalia Miotti Carli",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/miotti-carli-amalia-lia/"
+ },
+ "mt-sindache": {
+  "titolo": "Torino e le donne: le sindache",
+  "ente": "MuseoTorino e Archivio storico della Città di Torino",
+  "url": "https://www.museotorino.it/view/s/3d7906d186d44c9fa7d8283af69de3b6"
+ },
+ "senato-11134": {
+  "titolo": "Maria Agostina Pellegatta, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/11134"
+ },
+ "giorno-pellegatta": {
+  "titolo": "Addio a Maria Pellegatta. Prima varesina deputata",
+  "ente": "Il Giorno, 11 aprile 2026",
+  "url": "https://www.ilgiorno.it/varese/cronaca/addio-a-maria-pellegatta-prima-71179fcf"
+ },
+ "ee-costanzo-petrini-giannina": {
+  "titolo": "Giannina Cattaneo Petrini",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/costanzo-petrini-giannina/"
+ },
+ "senato-6528": {
+  "titolo": "Lea Alcidi Boccacci Rezza, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6528"
+ },
+ "ee-alcidi-boccacci-rezza-lea": {
+  "titolo": "Lea Alcidi Boccacci Rezza",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/alcidi-boccacci-rezza-lea/"
+ },
+ "senato-6924": {
+  "titolo": "Tullia Romagnoli Carettoni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6924"
+ },
+ "ee-romagnoli-carettoni-tullia": {
+  "titolo": "Tullia Romagnoli Carettoni",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/romagnoli-carettoni-tullia/"
+ },
+ "ee-rossanda-rossana": {
+  "titolo": "Rossana Rossanda",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/rossanda-rossana/"
+ },
+ "treccani-rossanda": {
+  "titolo": "Rossanda, Rossana",
+  "ente": "Istituto della Enciclopedia Italiana, Treccani",
+  "url": "https://www.treccani.it/enciclopedia/rossana-rossanda/"
+ },
+ "fdf-sbriziolo": {
+  "titolo": "Vita di Eirene Sbriziolo",
+  "ente": "Fondazione culturale Ezio De Felice",
+  "url": "https://www.fondazionedefelice.it/vita-2/"
+ },
+ "campania-sbriziolo": {
+  "titolo": "La Fondazione De Felice ricorda Eirene Sbriziolo",
+  "ente": "Regione Campania",
+  "url": "https://www.territorio.regione.campania.it/news-blog/la-fondazione-de-felice-ricorda-eirene-sbriziolo-tra-architettura-e-politica"
+ },
+ "iotti-seroni": {
+  "titolo": "Sara Ventroni, Adriana Seroni: profilo politico e intellettuale",
+  "ente": "Fondazione Nilde Iotti",
+  "url": "https://www.fondazionenildeiotti.it/docs/documento3641737.pdf"
+ },
+ "iotti-seroni-2": {
+  "titolo": "Grazia Labate, intervento su Adriana Seroni, 13 febbraio 2014",
+  "ente": "Fondazione Nilde Iotti",
+  "url": "https://www.fondazionenildeiotti.it/docs/documento1691956.pdf"
+ },
+ "pf-seroni": {
+  "titolo": "Maura Vagli, Adriana Seroni",
+  "ente": "Maria Pacini Fazzi Editore",
+  "url": "https://www.pacinifazzi.it/adriana-seroni/"
+ },
+ "ee-sgarbi-bompani-luciana": {
+  "titolo": "Luciana Sgarbi Bompani",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/sgarbi-bompani-luciana/"
+ },
+ "senato-6982": {
+  "titolo": "Renata Talassi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6982"
+ },
+ "altobelli-talassi": {
+  "titolo": "Talassi Renata (1933-2021)",
+  "ente": "Fondazione Argentina Bonetti Altobelli",
+  "url": "https://www.fondazionealtobelli.it/?post_type=biografia&p=2896"
+ },
+ "senato-2377": {
+  "titolo": "Giglia Tedesco Tatò, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2377"
+ },
+ "ee-tedesco-tato-giglia": {
+  "titolo": "Giglia Tedesco Tatò",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/tedesco-tato-giglia/"
+ },
+ "womenews-vagli": {
+  "titolo": "Raccontando la vita di Adriana Seroni, Maura Vagli ripercorre l’iniziativa delle donne dentro il PCI",
+  "ente": "Il Paese delle Donne",
+  "url": "https://www.womenews.net/raccontando-la-vita-di-adriana-seroni-maura-vagli-ripercorre-liniziativa-delle-donne-dentro-il-pci-negli-anni-del-femminismo/"
+ },
+ "senato-9742": {
+  "titolo": "Carmen Paola Zanti Tondi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/9742"
+ },
+ "ee-zanti-tondi-carmen-paola": {
+  "titolo": "Carmen Paola Zanti Tondi",
+  "ente": "Elette ed eletti, Archivio diaristico nazionale",
+  "url": "https://www.eletteedeletti.it/elette/zanti-tondi-carmen-paola/"
+ },
+ "l-divorzio": {
+  "titolo": "Legge 1 dicembre 1970, n. 898, “Disciplina dei casi di scioglimento del matrimonio”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1970-12-01;898"
+ },
+ "l-nidi": {
+  "titolo": "Legge 6 dicembre 1971, n. 1044, sugli asili nido comunali",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-12-06;1044"
+ },
+ "l-madri-71": {
+  "titolo": "Legge 30 dicembre 1971, n. 1204, “Tutela delle lavoratrici madri”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1971-12-30;1204"
+ },
+ "l-famiglia": {
+  "titolo": "Legge 19 maggio 1975, n. 151, “Riforma del diritto di famiglia”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1975-05-19;151"
+ },
+ "l-consultori": {
+  "titolo": "Legge 29 luglio 1975, n. 405, “Istituzione dei consultori familiari”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1975-07-29;405"
+ },
+ "un-76a": {
+  "titolo": "Candidati del Pci alle elezioni del 1976, 18 maggio 1976, p. 9",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1976/05/18/page_009.pdf"
+ },
+ "un-76b": {
+  "titolo": "Candidati del Pci alle elezioni del 1976, 18 maggio 1976, p. 10",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1976/05/18/page_010.pdf"
+ },
+ "un-79a": {
+  "titolo": "Candidati del Pci alle elezioni del 1979, 30 aprile 1979, p. 7",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1979/04/30/page_007.pdf"
+ },
+ "un-79b": {
+  "titolo": "Candidati del Pci alle elezioni del 1979, 30 aprile 1979, p. 8",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1979/04/30/page_008.pdf"
+ },
+ "un-79c": {
+  "titolo": "Candidati del Pci alle elezioni del 1979, 30 aprile 1979, p. 9",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1979/04/30/page_009.pdf"
+ },
+ "un-76c": {
+  "titolo": "Le elette nelle liste del Pci, 24 giugno 1976, p. 4",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1976/06/24/page_004.pdf"
+ },
+ "un-76d": {
+  "titolo": "Il voto in Calabria, 25 giugno 1976, p. 2",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1976/06/25/page_002.pdf"
+ },
+ "treccani-agnelli-s": {
+  "titolo": "Agnelli, Susanna",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/susanna-agnelli/"
+ },
+ "150-agnelli-s": {
+  "titolo": "Susanna Agnelli",
+  "ente": "Italia 150, le donne",
+  "url": "https://www.150anni.it/webi/stampa.php?wid=1926&stampa=1"
+ },
+ "150-aglietta": {
+  "titolo": "Adelaide Aglietta",
+  "ente": "Italia 150, le donne",
+  "url": "https://www.150anni.it/webi/stampa.php?wid=1925&stampa=1"
+ },
+ "rep-barbarossa": {
+  "titolo": "Bari, è morta Imma Barbarossa, 26 settembre 2026",
+  "ente": "la Repubblica Bari",
+  "url": "https://bari.repubblica.it/cronaca/2026/09/26/news/bari_morta_imma_barbarossa_fu_deputata_pci_battaglie_femministe-425609455/"
+ },
+ "chiusi-belardi": {
+  "titolo": "È morta Eriase Belardi, 27 novembre 2017",
+  "ente": "Prima Pagina Chiusi",
+  "url": "https://www.primapaginachiusi.it/2017/11/siena-e-morta-eriase-belardi-dirigente-deputata-pci/"
+ },
+ "reggionline-bertani": {
+  "titolo": "Eletta Bertani, una vita di lotta politica nella sua autobiografia",
+  "ente": "Reggionline",
+  "url": "https://www.reggionline.com/eletta-bertani-vita-lotta-politica-nella-sua-autobiografia-video/"
+ },
+ "senato-321": {
+  "titolo": "Emma Bonino, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/321"
+ },
+ "treccani-bonino": {
+  "titolo": "Bonino, Emma",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/emma-bonino/"
+ },
+ "post-bonino": {
+  "titolo": "È morta Emma Bonino, 11 settembre 2026",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2026/09/11/morta-emma-bonino/"
+ },
+ "senato-323": {
+  "titolo": "Margherita Boniver, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/323"
+ },
+ "gov-andreotti7": {
+  "titolo": "Governo Andreotti VII",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/x-legislatura-2-luglio-1987-2-febbraio-1992/governo-andreotti-vii/3171"
+ },
+ "ohga-bottari": {
+  "titolo": "Chi era Angela Bottari",
+  "ente": "Ohga",
+  "url": "https://www.ohga.it/chi-era-angela-bottari-la-deputata-a-cui-dobbiamo-lesistenza-di-una-legge-contro-la-violenza-sessuale/"
+ },
+ "difesa-casadei": {
+  "titolo": "Amelia Casadei (1930-2026). Donna delle istituzioni e della Chiesa",
+  "ente": "La Difesa del Popolo",
+  "url": "https://www.difesapopolo.it/amelia-casadei-1930-2026-donna-delle-istituzioni-e-della-chiesa-la-politica-come-famiglia/"
+ },
+ "treccani-castellina": {
+  "titolo": "Castellina, Luciana",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/luciana-castellina/"
+ },
+ "gov-fanfani6": {
+  "titolo": "Governo Fanfani VI",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/ix-legislatura-12-luglio-1983-28-aprile-1987/governo-fanfani-vi/3176"
+ },
+ "senato-628": {
+  "titolo": "Alessandra Codazzi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/628"
+ },
+ "anpc-codazzi": {
+  "titolo": "100 anni fa nasceva Alessandra Codazzi, 11 novembre 2021",
+  "ente": "Associazione nazionale partigiani cristiani",
+  "url": "https://anpcnazionale.com/2021/11/11/100-anni-fa-nasceva-alessandra-codazzi-il-ricordo-di-silvia-costa/"
+ },
+ "edd-codrignani": {
+  "titolo": "Giancarla Codrignani",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/giancarla-codrignani"
+ },
+ "rer-codrignani": {
+  "titolo": "Giancarla Codrignani",
+  "ente": "RadioEmiliaRomagna, Regione Emilia-Romagna",
+  "url": "https://www.radioemiliaromagna.it/podcast/giancarla-codrignani-cerco-solo-di-capire/"
+ },
+ "voce-cominato": {
+  "titolo": "Agorà, vent’anni al servizio della disabilità, 12 ottobre 2017",
+  "ente": "La Voce di Rovigo",
+  "url": "https://www.polesine24.it/dal-vivo/2017/10/12/news/agora-vent-anni-al-servizio-della-disabilita-52776/"
+ },
+ "gdm-conchiglia": {
+  "titolo": "Il Salento in lutto, addio alla “pasionaria” del Partito comunista",
+  "ente": "La Gazzetta del Mezzogiorno",
+  "url": "https://www.lagazzettadelmezzogiorno.it/news/puglia/457064/il-salento-in-lutto-addio-alla-pasionaria-del-partito-comunista.html"
+ },
+ "lib-conchiglia": {
+  "titolo": "Ricordo di Cristina Conchiglia",
+  "ente": "liberAzioni",
+  "url": "https://www.liberazioni.it/cristina-conchiglia"
+ },
+ "senato-6664": {
+  "titolo": "Anna Maria Conterno degli Abbati, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6664"
+ },
+ "cdc-corradi": {
+  "titolo": "Nadia Corradi ci ha lasciato, settembre 2022",
+  "ente": "Casa della Cultura, Milano",
+  "url": "https://www.casadellacultura.it/1355/nadia-corradi-ci-ha-lasciato"
+ },
+ "edd-faccio": {
+  "titolo": "Adele Faccio",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/adele-faccio"
+ },
+ "rai-francese": {
+  "titolo": "È morta Angela Francese, aprile 2025",
+  "ente": "Rai News, Tgr Campania",
+  "url": "https://www.rainews.it/tgr/campania/articoli/2025/04/addio-ad-angela-francese-storica-parlamentare-del-pci-9b640458-cea9-44b9-9bf9-ad63180aa067.html"
+ },
+ "rep-galli": {
+  "titolo": "Addio alla “suora di Pannella”, 22 dicembre 2019",
+  "ente": "la Repubblica Torino",
+  "url": "https://torino.repubblica.it/cronaca/2019/12/22/news/orta_san_giulio_addio_alla_suora_di_pannella_che_si_batte_per_l_aborto-244093998/"
+ },
+ "senato-1091": {
+  "titolo": "Mariapia Garavaglia, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1091"
+ },
+ "senato-1119": {
+  "titolo": "Gabriella Gherbez, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1119"
+ },
+ "camera-bandelj": {
+  "titolo": "Documento sulla rappresentanza della minoranza slovena in Parlamento",
+  "ente": "Camera dei deputati, documenti acquisiti",
+  "url": "https://www.camera.it/application/xmanager/projects/leg18/attachments/upload_file_doc_acquisiti/pdfs/000/003/835/Bandelj.pdf"
+ },
+ "treccani-gravina": {
+  "titolo": "Gravina, Carla, di Stefano Masi",
+  "ente": "Enciclopedia del Cinema Treccani",
+  "url": "https://www.treccani.it/enciclopedia/carla-gravina_%28Enciclopedia-del-Cinema%29/"
+ },
+ "asbo-benco": {
+  "titolo": "Aurelia Benco, detta Frombolo. Comunista di Trieste",
+  "ente": "Archivio di Stato di Bologna",
+  "url": "https://archiviodistatobologna.it/attivita/scritture-al-femminile-voci-di-donna-tra-otto-e-novecento-nelle-carte-dellarchivio-di-stato-di-bologna/7-aurelia-benco-detta-frombolo-comunista-di-trieste/"
+ },
+ "senato-1263": {
+  "titolo": "Rosa Jervolino Russo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/1263"
+ },
+ "avv-jervolino": {
+  "titolo": "“Era mia nonna”: il racconto di Francesca Russo, 3 giugno 2026",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/era-mia-nonna-il-racconto-di-francesca-russo-nipote-di-una-madre-costituente_109239"
+ },
+ "senato-6800": {
+  "titolo": "Giovanna Lucchi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6800"
+ },
+ "ct-lucchi": {
+  "titolo": "Morta l’ex senatrice Giovanna Lucchi, 24 agosto 2018",
+  "ente": "CesenaToday",
+  "url": "https://www.cesenatoday.it/politica/morte-giovanna-lucchi-ex-parlamentare.html"
+ },
+ "senato-6809": {
+  "titolo": "Simona Mafai, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6809"
+ },
+ "edd-mafai": {
+  "titolo": "Simona Mafai",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/simona-mafai"
+ },
+ "ca-milano": {
+  "titolo": "Morta l’ex parlamentare Milano, 18 aprile 2014",
+  "ente": "Corriere delle Alpi",
+  "url": "https://www.corrierealpi.it/belluno/cronaca/2014/04/18/news/morta-l-ex-parlamentare-milano-1.9075998"
+ },
+ "pdv-molineri": {
+  "titolo": "Addio a Rosalba Molineri, luglio 2026",
+  "ente": "La Porta di Vetro",
+  "url": "https://www.laportadivetro.com/post/addio-a-rosalba-molineri-pioniera-dell-affidamento-familiare-a-torino"
+ },
+ "rep-nespolo": {
+  "titolo": "È morta Carla Nespolo, presidente dell’Anpi, 5 ottobre 2020",
+  "ente": "la Repubblica",
+  "url": "https://www.repubblica.it/politica/2020/10/05/news/morta_carla_nespolo_anpi-269509527/"
+ },
+ "naz-pagliai": {
+  "titolo": "È morta Morena Pagliai, 12 settembre 2017",
+  "ente": "La Nazione Prato",
+  "url": "https://www.lanazione.it/prato/cronaca/morena-pagliaia-1.3394131"
+ },
+ "ca-palmini": {
+  "titolo": "La politica in lutto per Rosella Palmini, novembre 2021",
+  "ente": "Corriere Adriatico",
+  "url": "https://www.corriereadriatico.it/macerata/civitanova_lutto_politica_morta_rosella_palmini_69_anni_pci_parlamento_funerale_ultime_notizie-6303641.html"
+ },
+ "rdc-palmini": {
+  "titolo": "Ciao Rosella, novembre 2021",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/civitanova-marche/cronaca/ciao-rosella-una-vita-per-le-donne-la-classe-operaia-e-la-giustizia-sociale-0caf83ad"
+ },
+ "bib-quarenghi": {
+  "titolo": "Fondo Vittoria Quarenghi",
+  "ente": "Biblioteca diocesana di Bergamo",
+  "url": "https://bibliotecadiocesanabg.it/patrimonio/fondi-archivistici/"
+ },
+ "salex-quarenghi": {
+  "titolo": "Vittoria Quarenghi: la politica a difesa della vita e a servizio degli altri",
+  "ente": "Santalessandro, settimanale della diocesi di Bergamo",
+  "url": "https://www.santalessandro.org/2024/09/26/vittoria-quarenghi/"
+ },
+ "senato-6909": {
+  "titolo": "Carla Ravaioli, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6909"
+ },
+ "edd-ravaioli": {
+  "titolo": "Carla Ravaioli",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/edd.nsf/biografie/carla-ravaioli"
+ },
+ "lam-riga": {
+  "titolo": "Morta Graziella Riga, 14 maggio 2012",
+  "ente": "Il Lametino",
+  "url": "https://www.lametino.it/Ultime/lamezia-morta-graziella-riga-ex-parlamentare-pci-e-professoressa-liceo-classico.html"
+ },
+ "cdc-riga": {
+  "titolo": "Lamezia omaggia Graziella Riga, 30 agosto 2012",
+  "ente": "Corriere della Calabria",
+  "url": "https://www.corrieredellacalabria.it/2012/08/30/7771_lamezia_omaggia_graziella_riga/"
+ },
+ "senato-2083": {
+  "titolo": "Marina Rossanda, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2083"
+ },
+ "archivia-rossanda": {
+  "titolo": "Le carte di Marina Rossanda, inventario",
+  "ente": "Archivia, Casa internazionale delle donne",
+  "url": "https://www.archiviaabcd.it/wp-content/uploads/2022/12/Nuova-pubblicazione-archivio-Rossanda-2022.pdf"
+ },
+ "senato-2142": {
+  "titolo": "Ersilia Salvato, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2142"
+ },
+ "post-salvato": {
+  "titolo": "È morta Ersilia Salvato, 20 dicembre 2026",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2026/12/20/morta-ersilia-salvato-politica-comunista"
+ },
+ "umd-scaramucci": {
+  "titolo": "Un libro di Alba Scaramucci su Alice Hallgarten Franchetti, 11 maggio 2022",
+  "ente": "Umbria Domani",
+  "url": "https://www.umbriadomani.it/citta-di-castello/citta-di-castello-un-libro-di-alba-scaramucci-su-alice-hallgarten-franchetti-283567/"
+ },
+ "senato-3843": {
+  "titolo": "Vera Squarcialupi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/3843"
+ },
+ "ema-squarcialupi": {
+  "titolo": "È morta la giornalista Vera Squarcialupi, 7 aprile 2021",
+  "ente": "Massimo Emanuelli, storia della radiotelevisione",
+  "url": "https://massimoemanuelli.com/2021/04/07/e-morta-la-giornalista-vera-squarcialupi/"
+ },
+ "senato-6991": {
+  "titolo": "Maria Luisa Tourn, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/6991"
+ },
+ "rer-trebbi": {
+  "titolo": "Scomparsa di Ivonne Trebbi, 2 gennaio 2026",
+  "ente": "Regione Emilia-Romagna",
+  "url": "https://notizie.regione.emilia-romagna.it/comunicati/2026/regione-scomparsa-di-ivonne-trebbi-partigiana-ed-ex-parlamentare-il-cordoglio-del-presidente-de-pascale-e-dellassessora-allegni-una-vita-di-coraggio-e-determinazione-per-la-liberta-e-la-democrazia"
+ },
+ "vn-trebbi": {
+  "titolo": "Scomparsa Ivonne Trebbi, gennaio 2026",
+  "ente": "VareseNews",
+  "url": "https://www.varesenews.it/2026/01/scomparsa-ivonne-trebbi-cordi-una-donna-straordinaria-dedita-alla-giustizia/2449360/"
+ },
+ "ris-vietti": {
+  "titolo": "Addio a Anna Maria Vietti, 19 novembre 2016",
+  "ente": "Il Risveglio",
+  "url": "https://www.ilrisveglio-online.it/2016/11/19/addio-a-anna-maria-vietti-fu-sindaco-di-lanzo-e-parlamentare-dc/"
+ },
+ "iris-vietti": {
+  "titolo": "«Anna Maria Vietti. Una vita per il bene comune (1923-2016)», scheda del volume",
+  "ente": "Università di Torino",
+  "url": "https://iris.unito.it/handle/2318/2006270.3"
+ },
+ "l-parita": {
+  "titolo": "Legge 9 dicembre 1977, n. 903, “Parità di trattamento tra uomini e donne in materia di lavoro”",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-12-09;903"
+ },
+ "l-194": {
+  "titolo": "Legge 22 maggio 1978, n. 194, “Norme per la tutela sociale della maternità e sull’interruzione volontaria della gravidanza”",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/1978/05/22/078U0194/sg"
+ },
+ "l-ssn": {
+  "titolo": "Legge 23 dicembre 1978, n. 833, “Istituzione del servizio sanitario nazionale”",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/1978/12/28/078U0833/sg"
+ },
+ "l-onore": {
+  "titolo": "Legge 5 agosto 1981, n. 442, “Abrogazione della rilevanza penale della causa d’onore”",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/1981/08/10/081U0442/sg"
+ },
+ "gov-fanfani5": {
+  "titolo": "Governo Fanfani V",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/viii-legislatura-20-giugno-1979-4-maggio-1983/governo-fanfani-v/3181"
+ },
+ "governo-targhe": {
+  "titolo": "70 anni di voto alle donne, le targhe per i dieci Comuni",
+  "ente": "Presidenza del Consiglio dei ministri, 2016",
+  "url": "https://www.settantesimo.governo.it/it/comunicazione/comunicati-stampa/70-anni-di-voto-alle-donne/index.html"
+ },
+ "sole-arisi": {
+  "titolo": "Le prime donne nella politica lombarda (in inglese)",
+  "ente": "Il Sole 24 Ore, 2026",
+  "url": "https://en.ilsole24ore.com/art/pioneering-women-in-lombardy-politics-AJ2I1cnB"
+ },
+ "voce-arisi": {
+  "titolo": "Arisi e Bianchini: due bresciane nella “Sala delle Donne”",
+  "ente": "La Voce del Popolo, 2016",
+  "url": "https://www.lavocedelpopolo.it/provincia/arisi-e-bianchini-due-bresciane-nella-sala-delle-donne"
+ },
+ "bruno-arisi": {
+  "titolo": "Municipio di Borgosatollo rinnovato",
+  "ente": "Radio Bruno Brescia, 2026",
+  "url": "https://www.radiobrunobrescia.it/territori/hinterland/2026/10/31/municipio-borgosatollo-rinnovato/"
+ },
+ "sm-sasdelli": {
+  "titolo": "Loredana Sasdelli",
+  "ente": "Storia e Memoria di Bologna",
+  "url": "https://www.storiaememoriadibologna.it/archivio/persone/sasdelli-loredana"
+ },
+ "anpim-sasdelli": {
+  "titolo": "Dedicato alla Resistenza e a tutti i partigiani del Comune di Medicina",
+  "ente": "ANPI Medicina, 2015",
+  "url": "https://medicina.anpi.it/2015/05/18/dedicato-alla-resistenza-e-a-tutti-i-partigiani-del-comune-di-medicina/"
+ },
+ "anpi-lalli": {
+  "titolo": "Amalia-Lydia Lalli",
+  "ente": "Associazione Nazionale Partigiani d’Italia",
+  "url": "https://www.anpi.it/biografia/amalia-lydia-lalli"
+ },
+ "vi-lalli": {
+  "titolo": "Amalia Lidia Lalli, la partigiana uccisa tre giorni prima della Liberazione",
+  "ente": "Viaggiatori Ignoranti, 2024",
+  "url": "https://www.viaggiatoriignoranti.it/2024/01/amalia-lidia-lalli-la-partigiana-uccisa-tre-giorni-prima-della-liberazione.html"
+ },
+ "vv-galdieri": {
+  "titolo": "Donne resistenti in Campania",
+  "ente": "Vitamine vaganti, 2020",
+  "url": "https://vitaminevaganti.com/2020/04/25/donne-resistenti-in-campania/"
+ },
+ "anpirm-evasione": {
+  "titolo": "24 gennaio 1944: rocambolesca evasione dal carcere di Regina Coeli",
+  "ente": "ANPI provinciale di Roma, 2025",
+  "url": "https://www.anpiroma.org/2025/01/24-gennaio-1944-rocambolesca-evasione.html"
+ },
+ "care-evasione": {
+  "titolo": "Un medico e due Presidenti in fuga",
+  "ente": "Care, 2025",
+  "url": "https://careonline.it/salute-pubblica/2025/04/un-medico-e-due-presidenti-in-fuga/"
+ },
+ "unipd-meneghin": {
+  "titolo": "Andrea Rizzato, tesi di laurea sui boschi nella Resistenza vicentina",
+  "ente": "Università degli Studi di Padova",
+  "url": "https://thesis.unipd.it/retrieve/5c4d1b61-dc42-42ef-aabc-ca0f0ad20a2c/Rizzato_Andrea.pdf"
+ },
+ "marostica-meneghin": {
+  "titolo": "Grandi donne nella storia di Marostica",
+  "ente": "Comune di Marostica, periodico dell’assessorato alla Cultura, n. 103",
+  "url": "https://marostica-api.municipiumapp.it/s3/3881/allegati/2024/cultura/cm-103.pdf"
+ },
+ "gu-mazzeri": {
+  "titolo": "Ricompense al valor militare per attività partigiana, 5 settembre 1968, n. 226",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/gu/1968/09/05/226/sg/pdf"
+ },
+ "gu-bova": {
+  "titolo": "Concessione di decorazioni al valor militare per attività partigiana, 11 luglio 1967, n. 172",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/gu/1967/07/11/172/sg/pdf"
+ },
+ "parri-ponte": {
+  "titolo": "L’eccidio di Ponte di Ferro tra tradizione e verità storica",
+  "ente": "Istituto Nazionale Ferruccio Parri, 2025",
+  "url": "https://www.reteparri.it/eventi/leccidio-di-ponte-di-ferro-tra-tradizione-e-verita-storica-10426/"
+ },
+ "garbatella-ponte": {
+  "titolo": "“Quella strage non è avvenuta”",
+  "ente": "Cara Garbatella, 2025",
+  "url": "https://caragarbatella.it/quella-strage-non-e-avvenuta-alla-casa-della-memoria-un-incontro-sulleccidio-del-ponte-di-ferro-tra-tradizione-e-verita-storica/"
+ },
+ "pg-partigiane": {
+  "titolo": "Le nostre partigiane",
+  "ente": "Provincia di Perugia, 2024",
+  "url": "https://www.provincia.perugia.it/sites/default/files/2024-04/Opuscolo%20%EF%80%A0Le%20nostre%20partigiane.pdf"
+ },
+ "topo-partigiane": {
+  "titolo": "Partigiane in città",
+  "ente": "Toponomastica femminile",
+  "url": "https://www.toponomasticafemminile.com/sito/index.php/iniziative/campagne/partigiane-in-citta"
+ },
+ "alto-lodi": {
+  "titolo": "Adriana Lodi, profilo biografico",
+  "ente": "Fondazione Argentina Bonetti Altobelli",
+  "url": "https://www.fondazionealtobelli.it/?post_type=biografia&p=1438"
+ },
+ "ing-lodi": {
+  "titolo": "Cinquant’anni di nidi",
+  "ente": "inGenere, 2019",
+  "url": "https://www.ingenere.it/articoli/cinquantanni-di-nidi"
+ },
+ "chge-boffardi": {
+  "titolo": "È mancata Ines Boffardi",
+  "ente": "Chiesa di Genova, 2014",
+  "url": "https://www.chiesadigenova.it/e-mancata-ines-boffardi-grande-il-suo-impegno-per-i-consultori-familiari-di-ispirazione-cristiana/"
+ },
+ "vn-pellegatta": {
+  "titolo": "La senatrice Pellegatta lascia tutto alla città",
+  "ente": "VareseNews, 2026",
+  "url": "https://www.varesenews.it/2026/04/la-senatrice-pellegatta-lascia-tutto-alla-citta-una-scuola-di-musica-e-arte-per-cassano-magnago/2551222/"
+ }
+}

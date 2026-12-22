@@ -1,0 +1,420 @@
+[
+ {
+  "anno": 1943,
+  "quando": "Autunno",
+  "titolo": "Nascono i Gruppi di difesa della donna",
+  "testo": "Nell’Italia occupata donne di partiti diversi si organizzano per aiutare i partigiani e le loro famiglie. I gruppi raccolgono viveri, passano notizie, preparano scioperi.",
+  "donne": [
+   "palumbo",
+   "gobetti",
+   "re"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "24 gennaio",
+  "titolo": "La fuga da Regina Coeli",
+  "testo": "Marcella Ficca Monaco falsifica gli ordini di scarcerazione: escono in sette, fra loro Sandro Pertini e Giuseppe Saragat.",
+  "donne": [
+   "ficca-monaco"
+  ],
+  "fonti": [
+   "anpirm-evasione"
+  ]
+ },
+ {
+  "anno": 1944,
+  "quando": "Settembre",
+  "titolo": "Una donna nel governo dell’Ossola",
+  "testo": "La Repubblica partigiana dell’Ossola affida l’assistenza a Gisella Floreanini. Le italiane non possono ancora votare.",
+  "donne": [
+   "floreanini"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1945,
+  "quando": "1º febbraio",
+  "titolo": "Il diritto di voto",
+  "testo": "Un decreto estende il voto alle donne. Il testo è di quattro articoli e si occupa solo di chi può votare, non di chi può essere eletta.",
+  "donne": [],
+  "fonti": [
+   "l-voto"
+  ]
+ },
+ {
+  "anno": 1945,
+  "quando": "25 settembre",
+  "titolo": "La Consulta nazionale",
+  "testo": "Si apre l’assemblea che prepara il ritorno al Parlamento. I componenti sono in gran parte indicati dai partiti: tra loro ci sono tredici donne.",
+  "donne": [
+   "bei",
+   "bianchini",
+   "floreanini",
+   "gobetti",
+   "guidi-cingolani",
+   "noce",
+   "pollastrini"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1946,
+  "quando": "Primavera",
+  "titolo": "Il primo voto e le prime sindache",
+  "testo": "Le italiane votano per la prima volta nelle elezioni comunali. In alcuni paesi, da Massa Fermana a Borutta, il Consiglio sceglie una sindaca.",
+  "donne": [
+   "natali",
+   "tosetti",
+   "carloni",
+   "damiani-prampolini",
+   "toraldo-serra",
+   "tufarelli-palumbo",
+   "nervi-carratelli",
+   "montiroli-coccia",
+   "sanna",
+   "bartoli",
+   "fontana",
+   "verrotti",
+   "arisi"
+  ],
+  "fonti": [
+   "senato-2026"
+  ]
+ },
+ {
+  "anno": 1946,
+  "quando": "2 giugno",
+  "titolo": "Ventuno alla Costituente",
+  "testo": "Le donne votano per la Repubblica e per l’Assemblea Costituente. Le candidate sono 226, le elette 21 su 556.",
+  "donne": [
+   "bei",
+   "bianchi",
+   "bianchini",
+   "conci",
+   "de-unterrichter-jervolino",
+   "delli-castelli",
+   "federici",
+   "gallico-spano",
+   "gotelli",
+   "guidi-cingolani",
+   "iotti",
+   "mattei",
+   "merlin",
+   "minella-molinari",
+   "montagnana",
+   "nicotra",
+   "noce",
+   "penna-buscemi",
+   "pollastrini",
+   "rossi",
+   "titomanlio"
+  ],
+  "fonti": [
+   "senato-2026"
+  ]
+ },
+ {
+  "anno": 1948,
+  "quando": "1º gennaio",
+  "titolo": "Entra in vigore la Costituzione",
+  "testo": "Sei delle ventuno avevano lavorato al progetto, nella Commissione dei 75.",
+  "donne": [
+   "federici",
+   "gotelli",
+   "iotti",
+   "merlin",
+   "noce",
+   "penna-buscemi"
+  ],
+  "fonti": [
+   "senato-2026"
+  ]
+ },
+ {
+  "anno": 1948,
+  "quando": "8 maggio",
+  "titolo": "Il primo Parlamento della Repubblica",
+  "testo": "Comincia la prima legislatura. Nel sito ci sono le deputate e le quattro senatrici che ne fecero parte, comprese quelle entrate più tardi al posto di un collega.",
+  "donne": [
+   "bei",
+   "merlin",
+   "montagnana",
+   "palumbo"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1950,
+  "quando": "25 marzo",
+  "titolo": "Una sindaca a Ferrara",
+  "testo": "Luisa Gallotti Balboni è eletta sindaca. Resterà in carica otto anni, poi andrà al Senato.",
+  "donne": [
+   "gallotti-balboni"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1950,
+  "quando": "26 agosto",
+  "titolo": "La legge per le lavoratrici madri",
+  "testo": "Il Parlamento approva la tutela di chi lavora e aspetta un figlio. Teresa Noce era stata la prima firmataria di uno dei progetti, Maria Federici la relatrice.",
+  "donne": [
+   "noce",
+   "federici"
+  ],
+  "fonti": [
+   "l-madri"
+  ]
+ },
+ {
+  "anno": 1951,
+  "quando": "",
+  "titolo": "La prima donna in un governo della Repubblica",
+  "testo": "Angela Maria Guidi Cingolani è nominata sottosegretaria all’Industria e al Commercio.",
+  "donne": [
+   "guidi-cingolani"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1953,
+  "quando": "25 giugno",
+  "titolo": "Una sola senatrice",
+  "testo": "Comincia la seconda legislatura. Al Senato è stata eletta soltanto Lina Merlin.",
+  "donne": [
+   "merlin"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1958,
+  "quando": "20 febbraio",
+  "titolo": "La legge Merlin",
+  "testo": "Lo Stato smette di regolare la prostituzione e chiude le case autorizzate. Lina Merlin aveva sostenuto la legge fin dalla prima legislatura.",
+  "donne": [
+   "merlin",
+   "d-este"
+  ],
+  "fonti": [
+   "l-merlin"
+  ]
+ },
+ {
+  "anno": 1958,
+  "quando": "",
+  "titolo": "L’Europa e il divorzio",
+  "testo": "Erisia Gennai Tonietti entra nell’Assemblea parlamentare europea. Al Senato Giuliana Nenni presenta una proposta di legge sul divorzio.",
+  "donne": [
+   "gennai-tonietti",
+   "nenni"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1963,
+  "quando": "9 gennaio",
+  "titolo": "Vietato licenziare chi si sposa",
+  "testo": "Diventano nulle le clausole che facevano perdere il posto alle donne dopo il matrimonio.",
+  "donne": [
+   "re",
+   "del-vecchio-guelfi"
+  ],
+  "fonti": [
+   "l-matrimonio"
+  ]
+ },
+ {
+  "anno": 1963,
+  "quando": "9 febbraio",
+  "titolo": "Tutte le professioni, anche la magistratura",
+  "testo": "Le donne possono accedere a ogni carica e impiego pubblico. La proposta era di Maria Giulia Cocco.",
+  "donne": [
+   "cocco"
+  ],
+  "fonti": [
+   "l-uffici"
+  ]
+ },
+ {
+  "anno": 1963,
+  "quando": "",
+  "titolo": "Una vicepresidente alla Camera",
+  "testo": "Marisa Cinciari Rodano è la prima donna eletta vicepresidente di Montecitorio.",
+  "donne": [
+   "rodano"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1970,
+  "quando": "1º dicembre",
+  "titolo": "La legge sul divorzio",
+  "testo": "Il matrimonio può essere sciolto. Dodici anni prima Giuliana Nenni aveva presentato una proposta al Senato.",
+  "donne": [
+   "nenni",
+   "romagnoli-carettoni",
+   "tedesco-tato"
+  ],
+  "fonti": [
+   "l-divorzio"
+  ]
+ },
+ {
+  "anno": 1971,
+  "quando": "6 dicembre",
+  "titolo": "Gli asili nido comunali",
+  "testo": "Lo Stato finanzia un piano di cinque anni per aprire nidi nei Comuni. A Bologna Adriana Lodi ne aveva già avviato uno.",
+  "donne": [
+   "gessi",
+   "lodi",
+   "zanti-tondi"
+  ],
+  "fonti": [
+   "l-nidi"
+  ]
+ },
+ {
+  "anno": 1971,
+  "quando": "30 dicembre",
+  "titolo": "Nuove tutele per le madri che lavorano",
+  "testo": "Il Parlamento riscrive la legge del 1950.",
+  "donne": [
+   "gessi",
+   "sgarbi-bompani"
+  ],
+  "fonti": [
+   "l-madri-71"
+  ]
+ },
+ {
+  "anno": 1972,
+  "quando": "Maggio",
+  "titolo": "Una vicepresidente al Senato",
+  "testo": "Tullia Romagnoli Carettoni entra nella presidenza dell’assemblea e ci resta fino al 1979.",
+  "donne": [
+   "romagnoli-carettoni"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1975,
+  "quando": "19 maggio",
+  "titolo": "Il nuovo diritto di famiglia",
+  "testo": "Marito e moglie hanno gli stessi diritti e gli stessi doveri. Maria Eletta Martini è relatrice della riforma.",
+  "donne": [
+   "martini",
+   "cassanmagnago",
+   "tedesco-tato"
+  ],
+  "fonti": [
+   "l-famiglia"
+  ]
+ },
+ {
+  "anno": 1975,
+  "quando": "29 luglio",
+  "titolo": "Nascono i consultori",
+  "testo": "Una legge istituisce i consultori familiari.",
+  "donne": [
+   "boffardi",
+   "cassanmagnago"
+  ],
+  "fonti": [
+   "l-consultori"
+  ]
+ },
+ {
+  "anno": 1976,
+  "quando": "Luglio",
+  "titolo": "La prima ministra",
+  "testo": "Tina Anselmi va al ministero del Lavoro. Sono passati trent’anni dal primo voto delle italiane.",
+  "donne": [
+   "anselmi"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1977,
+  "quando": "9 dicembre",
+  "titolo": "Parità sul lavoro",
+  "testo": "Vietato discriminare le donne nelle assunzioni, nella paga e nella carriera. La legge nasce al ministero di Tina Anselmi.",
+  "donne": [
+   "anselmi"
+  ],
+  "fonti": [
+   "l-parita"
+  ]
+ },
+ {
+  "anno": 1978,
+  "quando": "22 maggio",
+  "titolo": "La legge sull’interruzione di gravidanza",
+  "testo": "Il Parlamento regola l’aborto, fino ad allora un reato. Il dibattito attraversa partiti e associazioni e continua nel referendum del 1981.",
+  "donne": [
+   "faccio",
+   "codrignani"
+  ],
+  "fonti": [
+   "l-194"
+  ]
+ },
+ {
+  "anno": 1978,
+  "quando": "23 dicembre",
+  "titolo": "Il Servizio sanitario nazionale",
+  "testo": "Le cure diventano un diritto di tutti. Alla Sanità c’è Tina Anselmi.",
+  "donne": [
+   "anselmi",
+   "carloni-andreucci"
+  ],
+  "fonti": [
+   "l-ssn"
+  ]
+ },
+ {
+  "anno": 1979,
+  "quando": "",
+  "titolo": "Una presidente alla Camera",
+  "testo": "Nilde Iotti guida l’assemblea e la guiderà per tredici anni.",
+  "donne": [
+   "iotti"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1981,
+  "quando": "5 agosto",
+  "titolo": "Fine del delitto d’onore",
+  "testo": "Cadono lo sconto di pena per chi uccide “per onore” e il matrimonio riparatore. Relatrice alla Camera è Angela Bottari.",
+  "donne": [
+   "bottari"
+  ],
+  "fonti": [
+   "l-onore"
+  ]
+ },
+ {
+  "anno": 1982,
+  "quando": "8 gennaio",
+  "titolo": "La prima senatrice a vita",
+  "testo": "Il presidente Sandro Pertini nomina Camilla Ravera. Erano stati al confino insieme.",
+  "donne": [
+   "ravera"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1982,
+  "quando": "Dicembre",
+  "titolo": "Una ministra all’Istruzione",
+  "testo": "Franca Falcucci prende la guida della scuola italiana e la tiene fino al 1987.",
+  "donne": [
+   "falcucci"
+  ],
+  "fonti": [
+   "gov-fanfani5"
+  ]
+ }
+]

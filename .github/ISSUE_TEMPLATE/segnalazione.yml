@@ -1,0 +1,18 @@
+name: Segnala una fonte o una correzione
+description: Per nuove schede, correzioni e documenti
+body:
+  - type: markdown
+    attributes:
+      value: Questa segnalazione è pubblica. Non inserire recapiti o notizie private.
+  - type: input
+    id: donna
+    attributes: {label: Nome della donna}
+    validations: {required: true}
+  - type: textarea
+    id: informazione
+    attributes: {label: Informazione o correzione}
+    validations: {required: true}
+  - type: textarea
+    id: fonte
+    attributes: {label: Fonte, description: "Libro e pagina, archivio e segnatura, giornale e data, indirizzo web"}
+    validations: {required: true}
