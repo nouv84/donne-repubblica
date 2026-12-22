@@ -2,14 +2,20 @@
 const $=i=>document.getElementById(i),lista=$('lista');
 if(lista){
  const pulito=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'").toLowerCase();
- const schede=[...lista.children],totale=schede.length;
- const mostra=()=>{const q=pulito($('q').value.trim()),r=$('reg').value,u=$('ruo').value,t=$('tem').value;let n=0;
-  schede.sort((a,b)=>$('ord').value==='a'?a.dataset.anno-b.dataset.anno:a.dataset.cognome.localeCompare(b.dataset.cognome,'it')).forEach(e=>{
-   const ok=(!r||e.dataset.regione===r)&&(!u||e.dataset.ruoli.split('|').includes(u))&&(!t||e.dataset.temi.split('|').includes(t))&&pulito(e.textContent+' '+e.dataset.cerca).includes(q);e.hidden=!ok;n+=ok;lista.append(e)});
+ const schede=[...lista.children],totale=schede.length,
+  primo=matchMedia('(max-width:700px)').matches?8:24;let quante=history.state?.quante||primo,viste=[];
+ const mostra=()=>{const q=pulito($('q').value.trim()),r=$('reg').value,u=$('ruo').value,t=$('tem').value;viste=[];
+  // Chi ha la parola cercata nel nome viene prima di chi ce l’ha solo nel testo
+  const nel=e=>q&&pulito(e.querySelector('h3').textContent).includes(q)?0:1;
+  schede.sort((a,b)=>nel(a)-nel(b)||($('ord').value==='a'?a.dataset.anno-b.dataset.anno:a.dataset.cognome.localeCompare(b.dataset.cognome,'it'))).forEach(e=>{
+   const ok=(!r||e.dataset.regione===r)&&(!u||e.dataset.ruoli.split('|').includes(u))&&(!t||e.dataset.temi.split('|').includes(t))&&pulito(e.textContent+' '+e.dataset.cerca).includes(q);if(ok)viste.push(e);e.hidden=!ok||viste.length>quante;lista.append(e)});
+  const n=viste.length;$('altre').parentElement.hidden=n<=quante;$('altre').textContent=`Mostra altre ${Math.min(24,n-quante)} schede`;
   $('tot').textContent=n?`${n} ${n===1?'scheda':'schede'} su ${totale}`:'Nessuna scheda corrisponde. Prova con un’altra parola o azzera i filtri.';
   $('via').hidden=!(q||r||u||t)};
- ['q','reg','ruo','tem','ord'].forEach(i=>$(i).addEventListener('input',mostra));
- $('via').addEventListener('click',()=>{['q','reg','ruo','tem'].forEach(i=>$(i).value='');mostra()});
+ ['q','reg','ruo','tem','ord'].forEach(i=>$(i).addEventListener('input',()=>{quante=primo;mostra()}));
+ // Il numero di schede aperte resta nella cronologia: tornando indietro si ritrova il punto
+ $('altre').addEventListener('click',()=>{const da=quante;quante+=24;history.replaceState({quante},'');mostra();viste[da]?.querySelector('a').focus({preventScroll:true})});
+ $('via').addEventListener('click',()=>{['q','reg','ruo','tem'].forEach(i=>$(i).value='');quante=primo;mostra()});
  $('filtri').hidden=false;mostra();
  document.querySelectorAll('#aula a').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>$('nome').textContent=a.getAttribute('aria-label'))));
 }
