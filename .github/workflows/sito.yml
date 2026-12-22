@@ -1,0 +1,25 @@
+name: Metti in rete il sito
+# Parte solo a mano, dalla scheda Actions
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  sito:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.rete.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Controlla che ci sia il titolare dei dati
+        run: node -e "if(!require('./sito.json').titolareDati){console.error('Manca titolareDati in sito.json');process.exit(1)}"
+      - run: node costruisci.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: pubblico
+      - id: rete
+        uses: actions/deploy-pages@v5
