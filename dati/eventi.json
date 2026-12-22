@@ -1356,7 +1356,8 @@
   "titolo": "Un terzo dei posti nei consigli di amministrazione",
   "testo": "Nelle società quotate in borsa il genere meno rappresentato deve avere almeno un terzo degli amministratori.",
   "donne": [
-   "mosca"
+   "mosca",
+   "golfo"
   ],
   "fonti": [
    "l-120"
@@ -1512,6 +1513,19 @@
   ],
   "fonti": [
    "l-219"
+  ]
+ },
+ {
+  "anno": 2017,
+  "quando": "7 aprile",
+  "titolo": "Una legge per i ragazzi arrivati da soli",
+  "testo": "È la data della legge 47 sulla protezione dei minori stranieri non accompagnati. Porta il nome di Sandra Zampa.",
+  "donne": [
+   "zampa"
+  ],
+  "fonti": [
+   "gu-47-2017",
+   "ansa-zampa"
   ]
  },
  {

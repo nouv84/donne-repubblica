@@ -20919,5 +20919,504 @@
   "camera": "https://storia.camera.it/deputato/manuela-repetti-19661217",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "mastromauro",
+  "nome": "Margherita Angela",
+  "cognome": "Mastromauro",
+  "nascita": "1969-09-18",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice della pasta, si occupò alla Camera di imprese e di crediti verso lo Stato.",
+  "biografia": "Laureata in scienze politiche, lavora nell’industria alimentare. Fu eletta in Puglia e passò dalla commissione Ambiente a quella delle Attività produttive. Chi vantava crediti verso le amministrazioni pubbliche, secondo una sua proposta del 2010, avrebbe potuto usarli in compensazione. Un’altra riguardava i contratti nel commercio dei prodotti alimentari. Dal 2023 guida i produttori di pasta di Unione Italiana Food.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ansa-mastromauro",
+   "ddl-35531",
+   "ddl-37764"
+  ],
+  "camera": "https://storia.camera.it/deputato/margherita-angela-mastromauro-19690918",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "d-incecco",
+  "nome": "Vittoria",
+  "cognome": "D’Incecco",
+  "nascita": "1956-01-27",
+  "vivente": true,
+  "luogo": "Pescara",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Medica a Pescara, per dieci anni fu nella commissione Affari sociali.",
+  "biografia": "È specialista in reumatologia e ha lavorato come medica di famiglia. Il padre era stato sindaco di Pescara. Lei entrò in consiglio comunale con la Margherita e fu assessora in due giunte. Alla Camera fu eletta due volte in Abruzzo. Nel 2012 propose di togliere i test di ingresso per alcuni corsi universitari. Dal 2013 fece parte anche della commissione per l’infanzia e l’adolescenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "centro-dincecco",
+   "centro-dincecco2",
+   "ddl-38560"
+  ],
+  "camera": "https://storia.camera.it/deputato/vittoria-d-incecco-19560127",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "capano",
+  "nome": "Cinzia",
+  "cognome": "Capano",
+  "nascita": "1954-11-09",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata civilista, lavorò alle norme sui figli di genitori non sposati.",
+  "biografia": "Alla Camera fu per cinque anni nella commissione Giustizia. Nel 2010 propose regole di procedura per l’affidamento dei figli di genitori non coniugati, che fino ad allora seguivano una strada diversa dagli altri: la proposta confluì in un testo unificato. Ne presentò due per riformare la professione di avvocato e una per correggere le norme sulla mediazione nelle cause civili.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-35503",
+   "ddl-33492",
+   "ddl-36149"
+  ],
+  "camera": "https://storia.camera.it/deputato/cinzia-capano-19541109",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mannucci",
+  "nome": "Barbara",
+  "cognome": "Mannucci",
+  "nascita": "1982-01-15",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Entrò alla Camera a ventisei anni e si occupò soprattutto di animali.",
+  "biografia": "Laureata al Dams, fu eletta in Puglia e lavorò nelle commissioni Lavoro e Infanzia. Fra il 2008 e il 2009 presentò diverse proposte sugli animali: un garante dei loro diritti, il divieto di sperimentazione, una mutua veterinaria per quelli di casa, pene per chi traffica in cuccioli. Un’altra riguardava il cognome dei figli.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-34585",
+   "ddl-34109",
+   "ddl-34147"
+  ],
+  "camera": "https://storia.camera.it/deputato/barbara-mannucci-19820115",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "savino-elvira",
+  "nome": "Elvira",
+  "cognome": "Savino",
+  "nascita": "1977-06-06",
+  "vivente": true,
+  "luogo": "Castellana Grotte",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2008 al 2022",
+  "gruppo": "Popolo della libertà, poi Forza Italia",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta tre volte in Puglia, propose nuove regole sull’adozione.",
+  "biografia": "Laureata in economia, cominciò nella commissione Finanze e poi seguì a lungo le politiche europee. Nel 2010 propose di modificare la legge sulle adozioni per favorire quelle nazionali. Altri suoi testi riguardavano le famiglie dei bambini malati di tumore, una giornata per la donazione del midollo osseo e l’indennità di maternità. Chiese anche regole comuni per i cimiteri degli animali di casa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cataldi-savino",
+   "ddl-36072",
+   "ddl-38115"
+  ],
+  "camera": "https://storia.camera.it/deputato/elvira-savino-19770606",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pes",
+  "nome": "Caterina",
+  "cognome": "Pes",
+  "nascita": "1960-11-23",
+  "vivente": true,
+  "luogo": "Sassari",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante di filosofia a Oristano, chiese più continuità per le scuole di montagna e dei piccoli centri.",
+  "biografia": "Insegna storia e filosofia al liceo classico De Castro. Alla Camera restò dieci anni nella commissione Cultura e dal 2013 fu segretaria di presidenza. Nel 2012 presentò due proposte perché le scuole dei territori poco abitati non cambiassero di continuo insegnanti. Fece parte della commissione d’inchiesta sul rapimento e la morte di Aldo Moro. Nel 2015 si oppose alla chiusura della prefettura di Oristano.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "oristano-pes",
+   "pdsard-pes",
+   "ddl-38498",
+   "ddl-38026"
+  ],
+  "camera": "https://storia.camera.it/deputato/caterina-pes-19601123",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cardinale",
+  "nome": "Daniela",
+  "cognome": "Cardinale",
+  "nascita": "1982-02-04",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2008 al 2022",
+  "gruppo": "Partito Democratico, poi gruppo misto",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Alla Camera a ventisei anni, seguì soprattutto i trasporti della Sicilia.",
+  "biografia": "Laureata in scienze della comunicazione, aveva lavorato all’Assemblea regionale siciliana. Fu eletta tre volte e rimase nella commissione Trasporti per due legislature intere. Nel 2011 propose una zona franca per la provincia di Caltanissetta. Nel 2019 chiese al governo di calmierare i biglietti aerei per l’isola, come già accadeva in Sardegna. Nel 2021 passò al gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "castello-cardinale",
+   "ddl-36745"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-cardinale-19820204",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "stasi",
+  "nome": "Maria Elena",
+  "cognome": "Stasi",
+  "nascita": "1947-03-21",
+  "vivente": true,
+  "luogo": "Collepasso",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà, poi Popolo e territorio",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Fu la prima donna prefetto di Caserta.",
+  "biografia": "Laureata in giurisprudenza, guidò la prefettura di Caserta dall’aprile 2006 al gennaio 2008. Pochi mesi dopo entrò alla Camera, eletta in Campania al posto di Gianfranco Fini. Le sue proposte riguardavano la sicurezza stradale, confluita in un testo unificato, e le pratiche di condono edilizio rimaste in sospeso. Nel 2011 lasciò il gruppo del Popolo della libertà.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "mattino-stasi",
+   "ddl-33630",
+   "ddl-33689"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-elena-stasi-19470321",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "farina-coscioni",
+  "nome": "Maria Antonietta",
+  "cognome": "Farina Coscioni",
+  "nascita": "1969-12-05",
+  "vivente": true,
+  "luogo": "Vetralla",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico (delegazione radicale)",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Portò alla Camera le battaglie radicali sulla ricerca e sulle cure.",
+  "biografia": "Dirigente radicale, fu eletta nelle liste del Partito Democratico. Nel 2010 diventò segretaria della commissione Affari sociali. Presentò una proposta sulle cure palliative e la terapia del dolore, confluita in un testo unificato, e una sul consenso informato e le volontà anticipate. Altre riguardavano i registri delle malattie, la donazione di cellule ed embrioni per la ricerca e i disturbi alimentari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "coscioni-farina",
+   "ddl-31737",
+   "ddl-31672"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-antonietta-farina-19691205",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-camillis",
+  "nome": "Sabrina",
+  "cognome": "De Camillis",
+  "nascita": "1969-08-23",
+  "vivente": true,
+  "luogo": "Larino",
+  "regione": "Molise",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Molisana, nel governo Letta tenne i rapporti con il Parlamento.",
+  "biografia": "Laureata in scienze e tecnologie alimentari, fu vicepresidente del consiglio nazionale dei tecnologi alimentari. Entrò in consiglio regionale nel 1995 e fu rieletta due volte; in giunta seguì attività produttive ed energia. Alla Camera lavorò nella commissione Agricoltura. Nel maggio 2013 diventò sottosegretaria alla presidenza del Consiglio: il Molise non aveva un posto al governo da molti anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "treccani-decamillis",
+   "provcb-decamillis",
+   "isnews-decamillis"
+  ],
+  "camera": "https://storia.camera.it/deputato/sabrina-de-camillis-19690823",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zampa",
+  "nome": "Sandra",
+  "cognome": "Zampa",
+  "nascita": "1956-05-16",
+  "vivente": true,
+  "luogo": "Mercato Saraceno",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2008 al 2018; Senato, dal 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Porta il suo nome la legge che protegge i minori stranieri arrivati in Italia da soli.",
+  "biografia": "Giornalista, partecipò alla nascita dell’agenzia Dire. Dal 2004 lavorò con Romano Prodi e guidò l’ufficio stampa di Palazzo Chigi. Alla Camera fu vicepresidente della commissione per l’infanzia e l’adolescenza. La legge Zampa fu approvata nel 2017: riguarda la protezione dei ragazzi che arrivano senza genitori. Dal settembre 2019 al febbraio 2021 fu sottosegretaria alla Salute, nel primo anno della pandemia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ansa-zampa",
+   "gu-47-2017",
+   "senato-24016"
+  ],
+  "camera": "https://storia.camera.it/deputato/sandra-zampa-19560516",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossi-mariarosaria",
+  "nome": "Mariarosaria",
+  "cognome": "Rossi",
+  "nascita": "1972-03-08",
+  "vivente": true,
+  "luogo": "Piedimonte Matese",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2008 al 2013; Senato, dal 2013 al 2022",
+  "gruppo": "Popolo della libertà, poi Forza Italia",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Dal municipio di Roma passò alla Camera e poi al Senato.",
+  "biografia": "Imprenditrice nei servizi, si iscrisse a Forza Italia nel 2006 e fu eletta nel decimo municipio di Roma. Alla Camera lavorò nella commissione Giustizia. Propose regole per le società di recupero crediti e un osservatorio sulle agenzie che danno i voti ai debiti degli Stati e delle imprese. Nel gennaio 2021, da senatrice, votò la fiducia al governo Conte e uscì da Forza Italia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "sestina-rossi",
+   "senato-25412",
+   "ddl-37297",
+   "ddl-37600"
+  ],
+  "camera": "https://storia.camera.it/deputato/mariarosaria-rossi-19720308",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cilluffo",
+  "nome": "Francesca",
+  "cognome": "Cilluffo",
+  "nascita": "1962-10-04",
+  "vivente": true,
+  "luogo": "Collesano",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2011 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Notaia, entrò alla Camera quando Piero Fassino diventò sindaco di Torino.",
+  "biografia": "Nata in Sicilia, fu eletta in Piemonte. Entrò in carica il 19 luglio 2011 e lavorò nella commissione Giustizia fino alla fine della legislatura. La sua proposta riguardava il codice civile: due articoli sulle donazioni e sui diritti degli eredi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-37703"
+  ],
+  "camera": "https://storia.camera.it/deputato/francesca-cilluffo-19621004",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-nichilo-rizzoli",
+  "nome": "Melania",
+  "cognome": "De Nichilo Rizzoli",
+  "nascita": "1956-05-31",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Medica, dalla Camera passò alla giunta della Lombardia.",
+  "biografia": "Specialista in medicina interna, era vicepresidente dell’Ail, l’associazione contro le leucemie. Alla Camera fu nella commissione Affari sociali e in quella d’inchiesta sugli errori in campo sanitario. Propose che i donatori di sangue viaggiassero gratis sui mezzi pubblici. Nel 2018 diventò assessora regionale all’Istruzione, alla formazione e al lavoro della Lombardia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ance-rizzoli",
+   "panorama-rizzoli",
+   "ddl-33268"
+  ],
+  "camera": "https://storia.camera.it/deputato/melania-de-nichilo-19560531",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fabi",
+  "nome": "Sabina",
+  "cognome": "Fabi",
+  "nascita": "1952-06-14",
+  "vivente": true,
+  "luogo": "Venezia",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2011 al 2013",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Consigliera a Scorzè e in provincia di Venezia, arrivò alla Camera a legislatura avanzata.",
+  "biografia": "Prese il posto di Luciano Dussin, che aveva scelto di fare il sindaco di Castelfranco Veneto. “Mai mi sarei aspettata di entrare in parlamento”, disse la sera della nomina. Nella commissione Affari sociali firmò una proposta per riconoscere la sindrome che colpisce chi da piccolo ha avuto la poliomielite. Un’altra voleva regolare le “culle per la vita”, dove lasciare al sicuro un neonato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "nuovave-fabi",
+   "pdl-postpolio",
+   "ddl-39044"
+  ],
+  "camera": "https://storia.camera.it/deputato/sabina-fabi-19520614",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "faenzi",
+  "nome": "Monica",
+  "cognome": "Faenzi",
+  "nascita": "1965-05-21",
+  "vivente": true,
+  "luogo": "Grosseto",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Popolo della libertà, Forza Italia, poi altri gruppi",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Sindaca di Castiglione della Pescaia per dieci anni, alla Camera si occupò di agricoltura.",
+  "biografia": "Da giovane giocò a pallavolo fino alla nazionale juniores. Laureata in giurisprudenza, fu assessora a Grosseto e nel 2001 vinse le elezioni a Castiglione; fu riconfermata cinque anni dopo. Alla Camera rimase dieci anni nella commissione Agricoltura. Fra le sue proposte, quelle sulla raccolta e la coltivazione dei tartufi e sui prodotti a denominazione di origine. Lasciò la politica nel 2026, da consigliera comunale di Scarlino.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tirreno-faenzi",
+   "tirreno-faenzi2",
+   "ddl-38363",
+   "ddl-38380"
+  ],
+  "camera": "https://storia.camera.it/deputato/monica-faenzi-19650521",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bernardini",
+  "nome": "Rita",
+  "cognome": "Bernardini",
+  "nascita": "1952-12-27",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico (delegazione radicale)",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Da deputata e dopo, ha girato le carceri italiane per raccontare come si vive dentro.",
+  "biografia": "Cominciò con i radicali nel 1974, raccogliendo firme per i referendum. Fu vicedirettrice di Radio Radicale, consigliera comunale a Roma e segretaria di Radicali italiani. Nella commissione Giustizia della Camera propose un garante nazionale dei detenuti e un’anagrafe digitale degli istituti di pena. Dal 2017 presiede Nessuno tocchi Caino, l’associazione contro la pena di morte, e ne guida le visite in carcere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ntc-bernardini",
+   "vita-bernardini",
+   "ddl-34186",
+   "ddl-33548"
+  ],
+  "camera": "https://storia.camera.it/deputato/rita-bernardini-19521227",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "golfo",
+  "nome": "Lella",
+  "cognome": "Golfo",
+  "nascita": "1941-05-18",
+  "vivente": true,
+  "luogo": "Reggio Calabria",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "La legge che ha portato le donne nei consigli di amministrazione ha anche il suo nome.",
+  "biografia": "Da studentessa, in Calabria, scioperò con le gelsominaie, che raccoglievano i fiori di notte e chiedevano stivali di gomma: li ottennero. Giornalista, nel 1989 creò la Fondazione Marisa Bellisario, che ogni anno premia donne dell’impresa, della ricerca e delle istituzioni. Da deputata presentò nel 2009 la proposta sui vertici delle società quotate. Diventò legge nel 2011 ed è nota come Golfo-Mosca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "treccani-golfo",
+   "dia-golfo",
+   "sole-golfomosca",
+   "ddl-33668"
+  ],
+  "camera": "https://storia.camera.it/deputato/lella-golfo-19410518",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "parenti-marilena",
+  "nome": "Marilena",
+  "cognome": "Parenti",
+  "nascita": "1975-03-16",
+  "vivente": true,
+  "luogo": "Codogno",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 7 giugno al 7 agosto 2012",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Fu deputata per due mesi: rinunciò con una lettera al presidente della Camera.",
+  "biografia": "Era fra i primi non eletti del 2008 in Lombardia e fu chiamata quattro anni dopo, al posto di Antonello Soro. Intanto era andata a lavorare a Londra. Nella lettera scrisse di non poter svolgere quel ruolo “con l’energia, l’impegno e la dedizione che meriterebbe”. L’Aula votò sulle dimissioni e al suo posto entrò Ezio Zani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cittadino-parenti",
+   "steno-parenti"
+  ],
+  "camera": "https://storia.camera.it/deputato/marilena-parenti-19750316",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
