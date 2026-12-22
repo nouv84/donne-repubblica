@@ -1,8 +1,8 @@
 @font-face{font-family:"Sofia Sans";font-weight:400;font-display:swap;src:url(font/sofia-sans-latin-400-normal.woff2) format("woff2")}
 @font-face{font-family:"Sofia Sans";font-weight:700;font-display:swap;src:url(font/sofia-sans-latin-700-normal.woff2) format("woff2")}
 @font-face{font-family:"Sofia Sans Extra Condensed";font-weight:800;font-display:swap;src:url(font/sofia-sans-extra-condensed-latin-800-normal.woff2) format("woff2")}
-:root{color-scheme:light dark;--testata:light-dark(#dccaf2,#3a1c62);--fascia:light-dark(#fff6d6,#38234a);--tricolore:linear-gradient(90deg,#008c45 0 33.33%,#f4f5f0 0 66.67%,#cd212a 0);--bg:light-dark(#fff,#170d1e);--ink:light-dark(#35184a,#f6eefb);--seggio:light-dark(#d9c48a,#75578f);--eletta:light-dark(#a3154f,#ffd22e);--riga:light-dark(#e8dff2,#453354);--tenue:light-dark(#655673,#c6b5d3)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* sempre chiaro: il lilla scelto deve vedersi anche con il telefono in modalità scura */
+:root{color-scheme:only light;--testata:light-dark(#dccaf2,#3a1c62);--fascia:light-dark(#fff6d6,#38234a);--tricolore:linear-gradient(90deg,#008c45 0 33.33%,#f4f5f0 0 66.67%,#cd212a 0);--bg:light-dark(#fff,#170d1e);--ink:light-dark(#35184a,#f6eefb);--seggio:light-dark(#d9c48a,#75578f);--eletta:light-dark(#a3154f,#ffd22e);--riga:light-dark(#e8dff2,#453354);--tenue:light-dark(#655673,#c6b5d3)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:20px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Sofia Sans",system-ui,sans-serif;overflow-x:clip}
