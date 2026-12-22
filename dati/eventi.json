@@ -801,6 +801,31 @@
   ]
  },
  {
+  "anno": 1998,
+  "quando": "ottobre",
+  "titolo": "Una donna al Viminale",
+  "testo": "Rosa Russo Jervolino diventa ministra dell’Interno: nessuna donna aveva mai guidato quel ministero.",
+  "donne": [
+   "jervolino-russo"
+  ],
+  "fonti": [
+   "domani-iervolino",
+   "tecnica-iervolino"
+  ]
+ },
+ {
+  "anno": 2000,
+  "quando": "",
+  "titolo": "Una presidente di Regione scelta dal voto",
+  "testo": "Gli elettori scelgono direttamente chi guida la Regione. In Umbria vince Maria Rita Lorenzetti: La Nazione la indica come la prima donna eletta così.",
+  "donne": [
+   "lorenzetti"
+  ],
+  "fonti": [
+   "naz-lorenzetti"
+  ]
+ },
+ {
   "anno": 2001,
   "quando": "1° agosto",
   "titolo": "Una Nobel senatrice a vita",
@@ -860,6 +885,19 @@
   ],
   "fonti": [
    "xvi-munerato"
+  ]
+ },
+ {
+  "anno": 2013,
+  "quando": "aprile",
+  "titolo": "La prima ministra di origine africana",
+  "testo": "Cécile Kyenge, oculista nata in Congo, entra nel governo Letta come ministra per l’Integrazione.",
+  "donne": [
+   "kyenge"
+  ],
+  "fonti": [
+   "bp-kyenge",
+   "gov-letta"
   ]
  },
  {
