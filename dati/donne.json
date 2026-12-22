@@ -9119,7 +9119,7 @@
   "id": "guerra",
   "nome": "Alessandra",
   "cognome": "Guerra",
-  "nascita": "1963",
+  "nascita": "1963-07-19",
   "vivente": true,
   "regione": "Friuli-Venezia Giulia",
   "ente": "Regione Friuli Venezia Giulia",
@@ -9133,20 +9133,23 @@
   ],
   "sintesi": "Presidente del Friuli Venezia Giulia a poco più di trent’anni.",
   "biografia": "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta. Dal 2001 al 2003 fu vicepresidente. Nel 2003 si candidò alla presidenza e perse contro Riccardo Illy. È giornalista, insegnante e storica dell’arte.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’anno di nascita è ricavato dall’età indicata dai giornali; il luogo non è ancora documentato. Nel curriculum si presenta come prima presidente di Regione in Italia: prima di lei ci furono Anna Nenna D’Antonio in Abruzzo e Fiorella Ghilardotti in Lombardia. Friulisera la chiama anche presidente del Consiglio regionale, ma guidava la giunta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’archivio del Ministero dell’Interno fa finire la presidenza il 23 ottobre 1995. Nel curriculum si presenta come prima presidente di Regione in Italia: prima di lei ci furono Anna Nenna D’Antonio in Abruzzo e Fiorella Ghilardotti in Lombardia. Friulisera la chiama anche presidente del Consiglio regionale, ma guidava la giunta.",
   "fonti": [
+   "min-reg-1994",
    "int-guerra",
    "mv-guerra",
    "fs-guerra"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "luogo": "Udine",
+  "nataIn": "Friuli-Venezia Giulia"
  },
  {
   "id": "cogo",
   "nome": "Margherita",
   "cognome": "Cogo",
-  "nascita": "",
+  "nascita": "1951-10-02",
   "vivente": true,
   "luogo": "Tione di Trento",
   "nataIn": "Trentino-Alto Adige",
@@ -9162,8 +9165,9 @@
   ],
   "sintesi": "Da insegnante a sindaca, poi prima presidente donna del Trentino-Alto Adige.",
   "biografia": "Insegnava materie letterarie. Nel 1985 entrò nel Consiglio comunale di Tione, di cui fu sindaca dal 1993. Alla guida della Regione lavorò alla riforma dello Statuto d’autonomia. Si dimise nel gennaio del 2002. Fu rieletta in Consiglio nel 2003 e nel 2008, e fu vicepresidente della Provincia di Trento.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La data di nascita non compare nelle fonti che abbiamo potuto leggere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’archivio del Ministero dell’Interno fa finire la presidenza il 27 dicembre 2001.",
   "fonti": [
+   "min-reg-1999",
    "tn-cogo",
    "dol-cogo"
   ],
@@ -9425,6 +9429,249 @@
    "tre-todde"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-todde-19690206",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pucci-elda",
+  "nome": "Elda",
+  "cognome": "Pucci",
+  "nascita": "1928-02-21",
+  "morte": "2005",
+  "luogo": "Trapani",
+  "nataIn": "Sicilia",
+  "regione": "Sicilia",
+  "ente": "Comune di Palermo",
+  "mandato": "Sindaca, dal 19 aprile 1983 al 13 aprile 1984",
+  "titolo": "sindaca di Palermo",
+  "gruppo": "Democrazia Cristiana, che poi lasciò",
+  "ruoli": [
+   "Sindaca",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Pediatra, visitava gratis i bambini dei quartieri poveri di Palermo.",
+  "biografia": "Si laureò in Medicina a Palermo nel 1951 e lavorò all’Ospedale dei Bambini. Fu la prima donna in Italia a presiedere un ordine provinciale dei medici. Da sindaca fece costituire il Comune parte civile in un processo contro la mafia. Il Consiglio comunale la sfiduciò dopo 359 giorni. Sedette al Parlamento europeo dal 1992 al 1994.",
+  "nota": "I primati sono indicati dall’Università di Palermo e dal Giornale di Sicilia. Della morte la scheda dell’archivio dà soltanto l’anno.",
+  "fonti": [
+   "unipa-pucci",
+   "iris-pucci",
+   "gds-pucci"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vincenzi",
+  "nome": "Marta",
+  "cognome": "Vincenzi",
+  "nascita": "1947-05-27",
+  "vivente": true,
+  "luogo": "Genova",
+  "nataIn": "Liguria",
+  "regione": "Liguria",
+  "ente": "Comune di Genova",
+  "mandato": "Sindaca, dal 2007 al 2012",
+  "titolo": "sindaca di Genova",
+  "gruppo": "Democratici di Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Figlia di un operaio dell’Ansaldo, fu la prima sindaca di Genova.",
+  "biografia": "Studiò con le borse di studio e si laureò in Filosofia. Guidò la Provincia di Genova per due mandati, dal 1993 al 2002, e nel 2004 andò al Parlamento europeo. Vinse le elezioni comunali al primo turno, il 28 maggio 2007, con il 51,2 per cento dei voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nel 2022 Primocanale la indicava come l’unica sindaca che Genova avesse avuto fino ad allora.",
+  "fonti": [
+   "min-2007",
+   "pc-vincenzi",
+   "cm-vincenzi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mancinelli",
+  "nome": "Valeria",
+  "cognome": "Mancinelli",
+  "nascita": "1955-03-13",
+  "vivente": true,
+  "luogo": "Ancona",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Comune di Ancona",
+  "mandato": "Sindaca, dal 2013 al 2023",
+  "titolo": "sindaca di Ancona",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Nel 2022 era l’unica donna alla guida di un capoluogo di regione.",
+  "biografia": "È avvocata amministrativista e ha presieduto diverse aziende municipalizzate. Arrivò alla candidatura con le primarie. Fu la prima donna eletta sindaca di Ancona e venne riconfermata nel 2018. A chi le chiedeva perché le sindache fossero così poche rispose che il primo scoglio è riuscire a candidarsi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2013",
+   "rc-mancinelli",
+   "esp-mancinelli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "raggi",
+  "nome": "Virginia",
+  "cognome": "Raggi",
+  "nascita": "1978-07-18",
+  "vivente": true,
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Lazio",
+  "ente": "Comune di Roma",
+  "mandato": "Sindaca, dal 2016 al 2021",
+  "titolo": "sindaca di Roma",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, nel 2016 fu la prima donna eletta sindaca di Roma.",
+  "biografia": "Laureata in Giurisprudenza a Roma Tre, si è occupata di diritto d’autore e nuove tecnologie. In Consiglio comunale seguì soprattutto scuola e ambiente. Vinse il ballottaggio con il 67,15 per cento dei voti. Si ricandidò nel 2021, senza arrivare al secondo turno.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-raggi",
+   "min-2016"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "appendino",
+  "nome": "Chiara",
+  "cognome": "Appendino",
+  "nascita": "1984-06-12",
+  "vivente": true,
+  "luogo": "Moncalieri",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Torino",
+  "mandato": "Sindaca, dal 2016 al 2021",
+  "titolo": "sindaca di Torino",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Sindaca",
+   "Deputata"
+  ],
+  "sintesi": "Sindaca di Torino a trentadue anni.",
+  "biografia": "Laureata in Economia internazionale, lavorò alla pianificazione finanziaria della Juventus e poi nell’azienda di famiglia. Entrò in Consiglio comunale nel 2011 e fu vicepresidente della commissione Bilancio. Nel 2021 non si ricandidò. Nel 2022 è stata eletta alla Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La prima sindaca di Torino fu Maria Magnani Noya, nel 1987.",
+  "fonti": [
+   "tre-appendino",
+   "min-2016"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "funaro",
+  "nome": "Sara",
+  "cognome": "Funaro",
+  "nascita": "1976-05-12",
+  "vivente": true,
+  "luogo": "Firenze",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Comune di Firenze",
+  "mandato": "Sindaca, dal 2024",
+  "titolo": "sindaca di Firenze",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Suo nonno Piero Bargellini era sindaco di Firenze durante l’alluvione del 1966.",
+  "biografia": "È psicologa e psicoterapeuta, e ha lavorato con persone migranti che avevano subito traumi. Da ragazza faceva volontariato con coetanei disabili. Dal 2014 è stata assessora comunale al welfare. È la prima donna alla guida di Palazzo Vecchio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "min-2024",
+   "agi-funaro",
+   "avv-sindache"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ferdinandi",
+  "nome": "Vittoria",
+  "cognome": "Ferdinandi",
+  "nascita": "1986-09-04",
+  "vivente": true,
+  "luogo": "Perugia",
+  "nataIn": "Umbria",
+  "regione": "Umbria",
+  "ente": "Comune di Perugia",
+  "mandato": "Sindaca, dal 2024",
+  "titolo": "sindaca di Perugia",
+  "gruppo": "Civica, sostenuta dal centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Aprì un ristorante dove lavorano persone con disturbi psichiatrici.",
+  "biografia": "È laureata in Psicologia clinica e in Filosofia politica. Il ristorante, nato nel 2019 nel centro di Perugia, si chiama Numero zero. Per quel progetto il presidente Mattarella l’ha nominata Cavaliera al merito della Repubblica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "min-2024",
+   "post-ferdinandi",
+   "int-ferdinandi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "forte",
+  "nome": "Marialuisa",
+  "cognome": "Forte",
+  "nascita": "1963-03-22",
+  "vivente": true,
+  "luogo": "Campobasso",
+  "nataIn": "Molise",
+  "regione": "Molise",
+  "ente": "Comune di Campobasso",
+  "mandato": "Sindaca, dal 2024",
+  "titolo": "sindaca di Campobasso",
+  "gruppo": "Civica, sostenuta dal centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Dirigente scolastica, è la prima sindaca di Campobasso.",
+  "biografia": "Racconta di essere cresciuta negli anni del femminismo e di averne tenuto lo sguardo: pensa a una città inclusiva e accogliente. Fra i suoi impegni ha messo l’ascolto delle persone più fragili.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da Avvenire. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "min-2024",
+   "avv-sindache"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "salis",
+  "nome": "Silvia",
+  "cognome": "Salis",
+  "nascita": "1985-09-17",
+  "vivente": true,
+  "luogo": "Genova",
+  "nataIn": "Liguria",
+  "regione": "Liguria",
+  "ente": "Comune di Genova",
+  "mandato": "Sindaca, dal 2025",
+  "titolo": "sindaca di Genova",
+  "gruppo": "Civica, sostenuta dal centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Lanciatrice di martello, partecipò alle Olimpiadi di Pechino e di Londra.",
+  "biografia": "Ha vinto dieci titoli italiani e ha smesso di gareggiare nel 2016, per un infortunio. È stata dirigente dell’atletica leggera e dal 2021 vicepresidente del Coni. Suo padre era custode di un impianto sportivo di Genova. Si è candidata senza esperienze amministrative.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "min-2025",
+   "post-salis",
+   "agi-salis"
+  ],
   "raccolta": "locali",
   "stato": "dati-verificati"
  }

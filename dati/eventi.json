@@ -450,6 +450,19 @@
   ]
  },
  {
+  "anno": 1983,
+  "quando": "19 aprile",
+  "titolo": "Palermo ha una sindaca",
+  "testo": "Elda Pucci, pediatra, guida la città per 359 giorni.",
+  "donne": [
+   "pucci-elda"
+  ],
+  "fonti": [
+   "unipa-pucci",
+   "gds-pucci"
+  ]
+ },
+ {
   "anno": 1987,
   "quando": "Giugno",
   "titolo": "“Le donne hanno vinto”",
@@ -491,6 +504,18 @@
   ],
   "fonti": [
    "ddl-350"
+  ]
+ },
+ {
+  "anno": 1987,
+  "quando": "20 luglio",
+  "titolo": "Torino ha una sindaca",
+  "testo": "Maria Magnani Noya è la prima donna a guidare la città.",
+  "donne": [
+   "magnani-noya"
+  ],
+  "fonti": [
+   "mt-sindache"
   ]
  },
  {
@@ -571,6 +596,21 @@
   ]
  },
  {
+  "anno": 2016,
+  "quando": "giugno",
+  "titolo": "Roma e Torino eleggono due sindache",
+  "testo": "Virginia Raggi è la prima donna alla guida della capitale. A Torino vince Chiara Appendino.",
+  "donne": [
+   "raggi",
+   "appendino"
+  ],
+  "fonti": [
+   "tre-raggi",
+   "tre-appendino",
+   "min-2016"
+  ]
+ },
+ {
   "anno": 2018,
   "quando": "24 marzo",
   "titolo": "Una donna alla presidenza del Senato",
@@ -621,6 +661,22 @@
   "fonti": [
    "tre-todde",
    "um-proietti"
+  ]
+ },
+ {
+  "anno": 2024,
+  "quando": "giugno",
+  "titolo": "Tre sindache nei capoluoghi di regione",
+  "testo": "Firenze, Perugia e Campobasso scelgono Sara Funaro, Vittoria Ferdinandi e Marialuisa Forte. L’anno prima, finito il mandato di Valeria Mancinelli ad Ancona, non ce n’era nessuna.",
+  "donne": [
+   "funaro",
+   "ferdinandi",
+   "forte"
+  ],
+  "fonti": [
+   "min-2024",
+   "min-2023",
+   "avv-sindache"
   ]
  }
 ]
