@@ -301,12 +301,32 @@
   ]
  },
  {
+  "anno": 1950,
+  "quando": "21 ottobre",
+  "titolo": "La riforma agraria",
+  "testo": "Il governo può espropriare e trasformare terre in alcune zone del Paese. Le sceglie entro giugno dell’anno dopo.",
+  "donne": [],
+  "fonti": [
+   "l-841"
+  ]
+ },
+ {
   "anno": 1951,
   "quando": "",
   "titolo": "La prima donna in un governo della Repubblica",
   "testo": "Angela Maria Guidi Cingolani è nominata sottosegretaria all’Industria e al Commercio.",
   "donne": [
    "guidi-cingolani"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1951,
+  "quando": "",
+  "titolo": "Un’italiana nella Corea in guerra",
+  "testo": "Elisabetta Gallo parte con una commissione internazionale di donne. Al ritorno gira l’Italia per raccogliere cibo per i bambini coreani.",
+  "donne": [
+   "gallo"
   ],
   "fonti": []
  },
@@ -483,6 +503,16 @@
   "fonti": []
  },
  {
+  "anno": 1972,
+  "quando": "15 dicembre",
+  "titolo": "Si può rifiutare il fucile",
+  "testo": "Chi è contrario alle armi per motivi di coscienza può chiedere il servizio civile. Dura otto mesi più della leva.",
+  "donne": [],
+  "fonti": [
+   "l-772"
+  ]
+ },
+ {
   "anno": 1973,
   "quando": "18 e 19 novembre",
   "titolo": "Una sindaca nel paese di Carlo Levi",
@@ -504,6 +534,16 @@
   ],
   "fonti": [
    "l-famiglia"
+  ]
+ },
+ {
+  "anno": 1975,
+  "quando": "26 luglio",
+  "titolo": "Nuove regole per le carceri",
+  "testo": "La legge chiede un trattamento umano, rispettoso della dignità della persona e senza discriminazioni.",
+  "donne": [],
+  "fonti": [
+   "l-354"
   ]
  },
  {
@@ -531,6 +571,17 @@
    "doc-falcucci",
    "ee-falcucci-franca"
   ]
+ },
+ {
+  "anno": 1976,
+  "quando": "",
+  "titolo": "La diossina a Seveso",
+  "testo": "Una nube tossica esce dalla fabbrica Icmesa. Laura Conti, medica e consigliera regionale, la racconta in due libri. Susanna Agnelli fa parte della commissione d’inchiesta.",
+  "donne": [
+   "conti-laura",
+   "agnelli"
+  ],
+  "fonti": []
  },
  {
   "anno": 1976,
@@ -562,6 +613,29 @@
   ],
   "fonti": [
    "l-parita"
+  ]
+ },
+ {
+  "anno": 1978,
+  "quando": "",
+  "titolo": "Una giurata al processo alle Brigate Rosse",
+  "testo": "A Torino più di cento cittadini hanno rinunciato a fare i giurati. Adelaide Aglietta è sorteggiata, accetta e rifiuta la scorta.",
+  "donne": [
+   "aglietta"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1978,
+  "quando": "13 maggio",
+  "titolo": "La legge che chiude i manicomi",
+  "testo": "Le cure psichiatriche diventano di regola volontarie e non si possono costruire altri ospedali psichiatrici. Alla Camera siede la psichiatra Vanda Milano. Franca Ongaro Basaglia, che aveva raccontato la vita dei ricoverati, entrerà poi in Senato.",
+  "donne": [
+   "milano",
+   "ongaro-basaglia"
+  ],
+  "fonti": [
+   "l-180"
   ]
  },
  {
@@ -613,6 +687,20 @@
   ]
  },
  {
+  "anno": 1979,
+  "quando": "",
+  "titolo": "Il Parlamento europeo si elegge",
+  "testo": "Per la prima volta lo scelgono i cittadini. Fra le italiane elette ci sono Maria Luisa Cassanmagnago, Paola Gaiotti De Biase e Maria Antonietta Macciocchi.",
+  "donne": [
+   "cassanmagnago",
+   "gaiotti-de-biase",
+   "macciocchi"
+  ],
+  "fonti": [
+   "l-150-77"
+  ]
+ },
+ {
   "anno": 1981,
   "quando": "5 agosto",
   "titolo": "Fine del delitto d’onore",
@@ -661,6 +749,26 @@
  },
  {
   "anno": 1982,
+  "quando": "3 maggio",
+  "titolo": "La mezzadria può diventare affitto",
+  "testo": "Basta che lo chieda una delle due parti. E chi affitta un terreno per coltivarlo ha un contratto di almeno quindici anni.",
+  "donne": [],
+  "fonti": [
+   "l-203"
+  ]
+ },
+ {
+  "anno": 1982,
+  "quando": "13 settembre",
+  "titolo": "La mafia nel codice penale",
+  "testo": "Far parte di un’associazione mafiosa diventa un reato a sé: è l’articolo 416-bis.",
+  "donne": [],
+  "fonti": [
+   "l-646"
+  ]
+ },
+ {
+  "anno": 1982,
   "quando": "Dicembre",
   "titolo": "Una ministra all’Istruzione",
   "testo": "Franca Falcucci prende la guida della scuola italiana e la tiene fino al 1987.",
@@ -694,6 +802,18 @@
   ],
   "fonti": [
    "l-184"
+  ]
+ },
+ {
+  "anno": 1986,
+  "quando": "8 luglio",
+  "titolo": "Nasce il ministero dell’Ambiente",
+  "testo": "Deve proteggere le risorse naturali dall’inquinamento. Con i governi Goria e De Mita la sottosegretaria sarà Anna Gabriella Ceccatelli.",
+  "donne": [
+   "ceccatelli"
+  ],
+  "fonti": [
+   "l-349"
   ]
  },
  {
@@ -779,6 +899,26 @@
   ]
  },
  {
+  "anno": 1988,
+  "quando": "Maggio",
+  "titolo": "Una cicogna a Montecitorio",
+  "testo": "L’ha uccisa un cacciatore. Gloria Grosso la mostra in Aula e chiede di abolire la caccia.",
+  "donne": [
+   "grosso"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1988,
+  "quando": "",
+  "titolo": "I parenti delle vittime di Ustica si uniscono",
+  "testo": "Erano ottantuno, sull’aereo caduto il 27 giugno 1980. Daria Bonfietti, che perse il fratello, guida l’associazione.",
+  "donne": [
+   "bonfietti"
+  ],
+  "fonti": []
+ },
+ {
   "anno": 1989,
   "quando": "25 luglio",
   "titolo": "Sei votazioni per una sindaca",
@@ -789,6 +929,16 @@
   "fonti": [
    "gp-colla"
   ]
+ },
+ {
+  "anno": 1990,
+  "quando": "",
+  "titolo": "Sei pacifisti a Baghdad",
+  "testo": "Chiara Ingrao è fra loro, come interprete. Chiedono il rilascio degli ostaggi e tornano con settanta italiani liberi.",
+  "donne": [
+   "ingrao"
+  ],
+  "fonti": []
  },
  {
   "anno": 1991,
@@ -825,6 +975,38 @@
   "fonti": [
    "enpa-281",
    "dog-281"
+  ]
+ },
+ {
+  "anno": 1991,
+  "quando": "6 dicembre",
+  "titolo": "Una legge per parchi e riserve",
+  "testo": "Fissa le regole per istituire e gestire le aree naturali protette.",
+  "donne": [],
+  "fonti": [
+   "l-394"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "5 febbraio",
+  "titolo": "La legge 104",
+  "testo": "La Repubblica si impegna a garantire dignità, autonomia e integrazione alle persone con disabilità, in famiglia, a scuola e al lavoro.",
+  "donne": [],
+  "fonti": [
+   "l-104"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "11 febbraio",
+  "titolo": "Nuove regole per la caccia",
+  "testo": "La fauna selvatica è patrimonio dello Stato. Si può cacciare solo se non ne mette a rischio la conservazione. Alla legge lavora Annamaria Procacci.",
+  "donne": [
+   "procacci"
+  ],
+  "fonti": [
+   "l-157"
   ]
  },
  {
@@ -905,6 +1087,16 @@
  },
  {
   "anno": 1994,
+  "quando": "",
+  "titolo": "Una ministra per l’agricoltura",
+  "testo": "Adriana Poli Bortone guida le Risorse agricole nel primo governo Berlusconi.",
+  "donne": [
+   "poli-bortone"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1994,
   "quando": "8 settembre",
   "titolo": "Una presidente per l’Antimafia",
   "testo": "La Commissione parlamentare che indaga sulla mafia è affidata a Tiziana Parenti, magistrata. La guida fino al 1996.",
@@ -942,6 +1134,16 @@
  },
  {
   "anno": 1996,
+  "quando": "7 marzo",
+  "titolo": "Case e terreni tolti alla mafia",
+  "testo": "I beni confiscati possono passare ai Comuni, per scopi sociali: li usano associazioni, cooperative, comunità.",
+  "donne": [],
+  "fonti": [
+   "l-109"
+  ]
+ },
+ {
+  "anno": 1996,
   "quando": "4 novembre",
   "titolo": "La prima giudice costituzionale",
   "testo": "Il presidente Scalfaro nomina Fernanda Contri. La Corte lavorava da quarant’anni e i giudici erano sempre stati uomini.",
@@ -968,6 +1170,16 @@
  },
  {
   "anno": 1997,
+  "quando": "29 ottobre",
+  "titolo": "L’Italia vieta le mine antipersona",
+  "testo": "Non si possono più usare, fabbricare né vendere.",
+  "donne": [],
+  "fonti": [
+   "l-374"
+  ]
+ },
+ {
+  "anno": 1997,
   "quando": "23 dicembre",
   "titolo": "Una commissione di deputati e senatori per l’infanzia",
   "testo": "La legge la istituisce insieme a un Osservatorio nazionale. Venti componenti vengono dalla Camera e venti dal Senato.",
@@ -986,6 +1198,18 @@
   ],
   "fonti": [
    "im-malavenda"
+  ]
+ },
+ {
+  "anno": 1998,
+  "quando": "8 luglio",
+  "titolo": "L’obiezione di coscienza diventa un diritto",
+  "testo": "Chi rifiuta le armi fa il servizio civile. La relatrice alla Camera è Francesca Chiavacci.",
+  "donne": [
+   "chiavacci"
+  ],
+  "fonti": [
+   "l-230"
   ]
  },
  {
@@ -1013,6 +1237,16 @@
   "fonti": [
    "cam-scirea",
    "lav-burani"
+  ]
+ },
+ {
+  "anno": 1999,
+  "quando": "12 luglio",
+  "titolo": "La Corte penale internazionale",
+  "testo": "L’Italia ratifica lo statuto adottato a Roma l’anno prima.",
+  "donne": [],
+  "fonti": [
+   "l-232"
   ]
  },
  {
@@ -1108,6 +1342,16 @@
  },
  {
   "anno": 2011,
+  "quando": "21 aprile",
+  "titolo": "Madri in carcere con i figli piccoli",
+  "testo": "La legge limita la custodia in carcere per chi ha figli fino a sei anni e prevede case famiglia protette.",
+  "donne": [],
+  "fonti": [
+   "l-62"
+  ]
+ },
+ {
+  "anno": 2011,
   "quando": "12 luglio",
   "titolo": "Un terzo dei posti nei consigli di amministrazione",
   "testo": "Nelle società quotate in borsa il genere meno rappresentato deve avere almeno un terzo degli amministratori.",
@@ -1176,6 +1420,18 @@
  },
  {
   "anno": 2013,
+  "quando": "14 gennaio",
+  "titolo": "La legge sull’olio",
+  "testo": "L’origine deve essere scritta in modo chiaro sulla bottiglia. La legge porta il nome di Colomba Mongiello.",
+  "donne": [
+   "mongiello"
+  ],
+  "fonti": [
+   "l-9"
+  ]
+ },
+ {
+  "anno": 2013,
   "quando": "aprile",
   "titolo": "La prima ministra di origine africana",
   "testo": "Cécile Kyenge, oculista nata in Congo, entra nel governo Letta come ministra per l’Integrazione.",
@@ -1198,6 +1454,16 @@
   ]
  },
  {
+  "anno": 2014,
+  "quando": "Novembre",
+  "titolo": "Da ministra degli Esteri a Bruxelles",
+  "testo": "Federica Mogherini diventa Alta rappresentante dell’Unione europea per gli affari esteri. Resterà cinque anni.",
+  "donne": [
+   "mogherini"
+  ],
+  "fonti": []
+ },
+ {
   "anno": 2016,
   "quando": "giugno",
   "titolo": "Roma e Torino eleggono due sindache",
@@ -1210,6 +1476,28 @@
    "tre-raggi",
    "tre-appendino",
    "min-2016"
+  ]
+ },
+ {
+  "anno": 2016,
+  "quando": "29 ottobre",
+  "titolo": "Pene più dure per i caporali",
+  "testo": "Rischia il carcere chi recluta lavoratori da sfruttare, e anche chi li impiega.",
+  "donne": [],
+  "fonti": [
+   "l-199"
+  ]
+ },
+ {
+  "anno": 2017,
+  "quando": "22 dicembre",
+  "titolo": "Decidere sulle proprie cure",
+  "testo": "Nessuna cura può cominciare senza consenso, salvo i casi previsti dalla legge. E si può scrivere in anticipo quali cure si vogliono. In Senato ci lavora Emilia Grazia De Biasi.",
+  "donne": [
+   "de-biasi"
+  ],
+  "fonti": [
+   "l-219"
   ]
  },
  {
@@ -1236,6 +1524,16 @@
  },
  {
   "anno": 2019,
+  "quando": "Settembre",
+  "titolo": "Una sindacalista all’Agricoltura",
+  "testo": "Teresa Bellanova diventa ministra. Aveva cominciato a lavorare da adolescente e coordinato le donne della Federbraccianti in Puglia.",
+  "donne": [
+   "bellanova"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 2019,
   "quando": "",
   "titolo": "La Corte costituzionale ha una presidente",
   "testo": "I giudici eleggono Marta Cartabia: è la prima volta per una donna. Nel 2005 Fernanda Contri aveva già presieduto un’udienza, perché era la giudice più anziana.",
@@ -1249,6 +1547,18 @@
   ]
  },
  {
+  "anno": 2021,
+  "quando": "10 novembre",
+  "titolo": "Una legge per le malattie rare",
+  "testo": "Vuole le stesse cure e gli stessi farmaci in tutte le regioni. Paola Binetti ha guidato i parlamentari impegnati su questo tema.",
+  "donne": [
+   "binetti"
+  ],
+  "fonti": [
+   "l-175"
+  ]
+ },
+ {
   "anno": 2022,
   "quando": "18 gennaio",
   "titolo": "Un’italiana alla vicepresidenza di Strasburgo",
@@ -1258,6 +1568,16 @@
   ],
   "fonti": [
    "xvi-picierno2"
+  ]
+ },
+ {
+  "anno": 2022,
+  "quando": "11 febbraio",
+  "titolo": "L’ambiente nella Costituzione",
+  "testo": "La Repubblica tutela l’ambiente, la biodiversità e gli ecosistemi, “anche nell’interesse delle future generazioni”.",
+  "donne": [],
+  "fonti": [
+   "l-1-22"
   ]
  },
  {
