@@ -20462,5 +20462,462 @@
   "camera": "https://storia.camera.it/deputato/elena-maccanti-19710205",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "comaroli",
+  "nome": "Silvana Andreina",
+  "cognome": "Comaroli",
+  "nascita": "1967-03-27",
+  "vivente": true,
+  "luogo": "Soncino",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2008 al 2013 e dal 2018. Senato, dal 2013 al 2018",
+  "gruppo": "Lega Nord, poi Lega",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Al Senato fu segretaria della commissione Bilancio per quasi cinque anni.",
+  "biografia": "Laureata in economia e commercio, lavorava come responsabile amministrativa. Nella prima legislatura entrò in commissione Finanze e tenne i conti del suo gruppo. Propose di usare meglio gli edifici occupati dagli uffici dello Stato e di garantire che chi risponde ai consumatori parli un italiano comprensibile. Tornata alla Camera nel 2018, fu per quattro anni segretaria di presidenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25531",
+   "ddl-36542",
+   "ddl-35738"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvana-andreina-comaroli-19670327",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pastore",
+  "nome": "Maria Piera",
+  "cognome": "Pastore",
+  "nascita": "1959-02-27",
+  "vivente": true,
+  "luogo": "Borgomanero",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Fu segretaria del comitato parlamentare che controlla i servizi segreti.",
+  "biografia": "Laureata in giurisprudenza, lavorava per il partito. Tenne quell’incarico dall’aprile del 2010 al gennaio del 2011. In commissione Affari costituzionali seguì le riforme dello Stato. Con altri colleghi propose di cambiare l’articolo della Costituzione che regola la nascita e la soppressione delle province. Nel 2012 presentò modifiche all’organizzazione dell’Autorità garante per l’infanzia, creata l’anno prima.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-37136",
+   "ddl-38313"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-piera-pastore-19590227",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gatti",
+  "nome": "Maria Grazia",
+  "cognome": "Gatti",
+  "nascita": "1956-09-19",
+  "vivente": true,
+  "luogo": "Isola del Liri",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2008 al 2013. Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Sindacalista, si occupò delle dimissioni fatte firmare in bianco.",
+  "biografia": "Laureata in scienze dell’informazione, fu eletta in Toscana. Nel 2010 propose regole precise per firmare la lettera di dimissioni, così che nessuno potesse farla sottoscrivere in anticipo. Un altro suo testo riguardava le visite mediche prima dell’assunzione e chi non è più idoneo alla propria mansione. Al Senato lavorò nelle commissioni Lavoro e Agricoltura e in quella che controlla gli enti di previdenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25495",
+   "ddl-35275",
+   "ddl-35409"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-grazia-gatti-19560919",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "coscia",
+  "nome": "Maria",
+  "cognome": "Coscia",
+  "nascita": "1948-02-01",
+  "morte": "2019-11-08",
+  "luogo": "Altavilla Irpina",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Fu assessora alla Scuola di Roma per sette anni.",
+  "biografia": "Laureata in psicologia, cominciò nel mondo cattolico e passò poi al Pci. Fu dirigente pubblica, consigliera comunale e assessora con Walter Veltroni. In quegli anni, ricordò una collega di partito, la rete comunale dei servizi per l’infanzia raddoppiò. Alla Camera restò sempre in commissione Cultura. Nel 2009 propose di insegnare in classe la Costituzione e l’inno di Mameli. Dopo la sua morte il Campidoglio approvò una mozione per intitolarle una scuola.",
+  "fonti": [
+   "post-coscia",
+   "rt-coscia",
+   "leggo-coscia",
+   "ddl-33154"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-coscia-19480201",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "murer",
+  "nome": "Delia",
+  "cognome": "Murer",
+  "nascita": "1955-01-25",
+  "vivente": true,
+  "luogo": "Falcade",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Era stata assessora alle Politiche sociali di Venezia.",
+  "biografia": "Alla Camera fece parte per dieci anni della commissione Affari sociali. Propose di dare regole al mestiere del mediatore interculturale, e di creare un comitato nazionale sulla violenza di genere. Un suo testo riguardava le valli da pesca della laguna di Venezia e di quella di Marano e Grado. Nel febbraio del 2017 passò ad Articolo 1 e fu vicepresidente del gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-35514",
+   "ddl-38708",
+   "ddl-36818"
+  ],
+  "camera": "https://storia.camera.it/deputato/delia-murer-19550125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sbrollini",
+  "nome": "Daniela",
+  "cognome": "Sbrollini",
+  "nascita": "1971-09-30",
+  "vivente": true,
+  "luogo": "Latiano",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2008 al 2018. Senato, dal 2018",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Firmò una proposta per inserire lo sport nella Costituzione.",
+  "biografia": "Lavorava per l’associazione dei Comuni del Veneto e fu eletta in quella regione. Alla Camera fu vicepresidente della commissione Affari sociali dal 2013 al 2018. Al Senato segue lo sport per il suo partito e ha proposto sconti fiscali per chi si iscrive in palestra o in piscina. Dal 2022 al 2025 è stata vicepresidente della commissione Sanità e lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25402",
+   "amb-sbrollini"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-sbrollini-19710930",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "albini",
+  "nome": "Tea",
+  "cognome": "Albini",
+  "nascita": "1950-10-23",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2011 al 2013 e dal 2014 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Fu assessora a Firenze con il sindaco Leonardo Domenici.",
+  "biografia": "Diplomata all’istituto tecnico commerciale, veniva dal Pci. Entrò alla Camera due volte a legislatura cominciata, nel giugno del 2011 e nel maggio del 2014. Lavorò nelle commissioni Finanze e Bilancio. Nel 2012 propose agevolazioni fiscali per le spese dei funerali. Lasciato il Parlamento, ha continuato a dire la sua sulla politica della città, dalle primarie al degrado delle periferie.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "naz-albini",
+   "naz-albini2",
+   "ddl-38203"
+  ],
+  "camera": "https://storia.camera.it/deputato/tea-albini-19501023",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cenni",
+  "nome": "Susanna",
+  "cognome": "Cenni",
+  "nascita": "1963-04-17",
+  "vivente": true,
+  "luogo": "Monteroni d’Arbia",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2008 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "È la prima firmataria della legge che protegge le varietà agricole e le razze a rischio di scomparsa.",
+  "biografia": "Diplomata all’istituto tecnico commerciale, era un’amministratrice locale. Presentò il testo una prima volta nel 2009 e poi nel 2013. Disse che era nato con l’aiuto delle Regioni, delle associazioni e degli “agricoltori custodi”. È diventato legge il 1º dicembre 2015: prevede un’anagrafe nazionale, una rete e un portale. Aveva proposto anche di tutelare le strade bianche e una giornata dedicata al mondo contadino. Dal 2018 al 2022 fu vicepresidente della commissione Agricoltura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-348",
+   "meteo-cenni",
+   "ddl-34247",
+   "ddl-37042",
+   "ddl-37621"
+  ],
+  "camera": "https://storia.camera.it/deputato/susanna-cenni-19630417",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "miotto",
+  "nome": "Anna Margherita",
+  "cognome": "Miotto",
+  "nascita": "1948-01-16",
+  "vivente": true,
+  "luogo": "Piove di Sacco",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di permettere il trapianto di una parte di polmone fra persone viventi.",
+  "biografia": "Era funzionaria comunale. Il suo testo, del luglio 2011, fu unito ad altri sullo stesso argomento: comprendeva anche pancreas e intestino. Per due legislature fece parte della commissione Affari sociali. Chiese di impiegare gli anziani in attività utili alla collettività e regole a favore di chi lavora e assiste un familiare con una grave disabilità. Dal 2013 al 2018 fu segretaria di presidenza della Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-37132",
+   "ddl-36553",
+   "ddl-31835"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-margherita-miotto-19480116",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gnecchi",
+  "nome": "Marialuisa",
+  "cognome": "Gnecchi",
+  "nascita": "1953-06-04",
+  "vivente": true,
+  "luogo": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2008 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Dal dicembre 2019 al giugno 2023 fu vicepresidente dell’Inps.",
+  "biografia": "Era stata vicepresidente della Provincia di Bolzano e della Regione Trentino-Alto Adige. Alla Camera restò dieci anni in commissione Lavoro e si occupò soprattutto di pensioni: quelle di reversibilità, quelle di chi ha versato i contributi in più casse, l’adeguamento al costo della vita. Nel 2011 propose anche misure contro la violenza sulle donne e sui minori.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "inps-gnecchi",
+   "tb-gnecchi",
+   "ddl-36324",
+   "ddl-36107",
+   "ddl-35062",
+   "ddl-36363"
+  ],
+  "camera": "https://storia.camera.it/deputato/marialuisa-gnecchi-19530604",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marchioni",
+  "nome": "Elisa",
+  "cognome": "Marchioni",
+  "nascita": "1966-10-15",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista di Rimini, si occupò di turismo e di banche del tempo.",
+  "biografia": "Laureata in filosofia, entrò nella commissione che segue commercio e turismo. Propose aiuti per chi non può permettersi le vacanze e fondi per rinnovare gli alberghi. Le banche del tempo, dove ci si scambiano ore di lavoro invece di denaro, avrebbero dovuto ricevere un sostegno pubblico. Nel 2012 presentò un testo per valorizzare il premio giornalistico intitolato a Ilaria Alpi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ddl-37298",
+   "ddl-37248",
+   "ddl-35181",
+   "ddl-38385"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisa-marchioni-19661015",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-pasquale",
+  "nome": "Rosa",
+  "cognome": "De Pasquale",
+  "nascita": "1957-08-27",
+  "vivente": true,
+  "luogo": "Salò",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Nel 2015 guidava il dipartimento del ministero che si occupa di scuola.",
+  "biografia": "Laureata in giurisprudenza e dirigente pubblica, fu eletta in Toscana. In commissione Cultura propose di dare più autonomia alle scuole statali e nuove regole per assumere e formare gli insegnanti. Con Dario Franceschini chiese nel 2011 che “Fratelli d’Italia” fosse riconosciuto come inno nazionale. L’anno dopo firmò un testo per i settecento anni dalla nascita di Giovanni Boccaccio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tds-depasquale",
+   "ddl-31997",
+   "ddl-31884",
+   "ddl-36848",
+   "ddl-38574"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-de-pasquale-19570827",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nirenstein",
+  "nome": "Fiamma",
+  "cognome": "Nirenstein",
+  "nascita": "1945-12-18",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Inviata in Medio Oriente, fu vicepresidente della commissione Esteri.",
+  "biografia": "Laureata in Storia moderna, scrisse per “Paese Sera”, “L’Europeo”, “L’Espresso”, “Epoca” e “Panorama”. Fra il 1993 e il 1994 diresse l’Istituto italiano di cultura a Tel Aviv. Poi raccontò la regione per “La Stampa” e, dal 2006, per “Il Giornale”. Fu eletta in Liguria. Finito il mandato si trasferì in Israele e ne prese la cittadinanza. Nell’agosto del 2015 fu scelta come ambasciatrice di Israele a Roma, ma dopo alcuni mesi rinunciò.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-nirenstein",
+   "pan-nirenstein",
+   "blitz-nirenstein"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sbai",
+  "nome": "Souad",
+  "cognome": "Sbai",
+  "nascita": "1961-02-05",
+  "vivente": true,
+  "luogo": "Settat, Marocco",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Popolo della libertà",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedeva l’Acmid, l’associazione delle donne marocchine in Italia.",
+  "biografia": "Giornalista, laureata in lettere, ha un dottorato in diritto comparato. Fu eletta in Puglia e fu segretaria della commissione Affari costituzionali per quasi tutta la legislatura. L’associazione aiuta le immigrate contro la violenza e le accompagna con programmi culturali e professionali. Da deputata propose di vietare burqa e niqab: il testo arrivò in Aula. Chiese anche una consulta permanente per l’immigrazione e nuove regole sulla cittadinanza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ccme-sbai",
+   "ddl-33661",
+   "ddl-33124",
+   "ddl-34489"
+  ],
+  "camera": "https://storia.camera.it/deputato/souad-sbai-19610205",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mosca",
+  "nome": "Alessia Maria",
+  "cognome": "Mosca",
+  "nascita": "1975-05-23",
+  "vivente": true,
+  "luogo": "Monza",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2008 al 2014",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Porta il suo nome la legge che riserva alle donne una parte dei posti ai vertici delle società quotate.",
+  "biografia": "Ricercatrice, con un dottorato, presentò il testo nel novembre del 2009. L’altra firma è quella di Lella Golfo, eletta con il Popolo della libertà. Fu approvato il 28 giugno 2011. In dieci anni le donne nei consigli di amministrazione passarono dal 7 a quasi il 40 per cento. Propose regole simili per giunte e consigli degli enti locali. Fu segretaria della commissione Lavoro. Nel 2014 il suo partito la mise in testa alla lista per le europee e a giugno lasciò la Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "sole-golfomosca",
+   "aff-mosca",
+   "ddl-35527"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessia-maria-mosca-19750523",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zamparutti",
+  "nome": "Elisabetta",
+  "cognome": "Zamparutti",
+  "nascita": "1964-10-01",
+  "vivente": true,
+  "luogo": "Cermes",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2008 al 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata"
+  ],
+  "sintesi": "Nel 1993 fu tra i fondatori di Nessuno tocchi Caino, che lavora contro la pena di morte.",
+  "biografia": "Laureata in giurisprudenza, dal 2003 è la tesoriera dell’associazione. Lo era anche dei Radicali italiani quando fu eletta in Basilicata, nelle liste del Partito Democratico. In commissione Ambiente propose più strade pedonali e una tassa sui combustibili fossili. Un altro testo voleva aiutare i circhi a fare spettacoli senza animali. Rappresentò poi l’Italia nel comitato del Consiglio d’Europa che ispeziona le carceri per prevenire la tortura: il secondo mandato finì nel dicembre del 2023.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "hoc-zamparutti",
+   "hoc-chi",
+   "ddl-32009",
+   "ddl-35124",
+   "ddl-35121"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-zamparutti-19641001",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "repetti",
+  "nome": "Manuela",
+  "cognome": "Repetti",
+  "nascita": "1966-12-17",
+  "vivente": true,
+  "luogo": "Novi Ligure",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2008 al 2013. Senato, dal 2013 al 2018",
+  "gruppo": "Popolo della libertà, poi Forza Italia e Ala",
+  "ruoli": [
+   "Sedicesima legislatura (2008–2013)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Imprenditrice immobiliare, passò dalla Camera al Senato nel 2013.",
+  "biografia": "Laureata in lingue e letterature straniere, alla Camera lavorò nelle commissioni Giustizia ed Esteri. Nel giugno del 2012 propose di cambiare le regole dell’Imu, l’imposta sugli immobili. Al Senato cambiò più volte commissione, dagli Affari costituzionali al Bilancio e all’Ambiente. Lasciò il gruppo di Forza Italia nel marzo del 2015.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-25416",
+   "ddl-38582"
+  ],
+  "camera": "https://storia.camera.it/deputato/manuela-repetti-19661217",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

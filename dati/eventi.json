@@ -1355,7 +1355,9 @@
   "quando": "12 luglio",
   "titolo": "Un terzo dei posti nei consigli di amministrazione",
   "testo": "Nelle società quotate in borsa il genere meno rappresentato deve avere almeno un terzo degli amministratori.",
-  "donne": [],
+  "donne": [
+   "mosca"
+  ],
   "fonti": [
    "l-120"
   ]
@@ -1462,6 +1464,18 @@
    "mogherini"
   ],
   "fonti": []
+ },
+ {
+  "anno": 2015,
+  "quando": "1º dicembre",
+  "titolo": "Una legge per le varietà antiche",
+  "testo": "Nasce l’anagrafe nazionale della biodiversità agricola e alimentare. La prima firma è di Susanna Cenni.",
+  "donne": [
+   "cenni"
+  ],
+  "fonti": [
+   "cam-348"
+  ]
  },
  {
   "anno": 2016,
