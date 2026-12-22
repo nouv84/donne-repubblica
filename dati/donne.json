@@ -7673,5 +7673,134 @@
   "camera": "https://storia.camera.it/deputato/giovanna-maria-tealdi-19420811",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "alberici",
+  "nome": "Aureliana",
+  "cognome": "Alberici",
+  "nascita": "1941-09-16",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 1987 al 1996",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Ha lavorato perché si possa tornare a studiare a ogni età.",
+  "biografia": "Professoressa di Educazione degli adulti a Roma Tre, fu senatrice per tre legislature. Nel 1988 intervenne in aula sulla nascita del ministero dell’Università e sui tagli alla scuola. Nel 2011 fondò la Ruiap, la rete delle università italiane per l’apprendimento permanente, e la guidò fino al 2015.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello del 1988.",
+  "fonti": [
+   "senato-29",
+   "epale-11",
+   "ddl-350",
+   "unita-881007"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "angeloni",
+  "nome": "Luana",
+  "cognome": "Angeloni",
+  "nascita": "1952-03-13",
+  "vivente": true,
+  "luogo": "Monterado",
+  "regione": "Marche",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 1996",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante marchigiana, dopo il Parlamento fu sindaca di Senigallia.",
+  "biografia": "Alla Camera restò per cinque anni nella Commissione Ambiente, territorio e lavori pubblici. Nello stesso periodo entrò nella commissione per le questioni regionali, dove continuò a lavorare da senatrice.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Non abbiamo ancora letto una fonte ufficiale con le date del suo mandato da sindaca.",
+  "fonti": [
+   "senato-83",
+   "car-cinciari"
+  ],
+  "camera": "https://storia.camera.it/deputato/luana-angeloni-19520313",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "callari-galli",
+  "nome": "Matilde",
+  "cognome": "Callari Galli",
+  "nascita": "1934-07-23",
+  "vivente": true,
+  "luogo": "Terracina",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Antropologa, studiava le differenze fra le culture e fra i sessi.",
+  "biografia": "Insegnava Antropologia culturale all’Università di Bologna. Al Senato si occupò di scuola e università. In una lezione pubblicata nel 1989 ricordò che la sua disciplina era stata la prima, fra le scienze umane, a studiare la sottomissione delle donne.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello del 1988. Gli archivi del Senato la registrano come Matilde Callari.",
+  "fonti": [
+   "senato-429",
+   "unipd-callari",
+   "ddl-350",
+   "unita-881007"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "filippini-rosa",
+  "nome": "Rosa",
+  "cognome": "Filippini",
+  "nascita": "1954-11-03",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Verdi, poi Partito Socialista Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Portò in Italia il simbolo del sole che ride. Quarantacinque anni dopo ha cambiato idea sul nucleare.",
+  "biografia": "Fu tra le fondatrici degli Amici della Terra, l’associazione che diffuse da noi il simbolo “Nucleare? No, grazie”. La presiedette dal 1983 al 2015. Entrò alla Camera con le prime liste verdi, che aveva contribuito a creare, e lavorò soprattutto su ambiente e giustizia. Nel 2023 ha spiegato in un articolo perché oggi non è più contraria all’energia nucleare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "diacronie-filippini",
+   "astrolabio-filippini"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosa-filippini-19541103",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tarantelli",
+  "nome": "Carole",
+  "cognome": "Beebe Tarantelli",
+  "nascita": "1942-07-12",
+  "vivente": true,
+  "luogo": "Elizabeth",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 1987 al 1996",
+  "gruppo": "Sinistra indipendente",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Arrivò a Roma da Boston nel 1970. Diciassette anni dopo era deputata.",
+  "biografia": "Docente universitaria, laureata in Lingue e letteratura. Suo marito, l’economista Ezio Tarantelli, fu ucciso dalle Brigate Rosse nel 1985. Alla Camera firmò due proposte di legge contro la violenza sessuale e fu vicepresidente della Commissione Affari sociali. Nel 1997, da ex deputata, si disse contraria a un’amnistia per i condannati per terrorismo.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni 1987–1992. La Camera la registra come Carole Jane Beebe, nata a Elizabeth; il giornale americano la dice nata in Massachusetts.",
+  "fonti": [
+   "csm-tarantelli",
+   "camera-sed237"
+  ],
+  "camera": "https://storia.camera.it/deputato/carole-jane-beebe-19420712",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

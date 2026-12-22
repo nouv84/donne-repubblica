@@ -2,7 +2,7 @@
 
 Archivio aperto sulle donne nella politica italiana, dalla Resistenza a oggi.
 
-Contiene le 19 Medaglie d'oro e 34 Medaglie d'argento al valor militare della Resistenza, le 21 donne elette all'Assemblea Costituente, 13 sindache del 1946 e le parlamentari delle prime otto legislature (1948-1983), più le prime 62 delle 90 entrate fra il 1983 e il 1992, con le prime consigliere regionali della Valle d'Aosta e la prima sindaca lucana. Sono previste le altre sindache, le partigiane e le staffette, poi le parlamentari successive, le ministre e le amministratrici locali.
+Contiene le 19 Medaglie d'oro e 34 Medaglie d'argento al valor militare della Resistenza, le 21 donne elette all'Assemblea Costituente, 13 sindache del 1946 e le parlamentari delle prime otto legislature (1948-1983), più le prime 67 delle 90 entrate fra il 1983 e il 1992, con le prime consigliere regionali della Valle d'Aosta e la prima sindaca lucana. Sono previste le altre sindache, le partigiane e le staffette, poi le parlamentari successive, le ministre e le amministratrici locali.
 
 ## Come funziona
 
