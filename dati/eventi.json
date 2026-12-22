@@ -517,5 +517,56 @@
   "fonti": [
    "l-215"
   ]
+ },
+ {
+  "anno": 1994,
+  "quando": "",
+  "titolo": "Un’altra donna alla guida della Camera",
+  "testo": "Irene Pivetti guida la Camera fino al 1996. Prima di lei, fra le donne, c’era stata solo Nilde Iotti.",
+  "donne": [
+   "pivetti"
+  ],
+  "fonti": [
+   "tre-pivetti",
+   "camera-presidenti"
+  ]
+ },
+ {
+  "anno": 2011,
+  "quando": "16 novembre",
+  "titolo": "Una donna alla Giustizia",
+  "testo": "Paola Severino diventa ministra. Per la Treccani è la prima in quel ministero.",
+  "donne": [
+   "severino"
+  ],
+  "fonti": [
+   "tre-severino",
+   "gov-monti"
+  ]
+ },
+ {
+  "anno": 2019,
+  "quando": "",
+  "titolo": "La Corte costituzionale ha una presidente",
+  "testo": "I giudici eleggono Marta Cartabia. Nessuna donna aveva guidato la Corte prima di lei.",
+  "donne": [
+   "cartabia"
+  ],
+  "fonti": [
+   "tre-cartabia"
+  ]
+ },
+ {
+  "anno": 2022,
+  "quando": "22 ottobre",
+  "titolo": "Una donna a Palazzo Chigi",
+  "testo": "Giorgia Meloni riceve la guida del governo: è la prima volta per una donna nella storia della Repubblica.",
+  "donne": [
+   "meloni"
+  ],
+  "fonti": [
+   "tre-meloni",
+   "gov-presidente"
+  ]
  }
 ]

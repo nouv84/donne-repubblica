@@ -2238,5 +2238,265 @@
   "titolo": "Seduta n. 237 della decima legislatura, resoconto stenografico",
   "ente": "Camera dei deputati",
   "url": "https://legislature.camera.it/_dati/leg10/lavori/stenografici/sed0237/sed0237.pdf"
+ },
+ "gov-berl2": {
+  "titolo": "Governo Berlusconi II",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xiv-legislatura-30-maggio-2001-27-aprile-2006/governo-berlusconi-ii/338"
+ },
+ "gov-berl3": {
+  "titolo": "Governo Berlusconi III",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xiv-legislatura-30-maggio-2001-27-aprile-2006/governo-berlusconi-iii/337"
+ },
+ "gov-berl4": {
+  "titolo": "Governo Berlusconi IV",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-berlusconi"
+ },
+ "gov-monti": {
+  "titolo": "Governo Monti",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvi-legislatura-dal-29-aprile-2008-al-23-dicembre-2012/governo-monti/332"
+ },
+ "gov-letta": {
+  "titolo": "Governo Letta",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvii-legislatura-dal-15032013/governo-letta/330"
+ },
+ "gov-renzi": {
+  "titolo": "Governo Renzi",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xvii-legislatura-dal-15032013/governo-renzi-dal-22022014/329"
+ },
+ "gov-gentiloni": {
+  "titolo": "Governo Gentiloni",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/governo-gentiloni-dal-12122016/6290"
+ },
+ "gov-conte1": {
+  "titolo": "Governo Conte I",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xviii-legislatura-dal-23-marzo-2018/governo-conte/9468"
+ },
+ "gov-conte2": {
+  "titolo": "Governo Conte II",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xviii-legislatura-dal-23-marzo-2018/governo-conte-ii/12715"
+ },
+ "gov-draghi": {
+  "titolo": "Governo Draghi",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/xviii-legislatura-dal-23-marzo-2018/governo-draghi/16211"
+ },
+ "gov-meloni": {
+  "titolo": "Governo Meloni",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/i-governi-dal-1943-ad-oggi/governo-meloni/20727"
+ },
+ "camera-presidenti": {
+  "titolo": "I presidenti della Camera",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/presidenti"
+ },
+ "gov-presidente": {
+  "titolo": "Il Presidente del Consiglio",
+  "ente": "Governo italiano",
+  "url": "https://www.governo.it/it/il-presidente"
+ },
+ "tre-bindi": {
+  "titolo": "Bindi, Rosy",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/rosy-bindi/"
+ },
+ "tre-prestigiacomo": {
+  "titolo": "Prestigiacomo, Stefania",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/stefania-prestigiacomo/"
+ },
+ "tre-moratti": {
+  "titolo": "Moratti, Letizia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/letizia-moratti/"
+ },
+ "tre-carfagna": {
+  "titolo": "Carfagna, Mara",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/mara-carfagna/"
+ },
+ "tre-meloni": {
+  "titolo": "Meloni, Giorgia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giorgia-meloni/"
+ },
+ "tre-gelmini": {
+  "titolo": "Gelmini, Mariastella",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/mariastella-gelmini/"
+ },
+ "tre-severino": {
+  "titolo": "Severino, Paola",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/paola-severino/"
+ },
+ "tre-fornero": {
+  "titolo": "Fornero, Elsa",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/elsa-fornero/"
+ },
+ "tre-idem": {
+  "titolo": "Idem, Josefa",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/josefa-idem/"
+ },
+ "tre-de-girolamo": {
+  "titolo": "De Girolamo, Nunzia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/nunzia-de-girolamo/"
+ },
+ "tre-carrozza": {
+  "titolo": "Carrozza, Maria Chiara",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-chiara-carrozza/"
+ },
+ "tre-lorenzin": {
+  "titolo": "Lorenzin, Beatrice",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/beatrice-lorenzin/"
+ },
+ "tre-boschi": {
+  "titolo": "Boschi, Maria Elena",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-elena-boschi/"
+ },
+ "tre-madia": {
+  "titolo": "Madia, Marianna",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/marianna-madia/"
+ },
+ "tre-lanzetta": {
+  "titolo": "Lanzetta, Maria Carmela",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-carmela-lanzetta/"
+ },
+ "tre-mogherini": {
+  "titolo": "Mogherini, Federica",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/federica-mogherini/"
+ },
+ "tre-pinotti": {
+  "titolo": "Pinotti, Roberta",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/roberta-pinotti/"
+ },
+ "tre-guidi": {
+  "titolo": "Guidi, Federica",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/federica-guidi/"
+ },
+ "tre-giannini-stefania": {
+  "titolo": "Giannini, Stefania",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/stefania-giannini/"
+ },
+ "tre-fedeli": {
+  "titolo": "Fedeli, Valeria",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/valeria-fedeli/"
+ },
+ "tre-bongiorno": {
+  "titolo": "Bongiorno, Giulia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giulia-bongiorno/"
+ },
+ "tre-stefani": {
+  "titolo": "Stefani, Erika",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/erika-stefani/"
+ },
+ "tre-lezzi": {
+  "titolo": "Lezzi, Barbara",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/barbara-lezzi/"
+ },
+ "tre-locatelli": {
+  "titolo": "Locatelli, Alessandra",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/alessandra-locatelli/"
+ },
+ "tre-trenta": {
+  "titolo": "Trenta, Elisabetta",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/elisabetta-trenta/"
+ },
+ "tre-grillo": {
+  "titolo": "Grillo, Giulia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/giulia-grillo/"
+ },
+ "tre-pisano": {
+  "titolo": "Pisano, Paola",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/paola-pisano/"
+ },
+ "tre-dadone": {
+  "titolo": "Dadone, Fabiana",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/fabiana-dadone/"
+ },
+ "tre-bonetti-elena": {
+  "titolo": "Bonetti, Elena",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/elena-bonetti/"
+ },
+ "tre-lamorgese": {
+  "titolo": "Lamorgese, Luciana",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/luciana-lamorgese/"
+ },
+ "tre-bellanova": {
+  "titolo": "Bellanova, Teresa",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/teresa-bellanova/"
+ },
+ "tre-de-micheli": {
+  "titolo": "De Micheli, Paola",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/paola-de-micheli/"
+ },
+ "tre-catalfo": {
+  "titolo": "Catalfo, Nunzia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/nunzia-catalfo/"
+ },
+ "tre-azzolina": {
+  "titolo": "Azzolina, Lucia",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/lucia-azzolina/"
+ },
+ "tre-cartabia": {
+  "titolo": "Cartabia, Marta",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/marta-cartabia/"
+ },
+ "tre-bernini": {
+  "titolo": "Bernini, Anna Maria",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/anna-maria-bernini/"
+ },
+ "tre-santanche": {
+  "titolo": "Santanchè, Daniela",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/daniela-santanche/"
+ },
+ "tre-pivetti": {
+  "titolo": "Pivetti, Irene",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/irene-pivetti/"
+ },
+ "tre-boldrini": {
+  "titolo": "Boldrini, Laura",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/laura-boldrini/"
  }
 }

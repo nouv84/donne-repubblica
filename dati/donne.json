@@ -7802,5 +7802,974 @@
   "camera": "https://storia.camera.it/deputato/carole-jane-beebe-19420712",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "bindi",
+  "nome": "Rosy",
+  "cognome": "Bindi",
+  "nascita": "1951",
+  "vivente": true,
+  "luogo": "Sinalunga",
+  "regione": "Toscana",
+  "governo": "Sanità (1996–2000), Politiche per la famiglia (2006–2008)",
+  "gruppo": "Democrazia Cristiana, poi Partito Popolare, Margherita e Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Fu ministra della Sanità per quattro anni e tre governi.",
+  "biografia": "Laureata in Scienze politiche, fu allieva e assistente di Vittorio Bachelet e vicepresidente dell’Azione cattolica. Entrò al Parlamento europeo nel 1989 e alla Camera nel 1994, dove rimase fino al 2018. Dal 2013 guidò la Commissione antimafia. Oggi insegna alla Pontificia Università Antonianum.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’elenco del primo governo Prodi compare come Rosaria Bindi.",
+  "fonti": [
+   "tre-bindi",
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-prodi2"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "prestigiacomo",
+  "nome": "Stefania",
+  "cognome": "Prestigiacomo",
+  "nascita": "1966",
+  "vivente": true,
+  "luogo": "Siracusa",
+  "regione": "Sicilia",
+  "governo": "Pari opportunità (2001–2006), Ambiente (2008–2011)",
+  "gruppo": "Forza Italia, poi Popolo della Libertà",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Lavorava nell’azienda di famiglia. A meno di trent’anni entrò alla Camera.",
+  "biografia": "Imprenditrice della vetroresina, fu eletta la prima volta nel 1994 e poi altre sei volte. Fu ministra in tre governi: due volte alle Pari opportunità, poi all’Ambiente e alla tutela del territorio e del mare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La Treccani colloca il ministero delle Pari opportunità nella quindicesima legislatura; seguiamo gli elenchi del governo, che lo indicano nella quattordicesima, dal 2001 al 2006.",
+  "fonti": [
+   "tre-prestigiacomo",
+   "gov-berl2",
+   "gov-berl3",
+   "gov-berl4"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "moratti",
+  "nome": "Letizia",
+  "cognome": "Moratti",
+  "nascita": "1949",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "governo": "Istruzione, università e ricerca (2001–2006)",
+  "gruppo": "Forza Italia (dal 2023)",
+  "ruoli": [
+   "Governo",
+   "Sindaca",
+   "Parlamento europeo"
+  ],
+  "sintesi": "La prima donna alla presidenza della Rai fu poi la prima sindaca di Milano.",
+  "biografia": "Nata Brichetto Arnaboldi, cominciò come assistente di diritto comunitario e lavorò nelle imprese della comunicazione. Guidò la Rai dal 1994 al 1996. Da ministra varò nel 2003 una riforma della scuola. Fu sindaca di Milano dal 2006 al 2011 e vicepresidente della Lombardia fra il 2021 e il 2022. Nel 2024 è stata eletta al Parlamento europeo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I due primati sono indicati dalla Treccani.",
+  "fonti": [
+   "tre-moratti",
+   "gov-berl2",
+   "gov-berl3"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carfagna",
+  "nome": "Mara",
+  "cognome": "Carfagna",
+  "nascita": "1975",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "governo": "Pari opportunità (2008–2011), Sud e coesione territoriale (2021–2022)",
+  "gruppo": "Forza Italia, Popolo della Libertà, Azione, poi Noi moderati",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Da ministra si occupò di violenza sulle donne e stalking.",
+  "biografia": "Laureata in Giurisprudenza, dopo il lavoro in televisione cominciò a fare politica in Campania nel 2004. È alla Camera dal 2006 e ne è stata vicepresidente dal 2018 al 2021. Dieci anni dopo il primo incarico è tornata al governo, come ministra per il Sud.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’elenco del governo Draghi compare come Maria Rosaria Carfagna.",
+  "fonti": [
+   "tre-carfagna",
+   "gov-berl4",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "meloni",
+  "nome": "Giorgia",
+  "cognome": "Meloni",
+  "nascita": "1977-01-15",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "governo": "Gioventù (2008–2011), presidente del Consiglio dal 22 ottobre 2022",
+  "titolo": "presidente del Consiglio",
+  "gruppo": "Alleanza Nazionale, Popolo della Libertà, poi Fratelli d’Italia",
+  "ruoli": [
+   "Presidente del Consiglio",
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "È la prima donna a guidare un governo della Repubblica.",
+  "biografia": "Cominciò nelle organizzazioni studentesche e fu consigliera provinciale di Roma a ventun anni. Eletta alla Camera nel 2006, ne fu subito vicepresidente. Due anni dopo era ministra della Gioventù. Nel 2012 fu tra i fondatori di Fratelli d’Italia, di cui è presidente dal 2014. Dal 2020 ha guidato anche il Partito dei conservatori e riformisti europei.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-meloni",
+   "gov-berl4",
+   "gov-meloni",
+   "gov-presidente"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gelmini",
+  "nome": "Mariastella",
+  "cognome": "Gelmini",
+  "nascita": "1973",
+  "vivente": true,
+  "luogo": "Leno",
+  "regione": "Lombardia",
+  "governo": "Istruzione, università e ricerca (2008–2011), Affari regionali (2021–2022)",
+  "gruppo": "Popolo della Libertà, Forza Italia, Azione, poi Noi moderati",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Porta il suo nome la riforma della scuola e dell’università.",
+  "biografia": "Cominciò nella politica locale e regionale lombarda. Da ministra propose riforme per la scuola e per l’università che aprirono un lungo dibattito nel settore. Fu capogruppo alla Camera dal 2018 al 2021, poi di nuovo ministra. Nel 2022 è passata al Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-gelmini",
+   "gov-berl4",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "severino",
+  "nome": "Paola",
+  "cognome": "Severino",
+  "nascita": "1948",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "governo": "Giustizia (2011–2013)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Penalista, fu la prima donna ministra della Giustizia.",
+  "biografia": "Avvocata dal 1975, insegnava all’Università Luiss di Roma dal 1987. Per entrare al governo si cancellò dall’albo e chiese l’aspettativa. Nel 2016 diventò rettrice della Luiss. Dal 2021 ha presieduto la Scuola nazionale dell’amministrazione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-severino",
+   "gov-monti"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fornero",
+  "nome": "Elsa",
+  "cognome": "Fornero",
+  "nascita": "1948",
+  "vivente": true,
+  "luogo": "San Carlo Canavese",
+  "regione": "Piemonte",
+  "governo": "Lavoro e politiche sociali, con delega alle Pari opportunità (2011–2013)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Economista delle pensioni, passò dall’università al ministero del Lavoro.",
+  "biografia": "Insegnava Economia politica a Torino e coordinava un centro di ricerca su pensioni e welfare. Aveva fatto parte del nucleo che valuta la spesa previdenziale per il ministero. Nel 2021 è entrata nel consiglio che orienta la politica economica di Palazzo Chigi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-fornero",
+   "gov-monti"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "idem",
+  "nome": "Josefa",
+  "cognome": "Idem",
+  "nascita": "1964",
+  "vivente": true,
+  "luogo": "Goch",
+  "regione": "Nata fuori dai confini di oggi",
+  "governo": "Pari opportunità, sport e politiche giovanili (aprile–giugno 2013)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Quattro medaglie olimpiche in canoa, un oro a Sydney, poi il Senato.",
+  "biografia": "Nata in Germania, dal 1990 gareggiò per l’Italia nel kayak. Vinse il bronzo ad Atlanta, l’oro a Sydney e l’argento ad Atene e a Pechino. Nel 2012, a Londra, arrivò quinta. L’anno dopo diventò ministra. Si dimise il 24 giugno 2013, dopo due mesi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-idem",
+   "gov-letta"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-girolamo",
+  "nome": "Nunzia",
+  "cognome": "De Girolamo",
+  "nascita": "1975",
+  "vivente": true,
+  "luogo": "Benevento",
+  "regione": "Campania",
+  "governo": "Politiche agricole (2013–2014)",
+  "gruppo": "Popolo della Libertà, Nuovo Centrodestra, poi Forza Italia",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata del Sannio, passò dall’Agricoltura alla televisione.",
+  "biografia": "Si occupava di diritto civile, del lavoro e commerciale. Entrò alla Camera nel 2008. Fu ministra per nove mesi e si dimise il 27 gennaio 2014. Guidò poi il gruppo del Nuovo Centrodestra. Dal 2021 conduce programmi sulla Rai.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-de-girolamo",
+   "gov-letta"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carrozza",
+  "nome": "Maria Chiara",
+  "cognome": "Carrozza",
+  "nascita": "1965",
+  "vivente": true,
+  "luogo": "Pisa",
+  "regione": "Toscana",
+  "governo": "Istruzione, università e ricerca (2013–2014)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Ingegnera, fa ricerca sulla biorobotica.",
+  "biografia": "Insegna Bioingegneria industriale alla Scuola superiore Sant’Anna di Pisa, che guidò come rettrice dal 2007 al 2013. Nel 2021 è diventata la prima donna presidente del Consiglio nazionale delle ricerche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-carrozza",
+   "gov-letta"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lorenzin",
+  "nome": "Beatrice",
+  "cognome": "Lorenzin",
+  "nascita": "1971",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "governo": "Salute (2013–2018)",
+  "gruppo": "Popolo della Libertà, Civica popolare, poi Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Restò alla Salute per cinque anni, con tre presidenti del Consiglio.",
+  "biografia": "Cominciò nel movimento giovanile di Forza Italia e fu consigliera comunale di Roma. Entrò alla Camera nel 2008. Fu ministra con Letta, Renzi e Gentiloni. Nel 2018 presentò la lista Civica popolare. Nel 2022 è stata eletta al Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-lorenzin",
+   "gov-letta",
+   "gov-renzi",
+   "gov-gentiloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boschi",
+  "nome": "Maria Elena",
+  "cognome": "Boschi",
+  "nascita": "1981",
+  "vivente": true,
+  "luogo": "Montevarchi",
+  "regione": "Toscana",
+  "governo": "Riforme costituzionali e rapporti con il Parlamento (2014–2016)",
+  "gruppo": "Partito Democratico, poi Italia viva",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, da ministra seguì le riforme costituzionali.",
+  "biografia": "Si occupava di diritto societario. Entrò alla Camera nel 2013. Al ministero delle Riforme si aggiunsero nel 2016 le Pari opportunità. Nel governo Gentiloni fu sottosegretaria alla presidenza del Consiglio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-boschi",
+   "gov-renzi",
+   "gov-gentiloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "madia",
+  "nome": "Marianna",
+  "cognome": "Madia",
+  "nascita": "1980",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "governo": "Semplificazione e pubblica amministrazione (2014–2018)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Studiosa di economia del lavoro, fu deputata prima dei trent’anni.",
+  "biografia": "Laureata in Scienze politiche, con un dottorato in economia del lavoro, collaborava con l’Arel, l’agenzia di ricerca fondata da Nino Andreatta. Guidò la Pubblica amministrazione per più di quattro anni, in due governi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’elenco del governo Renzi la indica come Maria Anna Madia.",
+  "fonti": [
+   "tre-madia",
+   "gov-renzi",
+   "gov-gentiloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lanzetta",
+  "nome": "Maria Carmela",
+  "cognome": "Lanzetta",
+  "nascita": "1955",
+  "vivente": true,
+  "luogo": "Mammola",
+  "regione": "Calabria",
+  "governo": "Affari regionali e autonomie (2014–2015)",
+  "ruoli": [
+   "Governo",
+   "Sindaca"
+  ],
+  "sintesi": "Farmacista e sindaca nella Locride, si impegnò contro la ’ndrangheta.",
+  "biografia": "Laureata a Bologna, diventò sindaca di Monasterace nel 2006. Fu confermata nel 2011 e si dimise due anni dopo. Dal comune passò al governo, dove rimase fino al 30 gennaio 2015.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-lanzetta",
+   "gov-renzi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mogherini",
+  "nome": "Federica",
+  "cognome": "Mogherini",
+  "nascita": "1973",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "governo": "Affari esteri (febbraio–ottobre 2014)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Lasciò la Farnesina dopo otto mesi per guidare la politica estera europea.",
+  "biografia": "Laureata in Scienze politiche, era deputata dal 2008 e presiedette la delegazione italiana all’Assemblea parlamentare della Nato. Dal novembre 2014 al novembre 2019 fu Alta rappresentante dell’Unione europea per gli affari esteri e la sicurezza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-mogherini",
+   "gov-renzi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pinotti",
+  "nome": "Roberta",
+  "cognome": "Pinotti",
+  "nascita": "1961",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "governo": "Difesa (2014–2018)",
+  "gruppo": "Democratici di Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Prima di guidare la Difesa se ne occupò per anni in Parlamento.",
+  "biografia": "Deputata dal 2001, presiedette la Commissione Difesa della Camera. Al Senato, dal 2008, fu vicepresidente della commissione corrispondente. Nel governo Letta fu sottosegretaria, poi ministra per più di quattro anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-pinotti",
+   "gov-letta",
+   "gov-renzi",
+   "gov-gentiloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "guidi",
+  "nome": "Federica",
+  "cognome": "Guidi",
+  "nascita": "1969",
+  "vivente": true,
+  "luogo": "Modena",
+  "regione": "Emilia-Romagna",
+  "governo": "Sviluppo economico (2014–2016)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Dall’azienda metalmeccanica di famiglia al ministero dello Sviluppo economico.",
+  "biografia": "Laureata in Giurisprudenza, lavorò dal 1996 alla Ducati Energia, che poi amministrò. Dal 2008 al 2011 guidò i giovani imprenditori italiani. Si dimise da ministra il 5 aprile 2016.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-guidi",
+   "gov-renzi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giannini-stefania",
+  "nome": "Stefania",
+  "cognome": "Giannini",
+  "nascita": "1960",
+  "vivente": true,
+  "luogo": "Lucca",
+  "regione": "Toscana",
+  "governo": "Istruzione, università e ricerca (2014–2016)",
+  "gruppo": "Scelta civica, poi Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Linguista, guidò per nove anni l’Università per stranieri di Perugia.",
+  "biografia": "Insegna Glottologia dal 1999. Fu rettrice a Perugia dal 2004 al 2013 e presidente della Società italiana di glottologia. Entrò al Senato nel 2013 e l’anno dopo al governo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-giannini-stefania",
+   "gov-renzi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fedeli",
+  "nome": "Valeria",
+  "cognome": "Fedeli",
+  "nascita": "1949",
+  "morte": "2026",
+  "luogo": "Treviglio",
+  "regione": "Lombardia",
+  "governo": "Istruzione, università e ricerca (2016–2018)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Per dieci anni guidò le lavoratrici e i lavoratori tessili della Cgil.",
+  "biografia": "Diplomata assistente sociale, fece una lunga carriera sindacale. Dal 2001 al 2012 presiedette il sindacato tessile europeo. Entrò al Senato nel 2013 e ne fu vicepresidente vicaria. Si occupò di lavoro, industria e libertà delle donne. Rimase senatrice fino al 2022.",
+  "nota": "La Treccani indica solo l’anno di nascita e quello di morte: cerchiamo le date complete.",
+  "fonti": [
+   "tre-fedeli",
+   "gov-gentiloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bongiorno",
+  "nome": "Giulia",
+  "cognome": "Bongiorno",
+  "nascita": "1966",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "governo": "Pubblica amministrazione (2018–2019)",
+  "gruppo": "Alleanza Nazionale, Popolo della Libertà, Futuro e libertà, poi Lega",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Penalista, entrò giovane nel collegio che difese Giulio Andreotti.",
+  "biografia": "Si occupava di diritto penale, d’impresa e sportivo. Fu eletta alla Camera nel 2006 e ne presiedette la Commissione Giustizia. Nel 2007 fondò con Michelle Hunziker la fondazione Doppia difesa, per le donne vittime di violenza. È senatrice dal 2018.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-bongiorno",
+   "gov-conte1"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "stefani",
+  "nome": "Erika",
+  "cognome": "Stefani",
+  "nascita": "1971",
+  "vivente": true,
+  "luogo": "Valdagno",
+  "regione": "Veneto",
+  "governo": "Affari regionali e autonomie (2018–2019), Disabilità (2021–2022)",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Governo",
+   "Senatrice",
+   "Vicesindaca"
+  ],
+  "sintesi": "Avvocata, cominciò nel Consiglio comunale di Trissino.",
+  "biografia": "Fu consigliera e poi vicesindaca del suo comune, nel Vicentino, con la delega all’urbanistica. È senatrice dal 2013. Fu ministra due volte, con incarichi diversi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-stefani",
+   "gov-conte1",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lezzi",
+  "nome": "Barbara",
+  "cognome": "Lezzi",
+  "nascita": "1972",
+  "vivente": true,
+  "luogo": "Lecce",
+  "regione": "Puglia",
+  "governo": "Sud (2018–2019)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Impiegata nel commercio, arrivò al Senato nel 2013.",
+  "biografia": "Diplomata in un istituto tecnico di Lecce, lavorava in un’azienda commerciale. In Senato fu vicepresidente della Commissione Bilancio. Fu rieletta nel 2018 e nominata ministra nello stesso anno.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-lezzi",
+   "gov-conte1"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "locatelli",
+  "nome": "Alessandra",
+  "cognome": "Locatelli",
+  "nascita": "1976",
+  "vivente": true,
+  "luogo": "Como",
+  "regione": "Lombardia",
+  "governo": "Famiglia e disabilità (luglio–settembre 2019), Disabilità dal 22 ottobre 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Educatrice, ha lavorato per anni in una comunità per persone con disabilità.",
+  "biografia": "Laureata in Sociologia, era responsabile di una comunità alloggio dell’Anffas a Como. Fu consigliera di circoscrizione, vicesindaca e deputata. Dal 2021 fu assessora in Lombardia, con deleghe alla famiglia e alle disabilità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "tre-locatelli",
+   "gov-conte1",
+   "gov-meloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "trenta",
+  "nome": "Elisabetta",
+  "cognome": "Trenta",
+  "nascita": "1967",
+  "vivente": true,
+  "luogo": "Velletri",
+  "regione": "Lazio",
+  "governo": "Difesa (2018–2019)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Prima di guidare la Difesa lavorò in Iraq e in Libano.",
+  "biografia": "Esperta di sicurezza e capitana della riserva selezionata dell’Esercito, fu consigliera politica in Iraq fra il 2005 e il 2006. Nel 2009 fu in Libano con la missione Unifil. Insegnava all’Università Link Campus.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-trenta",
+   "gov-conte1"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grillo",
+  "nome": "Giulia",
+  "cognome": "Grillo",
+  "nascita": "1975",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "governo": "Salute (2018–2019)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Medica legale, si occupò di sanità prima alla Camera e poi al ministero.",
+  "biografia": "Entrò alla Camera nel 2013 e fece parte della Commissione Affari sociali. Guidò il gruppo del suo movimento in due legislature diverse.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-grillo",
+   "gov-conte1"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pisano",
+  "nome": "Paola",
+  "cognome": "Pisano",
+  "nascita": "1977",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "governo": "Innovazione tecnologica e digitalizzazione (2019–2021)",
+  "ruoli": [
+   "Governo",
+   "Assessora"
+  ],
+  "sintesi": "Studiosa di innovazione, portò il tema prima in Comune e poi al governo.",
+  "biografia": "Insegna Gestione dell’innovazione all’Università di Torino, dove ha diretto un centro di ricerca sulla tecnologia. Dal 2016 fu assessora all’Innovazione della città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-pisano",
+   "gov-conte2"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dadone",
+  "nome": "Fabiana",
+  "cognome": "Dadone",
+  "nascita": "1984",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "regione": "Piemonte",
+  "governo": "Pubblica amministrazione (2019–2021), Politiche giovanili (2021–2022)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Entrò alla Camera prima dei trent’anni.",
+  "biografia": "Laureata in Giurisprudenza a Torino, fu eletta nel 2013 e lavorò nella Commissione Affari costituzionali. Guidò due ministeri in due governi consecutivi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-dadone",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonetti-elena",
+  "nome": "Elena",
+  "cognome": "Bonetti",
+  "nascita": "1974",
+  "vivente": true,
+  "luogo": "Asola",
+  "regione": "Lombardia",
+  "governo": "Pari opportunità e famiglia (2019–2021 e 2021–2022)",
+  "gruppo": "Partito Democratico, Italia viva, poi Azione",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Insegna analisi matematica. Al governo si occupò di famiglia e pari opportunità.",
+  "biografia": "Laureata a Pavia, con un dottorato a Milano, studia modelli matematici per le scienze applicate. Fu a lungo attiva negli scout dell’Agesci. Si dimise da ministra nel gennaio 2021 e un mese dopo tornò allo stesso incarico, con un altro governo. È deputata dal 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-bonetti-elena",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lamorgese",
+  "nome": "Luciana",
+  "cognome": "Lamorgese",
+  "nascita": "1953",
+  "vivente": true,
+  "luogo": "Potenza",
+  "regione": "Basilicata",
+  "governo": "Interno (2019–2022)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Entrò al Viminale come funzionaria nel 1979. Quarant’anni dopo lo guidò.",
+  "biografia": "Laureata in Giurisprudenza, diventò prefetta nel 2003. Fu prefetta di Venezia e di Milano e capo di gabinetto di due ministri dell’Interno. Nel 2018 fu nominata consigliera di Stato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-lamorgese",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bellanova",
+  "nome": "Teresa",
+  "cognome": "Bellanova",
+  "nascita": "1958",
+  "vivente": true,
+  "luogo": "Ceglie Messapica",
+  "regione": "Puglia",
+  "governo": "Politiche agricole (2019–2021)",
+  "gruppo": "Democratici di Sinistra, Partito Democratico, poi Italia viva",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Sindacalista dei braccianti e del tessile, cominciò a lavorare da adolescente.",
+  "biografia": "Coordinò le donne della Federbraccianti in Puglia e guidò a Lecce i sindacati dell’agricoltura e del tessile. Entrò alla Camera nel 2006. Fu sottosegretaria al Lavoro, poi viceministra allo Sviluppo economico. Si dimise da ministra nel gennaio 2021. Nel governo Draghi fu viceministra alle Infrastrutture.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-bellanova",
+   "gov-renzi",
+   "gov-gentiloni",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-micheli",
+  "nome": "Paola",
+  "cognome": "De Micheli",
+  "nascita": "1973",
+  "vivente": true,
+  "luogo": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "governo": "Infrastrutture e trasporti (2019–2021)",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Fu commissaria alla ricostruzione dopo il terremoto del 2016.",
+  "biografia": "Laureata in Scienze politiche, lavorava nel settore agroalimentare. Fu assessora al Bilancio di Piacenza ed entrò alla Camera nel 2008. Dal 2014 fu sottosegretaria all’Economia. Fra il 2017 e il 2018 seguì la ricostruzione nel Centro Italia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-de-micheli",
+   "gov-renzi",
+   "gov-gentiloni",
+   "gov-conte2"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "catalfo",
+  "nome": "Nunzia",
+  "cognome": "Catalfo",
+  "nascita": "1967",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "governo": "Lavoro e politiche sociali (2019–2021)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Lavorò al disegno di legge sul reddito di cittadinanza.",
+  "biografia": "Per molti anni si occupò di orientamento e selezione del personale. Entrò al Senato nel 2013 e fu confermata nel 2018. L’anno dopo passò al ministero del Lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-catalfo",
+   "gov-conte2"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "azzolina",
+  "nome": "Lucia",
+  "cognome": "Azzolina",
+  "nascita": "1982",
+  "vivente": true,
+  "luogo": "Siracusa",
+  "regione": "Sicilia",
+  "governo": "Istruzione (2020–2021)",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, guidò la scuola nell’anno della pandemia.",
+  "biografia": "Laureata in Filosofia e in Giurisprudenza, insegnava alle superiori ed era abilitata al sostegno. Lavorò anche nel sindacato della scuola. Entrò alla Camera nel 2018. Fu sottosegretaria, poi ministra dal 10 gennaio 2020 al 13 febbraio 2021.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-azzolina",
+   "gov-conte2"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cartabia",
+  "nome": "Marta",
+  "cognome": "Cartabia",
+  "nascita": "1963",
+  "vivente": true,
+  "luogo": "San Giorgio su Legnano",
+  "regione": "Lombardia",
+  "governo": "Giustizia (2021–2022)",
+  "ruoli": [
+   "Corte costituzionale",
+   "Governo"
+  ],
+  "sintesi": "Fu la prima donna presidente della Corte costituzionale.",
+  "biografia": "Studiò con Valerio Onida e insegnò Diritto costituzionale. Nel 2011 Giorgio Napolitano la nominò giudice della Corte. Ne fu vicepresidente dal 2014 e presidente fra il 2019 e il 2020. L’anno dopo passò al ministero della Giustizia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-cartabia",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bernini",
+  "nome": "Anna Maria",
+  "cognome": "Bernini",
+  "nascita": "1965",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "governo": "Politiche europee (luglio–novembre 2011), Università e ricerca dal 22 ottobre 2022",
+  "gruppo": "Popolo della Libertà, poi Forza Italia",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Giurista, tornò al governo undici anni dopo il primo incarico.",
+  "biografia": "Insegna Diritto pubblico comparato all’Università di Bologna ed è avvocata dal 1995. Fu eletta alla Camera nel 2008 e al Senato nel 2013. Dal 2018 al 2022 guidò il gruppo di Forza Italia in Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. L’elenco del 2011 la indica come Annamaria Bernini Bovicelli.",
+  "fonti": [
+   "tre-bernini",
+   "gov-berl4",
+   "gov-meloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santanche",
+  "nome": "Daniela",
+  "cognome": "Santanchè",
+  "nascita": "1961",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "regione": "Piemonte",
+  "governo": "Turismo (2022–2026)",
+  "gruppo": "Alleanza Nazionale, La Destra, Popolo della Libertà, poi Fratelli d’Italia",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Imprenditrice delle pubbliche relazioni, entrò alla Camera nel 2001.",
+  "biografia": "Laureata in Scienze politiche, aprì la sua società nel 1990. Fu consigliera a Milano, in Comune e in Provincia. Dal 2010 fu sottosegretaria alla presidenza del Consiglio. Nel 2006 pubblicò «La donna negata», sull’infibulazione. Si dimise da ministra il 26 marzo 2026.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il governo la registra come Daniela Garnero Santanché.",
+  "fonti": [
+   "tre-santanche",
+   "gov-berl4",
+   "gov-meloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pivetti",
+  "nome": "Irene",
+  "cognome": "Pivetti",
+  "nascita": "1963",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "governo": null,
+  "titolo": "presidente della Camera",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Presidente della Camera",
+   "Deputata"
+  ],
+  "sintesi": "Guidò la Camera quando aveva da poco compiuto trent’anni.",
+  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. Lasciata la politica, insegnò e lavorò in televisione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’età è ricavata dal solo anno di nascita.",
+  "fonti": [
+   "tre-pivetti",
+   "camera-presidenti"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boldrini",
+  "nome": "Laura",
+  "cognome": "Boldrini",
+  "nascita": "1961",
+  "vivente": true,
+  "luogo": "Macerata",
+  "regione": "Marche",
+  "governo": null,
+  "titolo": "presidente della Camera",
+  "gruppo": "Sinistra ecologia libertà, Liberi e uguali, poi Partito Democratico",
+  "ruoli": [
+   "Presidente della Camera",
+   "Deputata"
+  ],
+  "sintesi": "Per quattordici anni parlò in Italia a nome dei rifugiati.",
+  "biografia": "Laureata in Giurisprudenza, lavorò alla Fao e nelle agenzie dell’Onu, con missioni nell’ex Jugoslavia, in Afghanistan, in Iraq e in Ruanda. Dal 1998 al 2012 fu portavoce dell’Alto commissariato per i rifugiati. Eletta alla Camera nel 2013, la presiedette fino al marzo 2018: terza donna in quel ruolo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-boldrini",
+   "camera-presidenti"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
  }
 ]
