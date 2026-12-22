@@ -8660,7 +8660,7 @@
    "Corte costituzionale",
    "Governo"
   ],
-  "sintesi": "Fu la prima donna presidente della Corte costituzionale.",
+  "sintesi": "Fu la prima donna eletta presidente della Corte costituzionale.",
   "biografia": "Studiò con Valerio Onida e insegnò Diritto costituzionale. Nel 2011 Giorgio Napolitano la nominò giudice della Corte. Ne fu vicepresidente dal 2014 e presidente fra il 2019 e il 2020. L’anno dopo passò al ministero della Giustizia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
@@ -8768,6 +8768,320 @@
   "fonti": [
    "tre-boldrini",
    "camera-presidenti"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "contri",
+  "nome": "Fernanda",
+  "cognome": "Contri",
+  "nascita": "1935",
+  "morte": "2025-12-27",
+  "luogo": "Ivrea",
+  "regione": "Piemonte",
+  "governo": "Affari sociali (1993–1994)",
+  "ruoli": [
+   "Corte costituzionale",
+   "Governo"
+  ],
+  "sintesi": "Prima al Csm, prima a Palazzo Chigi, prima giudice della Corte costituzionale.",
+  "biografia": "Cresciuta a Genova, dove da ragazza vinse il titolo provinciale di getto del peso, fece l’avvocata. Nel 1986 il Parlamento la elesse al Consiglio superiore della magistratura. Nel 1992 fu segretaria generale della presidenza del Consiglio. Da ministra si occupò di immigrazione e minori. Nel 1996 entrò alla Corte costituzionale. Nel febbraio 2005, come giudice più anziana, presiedette un’udienza pubblica: nessuna donna l’aveva mai fatto.",
+  "nota": "L’anno di nascita è ricavato dall’età: morì a novant’anni. Le fonti sono due ricordi scritti dopo la morte e l’elenco del governo Ciampi.",
+  "fonti": [
+   "gi-contri",
+   "fq-contri",
+   "gov-ciampi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "melandri",
+  "nome": "Giovanna",
+  "cognome": "Melandri",
+  "nascita": "1962-01-28",
+  "vivente": true,
+  "luogo": "New York",
+  "regione": "Nata fuori dai confini di oggi",
+  "governo": "Beni e attività culturali (1998–2001), Politiche giovanili e sport (2006–2008)",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Nata a New York, guidò i Beni culturali in tre governi di fila.",
+  "biografia": "Economista, entrò alla Camera nel 1994 e vi restò fino al 2013. Seguì soprattutto gli affari esteri, la cultura e la vigilanza sulla Rai. Tornò ministra nel 2006, con la delega ai giovani e allo sport.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2",
+   "gov-prodi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/giovanna-melandri-19620128",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bellillo",
+  "nome": "Katia",
+  "cognome": "Bellillo",
+  "nascita": "1951-02-17",
+  "vivente": true,
+  "luogo": "Foligno",
+  "regione": "Umbria",
+  "governo": "Affari regionali (1998–2000), Pari opportunità (2000–2001)",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Fu ministra prima di essere deputata.",
+  "biografia": "Laureata in Pedagogia, è specializzata in mediazione familiare. Entrò alla Camera nel 2001 e vi rimase per due legislature. Fece parte della Commissione Cultura e poi di quella per le Politiche dell’Unione europea.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2"
+  ],
+  "camera": "https://storia.camera.it/deputato/katia-bellillo-19510217",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "toia",
+  "nome": "Patrizia",
+  "cognome": "Toia",
+  "nascita": "1950-03-17",
+  "vivente": true,
+  "luogo": "Pogliano Milanese",
+  "regione": "Lombardia",
+  "governo": "Politiche comunitarie (1999–2000), Rapporti con il Parlamento (2000–2001)",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Passò dalla Farnesina, da sottosegretaria, a due ministeri.",
+  "biografia": "Deputata dal 1994, fu segretaria della commissione d’inchiesta sull’Acna di Cengio, la fabbrica chimica della Val Bormida. Fu poi senatrice per due legislature. Al governo cominciò come sottosegretaria agli Esteri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2"
+  ],
+  "camera": "https://storia.camera.it/deputato/patrizia-toia-19500317",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lanzillotta",
+  "nome": "Linda",
+  "cognome": "Lanzillotta",
+  "nascita": "1948-09-07",
+  "vivente": true,
+  "luogo": "Cassano allo Ionio",
+  "regione": "Calabria",
+  "governo": "Affari regionali e autonomie locali (2006–2008)",
+  "ruoli": [
+   "Governo",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Conosceva il Parlamento dall’interno: era una sua funzionaria.",
+  "biografia": "Laureata in Lettere, fu deputata dal 2006 al 2013 e poi senatrice fino al 2018. Alla Camera fece parte della commissione sul federalismo fiscale. Dal 2014 al 2017 lavorò nell’inchiesta parlamentare sul rapimento e la morte di Aldo Moro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-prodi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/linda-lanzillotta-19480907",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pollastrini-barbara",
+  "nome": "Barbara",
+  "cognome": "Pollastrini",
+  "nascita": "1947-09-30",
+  "vivente": true,
+  "luogo": "Darfo Boario Terme",
+  "regione": "Lombardia",
+  "governo": "Diritti e pari opportunità (2006–2008)",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Insegnava alle medie. Fu deputata in sei legislature.",
+  "biografia": "Laureata in Lingue, entrò alla Camera nel 1992. Tornò a Montecitorio nel 2001 e vi rimase fino al 2022. Lavorò a lungo nella Commissione Affari costituzionali, di cui fu vicepresidente fra il 2012 e il 2013.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-prodi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "brambilla",
+  "nome": "Michela Vittoria",
+  "cognome": "Brambilla",
+  "nascita": "1967-10-26",
+  "vivente": true,
+  "luogo": "Lecco",
+  "regione": "Lombardia",
+  "governo": "Turismo (2009–2011)",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Dal ministero del Turismo alla commissione per l’infanzia.",
+  "biografia": "Entrò alla Camera nel 2008. Diventò ministra l’8 maggio 2009. Dal 2013 al 2018 presiedette la Commissione parlamentare per l’infanzia e l’adolescenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-berl4"
+  ],
+  "camera": "https://storia.camera.it/deputato/michela-vittoria-brambilla-19671026",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "roccella",
+  "nome": "Eugenia",
+  "cognome": "Roccella",
+  "nascita": "1953-11-15",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "governo": "Famiglia, natalità e pari opportunità dal 22 ottobre 2022",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, tornò al governo undici anni dopo il primo incarico.",
+  "biografia": "Laureata in Lettere, con un dottorato di ricerca, fu deputata dal 2008 al 2018. Nel governo Berlusconi fu sottosegretaria, prima al Lavoro e politiche sociali e poi alla Salute.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "gov-berl4",
+   "gov-meloni"
+  ],
+  "camera": "https://storia.camera.it/deputato/eugenia-maria-roccella-19531115",
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cancellieri",
+  "nome": "Annamaria",
+  "cognome": "Cancellieri",
+  "nascita": "1943",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "governo": "Interno (2011–2013), Giustizia (2013–2014)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Prefetta in cinque città, guidò prima l’Interno e poi la Giustizia.",
+  "biografia": "Laureata in Scienze politiche, entrò al ministero dell’Interno all’inizio degli anni Settanta. Fu prefetta a Vicenza, Bergamo, Brescia, Catania e Genova. Dopo la carriera fu commissaria a Bologna e a Parma, al posto dei sindaci. Nel 2015 raccontò la sua vita in un libro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-cancellieri",
+   "gov-monti",
+   "gov-letta"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "kyenge",
+  "nome": "Cécile",
+  "cognome": "Kyenge",
+  "nascita": "1964",
+  "vivente": true,
+  "luogo": "Kambove",
+  "regione": "Nata fuori dai confini di oggi",
+  "governo": "Integrazione (2013–2014)",
+  "ruoli": [
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Medica oculista, fu la prima ministra italiana di origine africana.",
+  "biografia": "Nata nella Repubblica Democratica del Congo, arrivò in Italia nel 1983. Studiò Medicina a Roma lavorando come domestica, poi fece l’oculista a Modena. Nel 2002 fondò l’associazione interculturale Dawa. Fu consigliera provinciale e, dal 2013, deputata. Da ministra propose di cambiare la legge sulla cittadinanza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da BlackPast.",
+  "fonti": [
+   "bp-kyenge",
+   "gov-letta"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "messa",
+  "nome": "Maria Cristina",
+  "cognome": "Messa",
+  "nascita": "1961",
+  "vivente": true,
+  "luogo": "Monza",
+  "regione": "Lombardia",
+  "governo": "Università e ricerca (2021–2022)",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Prima di lei nessuna donna aveva guidato un’università milanese.",
+  "biografia": "Medica, specializzata in Medicina nucleare, fece ricerca al San Raffaele. Insegna Diagnostica per immagini alla Bicocca, di cui fu rettrice dal 2013 al 2019. Fu anche vicepresidente del Consiglio nazionale delle ricerche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-messa",
+   "gov-draghi"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casellati",
+  "nome": "Maria Elisabetta",
+  "cognome": "Alberti Casellati",
+  "nascita": "1946",
+  "vivente": true,
+  "luogo": "Rovigo",
+  "regione": "Veneto",
+  "governo": "Riforme istituzionali e semplificazione normativa dal 22 ottobre 2022",
+  "titolo": "presidente del Senato",
+  "ruoli": [
+   "Presidente del Senato",
+   "Governo",
+   "Senatrice"
+  ],
+  "sintesi": "Prima donna presidente del Senato, eletta il 24 marzo 2018.",
+  "biografia": "Avvocata, laureata in Giurisprudenza e in Diritto canonico, è senatrice di Forza Italia dal 1994. Fu sottosegretaria alla Salute e poi alla Giustizia. Nel 2014 il Parlamento la elesse al Consiglio superiore della magistratura. Presiedette il Senato fino all’ottobre 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-casellati",
+   "gov-berl2",
+   "gov-berl3",
+   "gov-berl4",
+   "gov-meloni"
+  ],
+  "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calderone",
+  "nome": "Marina Elvira",
+  "cognome": "Calderone",
+  "nascita": "1965",
+  "vivente": true,
+  "luogo": "Bonorva",
+  "regione": "Sardegna",
+  "governo": "Lavoro e politiche sociali dal 22 ottobre 2022",
+  "ruoli": [
+   "Governo"
+  ],
+  "sintesi": "Consulente del lavoro, guidò il suo ordine professionale per diciassette anni.",
+  "biografia": "Laureata in Economia aziendale, fa la consulente dal 1994. Presiedette l’ordine nazionale dal 2005 al 2022 e il comitato che riunisce gli ordini professionali. Fece parte del Comitato economico e sociale europeo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Entrambe le fonti sono governative.",
+  "fonti": [
+   "lav-calderone",
+   "gov-meloni"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"

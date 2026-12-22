@@ -23,6 +23,14 @@
   "l": 330,
   "a": 493
  },
+ "alberici": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Aureliana_Alberici.jpg",
+  "l": 120,
+  "a": 160
+ },
  "albertini": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -55,6 +63,14 @@
   "l": 120,
   "a": 167
  },
+ "angeloni": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Luana_Angeloni.jpg",
+  "l": 120,
+  "a": 160
+ },
  "arian-levi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -86,6 +102,13 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maruzza_Astolfi_daticamera.jpg",
   "l": 120,
   "a": 150
+ },
+ "azzolina": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lucia_Azzolina_2021_(cropped).jpg",
+  "l": 401,
+  "a": 560
  },
  "badaloni": {
   "autore": "Camera dei deputati",
@@ -164,6 +187,14 @@
   "l": 120,
   "a": 143
  },
+ "bellanova": {
+  "autore": "Governo Italiano",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Teresa_Bellanova_2109.jpg",
+  "l": 120,
+  "a": 160
+ },
  "bernasconi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -179,6 +210,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Bernetic_daticamera.jpg",
   "l": 120,
   "a": 146
+ },
+ "bernini": {
+  "autore": "Commissione europea",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Visit_of_Anna_Maria_Bernini,_Minister_of_University_and_Research_of_Italy,_to_the_European_Commission_(04)_(cropped).jpg",
+  "l": 420,
+  "a": 507
  },
  "bertani": {
   "autore": "Camera dei deputati",
@@ -225,6 +264,14 @@
   "l": 370,
   "a": 560
  },
+ "bindi": {
+  "autore": "Rosy Bindi, su Flickr",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosy_Bindi_-_Flickr_-_Rosy_Bindi.jpg",
+  "l": 375,
+  "a": 560
+ },
  "boffardi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -232,6 +279,30 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Ines_Boffardi_daticamera.jpg",
   "l": 120,
   "a": 151
+ },
+ "boldrini": {
+  "autore": "Niccolò Caranti",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Laura_Boldrini_-_Festival_Economia_2013.JPG",
+  "l": 420,
+  "a": 525
+ },
+ "bonetti-elena": {
+  "autore": "Governo Italiano",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elena_Bonetti_2019.jpg",
+  "l": 250,
+  "a": 333
+ },
+ "bongiorno": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giulia_Bongiorno_datisenato_2018.jpg",
+  "l": 120,
+  "a": 160
  },
  "bonino": {
   "autore": "World Economic Forum",
@@ -265,6 +336,14 @@
   "l": 120,
   "a": 149
  },
+ "boschi": {
+  "autore": "Niccolò Caranti",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Elena_Boschi_-_Festival_Economia_2016.jpg",
+  "l": 400,
+  "a": 560
+ },
  "bosi-maramotti": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -297,6 +376,14 @@
   "l": 120,
   "a": 172
  },
+ "callari-galli": {
+  "autore": "Dread83",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Matilde_Callari_Galli.jpg",
+  "l": 250,
+  "a": 301
+ },
  "cappiello": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -312,6 +399,30 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Carla_Capponi.png",
   "l": 221,
   "a": 273
+ },
+ "carfagna": {
+  "autore": "Jennifer Jacquemart - Commissione europea",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mara_Carfagna_2021_(cropped).jpg",
+  "l": 412,
+  "a": 560
+ },
+ "carrozza": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Chiara_Carrozza_daticamera_2013.jpg",
+  "l": 120,
+  "a": 166
+ },
+ "cartabia": {
+  "autore": "Università Bicocca, ritagliata da chi l’ha caricata",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marta_Cartabia_crop,_Milano,_10.2020.jpg",
+  "l": 373,
+  "a": 560
  },
  "casapieri": {
   "autore": "Camera dei deputati",
@@ -336,6 +447,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:1657532230322_P150_Luciana_CASTELLINA_009_MOBILE.jpg",
   "l": 330,
   "a": 493
+ },
+ "catalfo": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nunzia_Catalfo_datisenato_2018.jpg",
+  "l": 120,
+  "a": 160
  },
  "cattaneo-petrini": {
   "autore": "Camera dei deputati",
@@ -509,6 +628,14 @@
   "l": 397,
   "a": 560
  },
+ "dadone": {
+  "autore": "Fabiana Dadone",
+  "licenza": "CC0",
+  "licenzaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Fabiana_Dadone.jpg",
+  "l": 420,
+  "a": 534
+ },
  "dal-canton": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -516,6 +643,22 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Pia_Dal_Canton.jpg",
   "l": 120,
   "a": 150
+ },
+ "de-girolamo": {
+  "autore": "veDro - l’Italia al futuro",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Nunzia_De_Girolamo_-_veDr%C3%B2_2012_(cropped).jpg",
+  "l": 420,
+  "a": 549
+ },
+ "de-micheli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola_De_Micheli_daticamera.jpg",
+  "l": 120,
+  "a": 166
  },
  "de-unterrichter-jervolino": {
   "autore": "Severino Crescente",
@@ -618,6 +761,14 @@
   "l": 120,
   "a": 145
  },
+ "fedeli": {
+  "autore": "Francesco Pierantoni",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Valeria_Fedeli.jpg",
+  "l": 394,
+  "a": 560
+ },
  "federici": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
@@ -632,6 +783,14 @@
   "l": 120,
   "a": 149
  },
+ "filippini-rosa": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Filippini_XI_legislatura.jpg",
+  "l": 120,
+  "a": 172
+ },
  "fincato": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -641,12 +800,20 @@
   "a": 170
  },
  "finocchiaro": {
-  "autore": "francesca from bologna, italia",
+  "autore": "francesca, su Flickr",
   "licenza": "CC BY-SA 2.0",
   "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Anna_Finocchiaro.jpg",
   "l": 420,
   "a": 525
+ },
+ "fornero": {
+  "autore": "canale ufficiale di Open, su Flickr",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Festival_di_Open_2024_51.jpg",
+  "l": 420,
+  "a": 280
  },
  "francese": {
   "autore": "Camera dei deputati",
@@ -694,6 +861,13 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Bianca_Gelli_daticamera.jpg",
   "l": 120,
   "a": 170
+ },
+ "gelmini": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mariastella_Gelmini_2021_(cropped).jpg",
+  "l": 394,
+  "a": 560
  },
  "gennai-tonietti": {
   "autore": "Camera dei deputati",
@@ -764,6 +938,14 @@
   "l": 120,
   "a": 169
  },
+ "grillo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Giulia_Grillo_daticamera_2018.jpg",
+  "l": 120,
+  "a": 166
+ },
  "guidetti-serra": {
   "autore": "Camera dei deputati",
   "licenza": "Pubblico dominio",
@@ -771,12 +953,28 @@
   "l": 120,
   "a": 170
  },
+ "guidi": {
+  "autore": "Sannita",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Federica_Guidi.jpg",
+  "l": 366,
+  "a": 560
+ },
  "guidi-cingolani": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Angela_Maria_Guidi.jpg",
   "l": 368,
   "a": 560
+ },
+ "idem": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Josefa_Idem_Senato.jpg",
+  "l": 120,
+  "a": 173
  },
  "iotti": {
   "autore": "Camera dei deputati",
@@ -799,6 +997,14 @@
   "l": 120,
   "a": 153
  },
+ "lamorgese": {
+  "autore": "Ministero dell’Interno",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Luciana_Lamorgese_crop.jpg",
+  "l": 419,
+  "a": 560
+ },
  "lanfranchi": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -807,6 +1013,21 @@
   "l": 120,
   "a": 165
  },
+ "lanzetta": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Carmela_Lanzetta.jpg",
+  "l": 120,
+  "a": 138
+ },
+ "lezzi": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Barbara_Lezzi_datisenato_2018.jpg",
+  "l": 120,
+  "a": 160
+ },
  "lo-cascio": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -814,6 +1035,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Gigliola_Lo_Cascio_Galante_daticamera.jpg",
   "l": 120,
   "a": 169
+ },
+ "locatelli": {
+  "autore": "StrisciaTF91",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Locatelli_Alessandra_2021.jpg",
+  "l": 420,
+  "a": 560
  },
  "lodi": {
   "autore": "Camera dei deputati",
@@ -830,6 +1059,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Rita_Lorenzetti.jpg",
   "l": 250,
   "a": 248
+ },
+ "lorenzin": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beatrice_Lorenzin_senato_2022.jpg",
+  "l": 120,
+  "a": 160
  },
  "lorenzoni": {
   "autore": "autore non noto",
@@ -860,6 +1097,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Antonietta_Maciocchi.jpg",
   "l": 120,
   "a": 149
+ },
+ "madia": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Marianna_Madia_daticamera_2018.jpg",
+  "l": 120,
+  "a": 166
  },
  "mafai": {
   "autore": "Senato della Repubblica",
@@ -970,6 +1215,14 @@
   "l": 120,
   "a": 151
  },
+ "mogherini": {
+  "autore": "Christophe Licoppe - Unione europea",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Federica_Mogherini_-_Bruges_campus_of_the_College_of_Europe_-_2024_-_P064670-902959_(cropped).jpg",
+  "l": 330,
+  "a": 496
+ },
  "montagnana": {
   "autore": "Severino Crescente",
   "licenza": "Pubblico dominio",
@@ -984,6 +1237,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Elena_Montecchi.jpg",
   "l": 120,
   "a": 166
+ },
+ "moratti": {
+  "autore": "Unione europea, Parlamento europeo",
+  "licenza": "Riuso con citazione della fonte",
+  "licenzaUrl": "https://www.europarl.europa.eu/legal-notice/",
+  "pagina": "https://commons.wikimedia.org/wiki/File:MEP_Letizia_Maria_Brichetto_Arnaboldi.jpg",
+  "l": 420,
+  "a": 540
  },
  "moro": {
   "autore": "Senato della Repubblica",
@@ -1108,6 +1369,29 @@
   "l": 373,
   "a": 560
  },
+ "pinotti": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Roberta_Pinotti.jpg",
+  "l": 120,
+  "a": 180
+ },
+ "pisano": {
+  "autore": "Lisbon Council",
+  "licenza": "CC BY 2.5",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.5",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola-pisano.jpg",
+  "l": 373,
+  "a": 560
+ },
+ "pivetti": {
+  "autore": "Monelle Chiti",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Irene_Pivetti_3.jpg",
+  "l": 373,
+  "a": 560
+ },
  "poli-bortone": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1122,6 +1406,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Elettra_Pollastrini_official.jpg",
   "l": 364,
   "a": 560
+ },
+ "prestigiacomo": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Stefania_Prestigiacomo_(p38350).jpg",
+  "l": 120,
+  "a": 166
  },
  "procacci": {
   "autore": "Camera dei deputati",
@@ -1249,6 +1541,14 @@
   "l": 120,
   "a": 173
  },
+ "santanche": {
+  "autore": "belgium24.eu",
+  "licenza": "CC BY 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Daniela_Santanch%C3%A8_2024_(cropped).jpg",
+  "l": 420,
+  "a": 555
+ },
  "savio": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1297,6 +1597,13 @@
   "l": 120,
   "a": 145
  },
+ "severino": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Paola_Severino_-_Quirinale.jpg",
+  "l": 330,
+  "a": 447
+ },
  "squarcialupi": {
   "autore": "Senato della Repubblica",
   "licenza": "CC BY 3.0 IT",
@@ -1313,6 +1620,14 @@
   "l": 120,
   "a": 171
  },
+ "stefani": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Erika_Stefani.jpg",
+  "l": 120,
+  "a": 160
+ },
  "taddei": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -1328,6 +1643,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Renata_Talassi_VII.jpg",
   "l": 120,
   "a": 152
+ },
+ "tarantelli": {
+  "autore": "Camera dei deputati",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Carole_Tarantelli_daticamera.jpg",
+  "l": 120,
+  "a": 176
  },
  "tealdi": {
   "autore": "Camera dei deputati",
@@ -1382,6 +1705,13 @@
   "l": 120,
   "a": 151
  },
+ "trenta": {
+  "autore": "Presidenza della Repubblica",
+  "licenza": "Uso libero con citazione dell’autore",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Elisabetta_Trenta_2019_varo_Trieste_(cropped).jpg",
+  "l": 330,
+  "a": 429
+ },
  "turco": {
   "autore": "Presidenza della Repubblica",
   "licenza": "Uso libero con citazione dell’autore",
@@ -1409,7 +1739,8 @@
   "licenza": "Pubblico dominio",
   "pagina": "https://commons.wikimedia.org/wiki/File:Festa_dell%27_Unit%C3%A0_1946.jpg",
   "l": 385,
-  "a": 560
+  "a": 560,
+  "taglio": "50% 100%"
  },
  "zanti-tondi": {
   "autore": "Senato della Repubblica",

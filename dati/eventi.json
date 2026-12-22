@@ -532,6 +532,19 @@
   ]
  },
  {
+  "anno": 1996,
+  "quando": "4 novembre",
+  "titolo": "La prima giudice costituzionale",
+  "testo": "Il presidente Scalfaro nomina Fernanda Contri. La Corte lavorava da quarant’anni e i giudici erano sempre stati uomini.",
+  "donne": [
+   "contri"
+  ],
+  "fonti": [
+   "gi-contri",
+   "fq-contri"
+  ]
+ },
+ {
   "anno": 2011,
   "quando": "16 novembre",
   "titolo": "Una donna alla Giustizia",
@@ -545,15 +558,29 @@
   ]
  },
  {
+  "anno": 2018,
+  "quando": "24 marzo",
+  "titolo": "Una donna alla presidenza del Senato",
+  "testo": "Maria Elisabetta Alberti Casellati è eletta con 240 voti su 319.",
+  "donne": [
+   "casellati"
+  ],
+  "fonti": [
+   "tre-casellati"
+  ]
+ },
+ {
   "anno": 2019,
   "quando": "",
   "titolo": "La Corte costituzionale ha una presidente",
-  "testo": "I giudici eleggono Marta Cartabia. Nessuna donna aveva guidato la Corte prima di lei.",
+  "testo": "I giudici eleggono Marta Cartabia: è la prima volta per una donna. Nel 2005 Fernanda Contri aveva già presieduto un’udienza, perché era la giudice più anziana.",
   "donne": [
-   "cartabia"
+   "cartabia",
+   "contri"
   ],
   "fonti": [
-   "tre-cartabia"
+   "tre-cartabia",
+   "fq-contri"
   ]
  },
  {
