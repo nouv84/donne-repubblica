@@ -9926,5 +9926,302 @@
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "capitelli",
+  "nome": "Piera",
+  "cognome": "Capitelli",
+  "nascita": "1949-11-27",
+  "vivente": true,
+  "luogo": "Stradella",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Pavia",
+  "mandato": "Sindaca, dal 18 aprile 2005 al 28 gennaio 2009",
+  "titolo": "sindaca di Pavia",
+  "gruppo": "Democratici di Sinistra",
+  "ruoli": [
+   "Sindaca",
+   "Deputata"
+  ],
+  "sintesi": "Direttrice didattica, passò dalla Camera al Comune di Pavia.",
+  "biografia": "Laureata in Lettere, fu deputata per due legislature, dal 1996 al 2006. In quegli anni portano il suo nome 270 progetti di legge. Era ancora alla Camera quando diventò sindaca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I progetti di legge sono quelli contati dal portale storico della Camera, comprese le firme aggiunte a testi di altri.",
+  "fonti": [
+   "min-2005"
+  ],
+  "camera": "https://storia.camera.it/deputato/piera-capitelli-19491127",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "faggi",
+  "nome": "Antonella",
+  "cognome": "Faggi",
+  "nascita": "1961-09-20",
+  "vivente": true,
+  "luogo": "Lecco",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Lecco",
+  "mandato": "Sindaca, dal 30 maggio 2006 al 2009",
+  "titolo": "sindaca di Lecco",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Imprenditrice, perse la carica quando la sua maggioranza la sfiduciò.",
+  "biografia": "Fu eletta a quarantaquattro anni. Nel 2009 le votarono contro anche alcuni dei suoi. Tornò a candidarsi nel 2018, per il Senato, nel collegio di Lecco.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il sito del Senato non era leggibile durante la verifica: l’esito di quella candidatura è da aggiungere.",
+  "fonti": [
+   "min-2006",
+   "ig-faggi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nonnis",
+  "nome": "Angela Eugenia",
+  "cognome": "Nonnis",
+  "nascita": "1958-12-30",
+  "vivente": true,
+  "luogo": "Desulo",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Comune di Oristano",
+  "mandato": "Sindaca, dal 12 giugno 2007 al 2 settembre 2011",
+  "titolo": "sindaca di Oristano",
+  "gruppo": "Riformatori Sardi",
+  "ruoli": [
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Medica, lasciò il Comune di Oristano per la giunta regionale.",
+  "biografia": "Lavorò al nuovo piano urbanistico, su cui la maggioranza si divise. Nell’estate del 2011 fu chiamata in Regione come assessora ai Lavori pubblici. Annunciando le dimissioni si disse «non particolarmente felice» di andare a Cagliari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2007",
+   "bl-nonnis",
+   "bl-nonnis2",
+   "us-nonnis"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "brambatti",
+  "nome": "Nella",
+  "cognome": "Brambatti",
+  "nascita": "1949-01-26",
+  "morte": "2020-11-11",
+  "luogo": "Macerata",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Comune di Fermo",
+  "mandato": "Sindaca, dal 20 maggio 2011 al 21 febbraio 2015",
+  "titolo": "sindaca di Fermo",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante di francese, fu la prima sindaca di Fermo.",
+  "biografia": "Negli anni Novanta era stata assessora alla Cultura della città. Amava viaggiare. Quando morì, molti ex alunni scrissero che aveva trasmesso loro la passione per le cose belle.",
+  "nota": "Il giornale, il 12 novembre, dice che morì «nel pomeriggio di ieri».",
+  "fonti": [
+   "min-2011",
+   "rc-brambatti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossa",
+  "nome": "Maria Rita",
+  "cognome": "Rossa",
+  "nascita": "1966-04-19",
+  "vivente": true,
+  "luogo": "Alessandria",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Alessandria",
+  "mandato": "Sindaca, dal 22 maggio 2012 al 27 giugno 2017",
+  "titolo": "sindaca di Alessandria",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Insegna italiano, latino e storia al liceo Saluzzo-Plana.",
+  "biografia": "Cominciò a fare politica nei movimenti studenteschi. Negli anni Novanta entrò in Consiglio comunale. Fu poi assessora e vicepresidente della Provincia. Nel 2017 presentò la nuova candidatura in un bar di periferia, ma non fu rieletta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "int-rossa",
+   "min-2012",
+   "pic-rossa"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "forte-maura",
+  "nome": "Maura",
+  "cognome": "Forte",
+  "nascita": "1959-11-01",
+  "vivente": true,
+  "luogo": "Villata",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Vercelli",
+  "mandato": "Sindaca, dall’11 giugno 2014 al 12 giugno 2019",
+  "titolo": "sindaca di Vercelli",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Preside di liceo, vinse a Vercelli con il 67,5 per cento.",
+  "biografia": "Al primo turno aveva raccolto il 35,4 per cento. Prima ancora del ballottaggio qualcuno l’aveva già scritta su Wikipedia nell’elenco dei sindaci: il giornale ci fece il titolo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2014",
+   "bl-forte"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marchionini",
+  "nome": "Silvia",
+  "cognome": "Marchionini",
+  "nascita": "1975-07-16",
+  "vivente": true,
+  "luogo": "Verbania",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Verbania",
+  "mandato": "Sindaca, dal 9 giugno 2014 al 2024",
+  "titolo": "sindaca di Verbania",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Prima di Verbania era stata sindaca del piccolo Comune di Cossogno.",
+  "biografia": "Guidò Cossogno dal 2004 e Verbania per due mandati. Del primo ricordava la pista ciclabile fra Fondotoce e Suna, la riapertura del Museo del Paesaggio, l’emporio solidale e la retta più bassa per gli asili nido.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I risultati del primo mandato sono quelli indicati da lei nell’intervista.",
+  "fonti": [
+   "min-2014",
+   "min-2004",
+   "vn-marchionini"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "caprioglio",
+  "nome": "Ilaria",
+  "cognome": "Caprioglio",
+  "nascita": "1969-02-04",
+  "vivente": true,
+  "luogo": "Varazze",
+  "nataIn": "Liguria",
+  "regione": "Liguria",
+  "ente": "Comune di Savona",
+  "mandato": "Sindaca, dal 22 giugno 2016 al 2021",
+  "titolo": "sindaca di Savona",
+  "gruppo": "Indipendente, sostenuta dal centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata e scrittrice, fu la prima sindaca di Savona.",
+  "biografia": "Da ragazza aveva fatto la modella. Viveva a Savona dal 1996. La sera della vittoria chiese ai cittadini di non chiamarla sindaco, ma Ilaria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2016",
+   "agi-caprioglio",
+   "post-savona"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carluccio",
+  "nome": "Angela",
+  "cognome": "Carluccio",
+  "nascita": "1972-10-26",
+  "vivente": true,
+  "luogo": "Brindisi",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Brindisi",
+  "mandato": "Sindaca, dal 22 giugno 2016 al 27 maggio 2017",
+  "titolo": "sindaca di Brindisi",
+  "gruppo": "Conservatori e Riformisti e liste civiche",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Prima sindaca di Brindisi, vinse per 656 voti.",
+  "biografia": "È avvocata civilista. La maggioranza che la sosteneva perse pezzi fin dalle prime settimane e cadde dopo undici mesi. Nel comunicato d’addio parlò di un percorso pieno di «insidie e trabocchetti».",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2016",
+   "agi-carluccio",
+   "fq-carluccio"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casanova",
+  "nome": "Sara",
+  "cognome": "Casanova",
+  "nascita": "1977-06-24",
+  "vivente": true,
+  "luogo": "Lodi",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Lodi",
+  "mandato": "Sindaca, dal 27 giugno 2017 al 2022",
+  "titolo": "sindaca di Lodi",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Architetta, fu la prima sindaca di Lodi.",
+  "biografia": "Aveva appena compiuto quarant’anni. Vinse il ballottaggio con il 56,9 per cento dei voti. Nel 2022 si ricandidò con sei liste, senza essere rieletta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2017",
+   "ig-casanova",
+   "ig-casanova2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barbieri-patrizia",
+  "nome": "Patrizia",
+  "cognome": "Barbieri",
+  "nascita": "1960-05-08",
+  "vivente": true,
+  "luogo": "Cremona",
+  "nataIn": "Lombardia",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Piacenza",
+  "mandato": "Sindaca, dal 29 giugno 2017 al 2022",
+  "titolo": "sindaca di Piacenza",
+  "gruppo": "Centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, aveva già guidato Castelvetro Piacentino negli anni Novanta.",
+  "biografia": "A Piacenza vinse il ballottaggio con il 58,54 per cento dei voti. Nel 2022 si ricandidò, e la città elesse un’altra donna, Katia Tarasconi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2017",
+   "min-1995",
+   "sky-barbieri",
+   "sky-barbieri2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
