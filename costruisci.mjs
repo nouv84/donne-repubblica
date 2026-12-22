@@ -4,6 +4,8 @@ const leggi=f=>JSON.parse(fs.readFileSync(f,'utf8')),cfg=leggi('sito.json'),donn
 const e=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const mesi='gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split(' ');
 const data=d=>{const[a,m,g]=d.split('-');return g?`${+g===1?'1º':+g} ${mesi[m-1]} ${a}`:m?`${mesi[m-1]} ${a}`:a},anno=d=>(d||"").slice(0,4),nome=x=>`${x.nome} ${x.cognome}`,estero=x=>x.regione.startsWith('Nata');
+// Il nome del titolare arriva da un segreto di GitHub Actions: non sta nei file
+cfg.titolareDati=process.env.TITOLARE_DATI||cfg.titolareDati;
 const base=cfg.indirizzo.replace(/\/$/,'');
 // Senza titolare dei dati il sito resta nascosto ai motori di ricerca
 const aperto=!!(base&&cfg.titolareDati);
@@ -104,7 +106,7 @@ for(const p of P){
  fs.writeFileSync('pubblico/'+p.f,`<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>${e(p.t)} | ${e(cfg.nome)}</title><meta name="description" content="${e(p.d)}"><meta name="author" content="${e(cfg.nome)}">
-${base?`<link rel="canonical" href="${url(p.f)}"><meta property="og:url" content="${url(p.f)}">`:''}${aperto?'':'<meta name="robots" content="noindex">'}
+${base?`<link rel="canonical" href="${url(p.f)}"><meta property="og:url" content="${url(p.f)}">`:''}${aperto&&p.f!=='privacy.html'?'':'<meta name="robots" content="noindex">'}
 <meta property="og:title" content="${e(p.t)}"><meta property="og:description" content="${e(p.d)}"><meta property="og:type" content="${p.tipo||'website'}"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="${e(cfg.nome)}">
 <link rel="icon" href="${su}logo/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${su}logo/icona-180.png">
 ${base?`<meta property="og:image" content="${base}/logo/anteprima-social.png"><meta property="og:image:alt" content="Logo di ${e(cfg.nome)}"><meta name="twitter:card" content="summary_large_image">
@@ -135,7 +137,7 @@ ExpiresByType font/woff2 "access plus 1 year"
 </IfModule>
 `);
 fs.writeFileSync('pubblico/robots.txt',aperto?`User-agent: *\nAllow: /\nSitemap: ${base}/sitemap.xml\n`:'User-agent: *\nDisallow: /\n');
-if(aperto)fs.writeFileSync('pubblico/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${P.map(p=>`<url><loc>${url(p.f)}</loc></url>`).join('\n')}\n</urlset>\n`);
+if(aperto)fs.writeFileSync('pubblico/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${P.filter(p=>p.f!=='privacy.html').map(p=>`<url><loc>${url(p.f)}</loc></url>`).join('\n')}\n</urlset>\n`);
 
 // Anteprima in un solo file, con le pagine come sezioni
 const chi=f=>f.replace(/^donne\//,'').replace('.html','');
