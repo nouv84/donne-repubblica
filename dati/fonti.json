@@ -6633,5 +6633,25 @@
   "titolo": "Che fine hanno fatto i magistrati del pool di Mani pulite",
   "ente": "Sky TG24",
   "url": "https://tg24.sky.it/cronaca/approfondimenti/pool-mani-pulite"
+ },
+ "cam-bossa15": {
+  "titolo": "Resoconto della seduta del 18 giugno 2015",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg17/resoconti/assemblea/html/sed0445/stenografico.pdf"
+ },
+ "min-mazzuca": {
+  "titolo": "“In testa ai miei pensieri”, atti della Conferenza nazionale sull’infanzia, 1998",
+  "ente": "Centro nazionale di documentazione per l’infanzia",
+  "url": "https://www.minori.gov.it/sites/default/files/In_testa_ai_miei_pensieri_ATTI_Conferenza_1998.pdf"
+ },
+ "qs-baio": {
+  "titolo": "Rapporto sul diabete, gli interventi delle istituzioni",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/insights/pesentazione-del-rapporto-gli-interventi-delle-istituzioni/"
+ },
+ "tds-siliquini": {
+  "titolo": "Riforma accesso alle professioni",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/riforma-accesso-alle-professioni"
  }
 }
