@@ -10609,5 +10609,247 @@
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "colla",
+  "nome": "Mara",
+  "cognome": "Colla",
+  "nascita": "1950-01-31",
+  "vivente": true,
+  "luogo": "Collecchio",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Parma",
+  "mandato": "Sindaca, dal 25 luglio 1989 al 12 giugno 1992",
+  "titolo": "sindaca di Parma",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Eletta alla sesta votazione, fu la prima sindaca di Parma.",
+  "biografia": "Era assessora alla Sanità quando morì il sindaco Lauro Grossi. Il Consiglio comunale la bocciò cinque volte in un mese, poi la elesse. Confermata nel 1990, si dimise due anni dopo. Dal 1995 al 2022 ha presieduto Confconsumatori.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1991",
+   "gp-colla",
+   "gdp-colla"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "braghieri",
+  "nome": "Anna",
+  "cognome": "Braghieri",
+  "nascita": "1932-09-05",
+  "morte": "2016-12",
+  "luogo": "Piacenza",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Piacenza",
+  "mandato": "Sindaca, dal 2 luglio 1992 al 16 marzo 1993",
+  "titolo": "sindaca di Piacenza",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante, fu la prima sindaca di Piacenza.",
+  "biografia": "Restò in carica otto mesi. Fu anche assessora alle Politiche sociali e per sedici anni presidente dell’Opera Pia Alberoni. Pochi mesi prima della morte il Comune le diede l’attestato di civica benemerenza.",
+  "nota": "Il giorno della morte non è indicato nelle fonti lette: la notizia è del 17 dicembre 2016.",
+  "fonti": [
+   "min-1992",
+   "ps-braghieri"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chiumeo",
+  "nome": "Anna Rosaria",
+  "cognome": "Chiumeo",
+  "nascita": "1954-03-31",
+  "vivente": true,
+  "luogo": "Barletta",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Barletta",
+  "mandato": "Sindaca, dal 15 luglio 1992 all’8 febbraio 1993",
+  "titolo": "sindaca di Barletta",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, guidò Barletta per quasi sette mesi.",
+  "biografia": "La scelse il Consiglio comunale, in anni di giunte brevi. Dal 1993 il sindaco lo votano direttamente i cittadini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il cognome segue i dati del Ministero: i giornali scrivono anche Chiummeo e Chimeo.",
+  "fonti": [
+   "min-1992",
+   "noi-chiumeo",
+   "bv-chiumeo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sironi",
+  "nome": "Michela",
+  "cognome": "Sironi Mariotti",
+  "nascita": "1946-08-14",
+  "vivente": true,
+  "luogo": "Arco",
+  "nataIn": "Trentino-Alto Adige",
+  "regione": "Veneto",
+  "ente": "Comune di Verona",
+  "mandato": "Sindaca, dal giugno 1994 all’11 giugno 2002",
+  "titolo": "sindaca di Verona",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Docente universitaria, fu la prima sindaca di Verona.",
+  "biografia": "La candidò Forza Italia, nata da pochi mesi. Nel 1998 fu rieletta al ballottaggio con il 58,33 per cento. Durante i suoi mandati andò avanti il progetto della tramvia, ma i lavori non cominciarono.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2001",
+   "are-sironi",
+   "vp-sironi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "menghi",
+  "nome": "Anna",
+  "cognome": "Menghi",
+  "nascita": "1962-06-26",
+  "vivente": true,
+  "luogo": "Macerata",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Comune di Macerata",
+  "mandato": "Sindaca, dal 17 novembre 1997 al 27 luglio 1999",
+  "titolo": "sindaca di Macerata",
+  "gruppo": "Lista civica di centrodestra",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu la prima sindaca di Macerata.",
+  "biografia": "Laureata in giurisprudenza, lavorava all’azienda sanitaria. Dopo il mandato fondò una lista civica con il suo nome e rimase in Consiglio comunale per vent’anni. Dal 2020 al 2025 è stata consigliera regionale delle Marche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1998",
+   "dait-menghi",
+   "cm-menghi",
+   "cm-menghi2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scagni",
+  "nome": "Mara Enrica",
+  "cognome": "Scagni",
+  "nascita": "1955-07-15",
+  "vivente": true,
+  "luogo": "Alessandria",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Comune di Alessandria",
+  "mandato": "Sindaca, dall’11 giugno 2002 al 29 maggio 2007",
+  "titolo": "sindaca di Alessandria",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Guidò Alessandria dal 2002 al 2007.",
+  "biografia": "Nel 2011 segnalò alla Corte dei conti il bilancio 2010 del Comune. Il suo partito, il Pd, non era d’accordo: lei lo definì «un atto di disobbedienza».",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2006",
+   "rg-scagni"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bianchini-bianca",
+  "nome": "Bianca",
+  "cognome": "Bianchini",
+  "nascita": "1951-11-09",
+  "vivente": true,
+  "luogo": "Morbegno",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Sondrio",
+  "mandato": "Sindaca, dal 10 giugno 2003 al 21 agosto 2007",
+  "titolo": "sindaca di Sondrio",
+  "gruppo": "Centrodestra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Dirigente pubblica, fu la prima sindaca di Sondrio.",
+  "biografia": "Laureata in pedagogia alla Cattolica di Milano, lavorò per la Regione Lombardia, il Comune di Sondrio e la Provincia. Si occupò di formazione, politiche sociali e istruzione. Più tardi ha diretto i corsi dell’Unitre.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’intervista indica come fine del mandato il luglio 2007; la data riportata è quella del Ministero.",
+  "fonti": [
+   "min-2006",
+   "gs-bianchini"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "brioni",
+  "nome": "Fiorenza",
+  "cognome": "Brioni",
+  "nascita": "1956-06-04",
+  "vivente": true,
+  "luogo": "Virgilio",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Mantova",
+  "mandato": "Sindaca, dal 19 aprile 2005 al 13 aprile 2010",
+  "titolo": "sindaca di Mantova",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Guidò Mantova per cinque anni.",
+  "biografia": "Nel 2010 si ricandidò e al primo turno fu la più votata, con il 40,9 per cento. Perse il ballottaggio con il 47,8.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2009",
+   "vn-brioni",
+   "bl-brioni"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "massidda",
+  "nome": "Paola",
+  "cognome": "Massidda",
+  "nascita": "1965-08-29",
+  "vivente": true,
+  "luogo": "Carbonia",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Comune di Carbonia",
+  "mandato": "Sindaca dal 20 giugno 2016, in carica ancora nel 2020",
+  "titolo": "sindaca di Carbonia",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Alla prima candidatura fu eletta sindaca di Carbonia.",
+  "biografia": "Era dipendente dell’azienda sanitaria locale. Nel 2018, per gli ottant’anni della città, descrisse Carbonia come «una ragazza in piena metamorfosi».",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La data di fine mandato manca nei dati letti.",
+  "fonti": [
+   "min-2020",
+   "psi-massidda",
+   "sio-massidda"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
