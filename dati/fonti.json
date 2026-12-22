@@ -2533,5 +2533,135 @@
   "titolo": "Il ministro, biografia",
   "ente": "Ministero del Lavoro e delle Politiche sociali",
   "url": "https://www.lavoro.gov.it/g7-labour/it/ministro-e-ministero/ministro"
+ },
+ "lq-ghilardotti": {
+  "titolo": "Palazzo Pirelli dedica una sala a Fiorella Ghilardotti, 23 dicembre 2015",
+  "ente": "Lombardia Quotidiano, Consiglio regionale",
+  "url": "https://www.lombardiaquotidiano.com/post/78490-2/"
+ },
+ "aff-lombarde": {
+  "titolo": "Ottant’anni dopo il primo voto, le donne lombarde nelle istituzioni",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/cronache/ottantanni-dopo-il-primo-voto-la-lunga-strada-delle-donne-lombarde-nelle-istituzioni.html"
+ },
+ "enc-ghilardotti": {
+  "titolo": "Ghilardotti, Fiorella (1946–)",
+  "ente": "Dictionary of Women Worldwide",
+  "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/ghilardotti-fiorella-1946"
+ },
+ "int-guerra": {
+  "titolo": "Alessandra Guerra, curriculum depositato per le elezioni europee del 2024",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/EUROPEE_20240609/Candidati/CI02/548278/1725158/18751_548278_1725158_alessandra_guerra_20240530_cv.pdf"
+ },
+ "mv-guerra": {
+  "titolo": "I Verdi confermano: Alessandra Guerra candidata presidente, 8 febbraio 2018",
+  "ente": "Messaggero Veneto",
+  "url": "https://www.messaggeroveneto.it/cronaca/i-verdi-confermano-alessandra-guerra-candidata-presidente-in-fvg-ycaic2z0"
+ },
+ "fs-guerra": {
+  "titolo": "Alessandra Guerra candidata nella lista “Pace terra dignità”",
+  "ente": "Friulisera",
+  "url": "https://friulisera.it/alessandra-guerra-candidata-nella-lista-pace-terra-dignita-di-michele-santoro-carramba-che-sorpresa/"
+ },
+ "tn-cogo": {
+  "titolo": "Consiglio provinciale, cronache, dicembre 2008: i nuovi consiglieri",
+  "ente": "Consiglio della Provincia autonoma di Trento",
+  "url": "https://consiglio.provincia.tn.it/news/pubblicazioni/periodici/Documents/1842_1_2008_12_191_tot.pdf"
+ },
+ "dol-cogo": {
+  "titolo": "Margherita Cogo ha deciso di aderire a Italia Viva, 23 giugno 2022",
+  "ente": "il Dolomiti",
+  "url": "https://www.ildolomiti.it/politica/2022/lex-esponente-trentina-del-pd-margherita-cogo-ha-deciso-di-aderire-a-italia-viva"
+ },
+ "tre-bresso": {
+  "titolo": "Bresso, Mercedes",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/mercedes-bresso/"
+ },
+ "bu-bresso": {
+  "titolo": "Decreto della presidente della Giunta regionale 28 aprile 2005, n. 43",
+  "ente": "Bollettino ufficiale della Regione Piemonte",
+  "url": "https://www.regione.piemonte.it/governo/bollettino/abbonati/2005/18/siste/00000214.htm"
+ },
+ "tre-polverini": {
+  "titolo": "Polverini, Renata",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/renata-polverini/"
+ },
+ "um-marini2010": {
+  "titolo": "Il nuovo Consiglio regionale dell’Umbria, 30 marzo 2010",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/node/28034/printable/pdf"
+ },
+ "um-marini": {
+  "titolo": "Marini Catiuscia, dizionario dei sindaci",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/node/78537/printable/pdf"
+ },
+ "um-dimissioni": {
+  "titolo": "L’Assemblea prende atto delle dimissioni della presidente Marini",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/node/63875/printable/pdf"
+ },
+ "tre-serracchiani": {
+  "titolo": "Serracchiani, Debora",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/debora-serracchiani/"
+ },
+ "vda-giunta15": {
+  "titolo": "XV legislatura, giunte regionali",
+  "ente": "Regione autonoma Valle d’Aosta",
+  "url": "https://www.regione.vda.it/autonomia_istituzioni/origini/archiviogiunte/quindicesimalegislatura_i.aspx"
+ },
+ "gm-spelgatti": {
+  "titolo": "Spelgatti prima donna alla presidenza della Giunta, 27 giugno 2018",
+  "ente": "Gazzetta Matin",
+  "url": "https://gazzettamatin.com/2018/06/27/governo-vda-spelgatti-donna-alla-presidenza-della-giunta"
+ },
+ "gm-spelgatti2022": {
+  "titolo": "Spelgatti senatrice e Manes deputato, 26 settembre 2022",
+  "ente": "Gazzetta Matin",
+  "url": "https://gazzettamatin.com/2022/09/26/elezioni-valle-daosta-spelgatti-senatrice-e-manes-deputato"
+ },
+ "op-spelgatti": {
+  "titolo": "Nicoletta Spelgatti",
+  "ente": "Openparlamento",
+  "url": "https://parlamento19.openpolis.it/persone/nicoletta-spelgatti-1971-07-28"
+ },
+ "vda-elezione2018": {
+  "titolo": "Elezione del presidente della Regione, 27 giugno 2018",
+  "ente": "Consiglio regionale della Valle d’Aosta",
+  "url": "https://gestionewww.regione.vda.it/allegato.aspx?pk=39729"
+ },
+ "um-tesei": {
+  "titolo": "Donatella Tesei",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/assemblea/organismi-istituzionali/consiglieri/donatella-tesei"
+ },
+ "open-tesei": {
+  "titolo": "Chi è Donatella Tesei, 28 ottobre 2019",
+  "ente": "Open",
+  "url": "https://www.open.online/2019/10/28/chi-e-donatella-tesei-la-nuova-presidente-della-regione-umbria/"
+ },
+ "tre-santelli": {
+  "titolo": "Santelli, Jole",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/jole-santelli/"
+ },
+ "um-proietti": {
+  "titolo": "Stefania Proietti",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/assemblea/organismi-istituzionali/consiglieri/stefania-proietti"
+ },
+ "post-proietti": {
+  "titolo": "Stefania Proietti è la nuova presidente dell’Umbria, 18 novembre 2024",
+  "ente": "il Post",
+  "url": "https://www.ilpost.it/2024/11/18/stefania-proietti-umbria-regionali/"
+ },
+ "tre-todde": {
+  "titolo": "Todde, Alessandra",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/alessandra-todde/"
  }
 }

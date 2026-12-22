@@ -519,6 +519,19 @@
   ]
  },
  {
+  "anno": 1992,
+  "quando": "dicembre",
+  "titolo": "La Lombardia ha una presidente",
+  "testo": "Il Consiglio regionale elegge Fiorella Ghilardotti, nel mezzo di Tangentopoli.",
+  "donne": [
+   "ghilardotti"
+  ],
+  "fonti": [
+   "lq-ghilardotti",
+   "aff-lombarde"
+  ]
+ },
+ {
   "anno": 1994,
   "quando": "",
   "titolo": "Un’altra donna alla guida della Camera",
@@ -594,6 +607,20 @@
   "fonti": [
    "tre-meloni",
    "gov-presidente"
+  ]
+ },
+ {
+  "anno": 2024,
+  "quando": "",
+  "titolo": "Due presidenti di Regione nello stesso anno",
+  "testo": "La Sardegna elegge Alessandra Todde, prima donna alla guida dell’isola. A novembre l’Umbria sceglie Stefania Proietti.",
+  "donne": [
+   "todde",
+   "proietti"
+  ],
+  "fonti": [
+   "tre-todde",
+   "um-proietti"
   ]
  }
 ]

@@ -9085,5 +9085,347 @@
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "ghilardotti",
+  "nome": "Fiorella",
+  "cognome": "Ghilardotti",
+  "nascita": "1946-06-25",
+  "morte": "2005-09-13",
+  "luogo": "Castelverde",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Regione Lombardia",
+  "mandato": "Presidente, 1992–1994",
+  "titolo": "presidente di Regione",
+  "gruppo": "Socialisti europei, al Parlamento di Strasburgo",
+  "ruoli": [
+   "Presidente di Regione",
+   "Consigliera regionale",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Figlia di un muratore, guidò la Lombardia negli anni di Tangentopoli.",
+  "biografia": "Si laureò in Economia alla Cattolica di Milano pagandosi gli studi come baby-sitter. Fece la sindacalista e fu alla guida della Cisl milanese dal 1981 al 1990. Eletta in Consiglio regionale, nel dicembre del 1992 diventò presidente. Dal 1994 fu per dieci anni al Parlamento europeo. A Palazzo Pirelli una sala porta il suo nome.",
+  "nota": "Il Dictionary of Women Worldwide la indica a capo del Consiglio regionale; la pubblicazione del Consiglio stesso la dice presidente della Regione, e la seguiamo.",
+  "fonti": [
+   "lq-ghilardotti",
+   "aff-lombarde",
+   "enc-ghilardotti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "guerra",
+  "nome": "Alessandra",
+  "cognome": "Guerra",
+  "nascita": "1963",
+  "vivente": true,
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Regione Friuli Venezia Giulia",
+  "mandato": "Presidente, dal 18 luglio 1994 al 7 novembre 1995",
+  "titolo": "presidente di Regione",
+  "gruppo": "Lega Nord, poi Partito Democratico",
+  "ruoli": [
+   "Presidente di Regione",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Presidente del Friuli Venezia Giulia a poco più di trent’anni.",
+  "biografia": "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta. Dal 2001 al 2003 fu vicepresidente. Nel 2003 si candidò alla presidenza e perse contro Riccardo Illy. È giornalista, insegnante e storica dell’arte.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’anno di nascita è ricavato dall’età indicata dai giornali; il luogo non è ancora documentato. Nel curriculum si presenta come prima presidente di Regione in Italia: prima di lei ci furono Anna Nenna D’Antonio in Abruzzo e Fiorella Ghilardotti in Lombardia. Friulisera la chiama anche presidente del Consiglio regionale, ma guidava la giunta.",
+  "fonti": [
+   "int-guerra",
+   "mv-guerra",
+   "fs-guerra"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cogo",
+  "nome": "Margherita",
+  "cognome": "Cogo",
+  "nascita": "",
+  "vivente": true,
+  "luogo": "Tione di Trento",
+  "nataIn": "Trentino-Alto Adige",
+  "regione": "Trentino-Alto Adige",
+  "ente": "Regione Trentino-Alto Adige",
+  "mandato": "Presidente, 1999–2002",
+  "titolo": "presidente di Regione",
+  "gruppo": "Democratici di Sinistra, poi Partito Democratico del Trentino",
+  "ruoli": [
+   "Presidente di Regione",
+   "Consigliera regionale",
+   "Sindaca"
+  ],
+  "sintesi": "Da insegnante a sindaca, poi prima presidente donna del Trentino-Alto Adige.",
+  "biografia": "Insegnava materie letterarie. Nel 1985 entrò nel Consiglio comunale di Tione, di cui fu sindaca dal 1993. Alla guida della Regione lavorò alla riforma dello Statuto d’autonomia. Si dimise nel gennaio del 2002. Fu rieletta in Consiglio nel 2003 e nel 2008, e fu vicepresidente della Provincia di Trento.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La data di nascita non compare nelle fonti che abbiamo potuto leggere.",
+  "fonti": [
+   "tn-cogo",
+   "dol-cogo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bresso",
+  "nome": "Mercedes",
+  "cognome": "Bresso",
+  "nascita": "1944",
+  "vivente": true,
+  "luogo": "Sanremo",
+  "nataIn": "Liguria",
+  "regione": "Piemonte",
+  "ente": "Regione Piemonte",
+  "mandato": "Presidente, 2005–2010",
+  "titolo": "presidente di Regione",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico",
+  "ruoli": [
+   "Presidente di Regione",
+   "Consigliera regionale",
+   "Assessora",
+   "Presidente di Provincia",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Economista dell’ambiente, guidò la Provincia di Torino e poi il Piemonte.",
+  "biografia": "Insegnava Economia al Politecnico di Torino. Entrò in Consiglio regionale nel 1985 e nel 1994 fu assessora ai parchi e alla pianificazione del territorio. Dal 1995 al 2004 presiedette la Provincia di Torino. Nel 2010 passò al Comitato delle Regioni dell’Unione europea, di cui fu presidente. È stata più volte al Parlamento europeo, l’ultima fra il 2023 e il 2024.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-bresso",
+   "bu-bresso"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "polverini",
+  "nome": "Renata",
+  "cognome": "Polverini",
+  "nascita": "1962-05-14",
+  "vivente": true,
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Lazio",
+  "ente": "Regione Lazio",
+  "mandato": "Presidente, 2010–2013",
+  "titolo": "presidente di Regione",
+  "gruppo": "Popolo della Libertà, poi Forza Italia",
+  "ruoli": [
+   "Presidente di Regione",
+   "Deputata"
+  ],
+  "sintesi": "Prima donna a capo di un sindacato confederale e poi della Regione Lazio.",
+  "biografia": "Cominciò molto giovane a fare la sindacalista. Dal 1998 rappresentò l’Ugl nel Comitato economico e sociale europeo e seguì vertenze come quelle dell’Alitalia e della Fiat di Melfi. Guidò il sindacato dal 2006 al 2010. Fu deputata dal 2013 al 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I due primati sono indicati dalla Treccani.",
+  "fonti": [
+   "tre-polverini"
+  ],
+  "camera": "https://storia.camera.it/deputato/renata-polverini-19620514",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marini",
+  "nome": "Catiuscia",
+  "cognome": "Marini",
+  "nascita": "1967-09-25",
+  "vivente": true,
+  "luogo": "Todi",
+  "nataIn": "Umbria",
+  "regione": "Umbria",
+  "ente": "Regione Umbria",
+  "mandato": "Presidente, 2010–2019",
+  "titolo": "presidente di Regione",
+  "gruppo": "Partito Democratico della Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Presidente di Regione",
+   "Sindaca",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Sindaca di Todi per due mandati, guidò l’Umbria per nove anni.",
+  "biografia": "Laureata in Scienze politiche, fu consigliera comunale e vicesindaca di Todi. Amministrò la città dal 1998 al 2007 e presiedette l’associazione dei Comuni umbri. Fu poi al Parlamento europeo. Rieletta alla Regione nel 2015, si dimise nel maggio del 2019.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Le fonti vengono tutte dall’Assemblea legislativa umbra.",
+  "fonti": [
+   "um-marini2010",
+   "um-marini",
+   "um-dimissioni"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "serracchiani",
+  "nome": "Debora",
+  "cognome": "Serracchiani",
+  "nascita": "1970-11-10",
+  "vivente": true,
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Regione Friuli Venezia Giulia",
+  "mandato": "Presidente, 2013–2018",
+  "titolo": "presidente di Regione",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Regione",
+   "Parlamento europeo",
+   "Deputata"
+  ],
+  "sintesi": "Un discorso all’assemblea del suo partito, nel 2009, la fece conoscere in tutta Italia.",
+  "biografia": "Avvocata del lavoro, vive a Udine, dove cominciò dal Consiglio provinciale. Nel 2009 fu eletta al Parlamento europeo con 144.000 preferenze e lavorò nella commissione Trasporti e turismo. Dopo la Regione passò alla Camera, dove fu eletta nel 2018 e nel 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "tre-serracchiani"
+  ],
+  "camera": "https://storia.camera.it/deputato/debora-serracchiani-19701110",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spelgatti",
+  "nome": "Nicoletta",
+  "cognome": "Spelgatti",
+  "nascita": "1971-07-28",
+  "vivente": true,
+  "luogo": "Aosta",
+  "nataIn": "Valle d’Aosta",
+  "regione": "Valle d’Aosta",
+  "ente": "Regione autonoma Valle d’Aosta",
+  "mandato": "Presidente, dal 27 giugno al 10 dicembre 2018",
+  "titolo": "presidente di Regione",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Presidente di Regione",
+   "Consigliera regionale",
+   "Senatrice"
+  ],
+  "sintesi": "Prima donna presidente della Valle d’Aosta, eletta con diciotto voti su trentacinque.",
+  "biografia": "Il Consiglio regionale la elesse il 27 giugno 2018. Il suo governo durò meno di sei mesi: cadde su una mozione di sfiducia. Tornò sui banchi del Consiglio e nel 2022 fu eletta al Senato, dove rappresenta la sua regione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da Gazzetta Matin.",
+  "fonti": [
+   "vda-giunta15",
+   "vda-elezione2018",
+   "gm-spelgatti",
+   "gm-spelgatti2022",
+   "op-spelgatti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tesei",
+  "nome": "Donatella",
+  "cognome": "Tesei",
+  "nascita": "1958",
+  "vivente": true,
+  "luogo": "Foligno",
+  "nataIn": "Umbria",
+  "regione": "Umbria",
+  "ente": "Regione Umbria",
+  "mandato": "Presidente, 2019–2024",
+  "titolo": "presidente di Regione",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Presidente di Regione",
+   "Sindaca",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Avvocata, per dieci anni sindaca di Montefalco.",
+  "biografia": "Laureata in Giurisprudenza a Perugia, amministrò Montefalco dal 2009 al 2019. Nel 2018 fu eletta al Senato, dove presiedette la commissione Difesa. Lasciò il seggio per la Regione. Dal 2024 siede in Consiglio regionale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "um-tesei",
+   "open-tesei"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santelli",
+  "nome": "Jole",
+  "cognome": "Santelli",
+  "nascita": "1968-12-28",
+  "morte": "2020-10-15",
+  "luogo": "Cosenza",
+  "nataIn": "Calabria",
+  "regione": "Calabria",
+  "ente": "Regione Calabria",
+  "mandato": "Presidente nel 2020",
+  "titolo": "presidente di Regione",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Presidente di Regione",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Prima donna presidente della Calabria. Morì nell’anno dell’elezione.",
+  "biografia": "Avvocata, laureata alla Sapienza, entrò alla Camera nel 2001 e fu rieletta altre quattro volte. Fu sottosegretaria alla Giustizia dal 2001 al 2006 e al Lavoro nel 2013. Nel 2020 lasciò Roma per guidare la sua regione.",
+  "nota": "Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-santelli"
+  ],
+  "camera": "https://storia.camera.it/deputato/jole-santelli-19681228",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "proietti",
+  "nome": "Stefania",
+  "cognome": "Proietti",
+  "nascita": "1975-01-05",
+  "vivente": true,
+  "luogo": "Assisi",
+  "nataIn": "Umbria",
+  "regione": "Umbria",
+  "ente": "Regione Umbria",
+  "mandato": "Presidente dal 2024",
+  "titolo": "presidente di Regione",
+  "gruppo": "Indipendente, sostenuta dal centrosinistra",
+  "ruoli": [
+   "Presidente di Regione",
+   "Sindaca",
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Ingegnera e studiosa del clima, passò dal comune di Assisi alla Regione.",
+  "biografia": "Con un dottorato in Ingegneria industriale, insegna all’università e ha pubblicato oltre settanta lavori scientifici su energia e cambiamenti climatici. È stata sindaca di Assisi dal 2016 al 2024 e presidente della Provincia di Perugia dal 2021.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
+  "fonti": [
+   "um-proietti",
+   "post-proietti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "todde",
+  "nome": "Alessandra",
+  "cognome": "Todde",
+  "nascita": "1969-02-06",
+  "vivente": true,
+  "luogo": "Nuoro",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Regione Sardegna",
+  "mandato": "Presidente dal 2024",
+  "titolo": "presidente di Regione",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Presidente di Regione",
+   "Governo",
+   "Deputata"
+  ],
+  "sintesi": "Informatica e dirigente d’azienda, prima donna a guidare la Sardegna.",
+  "biografia": "Guidò Olidata, azienda di informatica, fino al 2019. Entrò poi al ministero dello Sviluppo economico, prima da sottosegretaria e dal 2021 da viceministra. Nel 2022 fu eletta alla Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
+  "fonti": [
+   "tre-todde"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessandra-todde-19690206",
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
