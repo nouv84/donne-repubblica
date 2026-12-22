@@ -2,7 +2,9 @@
 
 Archivio aperto sulle donne nella politica italiana, dalla Resistenza a oggi.
 
-Contiene le 19 Medaglie d'oro e 34 Medaglie d'argento al valor militare della Resistenza, le 21 donne elette all'Assemblea Costituente, 13 sindache del 1946 e le parlamentari delle prime otto legislature (1948-1983), più le prime 67 delle 90 entrate fra il 1983 e il 1992, con le prime consigliere regionali della Valle d'Aosta e la prima sindaca lucana. Del periodo dal 1992 a oggi ci sono 52 donne fra ministre e presidenti, 14 presidenti di Regione dal 1981 12 sindache di capoluoghi di regione dal 1983 e le prime sindache di altri capoluoghi di provincia. Sono previste le altre sindache, le partigiane e le staffette, poi le parlamentari successive e le amministratrici locali.
+Contiene 694 schede: donne decorate della Resistenza, le 21 elette all'Assemblea Costituente, sindache, parlamentari, ministre e presidenti di Regione. Ogni scheda ha almeno due fonti. La copertura non è completa: che cosa c'è e che cosa manca è scritto nella pagina «Metodo e fonti».
+
+Il sito sarà su https://www.donnerepubblica.it
 
 ## Come funziona
 
@@ -19,7 +21,7 @@ Serve solo Node.js 20 o successivo:
 
     node costruisci.mjs
 
-La costruzione si ferma se una scheda ha meno di due fonti. Finché `indirizzo` in `sito.json` è vuoto, le pagine chiedono ai motori di ricerca di non indicizzarle.
+La costruzione si ferma se una scheda ha meno di due fonti. Il titolare dei dati si passa con la variabile `TITOLARE_DATI`: finché manca, le pagine chiedono ai motori di ricerca di non indicizzarle. La messa in rete parte a mano, da `.github/workflows/sito.yml`.
 
 ## Contribuire
 
