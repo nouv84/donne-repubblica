@@ -6258,10 +6258,11 @@
   ],
   "sintesi": "Riceveva i cittadini del suo collegio dalle sette del mattino.",
   "biografia": "Era giornalista e guidò il Movimento femminile della Democrazia Cristiana. Al Senato restò due legislature. Fu sottosegretaria all’Ambiente con i governi Goria e De Mita. Un collaboratore ricorda che passava i sabati e le domeniche ad ascoltare chi la cercava. Morì a Roma.",
-  "nota": "La biografia viene dal ricordo di un compagno di partito. Cerchiamo una fonte indipendente.",
+  "nota": "L’incarico all’Ambiente è confermato dall’elenco ufficiale del governo De Mita. Il resto viene dal ricordo di un compagno di partito.",
   "fonti": [
    "senato-550",
-   "pop-ceccatelli"
+   "pop-ceccatelli",
+   "gov-demita"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -6858,6 +6859,321 @@
    "esp-zuffa",
    "cnb-zuffa"
   ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bono-parrino",
+  "nome": "Vincenza (Enza)",
+  "cognome": "Bono Parrino",
+  "nascita": "1942-10-29",
+  "vivente": true,
+  "luogo": "Alcamo",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 1987 al 1994",
+  "gruppo": "Partito Socialista Democratico Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Passò dalla guida di un liceo classico al ministero dei Beni culturali.",
+  "biografia": "Era preside quando fu eletta al Senato, nel 1987. L’anno dopo entrò nel governo De Mita come ministra per i Beni culturali e ambientali. Restò in Senato per due legislature. Ha raccontato la sua esperienza nel libro «Una donna, una storia».",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-325",
+   "gov-demita",
+   "rep-bono"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cima",
+  "nome": "Laura",
+  "cognome": "Cima",
+  "nascita": "1942-08-04",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1987 al 1992 e dal 2001 al 2006",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Assessora",
+   "Vicesindaca"
+  ],
+  "sintesi": "Presiedette un gruppo parlamentare guidato da sole donne.",
+  "biografia": "Prima dell’università lavorò dieci anni nella ditta del padre e fece l’indossatrice. Si laureò in Lettere, con una tesi sui ruoli e il lavoro dei due sessi. A Torino partecipò all’occupazione della clinica Sant’Anna, organizzata dal movimento delle donne. Fu tra i fondatori dei Verdi. Tra le due legislature fu consigliera, assessora all’Ambiente e vicesindaca di Moncalieri. Per dieci anni fu consigliera di parità della provincia di Torino.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La biografia viene dal suo sito: cerchiamo una fonte indipendente.",
+  "fonti": [
+   "sito-cima"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-cima-19420804",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "costa",
+  "nome": "Silvia",
+  "cognome": "Costa",
+  "nascita": "1949-06-12",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Camera, dal giugno 1985 al 1994",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Si occupò di cultura prima a Montecitorio e poi a Strasburgo.",
+  "biografia": "Laureata in Lettere, fece la giornalista per quotidiani, riviste e Rai. Alla Camera entrò a legislatura iniziata, nel 1985. Lavorò nelle commissioni Affari sociali e Cultura e nella vigilanza sulla Rai. Dal 2009 al 2019 fu parlamentare europea, eletta con il Partito Democratico, e seguì cultura, istruzione e diritti delle donne. Nel 2019 scelse di non ricandidarsi.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "eui-costa",
+   "eun-costa"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvia-costa-19490612",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fachin",
+  "nome": "Silvana",
+  "cognome": "Fachin Schiavi",
+  "nascita": "1938-07-10",
+  "vivente": true,
+  "luogo": "Socchieve",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Ha inventato un gioco di 99 carte per far parlare i bambini in molte lingue.",
+  "biografia": "Nata in Carnia, è fra le maggiori esperte italiane di didattica plurilingue, secondo l’Agenzia regionale per la lingua friulana. Alla Camera passò dagli Affari sociali all’Agricoltura e infine alla Cultura. Il suo gioco, «Fevelâ cul mont, Parlare col mondo», è pensato per le scuole e parte dal friulano.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Fuori dal Parlamento firma Silvana Schiavi Fachin.",
+  "fonti": [
+   "arlef-fachin"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvana-fachin-19380710",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "finocchiaro",
+  "nome": "Anna",
+  "cognome": "Finocchiaro",
+  "nascita": "1955-03-31",
+  "vivente": true,
+  "luogo": "Modica",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 1987 al 2006. Senato, dal 2006 al 2018",
+  "gruppo": "Eletta come indipendente nelle liste del Pci, poi Partito Democratico della Sinistra, Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Magistrata a ventisette anni, deputata a trentadue.",
+  "biografia": "Fu pretore a Leonforte dal 1982 e poi sostituto procuratore a Catania. Alla Camera presiedette la Commissione Giustizia. Dal 1996 al 1998 fu ministra per le Pari opportunità, con il governo Prodi. Al Senato guidò il gruppo dell’Ulivo e del Partito Democratico dal 2006 al 2013, poi la Commissione Affari costituzionali. Tornò al governo come ministra per i Rapporti con il Parlamento.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "pan-finocchiaro",
+   "live-finocchiaro"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-finocchiaro-19550331",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fronza-crepaz",
+  "nome": "Lucia",
+  "cognome": "Fronza Crepaz",
+  "nascita": "1955-08-26",
+  "vivente": true,
+  "luogo": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Strinse un patto con un gruppo di cittadini, che criticavano il suo lavoro alla Camera.",
+  "biografia": "Era medica quando le proposero di candidarsi, a sorpresa. “Secondo molti non ero preparata, ed era vero”, ha raccontato. Con due ragazze mise in piedi l’ufficio parlamentare e si mise a studiare. Per due legislature sedette nella Commissione Affari sociali. Viene dal Movimento dei Focolari.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La citazione è tradotta dall’inglese.",
+  "fonti": [
+   "foc-fronza"
+  ],
+  "camera": "https://storia.camera.it/deputato/lucia-fronza-19550826",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lorenzetti",
+  "nome": "Maria Rita",
+  "cognome": "Lorenzetti",
+  "nascita": "1953-03-16",
+  "vivente": true,
+  "luogo": "Foligno",
+  "regione": "Umbria",
+  "mandati": "Camera, dal 1987 al maggio 2000",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra e Democratici di Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Sindaca",
+   "Presidente di Regione"
+  ],
+  "sintesi": "Sindaca di Foligno a ventinove anni, poi presidente dell’Umbria.",
+  "biografia": "Laureata in Filosofia, alla Camera lavorò sempre nella Commissione Ambiente e Lavori pubblici. La presiedette dal 1996: fu la prima donna a farlo, secondo La Nazione. Nel 2000 lasciò Montecitorio per la Regione Umbria. Il giornale la indica come la prima donna eletta direttamente dai cittadini alla presidenza di una Regione. Fu confermata per la legislatura 2005–2010.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Prima di lei Anna Nenna D’Antonio aveva presieduto l’Abruzzo, quando il presidente era scelto dal Consiglio regionale.",
+  "fonti": [
+   "naz-lorenzetti"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-rita-lorenzetti-19530316",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "manieri",
+  "nome": "Maria Rosaria",
+  "cognome": "Manieri",
+  "nascita": "1943-05-30",
+  "vivente": true,
+  "luogo": "Nardò",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 1987 al 2006",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Senatrice"
+  ],
+  "sintesi": "Al Senato fu eletta per cinque legislature di seguito.",
+  "biografia": "Insegnava all’Università del Salento. I suoi studi riguardano l’umanesimo, il rapporto fra politica e morale, le donne e la famiglia nella filosofia moderna. Fece politica nel Partito socialista e lasciò il Senato nel 2006. Ha ricevuto il premio Donna Mediterranea.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-1435",
+   "wsf-manieri"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "muscardini",
+  "nome": "Cristiana",
+  "cognome": "Muscardini",
+  "nascita": "1948-11-06",
+  "vivente": true,
+  "luogo": "Cannobio",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1983 al 1987",
+  "gruppo": "Movimento Sociale Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Restò al Parlamento europeo per venticinque anni.",
+  "biografia": "Laureata in Filosofia, giornalista, fu consigliera comunale a Milano dal 1980 al 1990 e poi a Varese. Alla Camera fece parte della Commissione Sanità. Nel 1989 fu eletta a Strasburgo e poi confermata quattro volte. Lì si occupò soprattutto di commercio internazionale, ambiente e cultura.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera le attribuisce anche un mandato dal 2008 al 2013, che non coincide con gli anni a Strasburgo: è da chiarire.",
+  "fonti": [
+   "eui-muscardini",
+   "pe-muscardini"
+  ],
+  "camera": "https://storia.camera.it/deputato/cristiana-muscardini-19481106",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "poli-bortone",
+  "nome": "Adriana",
+  "cognome": "Poli Bortone",
+  "nascita": "1943-08-25",
+  "vivente": true,
+  "luogo": "Lecce",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 1983 al 1999. Senato, dal 2008 al 2013",
+  "gruppo": "Movimento Sociale Italiano, poi Alleanza Nazionale",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Governo",
+   "Sindaca",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Nel 1994 fu ministra delle Risorse agricole.",
+  "biografia": "Docente universitaria, alla Camera lavorò per più di dieci anni nella Commissione Cultura. Nella primavera del 1994 fu per poche settimane vicepresidente dell’assemblea, poi entrò nel primo governo Berlusconi. Nel 1998 fu eletta sindaca di Lecce e l’anno dopo parlamentare europea.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-berlusconi1",
+   "senato-1919",
+   "ency-poli"
+  ],
+  "camera": "https://storia.camera.it/deputato/adriana-poli-bortone-19430825",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "schelotto",
+  "nome": "Gianna",
+  "cognome": "Schelotto",
+  "nascita": "1939-06-13",
+  "vivente": true,
+  "luogo": "Rionero in Vulture",
+  "regione": "Basilicata",
+  "mandati": "Camera, dal 1983 al 1987. Senato, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Ha scritto libri sui sentimenti e una commedia con l’attrice Paola Pitagora.",
+  "biografia": "Da ragazza si trasferì dalla Basilicata a Genova. Psicoterapeuta e giornalista, ha collaborato con il Corriere della Sera e Donna Moderna. Alla Camera fece parte della Commissione Giustizia, poi passò al Senato. «La foresta d’argento», scritta con Pitagora, andò in scena al Piccolo Teatro di Milano. Fra i suoi libri c’è «Perché ci sentiamo incompresi».",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera la registra come Giovanna Bochicchio, il suo cognome di nascita.",
+  "fonti": [
+   "senato-290",
+   "mac-schelotto"
+  ],
+  "camera": "https://storia.camera.it/deputato/giovanna-bochicchio-19390613",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "turco",
+  "nome": "Livia",
+  "cognome": "Turco",
+  "nascita": "1955-02-13",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1987 al 2006 e dal 2008 al 2013. Senato, dal 2006 al 2008",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra, Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "“Il Pci ha perso, ma le donne hanno vinto”, disse dopo il voto del 1987.",
+  "biografia": "Insegnante e dirigente di partito, entrò alla Camera insieme a molte altre comuniste: avevano lottato per ottenere il 30 per cento dei posti. Nella prima riunione della direzione dopo il voto c’erano quaranta uomini e tre donne. A Montecitorio si occupò di giustizia, lavoro e affari sociali. Fu ministra in più governi. Dopo venticinque anni in Parlamento scelse di non ricandidarsi, per lasciare spazio alle più giovani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-2435",
+   "pan-turco"
+  ],
+  "camera": "https://storia.camera.it/deputato/livia-turco-19550213",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }
