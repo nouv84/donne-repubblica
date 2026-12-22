@@ -464,6 +464,19 @@
  },
  {
   "anno": 1987,
+  "quando": "13 aprile",
+  "titolo": "Modena sceglie Alfonsina Rinaldi",
+  "testo": "Cinque anni dopo, da deputata, lavorerà alla legge sull’elezione diretta dei sindaci.",
+  "donne": [
+   "rinaldi-alfonsina"
+  ],
+  "fonti": [
+   "cdd-rinaldi",
+   "min-1987"
+  ]
+ },
+ {
+  "anno": 1987,
   "quando": "Giugno",
   "titolo": "“Le donne hanno vinto”",
   "testo": "Il Pci perde voti ma porta in Parlamento molte più donne: avevano chiesto il 30 per cento dei posti.",
@@ -489,6 +502,31 @@
  },
  {
   "anno": 1987,
+  "quando": "20 luglio",
+  "titolo": "Torino ha una sindaca",
+  "testo": "Maria Magnani Noya è la prima donna a guidare la città.",
+  "donne": [
+   "magnani-noya"
+  ],
+  "fonti": [
+   "mt-sindache"
+  ]
+ },
+ {
+  "anno": 1987,
+  "quando": "30 luglio",
+  "titolo": "Una presidente per la Provincia di Roma",
+  "testo": "È Maria Antonietta Sartori, impiegata, di Olevano Romano. Guida la Provincia fino al 1990.",
+  "donne": [
+   "sartori"
+  ],
+  "fonti": [
+   "min-prov-1987",
+   "unita-provincia-1987"
+  ]
+ },
+ {
+  "anno": 1987,
   "quando": "1° agosto",
   "titolo": "La sessualità a scuola",
   "testo": "Dieci senatrici depositano una proposta per parlare di sessualità a scuola. Il testo l’hanno scritto i Centri di liberazione delle ragazze e gli studenti medi della Fgci. Le proposte delle tre legislature precedenti non erano mai state approvate.",
@@ -504,31 +542,6 @@
   ],
   "fonti": [
    "ddl-350"
-  ]
- },
- {
-  "anno": 1987,
-  "quando": "20 luglio",
-  "titolo": "Torino ha una sindaca",
-  "testo": "Maria Magnani Noya è la prima donna a guidare la città.",
-  "donne": [
-   "magnani-noya"
-  ],
-  "fonti": [
-   "mt-sindache"
-  ]
- },
- {
-  "anno": 1987,
-  "quando": "13 aprile",
-  "titolo": "Modena sceglie Alfonsina Rinaldi",
-  "testo": "Cinque anni dopo, da deputata, lavorerà alla legge sull’elezione diretta dei sindaci.",
-  "donne": [
-   "rinaldi-alfonsina"
-  ],
-  "fonti": [
-   "cdd-rinaldi",
-   "min-1987"
   ]
  },
  {
@@ -593,6 +606,18 @@
   "fonti": [
    "pc24-montanari",
    "lib-montanari"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "dopo le stragi di mafia",
+  "titolo": "Le donne del digiuno",
+  "testo": "A Palermo un gruppo di donne fa lo sciopero della fame in piazza contro la mafia. C’è anche Pina Maisano Grassi, appena eletta senatrice.",
+  "donne": [
+   "maisano-grassi"
+  ],
+  "fonti": [
+   "bal-maisano"
   ]
  },
  {
