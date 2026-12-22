@@ -10,7 +10,7 @@ h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font
 h1{font-size:clamp(40px,7vw,52px)}h2{font-size:clamp(32px,5vw,42px)}
 p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}
 .band{padding:clamp(28px,4vw,60px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
-.sole,.foglia{--ink:light-dark(#35184a,#fff6e0);--eletta:light-dark(#5b2a86,#ffd22e);--fiore:#ffd22e;--stelo:light-dark(#00733a,#5cc48c);--eletta2:light-dark(#cd212a,#ff6b70);background:var(--testata);color:var(--ink)}.lilla{background:var(--fascia)}
+.sole,.foglia{--ink:light-dark(#35184a,#fff6e0);--eletta:light-dark(#5b2a86,#ffd22e);--fiore1:light-dark(#008c45,#3fb877);--fiore2:#fff;--fiore3:light-dark(#cd212a,#ff5d63);--stelo:light-dark(#00733a,#5cc48c);background:var(--testata);color:var(--ink)}.lilla{background:var(--fascia)}
 /* il tricolore: un nastro in cima e in fondo a ogni pagina */
 header.sole::before,.piede::before{content:"";display:block;height:9px;background:var(--tricolore)}header.testa,.piede{padding-top:0}.piede{border-top:0}header.testa::before,.piede::before{margin:0 calc(-1*max(5vw,16px)) clamp(28px,4vw,60px)}
 @media print{header.sole::before,.piede::before{print-color-adjust:exact}}
