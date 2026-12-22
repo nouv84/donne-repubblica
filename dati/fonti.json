@@ -10013,5 +10013,225 @@
   "titolo": "Maria Alfano nuova dirigente dell’Usp di Pisa, 8 maggio 2010",
   "ente": "ReporterScuola",
   "url": "https://www.reporterscuola.it/site/Notizie-dal-MIUR/maria-alfano-nuova-dirigente-dellusp-di-pisa.html"
+ },
+ "post-segre": {
+  "titolo": "Liliana Segre è stata nominata senatrice a vita",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2018/01/19/liliana-segre-senatrice-a-vita/"
+ },
+ "avv-segre": {
+  "titolo": "Scampò all’Olocausto, Liliana Segre senatrice a vita",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/scampo-allolocausto-liliana-segre-senatrice-a-vita_31862"
+ },
+ "unibo-segre": {
+  "titolo": "L’Alma Mater conferisce la laurea ad honorem a Liliana Segre",
+  "ente": "Università di Bologna",
+  "url": "https://magazine.unibo.it/it/articoli/lalma-mater-conferisce-la-laurea-ad-honorem-a-liliana-segre"
+ },
+ "blitz-cattaneo": {
+  "titolo": "Elena Cattaneo, chi è la senatrice a vita",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/elena-cattaneo-chi-e-la-senatrice-a-vita-e-professoressa-esperta-di-staminali-1653778"
+ },
+ "qs-cattaneo": {
+  "titolo": "Senatori a vita, Napolitano ne nomina quattro",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=18365"
+ },
+ "qn-capacchione": {
+  "titolo": "Rosaria Capacchione, la cronista che vive sotto scorta",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/politica/la-cronista-che-vive-sotto-76ebd857"
+ },
+ "blitz-capacchione": {
+  "titolo": "Diffamazione, l’intervento di Rosaria Capacchione",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/media/dl-diffamazione-rosaria-capacchione-pd-cio-che-non-sara-pubblicato-dai-giornali-finira-su-facebook-1995853"
+ },
+ "blitz-puppato": {
+  "titolo": "Chi è Laura Puppato",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/chi-e-laura-puppato-biografia-curriculum-candidati-primarie-1400945"
+ },
+ "qs-silvestro": {
+  "titolo": "Ipasvi, Barbara Mangiacavalli è la nuova presidente",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/lavoro-e-professioni/ipasvi-barbara-mangiacavalli-la-nuova-presidente-primo-obiettivo-le-competenze-specialistiche-superemo-gli-ostacoli/"
+ },
+ "qs-silvestro2": {
+  "titolo": "Elezioni, intervista ad Annalisa Silvestro",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=15223"
+ },
+ "lavoro-guerra": {
+  "titolo": "Curriculum di Maria Cecilia Guerra",
+  "ente": "Ministero del Lavoro",
+  "url": "https://www.lavoro.gov.it/sites/default/files/archivio-doc-pregressi/Ministero_AreaTrasp_Organizzazione_OrganiPoliticoA/curriculum_mcguerra.pdf"
+ },
+ "ai-guerra": {
+  "titolo": "Chi è Maria Cecilia Guerra",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/politica/chi-maria-cecialia-guerra-820364.html"
+ },
+ "int-cirinna": {
+  "titolo": "Curriculum di Monica Cirinnà",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/SENATO_ITALIA_20220925/candidati/CI12/CU1213/1351182/7860_1351182_monica_cirinna__25092022_cv.pdf"
+ },
+ "agi-cirinna": {
+  "titolo": "Quante unioni civili sono state celebrate da quando la legge è in vigore",
+  "ente": "Agi",
+  "url": "https://www.agi.it/cronaca/news/2018-05-12/unioni_civili_celebrate-3889453/"
+ },
+ "gu-76-2016": {
+  "titolo": "Legge 20 maggio 2016, n. 76",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2016/05/21/16G00082/sg"
+ },
+ "gu-71-2017": {
+  "titolo": "Legge 29 maggio 2017, n. 71",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2017/06/3/17G00085/sg"
+ },
+ "corep-dirindin": {
+  "titolo": "Curriculum di Nerina Dirindin",
+  "ente": "Corep, Torino",
+  "url": "https://www.corep.it/images/curricula/CV2020/DIRINDIN.pdf"
+ },
+ "polito-dirindin": {
+  "titolo": "La salute e il benessere delle comunità, incontro con Nerina Dirindin",
+  "ente": "Politecnico di Torino",
+  "url": "https://www.polito.it/impatto-sociale/cultura/cicli-di-incontri/cicli-di-incontri-conclusi/cinque-libri/la-salute-e-il-benessere-delle-comunita-come-immaginare-un"
+ },
+ "umbria-ginetti": {
+  "titolo": "Nadia Ginetti, dizionario dei sindaci",
+  "ente": "Assemblea legislativa dell’Umbria",
+  "url": "https://consiglio.regione.umbria.it/node/78191/printable/pdf"
+ },
+ "post-ferrara": {
+  "titolo": "La nuova legge sul cyberbullismo",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2017/05/17/legge-cyberbullismo/"
+ },
+ "qn-ferrara": {
+  "titolo": "Cyberbullismo, sì del Senato alla legge",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/politica/cyberbullismo-legge-fcab559a"
+ },
+ "dire-ferrara": {
+  "titolo": "Cyberbullismo, intervista a Elena Ferrara",
+  "ente": "Agenzia Dire",
+  "url": "https://www.dire.it/07-02-2017/104527-cyberbullismo-ferrara-contrastarlo-bisogna-lavorare-insieme-ai-ragazzi/"
+ },
+ "naz-bini": {
+  "titolo": "Caterina Bini nominata sottosegretario",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/pistoia/politica/caterina-bini-sottosegretario-9b15eb77"
+ },
+ "cam-bini": {
+  "titolo": "Caterina Bini, scheda della XVII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-306146?tab=anagrafica"
+ },
+ "art-pezzopane": {
+  "titolo": "L’Aquila, un bilancio a dieci anni dal terremoto",
+  "ente": "Artribune",
+  "url": "https://www.artribune.com/?p=606819"
+ },
+ "blitz-pezzopane": {
+  "titolo": "Provinciali L’Aquila 2010",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/provinciali-aquila-del-corvo-batte-pezzopane-305572"
+ },
+ "tutt-cantini": {
+  "titolo": "Castelfiorentino, storico delle elezioni comunali",
+  "ente": "Tuttitalia",
+  "url": "https://www.tuttitalia.it/toscana/24-castelfiorentino/storico-elezioni-comunali/"
+ },
+ "min-reg-2004": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2004",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2004"
+ },
+ "min-2010": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2010",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2010"
+ },
+ "min-reg-2010": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2010",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2010"
+ },
+ "min-reg-2007": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2007",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2007"
+ },
+ "senato-32435": {
+  "titolo": "Liliana Segre, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/32435"
+ },
+ "senato-30511": {
+  "titolo": "Elena Cattaneo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/30511"
+ },
+ "senato-21593": {
+  "titolo": "Rosaria Capacchione, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/21593"
+ },
+ "senato-29166": {
+  "titolo": "Laura Puppato, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29166"
+ },
+ "senato-29180": {
+  "titolo": "Annalisa Silvestro, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29180"
+ },
+ "senato-28580": {
+  "titolo": "Maria Cecilia Guerra, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/28580"
+ },
+ "senato-18499": {
+  "titolo": "Monica Cirinnà, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/18499"
+ },
+ "senato-29088": {
+  "titolo": "Nerina Dirindin, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29088"
+ },
+ "senato-29107": {
+  "titolo": "Nadia Ginetti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29107"
+ },
+ "senato-29096": {
+  "titolo": "Elena Ferrara, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29096"
+ },
+ "senato-29282": {
+  "titolo": "Caterina Bini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29282"
+ },
+ "senato-29162": {
+  "titolo": "Stefania Pezzopane, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29162"
+ },
+ "senato-29060": {
+  "titolo": "Laura Cantini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29060"
  }
 }

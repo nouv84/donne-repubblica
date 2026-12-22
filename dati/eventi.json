@@ -1470,6 +1470,19 @@
   ]
  },
  {
+  "anno": 2013,
+  "quando": "30 agosto",
+  "titolo": "Una scienziata senatrice a vita",
+  "testo": "Il presidente Napolitano nomina Elena Cattaneo, che a Milano studia le cellule staminali.",
+  "donne": [
+   "cattaneo-elena"
+  ],
+  "fonti": [
+   "blitz-cattaneo",
+   "qs-cattaneo"
+  ]
+ },
+ {
   "anno": 2014,
   "quando": "Novembre",
   "titolo": "Da ministra degli Esteri a Bruxelles",
@@ -1489,6 +1502,19 @@
   ],
   "fonti": [
    "cam-348"
+  ]
+ },
+ {
+  "anno": 2016,
+  "quando": "11 maggio",
+  "titolo": "Le unioni civili",
+  "testo": "La Camera approva in via definitiva la legge sulle unioni civili fra persone dello stesso sesso e sulle convivenze. La prima firma è di Monica Cirinnà.",
+  "donne": [
+   "cirinna"
+  ],
+  "fonti": [
+   "gu-76-2016",
+   "agi-cirinna"
   ]
  },
  {
@@ -1518,6 +1544,33 @@
  },
  {
   "anno": 2017,
+  "quando": "7 aprile",
+  "titolo": "Una legge per i ragazzi arrivati da soli",
+  "testo": "È la data della legge 47 sulla protezione dei minori stranieri non accompagnati. Porta il nome di Sandra Zampa.",
+  "donne": [
+   "zampa"
+  ],
+  "fonti": [
+   "gu-47-2017",
+   "ansa-zampa"
+  ]
+ },
+ {
+  "anno": 2017,
+  "quando": "17 maggio",
+  "titolo": "La legge contro il cyberbullismo",
+  "testo": "Anche i minorenni possono chiedere di togliere dalla rete i contenuti che offendono la loro dignità. L’ha proposta la senatrice Elena Ferrara.",
+  "donne": [
+   "ferrara-elena"
+  ],
+  "fonti": [
+   "gu-71-2017",
+   "post-ferrara",
+   "qn-ferrara"
+  ]
+ },
+ {
+  "anno": 2017,
   "quando": "22 dicembre",
   "titolo": "Decidere sulle proprie cure",
   "testo": "Nessuna cura può cominciare senza consenso, salvo i casi previsti dalla legge. E si può scrivere in anticipo quali cure si vogliono. In Senato ci lavora Emilia Grazia De Biasi.",
@@ -1529,16 +1582,16 @@
   ]
  },
  {
-  "anno": 2017,
-  "quando": "7 aprile",
-  "titolo": "Una legge per i ragazzi arrivati da soli",
-  "testo": "È la data della legge 47 sulla protezione dei minori stranieri non accompagnati. Porta il nome di Sandra Zampa.",
+  "anno": 2018,
+  "quando": "19 gennaio",
+  "titolo": "Liliana Segre senatrice a vita",
+  "testo": "Il presidente Mattarella la nomina a ottant’anni dalle leggi razziali. Da quasi trent’anni racconta Auschwitz agli studenti.",
   "donne": [
-   "zampa"
+   "segre"
   ],
   "fonti": [
-   "gu-47-2017",
-   "ansa-zampa"
+   "post-segre",
+   "avv-segre"
   ]
  },
  {
