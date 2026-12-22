@@ -9,6 +9,7 @@ Contiene le 19 Medaglie d'oro e 34 Medaglie d'argento al valor militare della Re
 - `dati/donne.json`: le schede
 - `dati/fonti.json`: le fonti condivise
 - `dati/eventi.json`: la linea del tempo
+- `dati/temi.json`: i temi, con le donne di ogni tema e il motivo per cui ci sono (se vuoto, vale la sintesi della scheda)
 - `dati/foto.json`: autore, licenza e origine di ogni foto (i file sono in `src/foto/`)
 - `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
 - `sito.json`: nome, indirizzo e contatti
