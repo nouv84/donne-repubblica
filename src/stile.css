@@ -62,3 +62,4 @@ path.m0{fill:light-dark(#e9e8dc,#2a2e20)}path.m1{fill:light-dark(#ffe58a,#4a4a1a
 .tempo h2{font-size:32px;margin-bottom:6px}.tempo .chi{font-size:15.5px;margin-top:8px}
 @media(max-width:860px){.geo{grid-template-columns:minmax(0,1fr)}.carta{position:static}.carta svg{max-height:none}}
 @media(max-width:560px){.tempo li{grid-template-columns:minmax(0,1fr)}.quando{text-align:left;padding-left:26px;border-left:3px solid var(--foglia);margin-left:8px;display:flex;gap:10px;align-items:baseline}.tempo li>div:last-child{margin-left:8px;padding:4px 0 32px 26px}}
+.ritratto{margin:0 0 20px}.ritratto img{display:block;max-width:min(100%,280px);height:auto;border-radius:4px}.ritratto figcaption{font-size:14px;line-height:1.4;color:var(--tenue);margin-top:6px;overflow-wrap:anywhere}

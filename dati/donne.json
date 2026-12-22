@@ -6928,14 +6928,16 @@
    "Nona legislatura (1983–1987)",
    "Decima legislatura (1987–1992)",
    "Deputata",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Governo"
   ],
   "sintesi": "Si occupò di cultura prima a Montecitorio e poi a Strasburgo.",
-  "biografia": "Laureata in Lettere, fece la giornalista per quotidiani, riviste e Rai. Alla Camera entrò a legislatura iniziata, nel 1985. Lavorò nelle commissioni Affari sociali e Cultura e nella vigilanza sulla Rai. Dal 2009 al 2019 fu parlamentare europea, eletta con il Partito Democratico, e seguì cultura, istruzione e diritti delle donne. Nel 2019 scelse di non ricandidarsi.",
+  "biografia": "Laureata in Lettere, fece la giornalista per quotidiani, riviste e Rai. Alla Camera entrò a legislatura iniziata, nel 1985. Lavorò nelle commissioni Affari sociali e Cultura e nella vigilanza sulla Rai. Fu sottosegretaria all’Università nel governo Ciampi. Dal 2009 al 2019 fu parlamentare europea, eletta con il Partito Democratico, e seguì cultura, istruzione e diritti delle donne. Nel 2019 scelse di non ricandidarsi.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "eui-costa",
-   "eun-costa"
+   "eun-costa",
+   "gov-ciampi"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-costa-19490612",
   "raccolta": "parlamento",
@@ -7174,6 +7176,501 @@
    "pan-turco"
   ],
   "camera": "https://storia.camera.it/deputato/livia-turco-19550213",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "artioli",
+  "nome": "Rossella",
+  "cognome": "Artioli",
+  "nascita": "1944-01-26",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1983 al 1994",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Insegnante, seguì in Parlamento la sanità e i conti dello Stato.",
+  "biografia": "Alla Camera cominciò dalla Commissione Sanità. Tornò agli Affari sociali e ne fu vicepresidente. Fu anche segretaria della Commissione Bilancio e lavorò all’inchiesta sulla condizione giovanile. Nel governo Amato del 1992 fu sottosegretaria all’Università e alla ricerca, in quello Ciampi all’Industria.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-amato1",
+   "gov-ciampi"
+  ],
+  "camera": "https://storia.camera.it/deputato/rossella-artioli-19440126",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "badesi",
+  "nome": "Licia",
+  "cognome": "Badesi Polverini",
+  "nascita": "1932-04-07",
+  "vivente": true,
+  "luogo": "Como",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1983 al 1987",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Deputata"
+  ],
+  "sintesi": "Ha cercato nelle carte d’archivio di Como i delitti chiamati “per gelosia”.",
+  "biografia": "Laureata in Lettere, insegnante, alla Camera fece parte della Commissione Istruzione. Il suo libro «Per gelosia d’amore» nasce dai documenti dell’Archivio di Stato di Como fra il 1862 e il 1928. L’Università dell’Insubria la invitò a parlarne nel 2020, nella giornata contro la violenza sulle donne.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ins-badesi"
+  ],
+  "camera": "https://storia.camera.it/deputato/licia-badesi-19320407",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barbieri",
+  "nome": "Silvia",
+  "cognome": "Barbieri",
+  "nascita": "1938-11-13",
+  "vivente": true,
+  "luogo": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 2001",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Per quattro anni fu vicepresidente della Commissione Affari costituzionali.",
+  "biografia": "Alla Camera si occupò di istituzioni e fece parte dell’inchiesta sulla ricostruzione dopo il terremoto del 1980. Al Senato rimase per tre legislature. Nel secondo governo D’Alema fu sottosegretaria al Commercio con l’estero, nel governo Amato del 2000 alla Pubblica istruzione.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-160",
+   "gov-dalema2",
+   "gov-amato2"
+  ],
+  "camera": "https://storia.camera.it/deputato/silvia-barbieri-19381113",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bernasconi",
+  "nome": "Anna Maria",
+  "cognome": "Bernasconi",
+  "nascita": "1945-01-04",
+  "vivente": true,
+  "luogo": "Monza",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1996 al 2001",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Medica ospedaliera, portò il suo lavoro nella Commissione Affari sociali.",
+  "biografia": "Era aiuto in ospedale. Alla Camera sedette per tutta la legislatura nella Commissione Affari sociali, che si occupa anche di sanità. Quattro anni dopo tornò in Parlamento, al Senato. Dal 1998 fece parte della nuova Commissione parlamentare per l’infanzia.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "fonti": [
+   "senato-231"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-maria-bernasconi-19450104",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bevilacqua",
+  "nome": "Cristina",
+  "cognome": "Bevilacqua",
+  "nascita": "1962-03-09",
+  "vivente": true,
+  "luogo": "Broni",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "A venticinque anni era una delle due deputate più giovani della Camera.",
+  "biografia": "Fu eletta con altri tre giovani della Fgci, la federazione giovanile comunista. “I più giovani deputati della decima legislatura”, scriveva l’Unità di lei e di Nicoletta Orlandi. Lavorò nella Commissione Ambiente. Dal 1989 fu vicepresidente dell’inchiesta parlamentare sulla condizione giovanile.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "unita-fgci"
+  ],
+  "camera": "https://storia.camera.it/deputato/cristina-bevilacqua-19620309",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "donati",
+  "nome": "Anna",
+  "cognome": "Donati",
+  "nascita": "1959-11-25",
+  "vivente": true,
+  "luogo": "Faenza",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 2001 al 2008",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Treni, strade e aria pulita: il suo tema è rimasto lo stesso per oltre trent’anni.",
+  "biografia": "Entrò alla Camera a ventisette anni e scelse la Commissione Trasporti. Al Senato i dati ufficiali la registrano come responsabile trasporti del Wwf Italia. Nel 2021 guidava il settore mobilità del Kyoto Club ed era portavoce dell’Alleanza per la mobilità dolce.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-891",
+   "arpae-donati"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-donati-19591125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fincato",
+  "nome": "Laura",
+  "cognome": "Fincato",
+  "nascita": "1950-07-12",
+  "vivente": true,
+  "luogo": "Vicenza",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1983 al 1994 e dal 2006 al 2008",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Insegnava filosofia. Dal 1989 fu sottosegretaria alla Pubblica istruzione.",
+  "biografia": "Docente di liceo, entrò alla Camera a trentatré anni e fu subito vicepresidente della Commissione Istruzione. Restò al ministero della Pubblica istruzione con due governi Andreotti. Nel governo Ciampi passò agli Esteri. Tornò alla Camera nel 2006, nella Commissione Finanze.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni 1983–1994.",
+  "fonti": [
+   "gov-andreotti6",
+   "gov-andreotti7",
+   "gov-ciampi"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-fincato-19500712",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "masini",
+  "nome": "Nadia",
+  "cognome": "Masini",
+  "nascita": "1949-11-13",
+  "vivente": true,
+  "luogo": "Padova",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1987 al 1996",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Governo",
+   "Sindaca"
+  ],
+  "sintesi": "La scuola fu il suo lavoro, in classe, alla Camera e al ministero.",
+  "biografia": "Laureata in Lettere, insegnante, sedette per tre legislature nella Commissione Cultura e istruzione. Fu poi sottosegretaria alla Pubblica istruzione nel primo governo Prodi e nei due governi D’Alema. Nel giugno 2004 fu eletta sindaca di Forlì.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "ron-masini",
+   "tut-forli"
+  ],
+  "camera": "https://storia.camera.it/deputato/nadia-masini-19491113",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mazzuconi",
+  "nome": "Daniela",
+  "cognome": "Mazzuconi",
+  "nascita": "1953-05-16",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1987 al 1994. Senato, dal 2008 al 2013",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Tornò in Parlamento quattordici anni dopo averlo lasciato.",
+  "biografia": "Laureata in Lettere, insegnante, alla Camera lavorò agli Affari costituzionali e poi al Bilancio. Fece parte dell’inchiesta sulla condizione giovanile. Fu sottosegretaria alla Giustizia nei governi Amato e Ciampi, fra il 1992 e il 1994. Al Senato si occupò dell’inchiesta sul ciclo dei rifiuti.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni alla Camera.",
+  "fonti": [
+   "senato-1538",
+   "gov-amato1",
+   "gov-ciampi"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-mazzuconi-19530516",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "montecchi",
+  "nome": "Elena",
+  "cognome": "Montecchi",
+  "nascita": "1954-09-30",
+  "vivente": true,
+  "luogo": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal maggio 1986 al 2006",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Fu sottosegretaria in cinque governi.",
+  "biografia": "Impiegata, con il diploma magistrale, alla Camera si occupò a lungo di agricoltura. Dal 1992 al 1994 fu questora, cioè una dei deputati che curano l’amministrazione di Montecitorio. Con Prodi fu sottosegretaria al Lavoro e poi ai Rapporti con il Parlamento, incarico che mantenne con D’Alema e Amato. Nel 2006 passò ai Beni culturali.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2",
+   "gov-prodi2"
+  ],
+  "camera": "https://storia.camera.it/deputato/elena-montecchi-19540930",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "orlandi",
+  "nome": "Nicoletta",
+  "cognome": "Orlandi",
+  "nascita": "1961-01-31",
+  "vivente": true,
+  "luogo": "Avezzano",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "A ventisei anni era una delle due deputate più giovani della Camera.",
+  "biografia": "Arrivò a Montecitorio con altri tre eletti della Fgci, la federazione giovanile comunista. Il gruppo chiedeva i referendum sul nucleare, una leva più breve e lavoro per il Mezzogiorno. Orlandi fece parte della Commissione Giustizia e, dal 1989, dell’inchiesta parlamentare sul terrorismo e sulle stragi.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "unita-fgci"
+  ],
+  "camera": "https://storia.camera.it/deputato/nicoletta-orlandi-19610131",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pedrazzi",
+  "nome": "Anna Maria",
+  "cognome": "Pedrazzi Cipolla",
+  "nascita": "1944-11-04",
+  "vivente": true,
+  "luogo": "Cento",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1983 al 1992. Senato, dal 1992 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Nona legislatura (1983–1987)",
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Impiegata, con la licenza media, lavorò al nuovo codice di procedura penale.",
+  "biografia": "Per nove anni sedette nella Commissione Giustizia della Camera. Fece parte anche della commissione che diede il parere al governo sul nuovo codice di procedura penale. Nel 1992 passò al Senato per una legislatura.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "fonti": [
+   "senato-1811"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-maria-pedrazzi-19441104",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pellegatti",
+  "nome": "Ivana",
+  "cognome": "Pellegatti",
+  "nascita": "1948-05-16",
+  "vivente": true,
+  "luogo": "Ficarolo",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Sindacalista del Polesine, in Parlamento seguì il lavoro e le pensioni.",
+  "biografia": "Dal 1988 fece parte della Commissione Lavoro della Camera. Al Senato fu vicepresidente della commissione che controlla gli enti di previdenza.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "fonti": [
+   "senato-1818"
+  ],
+  "camera": "https://storia.camera.it/deputato/ivana-pellegatti-19480516",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "procacci",
+  "nome": "Annamaria",
+  "cognome": "Procacci",
+  "nascita": "1949-09-17",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1987 al 1992 e dal 1994 al 2001. Senato, dal 1992 al 1994",
+  "gruppo": "Verdi",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Presentò in tre legislature di fila la proposta di vietare gli allevamenti da pelliccia.",
+  "biografia": "Insegnante di Lettere, portò in Parlamento la tutela degli animali. Partecipò alla scrittura della legge 157 del 1992, che protegge la fauna selvatica e regola la caccia. La proposta sulle pellicce fu depositata nel 1992, nel 1994 e nel 1996, e non fu mai discussa. Lavora con l’Ente nazionale protezione animali: nel 2026 ne firmava ancora le memorie per la Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "lav-pellicce",
+   "enpa-procacci"
+  ],
+  "camera": "https://storia.camera.it/deputato/annamaria-procacci-19490917",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sanna-anna",
+  "nome": "Anna",
+  "cognome": "Sanna",
+  "nascita": "1948-07-06",
+  "vivente": true,
+  "luogo": "Thiesi",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Lasciata la Camera, fu eletta sindaca di Sassari.",
+  "biografia": "Insegnante, alla Camera lavorò agli Affari sociali e nella commissione sugli interventi nel Mezzogiorno. Nella legislatura successiva passò alla Commissione Lavoro. Fu eletta sindaca il 23 aprile 1995.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Negli elenchi comunali compare come Anna Filippa Sanna.",
+  "fonti": [
+   "tut-sassari"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-sanna-19480706",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "serafini",
+  "nome": "Anna Maria",
+  "cognome": "Serafini",
+  "nascita": "1953-03-04",
+  "vivente": true,
+  "luogo": "Piancastagnaio",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 1987 al 2001. Senato, dal 2006 al 2013",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra, Democratici di Sinistra e Partito Democratico",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Dai lavori sull’infanzia alla Camera al piano nazionale per i bambini.",
+  "biografia": "Laureata in Filosofia e dirigente di partito, alla Camera passò dagli Esteri al Bilancio. Nel 1996 fu vicepresidente della Commissione Giustizia. Dal 1998 fece parte della Commissione parlamentare per l’infanzia. Nel 2022 due ministri le affidarono il coordinamento della Garanzia infanzia, il piano europeo per i minori più poveri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-2247",
+   "lav-serafini"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-maria-serafini-19530304",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "staller",
+  "nome": "Ilona",
+  "cognome": "Staller",
+  "nascita": "1951-11-26",
+  "vivente": true,
+  "luogo": "Budapest",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 1987 al 1992",
+  "gruppo": "Partito Radicale",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Attrice di film per adulti, prese circa ventimila preferenze.",
+  "biografia": "Nota come Cicciolina, si candidò con Marco Pannella e fu la seconda più votata della lista nel suo collegio. A Montecitorio passò dalla Commissione Difesa ai Trasporti. Intervenne contro la censura, sull’Aids, sull’educazione sessuale e sui diritti dei carcerati. Lasciò la Camera nel 1992.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La Camera la registra come Elena Anna Staller e la iscrive prima al gruppo federalista europeo, poi al gruppo misto.",
+  "fonti": [
+   "post-staller"
+  ],
+  "camera": "https://storia.camera.it/deputato/elena-anna-staller-19511126",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "taddei",
+  "nome": "Maria",
+  "cognome": "Taddei",
+  "nascita": "1946-09-08",
+  "vivente": true,
+  "luogo": "Castelfranco di Sotto",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 1987 al 1992. Senato, dal 1992 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Funzionaria amministrativa, seguì i conti dello Stato nella Commissione Bilancio.",
+  "biografia": "Restò in quella commissione per tutta la legislatura e fino al 1989 ne fu segretaria. Nel 1992 passò al Senato, dove rimase per due anni.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Le notizie vengono solo dagli archivi di Camera e Senato: cerchiamo altre testimonianze.",
+  "fonti": [
+   "senato-2348"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-taddei-19460908",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tealdi",
+  "nome": "Giovanna",
+  "cognome": "Tealdi",
+  "nascita": "1942-08-11",
+  "vivente": true,
+  "luogo": "Mondovì",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Deputata"
+  ],
+  "sintesi": "Dopo il Parlamento ha guidato un’associazione di oltre trecento donne del Cuneese.",
+  "biografia": "La Camera la registra come imprenditrice e sindacalista. Fece parte soprattutto della Commissione Lavoro. L’associazione Donne per la Granda, nata nel 2010, l’ha confermata presidente nel 2022, all’unanimità: contava allora 337 socie.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "guida-tealdi"
+  ],
+  "camera": "https://storia.camera.it/deputato/giovanna-maria-tealdi-19420811",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }
