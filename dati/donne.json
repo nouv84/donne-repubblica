@@ -4589,13 +4589,54 @@
    "Resistenza"
   ],
   "sintesi": "Staffetta a diciassette anni, nel 1976 fu la prima donna ministro della Repubblica.",
-  "biografia": "Il 26 settembre 1944, a Bassano del Grappa dove studiava, assistette all’impiccagione di trentuno prigionieri. Diventò staffetta con il nome di “Gabriella”. Dopo la guerra si laureò in Lettere, insegnò alle elementari e seguì il sindacato delle operaie tessili di Treviso. Eletta alla Camera nel 1968, fu sottosegretaria al Lavoro nel 1974 e ministra dello stesso dicastero dal luglio del 1976. A lei si deve la legge 903 del 1977 sulla parità di trattamento fra donne e uomini nel lavoro. Passata alla Sanità nel 1978, seguì la nascita del Servizio sanitario nazionale. Dal 1981 presiedette la commissione d’inchiesta sulla loggia P2 e nel maggio del 1984 ne presentò la relazione finale.",
+  "biografia": "Portava messaggi in bicicletta prima e dopo la scuola. Trentadue anni dopo giurò come ministra: nella Repubblica non era mai successo a una donna.",
   "fonti": [
-   "ee-anselmi-tina"
+   "ee-anselmi-tina",
+   "anpi-anselmi",
+   "avvenire-anselmi",
+   "unione-anselmi",
+   "patria-anselmi"
   ],
   "camera": "https://storia.camera.it/deputato/tina-anselmi-19270325",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bassano, 26 settembre 1944",
+    "testo": [
+     "Il padre lavorava in farmacia e aveva idee socialiste, la madre gestiva un’osteria con la nonna. Lei studiava da maestra a Bassano del Grappa. Un giorno fecero uscire le classi per vedere trentuno prigionieri impiccati. Diventò staffetta, con il nome di Gabriella, e non lo disse in famiglia. Pedalava fra Castelfranco, Treviso e Cittadella: “Non era una gita”, spiegò, “ma è stato un lavoro necessario”."
+    ]
+   },
+   {
+    "titolo": "Le filande",
+    "testo": [
+     "Dopo la guerra si laureò in Lettere alla Cattolica e insegnò alle elementari. Intanto seguiva le operaie delle filande trevigiane: fu delegata del loro sindacato dal 1946 al 1948, poi lavorò in quello dei maestri. Nella Democrazia cristiana si occupò delle ragazze e del Movimento femminile. Nel 1968 fu eletta alla Camera."
+    ]
+   },
+   {
+    "titolo": "Lavoro e Sanità",
+    "testo": [
+     "Nel 1975 guidò la delegazione italiana alla conferenza dell’Onu sulle donne. Il 29 luglio 1976 diventò ministra del Lavoro. L’anno dopo passò la legge 903, che vietava di trattare diversamente donne e uomini sul lavoro.",
+     "Nel marzo del 1978 andò alla Sanità. In quei mesi il Parlamento approvò la chiusura dei manicomi, la legge sull’interruzione di gravidanza e il Servizio sanitario nazionale. Da cattolica aveva forti riserve sulla legge 194. La firmò, perché l’aveva votata il Parlamento."
+    ]
+   },
+   {
+    "titolo": "La commissione sulla P2",
+    "testo": [
+     "Nel 1981 Nilde Iotti le chiese di presiedere l’inchiesta parlamentare sulla loggia segreta di Licio Gelli. Accettò. Ne uscirono centoventi volumi di atti e, nel 1984, la relazione finale.",
+     "Lasciò la Camera nel 1992. Il suo nome fu proposto più volte per la presidenza della Repubblica."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Una donna che riesce, riesce per tutte le altre.",
+   "dove": "Al “Corriere della Sera”, 1985. Riportata da L’Unione Sarda"
+  },
+  "letture": [
+   "Tina Anselmi con Anna Vinci, “Storia di una passione politica”, 2006",
+   "Marcella Filippa, “Tina Anselmi. La donna della democrazia”"
+  ],
+  "nota": "“Patria indipendente” data al 1978 la nomina a prima ministra: tutte le altre fonti indicano il 1976, e le seguiamo."
  },
  {
   "id": "astolfi",
@@ -4832,13 +4873,48 @@
    "Resistenza"
   ],
   "sintesi": "Un suo documento del 1975 aprì la strada ai bambini disabili nelle classi comuni.",
-  "biografia": "Insegnava Storia e Filosofia e lasciò la cattedra nel 1968, quando fu eletta al Senato. Durante la Resistenza era stata nei gruppi clandestini della Dc romana. Nel 1975 scrisse il documento sull’inclusione degli alunni con disabilità, che fece da base alla legge del 1977. Dal dicembre del 1982 al giugno del 1987 fu ministra della Pubblica istruzione, la prima secondo “Elette ed eletti”. In quegli anni cambiarono i programmi delle elementari e partì il piano per portare l’informatica a scuola. Nel 1986 firmò con i vescovi l’intesa sull’ora di religione.",
+  "biografia": "Insegnava Storia e Filosofia. Da senatrice guidò la commissione che chiese di portare i bambini disabili nelle classi di tutti.",
   "fonti": [
    "senato-930",
-   "ee-falcucci-franca"
+   "ee-falcucci-franca",
+   "doc-falcucci",
+   "giornale-falcucci",
+   "tecnica-falcucci"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dalla clandestinità al sindacato",
+    "testo": [
+     "Si laureò in Scienze politiche a Firenze con Giovanni Spadolini. Durante l’occupazione era nei gruppi clandestini della Democrazia cristiana romana. Dopo la guerra lavorò nella Cgil unitaria, fino alla rottura del 1948. Fu vicesegretaria del partito con Fanfani e guidò il Movimento femminile dal 1964 al 1967."
+    ]
+   },
+   {
+    "titolo": "Il documento del 1975",
+    "testo": [
+     "All’epoca molti alunni con disabilità finivano in scuole speciali o in classi differenziali. La commissione presieduta da lei scrisse che la scuola comune era il posto più adatto per loro. Chiedeva anche di superare “il concetto rigido del voto”. Due anni dopo la legge 517 aprì le classi. “Nessuno li voleva, c’erano molte resistenze”, ricordò."
+    ]
+   },
+   {
+    "titolo": "Viale Trastevere",
+    "testo": [
+     "Fu ministra della Pubblica istruzione dal dicembre 1982 al luglio 1987, la prima donna in quell’incarico. Rinnovò i programmi delle elementari, fermi da trent’anni, e avviò il piano per portare i computer a scuola.",
+     "L’intesa con i vescovi sull’ora di religione divise il Paese. Nel dicembre del 1986 la Camera votò sulla sfiducia chiesta contro di lei: fu respinta con 327 voti contro 234. In piazza la contestavano gli studenti, in televisione la imitava Anna Marchesini."
+    ]
+   },
+   {
+    "titolo": "L’archivio",
+    "testo": [
+     "Lasciò il Senato nel 1992. Diresse l’archivio storico del suo partito. Nel 2019 i lettori della rivista “La Tecnica della Scuola” la votarono come migliore ministra dell’Istruzione degli ultimi trentacinque anni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Anche i soggetti con difficoltà di sviluppo, di apprendimento e di adattamento devono essere considerati protagonisti della propria crescita.",
+   "dove": "Relazione della commissione presieduta da Franca Falcucci, 1975"
+  },
+  "nota": "“La Tecnica della Scuola” la dice nata nel 1922 ed eletta nel 1972; seguiamo il Senato, che indica il 1926 e il 1968. Per la fine dell’incarico “Elette ed eletti” dà giugno 1987, la rivista il 28 luglio."
  },
  {
   "id": "farneti",
@@ -5510,14 +5586,46 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1995 fu la prima donna alla guida del ministero degli Esteri.",
-  "biografia": "Dal 1974, per un decennio, fu sindaca di Monte Argentario, in Toscana. Nel 1975 il racconto della sua infanzia, «Vestivamo alla marinara», vinse il premio Bancarella. Eletta alla Camera l’anno dopo, fece parte della Commissione Sanità e di quella che indagò sulla nube tossica dell’Icmesa, a Seveso. Nel 1979 fu eletta al Parlamento europeo. Passata al Senato, fu sottosegretaria agli Esteri in cinque governi, fra il 1983 e il 1991. Tornò al ministero da titolare nel gennaio del 1995, con il governo Dini. Presiedette il WWF italiano e, dal 1990, Telethon.",
+  "biografia": "La nipote del fondatore della Fiat scelse un Comune di mare in Toscana per cominciare con la politica. Vent’anni dopo era ministra degli Esteri.",
   "fonti": [
    "treccani-agnelli-s",
-   "150-agnelli-s"
+   "150-agnelli-s",
+   "esteri-agnelli",
+   "giornale-agnelli"
   ],
   "camera": "https://storia.camera.it/deputato/susanna-agnelli-19220424",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla marinara",
+    "testo": [
+     "Nipote di Giovanni Agnelli e sorella di Gianni, perse il padre da ragazza in un incidente con l’idrovolante. Durante la guerra lavorò con le infermiere della Croce Rossa. Raccontò l’infanzia di casa in “Vestivamo alla marinara”, che nel 1975 vinse il premio Bancarella."
+    ]
+   },
+   {
+    "titolo": "Dieci anni all’Argentario",
+    "testo": [
+     "Nel 1974 diventò sindaca di Monte Argentario e lo rimase fino al 1984. Nel frattempo fu eletta alla Camera, nel 1976, con il Partito repubblicano. Fece parte della commissione che indagò sulla nube tossica di Seveso. Nel 1979 entrò al Parlamento europeo, nel 1983 al Senato."
+    ]
+   },
+   {
+    "titolo": "La Farnesina",
+    "testo": [
+     "Fu sottosegretaria agli Esteri nei governi Craxi, Goria, De Mita e Andreotti. Nel gennaio del 1995 Lamberto Dini la nominò ministra: nessuna donna aveva mai guidato la diplomazia italiana. Rimase in carica fino al 1996."
+    ]
+   },
+   {
+    "titolo": "Fuori dal Parlamento",
+    "testo": [
+     "Presiedette il WWF italiano e, dal 1990 alla morte, Telethon. A Roma trasformò la scuola per infermiere fondata dalla madre in un istituto professionale per giovani stranieri, Il Faro. Per anni rispose alle lettere dei lettori sul settimanale “Oggi”."
+    ]
+   }
+  ],
+  "letture": [
+   "Susanna Agnelli, “Vestivamo alla marinara”, 1975",
+   "Susanna Agnelli, “Addio, addio mio ultimo amore”"
+  ]
  },
  {
   "id": "aglietta",
@@ -5730,7 +5838,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Entrò in Parlamento a ventotto anni e ne uscì a settantaquattro.",
-  "biografia": "Alla fine del 1973, a Milano, partecipò alla fondazione del Centro informazione sterilizzazione e aborto, che aiutava le donne quando interrompere una gravidanza era ancora un reato. Eletta alla Camera nel 1976, portò in aula le campagne per i diritti civili, contro la pena di morte e contro la fame nel mondo. Dal 1995 al 1999 fu commissaria europea, con la pesca, i consumatori e gli aiuti umanitari. Fu ministra del Commercio internazionale e delle Politiche europee dal 2006 al 2008 e degli Esteri fra il 2013 e il 2014. In mezzo fu vicepresidente del Senato.",
+  "biografia": "Si laureò con una tesi su Malcolm X e fu eletta alla Camera a ventotto anni. Alternò per quarant’anni i ministeri e le manifestazioni.",
   "nota": "La Camera registra anche la dodicesima legislatura: nel gennaio del 1995 passò alla Commissione europea.",
   "fonti": [
    "senato-321",
@@ -5739,7 +5847,36 @@
   ],
   "camera": "https://storia.camera.it/deputato/emma-bonino-19480309",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Firenze, 1975",
+    "testo": [
+     "Da Bra si trasferì a Milano per studiare Lettere. Alla fine del 1973 fondò con Adele Faccio e altre militanti il Centro informazione sterilizzazione e aborto. Interrompere una gravidanza era un reato. Nel gennaio del 1975 la polizia entrò nell’ambulatorio di Firenze e poco dopo arrestò anche lei. L’anno seguente era deputata."
+    ]
+   },
+   {
+    "titolo": "Cartelli e manette",
+    "testo": [
+     "Con Marco Pannella portò avanti le campagne radicali per i diritti civili e contro la fame nel mondo. Nel 1987 andò a Varsavia a protestare contro il regime. A New York si fece arrestare mentre distribuiva siringhe sterili. Si batté per un tribunale che giudicasse i crimini nella ex Jugoslavia."
+    ]
+   },
+   {
+    "titolo": "Bruxelles",
+    "testo": [
+     "Nel 1995 il governo Berlusconi la indicò per la Commissione europea. Si occupò di aiuti umanitari, pesca e consumatori fino al 1999. Quell’anno si propose per il Quirinale con manifesti che la definivano “l’uomo giusto”, e la lista con il suo nome prese l’8,5 per cento alle europee."
+    ]
+   },
+   {
+    "titolo": "Ministra due volte",
+    "testo": [
+     "Fu ministra del Commercio internazionale e delle Politiche europee con Prodi, dal 2006 al 2008, e degli Esteri con Enrico Letta, fra il 2013 e il 2014. In mezzo fu vicepresidente del Senato, dove tornò nel 2018 con +Europa. Nel settembre del 2026 ebbe i funerali di Stato."
+    ]
+   }
+  ],
+  "letture": [
+   "Emma Bonino, “I doveri della libertà”, a cura di G. Casadio, 2011"
+  ]
  },
  {
   "id": "boniver",
@@ -9500,7 +9637,7 @@
    "Deputata"
   ],
   "sintesi": "È la prima donna a guidare un governo della Repubblica.",
-  "biografia": "Cominciò nelle organizzazioni studentesche e fu consigliera provinciale di Roma a ventun anni. Eletta alla Camera nel 2006, ne fu subito vicepresidente. Due anni dopo era ministra della Gioventù. Nel 2012 fu tra i fondatori di Fratelli d’Italia, di cui è presidente dal 2014. Dal 2020 ha guidato anche il Partito dei conservatori e riformisti europei.",
+  "biografia": "Cominciò nel 1996 nel movimento studentesco di Alleanza nazionale. Fu consigliera provinciale di Roma a ventun anni e poi presidente di Azione giovani. Eletta alla Camera nel 2006, ne fu subito vicepresidente. Dal 2008 al 2011 fu ministra della Gioventù. Nel 2012 fu tra i fondatori di Fratelli d’Italia, di cui è presidente dal 2014. Nel 2016 si candidò a sindaca di Roma. Dal 2020 ha guidato anche il Partito dei conservatori e riformisti europei. Il 21 ottobre 2022 ricevette l’incarico di formare il governo ed entrò in carica il giorno dopo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-meloni",
@@ -10257,7 +10394,7 @@
    "Governo"
   ],
   "sintesi": "Fu la prima donna eletta presidente della Corte costituzionale.",
-  "biografia": "Studiò con Valerio Onida e insegnò Diritto costituzionale. Nel 2011 Giorgio Napolitano la nominò giudice della Corte. Ne fu vicepresidente dal 2014 e presidente fra il 2019 e il 2020. L’anno dopo passò al ministero della Giustizia.",
+  "biografia": "Studiò con Valerio Onida, seguì corsi in Francia e negli Stati Uniti e fu assistente di studio alla Corte costituzionale. Insegnò Diritto costituzionale. Nel 2011 Giorgio Napolitano la nominò giudice della stessa Corte. Ne fu vicepresidente dal 2014 e presidente fra il 2019 e il 2020. Dal febbraio 2021 all’ottobre 2022 fu ministra della Giustizia nel governo Draghi. Sulla giustizia ha scritto un libro con Luciano Violante, che parte da Edipo e Antigone, e uno con Adolfo Ceretti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-cartabia",
@@ -10340,7 +10477,7 @@
    "Deputata"
   ],
   "sintesi": "Guidò la Camera quando aveva da poco compiuto trent’anni.",
-  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. Lasciata la politica, insegnò e lavorò in televisione.",
+  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Nel 1990 guidò la Consulta cattolica della Lega lombarda, poi quella della Lega Nord. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. Lasciata Montecitorio, nel 2001 insegnò alla Link Campus University di Roma e lavorò come giornalista e conduttrice televisiva.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’età è ricavata dal solo anno di nascita.",
   "fonti": [
    "tre-pivetti",
@@ -10365,7 +10502,7 @@
    "Deputata"
   ],
   "sintesi": "Per quattordici anni parlò in Italia a nome dei rifugiati.",
-  "biografia": "Laureata in Giurisprudenza, lavorò alla Fao e nelle agenzie dell’Onu, con missioni nell’ex Jugoslavia, in Afghanistan, in Iraq e in Ruanda. Dal 1998 al 2012 fu portavoce dell’Alto commissariato per i rifugiati. Eletta alla Camera nel 2013, la presiedette fino al marzo 2018: terza donna in quel ruolo.",
+  "biografia": "Laureata in Giurisprudenza a Roma nel 1985, lavorò in Rai. Nel 1989 entrò nelle agenzie dell’Onu: quattro anni alla Fao, poi le missioni nell’ex Jugoslavia, in Afghanistan, in Iraq, in Sudan, in Angola e in Ruanda. Dal 1998 al 2012 fu portavoce dell’Alto commissariato per i rifugiati. Eletta alla Camera nel 2013, la presiedette dal 16 marzo di quell’anno al 22 marzo 2018: terza donna in quel ruolo. È stata rieletta deputata nel 2018 e nel 2022.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-boldrini",
@@ -10388,15 +10525,48 @@
    "Governo"
   ],
   "sintesi": "Prima al Csm, prima a Palazzo Chigi, prima giudice della Corte costituzionale.",
-  "biografia": "Cresciuta a Genova, dove da ragazza vinse il titolo provinciale di getto del peso, fece l’avvocata. Nel 1986 il Parlamento la elesse al Consiglio superiore della magistratura. Nel 1992 fu segretaria generale della presidenza del Consiglio. Da ministra si occupò di immigrazione e minori. Nel 1996 entrò alla Corte costituzionale. Nel febbraio 2005, come giudice più anziana, presiedette un’udienza pubblica: nessuna donna l’aveva mai fatto.",
-  "nota": "L’anno di nascita è ricavato dall’età: morì a novant’anni. Le fonti sono due ricordi scritti dopo la morte e l’elenco del governo Ciampi.",
+  "biografia": "Si definiva un’avvocata di provincia. Per tre volte occupò un posto in cui non si era mai seduta una donna.",
+  "nota": "L’anno di nascita, 1935, è confermato da “Domani”; giorno e mese mancano. Lo stesso giornale data al 1993 l’incarico di segretaria generale: le altre fonti indicano il giugno 1992. Presiedette per la prima volta la Corte il 14 dicembre 2004, nell’udienza solenne.",
   "fonti": [
    "gi-contri",
    "fq-contri",
-   "gov-ciampi"
+   "gov-ciampi",
+   "cc-contri",
+   "domani-contri",
+   "sky-contri"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Genova",
+    "testo": [
+     "Nata a Ivrea, crebbe a Genova, dove da ragazza vinse il titolo provinciale di getto del peso. Cominciò a fare l’avvocata civilista negli anni Sessanta, quando le donne nei tribunali erano poche. Sposò Giorgio Bruzzone, avvocato ed ex partigiano."
+    ]
+   },
+   {
+    "titolo": "Il voto per Falcone",
+    "testo": [
+     "Nel 1986 il Parlamento la elesse al Consiglio superiore della magistratura: ventotto anni di Consigli, e lei era la prima. Quando si dovette scegliere il capo dell’ufficio istruzione di Palermo votò per Giovanni Falcone, che perse. Fu lei a dirglielo. Rimasero amici fino alla strage di Capaci. Anni dopo, se passava in macchina davanti alla sede del Consiglio, chiedeva all’autista di cambiare strada."
+    ]
+   },
+   {
+    "titolo": "Palazzo Chigi",
+    "testo": [
+     "Nel giugno del 1992 Giuliano Amato la nominò segretaria generale della presidenza del Consiglio. Nel 1993 diventò ministra per gli Affari sociali con Ciampi. Lavorò agli aiuti per la guerra nella ex Jugoslavia e a una legge sui diritti dei bambini. Il governo finì prima che fosse approvata."
+    ]
+   },
+   {
+    "titolo": "La Consulta",
+    "testo": [
+     "Il 4 novembre 1996 Scalfaro la scelse per la Corte costituzionale. Dopo quarant’anni di soli uomini, era la prima giudice. Il 14 febbraio 2005 presiedette un’udienza pubblica. Lasciò la Corte nel novembre di quell’anno. Dopo di lei sono arrivate altre otto giuriste."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Lego quella stagione, gli anni dal 1986 al 1990, all’omicidio di Falcone.",
+   "dove": "Intervista a “Domani”, 22 maggio 2021"
+  }
  },
  {
   "id": "melandri",
@@ -10677,7 +10847,7 @@
    "Senatrice"
   ],
   "sintesi": "Prima donna presidente del Senato, eletta il 24 marzo 2018.",
-  "biografia": "Avvocata, laureata in Giurisprudenza e in Diritto canonico, è senatrice di Forza Italia dal 1994. Fu sottosegretaria alla Salute e poi alla Giustizia. Nel 2014 il Parlamento la elesse al Consiglio superiore della magistratura. Presiedette il Senato fino all’ottobre 2022.",
+  "biografia": "Avvocata a Padova, laureata in Giurisprudenza a Ferrara e in Diritto canonico alla Lateranense. Entrò in Senato con Forza Italia nel 1994 e guidò subito la commissione Sanità. Fu sottosegretaria alla Salute dal 2004 al 2006 e alla Giustizia dal 2008 al 2011. Nel 2014 il Parlamento la elesse al Consiglio superiore della magistratura. Il 24 marzo 2018 ebbe 240 voti su 319 per la presidenza del Senato, che tenne fino all’ottobre 2022. In aprile il Quirinale le affidò un mandato esplorativo per formare un governo: durò due giorni e non trovò una maggioranza. Dal 2022 è ministra per le Riforme istituzionali.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-casellati",

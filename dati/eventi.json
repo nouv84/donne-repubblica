@@ -385,6 +385,19 @@
   ]
  },
  {
+  "anno": 1975,
+  "quando": "",
+  "titolo": "Tutti nella stessa classe",
+  "testo": "La commissione presieduta da Franca Falcucci chiede di accogliere gli alunni con disabilità nelle scuole comuni. La legge arriva due anni dopo.",
+  "donne": [
+   "falcucci"
+  ],
+  "fonti": [
+   "doc-falcucci",
+   "ee-falcucci-franca"
+  ]
+ },
+ {
   "anno": 1976,
   "quando": "Luglio",
   "titolo": "La prima ministra",
@@ -464,6 +477,19 @@
   ],
   "fonti": [
    "cap-dantonio"
+  ]
+ },
+ {
+  "anno": 1981,
+  "quando": "",
+  "titolo": "L’inchiesta sulla P2",
+  "testo": "Tina Anselmi presiede la commissione parlamentare sulla loggia segreta di Licio Gelli. La relazione finale è del 1984.",
+  "donne": [
+   "anselmi"
+  ],
+  "fonti": [
+   "ee-anselmi-tina",
+   "unione-anselmi"
   ]
  },
  {
@@ -661,6 +687,19 @@
  },
  {
   "anno": 1992,
+  "quando": "giugno",
+  "titolo": "Una segretaria generale a Palazzo Chigi",
+  "testo": "Fernanda Contri guida gli uffici della presidenza del Consiglio. Prima di lei erano stati tutti uomini.",
+  "donne": [
+   "contri"
+  ],
+  "fonti": [
+   "gi-contri",
+   "sky-contri"
+  ]
+ },
+ {
+  "anno": 1992,
   "quando": "dicembre",
   "titolo": "La Lombardia ha una presidente",
   "testo": "Il Consiglio regionale elegge Fiorella Ghilardotti, nel mezzo di Tangentopoli.",
@@ -695,6 +734,19 @@
   ],
   "fonti": [
    "cam-parenti"
+  ]
+ },
+ {
+  "anno": 1995,
+  "quando": "gennaio",
+  "titolo": "Una donna alla Farnesina",
+  "testo": "Susanna Agnelli è ministra degli Esteri nel governo Dini, la prima della Repubblica.",
+  "donne": [
+   "agnelli"
+  ],
+  "fonti": [
+   "esteri-agnelli",
+   "treccani-agnelli-s"
   ]
  },
  {
