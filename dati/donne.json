@@ -2052,7 +2052,7 @@
   "battaglia": "Elena",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "I compagni non volevano darle un’arma. Se la procurò su un autobus affollato.",
-  "biografia": "Alla morte del padre, nel 1940, lasciò gli studi di Legge per lavorare. Nel luglio del 1943 soccorse i feriti del bombardamento di San Lorenzo; il 9 settembre era a Porta San Paolo, dove si cercò di difendere Roma. La sua casa davanti al Foro Traiano diventò un luogo di riunioni clandestine. Sottrasse una pistola a un milite e fu poi vicecomandante della sua formazione. Il 23 marzo 1944 prese parte all’azione di via Rasella contro un reparto di polizia tedesco. Gli occupanti risposero con la strage delle Fosse Ardeatine. Fu deputata dal 1953 al 1958 e dal 1972 al 1976, e consigliera comunale a Roma, dove lavorò al risanamento delle borgate. Raccontò quegli anni in «Con cuore di donna», uscito nel 2000.",
+  "biografia": "I compagni preferivano che le donne facessero da appoggio e non volevano darle un’arma. Lei sfilò la pistola a un milite, su un autobus affollato.",
   "nota": "Per la morte, la Camera e la biografia sul sito dell’ANPI indicano il 23 novembre 2000; il catalogo della stessa associazione il 24.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -2069,7 +2069,36 @@
    "ee-capponi-carla"
   ],
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/carla-capponi-bentivegna-19181207"
+  "camera": "https://storia.camera.it/deputato/carla-capponi-bentivegna-19181207",
+  "capitoli": [
+   {
+    "titolo": "Una casa al Foro Traiano",
+    "testo": [
+     "Alla morte del padre, nel 1940, lasciò gli studi di Legge e andò a lavorare come segretaria. Nel luglio del 1943 soccorse i feriti del bombardamento di San Lorenzo. Caduto il fascismo, nel suo appartamento si riunivano di nascosto comunisti come Gioacchino Gesmundo e Adele Bei. Lì passava anche uno studente di Medicina, Rosario Bentivegna."
+    ]
+   },
+   {
+    "titolo": "Elena",
+    "testo": [
+     "Il 9 settembre era a Porta San Paolo, dove si cercò di difendere Roma. Poi entrò nei Gruppi di azione patriottica con il nome di Elena. Il 3 marzo 1944 vide uccidere Teresa Gullace e puntò la pistola contro chi aveva sparato. La arrestarono. Marisa Musu, nella confusione, le tolse l’arma e le infilò in tasca una tessera fascista: così fu rilasciata."
+    ]
+   },
+   {
+    "titolo": "Via Rasella",
+    "testo": [
+     "Il 23 marzo 1944 prese parte all’azione contro un reparto di polizia tedesco. Gli occupanti risposero con la strage delle Fosse Ardeatine. Ad aprile lasciò la città e fu vicecomandante di una formazione tra Valmontone, Zagarolo e Palestrina."
+    ]
+   },
+   {
+    "titolo": "Le borgate",
+    "testo": [
+     "Sposò Bentivegna nel settembre del 1944. La clandestinità le aveva rovinato la salute e passò anni in sanatorio. Fu deputata dal 1953 al 1958 e dal 1972 al 1976. Al Consiglio comunale di Roma lavorò al risanamento delle borgate."
+    ]
+   }
+  ],
+  "letture": [
+   "Carla Capponi, “Con cuore di donna”, il Saggiatore, 2000"
+  ]
  },
  {
   "id": "deganutti",
@@ -2185,8 +2214,8 @@
   "attiva": "Roma e Firenze",
   "formazione": "Divisione Giustizia e Libertà; Movimento cristiano sociale",
   "sintesi": "Archivista a Firenze, perse il lavoro per le leggi razziali. Tenne i contatti tra la Resistenza di Roma e quella toscana.",
-  "biografia": "Si laureò in Lettere a Firenze e nel 1933 prese il diploma di archivista. Lavorava all’Archivio di Stato. Nel 1939 fu licenziata perché il padre, docente universitario, era ebreo. Giorgio La Pira e il cardinale Elia Dalla Costa parlarono di lei a monsignor Montini, il futuro Paolo VI, che la fece assumere alla Biblioteca Vaticana. Lì conobbe diversi antifascisti cattolici. Dopo l’8 settembre 1943 entrò nella Resistenza con il fratello Enzo. Aiutò militari sbandati e perseguitati, collegò i gruppi toscani e collaborò con Radio CORA, che trasmetteva informazioni agli Alleati. Nel maggio 1944 un uomo si presentò da lei fingendosi un soldato in cerca di rifugio e la fece arrestare insieme alla madre. A Villa Triste la torturarono per giorni senza ottenere nulla. Il 12 giugno fu fucilata a Cercina, sul greto del Mugnone, con altri prigionieri. La scuola per archivisti di Firenze, dove si era diplomata, dal 2005 porta il suo nome.",
-  "nota": "La motivazione della medaglia è stata letta nel catalogo dell’ANPI: la pagina del Gruppo delle Medaglie d’oro non è stata ancora trovata.",
+  "biografia": "Leggeva carte antiche all’Archivio di Stato di Firenze. Le leggi razziali le tolsero il posto; pochi anni dopo collegava i gruppi della Resistenza toscana.",
+  "nota": "La motivazione della medaglia è stata letta nel catalogo dell’ANPI: la pagina del Gruppo delle Medaglie d’oro non è stata ancora trovata. Per il licenziamento le fonti indicano il 1938 o il 1939. Per l’ultimo carcere la motivazione dice le Murate, il volume del 2025 Santa Verdiana.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2197,7 +2226,33 @@
    "rt-enriques",
    "toscana-plurale"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Prima archivista",
+    "testo": [
+     "Seguì da bambina gli spostamenti del padre Paolo, biologo e docente universitario. A Firenze si laureò in Lettere e nel 1933 prese il diploma di archivista. Tre anni dopo era prima archivista. Il padre era di origine ebraica e questo bastò per mandarla via, benché si fosse convertita al cattolicesimo, la religione della madre."
+    ]
+   },
+   {
+    "titolo": "La Biblioteca Vaticana",
+    "testo": [
+     "Giorgio La Pira e il cardinale Elia Dalla Costa fecero arrivare il suo caso a monsignor Montini, il futuro Paolo VI. Fu assunta come paleografa a Roma. Tra gli scaffali conobbe Gerardo Bruni, bibliotecario come lei, e si avvicinò al movimento cristiano-sociale."
+    ]
+   },
+   {
+    "titolo": "Fra Roma e la Toscana",
+    "testo": [
+     "Dopo l’8 settembre 1943 aiutò soldati sbandati, prigionieri ed ebrei. Tornata a Firenze, tenne i contatti fra il Partito d’Azione, dove c’era il fratello Enzo, e i cristiano-sociali di Livorno. Collaborò con Radio CORA, che trasmetteva informazioni agli Alleati."
+    ]
+   },
+   {
+    "titolo": "Villa Triste",
+    "testo": [
+     "Nel maggio 1944 un uomo le chiese rifugio fingendosi un soldato. La arrestarono con la madre. A Villa Triste la torturarono e non disse nulla. Il 12 giugno la prelevarono dal carcere di Santa Verdiana e la fucilarono a Cercina con altri prigionieri. Dal 2005 la scuola per archivisti in cui si era diplomata porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "lorenzoni",
@@ -2211,7 +2266,7 @@
   "formazione": "Brigata Giustizia e Libertà",
   "battaglia": "Tina",
   "sintesi": "Superò tre volte la linea del fuoco a Firenze per portare ordini. Alla successiva fu presa.",
-  "biografia": "Il padre Giovanni, trentino e amico di Cesare Battisti, insegnava all’università. Lei studiava al Magistero e si arruolò come infermiera volontaria. Dopo l’armistizio procurò medicine, viveri e armi ai partigiani fiorentini e trovò documenti e carte annonarie false a ebrei e perseguitati politici che cercavano di passare in Svizzera. Alcuni li accompagnò di persona nel Nord Italia. Durante la battaglia di Firenze attraversò tre volte le linee per raggiungere il comando d’Oltrarno. Catturata da una pattuglia tedesca e chiusa in una villa, tentò di scappare e fu colpita mentre scavalcava la recinzione. Quella mattina morì anche il padre, che cercava di ottenere uno scambio di prigionieri. Piero Calamandrei la ricordò all’Assemblea Costituente il 4 marzo 1947.",
+  "biografia": "Per mesi fece la spola con il Nord, accompagnando chi doveva mettersi in salvo. A Firenze passò tre volte la linea del fuoco.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2223,7 +2278,29 @@
    "anpi-lorenzoni",
    "toscana-plurale"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Magistero e la Croce rossa",
+    "testo": [
+     "Il padre Giovanni, trentino e amico di Cesare Battisti, insegnava economia all’università. Lei studiava al Magistero. Con la guerra lasciò i libri e assistette come crocerossina i feriti che tornavano dal fronte."
+    ]
+   },
+   {
+    "titolo": "Documenti falsi",
+    "testo": [
+     "Dopo l’armistizio entrò nella brigata V di Giustizia e Libertà. Trovava medicine, viveri e armi. A ebrei e perseguitati politici procurava documenti e carte annonarie false per passare in Svizzera. Alcuni li accompagnò di persona. Il suo comandante parlò di duecento ebrei salvati: gli studi più recenti attribuiscono quel numero a tutta la rete, non a lei sola."
+    ]
+   },
+   {
+    "titolo": "21 agosto 1944",
+    "testo": [
+     "Mentre si combatteva a Firenze portò gli ordini al comando d’Oltrarno. Una pattuglia tedesca la prese e la chiuse a Villa La Cisterna. Rimasta sola nella stanza, tentò la fuga. Le spararono mentre scavalcava la recinzione. Aveva compiuto ventisei anni da sei giorni.",
+     "Quella mattina il padre aveva raggiunto un avamposto alleato per proporre uno scambio di prigionieri. Morì anche lui, senza sapere di lei. Piero Calamandrei la ricordò all’Assemblea Costituente il 4 marzo 1947."
+    ]
+   }
+  ],
+  "nota": "Sulla morte del padre le fonti non concordano: una granata tedesca, secondo l’ANPI; il volume del 2025 la ritiene probabile, ma ricorda che altre fonti parlano di un franco tiratore fascista."
  },
  {
   "id": "marchiani",
@@ -2507,8 +2584,8 @@
   "attiva": "Monte San Savino e Val di Chiana",
   "formazione": "Banda “Renzino”",
   "sintesi": "Sarta e madre di cinque figli, portava armi ai partigiani e li raggiungeva di notte nei rifugi.",
-  "biografia": "Imparò il mestiere di sarta e si perfezionò a Genova, dai fratelli. Nel 1935 sposò Dario Polletti e andò a vivere a Solaia, vicino a Monte San Savino. Quando il marito si unì ai partigiani, nel 1943, cominciò ad aiutare la banda: cucinava, portava messaggi e armi. Dopo la battaglia di Montaltuzzo, con la cognata Assunta, andò a cercare di notte gli uomini dispersi per rimettere insieme i gruppi. Durante un rastrellamento la trovarono in casa con i bambini. Non disse dove fosse il marito. Fu uccisa insieme a Gloriano, il figlio più piccolo, che aveva tredici mesi. Gli altri quattro si salvarono.",
-  "nota": "La motivazione della medaglia e il catalogo dell’ANPI indicano il 29 giugno 1944, la biografia sul sito dell’ANPI il 26. La motivazione parla di fucilazione; entrambe le biografie dicono che fu pugnalata.",
+  "biografia": "Sarta e madre di cinque figli. Quando il marito andò con i partigiani, la sua cucina diventò un punto d’appoggio per tutta la banda.",
+  "nota": "La motivazione della medaglia e il catalogo dell’ANPI indicano il 29 giugno 1944, la biografia sul sito dell’ANPI il 26. La motivazione parla di fucilazione; entrambe le biografie dicono che fu pugnalata. L’ANPI racconta che fu sorpresa in casa sua; il volume del 2025 dice che era andata a Solaia ad avvisare i familiari.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2520,7 +2597,34 @@
    "anpi-rossi-modesta",
    "toscana-plurale"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Via Cornia",
+    "testo": [
+     "Nata a San Martino d’Ambra, imparò a cucire e si perfezionò a Genova, dai fratelli. Nel 1935 sposò Dario Polletti e visse con lui in campagna, vicino a Civitella della Chiana."
+    ]
+   },
+   {
+    "titolo": "Cuoca, staffetta, portatrice di armi",
+    "testo": [
+     "Dopo l’8 settembre 1943 il marito entrò nella banda “Renzino”. Lei cucinava, portava messaggi e armi. Il 23 giugno 1944, dopo la battaglia di Montaltuzzo, molti uomini si erano dispersi. Modesta e la cognata Assunta camminarono di notte per ritrovarli: per gli uomini era ancora più rischioso."
+    ]
+   },
+   {
+    "titolo": "Solaia",
+    "testo": [
+     "Il 29 giugno le truppe tedesche fecero strage a Civitella, a San Pancrazio e nei dintorni. Modesta era corsa a Solaia ad avvertire i parenti. Le chiesero dove fossero il marito e gli altri. Non rispose. Fu uccisa insieme a Gloriano, il figlio più piccolo, che aveva tredici mesi. Gli altri quattro bambini si salvarono e corsero dal padre. Il maggiore aveva sette anni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Al primo posto dovrei collocare la nostra contadina, cuoca animatrice, staffetta, portatrice di armi e di sorrisi.",
+   "dove": "Il comandante Edoardo Succhielli, “Renzino”, 1979. Riportata dall’ANPI"
+  },
+  "letture": [
+   "Edoardo Succhielli, “La Resistenza nei versanti tra l’Arno e la Chiana”, Tipografia Sociale, 1979"
+  ]
  },
  {
   "id": "tonelli",
