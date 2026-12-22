@@ -1,6 +1,16 @@
 [
  {
   "anno": 1943,
+  "quando": "9 settembre",
+  "titolo": "La difesa di Roma",
+  "testo": "A Porta San Paolo si prova a fermare l’occupazione tedesca. C’è anche Carla Capponi, che entrerà poi nei Gruppi di azione patriottica.",
+  "donne": [
+   "capponi"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1943,
   "quando": "Autunno",
   "titolo": "Nascono i Gruppi di difesa della donna",
   "testo": "Nell’Italia occupata donne di partiti diversi si organizzano per aiutare i partigiani e le loro famiglie. I gruppi raccolgono viveri, passano notizie, preparano scioperi.",
@@ -8,6 +18,16 @@
    "palumbo",
    "gobetti",
    "re"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "19 gennaio",
+  "titolo": "Una radio nella valigetta",
+  "testo": "Vera Vassalle torna a Viareggio dall’Italia liberata con una ricetrasmittente. Con il radiotelegrafista Mario Robello invierà agli Alleati oltre trecento messaggi.",
+  "donne": [
+   "vassalle"
   ],
   "fonti": []
  },
@@ -25,11 +45,64 @@
  },
  {
   "anno": 1944,
+  "quando": "1º marzo",
+  "titolo": "Lo sciopero di Montecavolo",
+  "testo": "A Montecavolo, nel Reggiano, si sciopera contro la guerra. I volantini li ha distribuiti la sarta Lidia Valeriani, che dovrà nascondersi.",
+  "donne": [
+   "valeriani"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "23 marzo",
+  "titolo": "L’azione di via Rasella",
+  "testo": "I partigiani romani colpiscono un reparto di polizia tedesco. Gli occupanti rispondono con la strage delle Fosse Ardeatine. All’azione partecipano Carla Capponi e Marisa Musu.",
+  "donne": [
+   "capponi",
+   "musu"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "12 giugno",
+  "titolo": "La fucilazione di Cercina",
+  "testo": "Anna Maria Enriques Agnoletti è uccisa con altri prigionieri alle porte di Firenze. Collaborava con Radio CORA e, torturata, non aveva parlato.",
+  "donne": [
+   "enriques-agnoletti"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "Estate",
+  "titolo": "Una voce per le donne della Carnia",
+  "testo": "Nella Giunta della zona libera i Gruppi di difesa della donna sono rappresentati da Jole De Cillia, infermiera.",
+  "donne": [
+   "de-cillia"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
   "quando": "Settembre",
   "titolo": "Una donna nel governo dell’Ossola",
   "testo": "La Repubblica partigiana dell’Ossola affida l’assistenza a Gisella Floreanini. Le italiane non possono ancora votare.",
   "donne": [
    "floreanini"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1944,
+  "quando": "",
+  "titolo": "Nascono l’Udi e il Centro italiano femminile",
+  "testo": "Sono le due grandi associazioni di donne del dopoguerra. Rita Montagnana è tra le fondatrici della prima, Maria Federici è la prima presidente del secondo.",
+  "donne": [
+   "montagnana",
+   "gallico-spano",
+   "federici"
   ],
   "fonti": []
  },
@@ -42,6 +115,16 @@
   "fonti": [
    "l-voto"
   ]
+ },
+ {
+  "anno": 1945,
+  "quando": "24 aprile",
+  "titolo": "L’ordine dell’insurrezione",
+  "testo": "Stella Vecchio lo porta in bicicletta a Niguarda, alla periferia di Milano. Accanto a lei viene uccisa Gina Galeotti Bianchi, incinta.",
+  "donne": [
+   "vecchio"
+  ],
+  "fonti": []
  },
  {
   "anno": 1945,
@@ -228,6 +311,16 @@
   "fonti": []
  },
  {
+  "anno": 1952,
+  "quando": "7 aprile",
+  "titolo": "Le violenze di guerra arrivano alla Camera",
+  "testo": "Maria Maddalena Rossi parla delle donne stuprate nel Lazio meridionale durante la guerra. Sessantamila pratiche di pensione e di indennizzo aspettano ancora.",
+  "donne": [
+   "rossi"
+  ],
+  "fonti": []
+ },
+ {
   "anno": 1953,
   "quando": "25 giugno",
   "titolo": "Una sola senatrice",
@@ -262,6 +355,16 @@
   "fonti": []
  },
  {
+  "anno": 1962,
+  "quando": "31 dicembre",
+  "titolo": "La scuola media è uguale per tutti",
+  "testo": "Dopo le elementari c’è una sola scuola media, gratuita, di tre anni. Rispetta l’articolo 34 della Costituzione.",
+  "donne": [],
+  "fonti": [
+   "l-media"
+  ]
+ },
+ {
   "anno": 1963,
   "quando": "9 gennaio",
   "titolo": "Vietato licenziare chi si sposa",
@@ -293,6 +396,38 @@
   "testo": "Marisa Cinciari Rodano è la prima donna eletta vicepresidente di Montecitorio.",
   "donne": [
    "rodano"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1967,
+  "quando": "5 giugno",
+  "titolo": "L’adozione speciale",
+  "testo": "Il codice civile prevede una nuova adozione, per i minori dichiarati in stato di adottabilità. Possono chiederla le coppie sposate da almeno cinque anni.",
+  "donne": [],
+  "fonti": [
+   "l-adozione-67"
+  ]
+ },
+ {
+  "anno": 1968,
+  "quando": "18 marzo",
+  "titolo": "La scuola materna statale",
+  "testo": "Lo Stato apre scuole proprie per i bambini dai tre ai sei anni. L’iscrizione è facoltativa, la frequenza gratuita. Gli orientamenti li scrive una commissione presieduta da Maria De Unterrichter Jervolino.",
+  "donne": [
+   "de-unterrichter-jervolino"
+  ],
+  "fonti": [
+   "l-materna"
+  ]
+ },
+ {
+  "anno": 1969,
+  "quando": "9 novembre",
+  "titolo": "Bologna apre il nido Patini",
+  "testo": "Da assessora Adriana Lodi era andata a sue spese a Stoccolma, a vedere come erano fatti gli asili nido.",
+  "donne": [
+   "lodi"
   ],
   "fonti": []
  },
@@ -409,6 +544,16 @@
  },
  {
   "anno": 1977,
+  "quando": "",
+  "titolo": "Reato contro la persona",
+  "testo": "Angela Bottari propone di punire così la violenza sessuale: il codice la considera un’offesa alla morale. La legge arriverà diciannove anni dopo.",
+  "donne": [
+   "bottari"
+  ],
+  "fonti": []
+ },
+ {
+  "anno": 1977,
   "quando": "9 dicembre",
   "titolo": "Parità sul lavoro",
   "testo": "Vietato discriminare le donne nelle assunzioni, nella paga e nella carriera. La legge nasce al ministero di Tina Anselmi.",
@@ -454,6 +599,18 @@
    "iotti"
   ],
   "fonti": []
+ },
+ {
+  "anno": 1979,
+  "quando": "",
+  "titolo": "Un processo per stupro in televisione",
+  "testo": "La Rai trasmette il documentario di sei registe. L’avvocata Tina Lagostena Bassi difende Fiorella, diciotto anni; il Paese vede come in aula si tratta chi denuncia.",
+  "donne": [
+   "lagostena-bassi"
+  ],
+  "fonti": [
+   "fd-lagostena"
+  ]
  },
  {
   "anno": 1981,
@@ -525,6 +682,18 @@
   "fonti": [
    "unipa-pucci",
    "gds-pucci"
+  ]
+ },
+ {
+  "anno": 1983,
+  "quando": "4 maggio",
+  "titolo": "Il diritto a una famiglia",
+  "testo": "La legge riscrive l’adozione e regola l’affido: un bambino che non può stare con i suoi viene accolto per un periodo in un’altra famiglia. Torino lo faceva già dal 1976.",
+  "donne": [
+   "molineri"
+  ],
+  "fonti": [
+   "l-184"
   ]
  },
  {
@@ -632,6 +801,16 @@
   "fonti": [
    "l-125",
    "mad-cappiello"
+  ]
+ },
+ {
+  "anno": 1991,
+  "quando": "27 maggio",
+  "titolo": "I diritti dei bambini",
+  "testo": "L’Italia ratifica la Convenzione firmata a New York nel 1989.",
+  "donne": [],
+  "fonti": [
+   "l-176"
   ]
  },
  {
@@ -776,7 +955,7 @@
  },
  {
   "anno": 1997,
-  "quando": "10 dicembre 1997",
+  "quando": "10 dicembre",
   "titolo": "Il Senato ha una commissione per l’infanzia",
   "testo": "Comincia a lavorare una commissione speciale dedicata ai bambini. La presiede Carla Mazzuca Poggiolini. Tra i primi temi ci sono la riforma dell’adozione e la lotta allo sfruttamento.",
   "donne": [
@@ -785,6 +964,16 @@
   "fonti": [
    "min-mazzuca",
    "senato-1537"
+  ]
+ },
+ {
+  "anno": 1997,
+  "quando": "23 dicembre",
+  "titolo": "Una commissione di deputati e senatori per l’infanzia",
+  "testo": "La legge la istituisce insieme a un Osservatorio nazionale. Venti componenti vengono dalla Camera e venti dal Senato.",
+  "donne": [],
+  "fonti": [
+   "l-451"
   ]
  },
  {
@@ -797,6 +986,19 @@
   ],
   "fonti": [
    "im-malavenda"
+  ]
+ },
+ {
+  "anno": 1998,
+  "quando": "ottobre",
+  "titolo": "Una donna al Viminale",
+  "testo": "Rosa Russo Jervolino diventa ministra dell’Interno: nessuna donna aveva mai guidato quel ministero.",
+  "donne": [
+   "jervolino-russo"
+  ],
+  "fonti": [
+   "domani-iervolino",
+   "tecnica-iervolino"
   ]
  },
  {
@@ -814,19 +1016,6 @@
   ]
  },
  {
-  "anno": 1998,
-  "quando": "ottobre",
-  "titolo": "Una donna al Viminale",
-  "testo": "Rosa Russo Jervolino diventa ministra dell’Interno: nessuna donna aveva mai guidato quel ministero.",
-  "donne": [
-   "jervolino-russo"
-  ],
-  "fonti": [
-   "domani-iervolino",
-   "tecnica-iervolino"
-  ]
- },
- {
   "anno": 2000,
   "quando": "",
   "titolo": "Una presidente di Regione scelta dal voto",
@@ -840,6 +1029,16 @@
  },
  {
   "anno": 2001,
+  "quando": "4 aprile",
+  "titolo": "Fuori di casa chi è violento",
+  "testo": "Il giudice può allontanare dalla casa familiare chi maltratta.",
+  "donne": [],
+  "fonti": [
+   "l-154"
+  ]
+ },
+ {
+  "anno": 2001,
   "quando": "1° agosto",
   "titolo": "Una Nobel senatrice a vita",
   "testo": "Il presidente Carlo Azeglio Ciampi nomina Rita Levi-Montalcini. La scienziata ha novantadue anni.",
@@ -848,6 +1047,26 @@
   ],
   "fonti": [
    "post-levi"
+  ]
+ },
+ {
+  "anno": 2003,
+  "quando": "30 maggio",
+  "titolo": "Le pari opportunità nella Costituzione",
+  "testo": "L’articolo 51 si allunga di una frase: la Repubblica promuove le pari opportunità tra donne e uomini nell’accesso alle cariche.",
+  "donne": [],
+  "fonti": [
+   "l-51"
+  ]
+ },
+ {
+  "anno": 2006,
+  "quando": "9 gennaio",
+  "titolo": "Vietate le mutilazioni genitali",
+  "testo": "La legge le definisce una violazione dei diritti fondamentali delle donne e delle bambine.",
+  "donne": [],
+  "fonti": [
+   "l-7"
   ]
  },
  {
@@ -876,6 +1095,51 @@
   ]
  },
  {
+  "anno": 2009,
+  "quando": "23 febbraio",
+  "titolo": "Lo stalking diventa reato",
+  "testo": "Il codice penale punisce chi minaccia o molesta qualcuno più volte, fino a fargli cambiare abitudini. Alle Pari opportunità c’è Mara Carfagna.",
+  "donne": [
+   "carfagna"
+  ],
+  "fonti": [
+   "dl-11"
+  ]
+ },
+ {
+  "anno": 2011,
+  "quando": "12 luglio",
+  "titolo": "Un terzo dei posti nei consigli di amministrazione",
+  "testo": "Nelle società quotate in borsa il genere meno rappresentato deve avere almeno un terzo degli amministratori.",
+  "donne": [],
+  "fonti": [
+   "l-120"
+  ]
+ },
+ {
+  "anno": 2011,
+  "quando": "12 luglio",
+  "titolo": "Un’Autorità garante per l’infanzia",
+  "testo": "Nasce per tutelare i diritti di chi non ha ancora diciotto anni.",
+  "donne": [],
+  "fonti": [
+   "l-112"
+  ]
+ },
+ {
+  "anno": 2011,
+  "quando": "Estate",
+  "titolo": "La giunta sarda annullata perché mancavano le donne",
+  "testo": "Il tribunale amministrativo della Sardegna azzera la giunta regionale: non rispetta la presenza delle donne. Nella nuova ne entrano tre. Una è Angela Nonnis, che per questo lascia la carica di sindaca di Oristano.",
+  "donne": [
+   "nonnis"
+  ],
+  "fonti": [
+   "bl-nonnis2",
+   "bl-nonnis"
+  ]
+ },
+ {
   "anno": 2011,
   "quando": "16 novembre",
   "titolo": "Una donna alla Giustizia",
@@ -901,16 +1165,13 @@
   ]
  },
  {
-  "anno": 2011,
-  "quando": "Estate 2011",
-  "titolo": "La giunta sarda annullata perché mancavano le donne",
-  "testo": "Il tribunale amministrativo della Sardegna azzera la giunta regionale: non rispetta la presenza delle donne. Nella nuova ne entrano tre. Una è Angela Nonnis, che per questo lascia la carica di sindaca di Oristano.",
-  "donne": [
-   "nonnis"
-  ],
+  "anno": 2012,
+  "quando": "23 novembre",
+  "titolo": "La doppia preferenza",
+  "testo": "Nei Comuni sopra i cinquemila abitanti chi vota può scrivere due nomi, purché di una donna e di un uomo.",
+  "donne": [],
   "fonti": [
-   "bl-nonnis2",
-   "bl-nonnis"
+   "l-215-12"
   ]
  },
  {
@@ -924,6 +1185,16 @@
   "fonti": [
    "bp-kyenge",
    "gov-letta"
+  ]
+ },
+ {
+  "anno": 2013,
+  "quando": "27 giugno",
+  "titolo": "La Convenzione di Istanbul",
+  "testo": "L’Italia ratifica l’accordo del Consiglio d’Europa contro la violenza sulle donne e la violenza domestica.",
+  "donne": [],
+  "fonti": [
+   "l-77"
   ]
  },
  {
@@ -951,6 +1222,16 @@
   ],
   "fonti": [
    "tre-casellati"
+  ]
+ },
+ {
+  "anno": 2019,
+  "quando": "19 luglio",
+  "titolo": "Tre giorni per ascoltare chi denuncia",
+  "testo": "Nei casi di violenza domestica e di genere il pubblico ministero deve sentire la persona offesa entro tre giorni, salvo esigenze particolari.",
+  "donne": [],
+  "fonti": [
+   "l-69"
   ]
  },
  {
