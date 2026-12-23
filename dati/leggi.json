@@ -7055,6 +7055,11 @@
     {
      "donna": "valente",
      "url": "https://dati.senato.it/ddl/56498"
+    },
+    {
+     "donna": "paita",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/56146"
     }
    ]
   },
@@ -7163,6 +7168,25 @@
    ]
   },
   {
+   "id": "2025-26",
+   "anno": 2025,
+   "numero": 26,
+   "titolo": "Nuove modalità di accesso ai corsi di laurea in medicina, odontoiatria e veterinaria",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-03-14;26",
+   "proposte": [
+    {
+     "donna": "bucalo",
+     "anno": 2023,
+     "url": "https://dati.senato.it/ddl/57618"
+    },
+    {
+     "donna": "zambito",
+     "anno": 2024,
+     "url": "https://dati.senato.it/ddl/57900"
+    }
+   ]
+  },
+  {
    "id": "2025-46",
    "anno": 2025,
    "numero": 46,
@@ -7191,6 +7215,34 @@
    ]
   },
   {
+   "id": "2025-59",
+   "anno": 2025,
+   "numero": 59,
+   "titolo": "Promozione delle manifestazioni in abiti storici e Giornata nazionale degli abiti storici",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-04-15;59",
+   "proposte": [
+    {
+     "donna": "fallucchi",
+     "anno": 2023,
+     "url": "https://dati.senato.it/ddl/56785"
+    }
+   ]
+  },
+  {
+   "id": "2025-63",
+   "anno": 2025,
+   "numero": 63,
+   "titolo": "Benefici per le vittime dei cedimenti di infrastrutture stradali e autostradali",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-04-15;63",
+   "proposte": [
+    {
+     "donna": "minasi",
+     "anno": 2024,
+     "url": "https://dati.senato.it/ddl/58701"
+    }
+   ]
+  },
+  {
    "id": "2026-35",
    "anno": 2026,
    "numero": 35,
@@ -7200,6 +7252,20 @@
     {
      "donna": "bongiorno",
      "url": "https://dati.senato.it/ddl/58982"
+    }
+   ]
+  },
+  {
+   "id": "2026-158",
+   "anno": 2026,
+   "numero": 158,
+   "titolo": "Istituzione dell’area marina protetta «Isola di Capri»",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-09-01;158",
+   "proposte": [
+    {
+     "donna": "mennuni",
+     "anno": 2024,
+     "url": "https://dati.senato.it/ddl/58705"
     }
    ]
   },
@@ -7214,6 +7280,20 @@
      "donna": "pirovano",
      "anno": 2023,
      "url": "https://dati.senato.it/ddl/57128"
+    }
+   ]
+  },
+  {
+   "id": "2026-192",
+   "anno": 2026,
+   "numero": 192,
+   "titolo": "Dichiarazione di monumento nazionale di Palazzo Fortunato in Rionero in Vulture",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-13;192",
+   "proposte": [
+    {
+     "donna": "d-elia",
+     "anno": 2024,
+     "url": "https://dati.senato.it/ddl/57858"
     }
    ]
   }
