@@ -26260,5 +26260,190 @@
   "camera": "https://storia.camera.it/deputato/arianna-spessotto-19850511",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "agostini-roberta",
+  "nome": "Roberta",
+  "cognome": "Agostini",
+  "nascita": "1966-08-25",
+  "vivente": true,
+  "luogo": "Pesaro",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose una Giornata nazionale del diritto di voto delle donne.",
+  "biografia": "Coordinava a livello nazionale le Donne democratiche quando, nel febbraio del 2012, chiese sull’Unità “una vera conferenza nazionale sul lavoro delle donne”. Eletta l’anno dopo, fu vicepresidente della commissione Affari costituzionali per tutta la legislatura. Nel 2013 propose una legge per sostenere le banche del tempo, dove ci si scambiano ore invece di denaro; nel 2016 una Giornata dedicata al voto delle donne. Nel febbraio del 2017 passò ad Articolo 1.",
+  "fonti": [
+   "cam-1705",
+   "cam-3590",
+   "unita-agostini",
+   "blitz-agostini"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/roberta-agostini-19660825",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonomo-francesca",
+  "nome": "Francesca",
+  "cognome": "Bonomo",
+  "nascita": "1984-09-21",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Entrò alla Camera a ventotto anni, dal Canavese.",
+  "biografia": "È di Barbania, nel Canavese. Nel settembre del 2013 fu tra i promotori di un incontro fra il governo e le imprese della zona: si parlava di una “zona a burocrazia zero” per far ripartire il lavoro. Nel 2017 propose che i mutilati per servizio fossero rappresentati nelle procedure che riconoscono la causa del danno. Dal dicembre 2021 fu segretaria della commissione d’inchiesta sulla tutela dei consumatori.",
+  "fonti": [
+   "cam-4360",
+   "risveglio-canavese",
+   "risveglio-bonomo"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/francesca-bonomo-19840921",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bruno-bossio",
+  "nome": "Vincenza",
+  "cognome": "Bruno Bossio",
+  "nascita": "1957-04-15",
+  "vivente": true,
+  "luogo": "Grimaldi",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di rivedere il divieto di benefici per i detenuti che non collaborano.",
+  "biografia": "Conosciuta come Enza, è laureata in filosofia e prima del Parlamento dirigeva un’azienda informatica. Nel maggio del 2015 propose di cambiare le norme che negano i benefici penitenziari a chi non collabora con la giustizia. Presentò una proposta anche nella legislatura seguente: fu tra quelle riunite nel testo sull’ergastolo ostativo. Dal 2019 al 2022 fu segretaria della commissione Trasporti e seguì il digitale e le telecomunicazioni.",
+  "fonti": [
+   "cam-3091",
+   "cam-1951-a",
+   "cnit-bossio"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/vincenza-bruno-bossio-19570415",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "leonori",
+  "nome": "Marta",
+  "cognome": "Leonori",
+  "nascita": "1977-11-23",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal marzo all’agosto 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Lasciò la Camera dopo cinque mesi e fu assessora al Commercio di Roma.",
+  "biografia": "Restò deputata dal marzo all’agosto del 2013. Nella giunta di Ignazio Marino fu assessora al Turismo e al Commercio: avviò la digitalizzazione delle autorizzazioni, a partire dai tavolini all’aperto. “Digitalizzare significa tracciare”, spiegò più tardi. Nel febbraio del 2015 firmò un protocollo con commercianti e volontari per ripulire le strade dei negozi. Da consigliera regionale del Lazio fu prima firmataria di una proposta per tutelare le botteghe storiche.",
+  "fonti": [
+   "foglio-leonori",
+   "dire-leonori",
+   "italpress-leonori"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/marta-leonori-19771123",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "daga",
+  "nome": "Federica",
+  "cognome": "Daga",
+  "nascita": "1976-02-28",
+  "vivente": true,
+  "luogo": "Oristano",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Per due legislature lavorò a una legge sull’acqua pubblica.",
+  "biografia": "Impiegata, fu eletta nel Lazio. La proposta che portò alla Camera riprendeva quella popolare del 2007, sostenuta da più di 400mila firme, per affidare l’acqua ad aziende pubbliche. La presentò nella prima legislatura e di nuovo nella seconda; nel 2019 il testo superò il primo esame in commissione Ambiente, poi si fermò. Dal giugno del 2018 al 2022 fu segretaria di presidenza della Camera. Nel giugno del 2022 passò al gruppo Insieme per il futuro.",
+  "fonti": [
+   "cam-2212",
+   "affari-daga",
+   "fatto-daga"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/federica-daga-19760228",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martelli-giovanna",
+  "nome": "Giovanna",
+  "cognome": "Martelli",
+  "nascita": "1963-12-15",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, gruppo misto, Sinistra italiana, poi Articolo 1",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Fu consigliera del governo Renzi per le pari opportunità.",
+  "biografia": "Cresciuta in una famiglia operaia, si iscrisse al Partito comunista nel 1982 e nel 2007 partecipò alla nascita del Partito democratico. Era funzionaria comunale. Alla Camera arrivò passando dalle primarie. Fu consigliera del presidente del Consiglio Matteo Renzi per le pari opportunità: in un’intervista del luglio 2015 raccontò il piano nazionale contro la violenza, fondato sulla Convenzione di Istanbul. Nel novembre di quell’anno passò al gruppo misto. Dal marzo del 2017 guidò il gruppo di Articolo 1 nella commissione Lavoro.",
+  "fonti": [
+   "educando-martelli"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/giovanna-martelli-19631215",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pannarale",
+  "nome": "Annalisa",
+  "cognome": "Pannarale",
+  "nascita": "1976-03-13",
+  "vivente": true,
+  "luogo": "Triggiano",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, poi Sinistra italiana",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose una legge sul diritto allo studio universitario.",
+  "biografia": "Fu prima firmataria, nel gennaio del 2017, di una proposta sul diritto allo studio all’università. Si occupò anche del personale della scuola rimasto al lavoro dopo la riforma delle pensioni, il gruppo chiamato “Quota 96”: a una tavola rotonda a Roma chiese una legge apposita, da discutere subito. Dal novembre 2015 al febbraio 2017 fu vicepresidente del gruppo di Sinistra italiana.",
+  "fonti": [
+   "cam-pannarale",
+   "cam-4258",
+   "tds-pannarale"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
