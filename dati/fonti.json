@@ -11453,5 +11453,180 @@
   "titolo": "Adriana Galgano, scheda della deputata",
   "ente": "Camera dei deputati",
   "url": "https://www.camera.it/deputati/elenco/17-305692?tab=anagrafica"
+ },
+ "norm-33-2017": {
+  "titolo": "Legge 15 marzo 2017, n. 33",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-03-15;33"
+ },
+ "cam-3594": {
+  "titolo": "La legge sulla povertà, atto 3594",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3594"
+ },
+ "qs-poverta": {
+  "titolo": "La Camera approva il disegno di legge sulla povertà",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/ddl-povert-camera-approva-il-provvedimento-piazzoni-e-giacobbe-pd-reddito-inclusione-misura-nazionale-contro-povert/"
+ },
+ "uni-giuliani": {
+  "titolo": "Fabrizia Giuliani, profilo della docente",
+  "ente": "Sapienza Università di Roma",
+  "url": "https://corsidilaurea.uniroma1.it/it/lecturer/3514d03d0db2e5c90b0630b50d2319bf9c618d8093d63b94f88e5fe7"
+ },
+ "uni-giuliani-cv": {
+  "titolo": "Fabrizia Giuliani, curriculum",
+  "ente": "Sapienza Università di Roma",
+  "url": "https://web.uniroma1.it/trasparenza/sites/default/files/14-2361176-CVcoperto.pdf"
+ },
+ "fisp-giuliani": {
+  "titolo": "Fabrizia Giuliani, profilo (in inglese)",
+  "ente": "Federazione internazionale delle società di filosofia",
+  "url": "https://www.fisp.org/board/fabrizia-giuliani"
+ },
+ "stol-gebhard-1": {
+  "titolo": "Violenza sulle donne, le richieste di Renate Gebhard (in tedesco)",
+  "ente": "Stol.it",
+  "url": "https://www.stol.it/artikel/politik/gewalt-an-frauen-politische-strategie-gefordert"
+ },
+ "stol-gebhard-2": {
+  "titolo": "La convenzione di Istanbul, parla Renate Gebhard (in tedesco)",
+  "ente": "Stol.it",
+  "url": "https://www.stol.it/artikel/chronik/gebhard-gewalt-gegen-frauen-endlich-stoppen"
+ },
+ "fsa-bonaccorsi": {
+  "titolo": "Le nuove sottosegretarie alla Cultura",
+  "ente": "Finestre sull’Arte",
+  "url": "https://www.finestresullarte.info/politica/anna-laura-orrico-lorenza-bonaccorsi-nuove-sottosegretarie-cultura"
+ },
+ "foglio-bonaccorsi": {
+  "titolo": "Intervista a Lorenza Bonaccorsi",
+  "ente": "Il Foglio",
+  "url": "https://ilfoglio.it/attualita/2023/11/06/standard/un-logo-per-i-prodotti-delle-scuole-potrebbe-funzionare-davvero--97722"
+ },
+ "ad-mucci-1": {
+  "titolo": "Il diritto di accesso ai dati pubblici, intervento di Mara Mucci",
+  "ente": "Agenda Digitale",
+  "url": "https://www.agendadigitale.eu/cittadinanza-digitale/mucci-inserire-il-foia-nel-nuovo-disegno-di-legge-sulla-pa/"
+ },
+ "ad-mucci-2": {
+  "titolo": "La commissione d’inchiesta sul digitale, intervento di Mara Mucci",
+  "ente": "Agenda Digitale",
+  "url": "https://www.agendadigitale.eu/cittadinanza-digitale/mucci-sprechi-it-della-pa-la-commissione-di-inchiesta-parte-con-l-acceleratore/"
+ },
+ "cam-3150": {
+  "titolo": "Un’inchiesta sulla morte di Pasolini, atto 3150",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3150"
+ },
+ "fq-pasolini": {
+  "titolo": "La proposta di un’inchiesta parlamentare sulla morte di Pasolini",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2015/06/03/omicidio-pasolini-sel-chiede-una-commissione-parlamentare-dinchiesta/1743960/"
+ },
+ "fed-pellegrino": {
+  "titolo": "La bellezza nell’articolo 1 della Costituzione, pieghevole",
+  "ente": "Federculture",
+  "url": "https://federculture.it/wp-content/uploads/2015/03/pieghevole-1.pdf"
+ },
+ "cam-3564": {
+  "titolo": "Le piattaforme di condivisione, atto 3564",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3564"
+ },
+ "ad-tentori": {
+  "titolo": "Intervista a Veronica Tentori",
+  "ente": "Agenda Digitale",
+  "url": "https://www.agendadigitale.eu/smart-city/tentoripd-ecco-come-favoriamo-lo-sviluppo-della-sharing-economy/"
+ },
+ "cc-tentori": {
+  "titolo": "Regole per le piattaforme di condivisione, parla Veronica Tentori",
+  "ente": "CorCom",
+  "url": "https://www.corrierecomunicazioni.it/digital-economy/sharing-economy-tentori-regole-snelle-per-governare-airbnb--co/"
+ },
+ "qs-pini": {
+  "titolo": "La proposta di legge sui contraccettivi gratuiti",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=87108"
+ },
+ "post-pini": {
+  "titolo": "I contraccettivi gratuiti nella legge di bilancio",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2018/11/18/proposta-pd-contraccettivi-m5s/"
+ },
+ "qs-rostan": {
+  "titolo": "Aggressioni ai medici, la proposta di Michela Rostan",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/aggressioni-ai-medici-rostan-leu-presenta-proposta-di-legge-dare-ai-professionisti-lo-status-di-pubblico-ufficiale-per-fermarle/"
+ },
+ "cam-1986": {
+  "titolo": "Prevenzione e contrasto del bullismo, atto 1986",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=1986"
+ },
+ "ts-campana": {
+  "titolo": "Il bullismo a scuola, parla Micaela Campana",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/colpiti-il-33-degli-alunni-campana-pd-non-lasciamoli-soli"
+ },
+ "qs-campana": {
+  "titolo": "Cyberbullismo, parlano i relatori Beni e Campana",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=47706"
+ },
+ "cam-piazzoni": {
+  "titolo": "Ileana Cathia Piazzoni, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-306288?tab=anagrafica"
+ },
+ "st-giuliani": {
+  "titolo": "Fabrizia Giuliani, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/fabrizia-giuliani-19660722/atti"
+ },
+ "cam-gebhard": {
+  "titolo": "Renate Gebhard, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-305580?tab=anagrafica"
+ },
+ "st-gebhard": {
+  "titolo": "Renate Gebhard, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/renate-gebhard-19770502/atti"
+ },
+ "st-bonaccorsi": {
+  "titolo": "Lorenza Bonaccorsi, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/lorenza-bonaccorsi-19680720/atti"
+ },
+ "st-mucci": {
+  "titolo": "Mara Mucci, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/mara-mucci-19820705/atti"
+ },
+ "st-pellegrino": {
+  "titolo": "Serena Pellegrino, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/serena-pellegrino-19661111/atti"
+ },
+ "st-tentori": {
+  "titolo": "Veronica Tentori, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/veronica-tentori-19850122/atti"
+ },
+ "st-pini": {
+  "titolo": "Giuditta Pini, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/giuditta-pini-19840927/atti"
+ },
+ "st-rostan": {
+  "titolo": "Michela Rostan, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/michela-rostan-19820125/atti"
+ },
+ "st-campana": {
+  "titolo": "Micaela Campana, proposte presentate",
+  "ente": "Portale storico della Camera dei deputati",
+  "url": "https://storia.camera.it/deputato/micaela-campana-19771011/atti"
  }
 }

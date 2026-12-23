@@ -25648,5 +25648,277 @@
   "camera": "https://storia.camera.it/deputato/patrizia-terzoni-19821005",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "piazzoni",
+  "nome": "Ileana Cathia",
+  "cognome": "Piazzoni",
+  "nascita": "1972-11-22",
+  "vivente": true,
+  "luogo": "Oggiono",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, poi Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Fu relatrice della legge che introdusse il reddito di inclusione.",
+  "biografia": "Laureata in scienze dell’amministrazione, lavorava come impiegata e fu eletta nel Lazio. Alla Camera rimase per tutta la legislatura nella commissione Affari sociali, dal 2015 come segretaria. Con Anna Giacobbe fu relatrice del disegno di legge contro la povertà, approvato dalla Camera il 14 luglio 2016 e diventato legge nel marzo 2017. Prevedeva un aiuto economico insieme a un progetto per ogni famiglia, seguito dai comuni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-3594",
+   "norm-33-2017",
+   "qs-poverta",
+   "cam-piazzoni"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giuliani-fabrizia",
+  "nome": "Fabrizia",
+  "cognome": "Giuliani",
+  "nascita": "1966-07-22",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Fu relatrice della legge che ratificò la convenzione di Istanbul.",
+  "biografia": "Insegna filosofia del linguaggio e studi di genere alla Sapienza dal 2007. Alla Camera lavorò nella commissione Giustizia. Nel 2013 fu relatrice della ratifica della convenzione di Istanbul, il trattato europeo contro la violenza sulle donne. Due anni dopo propose un servizio che unisse cure mediche e assistenza legale per chi subisce violenza. Dal 2022 coordina il comitato tecnico-scientifico dell’Osservatorio nazionale sulla violenza contro le donne.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "uni-giuliani",
+   "uni-giuliani-cv",
+   "fisp-giuliani",
+   "st-giuliani"
+  ],
+  "camera": "https://storia.camera.it/deputato/fabrizia-giuliani-19660722",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gebhard",
+  "nome": "Renate",
+  "cognome": "Gebhard",
+  "nascita": "1977-05-02",
+  "vivente": true,
+  "luogo": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2013",
+  "gruppo": "Südtiroler Volkspartei, nel Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata di Bolzano, è nella commissione d’inchiesta sul femminicidio.",
+  "biografia": "Laureata in giurisprudenza, guida il movimento femminile del suo partito in Alto Adige. Nelle prime legislature propose leggi sul cognome dei figli, sulla pensione delle madri che lavorano e sull’anticipo dell’assegno di mantenimento per i figli. Chiese anche il riconoscimento della lingua dei segni. Dal 2023 fa parte della commissione d’inchiesta sul femminicidio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "stol-gebhard-1",
+   "stol-gebhard-2",
+   "cam-gebhard",
+   "st-gebhard"
+  ],
+  "camera": "https://storia.camera.it/deputato/renate-gebhard-19770502",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonaccorsi",
+  "nome": "Lorenza",
+  "cognome": "Bonaccorsi",
+  "nascita": "1968-07-20",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Governo",
+   "Assessora"
+  ],
+  "sintesi": "Sottosegretaria alla Cultura e al turismo, poi presidente del I Municipio di Roma.",
+  "biografia": "Diresse la comunicazione dell’Auditorium Parco della Musica dal 2001 al 2006 e lavorò al ministero delle Comunicazioni e alla Regione Lazio. Da deputata propose nuove regole sui diritti televisivi dello sport. Dopo il mandato fu assessora regionale al Turismo. Nel settembre 2019 entrò nel secondo governo Conte come sottosegretaria alla Cultura e al turismo. In seguito diventò presidente del I Municipio, quello del centro storico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "fsa-bonaccorsi",
+   "gov-conte2",
+   "foglio-bonaccorsi",
+   "st-bonaccorsi"
+  ],
+  "camera": "https://storia.camera.it/deputato/lorenza-bonaccorsi-19680720",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mucci",
+  "nome": "Mara",
+  "cognome": "Mucci",
+  "nascita": "1982-07-05",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Civici e Innovatori",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Informatica, fu vicepresidente dell’inchiesta sul digitale negli uffici pubblici.",
+  "biografia": "Laureata in informatica, lavorava come consulente. Alla Camera chiese che i cittadini potessero consultare i dati e i documenti della pubblica amministrazione. Dal novembre 2016 fu vicepresidente della commissione d’inchiesta sulla digitalizzazione degli uffici pubblici. Propose leggi sulla maternità delle lavoratrici autonome, sulla parità nello sport professionistico e sulla presenza di donne e uomini nei consigli regionali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ad-mucci-1",
+   "ad-mucci-2",
+   "st-mucci"
+  ],
+  "camera": "https://storia.camera.it/deputato/mara-mucci-19820705",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pellegrino",
+  "nome": "Serena",
+  "cognome": "Pellegrino",
+  "nascita": "1966-11-11",
+  "vivente": true,
+  "luogo": "Lecce",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, poi Sinistra Italiana",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Architetta, propose di scrivere la parola “bellezza” nella Costituzione.",
+  "biografia": "Alla Camera fu vicepresidente della commissione Ambiente dal luglio 2015 alla fine della legislatura. Nel maggio 2014 presentò una modifica all’articolo 1 della Costituzione, perché la Repubblica riconoscesse la bellezza come parte dell’identità nazionale. L’anno dopo fu prima firmataria della proposta di un’inchiesta parlamentare sulla morte di Pier Paolo Pasolini. Chiese anche di insegnare la Costituzione nelle scuole e di punire i reati contro l’ambiente.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "fed-pellegrino",
+   "cam-3150",
+   "fq-pasolini",
+   "st-pellegrino"
+  ],
+  "camera": "https://storia.camera.it/deputato/serena-pellegrino-19661111",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tentori",
+  "nome": "Veronica",
+  "cognome": "Tentori",
+  "nascita": "1985-01-22",
+  "vivente": true,
+  "luogo": "Oggiono",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Scrisse una proposta di legge sulle piattaforme di condivisione.",
+  "biografia": "Laureata in architettura, era istruttrice tecnica. Nel gennaio 2016 presentò con altri deputati una proposta di regole per le piattaforme digitali con cui si condividono beni e servizi. Prevedeva un registro tenuto dall’autorità per la concorrenza e pagamenti elettronici. Altre sue proposte riguardavano il diritto di accesso a internet nella Costituzione e l’educazione di genere a scuola.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-3564",
+   "ad-tentori",
+   "cc-tentori",
+   "st-tentori"
+  ],
+  "camera": "https://storia.camera.it/deputato/veronica-tentori-19850122",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pini",
+  "nome": "Giuditta",
+  "cognome": "Pini",
+  "nascita": "1984-09-27",
+  "vivente": true,
+  "luogo": "Carpi",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose la distribuzione gratuita dei contraccettivi.",
+  "biografia": "Laureata in mediazione linguistica e culturale, entrò alla Camera a 28 anni. La sua proposta prevedeva preservativi gratuiti per chi ha meno di 26 anni o un reddito basso, e contraccettivi senza spesa in farmacia. Ne presentò altre sul congedo di paternità obbligatorio, sul voto di chi studia lontano da casa e sulle pari opportunità nello sport professionistico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "qs-pini",
+   "post-pini",
+   "st-pini"
+  ],
+  "camera": "https://storia.camera.it/deputato/giuditta-pini-19840927",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rostan",
+  "nome": "Michela",
+  "cognome": "Rostan",
+  "nascita": "1982-01-25",
+  "vivente": true,
+  "luogo": "Polla",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico, poi Liberi e Uguali e Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese più tutele per il personale sanitario aggredito.",
+  "biografia": "Avvocata civilista, dal giugno 2018 all’ottobre 2022 fu vicepresidente della commissione Affari sociali. Propose di riconoscere come pubblici ufficiali i medici e il personale sanitario in servizio, per proteggerli dalle aggressioni. Altre sue proposte riguardavano la fibromialgia, la sindrome di Ménière e una giornata nazionale dedicata alle terre dei fuochi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "qs-rostan",
+   "st-rostan"
+  ],
+  "camera": "https://storia.camera.it/deputato/michela-rostan-19820125",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "campana",
+  "nome": "Micaela",
+  "cognome": "Campana",
+  "nascita": "1977-10-11",
+  "vivente": true,
+  "luogo": "Cisternino",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Presentò una delle proposte da cui nacque il testo della Camera sul cyberbullismo.",
+  "biografia": "Nel gennaio 2014 presentò una proposta per prevenire e contrastare il bullismo, anche in rete. Quando la Camera discusse la legge sul cyberbullismo, nel 2016, ne fu relatrice per la commissione Giustizia. Propose anche di dare ai figli adottati più informazioni sulle proprie origini, di rafforzare l’amministrazione di sostegno e di creare una commissione parlamentare per le pari opportunità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-1986",
+   "ts-campana",
+   "qs-campana",
+   "st-campana"
+  ],
+  "camera": "https://storia.camera.it/deputato/micaela-campana-19771011",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
