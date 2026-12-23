@@ -28027,7 +28027,7 @@
    "Deputata"
   ],
   "sintesi": "Chiese di ratificare la Carta europea delle lingue regionali o minoritarie.",
-  "biografia": "Laureata in Scienze politiche, fu segretaria della commissione per le politiche europee fino all’aprile 2015. Nell’ottobre 2013 presentò il testo per ratificare la Carta europea delle lingue regionali o minoritarie, firmata a Strasburgo nel 1992. Due anni dopo propose regole per chi rappresenta interessi particolari davanti alle istituzioni. Espulsa dal Movimento 5 Stelle nel novembre 2014, contestò la procedura; passò a Scelta Civica e nel 2016 al Partito Democratico.",
+  "biografia": "Laureata in Scienze politiche, fu segretaria della commissione per le politiche europee fino all’aprile 2015. Nell’ottobre 2013 presentò il testo per ratificare la Carta europea delle lingue regionali o minoritarie, firmata a Strasburgo nel 1992. Due anni dopo propose regole per chi rappresenta interessi particolari davanti alle istituzioni. Dal Movimento 5 Stelle passò nel 2014 al Gruppo misto, poi a Scelta Civica e nel 2016 al Partito Democratico.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-17-pinna",
@@ -29100,6 +29100,1204 @@
    "ddl-52665",
    "ddl-52949",
    "ddl-50992"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "abate",
+  "nome": "Rosa Silvana",
+  "cognome": "Abate",
+  "nascita": "1963-12-11",
+  "vivente": true,
+  "luogo": "Corigliano Calabro",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Portò in Senato la crisi delle clementine della piana di Sibari.",
+  "biografia": "Avvocata, lavorò in Commissione Agricoltura dal primo all’ultimo giorno della legislatura. Nell’ottobre 2019 presentò un disegno di legge per rendere trasparenti i prezzi degli agrumi e calcolare quanto costa davvero produrre la frutta, contributi dei lavoratori compresi. Un anno dopo intervenne sulla crisi delle clementine, vendute a meno di quanto costava raccoglierle, e ne parlò con la ministra Bellanova. Nel 2021 propose una Giornata nazionale per i pescatori morti in mare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32576",
+   "fj-abate",
+   "cl-abate",
+   "ddl-52469",
+   "ddl-54158"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "accoto",
+  "nome": "Rossella",
+  "cognome": "Accoto",
+  "nascita": "1969-10-13",
+  "vivente": true,
+  "luogo": "Brindisi",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Impiegata pubblica, fu sottosegretaria al Lavoro nel governo Draghi.",
+  "biografia": "Laureata in Scienze economiche e bancarie, lavorava nella pubblica amministrazione e seguiva progetti di formazione pagati con fondi europei. In Senato entrò nella Commissione Bilancio. Dal 2021 al 2022 fu sottosegretaria al Lavoro e alle politiche sociali. Pochi giorni prima della nomina aveva presentato un disegno di legge sul calcolo delle pensioni contributive; uno precedente riguardava il referendum per cambiare i confini delle Regioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32577",
+   "tre-accoto",
+   "lav-accoto",
+   "ddl-53736",
+   "ddl-52995"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castellone",
+  "nome": "Maria Domenica",
+  "cognome": "Castellone",
+  "nascita": "1975-04-03",
+  "vivente": true,
+  "luogo": "Villaricca",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Ricercatrice sui tumori, ha dato all’Italia la rete dei registri oncologici.",
+  "biografia": "Medica, dal 2006 è ricercatrice del Consiglio nazionale delle ricerche a Napoli; prima aveva lavorato tre anni in un laboratorio pubblico di Bethesda, negli Stati Uniti. Quattro mesi dopo l’elezione presentò il suo primo disegno di legge: una rete nazionale dei registri che contano i malati di tumore. Diventò legge nel marzo 2019. Ha guidato il suo gruppo dal novembre 2021 e dall’ottobre 2022 è vicepresidente del Senato. Ha proposto anche una riforma del 118.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32600",
+   "ai-castellone",
+   "opo-castellone",
+   "ddl-50920",
+   "ddl-52766",
+   "ddl-55285"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "drago",
+  "nome": "Tiziana Carmela Rosaria",
+  "cognome": "Drago",
+  "nascita": "1969-07-16",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Fratelli d’Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante e pedagogista, si occupò di sostegni alle famiglie.",
+  "biografia": "Insegnante catanese, fu eletta nel collegio di Acireale. Tra il 2019 e il 2021 presentò quattro disegni di legge su aiuti alle famiglie e indicatore Isee, che serve a stabilire chi ha diritto alle agevolazioni. Altri testi riguardavano i disturbi dell’apprendimento e il compenso dei professionisti. Nell’ottobre 2020 passò al Gruppo misto e nel marzo 2021 a Fratelli d’Italia, dove disse di trovare ascolto su famiglia, scuola e Mezzogiorno. Nell’ottobre 2022, a fine legislatura, annunciò l’uscita dal partito.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32623",
+   "ct-drago",
+   "ls-drago",
+   "ddl-52718",
+   "ddl-51926",
+   "ddl-51790"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gallicchio",
+  "nome": "Agnese",
+  "cognome": "Gallicchio",
+  "nascita": "1965-08-16",
+  "vivente": true,
+  "luogo": "Potenza",
+  "regione": "Basilicata",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Di Potenza, lavorò alla legge di bilancio e tenne i conti del suo gruppo.",
+  "biografia": "Impiegata, dal luglio 2018 sedette in Commissione Bilancio e nella Giunta delle elezioni. Nel marzo 2020, durante la prima chiusura per la pandemia, spiegò ai Comuni lucani come sarebbero stati divisi i 4,6 milioni destinati ai buoni spesa. Il suo disegno di legge modificava il codice della Corte dei conti. Dal novembre 2021 fu tesoriera dei senatori del Movimento 5 Stelle.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32638",
+   "sl-gallicchio",
+   "ddl-51311"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "l-abbate",
+  "nome": "Patty",
+  "cognome": "L’Abbate",
+  "nascita": "1966-05-02",
+  "vivente": true,
+  "luogo": "Polignano a Mare",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2018 al 2022; Camera, dal 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Economista dell’ambiente, propose di metterne la tutela nella Costituzione.",
+  "biografia": "Si definisce economista ecologica e ha scritto un manuale, uscito nel 2020, per gli studenti che si avvicinano a questa materia. In Commissione Ambiente presentò disegni di legge sui rifiuti di plastica, sul riuso degli oggetti e sull’acqua piovana. Nel novembre 2019 chiese di modificare gli articoli 9 e 41 della Costituzione a favore dell’ambiente: il testo fu unito ad altri e approvato dal Senato nel giugno 2021. Dal 2022 è deputata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32647",
+   "aa-labbate",
+   "bl-labbate",
+   "cam-19-labbate",
+   "ddl-52565",
+   "ddl-51437",
+   "ddl-51327",
+   "ddl-50157"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "modena",
+  "nome": "Fiammetta",
+  "cognome": "Modena",
+  "nascita": "1965-06-20",
+  "vivente": true,
+  "luogo": "Perugia",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Fece finanziare le celebrazioni per i cinquecento anni del Perugino.",
+  "biografia": "Avvocata, seguì i lavori della Commissione Giustizia e dal 2021 anche quelli della Commissione Bilancio. In quella sede, nel dicembre 2021, passò il suo emendamento che destinava un milione di euro al quinto centenario della morte del Perugino: l’aveva preparato con il Comune di Perugia, la Regione e la Galleria nazionale dell’Umbria. Propose anche norme sui praticanti avvocati e sui lavoratori domestici.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32671",
+   "u24-modena",
+   "tt-modena",
+   "ddl-54485",
+   "ddl-53581",
+   "ddl-53306"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pacifico",
+  "nome": "Marinella",
+  "cognome": "Pacifico",
+  "nascita": "1962-03-06",
+  "vivente": true,
+  "luogo": "Latina",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Seguì i rapporti con la Tunisia e gli italiani che vi persero le terre.",
+  "biografia": "Insegnante, lavorò in Commissione Esteri per tutta la legislatura e guidò il gruppo di amicizia tra i parlamenti di Italia e Tunisia. Nel 2020 presentò un disegno di legge per risarcire gli agricoltori italiani a cui lo Stato tunisino aveva espropriato i poderi: la definì una questione di giustizia e di dignità. Fu sua anche la proposta, approvata nel 2019, sull’accordo con la forza multinazionale di pace che ha sede a Roma.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32678",
+   "vny-pacifico",
+   "ddl-53366",
+   "ddl-51736"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pergreffi",
+  "nome": "Simona",
+  "cognome": "Pergreffi",
+  "nascita": "1971-10-24",
+  "vivente": true,
+  "luogo": "Seriate",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "Architetta, fu sindaca di Azzano San Paolo per dieci anni.",
+  "biografia": "«Non ero mai stata neppure in un consiglio comunale», raccontò salutando Azzano San Paolo, il paese bergamasco che aveva amministrato per dieci anni da sindaca. Lasciò il Consiglio nel 2021 per fare posto a un giovane. In Senato, da architetta, seguì i Lavori pubblici. Dopo il crollo del ponte Morandi propose un libretto che raccontasse la vita di ogni infrastruttura; un altro testo riguardava le vittime del dovere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32686",
+   "bn-pergreffi",
+   "ddl-50597",
+   "ddl-51009"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piarulli",
+  "nome": "Angela Anna Bruna",
+  "cognome": "Piarulli",
+  "nascita": "1968-08-03",
+  "vivente": true,
+  "luogo": "Matera",
+  "regione": "Basilicata",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Direttrice del carcere di Trani, guidò l’inchiesta sulla comunità Il Forteto.",
+  "biografia": "Aveva diretto il carcere di Trani prima di essere eletta. Il 6 febbraio 2020 diventò presidente della commissione d’inchiesta sul Forteto, la comunità toscana finita al centro di processi per abusi sessuali. Porta la sua firma la legge che nel dicembre 2021 diede più tempo ai lavori. Propose attività sportive negli istituti penali per minorenni e norme sulla giustizia riparativa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32689",
+   "fq-piarulli",
+   "ddl-54572",
+   "ddl-50988",
+   "ddl-54166"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ronzulli",
+  "nome": "Licia",
+  "cognome": "Ronzulli",
+  "nascita": "1975-09-14",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Infermiera, è stata deputata europea e poi vicepresidente del Senato.",
+  "biografia": "Cominciò a lavorare come infermiera e coordinò le professioni sanitarie di un istituto milanese. Per anni partì volontaria per il Bangladesh con un gruppo di chirurghi che opera i bambini. Nel 2009 fu eletta al Parlamento europeo. In Senato dal 2018, ha presieduto la commissione per l’infanzia e proposto norme sull’affido condiviso e sul bullismo. Il 23 novembre 2023, dopo un anno da capogruppo, è stata eletta vicepresidente dell’assemblea con 102 voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32707",
+   "bo-ronzulli",
+   "s24-ronzulli",
+   "ddl-51630",
+   "ddl-52825",
+   "ddl-57876"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "russo-loredana",
+  "nome": "Loredana",
+  "cognome": "Russo",
+  "nascita": "1962-03-07",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante e musicista, propose di riordinare gli studi artistici e musicali.",
+  "biografia": "Dirigeva cori e ha portato molti ragazzi verso la musica, prima come insegnante e poi con le associazioni. Candidata nel collegio di Bagheria e delle Madonie, in Senato restò in Commissione Istruzione per tutta la legislatura. Il suo disegno di legge più importante, del novembre 2020, voleva dare un ordine nuovo allo studio dell’arte, della musica e della danza. Si occupò anche della lotta al randagismo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32709",
+   "es-russo",
+   "ddl-53480",
+   "ddl-54884"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "unterberger",
+  "nome": "Julia",
+  "cognome": "Unterberger",
+  "nascita": "1962-09-05",
+  "vivente": true,
+  "luogo": "Merano",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Per le Autonomie (Südtiroler Volkspartei)",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Avvocata sudtirolese, guida dal 2018 il gruppo delle autonomie.",
+  "biografia": "Era stata presidente del Consiglio provinciale di Bolzano. Da quando è in Senato presiede il gruppo che riunisce le minoranze linguistiche e le autonomie. Il giorno del suo arrivo depositò una decina di disegni di legge: tra questi la pensione per le madri lavoratrici e l’assegno di mantenimento anticipato dallo Stato ai figli. Ad aprile ne aggiunse uno sul cognome materno. La sua proposta sulla tutela degli animali è confluita nella legge del 2025.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32727",
+   "yt-unterberger",
+   "ddl-48616",
+   "ddl-48622",
+   "ddl-49437",
+   "ddl-55187"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vono",
+  "nome": "Gelsomina",
+  "cognome": "Vono",
+  "nascita": "1969-03-14",
+  "vivente": true,
+  "luogo": "Catanzaro",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva e Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante e avvocata, si occupò delle strade della Calabria.",
+  "biografia": "Vinse il collegio di Catanzaro e Vibo Valentia. Nel primo anno fu segretaria della commissione d’inchiesta sul femminicidio. Passata ai Lavori pubblici, ne fu vicepresidente dal luglio 2020 al gennaio 2022: seguiva la statale 106, la Trasversale delle Serre e il progetto di una nuova strada tra Catanzaro e Crotone. Propose norme sulla sicurezza degli edifici scolastici e, nel maggio 2022, sulla costruzione del ponte sullo Stretto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32731",
+   "st-vono",
+   "op-vono",
+   "ddl-52788",
+   "ddl-55009"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "botto",
+  "nome": "Elena",
+  "cognome": "Botto",
+  "nascita": "1974-11-13",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose di intitolare più strade alle donne.",
+  "biografia": "Lavorava nelle pubbliche relazioni. Nell’aprile 2021 depositò un disegno di legge sulla toponomastica femminile, per cambiare la norma del 1927 che regola i nomi delle vie. Fu anche tra le prime in Parlamento a chiedere regole chiare sulle criptovalute: alla fine dello stesso anno il Senato approvò un suo ordine del giorno, seguito nel marzo 2022 da una proposta sulle tasse e sui controlli antiriciclaggio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32592",
+   "cs-botto",
+   "blu-botto",
+   "ddl-53897",
+   "ddl-54882"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cantu",
+  "nome": "Maria Cristina",
+  "cognome": "Cantù",
+  "nascita": "1964-12-21",
+  "vivente": true,
+  "luogo": "Varese",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Ha voluto una giornata nazionale per la prevenzione veterinaria.",
+  "biografia": "Dirigente, dal 2018 è quasi senza interruzione vicepresidente della commissione che si occupa di sanità. Ha presentato oltre venti disegni di legge, dalla fibromialgia alla formazione dei medici specialisti. Uno è diventato legge nell’aprile 2025: il 25 gennaio di ogni anno si celebra la prevenzione veterinaria, perché la salute degli animali e quella delle persone sono legate. La data ricorda la nascita dell’Organizzazione mondiale della sanità animale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32598",
+   "anmvi-cantu",
+   "ddl-57313",
+   "ddl-56477",
+   "ddl-51382"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "conzatti",
+  "nome": "Donatella",
+  "cognome": "Conzatti",
+  "nascita": "1974-02-20",
+  "vivente": true,
+  "luogo": "Rovereto",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Commercialista, lavorò sui centri per gli uomini che commettono violenza.",
+  "biografia": "Cominciò nel 2010 nella comunità di valle della Vallagarina, con una lista civica. Eletta nel collegio di Rovereto, fu vicepresidente e poi segretaria dell’inchiesta sul femminicidio. Con Alessandra Maiorino scrisse la relazione sugli uomini maltrattanti, approvata all’unanimità dopo due anni di audizioni: chiedeva di dare regole e mezzi ai centri che li rieducano. Propose leggi sulle molestie nei luoghi di lavoro, sul mobbing e sullo sport professionistico femminile.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32605",
+   "dol-conzatti",
+   "adg-conzatti",
+   "ddl-54351",
+   "ddl-51908",
+   "ddl-49803"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "corrado",
+  "nome": "Margherita",
+  "cognome": "Corrado",
+  "nascita": "1969-05-11",
+  "vivente": true,
+  "luogo": "Crotone",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Archeologa, presentò oltre duecento interrogazioni sui beni culturali.",
+  "biografia": "Per oltre vent’anni aveva collaborato con la Soprintendenza della Calabria, dirigendo scavi in tutta la regione. A Crotone si era opposta al cemento nel parco archeologico di Capo Colonna e a un villaggio turistico sulla costa. In Senato, dalla Commissione Istruzione, rivolse al ministro più di duecento interrogazioni su scavi, restauri e musei, che poi raccolse in un libro. Nel 2021 si candidò a sindaca di Roma con una lista civica. Propose più ore di storia dell’arte a scuola.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32607",
+   "qn-corrado",
+   "sl-corrado",
+   "rt-corrado",
+   "ddl-50169",
+   "ddl-54121"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "granato",
+  "nome": "Bianca Laura",
+  "cognome": "Granato",
+  "nascita": "1970-08-31",
+  "vivente": true,
+  "luogo": "Catanzaro",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante, propose di abolire la chiamata diretta dei docenti.",
+  "biografia": "Insegnava a Catanzaro. Il 18 luglio 2019 il Senato approvò il suo disegno di legge sulla scuola con 146 voti favorevoli, 66 contrari e 9 astenuti: cancellava gli ambiti territoriali e il potere dei presidi di scegliere gli insegnanti in base al curriculum. Il testo passò poi alla Camera. Presentò altre proposte sull’alternanza tra scuola e lavoro, sulle scuole paritarie e sugli animali domestici nei condomini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32641",
+   "ts-granato",
+   "ddl-50447",
+   "ddl-50239",
+   "ddl-50935"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "guidolin",
+  "nome": "Barbara",
+  "cognome": "Guidolin",
+  "nascita": "1975-09-21",
+  "vivente": true,
+  "luogo": "Bassano del Grappa",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Operatrice sociosanitaria, porta in Senato i problemi di chi assiste.",
+  "biografia": "Faceva l’operatrice sociosanitaria. Appena eletta chiese che il suo mestiere fosse riconosciuto tra quelli usuranti, così da permettere la pensione anticipata; nel 2021 estese la proposta agli infermieri. Fu vicepresidente dell’inchiesta sulle condizioni di lavoro. Nel secondo mandato ha presentato disegni di legge su chi si prende cura di un familiare e sull’inquinamento da Pfas.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32644",
+   "n24-guidolin",
+   "si-guidolin",
+   "ddl-50921",
+   "ddl-54335",
+   "ddl-55318",
+   "ddl-55710"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "leone-cinzia",
+  "nome": "Cinzia",
+  "cognome": "Leone",
+  "nascita": "1976-10-24",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose di insegnare a scuola a riconoscere le emozioni.",
+  "biografia": "Laureata in economia, fu vicepresidente dell’inchiesta sul femminicidio dal 2019 al 2022. Da quel lavoro nacque la sua proposta sull’educazione emozionale: una “grammatica delle emozioni” dentro tutte le materie, dalla scuola dell’infanzia alle superiori. L’esame in commissione cominciò nel marzo 2022. Il suo disegno di legge sui defibrillatori fu assorbito nella legge del 2021; un altro riguardava il linguaggio sessista nei giornali e in televisione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32652",
+   "ts-leone",
+   "ddl-52590",
+   "ddl-50948",
+   "ddl-52750"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lonardo",
+  "nome": "Alessandrina",
+  "cognome": "Lonardo",
+  "nascita": "1953-03-09",
+  "vivente": true,
+  "luogo": "Ceppaloni",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Chiese di riformare l’esame per diventare avvocati.",
+  "biografia": "Quando la pandemia fermò le prove di abilitazione, prese le parti dei praticanti avvocati: nel maggio 2020 presentò un emendamento per loro e a luglio un disegno di legge di riforma dell’esame, che giudicava superato. Imprenditrice, lavorò in Commissione Agricoltura e nell’Antimafia. Tra le sue proposte ci sono pene più severe per la violenza di genere e gli atti persecutori, aiuti ai piccoli Comuni e nuove norme contro il bullismo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-4741",
+   "ntr-lonardo",
+   "a24-lonardo",
+   "ddl-53214",
+   "ddl-51499",
+   "ddl-52233",
+   "ddl-52831"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lupo-giulia",
+  "nome": "Giulia",
+  "cognome": "Lupo",
+  "nascita": "1977-08-19",
+  "vivente": true,
+  "luogo": "Ragusa",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Assistente di volo, propose una riforma del trasporto aereo.",
+  "biografia": "Aveva volato con Alitalia e rappresentato i colleghi di Milano nel sindacato di base. In Senato seguì i Lavori pubblici e i trasporti; dal luglio 2020 fu segretaria della commissione. Il suo disegno di legge, discusso a partire dal 2019, voleva rivedere le concessioni degli aeroporti, gli accordi con le compagnie a basso costo e i contratti di chi lavora a bordo. Nel 2021 ne presentò uno sui poteri di Roma capitale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32656",
+   "bs-lupo",
+   "fo-lupo",
+   "ddl-50349",
+   "ddl-53747"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "maiorino",
+  "nome": "Alessandra",
+  "cognome": "Maiorino",
+  "nascita": "1974-07-24",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante, chiese che anche le atlete potessero essere professioniste.",
+  "biografia": "In Italia le sportive erano tutte dilettanti per legge. Nel novembre 2018 propose di vietare alle federazioni ogni discriminazione tra uomini e donne nel riconoscere la qualifica di professionista. Con Donatella Conzatti firmò la relazione del Senato sugli uomini che maltrattano. È stata a lungo vicepresidente vicaria del suo gruppo. Tra le altre proposte: il cognome dei figli, il congedo di maternità e paternità e la tutela degli animali, confluita nella legge del 2025.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32658",
+   "ao-maiorino",
+   "opo-maiorino",
+   "dol-conzatti",
+   "ddl-51010",
+   "ddl-55307",
+   "ddl-57704",
+   "ddl-57859"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mantovani",
+  "nome": "Maria Laura",
+  "cognome": "Mantovani",
+  "nascita": "1965-08-11",
+  "vivente": true,
+  "luogo": "Carpi",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Esperta di informatica, propose una rete unica per tutte le scuole.",
+  "biografia": "Lavorava ai sistemi informatici di un’università. Nel marzo 2021, dopo un anno di lezioni a distanza, presentò il disegno di legge su Unire, una rete pubblica per collegare le scuole di tutta Italia: voleva connessioni uguali da nord a sud e dati dei ragazzi non più raccolti da aziende private. Propose anche prestiti d’onore per chi studia materie scientifiche. Fu segretaria della Commissione Affari costituzionali fino al luglio 2020.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32662",
+   "cc-mantovani",
+   "ip-mantovani",
+   "ddl-53821",
+   "ddl-53169",
+   "ddl-52491"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marin-raffaella",
+  "nome": "Raffaella Fiormaria",
+  "cognome": "Marin",
+  "nascita": "1960-12-19",
+  "vivente": true,
+  "luogo": "Grado",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Psicologa, propose l’infermiere di famiglia e il bonus per le cure psicologiche.",
+  "biografia": "Per tutta la legislatura fu in Commissione Sanità, di cui era stata segretaria fino al luglio 2020. Un suo disegno di legge voleva portare gli infermieri nelle case, un altro riscriveva gli articoli della riforma sanitaria del 1978 sui trattamenti obbligatori e fu discusso da chi lavora nella salute mentale. Con parlamentari di quasi tutti i gruppi firmò la proposta di un contributo per chi non può pagarsi lo psicologo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32664",
+   "ss-marin",
+   "au-marin",
+   "ddl-51925",
+   "ddl-50182"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "masini-barbara",
+  "nome": "Barbara",
+  "cognome": "Masini",
+  "nascita": "1974-01-22",
+  "vivente": true,
+  "luogo": "Pistoia",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose meno tasse sugli strumenti musicali e un fondo per le città termali.",
+  "biografia": "Disegnava siti e materiali grafici. Nel 2021 la Commissione Finanze cominciò a esaminare il suo disegno di legge per portare al 4 per cento l’Iva su strumenti musicali e accessori, come per i libri e i giornali. Nello stesso anno fu approvato un suo emendamento che aumentava il fondo per le terme, un settore che voleva sostenere in modo stabile. Aveva chiesto anche uno psicologo in ogni scuola.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32666",
+   "cult-masini",
+   "cult-masini-2",
+   "ddl-53950",
+   "ddl-53233",
+   "ddl-53017"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "matrisciano",
+  "nome": "Susy",
+  "cognome": "Matrisciano",
+  "nascita": "1975-08-30",
+  "vivente": true,
+  "luogo": "Pomigliano d’Arco",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Guidò la Commissione Lavoro del Senato dal 2020 al 2022.",
+  "biografia": "Si occupava di risorse umane. Nel febbraio 2020 prese il posto di Nunzia Catalfo, diventata ministra, alla presidenza della Commissione Lavoro. Dopo la morte di due tirocinanti fece partire un’indagine su come i giovani entrano nel mondo del lavoro: la prima tappa fu Alessandria, nel maggio 2022, con la visita a una fabbrica di pneumatici. Sostenne la creazione di una procura nazionale contro gli infortuni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32667",
+   "s24-matrisciano",
+   "rg-matrisciano",
+   "rg-matrisciano-2",
+   "ddl-53078"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "naturale",
+  "nome": "Gisella",
+  "cognome": "Naturale",
+  "nascita": "1969-06-03",
+  "vivente": true,
+  "luogo": "San Giovanni Rotondo",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Si occupa di grano, olio e agricoltura della Capitanata.",
+  "biografia": "Insegnante, segue l’agricoltura dal primo mandato ed è stata vicepresidente della commissione fino al giugno 2025. Quando è nata la commissione nazionale che fissa il prezzo del grano duro, ha chiesto che avesse sede a Foggia. All’olio d’oliva ha dedicato molti disegni di legge: vuole un piano nazionale, un marchio di qualità e lezioni nelle scuole. Altri testi riguardano il pane, la pesca in allevamento e chi lavora con i cani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32673",
+   "trm-naturale",
+   "fr-naturale",
+   "ddl-59282",
+   "ddl-60676",
+   "ddl-56788"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nisini",
+  "nome": "Tiziana",
+  "cognome": "Nisini",
+  "nascita": "1975-10-18",
+  "vivente": true,
+  "luogo": "Pavia",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018 al 2022; Camera, dal 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Deputata",
+   "Governo",
+   "Assessora"
+  ],
+  "sintesi": "Da assessora ad Arezzo a sottosegretaria al Lavoro.",
+  "biografia": "Nel 2015 diventò assessora ad Arezzo, con le deleghe alla casa, ai giovani e alle pari opportunità. Tre anni dopo entrò in Senato, dove fece parte della Commissione Lavoro. Dal 2021 al 2022 fu sottosegretaria al Lavoro nel governo Draghi. Eletta alla Camera nel 2022, è vicepresidente della Commissione Lavoro. Il suo disegno di legge del 2020 modificava le norme sui taxi e sul noleggio con conducente.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32750",
+   "tre-nisini",
+   "opo-nisini",
+   "ddl-52814"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nocerino",
+  "nome": "Simona Nunzia",
+  "cognome": "Nocerino",
+  "nascita": "1968-07-07",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Scrisse la proposta di legge su chi assiste un familiare malato.",
+  "biografia": "Impiegata, dedicò entrambi i suoi disegni di legge ai caregiver, le persone che curano gratis un parente non autosufficiente. Il secondo, dell’agosto 2019, prevedeva in undici articoli i contributi per la pensione, la nomina da parte dell’assistito e alcune agevolazioni. La Commissione Lavoro lo discusse a lungo; le audizioni furono interrotte all’inizio della pandemia. Dal 2021 lavorò in Commissione Esteri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32674",
+   "pa-nocerino",
+   "di-nocerino",
+   "ddl-49973",
+   "ddl-52186"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pizzol",
+  "nome": "Nadia",
+  "cognome": "Pizzol",
+  "nascita": "1952-10-15",
+  "vivente": true,
+  "luogo": "Brugnera",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Imprenditrice in pensione, si occupò di Venezia e dei suoi trasporti.",
+  "biografia": "A Marcon, vicino a Venezia, era capogruppo in Consiglio comunale. L’elezione in Senato nel 2018 arrivò inattesa. Fu segretaria della Commissione Lavoro fino al dicembre 2021. All’inizio di quell’anno presentò un disegno di legge per la salvaguardia di Venezia e della laguna: voleva che la città avesse fondi sicuri e che le botteghe non finissero nelle mani di chi compra a poco prezzo. Un altro testo difendeva i negozi di vicinato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32695",
+   "vt-pizzol",
+   "vt-pizzol-2",
+   "ddl-53832",
+   "ddl-54534"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pucciarelli",
+  "nome": "Stefania",
+  "cognome": "Pucciarelli",
+  "nascita": "1967-03-06",
+  "vivente": true,
+  "luogo": "Sarzana",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Governo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "È stata sottosegretaria alla Difesa e presiede la commissione per i diritti umani.",
+  "biografia": "Consigliera comunale a Santo Stefano di Magra dal 2011, quattro anni dopo entrò nel Consiglio regionale della Liguria. In Senato ha guidato la commissione per i diritti umani due volte: dal novembre 2018 al febbraio 2021 e di nuovo dal 2023. Nel mezzo è stata sottosegretaria alla Difesa del governo Draghi. Una sua proposta contro i matrimoni imposti alle minorenni fu assorbita dalla legge del 2019 detta “Codice rosso”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32697",
+   "tre-pucciarelli",
+   "sp-pucciarelli",
+   "ddl-50213"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rauti",
+  "nome": "Isabella",
+  "cognome": "Rauti",
+  "nascita": "1962-11-17",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Fratelli d’Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Governo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Consigliera nazionale di parità, dal 2022 è sottosegretaria alla Difesa.",
+  "biografia": "Insegnante e giornalista, ha un dottorato in pedagogia. Dal 2003 al 2007 fu consigliera nazionale di parità al Ministero del Lavoro e poi diresse il dipartimento per le Pari opportunità. Nel 2010 entrò nel Consiglio regionale del Lazio. Eletta in Senato nel 2018 dal collegio di Mantova, fece parte dell’inchiesta sul femminicidio e propose incentivi per chi assume donne vittime di violenza. È sottosegretaria alla Difesa nel governo Meloni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32699",
+   "tre-rauti",
+   "ir-rauti",
+   "ddl-54740",
+   "ddl-49833"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "testor",
+  "nome": "Elena",
+  "cognome": "Testor",
+  "nascita": "1973-07-20",
+  "vivente": true,
+  "luogo": "Cavalese",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Forza Italia, poi Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Guidava la comunità ladina della val di Fassa quando fu eletta.",
+  "biografia": "È stata “procuradora” del Comun general de Fascia, l’ente che governa la valle ladina di Fassa, e ha tenuto l’incarico anche da senatrice. Nel luglio 2018 chiese di ratificare la Carta europea delle lingue minoritarie; l’anno dopo propose una tutela per quelle che rischiano di sparire e agevolazioni per le montagne più isolate. Nel 2020 passò alla Lega. Lavora in Commissione Bilancio, di cui è stata segretaria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32721",
+   "usc-testor",
+   "ddl-50314",
+   "ddl-51496",
+   "ddl-51501"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tiraboschi",
+  "nome": "Maria Virginia",
+  "cognome": "Tiraboschi",
+  "nascita": "1965-07-05",
+  "vivente": true,
+  "luogo": "Ivrea",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Imprenditrice del turismo, chiese un ministero per i prodotti italiani.",
+  "biografia": "Nel luglio 2018 presentò un disegno di legge per creare un ministero dedicato al made in Italy, perché le competenze erano divise fra tre dicasteri. Tornò a chiederlo nel marzo 2020, quando le piccole imprese erano ferme per la pandemia. Lavorava in Commissione Industria. L’anno dopo propose di alzare l’indennità minima dei sindaci e firmò, con parlamentari di quasi tutti i gruppi, la richiesta di un aiuto per pagare lo psicologo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32722",
+   "agi-tiraboschi",
+   "au-marin",
+   "ddl-49981",
+   "ddl-54106"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "toffanin",
+  "nome": "Roberta",
+  "cognome": "Toffanin",
+  "nascita": "1968-04-29",
+  "vivente": true,
+  "luogo": "Padova",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Fu relatrice del decreto sugli aiuti alle imprese dopo la pandemia.",
+  "biografia": "Imprenditrice, fu segretaria della Commissione Lavoro e poi, dal luglio 2020, vicepresidente della Commissione Finanze. Nella primavera del 2021 seguì come relatrice il decreto “Sostegni”, con gli aiuti alle attività colpite dalla pandemia. I suoi disegni di legge riguardavano chi assiste un familiare, il giusto compenso dei professionisti, i siti protetti dall’Unesco e gli stabilimenti balneari senza barriere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32723",
+   "cult-masini-2",
+   "ddl-50811",
+   "ddl-51622",
+   "ddl-53232",
+   "ddl-54357"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lunesu",
+  "nome": "Michelina",
+  "cognome": "Lunesu",
+  "nascita": "1954-07-25",
+  "vivente": true,
+  "luogo": "Nuoro",
+  "regione": "Sardegna",
+  "mandati": "Senato, dal 2019 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Raccontò dal Senato come la Sardegna affrontava la pandemia.",
+  "biografia": "Entrò a Palazzo Madama nel giugno 2019, quando Christian Solinas scelse la presidenza della Regione Sardegna. Lavorò in Commissione Sanità: nella primavera del 2020 chiese più tamponi per riaprire l’isola ai viaggiatori e ricordò il caso dell’Ogliastra, dove i contagi erano rimasti pochi. Propose norme sulla donazione del sangue e, nel 2022, sui bambini che assistono alle violenze in casa. Fece parte dell’inchiesta sul femminicidio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-34617",
+   "si-lunesu",
+   "ddl-52432",
+   "ddl-54931"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "papaevangeliu",
+  "nome": "Kristalia Rachele",
+  "cognome": "Papaevangeliu",
+  "nascita": "1977-07-26",
+  "vivente": true,
+  "luogo": "Alatri",
+  "regione": "Lazio",
+  "mandati": "Senato, luglio 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Fu senatrice per ventinove giorni, nel luglio 2019.",
+  "biografia": "Avvocata, era la prima dei non eletti nel Lazio e il 2 luglio 2019 prese il posto di Cinzia Bonfrisco, passata al Parlamento europeo. Intanto il Senato stava ricontando i voti della Calabria: un seggio assegnato a Matteo Salvini spettava a Fulvia Caligiuri. A Salvini toccò allora quello del Lazio, occupato da lei. Il 31 luglio il mandato finì. «Un’esperienza comunque bellissima», secondo il racconto del giornale della sua provincia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-34630",
+   "co-papaevangeliu"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "caligiuri",
+  "nome": "Fulvia Michela",
+  "cognome": "Caligiuri",
+  "nascita": "1973-07-01",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2019 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Il suo seggio fu riconosciuto sedici mesi dopo il voto.",
+  "biografia": "Alle elezioni del 2018 il seggio della Calabria era andato per errore a Matteo Salvini. Fece ricorso e il 31 luglio 2019 il Senato le diede ragione. Imprenditrice agricola, entrò in Commissione Agricoltura e ne diventò vicepresidente nell’aprile 2022. Propose di cambiare il modo in cui si vendono i prodotti alimentari e di aiutare le aziende agricole a uscire dai debiti. Fece parte anche dell’inchiesta sulle condizioni di lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-34676",
+   "cl-caligiuri",
+   "co-papaevangeliu",
+   "ddl-52430",
+   "ddl-53641"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pavanelli",
+  "nome": "Emma",
+  "cognome": "Pavanelli",
+  "nascita": "1973-03-19",
+  "vivente": true,
+  "luogo": "Chiavari",
+  "regione": "Liguria",
+  "mandati": "Senato, dal 2019 al 2022; Camera, dal 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Propose di piantare boschi in ricordo delle vittime della pandemia.",
+  "biografia": "Entrata in Senato nel luglio 2019, lavorò in Commissione Ambiente. Nel febbraio 2021 depositò un disegno di legge per creare i “Boschi della memoria”: un albero per chi era morto di Covid e per ricordare il lavoro di medici e infermieri. Altre sue proposte riguardavano il riuso dei tessuti, i bollini adesivi sulla frutta e la trasparenza sui voli di Stato. Dal 2022 è deputata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-34677",
+   "ep-pavanelli",
+   "ddl-53739",
+   "ddl-54103",
+   "ddl-54168"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "alessandrini",
+  "nome": "Valeria",
+  "cognome": "Alessandrini",
+  "nascita": "1975-08-26",
+  "vivente": true,
+  "luogo": "Terni",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2020 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Professoressa di lettere a Terni, fu eletta in Senato con un voto suppletivo.",
+  "biografia": "Insegnava italiano in un istituto professionale di Terni. Nel 2018 diventò assessora comunale alla Scuola, l’anno dopo consigliera regionale dell’Umbria. L’8 marzo 2020, nei giorni in cui cominciava la pandemia, vinse le elezioni suppletive per un seggio rimasto vuoto: andò a votare meno di una persona su sei. In Senato fu segretaria dell’inchiesta sul femminicidio e propose di portare nelle scuole il rispetto per gli animali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-35119",
+   "tt-alessandrini",
+   "en-alessandrini",
+   "ddl-54045"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "minasi",
+  "nome": "Tilde",
+  "cognome": "Minasi",
+  "nascita": "1960-07-24",
+  "vivente": true,
+  "luogo": "Reggio Calabria",
+  "regione": "Calabria",
+  "mandati": "Senato, dal 2021 al 2022 e dal 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Sua la legge che aiuta le vittime dei crolli di strade e ponti.",
+  "biografia": "Avvocata, fu assessora a Reggio Calabria per dieci anni, tra politiche sociali e ambiente, e poi consigliera regionale. Nel dicembre 2021 entrò in Senato, ma tre mesi dopo si dimise per restare assessora della Calabria. Ci è tornata con le elezioni del settembre 2022. Un suo disegno di legge, presentato nel 2023 e unito ad altri, prevede aiuti per chi è stato colpito dal cedimento di un’infrastruttura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-36013",
+   "cn-minasi",
+   "ddl-58701"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
