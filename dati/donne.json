@@ -13534,7 +13534,7 @@
   "nome": "Giuseppina",
   "cognome": "Bertone",
   "nascita": "1938-10-21",
-  "vivente": null,
+  "vivente": true,
   "luogo": "Rivoli",
   "regione": "Piemonte",
   "mandati": "Camera, dal 1987 al 1992",
@@ -13545,7 +13545,7 @@
   ],
   "sintesi": "Dirigente delle Acli torinesi, nel 1987 si candidò nelle liste del Pci.",
   "biografia": "In quella campagna elettorale le Acli di Torino, l’associazione dei lavoratori cristiani, difesero il voto libero dei credenti: lo sostenevano dal congresso del 1969. Alla Camera entrò nel gruppo della Sinistra indipendente e per cinque anni lavorò nella Commissione Affari sociali. Nel novembre del 1989 intervenne sulla nascita di una commissione per studiare la povertà e l’emarginazione.",
-  "nota": "Risulta morta nel 2023, ma non abbiamo ancora una fonte sicura per la data. Il giornale la chiama Pinuccia Bertone.",
+  "nota": "Non abbiamo ancora una fonte sicura sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il giornale la chiama Pinuccia Bertone.",
   "fonti": [
    "unita-acli-1987",
    "dib-bertone"
