@@ -12078,5 +12078,70 @@
   "titolo": "I presidenti della Conferenza delle Regioni",
   "ente": "Quotidiano Nazionale",
   "url": "https://www.quotidiano.net/politica/presidente-conferenza-regioni-fedriga-3a2e5fee"
+ },
+ "ddl-27699": {
+  "titolo": "Diritti e doveri delle persone stabilmente conviventi, 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/27699"
+ },
+ "ddl-29148": {
+  "titolo": "Misure di repressione degli atti persecutori, 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/29148"
+ },
+ "cam-scieri-1999": {
+  "titolo": "La proposta di inchiesta sulla morte di Emanuele Scieri, 15 settembre 1999",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/_dati/leg13/lavori/documentiparlamentari/indiceetesti/xxii/058/frontesp.htm"
+ },
+ "cam-prestigiacomo-organi": {
+  "titolo": "Gli incarichi parlamentari di Stefania Prestigiacomo",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/stefania-prestigiacomo-19661216/organi"
+ },
+ "cam-azzolina-gruppi": {
+  "titolo": "I gruppi parlamentari di Lucia Azzolina",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/lucia-azzolina-19820825/gruppi"
+ },
+ "tds-azzolina": {
+  "titolo": "Il contratto da dirigente scolastica, 25 agosto 2021",
+  "ente": "La Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/azzolina-firma-da-dirigente-scolastico-ecco-la-sede-assegnata"
+ },
+ "post-salis-2026": {
+  "titolo": "Il primo anno di Silvia Salis a Genova, 16 aprile 2026",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2026/04/16/silvia-salis-genova-come-va/"
+ },
+ "post-salis-mandato": {
+  "titolo": "Silvia Salis resta sindaca, 12 giugno 2026",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2026/06/12/silvia-salis-resta-sindaca-genova/"
+ },
+ "eup-guidi": {
+  "titolo": "Il decreto sul Patent box, 31 agosto 2015",
+  "ente": "EconomyUp",
+  "url": "https://www.economyup.it/innovazione/patent-box-ecco-il-decreto-tagliatasse-per-marchi-e-brevetti/"
+ },
+ "naz-tesei-sisma": {
+  "titolo": "La ricostruzione dopo i terremoti in Umbria, 27 luglio 2024",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/umbria/cronaca/due-milioni-per-gli-alloggi-ai-terremotati-c6b928e1"
+ },
+ "naz-arrighi-cave": {
+  "titolo": "Il regolamento per le cave che assumono",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/massa-carrara/cronaca/cave-assunzioni-e-incentivi-via-26e146fe"
+ },
+ "naz-arrighi-marchio": {
+  "titolo": "Verso il marchio “Marmo di Carrara”",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/massa-carrara/cronaca/marmo-di-carrara-il-comune-45b431c3"
+ },
+ "naz-arrighi-delega": {
+  "titolo": "La sindaca e le regole sulle cave, 7 ottobre 2023",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/massa-carrara/cronaca/le-norme-vanno-rispettate-la-sindaca-non-transige-finita-lera-delle-deroghe-ed6f6208"
  }
 }
