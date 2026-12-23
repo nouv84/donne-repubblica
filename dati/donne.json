@@ -26744,5 +26744,470 @@
   "camera": "https://storia.camera.it/deputato/sara-moretto-19800928",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "agostinelli",
+  "nome": "Donatella",
+  "cognome": "Agostinelli",
+  "nascita": "1974-04-03",
+  "vivente": true,
+  "luogo": "Jesi",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2018; Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Alla Camera lavorò all’inchiesta sulla morte del militare Emanuele Scieri.",
+  "biografia": "Avvocata, laureata in Giurisprudenza, fu eletta alla Camera nelle Marche e per tutta la legislatura fece parte della Commissione Giustizia. Dal marzo 2016 lavorò anche nella commissione d’inchiesta sulla morte di Emanuele Scieri. Passata al Senato, si occupò di agricoltura: dall’aprile 2022 fu segretaria della commissione. Nell’autunno del 2020 sostenne gli aiuti alle imprese agricole colpite dalla chiusura dei ristoranti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29248",
+   "cam-17-agostinelli",
+   "at-agostinelli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "anitori",
+  "nome": "Fabiola",
+  "cognome": "Anitori",
+  "nascita": "1962-06-13",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Area Popolare",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Chiese di finire la carta geologica d’Italia.",
+  "biografia": "Biologa, insegnava nella scuola secondaria. Era stata eletta da quattro mesi quando, nel giugno 2013, passò al gruppo misto; dalla fine del 2014 fece parte di Area Popolare. Un suo disegno di legge del 2017 voleva completare la carta geologica del Paese e le mappe della pericolosità sismica. In ottobre propose nuove regole per i bambini e gli adolescenti che lavorano nello spettacolo, nello sport e nella pubblicità. Fu segretaria della commissione d’inchiesta sul femminicidio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29038",
+   "sole-anitori",
+   "ddl-47814",
+   "ddl-48353"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "blundo",
+  "nome": "Rosetta Enza",
+  "cognome": "Blundo",
+  "nascita": "1964-06-26",
+  "vivente": true,
+  "luogo": "Castel di Sangro",
+  "regione": "Abruzzo",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Preparò l’indagine del Parlamento sui minori che vivono fuori dalla famiglia.",
+  "biografia": "Maestra elementare, dall’ottobre 2013 fu vicepresidente della commissione parlamentare per l’infanzia e l’adolescenza. Con la presidente Sandra Zampa scrisse il documento finale dell’indagine sui minori “fuori famiglia”, discusso nel gennaio 2018. Due suoi disegni di legge, depositati lo stesso giorno del 2015, riguardavano l’affido condiviso dei figli e gli allontanamenti urgenti decisi per proteggere un minore. Propose anche di rafforzare i referendum e le leggi di iniziativa popolare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29050",
+   "cam-infanzia-2018",
+   "ddl-45206",
+   "ddl-45205",
+   "ddl-41018"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bulgarelli",
+  "nome": "Elisa",
+  "cognome": "Bulgarelli",
+  "nascita": "1971-10-20",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Chiese alla commissione antimafia di andare a Reggio Emilia.",
+  "biografia": "Psicomotricista, fu vicepresidente del suo gruppo nei primi mesi della legislatura. Lavorò per cinque anni alla commissione Bilancio e dall’ottobre 2013 a quella antimafia. All’inizio del 2015 la commissione accettò la proposta, sua e di altri due colleghi, di una missione a Reggio Emilia. Nel 2017 presentò un testo per togliere dalla Costituzione il pareggio di bilancio. Un altro, del 2013, riguardava la guida delle minicar.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29056",
+   "redacon-antimafia",
+   "ddl-47764",
+   "ddl-42449"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cardinali",
+  "nome": "Valeria",
+  "cognome": "Cardinali",
+  "nascita": "1967-12-17",
+  "vivente": true,
+  "luogo": "Perugia",
+  "regione": "Umbria",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Prima del Senato fu assessora all’Urbanistica di Perugia.",
+  "biografia": "Dirigeva una cooperativa sociale. Nella giunta di Perugia ebbe l’Urbanistica; nel 2013 l’Umbria la mandò al Senato. Per tutta la legislatura fece parte della commissione per l’infanzia e l’adolescenza. Fra il 2014 e il 2015 lavorò anche all’inchiesta sulle intimidazioni agli amministratori locali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29062",
+   "u24-cardinali"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casaletto",
+  "nome": "Monica",
+  "cognome": "Casaletto",
+  "nascita": "1968-02-24",
+  "vivente": true,
+  "luogo": "Pavia",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Grandi Autonomie e Libertà",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose corsi di primo soccorso per i bambini che rischiano di soffocare.",
+  "biografia": "Web designer, viveva a Monza. Nel febbraio 2014 presentò le dimissioni dal Senato, ma restò fino alla fine della legislatura: passò prima al gruppo misto e, dal dicembre 2015, a Grandi Autonomie e Libertà. Dal gennaio 2016 fu segretaria della commissione Agricoltura. Fra i suoi disegni di legge ce n’è uno contro il consumo di suolo. Altri chiedevano lo psicologo di base e corsi di primo soccorso per liberare le vie respiratorie dei bambini. Uno vietava gli animali nei circhi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29064",
+   "mb-casaletto",
+   "ddl-41787",
+   "ddl-44321",
+   "ddl-46735",
+   "ddl-47511"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "d-adda",
+  "nome": "Erica",
+  "cognome": "D’Adda",
+  "nascita": "1963-05-21",
+  "vivente": true,
+  "luogo": "Treviglio",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Si occupò di lavoro, dai licenziamenti collettivi all’amianto.",
+  "biografia": "Fu segretaria del suo gruppo in Senato per quasi tutta la legislatura e lavorò alla commissione Lavoro. Durante l’esame del Jobs Act chiese, con altri tre senatori, di riformare gli ammortizzatori sociali prima dei contratti. Nel marzo 2015 propose di togliere dalla nuova disciplina i licenziamenti collettivi. Con la commissione d’inchiesta sugli infortuni fu chiamata alla missione di Casale Monferrato, la città dell’Eternit. Un suo testo del 2013 riguardava le pensioni di chi lavora a scuola.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29078",
+   "fq-jobsact",
+   "rg-casale",
+   "ddl-45385",
+   "ddl-41885"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "donno",
+  "nome": "Daniela",
+  "cognome": "Donno",
+  "nascita": "1960-01-11",
+  "vivente": true,
+  "luogo": "Lecce",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose per due volte norme sulle cure a chi non ha una casa.",
+  "biografia": "Impiegata, fu vicepresidente della commissione per i diritti umani dal 2013 al 2018. Nel 2014, e di nuovo nel 2018, presentò un disegno di legge sull’assistenza sanitaria alle persone senza fissa dimora. Ne scrisse molti altri, sugli orti sociali nei terreni abbandonati, sui giochi per i bambini con disabilità nei parchi, sugli infortuni in agricoltura. Dal 2018 al 2020 fu vicepresidente della commissione Difesa. Nel giugno 2022 passò a Insieme per il futuro, di cui fu vicepresidente in Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29090",
+   "cs-donno",
+   "ddl-44835",
+   "ddl-50312",
+   "ddl-50318",
+   "ddl-48352",
+   "ddl-50446"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "esposito-lucia",
+  "nome": "Lucia",
+  "cognome": "Esposito",
+  "nascita": "1970-11-03",
+  "vivente": true,
+  "luogo": "Caserta",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2017 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu consigliera regionale della Campania, poi senatrice per sei mesi.",
+  "biografia": "Lavorava all’Università Federico II di Napoli, dove guidava l’ufficio dei servizi generali. Fu due volte in Consiglio regionale: dalla fine del 2012 al novembre 2013 e dal luglio 2014 al giugno 2015. In Senato arrivò il 19 settembre 2017, a legislatura quasi finita. Nel 2020 si ricandidò alla Regione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32307",
+   "unina-esposito",
+   "cn-esposito"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "favero",
+  "nome": "Nicoletta",
+  "cognome": "Favero",
+  "nascita": "1955-12-04",
+  "vivente": true,
+  "luogo": "Biella",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Portò in Senato l’esperienza di una scuola dove tutti imparano la lingua dei segni.",
+  "biografia": "A Cossato, vicino a Biella, bambini sordi e udenti studiano insieme in italiano e nella lingua dei segni. Maestra elementare, partì da lì per scrivere, nel 2013, una legge quadro sui diritti delle persone sorde e sordocieche. Il 3 ottobre 2017 il Senato approvò un testo che riuniva la sua proposta e altre. Fu segretaria della commissione Lavoro e dell’inchiesta sugli infortuni. Presentò anche norme sulla pensione degli invalidi civili e di chi ha l’emofilia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29095",
+   "tds-favero",
+   "ddl-41881",
+   "ddl-40989",
+   "ddl-47939"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "filippin",
+  "nome": "Rosanna",
+  "cognome": "Filippin",
+  "nascita": "1962-02-08",
+  "vivente": true,
+  "luogo": "Bassano del Grappa",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2013 al 2018 e dal 2024",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Fu relatrice in Senato della legge sul divorzio breve.",
+  "biografia": "Avvocata, nel marzo 2015 seguì in Aula come relatrice il testo che accorciava i tempi del divorzio. Propose di separarne la parte più discussa, il divorzio immediato, perché il resto potesse andare avanti. Nelle stesse settimane chiese che il Ponte degli Alpini della sua città fosse dichiarato monumento nazionale. Un disegno di legge del 2016 riguardava le donazioni di organi e tessuti. È tornata in Senato nel dicembre 2024.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29097",
+   "fq-divorzio",
+   "ansa-divorzio",
+   "ddl-45425",
+   "ddl-47111"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fissore",
+  "nome": "Elena",
+  "cognome": "Fissore",
+  "nascita": "1957-08-19",
+  "vivente": true,
+  "luogo": "Bra",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Un suo emendamento riguardava i compensi di cantanti e musicisti.",
+  "biografia": "Quando una canzone passa alla radio, chi l’ha suonata ha diritto a un compenso, che arrivava attraverso i produttori discografici. Nel marzo 2016 la commissione Industria del Senato approvò un suo emendamento per farlo riscuotere direttamente agli artisti. Imprenditrice, presentò due disegni di legge: uno sulle reti commerciali indipendenti, l’altro per istituire un registro universale dei consensi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29098",
+   "nl-fissore",
+   "ddl-46571",
+   "ddl-48004"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fucksia",
+  "nome": "Serenella",
+  "cognome": "Fucksia",
+  "nascita": "1966-04-24",
+  "vivente": true,
+  "luogo": "Fabriano",
+  "regione": "Marche",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Federazione della Libertà",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Medica del lavoro, fu segretaria dell’inchiesta sugli infortuni.",
+  "biografia": "Nel maggio 2015 l’Aula approvò due risoluzioni sugli infortuni sul lavoro: la prima firma di una era la sua. Conosceva l’argomento dal suo mestiere e della commissione d’inchiesta fu segretaria dal settembre 2014. Alla fine del 2015 passò al gruppo misto, nel 2017 alla Federazione della Libertà. Scrisse disegni di legge sui lavori usuranti, sulla fecondazione assistita, sul marchio “Made in Italy”. Dopo il terremoto del 2016 chiese una zona franca per i Comuni marchigiani colpiti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29101",
+   "ance-fucksia",
+   "ddl-46761",
+   "ddl-43882",
+   "ddl-41924",
+   "ddl-47628"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "la-marca",
+  "nome": "Francesca",
+  "cognome": "La Marca",
+  "nascita": "1975-10-30",
+  "vivente": true,
+  "luogo": "Toronto",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2013 al 2022; Senato, dal 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Senatrice"
+  ],
+  "sintesi": "Eletta dagli italiani del Nord e Centro America.",
+  "biografia": "Nata in Canada, insegnava letteratura francese all’università. Per due legislature rappresentò alla Camera gli italiani dell’America settentrionale e centrale; nel 2022 loro stessi la mandarono al Senato. Uno dei primi disegni di legge che presentò lì riguardava le donne che avevano perso la cittadinanza sposando uno straniero, e i loro discendenti. Un altro, sull’accordo culturale fra Italia e Costa Rica, è diventato legge nel 2025.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29447",
+   "cam-17-lamarca",
+   "vny-lamarca",
+   "ddl-56001",
+   "ddl-59247"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nugnes",
+  "nome": "Paola",
+  "cognome": "Nugnes",
+  "nascita": "1962-10-23",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Architetta, propose di fermare il consumo di suolo.",
+  "biografia": "Per otto anni fece parte della commissione d’inchiesta sul ciclo dei rifiuti. Nel 2014 presentò due testi per dare al Paese un sistema nazionale di controlli sull’ambiente: furono assorbiti in un disegno di legge comune. Molti suoi testi riguardano il territorio, dal consumo di suolo al recupero delle città, fino ai beni comuni. Nel giugno 2018 chiese una commissione d’inchiesta sulla morte di Ilaria Alpi e Miran Hrovatin. L’anno dopo il Movimento la escluse dal gruppo, all’indomani di un voto di fiducia in cui aveva votato contro, e lei passò al misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29147",
+   "mis-nugnes",
+   "agi-nugnes",
+   "ddl-44520",
+   "ddl-49158",
+   "ddl-53300",
+   "ddl-52110",
+   "ddl-49893"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "serra",
+  "nome": "Manuela",
+  "cognome": "Serra",
+  "nascita": "1971-10-26",
+  "vivente": true,
+  "luogo": "Cagliari",
+  "regione": "Sardegna",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante, si occupò di autismo e di chi educa.",
+  "biografia": "“Tornerà a scuola”, scrisse un giornale di Cagliari quando, nel gennaio 2018, annunciò che non si sarebbe ricandidata. Al Senato aveva presentato nel 2014 una proposta per le persone autistiche. Due anni dopo ne firmò per prima un’altra, sulle professioni di educatore e pedagogista, e in un’interrogazione chiese per i docenti educatori gli stessi diritti dei maestri. L’ultimo suo testo, del dicembre 2017, era sugli alunni con disabilità uditiva.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29179",
+   "cas-serra",
+   "tds-serra",
+   "ddl-44429",
+   "ddl-47134",
+   "ddl-48582"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valdinosi",
+  "nome": "Mara",
+  "cognome": "Valdinosi",
+  "nascita": "1959-12-21",
+  "vivente": true,
+  "luogo": "Cesena",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2014 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose una Giornata nazionale per prevenire i disturbi alimentari.",
+  "biografia": "Lavorava nella pubblica amministrazione. Entrò in Senato nell’ottobre 2014, a legislatura iniziata. Alla fine del 2016 seguì l’approvazione della legge sulla canapa, una coltura un tempo molto diffusa nel Cesenate. Un mese dopo presentò un disegno di legge per celebrare i ventidue secoli dalla morte di Plauto. L’anno dopo ne depositò uno per una Giornata nazionale sui disturbi del comportamento alimentare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-31042",
+   "ct-valdinosi",
+   "ddl-47514",
+   "ddl-48025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
