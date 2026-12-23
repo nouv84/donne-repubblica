@@ -6132,5 +6132,28 @@
   "da": "Wikipedia",
   "l": 218,
   "a": 305
+ },
+ "marighetto": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://it.wikipedia.org/wiki/File:Ancilla_Marighetto.gif",
+  "da": "Wikipedia",
+  "l": 285,
+  "a": 315
+ },
+ "rosani": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://it.wikipedia.org/wiki/File:Rita_Rosani.jpg",
+  "da": "Wikipedia",
+  "l": 83,
+  "a": 135
+ },
+ "calzetta": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:TIGRONA-768x477.png",
+  "l": 180,
+  "a": 240
  }
 }
