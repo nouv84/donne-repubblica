@@ -10963,5 +10963,305 @@
   "titolo": "Pamela Giacoma Giovanna Orrù, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/senatore/29150"
+ },
+ "norm-167-2016": {
+  "titolo": "Legge 19 agosto 2016, n. 167",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-08-19;167"
+ },
+ "norm-21-2019": {
+  "titolo": "Legge 8 marzo 2019, n. 21",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-03-08;21"
+ },
+ "cam-3504": {
+  "titolo": "Accertamenti diagnostici neonatali, atto 3504",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3504"
+ },
+ "aff-taverna": {
+  "titolo": "Screening neonatale per le malattie metaboliche: c’è la legge",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/medicina/screening-neonatale-malattie-metaboliche-legge-435505.html"
+ },
+ "cam-4525": {
+  "titolo": "Commissione d’inchiesta sul Forteto, atto 4525",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=4525"
+ },
+ "post-bottici": {
+  "titolo": "La storia del Girellone in Senato",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2015/10/11/girellone-coop-m5s/"
+ },
+ "eco-moronese": {
+  "titolo": "Ambiente, dichiarazione di Vilma Moronese",
+  "ente": "Ecoseven, Adnkronos",
+  "url": "https://www.ecoseven.net/flash-news/ambiente-moronese-m5s-orlando-strumentalizza-maltempo-contro-terra-mia/"
+ },
+ "gp-pfas": {
+  "titolo": "Relazione sul disegno di legge 2392 sui Pfas",
+  "ente": "Greenpeace e Mamme No Pfas",
+  "url": "https://greenpeace.org/static/planet4-italy-stateless/2022/03/baf1b466-mammenopfas_audizione_legge_limiti-1.pdf"
+ },
+ "blitz-spilabotte": {
+  "titolo": "La proposta di Maria Spilabotte sulla prostituzione",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/photogallery/spilabotte-pd-prostituzione-in-casa-o-in-cooperative-e-tasse-sui-guadagni-2153069"
+ },
+ "qn-spilabotte": {
+  "titolo": "Prostituzione, la proposta di legge",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/cronaca/prostituzione-legge-proposta-155e292b"
+ },
+ "open-fattori": {
+  "titolo": "“Il medioevo in Parlamento”, il libro di Elena Fattori",
+  "ente": "Open",
+  "url": "https://www.open.online/2019/03/19/il-medioevo-in-parlamento-sulla-scienza-raccontato-da-elena-fattori/"
+ },
+ "qs-simeoni": {
+  "titolo": "L’infermiere di famiglia per legge, il testo di Ivana Simeoni",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=29430"
+ },
+ "qs-infermieri": {
+  "titolo": "Elezioni, cinque infermieri nel nuovo Parlamento",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/elezioni-cinque-infermieri-nel-nuovo-parlamento/"
+ },
+ "mb-saggese": {
+  "titolo": "Riforma spiagge, il disegno di legge Saggese",
+  "ente": "Mondo Balneare",
+  "url": "https://www.mondobalneare.com/news/riforma-spiagge-arriva-il-ddl-a-firma-saggese-pd/"
+ },
+ "live-bertorotta": {
+  "titolo": "Intervista a Ornella Bertorotta",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/?p=526884"
+ },
+ "live-lanza": {
+  "titolo": "Piazza Lanza, la visita di Ornella Bertorotta",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/piazza-lanza-bertorotta-m5s-situazione-migliorata/"
+ },
+ "unict-bertorotta": {
+  "titolo": "Intervista alla senatrice Ornella Bertorotta",
+  "ente": "LiveUnict",
+  "url": "https://catania.liveuniversity.it/?p=525"
+ },
+ "post-depin": {
+  "titolo": "Il discorso di Paola De Pin in Senato",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2013/10/02/discorso-paola-de-pin/"
+ },
+ "ambr-rotta": {
+  "titolo": "Alessia Rotta, profilo",
+  "ente": "The European House – Ambrosetti",
+  "url": "https://eventi.ambrosetti.eu/valoreacqua2021/speakers/alessia-rotta"
+ },
+ "rm-bonafe": {
+  "titolo": "Per un’Europa circolare, intervista a Simona Bonafè",
+  "ente": "Materia Rinnovabile",
+  "url": "https://www.renewablematter.eu/articoli/article/per-uneuropa-circolare"
+ },
+ "cam-bonafe": {
+  "titolo": "Simona Bonafè, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-305549?tab=anagrafica"
+ },
+ "pt-bonafe": {
+  "titolo": "Simona Bonafè, mandati al Parlamento europeo",
+  "ente": "Parltrack",
+  "url": "https://parltrack.org/mep/124814"
+ },
+ "lap-dieni": {
+  "titolo": "Afghanistan, Federica Dieni dopo l’audizione al Copasir",
+  "ente": "LaPresse",
+  "url": "https://www.lapresse.it/politica/2021/08/31/afghanistan-dieni-m5s-grande-professionalita-di-nostre-donne-e-uomini-in-divisa/"
+ },
+ "opcao-bueno": {
+  "titolo": "Renata Bueno, da Brasilia alla Camera italiana (in portoghese)",
+  "ente": "Jornal Opção",
+  "url": "https://www.jornalopcao.com.br/bastidores/jovem-de-brasilia-e-deputada-na-italia-e-filha-de-um-deputado-do-pps-108432/"
+ },
+ "cam-1272": {
+  "titolo": "Zone economiche speciali, atto 1272",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=1272"
+ },
+ "pdl-1272": {
+  "titolo": "Zone economiche speciali, testo della proposta",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/_dati/leg17/lavori/stampati/pdf/17PDL0012730.pdf"
+ },
+ "blitz-covello": {
+  "titolo": "Stefania Covello nella segreteria del Pd per il Mezzogiorno",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/stefania-covello-alla-segreteria-del-pd-al-sud-fu-consigliera-di-forza-italia-1973855"
+ },
+ "ddl-45314": {
+  "titolo": "Atti vessatori sul lavoro, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/45314"
+ },
+ "ddl-44786": {
+  "titolo": "Cessione delle ferie ai colleghi, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44786"
+ },
+ "senato-29189": {
+  "titolo": "Paola Taverna, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29189"
+ },
+ "ddl-46085": {
+  "titolo": "Inchiesta sul Forteto, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46085"
+ },
+ "ddl-49931": {
+  "titolo": "Tutele per i lavoratori delle cave, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/49931"
+ },
+ "senato-29053": {
+  "titolo": "Laura Bottici, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29053"
+ },
+ "ddl-54427": {
+  "titolo": "Riduzione dell’inquinamento da Pfas, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/54427"
+ },
+ "ddl-47974": {
+  "titolo": "Stoviglie di plastica nella ristorazione collettiva, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47974"
+ },
+ "ddl-52600": {
+  "titolo": "Parchi nazionali dei Monti Picentini e del Partenio, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/52600"
+ },
+ "ddl-55005": {
+  "titolo": "Modifiche alla legge sull’amianto, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/55005"
+ },
+ "senato-29142": {
+  "titolo": "Vilma Moronese, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29142"
+ },
+ "ddl-43451": {
+  "titolo": "Regolamentazione della prostituzione, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/43451"
+ },
+ "ddl-46756": {
+  "titolo": "La patente europea dei pizzaioli, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46756"
+ },
+ "ddl-46839": {
+  "titolo": "Sostegno alla musica popolare, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46839"
+ },
+ "senato-29184": {
+  "titolo": "Maria Spilabotte, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29184"
+ },
+ "ddl-44799": {
+  "titolo": "Diritto d’asilo e protezione internazionale, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44799"
+ },
+ "ddl-53427": {
+  "titolo": "Il consumo di suolo agricolo, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/53427"
+ },
+ "senato-29093": {
+  "titolo": "Elena Fattori, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29093"
+ },
+ "ddl-45112": {
+  "titolo": "L’infermiere di famiglia, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/45112"
+ },
+ "ddl-41435": {
+  "titolo": "Gioco d’azzardo e tutela dei minori, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41435"
+ },
+ "ddl-43837": {
+  "titolo": "Protezione dei lavoratori dall’amianto, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/43837"
+ },
+ "senato-29181": {
+  "titolo": "Ivana Simeoni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29181"
+ },
+ "ddl-46758": {
+  "titolo": "Le concessioni demaniali marittime, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46758"
+ },
+ "ddl-45943": {
+  "titolo": "Contrasto alla violenza di genere, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/45943"
+ },
+ "ddl-47137": {
+  "titolo": "Lo scioglimento degli enti locali per mafia, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47137"
+ },
+ "senato-29173": {
+  "titolo": "Angelica Saggese, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29173"
+ },
+ "ddl-41528": {
+  "titolo": "Sostegno alle famiglie numerose, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41528"
+ },
+ "ddl-47368": {
+  "titolo": "L’autorecupero del patrimonio immobiliare, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47368"
+ },
+ "senato-29046": {
+  "titolo": "Ornella Bertorotta, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29046"
+ },
+ "ddl-41882": {
+  "titolo": "Inchiesta sul sistema bancario e finanziario, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41882"
+ },
+ "ddl-46596": {
+  "titolo": "La qualità dell’aria nella Pianura Padana, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46596"
+ },
+ "ddl-46528": {
+  "titolo": "Le armi di distruzione di massa, disegno di legge costituzionale",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46528"
+ },
+ "senato-29084": {
+  "titolo": "Paola De Pin, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29084"
  }
 }

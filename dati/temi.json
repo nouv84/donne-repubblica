@@ -374,7 +374,11 @@
      "nardi": "Presiedette la commissione Attività produttive.",
      "parente": "Propose un’inchiesta sullo sfruttamento e sulla sicurezza.",
      "gribaudo": "Presiede la commissione d’inchiesta sulle condizioni di lavoro.",
-     "businarolo": "Protesse per legge chi segnala un illecito sul lavoro."
+     "businarolo": "Protesse per legge chi segnala un illecito sul lavoro.",
+     "spilabotte": "Fu vicepresidente della commissione Lavoro.",
+     "taverna": "Propose di punire le persecuzioni sul lavoro.",
+     "covello": "Propose zone economiche speciali vicino ai porti.",
+     "saggese": "Propose una riforma delle concessioni balneari."
     }
    }
   ]
@@ -848,7 +852,8 @@
    "Un’Autorità garante per l’infanzia",
    "Una legge per i ragazzi arrivati da soli",
    "La legge contro il cyberbullismo",
-   "I legami nati con l’affido"
+   "I legami nati con l’affido",
+   "Un esame del sangue per tutti i neonati"
   ],
   "gruppi": [
    {
@@ -934,7 +939,9 @@
      "ferrara-elena": "Propose la legge del 2017 contro il cyberbullismo.",
      "puglisi": "Propose la legge del 2015 sui legami nati con l’affido.",
      "scuvera": "Chiese la mensa scolastica per tutti i bambini.",
-     "di-vita": "Propose controlli negli asili nido e nelle scuole dell’infanzia."
+     "di-vita": "Propose controlli negli asili nido e nelle scuole dell’infanzia.",
+     "taverna": "Fece ampliare gli esami alla nascita.",
+     "bottici": "Chiese l’inchiesta sul Forteto."
     }
    }
   ]
@@ -960,7 +967,8 @@
    "Decidere sulle proprie cure",
    "Una legge per le malattie rare",
    "La legge sull’autismo",
-   "La medicina di genere entra in una legge"
+   "La medicina di genere entra in una legge",
+   "Un esame del sangue per tutti i neonati"
   ],
   "gruppi": [
    {
@@ -1038,7 +1046,10 @@
      "bignami": "Lavorò per il riconoscimento di chi cura un familiare.",
      "lorefice": "Presiedette la commissione Affari sociali, anche negli anni del Covid.",
      "parente": "Presiedette la commissione Sanità del Senato negli anni del Covid.",
-     "zanoni": "Presentò uno dei testi confluiti nella legge sull’autismo."
+     "zanoni": "Presentò uno dei testi confluiti nella legge sull’autismo.",
+     "taverna": "Prima firmataria della legge sugli esami ai neonati.",
+     "simeoni": "Propose l’infermiere di famiglia.",
+     "fattori": "Raccontò in un libro i dibattiti su Stamina e vaccini."
     }
    },
    {
@@ -1180,7 +1191,11 @@
      "mannino": "Propose di vietare stoviglie e imballaggi non compostabili.",
      "de-pietro": "Propose un piano contro l’erosione e le frane in Liguria.",
      "petraglia": "Presentò un testo per limitare il consumo di suolo.",
-     "mangili": "Propose un fondo per le bonifiche."
+     "mangili": "Propose un fondo per le bonifiche.",
+     "moronese": "Presiedette la commissione Ambiente del Senato.",
+     "rotta": "Presiedette la commissione Ambiente della Camera.",
+     "bonafe": "Fu relatrice delle norme europee sui rifiuti.",
+     "de-pin": "Propose misure per l’aria della Pianura Padana."
     }
    },
    {
@@ -1348,7 +1363,8 @@
      "poretti": "Chiese case famiglia per le detenute con figli piccoli.",
      "fabbri-marilena": "Propose di scrivere in Costituzione i diritti delle vittime.",
      "mussini": "Lavorò all’inchiesta sul Moby Prince.",
-     "petraglia": "Chiese l’inchiesta sul disastro del Moby Prince."
+     "petraglia": "Chiese l’inchiesta sul disastro del Moby Prince.",
+     "bertorotta": "Visitò il carcere di piazza Lanza a Catania."
     }
    }
   ]
@@ -1409,7 +1425,9 @@
      "mammone": "Intervenne sul controllo delle esportazioni di armi.",
      "giai": "In Argentina aiutò i perseguitati della dittatura a mettersi in salvo.",
      "contini": "Da cooperante e poi da governatrice lavorò in Iraq fra il 2003 e il 2004.",
-     "spadoni-maria-edera": "Propose una riforma della cooperazione internazionale."
+     "spadoni-maria-edera": "Propose una riforma della cooperazione internazionale.",
+     "fattori": "Propose una riforma del diritto d’asilo.",
+     "de-pin": "Propose di vietare le armi di distruzione di massa."
     }
    },
    {
@@ -1448,7 +1466,8 @@
      "serracchiani": "Al Parlamento europeo lavorò su trasporti e turismo.",
      "picierno": "È stata eletta vicepresidente del Parlamento europeo.",
      "gambaro": "Fu vicepresidente dell’assemblea del Consiglio d’Europa.",
-     "tinagli": "Guidò la commissione economica del Parlamento europeo."
+     "tinagli": "Guidò la commissione economica del Parlamento europeo.",
+     "bonafe": "Fu al Parlamento europeo dal 2014 al 2022."
     }
    },
    {
@@ -1549,7 +1568,8 @@
      "bertuzzi": "Propose la Banca delle terre agricole per i giovani.",
      "incerti": "Capogruppo in commissione Agricoltura, firmò la proposta sul biologico.",
      "lupo-loredana": "Propose una legge per la coltivazione della canapa.",
-     "valentini": "Fu assessora all’Agricoltura nel Lazio."
+     "valentini": "Fu assessora all’Agricoltura nel Lazio.",
+     "fattori": "Fu vicepresidente della commissione Agricoltura."
     }
    }
   ]
@@ -1609,7 +1629,11 @@
      "segre": "Nel 2022 guidò la prima seduta del Senato.",
      "di-giorgi": "Fu vicepresidente del Senato.",
      "spadoni-maria-edera": "Fu vicepresidente della Camera dal 2018 al 2022.",
-     "ascani": "Dal 2022 è vicepresidente della Camera."
+     "ascani": "Dal 2022 è vicepresidente della Camera.",
+     "taverna": "Fu vicepresidente del Senato dal 2018 al 2022.",
+     "bottici": "Fu questora del Senato per nove anni.",
+     "dieni": "Fu vicepresidente del Copasir.",
+     "bueno": "Eletta dagli italiani del Sud America."
     }
    },
    {

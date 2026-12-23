@@ -25022,5 +25022,386 @@
   "camera": "https://storia.camera.it/deputato/laura-castelli-19860914",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "taverna",
+  "nome": "Paola",
+  "cognome": "Taverna",
+  "nascita": "1969-03-02",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Prima firmataria della legge sugli esami ai neonati per le malattie metaboliche.",
+  "biografia": "Presentò il testo sui neonati nell’agosto 2013, pochi mesi dopo l’elezione. Tre anni dopo diventò la legge 167 del 2016. Con un prelievo di sangue alla nascita si cercano circa 40 malattie metaboliche ereditarie: prima l’esame obbligatorio ne copriva tre. Taverna propose anche di punire le persecuzioni sul lavoro e di poter regalare le proprie ferie ai colleghi con figli malati. Il 28 marzo 2018 diventò vicepresidente del Senato e lo restò fino al 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29189",
+   "norm-167-2016",
+   "cam-3504",
+   "aff-taverna",
+   "ddl-45314",
+   "ddl-44786"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bottici",
+  "nome": "Laura",
+  "cognome": "Bottici",
+  "nascita": "1971-07-03",
+  "vivente": true,
+  "luogo": "Carrara",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Questora del Senato per due legislature, dal 2013 al 2022.",
+  "biografia": "I questori sono tre e seguono le spese e l’organizzazione del Senato. Nell’ottobre 2015 Bottici presentò il disegno di legge per un’inchiesta parlamentare sulla comunità “Il Forteto”, in Toscana. Il Senato lo approvò, ma la legislatura finì prima del voto della Camera. L’inchiesta fu istituita con la legge 21 del 2019 e lei fece parte della commissione. Propose anche misure di tutela per chi lavora nelle cave.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29053",
+   "cam-4525",
+   "post-bottici",
+   "norm-21-2019",
+   "ddl-46085",
+   "ddl-49931"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "moronese",
+  "nome": "Vilma",
+  "cognome": "Moronese",
+  "nascita": "1971-05-31",
+  "vivente": true,
+  "luogo": "Santa Maria Capua Vetere",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Presiedette la commissione Ambiente del Senato dal 2018 al 2022.",
+  "biografia": "Lavorò nella commissione Ambiente per tutti e nove gli anni in Senato. Nel 2017 propose di vietare piatti e contenitori di plastica nelle mense. Nel 2021 presentò un testo per ridurre i Pfas, sostanze chimiche che inquinano le acque, e la commissione cominciò a esaminarlo. Fra le altre proposte ci sono un parco nazionale dei Monti Picentini e nuove regole sull’amianto. Dal febbraio 2021 fece parte del gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29142",
+   "eco-moronese",
+   "gp-pfas",
+   "ddl-54427",
+   "ddl-47974",
+   "ddl-52600",
+   "ddl-55005"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spilabotte",
+  "nome": "Maria",
+  "cognome": "Spilabotte",
+  "nascita": "1972-11-14",
+  "vivente": true,
+  "luogo": "Frosinone",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose di regolare per legge la prostituzione, a più di cinquant’anni dalla legge Merlin.",
+  "biografia": "Fu vicepresidente della commissione Lavoro dal gennaio 2014 alla fine della legislatura. Il suo disegno di legge, del dicembre 2013, prevedeva un registro, le tasse e la pensione per chi si prostituisce per scelta, e chiedeva più forza contro la tratta e lo sfruttamento. Lo firmarono 25 senatori di gruppi diversi, ma non arrivò al voto. Altre sue proposte riguardavano i pizzaioli e la musica popolare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29184",
+   "blitz-spilabotte",
+   "qn-spilabotte",
+   "ddl-43451",
+   "ddl-46756",
+   "ddl-46839"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fattori",
+  "nome": "Elena",
+  "cognome": "Fattori",
+  "nascita": "1966-06-15",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Ricercatrice, raccontò in un libro il rapporto fra scienza e Parlamento.",
+  "biografia": "Ha un dottorato in biologia molecolare e prima dell’elezione faceva la ricercatrice. Eletta nel Lazio, fu vicepresidente della commissione Agricoltura. Nel 2014 presentò una riforma del diritto d’asilo, più tardi un testo contro il consumo di suolo agricolo. “Il medioevo in Parlamento”, uscito nel marzo 2019, parla dei dibattiti di quegli anni su Stamina, vaccini e sperimentazione animale. Nel novembre 2019 passò al gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29093",
+   "open-fattori",
+   "ddl-44799",
+   "ddl-53427"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "simeoni",
+  "nome": "Ivana",
+  "cognome": "Simeoni",
+  "nascita": "1950-12-28",
+  "vivente": true,
+  "luogo": "Roccantica",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Infermiera del 118, propose per legge l’infermiere di famiglia.",
+  "biografia": "Lavorava alla centrale operativa dell’Ares 118 e fu una dei cinque infermieri eletti in Parlamento nel 2013. In Senato fece parte della commissione Sanità. Nel dicembre 2014 presentò il testo sull’infermiere di famiglia, che segue i malati a casa insieme ai servizi del territorio. Altre proposte riguardavano la dipendenza dal gioco e la protezione dei lavoratori dall’amianto. Nel gennaio 2015 passò al gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29181",
+   "qs-simeoni",
+   "qs-infermieri",
+   "ddl-45112",
+   "ddl-41435",
+   "ddl-43837"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "saggese",
+  "nome": "Angelica",
+  "cognome": "Saggese",
+  "nascita": "1972-04-10",
+  "vivente": true,
+  "luogo": "Oliveto Citra",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Segretaria della presidenza del Senato, propose una riforma delle concessioni balneari.",
+  "biografia": "Fu fra i segretari della presidenza del Senato per tutta la legislatura. Nell’aprile 2016 presentò un disegno di legge sulle concessioni delle spiagge: un periodo di passaggio lungo, un indennizzo per chi perde l’impresa e nuovi canoni. La commissione cominciò a esaminarlo. Propose anche misure contro la violenza di genere e una modifica delle regole sullo scioglimento dei Comuni per mafia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29173",
+   "mb-saggese",
+   "ddl-46758",
+   "ddl-45943",
+   "ddl-47137"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bertorotta",
+  "nome": "Ornella",
+  "cognome": "Bertorotta",
+  "nascita": "1967-08-25",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Veniva dal commercio e in Senato entrò nella commissione Bilancio.",
+  "biografia": "Appena eletta spiegò di aver chiesto di lavorare sui conti pubblici per l’esperienza fatta nel commercio. Visitò il carcere catanese di piazza Lanza per verificare le condizioni dei detenuti e chiese di vederne il bilancio. Presentò testi sulle famiglie numerose e sul recupero di case da parte di chi le abita. Dal marzo 2016 fu segretaria della commissione per le questioni regionali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29046",
+   "live-bertorotta",
+   "live-lanza",
+   "unict-bertorotta",
+   "ddl-41528",
+   "ddl-47368"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-pin",
+  "nome": "Paola",
+  "cognome": "De Pin",
+  "nascita": "1966-04-07",
+  "vivente": true,
+  "luogo": "Fontanelle",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Grandi Autonomie e Libertà",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Chiese un’inchiesta parlamentare sulle banche già nel 2013.",
+  "biografia": "Nel giugno 2013 passò al gruppo misto. Il 2 ottobre annunciò in aula il voto di fiducia al governo Letta: fu contestata, e il presidente del Senato portò il caso ai questori. Il suo testo per un’inchiesta sul sistema bancario fu unito ad altri. Nel 2016 propose misure per la qualità dell’aria nella Pianura Padana e di vietare nella Costituzione le armi di distruzione di massa. Fu segretaria della commissione per i diritti umani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29084",
+   "post-depin",
+   "ddl-41882",
+   "ddl-46596",
+   "ddl-46528"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rotta",
+  "nome": "Alessia",
+  "cognome": "Rotta",
+  "nascita": "1975-09-12",
+  "vivente": true,
+  "luogo": "Tregnago",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, presiedette la commissione Ambiente della Camera.",
+  "biografia": "Lavorò a TeleArena, dove fu eletta nel comitato di redazione, e curò la comunicazione dell’Università di Verona. Lì prese anche un dottorato in economia aziendale. Alla Camera passò dalle commissioni Trasporti e Lavoro. Dal luglio 2020 all’ottobre 2022 presiedette la commissione Ambiente. Propose una legge per proteggere le api e gli altri insetti impollinatori e un fondo per le radio universitarie intitolato ad Antonio Megalizzi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ambr-rotta"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessia-rotta-19750912",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bonafe",
+  "nome": "Simona",
+  "cognome": "Bonafè",
+  "nascita": "1973-07-12",
+  "vivente": true,
+  "luogo": "Varese",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2014 e dal 2022; Parlamento europeo, dal 2014 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Al Parlamento europeo fu relatrice delle norme sull’economia circolare.",
+  "biografia": "Laureata in scienze politiche, entrò alla Camera nel 2013 e l’anno dopo passò al Parlamento europeo, dove restò otto anni. Seguì la riforma di quattro direttive sui rifiuti, approvata il 18 aprile 2018 con 580 voti su 661. I Paesi dell’Unione devono riciclare almeno il 65 per cento dei rifiuti urbani entro il 2035 e portarne in discarica non più del 10. Nel 2022 è tornata alla Camera, eletta in Toscana.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "rm-bonafe",
+   "cam-bonafe",
+   "pt-bonafe"
+  ],
+  "camera": "https://storia.camera.it/deputato/simona-bonafe-19730712",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dieni",
+  "nome": "Federica",
+  "cognome": "Dieni",
+  "nascita": "1986-03-06",
+  "vivente": true,
+  "luogo": "Reggio Calabria",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Fu vicepresidente del comitato parlamentare che controlla i servizi segreti.",
+  "biografia": "Avvocata, ha un master in politiche di pace e cooperazione nel Mediterraneo. Alla Camera rappresentò il suo gruppo nella commissione Affari costituzionali. Nel luglio 2018 entrò nel Copasir, il comitato che controlla i servizi segreti: ne fu segretaria e dal giugno 2021 vicepresidente. Nell’agosto 2021, dopo il ritiro dall’Afghanistan, seguì l’audizione del ministro della Difesa. Presentò proposte sui dirigenti pubblici e sui segretari comunali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "lap-dieni"
+  ],
+  "camera": "https://storia.camera.it/deputato/federica-dieni-19860306",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bueno",
+  "nome": "Renata",
+  "cognome": "Bueno",
+  "nascita": "1979-11-10",
+  "vivente": true,
+  "luogo": "Brasilia",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Nata in Brasile, rappresentò alla Camera gli italiani del Sud America.",
+  "biografia": "Avvocata, fu consigliera comunale a Curitiba, in Brasile. Venne in Italia per un master e un dottorato in diritto. Nel 2013 fu eletta alla Camera nella circoscrizione Estero con l’Usei, l’unione sudamericana degli emigrati italiani. Fece da segretaria al comitato sugli italiani nel mondo e continuò a tornare in Brasile quasi ogni mese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "opcao-bueno"
+  ],
+  "camera": "https://storia.camera.it/deputato/renata-bueno-19791110",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "covello",
+  "nome": "Stefania",
+  "cognome": "Covello",
+  "nascita": "1972-02-28",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose zone economiche speciali intorno ai grandi porti, come Gioia Tauro.",
+  "biografia": "Laureata in giurisprudenza, era stata consigliera comunale a Cosenza. Nel giugno 2013 presentò alla Camera una proposta sulle zone economiche speciali: aree vicine ai porti internazionali con regole più favorevoli per le imprese. Il testo portava l’esempio di Gioia Tauro. Nella segreteria nazionale del suo partito ebbe l’incarico per il Mezzogiorno.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-1272",
+   "pdl-1272",
+   "blitz-covello"
+  ],
+  "camera": "https://storia.camera.it/deputato/stefania-covello-19720228",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
