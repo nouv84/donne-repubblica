@@ -18,7 +18,8 @@
    "La fucilazione di Cercina",
    "Una voce per le donne della Carnia",
    "Una donna nel governo dell’Ossola",
-   "L’ordine dell’insurrezione"
+   "L’ordine dell’insurrezione",
+   "La medaglia d’oro alla Brigata ebraica"
   ],
   "gruppi": [
    {
@@ -378,7 +379,8 @@
      "spilabotte": "Fu vicepresidente della commissione Lavoro.",
      "taverna": "Propose di punire le persecuzioni sul lavoro.",
      "covello": "Propose zone economiche speciali vicino ai porti.",
-     "saggese": "Propose una riforma delle concessioni balneari."
+     "saggese": "Propose una riforma delle concessioni balneari.",
+     "paglini": "Propose tutele per chi lavora nelle cave."
     }
    }
   ]
@@ -444,7 +446,9 @@
      "manieri": "Propose un assegno di maternità e i congedi per i genitori.",
      "dioguardi": "Propose una legge sui diritti di chi partorisce e del neonato.",
      "morani": "Fu relatrice della legge sul divorzio breve.",
-     "mangili": "Propose una legge sul cognome dei figli."
+     "mangili": "Propose una legge sul cognome dei figli.",
+     "locatelli-pia": "Propose leggi su unioni civili e cognome dei figli.",
+     "galgano": "Propose una legge sul cognome dei figli."
     }
    },
    {
@@ -519,7 +523,8 @@
      "valente": "Dal 2019 presiedette la commissione sul femminicidio.",
      "savino-sandra": "Propose di punire chi diffonde immagini intime senza consenso.",
      "maturani": "Propose il reato di matrimonio forzato.",
-     "orru": "Propose un tutor per le donne che escono dalla violenza."
+     "orru": "Propose un tutor per le donne che escono dalla violenza.",
+     "costantino": "Propose di prevenire la violenza a scuola."
     }
    },
    {
@@ -620,7 +625,8 @@
      "cossutta-maura": "Ha guidato la Casa internazionale delle donne di Roma.",
      "carloni-anna-maria": "Con l’associazione Emily ha lavorato per portare le donne in politica.",
      "chiaromonte": "Ha unito la politica dei partiti e quella del femminismo.",
-     "alfonzi": "Partecipò ai gruppi di autocoscienza del movimento femminista."
+     "alfonzi": "Partecipò ai gruppi di autocoscienza del movimento femminista.",
+     "locatelli-pia": "Guidò l’Internazionale socialista delle donne."
     }
    },
    {
@@ -662,7 +668,8 @@
      "marzano": "Propose di valutare l’effetto delle leggi su donne e uomini.",
      "gribaudo": "Fu relatrice della legge sulla parità salariale.",
      "maturani": "Prima firmataria della legge sull’equilibrio nei consigli regionali.",
-     "zanoni": "Propose il bilancio di genere per Comuni e Regioni."
+     "zanoni": "Propose il bilancio di genere per Comuni e Regioni.",
+     "galgano": "Propose i titoli al femminile negli atti pubblici."
     }
    }
   ]
@@ -682,7 +689,8 @@
    "Tutti nella stessa classe",
    "Una ministra all’Istruzione",
    "La sessualità a scuola",
-   "Una scienziata senatrice a vita"
+   "Una scienziata senatrice a vita",
+   "Una legge per far leggere di più"
   ],
   "gruppi": [
    {
@@ -761,7 +769,10 @@
      "manzi": "Alla Camera guida il suo gruppo nella commissione Cultura.",
      "coccia": "Propose maestri di educazione fisica alle elementari.",
      "vezzali": "Propose l’insegnante di educazione motoria alle elementari.",
-     "ascani": "Fu viceministra dell’Istruzione."
+     "ascani": "Fu viceministra dell’Istruzione.",
+     "costantino": "Propose l’educazione sentimentale nelle scuole.",
+     "piccoli-nardelli": "Prima firmataria della legge sulla lettura.",
+     "montevecchi": "Propose una classe di concorso per l’italiano agli stranieri."
     }
    },
    {
@@ -823,7 +834,8 @@
      "castelletti": "Vicesindaca di Brescia, seguì cultura, musei e biblioteche.",
      "cosenza": "È vicepresidente della commissione Cultura del Senato.",
      "scaramucci": "Propose la legge che riordinava l’Ente teatrale italiano.",
-     "gasparini": "Propose un museo nazionale della fotografia a Cinisello Balsamo."
+     "gasparini": "Propose un museo nazionale della fotografia a Cinisello Balsamo.",
+     "montevecchi": "Prima firmataria della ratifica della convenzione di Faro."
     }
    }
   ]
@@ -1195,7 +1207,8 @@
      "moronese": "Presiedette la commissione Ambiente del Senato.",
      "rotta": "Presiedette la commissione Ambiente della Camera.",
      "bonafe": "Fu relatrice delle norme europee sui rifiuti.",
-     "de-pin": "Propose misure per l’aria della Pianura Padana."
+     "de-pin": "Propose misure per l’aria della Pianura Padana.",
+     "terzoni": "Propose un parco nazionale fra Catria e Nerone."
     }
    },
    {
@@ -1224,7 +1237,8 @@
      "iacono-maria": "Propose la legge sulle ferrovie turistiche.",
      "sanna-giovanna": "Da sindaca e da deputata si occupò dei paesi che si svuotano.",
      "culotta": "A Pollina fece abbattere edifici abusivi.",
-     "de-monte": "Sindaca di montagna, chiese il passaggio di Sappada al Friuli."
+     "de-monte": "Sindaca di montagna, chiese il passaggio di Sappada al Friuli.",
+     "terzoni": "Chiese un’inchiesta sul terremoto del 2016."
     }
    }
   ]
@@ -1364,7 +1378,9 @@
      "fabbri-marilena": "Propose di scrivere in Costituzione i diritti delle vittime.",
      "mussini": "Lavorò all’inchiesta sul Moby Prince.",
      "petraglia": "Chiese l’inchiesta sul disastro del Moby Prince.",
-     "bertorotta": "Visitò il carcere di piazza Lanza a Catania."
+     "bertorotta": "Visitò il carcere di piazza Lanza a Catania.",
+     "paglini": "Fu segretaria dell’inchiesta sul Moby Prince.",
+     "fattorini": "Propose case protette per le madri detenute."
     }
    }
   ]
@@ -1427,7 +1443,8 @@
      "contini": "Da cooperante e poi da governatrice lavorò in Iraq fra il 2003 e il 2004.",
      "spadoni-maria-edera": "Propose una riforma della cooperazione internazionale.",
      "fattori": "Propose una riforma del diritto d’asilo.",
-     "de-pin": "Propose di vietare le armi di distruzione di massa."
+     "de-pin": "Propose di vietare le armi di distruzione di massa.",
+     "locatelli-pia": "Presiedette il comitato della Camera sui diritti umani."
     }
    },
    {
@@ -1467,7 +1484,8 @@
      "picierno": "È stata eletta vicepresidente del Parlamento europeo.",
      "gambaro": "Fu vicepresidente dell’assemblea del Consiglio d’Europa.",
      "tinagli": "Guidò la commissione economica del Parlamento europeo.",
-     "bonafe": "Fu al Parlamento europeo dal 2014 al 2022."
+     "bonafe": "Fu al Parlamento europeo dal 2014 al 2022.",
+     "locatelli-pia": "Fu al Parlamento europeo dal 2004 al 2009."
     }
    },
    {
@@ -1486,7 +1504,8 @@
      "trenta": "Lavorò in Iraq per il ministero degli Esteri.",
      "mogherini": "Fu ministra degli Esteri e guidò la politica estera europea.",
      "nirenstein": "Fu vicepresidente della commissione Esteri.",
-     "grande": "Presiedette la commissione Esteri della Camera."
+     "grande": "Presiedette la commissione Esteri della Camera.",
+     "quartapelle": "Vicepresidente della commissione Esteri della Camera."
     }
    }
   ]

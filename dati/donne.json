@@ -25403,5 +25403,250 @@
   "camera": "https://storia.camera.it/deputato/stefania-covello-19720228",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "montevecchi",
+  "nome": "Michela",
+  "cognome": "Montevecchi",
+  "nascita": "1971-04-21",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Prima firmataria della ratifica della convenzione di Faro sul patrimonio culturale.",
+  "biografia": "Lavorò soprattutto nella commissione Cultura, di cui fu vicepresidente dal 2018 al 2020. Nel luglio 2018 presentò il testo per ratificare la convenzione di Faro, un accordo europeo del 2005 che riconosce a tutti il diritto al patrimonio culturale. Unito a un’altra proposta, diventò la legge 133 del 2020. Propose anche una classe di concorso per chi insegna l’italiano agli stranieri e una legge sui centri storici. Dal 2018 fu fra i segretari della presidenza del Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29140",
+   "cam-2165",
+   "fsa-faro",
+   "norm-133-2020",
+   "ddl-50297",
+   "ddl-44900",
+   "ddl-51008"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "paglini",
+  "nome": "Sara",
+  "cognome": "Paglini",
+  "nascita": "1961-01-06",
+  "vivente": true,
+  "luogo": "Carrara",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Fu segretaria della commissione d’inchiesta sul disastro del Moby Prince.",
+  "biografia": "Nel marzo 2014 chiese un’inchiesta parlamentare sul Moby Prince, il traghetto che bruciò nella rada di Livorno il 10 aprile 1991. La commissione nacque l’anno dopo e lei ne fu segretaria fino alla fine dei lavori. A inchiesta chiusa disse che restavano domande aperte e chiese alle procure di andare avanti. Lavorò anche nella commissione Lavoro e propose tutele per chi lavora nelle cave e in agricoltura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29154",
+   "gonews-paglini",
+   "ddl-44238",
+   "ddl-46836",
+   "ddl-46508"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fattorini",
+  "nome": "Emma",
+  "cognome": "Fattorini",
+  "nascita": "1952-05-13",
+  "vivente": true,
+  "luogo": "Cervia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Storica, ha studiato le carte vaticane su Pio XI.",
+  "biografia": "Il suo libro su Pio XI, Hitler e Mussolini si basa sui documenti dell’archivio vaticano, aperti da poco, ed è stato tradotto in inglese. Fu eletta in Basilicata. In Senato lavorò nella commissione per i diritti umani e propose una commissione nazionale sullo stesso tema. Un altro suo testo chiedeva case famiglia protette a Roma e a Napoli per le madri detenute, con il nido comunale per i figli. Nel 2014 presentò una proposta sulle unioni civili.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29094",
+   "america-fattorini",
+   "ddl-41422",
+   "ddl-42456",
+   "ddl-44071"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "quartapelle",
+  "nome": "Lia",
+  "cognome": "Quartapelle Procopio",
+  "nascita": "1982-08-15",
+  "vivente": true,
+  "luogo": "Varese",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata"
+  ],
+  "sintesi": "Prima firmataria della legge sulla medaglia d’oro alla Brigata ebraica.",
+  "biografia": "Ha un dottorato in economia. Lavorò come economista in Mozambico e poi all’Ispi, un istituto di studi internazionali, dove si occupava di Africa. Alla Camera è sempre stata nella commissione Esteri, di cui è vicepresidente dal novembre 2022. Nel 2015 propose la medaglia d’oro per i cinquemila soldati della Brigata ebraica che avevano combattuto in Italia: la legge arrivò nel luglio 2017. Presentò anche un piano di cooperazione con i Paesi africani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "eln-quartapelle",
+   "cam-3187",
+   "norm-114-2017",
+   "moked-brigata",
+   "cam-quartapelle"
+  ],
+  "camera": "https://storia.camera.it/deputato/lia-quartapelle-procopio-19820815",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piccoli-nardelli",
+  "nome": "Flavia",
+  "cognome": "Piccoli Nardelli",
+  "nascita": "1946-07-06",
+  "vivente": true,
+  "luogo": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Prima firmataria della legge sulla lettura.",
+  "biografia": "Laureata in filosofia, aveva diretto attività culturali. Alla Camera lavorò sempre nella commissione Cultura: prima segretaria, poi vicepresidente e dal luglio 2015 al marzo 2018 presidente. Nel 2016 la commissione riunì librai e altri esperti per discutere degli sconti sui libri. Nella legislatura successiva Piccoli Nardelli presentò la proposta sulla lettura, approvata dalla Camera con 476 voti e nessun contrario. È la legge 15 del 2020, che ha creato la Capitale italiana del libro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-478",
+   "norm-15-2020",
+   "cam-dos-lettura",
+   "press-lettura",
+   "cam-piccoli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "locatelli-pia",
+  "nome": "Pia Elda",
+  "cognome": "Locatelli",
+  "nascita": "1949-08-13",
+  "vivente": true,
+  "luogo": "Villa d’Almè",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2004 al 2009; Camera, dal 2013 al 2018",
+  "gruppo": "Partito Socialista Italiano, nel Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Fu presidente dell’Internazionale socialista delle donne.",
+  "biografia": "Insegnò per alcuni anni e poi fu imprenditrice tessile fino al 2000. A Bergamo fu consigliera comunale ed entrò nel consiglio di amministrazione dell’università. Guidò l’Internazionale socialista delle donne dal 2003 e fu parlamentare europea dal 2004 al 2009. Alla Camera presiedette il comitato sui diritti umani. Propose leggi sul consenso informato alle cure, sulle unioni civili e sul cognome dei figli.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "feps-locatelli",
+   "pt-locatelli",
+   "wt-locatelli"
+  ],
+  "camera": "https://storia.camera.it/deputato/pia-elda-locatelli-19490813",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "costantino",
+  "nome": "Celeste",
+  "cognome": "Costantino",
+  "nascita": "1979-05-29",
+  "vivente": true,
+  "luogo": "Melito di Porto Salvo",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, poi Sinistra Italiana",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose l’educazione sentimentale nelle scuole.",
+  "biografia": "Laureata in filosofia, lavorava nel sociale e nella cultura. Fu eletta in Piemonte. Nell’agosto 2013 presentò la proposta per insegnare l’educazione sentimentale nelle scuole, contro la violenza sulle donne: la commissione Cultura la esaminò, ma non diventò legge. Fece parte della commissione antimafia e propose un piano per le periferie delle grandi città. Oggi è vicepresidente della fondazione Una Nessuna Centomila, che sostiene i centri antiviolenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-1510",
+   "ts-costantino",
+   "domani-costantino",
+   "cam-costantino"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "galgano",
+  "nome": "Adriana",
+  "cognome": "Galgano",
+  "nascita": "1963-07-18",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Civici e Innovatori",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di scrivere al femminile i titoli delle donne negli atti pubblici.",
+  "biografia": "Imprenditrice nei servizi, laureata in scienze politiche, fu eletta in Umbria. Nella commissione sulle politiche europee fu segretaria e si occupò dei fondi per la ricerca e il digitale. Le sue proposte riguardavano il cognome dei figli, le regole per chi rappresenta interessi privati davanti alla politica e i nomi delle cariche: negli atti pubblici, chiedeva, il titolo deve seguire il sesso della persona.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "corcom-galgano",
+   "cam-galgano",
+   "cam-galgano-atti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "terzoni",
+  "nome": "Patrizia",
+  "cognome": "Terzoni",
+  "nascita": "1982-10-05",
+  "vivente": true,
+  "luogo": "Fabriano",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Dopo il terremoto del 2016 chiese un’inchiesta parlamentare.",
+  "biografia": "Laureata in ingegneria civile e ambientale, era tecnica di laboratorio. Alla Camera lavorò nella commissione Ambiente, di cui fu segretaria e, dal 2018 al 2020, vicepresidente. Dopo il terremoto del 24 agosto 2016 propose una commissione d’inchiesta sui danni e sulla prevenzione. Altre proposte riguardavano il rischio di frane, i diserbanti chimici, i piccoli comuni di montagna e un parco nazionale fra i monti Catria e Nerone.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "rdc-terzoni"
+  ],
+  "camera": "https://storia.camera.it/deputato/patrizia-terzoni-19821005",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

@@ -1624,6 +1624,20 @@
  },
  {
   "anno": 2017,
+  "quando": "18 luglio",
+  "titolo": "La medaglia d’oro alla Brigata ebraica",
+  "testo": "La legge 114 assegna la medaglia d’oro al valor militare per la Resistenza alla Brigata ebraica, che nel 1945 aveva combattuto in Italia. La prima firmataria è la deputata Lia Quartapelle Procopio.",
+  "donne": [
+   "quartapelle"
+  ],
+  "fonti": [
+   "norm-114-2017",
+   "cam-3187",
+   "moked-brigata"
+  ]
+ },
+ {
+  "anno": 2017,
   "quando": "9 agosto",
   "titolo": "Le ferrovie turistiche",
   "testo": "Una legge permette di far correre di nuovo i treni, per turismo, su linee chiuse o quasi abbandonate. La prima firmataria è la deputata Maria Iacono; la Camera aveva votato all’unanimità.",
@@ -1746,6 +1760,21 @@
   "fonti": [
    "tre-cartabia",
    "fq-contri"
+  ]
+ },
+ {
+  "anno": 2020,
+  "quando": "13 febbraio",
+  "titolo": "Una legge per far leggere di più",
+  "testo": "La legge 15 prepara un piano nazionale per la lettura e crea la Capitale italiana del libro, scelta ogni anno. La prima firmataria è la deputata Flavia Piccoli Nardelli.",
+  "donne": [
+   "piccoli-nardelli"
+  ],
+  "fonti": [
+   "norm-15-2020",
+   "cam-478",
+   "cam-dos-lettura",
+   "press-lettura"
   ]
  },
  {

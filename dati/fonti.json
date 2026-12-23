@@ -11263,5 +11263,195 @@
   "titolo": "Paola De Pin, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/senatore/29084"
+ },
+ "norm-15-2020": {
+  "titolo": "Legge 13 febbraio 2020, n. 15",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-02-13;15"
+ },
+ "norm-133-2020": {
+  "titolo": "Legge 1 ottobre 2020, n. 133",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-10-01;133"
+ },
+ "norm-114-2017": {
+  "titolo": "Legge 18 luglio 2017, n. 114",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-07-18;114"
+ },
+ "cam-2165": {
+  "titolo": "Ratifica della convenzione di Faro, atto 2165",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg18/126?tab=&leg=18&idDocumento=2165"
+ },
+ "fsa-faro": {
+  "titolo": "L’Italia ratifica la convenzione di Faro",
+  "ente": "Finestre sull’Arte",
+  "url": "https://www.finestresullarte.info/politica/italia-ratifica-convenzione-di-faro"
+ },
+ "gonews-paglini": {
+  "titolo": "Moby Prince, dichiarazione di Sara Paglini",
+  "ente": "gonews.it",
+  "url": "https://www.gonews.it/?p=832311"
+ },
+ "america-fattorini": {
+  "titolo": "A Pope in Wartime, recensione (in inglese)",
+  "ente": "America Magazine",
+  "url": "https://www.americamagazine.org/books/2012/05/07/pope-wartime-2/"
+ },
+ "eln-quartapelle": {
+  "titolo": "Lia Quartapelle, profilo (in inglese)",
+  "ente": "European Leadership Network",
+  "url": "https://europeanleadershipnetwork.org/person/lia-quartapelle/"
+ },
+ "cam-3187": {
+  "titolo": "Medaglia d’oro alla Brigata ebraica, atto 3187",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3187"
+ },
+ "moked-brigata": {
+  "titolo": "La medaglia d’oro alla Brigata ebraica (in inglese)",
+  "ente": "Moked",
+  "url": "https://moked.it/international/italics-italian-jewish-brigade-honoured-gold-medal-valour/"
+ },
+ "cam-478": {
+  "titolo": "Promozione e sostegno della lettura, atto 478",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg18/126?tab=&leg=18&idDocumento=478"
+ },
+ "cam-dos-lettura": {
+  "titolo": "La legge sulla lettura, scheda di lettura",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/Leg18/Dossier/Pdf/CU0048a.Pdf"
+ },
+ "press-lettura": {
+  "titolo": "Sì della Camera alla proposta sulla lettura",
+  "ente": "Pressenza",
+  "url": "https://www.pressenza.com/it/2019/07/i-deputati-si-legge-poco-la-lettura-fondamentale-per-crescita-personale/"
+ },
+ "feps-locatelli": {
+  "titolo": "Pia Locatelli, profilo (in inglese)",
+  "ente": "Foundation for European Progressive Studies",
+  "url": "https://feps-europe.eu/person/pia-locatelli/"
+ },
+ "pt-locatelli": {
+  "titolo": "Pia Elda Locatelli, mandati al Parlamento europeo",
+  "ente": "Parltrack",
+  "url": "https://parltrack.org/mep/Pia%20Elda%20LOCATELLI"
+ },
+ "wt-locatelli": {
+  "titolo": "Pia Locatelli, profilo (in inglese)",
+  "ente": "Womentech",
+  "url": "https://womentech.eu/en/who-we-are/our-community/pia-locatelli"
+ },
+ "cam-1510": {
+  "titolo": "Educazione sentimentale nelle scuole, atto 1510",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=1510"
+ },
+ "ts-costantino": {
+  "titolo": "Educazione affettiva a scuola, parla Celeste Costantino",
+  "ente": "Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/educazione-sessuale-e-affettiva-a-scuola-parlarne-non-confonde-semmai-emancipa-il-progetto-di-una-nessuna-centomila"
+ },
+ "domani-costantino": {
+  "titolo": "Intervista a Celeste Costantino",
+  "ente": "Domani",
+  "url": "https://www.editorialedomani.it/fatti/costantino-educazione-sentimentale-serve-rigore-non-ideologia-h21og8m8"
+ },
+ "corcom-galgano": {
+  "titolo": "Intervista ad Adriana Galgano",
+  "ente": "CorCom",
+  "url": "https://www.corrierecomunicazioni.it/digital-economy/galgano-sc-la-ricerca-collabori-in-rete-per-rafforzarsi"
+ },
+ "rdc-terzoni": {
+  "titolo": "Patrizia Terzoni, la parlamentare di Fabriano",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/marche/di-maio-scissione-patrizia-terzoni-1.7810240"
+ },
+ "ddl-50297": {
+  "titolo": "La convenzione di Faro, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/50297"
+ },
+ "ddl-44900": {
+  "titolo": "L’insegnamento dell’italiano come lingua seconda, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44900"
+ },
+ "ddl-51008": {
+  "titolo": "La tutela dei centri storici, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/51008"
+ },
+ "senato-29140": {
+  "titolo": "Michela Montevecchi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29140"
+ },
+ "ddl-44238": {
+  "titolo": "Inchiesta sul Moby Prince, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44238"
+ },
+ "ddl-46836": {
+  "titolo": "Tutele per i lavoratori delle cave, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46836"
+ },
+ "ddl-46508": {
+  "titolo": "Prevenzione degli infortuni in agricoltura e nella pesca, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46508"
+ },
+ "senato-29154": {
+  "titolo": "Sara Paglini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29154"
+ },
+ "ddl-41422": {
+  "titolo": "Una commissione nazionale per i diritti umani, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41422"
+ },
+ "ddl-42456": {
+  "titolo": "Case famiglia protette per le madri detenute, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/42456"
+ },
+ "ddl-44071": {
+  "titolo": "Le unioni civili, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44071"
+ },
+ "senato-29094": {
+  "titolo": "Emma Fattorini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29094"
+ },
+ "cam-quartapelle": {
+  "titolo": "Lia Quartapelle Procopio, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-306189?tab=anagrafica"
+ },
+ "cam-piccoli": {
+  "titolo": "Flavia Piccoli Nardelli, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-305997?tab=anagrafica"
+ },
+ "cam-costantino": {
+  "titolo": "Celeste Costantino, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-305588?tab=anagrafica"
+ },
+ "cam-galgano-atti": {
+  "titolo": "Adriana Galgano, proposte presentate",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-305692?tab=attivita_svolta"
+ },
+ "cam-galgano": {
+  "titolo": "Adriana Galgano, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/17-305692?tab=anagrafica"
  }
 }
