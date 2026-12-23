@@ -7243,7 +7243,7 @@
    "Assessora"
   ],
   "sintesi": "Tre legislature alla Camera, poi racconti e storie di donne.",
-  "biografia": "È figlia di Gino Scaramucci, primo presidente della Provincia di Perugia. Laureata in Lettere a Perugia, fu eletta in Umbria a ventotto anni. Propose la legge che riordinava l’Ente teatrale italiano, discussa nel 1977, e più fondi per la casa di riposo per musicisti “Giuseppe Verdi” di Milano. Nel terzo mandato fu segretaria di commissione. È stata assessora al Comune di Perugia. Ha pubblicato raccolte di racconti e, nel 2022, un libro su Alice Hallgarten Franchetti.",
+  "biografia": "È figlia di Gino Scaramucci, primo presidente della Provincia di Perugia. Laureata in Lettere a Perugia, fu eletta in Umbria a ventotto anni. Propose la legge che riordinava l’Ente teatrale italiano, discussa nel 1977, e più fondi per la casa di riposo per musicisti “Giuseppe Verdi” di Milano. Nel terzo mandato fu segretaria di commissione. È stata assessora al Comune di Perugia. Ha pubblicato “Il paese di pietra e altri racconti” e, nel 2022, un libro su Alice Hallgarten Franchetti.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "umd-scaramucci",
@@ -9010,11 +9010,10 @@
    "Senatrice"
   ],
   "sintesi": "Medica ospedaliera, portò il suo lavoro nella Commissione Affari sociali.",
-  "biografia": "Lavorava all’ospedale San Gerardo di Monza e fu consigliera comunale nella sua città. Alla Camera sedette per tutta la legislatura nella Commissione Affari sociali. Propose una legge per tutelare chi subisce danni da esami e cure. Chiese conto anche dei ticket e della prevenzione dell’Aids. Quattro anni dopo tornò in Parlamento, al Senato. Dal 1998 fece parte della nuova Commissione parlamentare per l’infanzia.",
+  "biografia": "Era medica ospedaliera, con il grado di aiuto. Alla Camera sedette per tutta la legislatura nella Commissione Affari sociali. Propose una legge per tutelare chi subisce danni da esami e cure. Chiese conto anche dei ticket e della prevenzione dell’Aids. Quattro anni dopo tornò in Parlamento, al Senato.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-231",
-   "are-bernasconi",
    "dib-bernasconi"
   ],
   "camera": "https://storia.camera.it/deputato/anna-maria-bernasconi-19450104",
@@ -10682,7 +10681,7 @@
    "Deputata"
   ],
   "sintesi": "Nata a New York, guidò i Beni culturali in tre governi di fila.",
-  "biografia": "Laureata in Economia a Roma, lavorò all’ufficio studi della Montedison. Dal 1988 al 1994 seguì i rapporti internazionali di Legambiente e nel 1992 era con la delegazione italiana alla conferenza dell’Onu di Rio de Janeiro. Quando fu eletta alla Camera, nel 1994, aveva trentadue anni; vi restò fino al 2013. Da ministra seguì la legge che istituì il MAXXI, il museo romano delle arti contemporanee, e il biglietto dimezzato nei musei per ragazze e ragazzi fra i 18 e i 25 anni. Tornò al governo nel 2006, con la delega ai giovani e allo sport. Più tardi ha presieduto la fondazione del MAXXI.",
+  "biografia": "Laureata in Economia a Roma, dal 1983 al 1987 lavorò all’ufficio studi della Montedison. Entrò poi nella segreteria nazionale di Legambiente, per cui seguì i rapporti internazionali. Nel 1992 era con la delegazione italiana alla conferenza dell’Onu di Rio de Janeiro. Quando fu eletta alla Camera, nel 1994, aveva trentadue anni; vi restò fino al 2013. Da ministra seguì la legge che istituì il MAXXI, il museo romano delle arti contemporanee, e il biglietto dimezzato nei musei per ragazze e ragazzi fra i 18 e i 25 anni. Tornò al governo nel 2006, con la delega ai giovani e allo sport. Più tardi ha presieduto la fondazione del MAXXI.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-dalema1",
@@ -18169,7 +18168,7 @@
    "Deputata"
   ],
   "sintesi": "Giornalista, ha presieduto il Wwf Italia e poi i Verdi.",
-  "biografia": "Fu corrispondente dell’Ansa e condusse “Geo” su Rai Tre. Fu eletta alla Camera in Friuli-Venezia Giulia e si occupò di ambiente e rifiuti. Ha scritto saggi sul legame fra natura e spiritualità e collabora con le religioni sul clima. In un’intervista del 2022 rimpiange la dimensione collettiva della politica: oggi, dice, “il gesto più diffuso è il selfie”.",
+  "biografia": "Fu corrispondente dell’Ansa e condusse “Geo” su Rai Tre. Fu eletta alla Camera in Friuli-Venezia Giulia e si occupò di ambiente e rifiuti. Ha scritto saggi sul legame fra natura e spiritualità e collabora con le religioni sul clima. In un’intervista del 2022 racconta che la sua generazione era abituata a lottare insieme. Oggi, dice, “il gesto più diffuso è il selfie”.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "leg15-302041",
@@ -25974,6 +25973,58 @@
    "st-campana"
   ],
   "camera": "https://storia.camera.it/deputato/micaela-campana-19771011",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "brignone",
+  "nome": "Beatrice",
+  "cognome": "Brignone",
+  "nascita": "1978-01-31",
+  "vivente": true,
+  "luogo": "Senigallia",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2015 al 2018",
+  "gruppo": "Misto, componente Alternativa Libera – Possibile, poi Sinistra Italiana",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Firmò per prima la proposta di abbassare l’Iva sugli assorbenti.",
+  "biografia": "Laureata in giurisprudenza, lavorava come impiegata. Entrò alla Camera a legislatura iniziata, nel luglio del 2015. Il 12 gennaio 2016 presentò una proposta per portare dal 22 al 4 per cento l’Iva sugli assorbenti. “L’igiene femminile è anche una questione politica, sociale e sanitaria”, disse. Il testo fu assegnato alla commissione Finanze. Propose anche un fondo per chi subisce violenza di genere e per gli orfani delle vittime, e il riconoscimento della fibromialgia fra le malattie invalidanti.",
+  "fonti": [
+   "cam-3525",
+   "fq-brignone"
+  ],
+  "camera": "https://storia.camera.it/deputato/beatrice-brignone-19780131",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gagnarli",
+  "nome": "Chiara",
+  "cognome": "Gagnarli",
+  "nascita": "1981-11-20",
+  "vivente": true,
+  "luogo": "Castiglione del Lago",
+  "regione": "Umbria",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di vietare gli animali nei circhi e gli allevamenti da pelliccia.",
+  "biografia": "Laureata in scienze della produzione animale, fu vicepresidente della commissione Agricoltura dal 2015 al 2018. Nell’ottobre del 2013 propose di vietare l’uso di animali nei circhi: il testo fu assorbito quattro anni dopo in quello approvato dalla Camera. La proposta contro gli allevamenti da pelliccia, del 2014, non fu mai discussa. La presentò di nuovo il primo giorno della legislatura successiva. Si occupò anche di macellazione e dei cibi per bambine e bambini.",
+  "fonti": [
+   "cam-1702",
+   "cam-2148",
+   "lav-pellicce"
+  ],
+  "camera": "https://storia.camera.it/deputato/chiara-gagnarli-19811120",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }

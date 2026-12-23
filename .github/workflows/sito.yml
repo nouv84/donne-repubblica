@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.rete.outputs.page_url }}
+      url: ${{ steps.rete2.outputs.page_url || steps.rete.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - name: Costruisci il sito
@@ -25,4 +25,11 @@ jobs:
         with:
           path: pubblico
       - id: rete
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      # A volte GitHub non trova subito il pacchetto: si riprova una volta
+      - if: steps.rete.outcome == 'failure'
+        run: sleep 20
+      - id: rete2
+        if: steps.rete.outcome == 'failure'
         uses: actions/deploy-pages@v5

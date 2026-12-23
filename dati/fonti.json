@@ -3499,11 +3499,6 @@
   "ente": "QUInews Cuoio",
   "url": "https://www.quinewscuoio.it/santa-croce-sull-arno-premiazione-per-otto-donne.htm"
  },
- "are-bernasconi": {
-  "titolo": "Anna Maria Bernasconi",
-  "ente": "Arengario.net, Monza",
-  "url": "https://www.arengario.net/inte/inte12.html"
- },
  "gio-cima": {
   "titolo": "Laura Cima",
   "ente": "Forum delle giornaliste del Mediterraneo",
@@ -11773,5 +11768,25 @@
   "titolo": "Giovanna Melandri, profilo",
   "ente": "European Environment Foundation",
   "url": "https://european-environment-foundation.eu/en-en/about-us/board-of-trustees/melandri-giovanna"
+ },
+ "cam-3525": {
+  "titolo": "L’Iva sui prodotti igienici per le donne, atto 3525",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3525"
+ },
+ "fq-brignone": {
+  "titolo": "La proposta sull’Iva degli assorbenti, 13 gennaio 2016",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2016/01/13/pippo-civati-la-proposta-di-possibile-iva-al-4-per-gli-assorbenti-femminili-e-una-questione-politica-e-sanitaria/2371255/"
+ },
+ "cam-1702": {
+  "titolo": "Il divieto di usare animali nei circhi, atto 1702",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=1702"
+ },
+ "cam-2148": {
+  "titolo": "Il divieto di allevare animali da pelliccia, atto 2148",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=2148"
  }
 }
