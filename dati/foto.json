@@ -6187,5 +6187,21 @@
   "da": "Wikipedia",
   "l": 384,
   "a": 480
+ },
+ "versari": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://it.wikipedia.org/wiki/File:Iris_Versari.jpg",
+  "da": "Wikipedia",
+  "l": 384,
+  "a": 480
+ },
+ "marchiani": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://it.wikipedia.org/wiki/File:Irma-marchiani.jpg",
+  "da": "Wikipedia",
+  "l": 170,
+  "a": 212
  }
 }
