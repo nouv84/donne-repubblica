@@ -11698,5 +11698,45 @@
   "titolo": "I tempi del divorzio, atto 1053",
   "ente": "Camera dei deputati",
   "url": "https://www.camera.it/leg17/126?pdl=1053"
+ },
+ "mic-vibo": {
+  "titolo": "È Vibo Valentia la Capitale italiana del libro per il 2021, 7 maggio 2021",
+  "ente": "Ministero della Cultura",
+  "url": "https://cultura.gov.it/comunicato/20563"
+ },
+ "ita-vibo": {
+  "titolo": "Vibo Valentia Capitale italiana del libro 2021, 7 maggio 2021",
+  "ente": "Italpress",
+  "url": "https://www.italpress.com/?p=213319"
+ },
+ "vivi-limardo": {
+  "titolo": "Rigenerazione urbana, il finanziamento per Vibo Valentia, 4 gennaio 2022",
+  "ente": "ViViPress",
+  "url": "https://vivipress.com/2022/01/04/rigenerazione-vibo-valentia-la-soddisfazione-del-sindaco-maria-limardo"
+ },
+ "mic-siena": {
+  "titolo": "Accordo con il Comune di Siena per il Santa Maria della Scala, dicembre 2026",
+  "ente": "Ministero della Cultura",
+  "url": "https://cultura.gov.it/comunicato/29604"
+ },
+ "fsa-viterbo": {
+  "titolo": "Viterbo punta alla Capitale europea della cultura 2033 con il sostegno di 51 Comuni, 12 maggio 2026",
+  "ente": "Finestre sull’Arte",
+  "url": "https://www.finestresullarte.info/attualita/viterbo-punta-alla-capitale-europea-della-cultura-2033-con-sostegno-di-51-comuni"
+ },
+ "com-piacenza": {
+  "titolo": "Bilancio di metà mandato 2022–2027, 2025",
+  "ente": "Comune di Piacenza",
+  "url": "https://piacenza-api.cloud.municipiumapp.it/s3/5141/allegati/documenti-e-dati/documento-di-programmazione-e-rendicontazione/bilancio-sociale/bmm-2025.pdf"
+ },
+ "ns-murru": {
+  "titolo": "Addio a Simonetta Murru, la prima e finora unica sindaca di Nuoro, 3 aprile 2024",
+  "ente": "La Nuova Sardegna",
+  "url": "https://www.lanuovasardegna.it/nuoro/cronaca/2024/04/03/news/addio-a-simonetta-murru-la-prima-e-finora-unica-sindaca-di-nuoro-1.100500414"
+ },
+ "bl-chiumeo": {
+  "titolo": "Nota dell’Associazione Donne Giuriste, sezione di Trani, 24 aprile 2024",
+  "ente": "BarlettaLive",
+  "url": "https://barlettalive.it/2024/04/24/caso-piccolo-associazione-donne-giuriste-chiesto-lintervento-del-prefetto/"
  }
 }

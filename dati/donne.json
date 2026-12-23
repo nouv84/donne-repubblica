@@ -11632,7 +11632,7 @@
   "nome": "Francesca Simonetta",
   "cognome": "Murru",
   "nascita": "1943-04-26",
-  "morte": "2024",
+  "morte": "2024-04-03",
   "luogo": "Nuoro",
   "nataIn": "Sardegna",
   "regione": "Sardegna",
@@ -11644,11 +11644,12 @@
    "Sindaca"
   ],
   "sintesi": "Sindacalista della Uil, fu la prima sindaca di Nuoro.",
-  "biografia": "La chiamavano Simonetta. Entrò in Consiglio comunale nel 1985 e fu anche vicesindaca. Il marito, Martino Corda, aveva guidato la città prima di lei, dal 1983 al 1985. Quando morì, nel 2024, Nuoro non aveva ancora avuto un’altra sindaca.",
-  "nota": "L’Unione Sarda, nel 2024, la indicava come prima e unica sindaca di Nuoro. L’articolo è del 3 aprile e non dice il giorno della morte.",
+  "biografia": "La chiamavano Simonetta. Entrò in Consiglio comunale nel 1985, fu assessora e poi vicesindaca. Nel 1991 il Consiglio la scelse per guidare la città: il sindaco, allora, non lo votavano i cittadini. Il marito, Martino Corda, socialista come lei, lo era stato dal 1983 al 1985. Quando morì, nel 2024, Nuoro non aveva ancora avuto un’altra sindaca.",
+  "nota": "L’Unione Sarda e La Nuova Sardegna, nel 2024, la indicavano come prima e unica sindaca di Nuoro.",
   "fonti": [
    "min-1991",
-   "us-murru"
+   "us-murru",
+   "ns-murru"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12151,12 +12152,15 @@
    "Sindaca"
   ],
   "sintesi": "Avvocata, fu la prima sindaca di Vibo Valentia.",
-  "biografia": "Vinse al primo turno con 11.219 voti, quasi il 60 per cento. “Inizia una bella storia. Grazie Vibo”, scrisse quella sera. La sostenevano otto liste. Cinque anni dopo decise di non ricandidarsi.",
+  "biografia": "Vinse al primo turno con 11.219 voti, quasi il 60 per cento. La sostenevano otto liste. Il 7 maggio 2021 Vibo Valentia fu scelta all’unanimità come Capitale italiana del libro, fra sei finaliste. Il titolo portava 500 mila euro per realizzare il programma. “La mia città è sempre stata considerata ultima nelle graduatorie”, disse quel giorno. Fra la fine del 2021 e l’inizio del 2022 il governo assegnò alla città 20 milioni del Pnrr per rinnovare gli spazi pubblici. Nel 2024 decise di non ricandidarsi.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2019",
    "ita-limardo",
-   "sky-limardo"
+   "sky-limardo",
+   "mic-vibo",
+   "ita-vibo",
+   "vivi-limardo"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12235,12 +12239,13 @@
    "Consigliera regionale"
   ],
   "sintesi": "Laureata a Miami, ha lavorato come grafica prima della politica.",
-  "biografia": "Fu assessora al Commercio di Piacenza dal 2007 al 2015, poi consigliera regionale. Al ballottaggio del 2022 la sfida era con un’altra donna, la sindaca uscente Patrizia Barbieri. Vinse con il 53,46 per cento. Cresciuta fra Piacenza e gli Stati Uniti, ha anche la cittadinanza americana.",
+  "biografia": "Fu assessora al Commercio di Piacenza dal 2007 al 2015, poi consigliera regionale. Al ballottaggio del 2022 la sfida era con un’altra donna, la sindaca uscente Patrizia Barbieri. Vinse con il 53,46 per cento. Fra i lavori avviati dal Comune nel 2023 c’è la ristrutturazione di due asili nido, Astamblam e Girasole: 3 milioni di euro, e 17 posti in più alla riapertura. Cresciuta fra Piacenza e gli Stati Uniti, ha anche la cittadinanza americana.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
   "fonti": [
    "min-2026",
    "rc-tarasconi",
-   "sky-tarasconi"
+   "sky-tarasconi",
+   "com-piacenza"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12290,12 +12295,13 @@
    "Sindaca"
   ],
   "sintesi": "Fu eletta a trentatré anni, al terzo tentativo.",
-  "biografia": "Guida un movimento civico, fuori dai partiti. Al ballottaggio aveva di fronte un’altra donna, Alessandra Troncarelli, allora assessora regionale. Nel febbraio 2024 le vandalizzarono l’auto e le mandarono una lettera di minacce. Decise di pubblicarla.",
+  "biografia": "Guida un movimento civico, fuori dai partiti. Al ballottaggio aveva di fronte un’altra donna, Alessandra Troncarelli, allora assessora regionale. Nel febbraio 2024 le vandalizzarono l’auto e le mandarono una lettera di minacce. Decise di pubblicarla. Nel maggio 2026 ha presentato la candidatura di Viterbo e della Tuscia a Capitale europea della cultura per il 2033. Vi hanno aderito 51 Comuni: “non è la candidatura di una sola città”, ha detto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
   "fonti": [
    "min-2026",
    "rc-frontini",
-   "open-frontini"
+   "open-frontini",
+   "fsa-viterbo"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12343,12 +12349,13 @@
    "Sindaca"
   ],
   "sintesi": "Prima donna a guidare Siena, ha chiesto di essere chiamata sindaco.",
-  "biografia": "Insegnava italiano e latino alle superiori ed è giornalista. Al ballottaggio raccolse il 52,2 per cento dei voti. La sua avversaria era un’altra donna, Anna Ferretti. Appena eletta disse che voleva ripartire dalla cultura e dai giovani.",
+  "biografia": "Insegnava italiano e latino alle superiori ed è giornalista. Al ballottaggio raccolse il 52,2 per cento dei voti. La sua avversaria era un’altra donna, Anna Ferretti. Appena eletta disse che voleva ripartire dalla cultura e dai giovani. Nel dicembre 2026 ha firmato con il ministero della Cultura un accordo per il Santa Maria della Scala, l’antico ospedale che oggi è un museo. È il passo che prepara l’ingresso dello Stato nella fondazione che lo gestisce.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026. In queste pagine usiamo «sindaca» per tutte.",
   "fonti": [
    "min-2026",
    "naz-fabio",
-   "lib-fabio"
+   "lib-fabio",
+   "mic-siena"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12592,12 +12599,13 @@
    "Sindaca"
   ],
   "sintesi": "Avvocata, guidò Barletta per quasi sette mesi.",
-  "biografia": "La scelse il Consiglio comunale, in anni di giunte brevi. Dal 1993 il sindaco lo votano direttamente i cittadini.",
+  "biografia": "La scelse il Consiglio comunale, in anni di giunte brevi. Dal 1993 il sindaco lo votano direttamente i cittadini. Più di trent’anni dopo, nel 2024, presiedeva la sezione di Trani dell’Associazione Donne Giuriste Italia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il cognome segue i dati del Ministero: i giornali scrivono anche Chiummeo e Chimeo.",
   "fonti": [
    "min-1992",
    "noi-chiumeo",
-   "bv-chiumeo"
+   "bv-chiumeo",
+   "bl-chiumeo"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
