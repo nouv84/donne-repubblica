@@ -13534,7 +13534,7 @@
   "nome": "Giuseppina",
   "cognome": "Bertone",
   "nascita": "1938-10-21",
-  "vivente": true,
+  "vivente": null,
   "luogo": "Rivoli",
   "regione": "Piemonte",
   "mandati": "Camera, dal 1987 al 1992",
@@ -13545,7 +13545,7 @@
   ],
   "sintesi": "Dirigente delle Acli torinesi, nel 1987 si candidò nelle liste del Pci.",
   "biografia": "In quella campagna elettorale le Acli di Torino, l’associazione dei lavoratori cristiani, difesero il voto libero dei credenti: lo sostenevano dal congresso del 1969. Alla Camera entrò nel gruppo della Sinistra indipendente e per cinque anni lavorò nella Commissione Affari sociali. Nel novembre del 1989 intervenne sulla nascita di una commissione per studiare la povertà e l’emarginazione.",
-  "nota": "Non abbiamo ancora una fonte sicura sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il giornale la chiama Pinuccia Bertone.",
+  "nota": "Risulta morta nel 2023, ma non abbiamo ancora una fonte sicura per la data. Il giornale la chiama Pinuccia Bertone.",
   "fonti": [
    "unita-acli-1987",
    "dib-bertone"
@@ -33993,6 +33993,2846 @@
    "dait-2007",
    "dait-2009",
    "dait-2019"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "aiello",
+  "nome": "Piera",
+  "cognome": "Aiello",
+  "nascita": "1967-07-02",
+  "vivente": true,
+  "luogo": "Partanna",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Testimone di giustizia, fu eletta nel collegio di Marsala.",
+  "biografia": "Diventò testimone di giustizia quando Paolo Borsellino era procuratore di Marsala. In quello stesso collegio fu eletta alla Camera nel 2018, con oltre il 51 per cento dei voti. Fece parte della Commissione Giustizia e di quella antimafia. Le sue due proposte di legge riguardano proprio i testimoni di giustizia e gli aiuti alle vittime dell’usura e delle estorsioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-aiello",
+   "dait-pol18",
+   "avv-aiello"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "alaimo",
+  "nome": "Roberta",
+  "cognome": "Alaimo",
+  "nascita": "1979-04-01",
+  "vivente": true,
+  "luogo": "Corleone",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Dipendente pubblica, si occupò di come si valuta il lavoro negli uffici.",
+  "biografia": "È laureata in scienze dell’educazione e ha un master sull’organizzazione della pubblica amministrazione, dove lavora. Eletta a Palermo, passò quattro anni in Commissione Affari costituzionali. La sua proposta di legge, del 2020, cambia le regole con cui gli uffici pubblici fissano gli obiettivi e ne misurano i risultati.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-alaimo",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "alemanno",
+  "nome": "Maria Soave",
+  "cognome": "Alemanno",
+  "nascita": "1972-04-15",
+  "vivente": true,
+  "luogo": "Nardò",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Assicuratrice, propose pene per chi pesca i datteri di mare.",
+  "biografia": "Lavorava nelle assicurazioni e nel 2018 vinse il collegio della sua città, Nardò. Portò alla Camera un tema del suo mestiere: polizze delle auto più chiare e controlli su chi non paga l’assicurazione. Con un’altra proposta, del 2022, chiese pene per la pesca illegale del dattero di mare e di altre specie protette.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-alemanno",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "annibali",
+  "nome": "Lucia",
+  "cognome": "Annibali",
+  "nascita": "1977-09-18",
+  "vivente": true,
+  "luogo": "Urbino",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, lavorò in Commissione Giustizia per le vittime di violenza.",
+  "biografia": "Il 25 novembre 2013 il presidente Giorgio Napolitano la nominò Cavaliere della Repubblica, per il coraggio con cui aveva reagito a un’aggressione. Alla Camera fece parte della Commissione Giustizia. Nel 2018 propose che le vittime siano avvisate quando chi le ha aggredite evade o esce dal carcere; il testo fu assorbito da un altro. Nel settembre 2019 passò dal Partito Democratico a Italia Viva.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-annibali",
+   "dait-pol18",
+   "bq-annibali"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "aprile",
+  "nome": "Nadia",
+  "cognome": "Aprile",
+  "nascita": "1962-11-17",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Commercialista, fu eletta in Salento e seguì le finanze pubbliche.",
+  "biografia": "Nata a Torino, fa la commercialista. Nel 2018 vinse il collegio pugliese di Casarano. Restò quasi sempre in Commissione Finanze, con un breve passaggio alla Giustizia nell’estate del 2020. Dal gennaio di quell’anno faceva parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-aprile",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "avossa",
+  "nome": "Eva",
+  "cognome": "Avossa",
+  "nascita": "1952-05-16",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2021 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Per anni vicesindaca di Salerno, arrivò alla Camera nel 2021.",
+  "biografia": "Laureata in lettere, fu vicesindaca di Salerno in tre diversi mandati, a partire dal 2006. Entrò alla Camera nel marzo 2021, al posto di Marco Minniti, e lavorò in Commissione Agricoltura. Era anche nella commissione d’inchiesta sulle comunità che accolgono minori. In seguito è tornata nella giunta della sua città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-avossa",
+   "dait-pol18",
+   "dait-2007",
+   "dait-2011",
+   "dait-2016",
+   "dait-2023"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "baldini",
+  "nome": "Maria Teresa",
+  "cognome": "Baldini",
+  "nascita": "1961-01-22",
+  "vivente": true,
+  "luogo": "Pietrasanta",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2019 al 2022",
+  "gruppo": "Fratelli d’Italia, Forza Italia, Coraggio Italia, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Chirurga, propose di riportare San Giuseppe tra i giorni di festa.",
+  "biografia": "Medica, specializzata in microchirurgia, fu consigliera regionale in Lombardia dal 2013. Arrivò alla Camera nel giugno 2019, al posto di Carlo Fidanza. Tra le sue proposte ci sono il ritorno della festa di San Giuseppe il 19 marzo, una giornata nazionale dedicata alle case natali dei personaggi illustri, regole per i subacquei e spazi stabili per circhi e giostre.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-baldini",
+   "dait-pol18",
+   "dait-2013"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barbuto",
+  "nome": "Elisabetta Maria",
+  "cognome": "Barbuto",
+  "nascita": "1957-07-14",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata e insegnante, volle il diritto e l’economia in tutte le superiori.",
+  "biografia": "Fu eletta a Crotone. Insegnava alle superiori e faceva l’avvocata, e una sua proposta porta lo studio del diritto e dell’economia in tutte le scuole secondarie di secondo grado. Con un’altra chiese un fondo per pagare i viaggi ai malati gravi costretti a curarsi lontano da casa. Lavorò nelle Commissioni Trasporti e Giustizia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-barbuto",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "baroni-anna-lisa",
+  "nome": "Anna Lisa",
+  "cognome": "Baroni",
+  "nascita": "1959-10-20",
+  "vivente": true,
+  "luogo": "Mantova",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Avvocata mantovana, prima in Regione e poi in Commissione Agricoltura.",
+  "biografia": "Avvocata civilista, si è specializzata in diritto tributario e delle società. Entrò nel consiglio regionale della Lombardia nel 2013. Cinque anni dopo fu eletta alla Camera, dove lavorò per tutta la legislatura in Commissione Agricoltura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-baroni-anna-lisa",
+   "dait-pol22",
+   "dait-2013"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bartolozzi",
+  "nome": "Giusi",
+  "cognome": "Bartolozzi",
+  "nascita": "1969-12-18",
+  "vivente": true,
+  "luogo": "Gela",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Magistrata, scrisse uno dei testi contro la violenza per motivi di genere.",
+  "biografia": "Era magistrata in corte d’appello quando fu eletta. In Commissione Giustizia fu segretaria per tre anni. Una sua proposta sulle discriminazioni e la violenza per motivi di genere fece parte del testo che la Camera approvò e passò al Senato. Presentò diciotto proposte, molte sulla magistratura: tra queste, più equilibrio tra donne e uomini nel Consiglio superiore.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-bartolozzi",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bologna",
+  "nome": "Fabiola",
+  "cognome": "Bologna",
+  "nascita": "1972-09-29",
+  "vivente": true,
+  "luogo": "Sora",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Neurologa, è tra le prime firmatarie della legge sulle malattie rare.",
+  "biografia": "Neurologa, lavorava come dirigente medico. Nell’ottobre 2018 presentò una proposta per sostenere la ricerca sui farmaci orfani e la cura delle malattie rare: tre anni più tardi confluì nella legge 175 del 2021. Chiese anche regole sull’anonimato di chi dona un organo e di chi lo riceve. Rimase in Commissione Affari sociali per tutta la legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-bologna",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bubisutti",
+  "nome": "Aurelia",
+  "cognome": "Bubisutti",
+  "nascita": "1951-03-24",
+  "vivente": true,
+  "luogo": "Tolmezzo",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Assessora a Tolmezzo, si occupò delle donne che lavorano in agricoltura.",
+  "biografia": "Fu assessora nella sua città, Tolmezzo, dal 2009. Entrò alla Camera nel luglio 2018, al posto di Massimiliano Fedriga. Sedeva in Commissione Agricoltura quando, l’8 marzo 2022, presentò la sua unica proposta: aiutare il lavoro e le imprese delle donne nei campi, nei boschi e nella pesca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-bubisutti",
+   "dait-pol18",
+   "dait-2009"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cantone",
+  "nome": "Carla",
+  "cognome": "Cantone",
+  "nascita": "1947-11-01",
+  "vivente": true,
+  "luogo": "Zinasco",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Sindacalista, guidò i pensionati della Cgil e poi quelli europei.",
+  "biografia": "Era segretaria generale dello Spi, il sindacato dei pensionati della Cgil, quando nel settembre 2015 fu eletta alla guida della Ferpa, che riunisce i pensionati di tutta Europa. Alla Camera fu segretaria della Commissione Lavoro. Presentò tre proposte: sull’organizzazione di Inps e Inail, sulla pensione anticipata e su un fondo per i centri sociali degli anziani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-cantone",
+   "dait-pol18",
+   "eunews-cantone"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carbonaro",
+  "nome": "Alessandra",
+  "cognome": "Carbonaro",
+  "nascita": "1986-09-06",
+  "vivente": true,
+  "luogo": "Reggio di Calabria",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Organizzatrice teatrale, si occupò di spettacolo dal vivo.",
+  "biografia": "È laureata in musicologia e organizzava spettacoli di teatro e di musica. Fu eletta in Emilia-Romagna. In Commissione Cultura propose una rete nazionale di osservatori dello spettacolo, per raccogliere i dati del settore. Dal dicembre 2021 al luglio 2022 fu vicepresidente vicaria del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-carbonaro",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casa-vittoria",
+  "nome": "Vittoria",
+  "cognome": "Casa",
+  "nascita": "1958-05-01",
+  "vivente": true,
+  "luogo": "Bagheria",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Preside, guidò la Commissione Cultura della Camera dal 2020 al 2022.",
+  "biografia": "Dirigente scolastica, nel 2011 fu assessora a Bagheria. Nel 2018 vinse il collegio della sua città. Dal luglio 2020 presiedette la Commissione Cultura, scienza e istruzione. Pensava alla scuola anche nelle sue proposte: lezioni di educazione sanitaria per i ragazzi e cure per chi non riesce a stare senza telefono, la cosiddetta nomofobia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-casa-vittoria",
+   "dait-pol18",
+   "dait-2011"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ciaga",
+  "nome": "Graziella Leyla",
+  "cognome": "Ciagà",
+  "nascita": "1965-04-01",
+  "vivente": true,
+  "luogo": "Bergamo",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2021 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Architetta e ricercatrice, fu assessora a Bergamo dal 2014.",
+  "biografia": "Ha un dottorato in conservazione dei beni architettonici ed era ricercatrice universitaria. Dal 2014 fece parte della giunta di Bergamo. Alla Camera arrivò nell’aprile 2021, al posto di Giovanni Sanga: lavorò in Commissione Finanze e in quella che indagava sul disastro della Moby Prince.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ciaga",
+   "dait-pol18",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ciampi",
+  "nome": "Lucia",
+  "cognome": "Ciampi",
+  "nascita": "1950-01-07",
+  "vivente": true,
+  "luogo": "Calcinaia",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Calcinaia dal 2009, volle scuole più sicure.",
+  "biografia": "Laureata in filosofia, fu eletta sindaca del suo paese, Calcinaia, nel 2009 e di nuovo nel 2014. Alla Camera propose norme sulla sicurezza degli edifici scolastici. Un altro suo testo riguarda le strade e le piazze da risistemare dopo la posa dei cavi telefonici. Dal 2020 fu vicepresidente della commissione d’inchiesta sulla comunità Il Forteto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ciampi",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cimino",
+  "nome": "Rosalba",
+  "cognome": "Cimino",
+  "nascita": "1990-03-01",
+  "vivente": true,
+  "luogo": "Agrigento",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Laureata in lettere, fu eletta alla Camera a ventotto anni.",
+  "biografia": "Nata ad Agrigento nel 1990, si è laureata in lettere moderne. Nei primi due anni della legislatura lavorò in Commissione Agricoltura; nel luglio 2020 passò alla Cultura. Fece parte anche del comitato che controlla l’attuazione dell’accordo di Schengen.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-cimino",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "colmellere",
+  "nome": "Angela",
+  "cognome": "Colmellere",
+  "nascita": "1976-09-20",
+  "vivente": true,
+  "luogo": "Valdobbiadene",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Maestra e sindaca di Miane, si occupò di istituti tecnici superiori.",
+  "biografia": "Maestra elementare, guidava Miane, nel Trevigiano, dal 2009. In Commissione Cultura fu segretaria. La sua proposta per riorganizzare l’istruzione tecnica superiore entrò nel testo che la Camera approvò e mandò al Senato. Chiese anche celebrazioni per i duecento anni dalla morte di Antonio Canova e una giornata della lingua latina.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-colmellere",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014",
+   "dait-2019"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "corneli",
+  "nome": "Valentina",
+  "cognome": "Corneli",
+  "nascita": "1986-03-13",
+  "vivente": true,
+  "luogo": "Giulianova",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, propose nel 2022 la settimana lavorativa corta.",
+  "biografia": "Ha un dottorato in diritto costituzionale e fa l’avvocata. Restò in Commissione Affari costituzionali dall’inizio alla fine della legislatura. Fra le sue proposte ci sono la settimana lavorativa corta, lo studio del cinema e del teatro nelle superiori e i referendum sui trattati internazionali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-corneli",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "costanzo",
+  "nome": "Jessica",
+  "cognome": "Costanzo",
+  "nascita": "1984-01-19",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Lavorò sempre in Commissione Lavoro, tra appalti e cooperative.",
+  "biografia": "Laureata in scienze politiche, fece parte della Commissione Lavoro per tutta la legislatura. Scrisse proposte sugli appalti e sulle cooperative, sul risarcimento a chi viene licenziato senza rispettare le procedure e sulle casse di previdenza private. Con un altro testo chiese di riconoscere il mestiere di mediatore interculturale. Dal febbraio 2021 fece parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-costanzo",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "covolo",
+  "nome": "Silvia",
+  "cognome": "Covolo",
+  "nascita": "1981-10-11",
+  "vivente": true,
+  "luogo": "Marostica",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, fu eletta sindaca di Breganze a ventisette anni.",
+  "biografia": "Aveva ventisette anni quando, nel 2009, diventò sindaca di Breganze, nel Vicentino; in seguito è stata più volte consigliera comunale. Avvocata, ha anche due lauree in economia. Alla Camera seguì banche e tasse in Commissione Finanze. La sua proposta di legge riguarda i limiti al rumore.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-covolo",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014",
+   "dait-2024"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cristina",
+  "nome": "Mirella",
+  "cognome": "Cristina",
+  "nascita": "1966-09-21",
+  "vivente": true,
+  "luogo": "Verbania",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata di Verbania, propose una legge quadro sui sentieri.",
+  "biografia": "Avvocata e giornalista pubblicista, siede in consiglio comunale a Verbania dal 2014. Lavorò in Commissione Giustizia. Il suo territorio è al centro delle proposte che presentò: una zona economica speciale per il Verbano-Cusio-Ossola e regole nazionali per i sentieri. Chiese anche il ritorno al voto diretto per i presidenti di Provincia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-cristina",
+   "dait-pol18",
+   "dait-2014",
+   "dait-2024"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cunial",
+  "nome": "Sara",
+  "cognome": "Cunial",
+  "nascita": "1979-07-08",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice agricola, scrisse uno dei testi sull’agricoltura contadina.",
+  "biografia": "Laureata in chimica industriale, aveva un’azienda agricola. La sua proposta sull’agricoltura contadina confluì nel testo approvato dalla Camera e trasmesso al Senato. Nel 2021 chiese che l’Italia aderisse al trattato che proibisce le armi nucleari. Dall’aprile 2019 fece parte del Gruppo misto; lavorò nelle Commissioni Agricoltura e Ambiente.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-cunial",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "d-arrando",
+  "nome": "Celeste",
+  "cognome": "D’Arrando",
+  "nascita": "1985-03-23",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose aiuti per chi assiste un familiare malato o disabile.",
+  "biografia": "Formatrice, fu eletta nel collegio di Collegno. Le sue quattro proposte parlano tutte di cura: sostegno a chi assiste un familiare, progetti su misura per i malati, una riforma del lavoro degli operatori sociosanitari, un riordino delle leggi sulla disabilità. Quest’ultima fu assorbita da un altro testo. Lavorò sempre in Commissione Affari sociali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-d-arrando",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-angelis-sara",
+  "nome": "Sara",
+  "cognome": "De Angelis",
+  "nascita": "1976-07-06",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Volle celebrare Maria Bergamas, la madre che scelse il Milite ignoto.",
+  "biografia": "Impiegata, si occupò di affari costituzionali e poi di cultura. Nel marzo 2022 presentò una proposta per celebrare Maria Bergamas. Le altre due riguardano l’ordinamento di Roma capitale e una medaglia per chi dona sangue, organi o midollo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-de-angelis-sara",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-carlo-sabrina",
+  "nome": "Sabrina",
+  "cognome": "De Carlo",
+  "nascita": "1988-07-08",
+  "vivente": true,
+  "luogo": "Latisana",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di punire chi crea finti nudi di persone reali.",
+  "biografia": "Fu eletta in Friuli-Venezia Giulia. Nel marzo 2021 presentò una proposta per punire chi modifica l’immagine di una persona reale così da farla apparire nuda. Un’altra chiedeva di ratificare la Carta europea delle lingue regionali o minoritarie. Fece parte della commissione d’inchiesta sulla morte di Giulio Regeni e della delegazione italiana al Consiglio d’Europa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-de-carlo-sabrina",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-giorgi-rosalba",
+  "nome": "Rosalba",
+  "cognome": "De Giorgi",
+  "nascita": "1970-05-01",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, fu eletta nel collegio di Taranto.",
+  "biografia": "Giornalista professionista, nel 2018 vinse il collegio di Taranto. Fece parte della Commissione Politiche dell’Unione europea e della vigilanza sulla Rai. La sua proposta di legge riguarda i bambini: limiti all’uso dei dispositivi senza fili sotto i dodici anni e niente telefoni nelle scuole elementari e medie.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-de-giorgi-rosalba",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "deiana-paola",
+  "nome": "Paola",
+  "cognome": "Deiana",
+  "nascita": "1985-04-05",
+  "vivente": true,
+  "luogo": "Alghero",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Laureata in scienze ambientali, si occupò di plastica e di coste.",
+  "biografia": "Ha studiato scienze per l’ambiente e il territorio e lavorò sempre in Commissione Ambiente. Propose bottiglie per alimenti fatte soltanto di materiale riciclato e regole per smaltire le piante che il mare lascia sulle spiagge. Un terzo testo riguarda chi amministra i porti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-deiana-paola",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-lorenzo-rina",
+  "nome": "Rina",
+  "cognome": "De Lorenzo",
+  "nascita": "1965-12-15",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Liberi e Uguali",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, propose regole contro le molestie morali al lavoro.",
+  "biografia": "Insegnava alle superiori e fu eletta a Napoli, nel collegio di Ponticelli. Il lavoro è il filo delle sue proposte: norme contro le molestie morali e le violenze psicologiche, più tutele per i tirocini, criteri per misurare quanto un sindacato rappresenta i lavoratori. Nel dicembre 2021 chiese di aprire il collocamento obbligatorio alle donne vittime di violenza domestica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-de-lorenzo-rina",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "del-re",
+  "nome": "Emanuela Claudia",
+  "cognome": "Del Re",
+  "nascita": "1963-12-06",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2021",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Sociologa, fu viceministra degli Esteri e inviata europea nel Sahel.",
+  "biografia": "Ricercatrice universitaria, studia i conflitti internazionali. Fu eletta a Roma nel 2018 e dal giugno di quell’anno entrò nel governo: sottosegretaria e poi viceministra degli Esteri, fino al febbraio 2021. Il 30 giugno 2021 lasciò la Camera. Il giorno dopo cominciò a lavorare come rappresentante speciale dell’Unione europea per il Sahel. L’incarico fu prorogato fino al novembre 2024.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-del-re",
+   "dait-pol18",
+   "eurlex-2021-1011"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "del-sesto",
+  "nome": "Margherita",
+  "cognome": "Del Sesto",
+  "nascita": "1980-08-27",
+  "vivente": true,
+  "luogo": "Teano",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose aiuti per chi coltiva noci, nocciole e bambù.",
+  "biografia": "Laureata in linguistica, è dipendente pubblica. Passò da una commissione all’altra: Agricoltura, Politiche europee, Cultura, Attività produttive. Le sue due proposte guardano ai campi: sostegno alla frutta a guscio e alla coltivazione del bambù. Nel 2022 fu delegata d’aula di Insieme per il futuro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-del-sesto",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-donna",
+  "nome": "Michaela",
+  "cognome": "Di Donna",
+  "nascita": "1977-09-29",
+  "vivente": true,
+  "luogo": "Foggia",
+  "regione": "Puglia",
+  "mandati": "Camera, nel 2022",
+  "gruppo": "Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Docente all’accademia di belle arti, fu deputata negli ultimi mesi del 2022.",
+  "biografia": "Laureata in giurisprudenza, insegna all’accademia di belle arti. Nel 2018 era candidata con Forza Italia a Foggia, la sua città, e non fu eletta. Entrò alla Camera il 13 luglio 2022, al posto di Elio Vito, e fece parte della Commissione Cultura fino alla fine della legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-di-donna",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-stasio",
+  "nome": "Iolanda",
+  "cognome": "Di Stasio",
+  "nascita": "1992-02-24",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "A lei si deve la prima proposta sulla zona economica esclusiva in mare.",
+  "biografia": "Eletta a ventisei anni, nel dicembre 2019 presentò la proposta per istituire una zona economica esclusiva oltre le acque territoriali. Diventò la legge 91 del giugno 2021. Lavorò molto in Commissione Esteri e scrisse anche un testo sui Comitati degli italiani all’estero. Dal giugno 2022 presiedette il gruppo di Insieme per il futuro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-di-stasio",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ehm",
+  "nome": "Yana Chiara",
+  "cognome": "Ehm",
+  "nascita": "1990-06-19",
+  "vivente": true,
+  "luogo": "Gusterath",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Studiosa di Medio Oriente, lavorò in Commissione Esteri.",
+  "biografia": "Nata in Germania, si è laureata in scienze politiche e islamiche e ha un master sulle relazioni internazionali di Medio Oriente, Caucaso e Asia centrale. Fu eletta in Toscana. Seguì soprattutto gli affari esteri. Nell’ottobre 2021 presentò una proposta contro le delocalizzazioni, per difendere i posti di lavoro e le fabbriche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ehm",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "emiliozzi",
+  "nome": "Mirella",
+  "cognome": "Emiliozzi",
+  "nascita": "1968-06-11",
+  "vivente": true,
+  "luogo": "Macerata",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante di lingue, fu segretaria della Commissione Esteri.",
+  "biografia": "Insegnava lingue straniere alle superiori. Nel 2012 si candidò a sindaca di Civitanova Marche e restò in consiglio comunale; sei anni più tardi vinse quel collegio per la Camera. Passò tutta la legislatura in Commissione Esteri, di cui dal luglio 2020 fu segretaria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-emiliozzi",
+   "dait-pol18",
+   "dait-2012"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ermellino",
+  "nome": "Alessandra",
+  "cognome": "Ermellino",
+  "nascita": "1978-09-22",
+  "vivente": true,
+  "luogo": "Taranto",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Grafica pubblicitaria, si occupò di militari e di Difesa.",
+  "biografia": "Laureata in filologia moderna, faceva la grafica pubblicitaria. In Commissione Difesa presentò tre proposte sul personale: chi non è più idoneo al servizio, i trasferimenti volontari, i dipendenti civili del ministero. Una quarta chiedeva una riserva dello Stato per i soccorsi nelle emergenze. Fece parte della commissione d’inchiesta sulla morte di David Rossi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ermellino",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fantuz",
+  "nome": "Marica",
+  "cognome": "Fantuz",
+  "nascita": "1979-06-08",
+  "vivente": true,
+  "luogo": "Motta di Livenza",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Meduna di Livenza, fu vicepresidente della Commissione Difesa.",
+  "biografia": "Geometra, fu eletta sindaca di Meduna di Livenza, nel Trevigiano, nel 2009 e poi nel 2014. Alla Camera fu vicepresidente della Commissione Difesa per tutta la legislatura. Nel dicembre 2021 presentò una proposta sui punti di accoglienza del neonato e sul reato di abbandono di minore.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-fantuz",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "faro",
+  "nome": "Marialuisa",
+  "cognome": "Faro",
+  "nascita": "1984-07-12",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Volle i cittadini coinvolti nelle scelte di bilancio di Comuni e Regioni.",
+  "biografia": "Era direttrice tecnica di un’agenzia di viaggi. Fu eletta in Puglia e lavorò in Commissione Bilancio. Il primo agosto 2018 depositò due proposte: far partecipare i cittadini ai bilanci degli enti locali e calcolare gli effetti economici e sociali delle leggi di spesa. Dal 2022 fu vicepresidente del suo nuovo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-faro",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ferraioli",
+  "nome": "Marzia",
+  "cognome": "Ferraioli",
+  "nascita": "1950-02-14",
+  "vivente": true,
+  "luogo": "Pagani",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Professoressa di procedura penale all’università di Roma Tor Vergata.",
+  "biografia": "Fu eletta nel collegio di Agropoli. Da docente di diritto processuale penale propose di vietare l’uso delle denunce anonime e di rivedere le norme sull’omicidio stradale. Altri testi parlano di guide nei musei e di copie abusive dei film. Nel dicembre 2021 chiese l’obbligo di vaccinarsi contro il Covid.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ferraioli",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fiorini",
+  "nome": "Benedetta",
+  "cognome": "Fiorini",
+  "nascita": "1976-01-09",
+  "vivente": true,
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta a Sassuolo, si occupò di ceramica e di prodotti italiani.",
+  "biografia": "Lavorava nelle relazioni istituzionali di un gruppo bancario. Seguì le imprese in Commissione Attività produttive, di cui fu segretaria. Eletta nel distretto delle piastrelle, propose misure per l’industria della ceramica; chiese anche un ministero per i prodotti italiani e uno sconto fiscale sui cosmetici per i malati di tumore. Nell’agosto 2020 passò da Forza Italia alla Lega.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-fiorini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "flati",
+  "nome": "Francesca",
+  "cognome": "Flati",
+  "nascita": "1982-11-16",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Ingegnera gestionale, si occupò di bilancio e di cani randagi.",
+  "biografia": "È laureata in ingegneria gestionale e lavorò sempre in Commissione Bilancio. Scrisse due proposte sugli animali da compagnia e sul randagismo. Con la terza chiese che restasse allo Stato la parte dell’otto per mille di chi non indica una scelta. Era anche nella commissione di vigilanza sulla Rai.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-flati",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fogliani",
+  "nome": "Ketty",
+  "cognome": "Fogliani",
+  "nascita": "1969-06-14",
+  "vivente": true,
+  "luogo": "San Donà di Piave",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Sua la proposta sulla patente nautica diventata legge nel 2019.",
+  "biografia": "Imprenditrice, fu eletta nel collegio di Chioggia. Nel maggio 2019 chiese di rinviare l’obbligo di patente per alcuni motori da barca: in meno di tre mesi era legge. La laguna e la costa tornano in altri suoi testi, dalla sicurezza dei trasporti sull’acqua ai terreni demaniali di Chioggia e Caorle. Dal giugno 2024 è assessora a Portogruaro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-fogliani",
+   "dait-pol18",
+   "dait-2024"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "foscolo",
+  "nome": "Sara",
+  "cognome": "Foscolo",
+  "nascita": "1973-09-03",
+  "vivente": true,
+  "luogo": "Loano",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale",
+   "Assessora",
+   "Vicesindaca"
+  ],
+  "sintesi": "Savonese, propose di riconoscere la fibromialgia come malattia invalidante.",
+  "biografia": "Dal giugno 2013 fece parte della giunta provinciale di Savona; l’anno dopo diventò vicesindaca di Pietra Ligure. Alla Camera restò sempre in Commissione Affari sociali. Le sue proposte riguardano la fibromialgia, la sensibilità chimica multipla e le regole per funerali e cremazioni. Nell’ottobre 2024 è stata eletta nel consiglio regionale della Liguria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-foscolo",
+   "dait-pol18",
+   "dait-2013",
+   "dait-2014",
+   "dait-2025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frate",
+  "nome": "Flora",
+  "cognome": "Frate",
+  "nascita": "1983-07-03",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, chiese un’inchiesta sugli studenti rimasti senza lezioni a distanza.",
+  "biografia": "Sociologa e insegnante, nell’agosto 2020 propose una commissione d’inchiesta sugli studenti esclusi dalla didattica a distanza. Altri due suoi testi riguardano i docenti precari di religione e la polizia locale. Lavorò nelle Commissioni Cultura, Lavoro e Affari costituzionali. Dopo quasi due anni nel Gruppo misto, nel dicembre 2021 entrò in Italia Viva.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-frate",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gagliardi-manuela",
+  "nome": "Manuela",
+  "cognome": "Gagliardi",
+  "nascita": "1973-01-18",
+  "vivente": true,
+  "luogo": "La Spezia",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata e assessora alla Spezia, propose un ministero del mare.",
+  "biografia": "Era assessora alla Spezia dal luglio 2017; nel 2022 è rientrata in giunta. Alla Camera seguì ambiente e lavori pubblici e presentò venti proposte. Parlano di lavoro agile, di chi assiste un familiare con disabilità, di lavoratori frontalieri, di un ministero del mare. Quella per mettere lo sport nella Costituzione fu assorbita da un altro testo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-gagliardi-manuela",
+   "dait-pol18",
+   "dait-2017",
+   "dait-2022"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "galizia",
+  "nome": "Francesca",
+  "cognome": "Galizia",
+  "nascita": "1981-02-21",
+  "vivente": true,
+  "luogo": "Putignano",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Studiosa di migrazioni, propose tutele per gli interpreti nei processi di mafia.",
+  "biografia": "Ha un dottorato in demografia e si è specializzata sulle migrazioni e l’esclusione sociale. Fu eletta a Molfetta. Una sua proposta protegge interpreti e traduttori che lavorano nei procedimenti contro la criminalità organizzata; un’altra applica le regole europee sulla mediazione. Lavorò soprattutto sulle politiche dell’Unione europea e fu tesoriera del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-galizia",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gerardi",
+  "nome": "Francesca",
+  "cognome": "Gerardi",
+  "nascita": "1984-06-28",
+  "vivente": true,
+  "luogo": "Ceccano",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Consigliera a Pontecorvo, fu segretaria della Commissione Finanze.",
+  "biografia": "Entrò nel consiglio comunale di Pontecorvo nel 2015. Tre anni dopo fu eletta alla Camera nel Lazio. In Commissione Finanze lavorò per tutta la legislatura e dal luglio 2020 ne fu segretaria. La sua proposta chiede più cure e assistenza gratuite per le vittime di reati violenti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-gerardi",
+   "dait-pol18",
+   "dait-2015"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giacometti",
+  "nome": "Antonietta",
+  "cognome": "Giacometti",
+  "nascita": "1962-03-10",
+  "vivente": true,
+  "luogo": "Canda",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Vicesindaca"
+  ],
+  "sintesi": "Imprenditrice agroalimentare, vicesindaca di Badia Polesine.",
+  "biografia": "Aveva un’impresa nel settore agroalimentare e dal giugno 2017 era vicesindaca di Badia Polesine. L’anno seguente vinse il collegio di Rovigo. In Parlamento si occupò di trasporti, poste e telecomunicazioni. Nel 2022 è stata rieletta in consiglio comunale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-giacometti",
+   "dait-pol18",
+   "dait-2017",
+   "dait-2022"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giannone",
+  "nome": "Veronica",
+  "cognome": "Giannone",
+  "nascita": "1981-07-17",
+  "vivente": true,
+  "luogo": "Galatina",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, Gruppo misto, poi Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Si occupò di affidamento dei minori e di cognome dei figli.",
+  "biografia": "Fu segretaria della commissione per l’infanzia e l’adolescenza per tutta la legislatura. I bambini sono al centro anche delle sue proposte: ascoltarli nei procedimenti che li riguardano, rivedere le regole dell’affidamento, cambiare quelle sul cognome. Lavorò prima in Commissione Lavoro e poi alla Giustizia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-giannone",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giordano-conny",
+  "nome": "Conny",
+  "cognome": "Giordano",
+  "nascita": "1983-12-06",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Fece parte della commissione d’inchiesta sulla morte di Giulio Regeni.",
+  "biografia": "Il suo nome completo è Concetta, ma nella scheda della Camera e sulla lista elettorale compare come Conny. È laureata in filologia moderna. Lavorò in tre commissioni, Cultura, Politiche dell’Unione europea e Affari costituzionali. Era anche nella vigilanza sulla Rai e nella commissione d’inchiesta sulla morte di Giulio Regeni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-giordano-conny",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gobbato",
+  "nome": "Claudia",
+  "cognome": "Gobbato",
+  "nascita": "1987-01-19",
+  "vivente": true,
+  "luogo": "Vizzolo Predabissi",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata, lavorò nelle Commissioni Ambiente e Difesa.",
+  "biografia": "Prima di essere eletta, a trentun anni, faceva l’impiegata. Passò i primi due anni in Commissione Ambiente e gli altri due alla Difesa. Fece parte anche della commissione parlamentare per l’infanzia e l’adolescenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-gobbato",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grippa",
+  "nome": "Carmela",
+  "cognome": "Grippa",
+  "nascita": "1973-01-18",
+  "vivente": true,
+  "luogo": "Lucera",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese di riaprire i piccoli tribunali soppressi nel 2012.",
+  "biografia": "Gestiva gli acquisti di un’azienda di trasporti e in Commissione Trasporti restò quattro anni. Fu eletta in Abruzzo, nel collegio di Vasto. Nel marzo 2021 presentò una proposta per riaprire gli uffici giudiziari soppressi. Nell’estate del 2022 diventò vicepresidente vicaria del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-grippa",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ianaro",
+  "nome": "Angela",
+  "cognome": "Ianaro",
+  "nascita": "1967-08-28",
+  "vivente": true,
+  "luogo": "Benevento",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Docente di farmacologia, propose norme per prevenire il melanoma.",
+  "biografia": "Professoressa associata di farmacologia, fu eletta nella sua città, Benevento. Lavorò in Commissione Affari sociali e portò alla Camera temi vicini ai suoi studi: la prevenzione del melanoma e centri per l’uso corretto dei farmaci. Propose anche lezioni di educazione sentimentale e sessuale nelle scuole e una riforma del settore termale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ianaro",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "iorio",
+  "nome": "Marianna",
+  "cognome": "Iorio",
+  "nascita": "1985-02-11",
+  "vivente": true,
+  "luogo": "Maddaloni",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice, laureata in scienze del turismo.",
+  "biografia": "Ha studiato scienze del turismo e aveva un’impresa. Alla Camera lavorò prima in Commissione Difesa e poi, dal luglio 2020, alla Cultura. Nel giugno 2022 passò dal Movimento 5 Stelle a Insieme per il futuro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-iorio",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lapia",
+  "nome": "Mara",
+  "cognome": "Lapia",
+  "nascita": "1976-08-22",
+  "vivente": true,
+  "luogo": "Nuoro",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, propose cure a scuola per i ragazzi con malattie croniche.",
+  "biografia": "Avvocata con una specializzazione in criminologia, fu eletta nella sua Nuoro. In Commissione Affari sociali presentò proposte sulla trasparenza della spesa sanitaria e sull’assistenza agli studenti con malattie croniche. Nel 2021 chiese una polizia specializzata nei reati contro l’ambiente. Dal dicembre 2020 fece parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-lapia",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "legnaioli",
+  "nome": "Donatella",
+  "cognome": "Legnaioli",
+  "nascita": "1960-01-04",
+  "vivente": true,
+  "luogo": "San Giuliano Terme",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Assessora a Cascina, chiese un fondo per i figli delle vittime del lavoro.",
+  "biografia": "Dipendente pubblica, nel 2016 entrò nella giunta di Cascina, nel Pisano. In Commissione Lavoro fu segretaria dal 2020. Propose un fondo per far studiare i figli di chi muore sul lavoro e uno sconto fiscale per rendere accessibili alle persone con disabilità gli stabilimenti balneari. Fece parte anche dell’inchiesta sulla Moby Prince.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-legnaioli",
+   "dait-pol18",
+   "dait-2016"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "licatini",
+  "nome": "Caterina",
+  "cognome": "Licatini",
+  "nascita": "1979-10-01",
+  "vivente": true,
+  "luogo": "Mazara del Vallo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Chimica farmaceutica, scrisse sedici proposte, quasi tutte sull’ambiente.",
+  "biografia": "Ha due lauree, in chimica farmaceutica e in tecniche della prevenzione sul lavoro. Le sue proposte toccano cose molto concrete: bollini compostabili sulla frutta, attrezzi da pesca con meno plastica, ceneri vulcaniche, multe per chi getta rifiuti dall’auto. Una, sulla cannabis coltivata per uso personale, arrivò fino all’esame dell’aula.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-licatini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lorenzoni-eva",
+  "nome": "Eva",
+  "cognome": "Lorenzoni",
+  "nascita": "1986-01-15",
+  "vivente": true,
+  "luogo": "Manerbio",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "A ventitré anni era già assessora a Gambara, nel Bresciano.",
+  "biografia": "Fu assessora a Gambara dal 2009 e poi consigliera comunale. Alla Camera arrivò a trentadue anni. Lavorò in Commissione Lavoro e, dal marzo 2021, all’Ambiente. Propose di contare per intero ai fini della pensione i periodi di lavoro a tempo parziale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-lorenzoni-eva",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "loss",
+  "nome": "Martina",
+  "cognome": "Loss",
+  "nascita": "1975-02-24",
+  "vivente": true,
+  "luogo": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2019 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Dottoressa forestale, si occupò di castagni e di agricoltura.",
+  "biografia": "È laureata in scienze forestali e fa la dottoressa forestale. Nel novembre 2018 entrò nel consiglio comunale di Trento; pochi mesi dopo, nel maggio 2019, fu eletta alla Camera al posto di Giulia Zanotelli. In Commissione Agricoltura presentò una proposta per curare i boschi di castagno e le tradizioni che vi sono legate.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-loss",
+   "dait-pol22",
+   "dait-2018"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lucchini",
+  "nome": "Elena",
+  "cognome": "Lucchini",
+  "nascita": "1984-04-01",
+  "vivente": true,
+  "luogo": "Voghera",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Biologa, dal 2022 è assessora della Regione Lombardia.",
+  "biografia": "Laureata in biologia medica, vinse il collegio di Vigevano. In Commissione Ambiente propose nuovi criteri per decidere dove mettere discariche e impianti; un’altra sua proposta riguarda i cavalli e l’ippica. È consigliera comunale a Voghera dal 2020. Nel novembre 2022 entrò nella giunta regionale lombarda, dove è stata confermata l’anno dopo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-lucchini",
+   "dait-pol18",
+   "dait-2020",
+   "dait-2022",
+   "dait-2025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "macina",
+  "nome": "Anna",
+  "cognome": "Macina",
+  "nascita": "1973-02-20",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Avvocata, fu sottosegretaria alla Giustizia nel governo Draghi.",
+  "biografia": "Avvocata civilista, fu eletta a Brindisi. In Commissione Affari costituzionali presentò una proposta per ridurre il numero dei parlamentari e una sui conflitti di interessi. Dal 25 febbraio 2021 all’ottobre 2022 fu sottosegretaria alla Giustizia. Chiese anche che Brindisi avesse il titolo di “città già capitale d’Italia”.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-macina",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mammi",
+  "nome": "Stefania",
+  "cognome": "Mammì",
+  "nascita": "1990-05-03",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Infermiera, propose la giornata per i sanitari morti nella pandemia.",
+  "biografia": "Infermiera, nel maggio 2020 depositò una proposta per ricordare ogni anno medici, infermieri e operatori vittime del coronavirus. È diventata la legge 35 del 2021. Alla sua professione dedicò altri testi, dall’infermiere di famiglia a una divisa uguale per tutti. Altre proposte riguardano la fecondazione assistita e la fibromialgia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-mammi",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "manzo",
+  "nome": "Teresa",
+  "cognome": "Manzo",
+  "nascita": "1986-12-20",
+  "vivente": true,
+  "luogo": "Castellammare di Stabia",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Lavorava in un patronato e si occupò di pensioni e di terme.",
+  "biografia": "Era responsabile di zona di un patronato. In Parlamento fu vicepresidente della commissione che controlla gli enti di previdenza e lavorò sempre al Bilancio. Propose un fondo per rimettere in sesto gli stabilimenti termali e regole sulle pensioni di militari, poliziotti e vigili del fuoco.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-manzo",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martinciglio",
+  "nome": "Vita",
+  "cognome": "Martinciglio",
+  "nascita": "1980-09-17",
+  "vivente": true,
+  "luogo": "Mazara del Vallo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, chiese la pensione anticipata per chi lavora in mare.",
+  "biografia": "Avvocata esperta di diritto bancario, fu eletta nella sua città. Nel novembre 2019 propose di riconoscere come usurante il lavoro marittimo. Gli altri suoi testi nascono in Commissione Finanze: una riforma della giustizia tributaria e una piattaforma che aiuti a prevedere l’esito delle cause sulle tasse.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-martinciglio",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "masi",
+  "nome": "Angela",
+  "cognome": "Masi",
+  "nascita": "1987-01-10",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Si occupò di turismo e di un campo di prigionia ad Altamura.",
+  "biografia": "Ha studiato economia e gestione dei sistemi turistici. Rimase in Commissione Attività produttive per tutta la legislatura. Nel giugno 2021 chiese di dichiarare monumento nazionale l’ex campo di prigionia numero 65 di Altamura. Pochi mesi dopo propose un’agenzia nazionale per il turismo responsabile.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-masi",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "menga",
+  "nome": "Rosa",
+  "cognome": "Menga",
+  "nascita": "1992-08-07",
+  "vivente": true,
+  "luogo": "Foggia",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Medica, fu eletta alla Camera a venticinque anni.",
+  "biografia": "Laureata in medicina, a venticinque anni vinse il collegio della sua città, Foggia. In Commissione Affari sociali propose di riconoscere come professione sanitaria gli informatori scientifici del farmaco. Un altro testo permette a chi assiste un familiare disabile di scegliere la sede di lavoro. Dal 2022 fece parte della componente dei Verdi nel Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-menga",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "muroni",
+  "nome": "Rossella",
+  "cognome": "Muroni",
+  "nascita": "1974-10-08",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Liberi e Uguali, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Ha guidato Legambiente, poi ha portato in aula i temi dell’ambiente.",
+  "biografia": "Sociologa, entrò in Legambiente nel 1996: ne fu direttrice dal 2007 e presidente nazionale dal dicembre 2015 al 2017. Alla Camera fu vicepresidente della Commissione Ambiente. Presentò ventiquattro proposte: ambiente e animali nella Costituzione, rifiuti raccolti in mare dai pescatori, spazi verdi nelle scuole, mercati dell’usato. Le prime due furono assorbite da altri testi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-muroni",
+   "dait-pol18",
+   "dait-cv-muroni"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nanni",
+  "nome": "Iolanda",
+  "cognome": "Nanni",
+  "nascita": "1968-11-29",
+  "vivente": false,
+  "luogo": "Pavia",
+  "regione": "Lombardia",
+  "mandati": "Camera, nel 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Consigliera regionale in Lombardia, morì pochi mesi dopo l’elezione alla Camera.",
+  "biografia": "Entrò nel consiglio regionale della Lombardia nel 2013. Nel marzo 2018 fu eletta alla Camera e fece parte della Commissione Ambiente. Morì il 27 agosto dello stesso anno, a quarantanove anni. Il suo seggio passò a Valentina Barzotti.",
+  "fonti": [
+   "cam-18-nanni",
+   "dait-pol18",
+   "dait-2013",
+   "bq-nanni"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati",
+  "morte": "2018-08-27"
+ },
+ {
+  "id": "nappi",
+  "nome": "Silvana",
+  "cognome": "Nappi",
+  "nascita": "1952-12-05",
+  "vivente": true,
+  "luogo": "San Gennaro Vesuviano",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Anestesista, chiese un piano contro i batteri resistenti agli antibiotici.",
+  "biografia": "Medica, specializzata in anestesia e rianimazione, dal 2014 fu consigliera comunale nel suo paese. Vinse il collegio di Nola. In Commissione Affari sociali propose misure contro la resistenza agli antimicrobici e assistenza sanitaria a scuola per gli alunni con malattie croniche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-nappi",
+   "dait-pol18",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "noja",
+  "nome": "Lisa",
+  "cognome": "Noja",
+  "nascita": "1974-03-15",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Avvocata, si batté per luoghi e servizi accessibili a tutti.",
+  "biografia": "Avvocata, nel luglio 2018 presentò come prima proposta una delega sull’accessibilità universale. Seguirono un assegno per le cure delle persone con disabilità e agevolazioni per le auto elettriche e ibride adattate. Dal 2021 fu vicepresidente dell’inchiesta sulle comunità che accolgono minori. Nel febbraio 2023 è stata eletta nel consiglio regionale della Lombardia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-noja",
+   "dait-pol18",
+   "dait-2021",
+   "dait-2023"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "occhionero",
+  "nome": "Giuseppina",
+  "cognome": "Occhionero",
+  "nascita": "1978-08-08",
+  "vivente": true,
+  "luogo": "Larino",
+  "regione": "Molise",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Liberi e Uguali, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata molisana, chiese un commissario per i paesi del terremoto.",
+  "biografia": "Avvocata del lavoro, fu assessora a Campomarino dal 2011. Dopo le scosse dell’agosto 2018 nel Molise chiese regole per nominare il commissario alla ricostruzione. Propose inoltre un istituto italiano di tecnologia per il Sud e una promozione onorifica per i militari profughi dopo il trattato di pace del 1947. Lavorò anche in Commissione Difesa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-occhionero",
+   "dait-pol18",
+   "dait-2011"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pallini",
+  "nome": "Maria",
+  "cognome": "Pallini",
+  "nascita": "1984-05-25",
+  "vivente": true,
+  "luogo": "Avellino",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, si occupò di amianto e di concorsi pubblici.",
+  "biografia": "Fa l’avvocata e passò l’intera legislatura in Commissione Lavoro. Nel gennaio 2019 chiese di riaprire i termini per dare i benefici di pensione a chi aveva lavorato a contatto con l’amianto. L’altra proposta riguarda i requisiti per partecipare ai concorsi pubblici.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-pallini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palmisano",
+  "nome": "Valentina",
+  "cognome": "Palmisano",
+  "nascita": "1983-01-24",
+  "vivente": true,
+  "luogo": "Brindisi",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, lavorò dalla giustizia alle attività produttive.",
+  "biografia": "Avvocata con un master in politiche di sicurezza locali, fu eletta a trentacinque anni. Cominciò in Commissione Giustizia, passò poi alle Attività produttive e finì la legislatura agli Esteri. Fece parte anche della Giunta per il regolamento e dell’inchiesta sulla comunità Il Forteto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-palmisano",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "papiro",
+  "nome": "Antonella",
+  "cognome": "Papiro",
+  "nascita": "1978-09-15",
+  "vivente": true,
+  "luogo": "Sant’Agata di Militello",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Diplomata in belle arti, propose norme contro le occupazioni di case.",
+  "biografia": "Ha un diploma di accademia di belle arti e aveva un’impresa di elettronica. Lavorò nelle Commissioni Attività produttive e Politiche dell’Unione europea. Nel dicembre 2021 presentò una proposta per punire chi occupa la casa di un altro e restituirla in fretta a chi ci abitava.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-papiro",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "parisse",
+  "nome": "Martina",
+  "cognome": "Parisse",
+  "nascita": "1984-04-16",
+  "vivente": true,
+  "luogo": "Jesi",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, chiese un’inchiesta sulla comunità Il Forteto.",
+  "biografia": "Avvocata civilista, il 24 luglio 2018 propose una commissione d’inchiesta su quanto era accaduto nella comunità Il Forteto. Lavorò prima agli Affari costituzionali e poi, dal giugno 2021, alla Giustizia. Fece parte anche della Giunta delle elezioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-parisse",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "patelli",
+  "nome": "Cristina",
+  "cognome": "Patelli",
+  "nascita": "1973-09-16",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose una giornata in memoria del Grande Torino.",
+  "biografia": "Consigliera comunale a Ronco Biellese dal 2014, alla Camera lavorò in Commissione Cultura. Nel 2022 presentò una proposta per ricordare ogni anno i caduti del Grande Torino. Con un’altra chiese di aiutare a scuola i ragazzi con alto potenziale cognitivo, con una terza di celebrare Guglielmo Marconi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-patelli",
+   "dait-pol18",
+   "dait-2014",
+   "dait-2019"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "paxia",
+  "nome": "Maria Laura",
+  "cognome": "Paxia",
+  "nascita": "1973-02-20",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose l’indennità di maternità per le atlete dilettanti.",
+  "biografia": "Laureata in scienze dell’informazione, aveva un’impresa digitale e vinse il collegio della sua città. Tra le otto proposte che scrisse ce n’è una del luglio 2019 per dare la maternità alle atlete dilettanti e tutelare lo sport femminile. Altre riguardano il bullismo, la pubblicità nei programmi per bambini, la difesa dei prodotti italiani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-paxia",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piccolo",
+  "nome": "Tiziana",
+  "cognome": "Piccolo",
+  "nascita": "1956-06-07",
+  "vivente": true,
+  "luogo": "Valdobbiadene",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2019 al 2022",
+  "gruppo": "Lega, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Consigliera comunale a Ora, volle riconoscere il lavoro delle Tagesmutter.",
+  "biografia": "Nata nel Trevigiano, faceva l’impiegata e dal 2015 era consigliera comunale a Ora, in Alto Adige. Entrò alla Camera nel gennaio 2019, al posto di Stefania Segnana. Nel dicembre 2021 propose di riconoscere la professione delle Tagesmutter, che accudiscono i bambini in casa propria. Lavorò in Commissione Difesa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-piccolo",
+   "dait-pol18",
+   "dait-2015"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "porchietto",
+  "nome": "Claudia",
+  "cognome": "Porchietto",
+  "nascita": "1967-05-30",
+  "vivente": true,
+  "luogo": "Venaria Reale",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Commercialista, assessora in Piemonte, si occupò di industria.",
+  "biografia": "Consigliera provinciale a Torino dal 2009, l’anno seguente entrò nella giunta regionale del Piemonte. Fu poi consigliera regionale, dal 2014. In Parlamento presentò otto proposte per le imprese: marchi storici, aziende che tornano in Italia, fabbriche dismesse, compensi dei professionisti. Dal marzo 2021 fu vicepresidente del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-porchietto",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2010",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "raffaelli",
+  "nome": "Elena",
+  "cognome": "Raffaelli",
+  "nascita": "1979-03-31",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Operatrice turistica, assessora a Riccione dal 2017.",
+  "biografia": "Lavorava nel turismo ed era in consiglio comunale a Riccione dal 2009. Nel luglio 2017 diventò assessora; pochi mesi dopo vinse il collegio di Rimini. In Parlamento lavorò soprattutto in Commissione Ambiente, con una settimana alla Giustizia nell’estate del 2020.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-raffaelli",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2017"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ripani",
+  "nome": "Elisabetta",
+  "cognome": "Ripani",
+  "nascita": "1986-03-30",
+  "vivente": true,
+  "luogo": "Grosseto",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Consigliera comunale a Grosseto, fu eletta mentre studiava all’università.",
+  "biografia": "Nel 2016 entrò nel consiglio comunale di Grosseto. Studiava ancora quando, a trentun anni, fu eletta alla Camera. Si occupò di difesa e, nell’ultimo anno, di agricoltura. Fece parte della commissione d’inchiesta sul disastro della Moby Prince.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ripani",
+   "dait-pol18",
+   "dait-2016"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "romano-marina",
+  "nome": "Marina",
+  "cognome": "Romanò",
+  "nascita": "1960-09-30",
+  "vivente": true,
+  "luogo": "Cesano Maderno",
+  "regione": "Lombardia",
+  "mandati": "Camera, nel 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca di Cesano Maderno nel 2009, fu deputata negli ultimi mesi del 2022.",
+  "biografia": "Assessora a Desio dal 2006, nel giugno 2009 fu eletta sindaca di Cesano Maderno, dove è nata. Da allora ha avuto quasi sempre un posto in consiglio comunale; siede anche in quello della Provincia di Monza e della Brianza. Entrò alla Camera il 30 maggio 2022 al posto di Massimiliano Capitanio, in Commissione Agricoltura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-romano-marina",
+   "dait-pol18",
+   "dait-2007",
+   "dait-2009",
+   "dait-2019",
+   "dait-2024"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossini",
+  "nome": "Emanuela",
+  "cognome": "Rossini",
+  "nascita": "1963-07-29",
+  "vivente": true,
+  "luogo": "Pinzolo",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Minoranze linguistiche",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Docente universitaria, propose una legge per le bande musicali.",
+  "biografia": "Insegnava all’università e si occupava di politiche culturali; ha studiato traduzione anche in Inghilterra. Alla Camera fu vicepresidente della Commissione Politiche dell’Unione europea. Presentò una proposta per sostenere le bande musicali e due per far passare al Trentino-Alto Adige i comuni di Pedemonte, Valvestino e Magasa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-rossini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ruggiero",
+  "nome": "Francesca Anna",
+  "cognome": "Ruggiero",
+  "nascita": "1984-10-11",
+  "vivente": true,
+  "luogo": "Bitonto",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Lavorava in un’associazione di consumatori, si occupò di tasse.",
+  "biografia": "Coordinava gli uffici pugliesi di un’associazione di consumatori e vinse il collegio della sua Bitonto. In Commissione Finanze propose un conto unico per compensare crediti e tasse e regole sull’Iva delle scuole guida. Dal luglio 2020 lavorò agli Affari sociali; fece parte anche della commissione per l’infanzia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-ruggiero",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "salafia",
+  "nome": "Angela",
+  "cognome": "Salafia",
+  "nascita": "1979-02-12",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Porta il suo nome la proposta da cui nacque la nuova azione di classe.",
+  "biografia": "È laureata in giurisprudenza e collaborava con una cattedra di diritto commerciale. Nel giugno 2018 presentò la proposta che permette a più persone danneggiate nello stesso modo di fare causa insieme: è la legge 31 del 2019. Fece parte delle Commissioni Giustizia e Antimafia e, dal 2020, fu vicepresidente del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-salafia",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sarli",
+  "nome": "Doriana",
+  "cognome": "Sarli",
+  "nascita": "1961-04-03",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Veterinaria, si occupò di fine vita e di animali selvatici.",
+  "biografia": "Veterinaria, fu eletta nella sua Napoli. La sua proposta sul suicidio medicalmente assistito confluì in quello che la Camera approvò e mandò al Senato. Altre riguardano la convivenza con i grandi carnivori, il tumore al seno metastatico e il gioco d’azzardo. Dal febbraio 2021 fece parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-sarli",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scanu",
+  "nome": "Lucia",
+  "cognome": "Scanu",
+  "nascita": "1979-03-01",
+  "vivente": true,
+  "luogo": "Oristano",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese di riconoscere la vulvodinia tra le malattie invalidanti.",
+  "biografia": "Ha studiato commercio internazionale e culture straniere. Lavorò per tutta la legislatura in Commissione Attività produttive. Nell’aprile 2021 presentò una proposta per la diagnosi e la cura della vulvodinia e delle malattie del pavimento pelvico. Nel 2022 ne aggiunse una per creare un registro nazionale degli affitti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-scanu",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "schiro-angela",
+  "nome": "Angela",
+  "cognome": "Schirò",
+  "nascita": "1985-04-05",
+  "vivente": true,
+  "luogo": "Gernsbach",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante nata in Germania, rappresentò gli italiani d’Europa.",
+  "biografia": "Nacque in Germania e insegnava lingue alle superiori. Nel 2018 fu eletta dagli italiani residenti in Europa. La sua proposta per una commissione parlamentare sull’emigrazione entrò nel testo approvato dalla Camera. Si occupò anche delle scuole italiane all’estero, della tassa sui rifiuti per chi vive fuori dall’Italia e del cognome dei coniugi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-schiro-angela",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "segnana",
+  "nome": "Stefania",
+  "cognome": "Segnana",
+  "nascita": "1975-09-20",
+  "vivente": true,
+  "luogo": "Borgo Valsugana",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2018 al 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Deputata per pochi mesi, poi assessora della Provincia di Trento.",
+  "biografia": "Si candidò a sindaca di Borgo Valsugana nel 2015 e restò in consiglio comunale. Eletta alla Camera nel marzo 2018, lavorò in Commissione Affari sociali. In novembre diventò assessora della Provincia di Trento e il 9 gennaio 2019 lasciò il seggio. Nel 2023 è stata rieletta nel consiglio provinciale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-segnana",
+   "dait-pol18",
+   "dait-2015",
+   "dait-2018",
+   "dait-2023"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "segneri",
+  "nome": "Enrica",
+  "cognome": "Segneri",
+  "nascita": "1981-09-10",
+  "vivente": true,
+  "luogo": "Ferentino",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di conservare più a lungo il lavoro a chi si cura da un tumore.",
+  "biografia": "Laureata in scienze della comunicazione, lavorò sempre in Commissione Lavoro. Nel giugno 2020 presentò la sua unica proposta: tutele più forti per chi si ammala di tumore o di un’altra malattia grave, sia dipendente sia lavoratore autonomo. Arrivò all’esame dell’aula.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-segneri",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sessa",
+  "nome": "Rossella",
+  "cognome": "Sessa",
+  "nascita": "1973-10-15",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "mandati": "Camera, nel 2022",
+  "gruppo": "Forza Italia, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Commercialista, entrò alla Camera all’inizio del 2022.",
+  "biografia": "Laureata in economia aziendale, fa la commercialista e lavorava al Formez, il centro che forma i dipendenti pubblici. Nel 2018 era in lista a Salerno. Diventò deputata il 25 gennaio 2022, al posto di Vincenzo Fasano, e fece parte della Commissione Attività produttive.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-sessa",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "siragusa-elisa",
+  "nome": "Elisa",
+  "cognome": "Siragusa",
+  "nascita": "1986-07-17",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta dagli italiani d’Europa, scrisse nove proposte, quasi tutte per loro.",
+  "biografia": "Laureata in statistica, fu scelta dagli italiani che vivono in Europa. Nella sua attività tornano sempre loro: il voto dall’estero, i Comitati che li rappresentano, un portale unico, l’assistenza sanitaria, l’Imu sulla casa rimasta in Italia. La proposta di una commissione sugli italiani all’estero fu approvata dalla Camera. Quella sulla cittadinanza arrivò in aula.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-siragusa-elisa",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "snider",
+  "nome": "Silvana",
+  "cognome": "Snider",
+  "nascita": "1964-05-15",
+  "vivente": true,
+  "luogo": "Villa di Chiavenna",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2021 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Vicesindaca",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Vicesindaca del suo paese, poi deputata e consigliera regionale.",
+  "biografia": "Consulente e insegnante, era vicesindaca di Villa di Chiavenna dal 2006. Nel 2009 entrò nella giunta provinciale di Sondrio. Arrivò alla Camera nel febbraio 2021, al posto di Alessandra Locatelli, e lavorò in Commissione Esteri. Nel febbraio 2023 è stata eletta nel consiglio regionale della Lombardia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-snider",
+   "dait-pol18",
+   "dait-2007",
+   "dait-2009",
+   "dait-2021",
+   "dait-2023"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spena",
+  "nome": "Maria",
+  "cognome": "Spena",
+  "nascita": "1962-03-24",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante, si occupò di donne in agricoltura e di endometriosi.",
+  "biografia": "Insegnava e fu eletta nel collegio di Marino. Dal 2020 fu vicepresidente della Commissione Agricoltura: la sua proposta del 2019 aiuta le imprese agricole guidate da donne. Altri testi chiedono cure e ricerca per l’endometriosi, tutele per le botteghe storiche e un fondo per chi si ritrova la casa occupata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-spena",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "suriano",
+  "nome": "Simona",
+  "cognome": "Suriano",
+  "nascita": "1978-07-01",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose il reato di omicidio per chi viola la sicurezza sul lavoro.",
+  "biografia": "Laureata in giurisprudenza, fu eletta a Misterbianco. Lavorò in Commissione Esteri, nell’inchiesta sulla morte di Giulio Regeni e nella delegazione al Consiglio d’Europa. Una sua proposta riguarda i bambini portati o trattenuti all’estero. Nel 2022 ne presentò una sulle morti causate da chi non rispetta le regole di sicurezza nei luoghi di lavoro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-suriano",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tartaglione-annaelsa",
+  "nome": "Annaelsa",
+  "cognome": "Tartaglione",
+  "nascita": "1989-05-27",
+  "vivente": true,
+  "luogo": "Isernia",
+  "regione": "Molise",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Collaboratrice parlamentare, fu eletta alla Camera a ventotto anni.",
+  "biografia": "Molisana, si è laureata in scienze politiche e lavorava come collaboratrice parlamentare. Nel 2018 fu eletta in Puglia. Fece parte delle Commissioni Lavoro e Affari costituzionali e di quella per la semplificazione. Dal marzo 2021 fu vicepresidente del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-tartaglione-annaelsa",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tateo",
+  "nome": "Anna Rita",
+  "cognome": "Tateo",
+  "nascita": "1975-07-28",
+  "vivente": true,
+  "luogo": "Bari",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata, fu segretaria della presidenza della Camera.",
+  "biografia": "Avvocata civilista, dal giugno 2018 fu tra i segretari dell’Ufficio di presidenza della Camera e lavorò in Commissione Giustizia. Presentò tre proposte: tutele per i minori che navigano in rete, limiti agli incarichi per chi è stato condannato per reati contro la pubblica amministrazione, norme sulla maternità surrogata all’estero.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-tateo",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "termini",
+  "nome": "Guia",
+  "cognome": "Termini",
+  "nascita": "1985-01-31",
+  "vivente": true,
+  "luogo": "Treviglio",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di togliere gli ostacoli alla comunicazione per ciechi e sordi.",
+  "biografia": "Laureata in ingegneria gestionale, fu segretaria della Commissione Trasporti fino al 2020. Nel luglio di quell’anno presentò una proposta per rendere informazione e comunicazione accessibili alle persone con disabilità sensoriali. L’altra, dell’aprile 2021, disciplina la gravidanza solidale. Dal febbraio 2021 fece parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-termini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "terzi",
+  "nome": "Claudia Maria",
+  "cognome": "Terzi",
+  "nascita": "1974-09-30",
+  "vivente": true,
+  "luogo": "Osio Sotto",
+  "regione": "Lombardia",
+  "mandati": "Camera, nel 2018",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca di Dalmine, dal 2013 nella giunta della Lombardia.",
+  "biografia": "Avvocata, nel giugno 2009 fu eletta sindaca di Dalmine. Nel marzo 2013 entrò nella giunta regionale lombarda. Nel 2018 fu eletta alla Camera, ma il 27 giugno lasciò il seggio: ad aprile era stata confermata assessora in Lombardia. Lo è ancora dopo il voto regionale del 2023.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-terzi",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2013",
+   "dait-2018",
+   "dait-2025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "testamento",
+  "nome": "Rosa Alba",
+  "cognome": "Testamento",
+  "nascita": "1977-04-01",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Archeologa e insegnante, propose un portale delle ricerche di scavo.",
+  "biografia": "Archeologa, insegnava alle superiori e fu eletta in Molise. In Commissione Cultura restò dal primo all’ultimo giorno. Nell’agosto 2018 presentò una proposta per rendere pubblici i dati degli scavi, con un portale unico della ricerca archeologica. L’anno dopo ne scrisse una sui volontari nei musei e nei luoghi d’arte.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-testamento",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "timbro",
+  "nome": "Maria Flavia",
+  "cognome": "Timbro",
+  "nascita": "1980-04-22",
+  "vivente": true,
+  "luogo": "Messina",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2021 al 2022",
+  "gruppo": "Liberi e Uguali",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata messinese, entrò alla Camera al posto di Guglielmo Epifani.",
+  "biografia": "Avvocata, diventò deputata il 9 giugno 2021. Fece parte della Commissione Ambiente e di quella d’inchiesta sui rifiuti e sugli illeciti ambientali. Rimase nel gruppo di Liberi e Uguali fino al termine della legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-timbro",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tomasi",
+  "nome": "Maura",
+  "cognome": "Tomasi",
+  "nascita": "1964-11-07",
+  "vivente": true,
+  "luogo": "Comacchio",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata di Comacchio, presiedette il Comitato per la legislazione.",
+  "biografia": "Vicesindaca di Comacchio nel 2010, nel 2017 si candidò a sindaca. L’anno dopo vinse il collegio di Ferrara. Dal marzo 2020 al gennaio 2021 presiedette il Comitato per la legislazione, che controlla come sono scritte le leggi. Nel 2022 propose regole costituzionali per lo stato di emergenza. Dall’ottobre 2020 è anche assessora nella sua città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-tomasi",
+   "dait-pol18",
+   "dait-2010",
+   "dait-2017",
+   "dait-2020",
+   "dait-2025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tripodi-elisa",
+  "nome": "Elisa",
+  "cognome": "Tripodi",
+  "nascita": "1986-08-01",
+  "vivente": true,
+  "luogo": "Aosta",
+  "regione": "Valle d’Aosta",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Fu la deputata della Valle d’Aosta dal 2018 al 2022.",
+  "biografia": "Agente di assicurazione, a trentun anni vinse l’unico seggio della Valle d’Aosta. Lavorò in Commissione Affari costituzionali. La sua proposta sulle leggi di iniziativa popolare fu assorbita da un altro testo; un’altra riguarda le pensioni dei vigili del fuoco valdostani. Nel 2021 fu vicepresidente del suo gruppo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-tripodi-elisa",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tripodi-maria",
+  "nome": "Maria",
+  "cognome": "Tripodi",
+  "nascita": "1982-07-21",
+  "vivente": true,
+  "luogo": "Melito di Porto Salvo",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Dal 2022 è sottosegretaria agli Esteri.",
+  "biografia": "Laureata in relazioni internazionali, faceva la consulente per enti pubblici. Alla Camera si occupò di difesa e della commissione d’inchiesta sulla morte di Giulio Regeni. Propose regole per i sindacati dei militari, assorbite da un altro testo. Il 31 ottobre 2022 è stata nominata sottosegretaria agli Affari esteri nel governo Meloni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-tripodi-maria",
+   "dait-pol18",
+   "esteri-tripodi"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "troiano",
+  "nome": "Francesca",
+  "cognome": "Troiano",
+  "nascita": "1985-08-15",
+  "vivente": true,
+  "luogo": "San Giovanni Rotondo",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Psicologa, si occupò di lavoro per i centralinisti non vedenti.",
+  "biografia": "Psicologa e psicoterapeuta, nel maggio 2019 propose di aggiornare le regole sul lavoro dei centralinisti non vedenti. Due anni dopo chiese una consulta nazionale per la disabilità. L’ultimo testo riguarda i controlli sul riciclaggio di denaro: dal 2020 lavorava in Commissione Finanze.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-troiano",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valbusa",
+  "nome": "Vania",
+  "cognome": "Valbusa",
+  "nascita": "1986-11-12",
+  "vivente": true,
+  "luogo": "Villafranca di Verona",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Assessora a Valeggio sul Mincio, propose aiuti in casa alle neomamme.",
+  "biografia": "Entrò nel consiglio comunale di Valeggio sul Mincio nel 2009, a ventidue anni, e cinque anni più tardi in giunta. Alla Camera lavorò sempre in Commissione Ambiente. Presentò una sola proposta, nel febbraio 2019: un servizio di assistenza a domicilio dopo il parto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-valbusa",
+   "dait-pol18",
+   "dait-2009",
+   "dait-2014"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vietina",
+  "nome": "Simona",
+  "cognome": "Vietina",
+  "nascita": "1970-10-30",
+  "vivente": true,
+  "luogo": "Viareggio",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Coraggio Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante, sindaca di Tredozio, si occupò di scuola e montagna.",
+  "biografia": "Insegnante, dal 2014 era sindaca di Tredozio, un paese dell’Appennino forlivese, che la rielesse nel 2019. Vinse il collegio di Cesena. Propose un ministero per la montagna, aiuti ai negozi dei piccoli centri e una classe di concorso per gli insegnanti di sostegno. Chiese anche di semplificare le adozioni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-vietina",
+   "dait-pol18",
+   "dait-2014",
+   "dait-2019"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "villani",
+  "nome": "Virginia",
+  "cognome": "Villani",
+  "nascita": "1958-03-27",
+  "vivente": true,
+  "luogo": "Angri",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Preside, volle più educazione motoria e musica alle elementari.",
+  "biografia": "Dirigente scolastica, fu eletta a Scafati. La sua proposta sull’educazione motoria nelle scuole dell’infanzia e primarie entrò nel testo approvato dalla Camera. Ne scrisse altre sull’educazione musicale, sulla sicurezza degli edifici scolastici, sulla lingua dei segni. Nel 2022 chiese tutele contro le discriminazioni per chi è guarito da un tumore.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-villani",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vizzini",
+  "nome": "Gloria",
+  "cognome": "Vizzini",
+  "nascita": "1978-09-23",
+  "vivente": true,
+  "luogo": "Caltanissetta",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "È tra le firmatarie dei testi da cui nacque la legge sulla parità di paga.",
+  "biografia": "Dottoressa di ricerca in filologia greca e latina, insegnava e fu eletta in Toscana. Nell’aprile 2019 presentò una proposta sulla parità tra donne e uomini nelle aziende e sul sostegno alla maternità. Due anni dopo confluì nella legge 162 del 2021. Dal luglio 2019 fece parte del Gruppo misto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-vizzini",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "volpi",
+  "nome": "Leda",
+  "cognome": "Volpi",
+  "nascita": "1979-07-10",
+  "vivente": true,
+  "luogo": "Livorno",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Neurologa, propose di diffondere i defibrillatori.",
+  "biografia": "Neurologa ospedaliera con un dottorato in neuroscienze, fu eletta in Liguria. Il suo testo sui defibrillatori confluì in quello che la Camera approvò e mandò al Senato. Altre proposte riguardano i minori con disturbi neuropsichici, le barriere architettoniche e i benefici per le vittime di crolli e cedimenti di opere pubbliche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-volpi",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zanella-federica",
+  "nome": "Federica",
+  "cognome": "Zanella",
+  "nascita": "1971-12-16",
+  "vivente": true,
+  "luogo": "Negrar",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2018 al 2022",
+  "gruppo": "Forza Italia, poi Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, si occupò di cyberbullismo e di diritti in rete.",
+  "biografia": "Giornalista professionista e imprenditrice della comunicazione, fu eletta a Milano. Nel maggio 2018 chiese un’inchiesta parlamentare sul bullismo. Seguirono proposte sulla dignità delle persone in rete, sulle schede telefoniche per i minori, sulla pirateria e sulla chiarezza delle tariffe telefoniche. Nel novembre 2020 passò da Forza Italia alla Lega.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-zanella-federica",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zanotelli",
+  "nome": "Giulia",
+  "cognome": "Zanotelli",
+  "nascita": "1987-08-18",
+  "vivente": true,
+  "luogo": "Cles",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 2018 al 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Dal 2018 è assessora della Provincia di Trento.",
+  "biografia": "Nel 2015 si candidò a sindaca di Cles, il paese in cui è nata, e restò in consiglio comunale. Laureata in scienze politiche, a trent’anni vinse il collegio di Trento e lavorò in Commissione Agricoltura. Diventata assessora provinciale nel novembre 2018, lasciò la Camera il 9 gennaio 2019. Nel 2023 è stata riconfermata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-zanotelli",
+   "dait-pol18",
+   "dait-2015",
+   "dait-2018",
+   "dait-2023"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"

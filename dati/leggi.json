@@ -6650,6 +6650,11 @@
      "donna": "riccardi",
      "anno": 2018,
      "url": "https://dati.senato.it/ddl/50072"
+    },
+    {
+     "donna": "salafia",
+     "anno": 2018,
+     "url": "https://www.camera.it/deputati/elenco/18-307439?tab=attivita_svolta"
     }
    ]
   },
@@ -6664,6 +6669,20 @@
      "donna": "grande",
      "anno": 2018,
      "url": "https://storia.camera.it/documenti/progetti-legge/20181031-1332-grande-ed-altri-ratifica-ed-7"
+    }
+   ]
+  },
+  {
+   "id": "2019-73",
+   "anno": 2019,
+   "numero": 73,
+   "titolo": "Modifiche di termini in materia di obbligo di patente nautica e di formazione al salvamento acquatico",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-07-24;73",
+   "proposte": [
+    {
+     "donna": "fogliani",
+     "anno": 2019,
+     "url": "https://www.camera.it/deputati/elenco/18-307687?tab=attivita_svolta"
     }
    ]
   },
@@ -6836,6 +6855,20 @@
    ]
   },
   {
+   "id": "2021-35",
+   "anno": 2021,
+   "numero": 35,
+   "titolo": "Istituzione della Giornata nazionale in memoria delle vittime dell’epidemia di coronavirus",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-03-18;35",
+   "proposte": [
+    {
+     "donna": "mammi",
+     "anno": 2020,
+     "url": "https://www.camera.it/deputati/elenco/18-307672?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2021-46",
    "anno": 2021,
    "numero": 46,
@@ -6869,6 +6902,20 @@
    ]
   },
   {
+   "id": "2021-91",
+   "anno": 2021,
+   "numero": 91,
+   "titolo": "Istituzione di una zona economica esclusiva oltre il limite esterno del mare territoriale",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-06-14;91",
+   "proposte": [
+    {
+     "donna": "di-stasio",
+     "anno": 2019,
+     "url": "https://www.camera.it/deputati/elenco/18-307200?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2021-116",
    "anno": 2021,
    "numero": 116,
@@ -6889,6 +6936,11 @@
      "donna": "leone-cinzia",
      "anno": 2018,
      "url": "https://dati.senato.it/ddl/50948"
+    },
+    {
+     "donna": "volpi",
+     "anno": 2019,
+     "url": "https://www.camera.it/deputati/elenco/18-307519?tab=attivita_svolta"
     }
    ]
   },
@@ -6923,6 +6975,11 @@
      "donna": "carfagna",
      "anno": 2020,
      "url": "https://storia.camera.it/documenti/progetti-legge/20200115-2338-carfagna-ed-altri-disposizioni-7"
+    },
+    {
+     "donna": "vizzini",
+     "anno": 2019,
+     "url": "https://www.camera.it/deputati/elenco/18-307252?tab=attivita_svolta"
     }
    ]
   },
@@ -6937,6 +6994,11 @@
      "donna": "bellucci",
      "anno": 2019,
      "url": "https://www.camera.it/deputati/elenco/18-307426?tab=attivita_svolta"
+    },
+    {
+     "donna": "bologna",
+     "anno": 2018,
+     "url": "https://www.camera.it/deputati/elenco/18-307607?tab=attivita_svolta"
     }
    ]
   },
