@@ -12,6 +12,7 @@ Il sito sarà su https://www.donnerepubblica.it
 - `dati/fonti.json`: le fonti condivise
 - `dati/eventi.json`: la linea del tempo
 - `dati/temi.json`: i temi, con le donne di ogni tema e il motivo per cui ci sono (se vuoto, vale la sintesi della scheda)
+- `dati/percorsi.json`: i percorsi di lettura della pagina iniziale, con le donne in ordine e poche righe per ognuna
 - `dati/foto.json`: autore, licenza e origine di ogni foto (i file sono in `src/foto/`)
 - `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
 - `sito.json`: nome, indirizzo e contatti

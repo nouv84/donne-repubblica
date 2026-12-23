@@ -1,0 +1,219 @@
+[
+ {
+  "id": "resistenza-parlamento",
+  "titolo": "Dalla Resistenza al Parlamento",
+  "sotto": "Cinque donne che passarono dalla clandestinità ai banchi di Montecitorio e di Palazzo Madama.",
+  "tappe": [
+   {
+    "donna": "merlin",
+    "quando": "Milano, 1943",
+    "testo": "La sua casa ospitava le riunioni clandestine dei socialisti. In novembre li rappresentò alla nascita dei Gruppi di difesa della donna. Tre anni dopo era alla Costituente e nel 1948 in Senato."
+   },
+   {
+    "donna": "anselmi",
+    "quando": "Bassano del Grappa, 1944",
+    "testo": "Il 26 settembre fecero uscire le classi per vedere trentuno prigionieri impiccati. Aveva diciassette anni. Diventò staffetta e non lo disse in famiglia. Entrò alla Camera nel 1968."
+   },
+   {
+    "donna": "gotelli",
+    "quando": "Montegroppo, 1944",
+    "testo": "Andò nel bosco a trattare con i tedeschi: ostaggi civili contro prigionieri in mano ai partigiani. Lo scambio riuscì. Nel 1946 fu eletta alla Costituente e restò in Parlamento fino al 1963."
+   },
+   {
+    "donna": "borellini",
+    "quando": "San Possidonio, 1945",
+    "testo": "All’alba del 12 aprile uscì dal rifugio sotto il fuoco e perse una gamba. Tre anni dopo fu la prima modenese eletta alla Camera."
+   },
+   {
+    "donna": "mattei",
+    "quando": "Roma, 1946",
+    "testo": "Radiata da scuola per aver protestato contro le leggi razziali, poi partigiana a Firenze. A venticinque anni era la più giovane della Costituente."
+   }
+  ]
+ },
+ {
+  "id": "sindache",
+  "titolo": "Le sindache del 1946",
+  "sotto": "Nell’anno del primo voto alcuni paesi scelsero una donna. Sei storie, dalle Marche alla Sardegna.",
+  "tappe": [
+   {
+    "donna": "natali",
+    "quando": "Massa Fermana, Marche",
+    "testo": "La polizia fascista l’aveva schedata come sovversiva. I compaesani la vollero sindaca per tredici anni."
+   },
+   {
+    "donna": "sanna",
+    "quando": "Orune, Sardegna",
+    "testo": "Le avevano negato un posto in banca, dato a un uomo arrivato dopo di lei. Da sindaca fece costruire un lavatoio vicino alle case, un asilo e la mensa scolastica."
+   },
+   {
+    "donna": "toraldo-serra",
+    "quando": "Tropea, Calabria",
+    "testo": "Si era laureata con una tesi sul voto alle donne. Quando la nominarono, la figlia più piccola aveva tre mesi e la seguiva in municipio."
+   },
+   {
+    "donna": "bartoli",
+    "quando": "Borutta, Sardegna",
+    "testo": "Ebbe 332 voti su 372. Si piazzava davanti alle porte di presidenti e assessori finché non la ricevevano. Arrivarono l’acqua, la luce e la scuola."
+   },
+   {
+    "donna": "carloni",
+    "quando": "Castiglion Fibocchi, Toscana",
+    "testo": "Casalinga, cinquantasette anni, unica donna della lista. Porta la sua firma l’atto del paese sull’entrata in vigore della Costituzione."
+   },
+   {
+    "donna": "tosetti",
+    "quando": "Fanano, Emilia-Romagna",
+    "testo": "Aveva la licenza elementare. Trovò il paese mezzo distrutto, il bilancio in dissesto e l’archivio bruciato. Ottenne un mutuo per scuole, acquedotto e fognature."
+   }
+  ]
+ },
+ {
+  "id": "parole-costituzione",
+  "titolo": "Le loro parole nella Costituzione",
+  "sotto": "Sei costituenti e i punti del testo su cui si batterono.",
+  "tappe": [
+   {
+    "donna": "merlin",
+    "quando": "Senza distinzione di sesso",
+    "testo": "Propose lei queste parole per l’articolo sull’uguaglianza dei cittadini."
+   },
+   {
+    "donna": "iotti",
+    "quando": "La famiglia",
+    "testo": "A ventisei anni scrisse una delle relazioni sui rapporti fra lo Stato e la famiglia."
+   },
+   {
+    "donna": "noce",
+    "quando": "La maternità",
+    "testo": "Era stata operaia. Sostenne che la maternità ha un valore per tutta la società, e che lo Stato deve proteggere i bambini nati dentro o fuori dal matrimonio."
+   },
+   {
+    "donna": "bianchini",
+    "quando": "La scuola",
+    "testo": "Professoressa di filosofia, parlò in Aula il 21 e il 30 aprile 1947. Chiedeva anche una formazione professionale più vicina al lavoro."
+   },
+   {
+    "donna": "nicotra",
+    "quando": "Gli uffici pubblici",
+    "testo": "Non prese mai la parola. Firmò con altre undici elette, di partiti diversi, l’emendamento che apriva uffici e cariche ai cittadini “dell’uno e dell’altro sesso”."
+   },
+   {
+    "donna": "federici",
+    "quando": "Una formula da togliere",
+    "testo": "Il testo ammetteva le donne “conformemente alle loro attitudini”. Il 22 maggio 1947 chiese in Aula di cancellarlo, a nome delle costituenti di tutti i partiti. Le “attitudini” sparirono."
+   }
+  ]
+ },
+ {
+  "id": "leggi",
+  "titolo": "Le leggi con la loro firma",
+  "sotto": "Sei leggi, dal 1950 al 2020, e le donne che le proposero o contribuirono a scriverle.",
+  "tappe": [
+   {
+    "donna": "noce",
+    "quando": "1950, le lavoratrici madri",
+    "testo": "Presentò la proposta da cui nacque la legge 860, che tutela chi lavora e aspetta un figlio."
+   },
+   {
+    "donna": "merlin",
+    "quando": "1958, le case chiuse",
+    "testo": "Depositò il testo nell’agosto del 1948. La discussione durò quasi dieci anni, fra insulti e sarcasmi."
+   },
+   {
+    "donna": "procacci",
+    "quando": "1991, i randagi",
+    "testo": "Insegnante di Lettere, portò in Parlamento la tutela degli animali. Dalla sua proposta nacque la legge che vieta di uccidere i cani randagi."
+   },
+   {
+    "donna": "lagostena-bassi",
+    "quando": "1996, la violenza sessuale",
+    "testo": "Da avvocata aveva difeso le donne nei processi per stupro. Da deputata fu tra le autrici della legge che lo mette fra i reati contro la persona."
+   },
+   {
+    "donna": "taverna",
+    "quando": "2016, l’esame ai neonati",
+    "testo": "Con un prelievo di sangue alla nascita si cercano circa 40 malattie metaboliche. Prima l’esame obbligatorio ne copriva tre."
+   },
+   {
+    "donna": "piccoli-nardelli",
+    "quando": "2020, la lettura",
+    "testo": "La sua proposta passò alla Camera con 476 voti e nessun contrario. Ha creato la Capitale italiana del libro."
+   }
+  ]
+ },
+ {
+  "id": "prima-volta",
+  "titolo": "La prima volta",
+  "sotto": "Sette incarichi che nella Repubblica nessuna donna aveva mai avuto, dal 1951 al 2022.",
+  "tappe": [
+   {
+    "donna": "guidi-cingolani",
+    "quando": "1951, al governo",
+    "testo": "Sottosegretaria all’Industria e al Commercio, seguì gli artigiani. Era stata anche la prima a parlare nell’aula di Montecitorio, nel 1945."
+   },
+   {
+    "donna": "anselmi",
+    "quando": "1976, ministra",
+    "testo": "Il 29 luglio diventò ministra del Lavoro. L’anno dopo passò la legge sulla parità fra uomini e donne nel lavoro."
+   },
+   {
+    "donna": "iotti",
+    "quando": "1979, alla presidenza della Camera",
+    "testo": "Fu eletta al primo scrutinio, con 433 voti. Restò tredici anni: nessuno, nella Repubblica, l’ha guidata così a lungo."
+   },
+   {
+    "donna": "d-antonio",
+    "quando": "1981, alla guida di una Regione",
+    "testo": "Insegnante, era entrata nel primo Consiglio regionale dell’Abruzzo. Guidò la giunta fino al 1983."
+   },
+   {
+    "donna": "contri",
+    "quando": "1996, giudice della Corte costituzionale",
+    "testo": "Si definiva un’avvocata di provincia. Arrivò alla Corte dopo quarant’anni di soli uomini."
+   },
+   {
+    "donna": "casellati",
+    "quando": "2018, alla presidenza del Senato",
+    "testo": "Avvocata a Padova, era entrata in Senato nel 1994. Ebbe 240 voti su 319."
+   },
+   {
+    "donna": "meloni",
+    "quando": "2022, alla guida del governo",
+    "testo": "Ricevette l’incarico il 21 ottobre ed entrò in carica il giorno dopo."
+   }
+  ]
+ },
+ {
+  "id": "maestre",
+  "titolo": "Cominciarono da maestre",
+  "sotto": "Cinque donne che insegnavano ai bambini e finirono in municipio o in Parlamento.",
+  "tappe": [
+   {
+    "donna": "ravera",
+    "quando": "Torino",
+    "testo": "Con il fascismo le tolsero la scuola e passò alla clandestinità. A novantadue anni Sandro Pertini la nominò senatrice a vita."
+   },
+   {
+    "donna": "natali",
+    "quando": "Loro Piceno, Marche",
+    "testo": "Per andare all’università scendeva a piedi fino alla corriera. Intanto insegnava a leggere ai contadini. Fu sindaca e deputata."
+   },
+   {
+    "donna": "sanna",
+    "quando": "Orune, Sardegna",
+    "testo": "Diventò maestra a trentun anni: era quello che voleva fare da sempre. Undici anni dopo era sindaca."
+   },
+   {
+    "donna": "nervi-carratelli",
+    "quando": "San Pietro in Amantea, Calabria",
+    "testo": "Un giornale sostenne che non potesse fare la maestra e la sindaca. Lei finì il mandato e nel 1952 tornò a scuola."
+   },
+   {
+    "donna": "arisi",
+    "quando": "Borgosatollo, Lombardia",
+    "testo": "Diventò sindaca il 7 aprile 1946. Oggi la sala del Consiglio porta il suo nome."
+   }
+  ]
+ }
+]
