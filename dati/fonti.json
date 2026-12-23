@@ -12013,5 +12013,70 @@
   "titolo": "Il notiziario comunale, dicembre 2025",
   "ente": "Comune di Portogruaro",
   "url": "https://cloud.municipiumapp.it/s3/5462/allegati/portogruaro-informa/def_notiziario-portogruaro-01-25-2811_2.pdf"
+ },
+ "cam-seduta-1994": {
+  "titolo": "La prima seduta, 15 aprile 1994",
+  "ente": "Camera dei deputati",
+  "url": "https://legislature.camera.it/_dati/leg12/lavori/Stenografici/Stenografico/32381.pdf"
+ },
+ "cam-pivetti-gruppi": {
+  "titolo": "I gruppi parlamentari di Irene Pivetti",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/irene-pivetti-19630404/gruppi"
+ },
+ "post-raggi-olimpiadi": {
+  "titolo": "Il ritiro della candidatura olimpica, 21 settembre 2016",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2016/09/21/niente-olimpiadi-a-roma-nel-2024/"
+ },
+ "agi-raggi": {
+  "titolo": "Virginia Raggi a metà mandato, 18 febbraio 2019",
+  "ente": "Agi",
+  "url": "https://www.agi.it/politica/news/2019-02-18/virginia_raggi_meta_mandato-5015374/"
+ },
+ "carlino-worldmayor": {
+  "titolo": "Il premio World Mayor, 12 febbraio 2019",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/ancona/politica/valeria-mancinelli-291f40f4"
+ },
+ "themayor-mancinelli": {
+  "titolo": "Intervista a Valeria Mancinelli, 5 settembre 2019 (in inglese)",
+  "ente": "TheMayor.EU",
+  "url": "https://themayor.eu/en/im-most-proud-of-the-growing-sense-of-belonging-and-love-of-the-citizens-for-ancona"
+ },
+ "stragi-roccapiemonte": {
+  "titolo": "L’episodio di Roccapiemonte, 24 settembre 1943",
+  "ente": "Atlante delle stragi naziste e fasciste in Italia",
+  "url": "http://www.straginazifasciste.it/wp-content/uploads/schede/Roccapiemonte,%2024-9-1943.pdf"
+ },
+ "unita-ministre-1998": {
+  "titolo": "Le sei ministre del governo D’Alema, 22 ottobre 1998",
+  "ente": "l’Unità",
+  "url": "https://archivio.unita.news/assets/main/1998/10/22/page_018.pdf"
+ },
+ "cam-bellillo-organi": {
+  "titolo": "Gli incarichi parlamentari di Katia Bellillo",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/katia-bellillo-19510217/organi"
+ },
+ "cisl-ghilardotti": {
+  "titolo": "Fiorella Ghilardotti e la Cisl di Milano",
+  "ente": "Cisl Milano Metropoli",
+  "url": "https://www.cislmilano.it/default/download/uploads.up_file.87e679658b300de6.4162696d656c656368204768696c6172646f7474692e706466.pdf"
+ },
+ "assoc-ghilardotti": {
+  "titolo": "I vent’anni dell’associazione Fiorella Ghilardotti, marzo 2026",
+  "ente": "NoiZona2, dal sito dell’associazione",
+  "url": "https://associazionefiorella.eu/wordpress/wp-content/uploads/2026/03/NoiZona2-marzo-1-Pagina-09.pdf"
+ },
+ "blitz-guerra": {
+  "titolo": "Alessandra Guerra si iscrive al Pd, 16 luglio 2009",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/agenzie/alessandra-guerra-bella-pasionaria-ex-presidente-del-friuli-della-lega-passa-al-pd-59616"
+ },
+ "qn-guerra": {
+  "titolo": "I presidenti della Conferenza delle Regioni",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/politica/presidente-conferenza-regioni-fedriga-3a2e5fee"
  }
 }

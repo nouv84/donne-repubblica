@@ -7455,11 +7455,12 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "Infermiera volontaria, morì mentre medicava un ferito.",
-  "biografia": "Aveva ventidue anni e studiava. Dopo lo sbarco alleato a Salerno, il 9 settembre 1943, il suo paese restò occupato dai tedeschi e sotto i bombardamenti. Si offrì come infermiera all’ospedale Villa Silvia, dove arrivavano feriti di continuo. La motivazione della medaglia dice che la colpì un proiettile d’artiglieria mentre curava uno di loro. A Roccapiemonte la strada dell’ospedale porta il suo nome.",
+  "biografia": "Aveva ventidue anni e studiava. Dopo lo sbarco alleato a Salerno, il 9 settembre 1943, il suo paese restò occupato dai tedeschi e sotto i bombardamenti. Si offrì come infermiera all’ospedale Villa Silvia, dove arrivavano feriti di continuo. Il 24 settembre, in paese, una pattuglia tedesca sparò a due ragazzi che cercavano di sfuggire a un rastrellamento. Lei morì il giorno dopo. La motivazione della medaglia dice che la colpì un proiettile d’artiglieria mentre curava un ferito. A Roccapiemonte la strada dell’ospedale porta il suo nome.",
   "nota": "Secondo alcune fonti fu invece uccisa perché sospettata di aver curato militari alleati. Le carte della Prefettura e della Questura di Salerno del 1943 sono andate perdute e non è possibile ricostruire la giornata con certezza.",
   "fonti": [
    "anpi-decorate",
-   "vv-galdieri"
+   "vv-galdieri",
+   "stragi-roccapiemonte"
   ],
   "raccolta": "resistenza",
   "stato": "dati-verificati"
@@ -10635,7 +10636,7 @@
   "regione": "Lombardia",
   "governo": null,
   "titolo": "presidente della Camera",
-  "gruppo": "Lega Nord",
+  "gruppo": "Lega Nord, gruppo misto, Rinnovamento italiano, poi Unione democratica per l’Europa",
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
    "Dodicesima legislatura (1994–1996)",
@@ -10643,12 +10644,14 @@
    "Presidente della Camera",
    "Deputata"
   ],
-  "sintesi": "Guidò la Camera quando aveva da poco compiuto trent’anni.",
-  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Nel 1990 guidò la Consulta cattolica della Lega lombarda, poi quella della Lega Nord. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. Lasciata Montecitorio, nel 2001 insegnò alla Link Campus University di Roma e lavorò come giornalista e conduttrice televisiva.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’età è ricavata dal solo anno di nascita.",
+  "sintesi": "Fu presidente della Camera a trentun anni.",
+  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Nel 1990 guidò la Consulta cattolica della Lega lombarda, poi quella della Lega Nord. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. “Come cittadino, e come Presidente della Camera, mi inchino alla Carta costituzionale”, disse nel discorso di insediamento; promise di essere “assolutamente super partes” e chiuse con un saluto alla sua città, Milano. Nel settembre del 1996 passò dal gruppo della Lega a quello misto, poi a Rinnovamento italiano e all’Unione democratica per l’Europa. Lasciata Montecitorio, nel 2001 insegnò alla Link Campus University di Roma e lavorò come giornalista e conduttrice televisiva.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-pivetti",
-   "camera-presidenti"
+   "camera-presidenti",
+   "cam-seduta-1994",
+   "cam-pivetti-gruppi"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
@@ -10789,7 +10792,7 @@
    "Deputata"
   ],
   "sintesi": "Fu ministra prima di essere deputata.",
-  "biografia": "È specializzata in mediazione familiare. Entrò alla Camera nel 2001 e vi rimase per due legislature. Fece parte della Commissione Cultura e poi di quella per le Politiche dell’Unione europea. Fra le sue proposte ci sono quelle sui patti di convivenza, sul cognome e contro le discriminazioni.",
+  "biografia": "Laureata in pedagogia, è specializzata in mediazione familiare. Era vicepresidente della Provincia di Perugia quando, nell’ottobre del 1998, entrò nel governo D’Alema: le ministre erano sei, un numero mai raggiunto prima. Fu eletta alla Camera nel 2001 e vi rimase per due legislature. Fece parte della Commissione Cultura e poi di quella per le Politiche dell’Unione europea, di cui fu segretaria. Fra le sue proposte ci sono quelle sui patti di convivenza, sul cognome e contro le discriminazioni.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-dalema1",
@@ -10797,11 +10800,14 @@
    "gov-amato2",
    "ddl-14381",
    "ddl-14380",
-   "ddl-14383"
+   "ddl-14383",
+   "unita-ministre-1998",
+   "cam-bellillo-organi"
   ],
   "camera": "https://storia.camera.it/deputato/katia-bellillo-19510217",
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Comunisti italiani"
  },
  {
   "id": "toia",
@@ -11102,12 +11108,14 @@
    "Parlamento europeo"
   ],
   "sintesi": "Figlia di un muratore, guidò la Lombardia negli anni di Tangentopoli.",
-  "biografia": "Si laureò in Economia alla Cattolica di Milano pagandosi gli studi come baby-sitter. Fece la sindacalista e fu alla guida della Cisl milanese dal 1981 al 1990. Eletta in Consiglio regionale, nel dicembre del 1992 diventò presidente. Dal 1994 fu per dieci anni al Parlamento europeo. Lì, dal 1997, guidò la commissione delle donne socialiste. A Palazzo Pirelli una sala porta il suo nome.",
+  "biografia": "Si laureò in Economia alla Cattolica di Milano pagandosi gli studi come baby-sitter. Nella Cisl cominciò dai metalmeccanici di Lodi, passò ai tessili e fu alla guida della Cisl milanese dal 1981 al 1990. Eletta in Consiglio regionale, nel dicembre del 1992 diventò presidente. Dal 1994 fu per dieci anni al Parlamento europeo. Lì, dal 1997, guidò la commissione delle donne socialiste. A Palazzo Pirelli una sala porta il suo nome. Porta il suo nome anche un’associazione, nata un anno dopo la sua morte, che aiuta le ragazze a continuare gli studi.",
   "nota": "Il Dictionary of Women Worldwide la indica a capo del Consiglio regionale; la pubblicazione del Consiglio stesso la dice presidente della Regione, e la seguiamo.",
   "fonti": [
    "lq-ghilardotti",
    "aff-lombarde",
-   "enc-ghilardotti"
+   "enc-ghilardotti",
+   "cisl-ghilardotti",
+   "assoc-ghilardotti"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11129,13 +11137,15 @@
    "Assessora"
   ],
   "sintesi": "Presidente del Friuli Venezia Giulia a poco più di trent’anni.",
-  "biografia": "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta. Lasciata la presidenza, tornò assessora fino al dicembre del 1996. Dal 2001 al 2003 fu vicepresidente. Nel 2003 si candidò alla presidenza e perse contro Riccardo Illy. È giornalista, insegnante e storica dell’arte.",
+  "biografia": "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta. Fra il 1995 e il 1996 presiedette anche la Conferenza delle Regioni. Lasciata la presidenza, tornò assessora fino al dicembre del 1996. Dal 2001 al 2003 fu vicepresidente. Nel 2003 si candidò alla presidenza e perse contro Riccardo Illy. Uscita dalla Lega, nel 2009 si iscrisse al Partito Democratico, nel circolo di Tricesimo. È giornalista, insegnante e storica dell’arte.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’archivio del Ministero dell’Interno fa finire la presidenza il 23 ottobre 1995. Nel curriculum si presenta come prima presidente di Regione in Italia: prima di lei ci furono Anna Nenna D’Antonio in Abruzzo e Fiorella Ghilardotti in Lombardia. Friulisera la chiama anche presidente del Consiglio regionale, ma guidava la giunta.",
   "fonti": [
    "min-reg-1994",
    "int-guerra",
    "mv-guerra",
-   "fs-guerra"
+   "fs-guerra",
+   "blitz-guerra",
+   "qn-guerra"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati",
@@ -11519,12 +11529,14 @@
    "Sindaca"
   ],
   "sintesi": "Nel 2022 era l’unica donna alla guida di un capoluogo di regione.",
-  "biografia": "È avvocata amministrativista e ha presieduto diverse aziende municipalizzate. Arrivò alla candidatura con le primarie. Nel 2013 vinse il ballottaggio con il 62,59 per cento. Fu la prima donna eletta sindaca di Ancona e venne riconfermata nel 2018. A chi le chiedeva perché le sindache fossero così poche rispose che il primo scoglio è riuscire a candidarsi.",
+  "biografia": "È avvocata amministrativista e ha presieduto diverse aziende municipalizzate. Arrivò alla candidatura con le primarie. Nel 2013 vinse il ballottaggio con il 62,59 per cento. Fu la prima donna eletta sindaca di Ancona e venne riconfermata nel 2018. Nel febbraio dell’anno dopo vinse il World Mayor, un premio internazionale che quella volta era riservato alle sindache: le candidate erano state sessantadue. Fra i risultati del suo mandato indicava la ripresa dei cantieri navali del porto, dopo la crisi cominciata nel 2008. A chi le chiedeva perché le sindache fossero così poche rispose che il primo scoglio è riuscire a candidarsi.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2013",
    "rc-mancinelli",
-   "esp-mancinelli"
+   "esp-mancinelli",
+   "carlino-worldmayor",
+   "themayor-mancinelli"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11546,11 +11558,13 @@
    "Sindaca"
   ],
   "sintesi": "Avvocata, nel 2016 fu la prima donna eletta sindaca di Roma.",
-  "biografia": "Si è occupata di diritto d’autore e nuove tecnologie. In Consiglio comunale seguì soprattutto scuola e ambiente. Prima aveva fatto volontariato e partecipato ai gruppi di acquisto solidale. Vinse il ballottaggio con il 67,15 per cento dei voti. Si ricandidò nel 2021, senza arrivare al secondo turno.",
+  "biografia": "Si è occupata di diritto d’autore e nuove tecnologie. In Consiglio comunale seguì soprattutto scuola e ambiente. Prima aveva fatto volontariato e partecipato ai gruppi di acquisto solidale. Vinse il ballottaggio con il 67,15 per cento dei voti. Nel settembre del 2016 ritirò la candidatura della città alle Olimpiadi del 2024: temeva i debiti e disse che accettare sarebbe stato “da irresponsabili”. Il Comitato olimpico era di parere opposto. Durante il suo mandato l’azienda dei trasporti, l’Atac, ottenne dal tribunale un accordo per ristrutturare un debito di 1,4 miliardi, e il Comune abbatté otto villette abusive del clan Casamonica. Si ricandidò nel 2021, senza arrivare al secondo turno.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-raggi",
-   "min-2016"
+   "min-2016",
+   "post-raggi-olimpiadi",
+   "agi-raggi"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
