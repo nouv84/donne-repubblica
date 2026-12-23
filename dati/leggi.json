@@ -5941,6 +5941,11 @@
      "donna": "nicchi",
      "anno": 2015,
      "url": "https://storia.camera.it/documenti/progetti-legge/20150804-3274-nicchi-ed-altri-disposizioni-7"
+    },
+    {
+     "donna": "gadda",
+     "anno": 2015,
+     "url": "https://www.camera.it/deputati/elenco/17-305553?tab=attivita_svolta"
     }
    ]
   },
@@ -5982,6 +5987,20 @@
      "donna": "pes",
      "anno": 2015,
      "url": "https://storia.camera.it/documenti/progetti-legge/20151125-3450-pes-ed-altri-dichiarazione-monumento-7"
+    }
+   ]
+  },
+  {
+   "id": "2016-226",
+   "anno": 2016,
+   "numero": 226,
+   "titolo": "Restituzione degli aiuti di Stato concessi alle imprese di Venezia e Chioggia",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-11-23;226",
+   "proposte": [
+    {
+     "donna": "venittelli",
+     "anno": 2016,
+     "url": "https://www.camera.it/deputati/elenco/17-305753?tab=attivita_svolta"
     }
    ]
   },
@@ -6218,6 +6237,20 @@
    ]
   },
   {
+   "id": "2017-161",
+   "anno": 2017,
+   "numero": 161,
+   "titolo": "Modifiche al codice antimafia e alle misure di prevenzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-10-17;161",
+   "proposte": [
+    {
+     "donna": "gadda",
+     "anno": 2013,
+     "url": "https://www.camera.it/deputati/elenco/17-305553?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2017-165",
    "anno": 2017,
    "numero": 165,
@@ -6305,6 +6338,20 @@
    ]
   },
   {
+   "id": "2017-210",
+   "anno": 2017,
+   "numero": 210,
+   "titolo": "Destinazione e vendita dell’ex collegio di Villa Lomellini a Santa Margherita Ligure",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-12-20;210",
+   "proposte": [
+    {
+     "donna": "carocci",
+     "anno": 2014,
+     "url": "https://www.camera.it/deputati/elenco/17-305729?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2017-211",
    "anno": 2017,
    "numero": 211,
@@ -6315,6 +6362,20 @@
      "donna": "sereni",
      "anno": 2016,
      "url": "https://storia.camera.it/documenti/progetti-legge/20161018-4102-sereni-ed-altri-modifiche-alla-legge-7"
+    }
+   ]
+  },
+  {
+   "id": "2017-212",
+   "anno": 2017,
+   "numero": 212,
+   "titolo": "Istituzione della Giornata in memoria dei Giusti dell’umanità",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-12-20;212",
+   "proposte": [
+    {
+     "donna": "santerini",
+     "anno": 2014,
+     "url": "https://www.camera.it/deputati/elenco/17-305514?tab=attivita_svolta"
     }
    ]
   },
@@ -6364,6 +6425,11 @@
      "donna": "marzano",
      "anno": 2016,
      "url": "https://storia.camera.it/documenti/progetti-legge/20160405-3723-marzano-disposizioni-materia-7"
+    },
+    {
+     "donna": "giordano-silvia",
+     "anno": 2016,
+     "url": "https://www.camera.it/deputati/elenco/17-305913?tab=attivita_svolta"
     }
    ]
   },

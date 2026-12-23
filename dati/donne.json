@@ -26762,12 +26762,13 @@
    "Senatrice"
   ],
   "sintesi": "Alla Camera lavorò all’inchiesta sulla morte del militare Emanuele Scieri.",
-  "biografia": "Avvocata, laureata in Giurisprudenza, fu eletta alla Camera nelle Marche e per tutta la legislatura fece parte della Commissione Giustizia. Dal marzo 2016 lavorò anche nella commissione d’inchiesta sulla morte di Emanuele Scieri. Passata al Senato, si occupò di agricoltura: dall’aprile 2022 fu segretaria della commissione. Nell’autunno del 2020 sostenne gli aiuti alle imprese agricole colpite dalla chiusura dei ristoranti.",
+  "biografia": "Avvocata, laureata in Giurisprudenza, fu eletta alla Camera nelle Marche e per tutta la legislatura fece parte della Commissione Giustizia. Dal marzo 2016 lavorò anche nella commissione d’inchiesta sulla morte di Emanuele Scieri. Nel febbraio 2017 propose di modificare l’articolo del codice civile sui minori allontanati d’urgenza dalla famiglia. Passata al Senato, si occupò di agricoltura: dall’aprile 2022 fu segretaria della commissione. Nell’autunno del 2020 sostenne gli aiuti alle imprese agricole colpite dalla chiusura dei ristoranti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29248",
    "cam-17-agostinelli",
-   "at-agostinelli"
+   "at-agostinelli",
+   "cam-att-agostinelli"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -27206,6 +27207,1062 @@
    "ct-valdinosi",
    "ddl-47514",
    "ddl-48025"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "amato-maria",
+  "nome": "Maria",
+  "cognome": "Amato",
+  "nascita": "1958-06-09",
+  "vivente": true,
+  "luogo": "Chieti",
+  "regione": "Abruzzo",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Primaria di radiologia a Vasto, propose il registro nazionale dei tumori.",
+  "biografia": "Guidava il reparto di radiologia dell’ospedale di Vasto quando fu eletta alla Camera in Abruzzo. In Commissione Affari sociali rimase fino alla fine della legislatura; dal novembre 2015 lavorò anche nell’inchiesta sull’uranio impoverito. Due sue proposte passarono alla Camera e furono trasmesse al Senato: una sull’uso della cannabis a fini terapeutici, l’altra sul registro nazionale e sui registri regionali dei tumori. Ne presentò una terza sulla teleradiologia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-amato-maria",
+   "cam-att-amato-maria",
+   "qs-eletti-2013",
+   "zl-amato"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bargero",
+  "nome": "Cristina",
+  "cognome": "Bargero",
+  "nascita": "1975-12-16",
+  "vivente": true,
+  "luogo": "Casale Monferrato",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Seguì alla Camera i fondi per togliere l’amianto da Casale Monferrato.",
+  "biografia": "Ricercatrice all’Ires Piemonte, un istituto di studi economici e sociali, portò in Parlamento la questione dell’amianto della sua città. Nell’ottobre 2014 seguì l’emendamento che escludeva dal patto di stabilità le spese per le bonifiche di Casale. L’anno dopo propose un risarcimento per i lavoratori e gli abitanti del Comune. Altre sue proposte riguardano i luoghi della Guerra di liberazione e un fondo di garanzia per gli studenti universitari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-bargero",
+   "cam-att-bargero",
+   "vc-bargero",
+   "lp-bargero"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "basilio",
+  "nome": "Tatiana",
+  "cognome": "Basilio",
+  "nascita": "1975-02-11",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese di riabilitare i soldati fucilati durante la Prima guerra mondiale.",
+  "biografia": "Fu in Commissione Difesa per tutta la legislatura. Nell’aprile 2015 presentò una proposta sui militari italiani condannati a morte nella Prima guerra mondiale e su quelli uccisi con esecuzioni sommarie o decimazioni. Il suo testo fu unito a quello di Gian Piero Scanu e Giorgio Zanin, e la Camera li approvò il 21 maggio dello stesso anno. Si occupò anche del voto dei militari in missione all’estero.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-basilio",
+   "cam-att-basilio",
+   "tre-basilio"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bechis",
+  "nome": "Eleonora",
+  "cognome": "Bechis",
+  "nascita": "1974-03-19",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto (Alternativa Libera)",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose avvisatori in auto contro l’abbandono accidentale dei bambini.",
+  "biografia": "Operaia, diplomata all’istituto alberghiero, entrò alla Camera nel 2013 e fu segretaria della Commissione Lavoro fino al gennaio 2015. Nell’agosto 2016 propose dispositivi di allarme per evitare che un bambino fosse dimenticato in auto. Un altro suo testo, del marzo 2017, era per la musica popolare e amatoriale: la Commissione Cultura lo abbinò alle proposte sulle rievocazioni storiche e poi lo separò. Aveva presentato anche norme sulla pensione dei lavoratori esposti all’amianto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-bechis",
+   "cam-att-bechis",
+   "cult-bechis"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "benedetti",
+  "nome": "Silvia",
+  "cognome": "Benedetti",
+  "nascita": "1979-10-24",
+  "vivente": true,
+  "luogo": "Padova",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Biologa, chiese limiti alle sostanze Pfas nelle acque.",
+  "biografia": "Laureata in Scienze biologiche, lavorò in Commissione Agricoltura per tutti e due i mandati e nel primo ne fu segretaria. Nell’aprile 2016 presentò una proposta sul limite di sostanze perfluoroalchiliche nelle acque superficiali e sotterranee. Nello stesso mese, con altri deputati veneti, chiese al ministro dell’Agricoltura che il costo della contaminazione non ricadesse su contadini e allevatori. Dal 2018 al 2022 fece parte anche della commissione d’inchiesta sui rifiuti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-benedetti",
+   "cam-att-benedetti",
+   "cam-18-benedetti",
+   "vs-benedetti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "berlinghieri",
+  "nome": "Marina",
+  "cognome": "Berlinghieri",
+  "nascita": "1968-09-13",
+  "vivente": true,
+  "luogo": "Pisogne",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante bresciana, alla Camera si occupò di politiche europee.",
+  "biografia": "Insegnava in una scuola superiore. Eletta nel 2013 e di nuovo nel 2018, restò sempre nella commissione che segue le politiche dell’Unione europea, di cui fu vicepresidente dal 2018 al 2020. Nell’aprile 2021 la capogruppo Debora Serracchiani la scelse tra le vicepresidenti dei deputati del suo partito. Conservò l’incarico fino al termine della legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-berlinghieri",
+   "cam-18-berlinghieri",
+   "voca-berlinghieri"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bianchi-stella",
+  "nome": "Stella",
+  "cognome": "Bianchi",
+  "nascita": "1969-08-19",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista, chiese all’Italia impegni sul clima prima della conferenza di Parigi.",
+  "biografia": "Giornalista professionista, fu eletta alla Camera nelle Marche e per l’intera legislatura lavorò in Commissione Ambiente. Nel luglio 2015 fu la prima a firmare una mozione, sostenuta da oltre 130 deputati, che chiedeva al governo di battersi a Parigi per un accordo vincolante sui gas serra. Qualche mese prima aveva proposto un’etichetta per il clima. Seguirono testi sull’efficienza energetica dei condomini e sul riciclo delle plastiche miste.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-bianchi-stella",
+   "cam-att-bianchi-stella",
+   "kc-bianchi"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "borletti-buitoni",
+  "nome": "Ilaria",
+  "cognome": "Borletti Buitoni",
+  "nascita": "1955-03-22",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Presidente del Fai, poi sottosegretaria ai Beni culturali con delega al paesaggio.",
+  "biografia": "Nel 1993 contribuì alla nascita di Amref Italia, che sostiene programmi sanitari e scolastici in Africa orientale, e ne fu presidente. Dal 2011 al 2013 guidò il Fondo per l’ambiente italiano. Eletta alla Camera, nell’aprile 2013 fu nominata sottosegretaria ai Beni culturali; rimase al ministero con i governi Letta, Renzi e Gentiloni. Si occupava di paesaggio e di Unesco. Un decreto del gennaio 2017 le affidò la guida dell’Osservatorio nazionale per la qualità del paesaggio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-borletti-buitoni",
+   "cidim-borletti",
+   "gu-borletti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bragantini-paola",
+  "nome": "Paola",
+  "cognome": "Bragantini",
+  "nascita": "1974-06-25",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Bibliotecaria a Rivoli, passò dalla Camera alla guida di un taxi.",
+  "biografia": "Lavorava come bibliotecaria al Castello di Rivoli. Quando fu eletta alla Camera era segretaria del suo partito a Torino, incarico da cui si dimise nel maggio 2013. Seguì i lavori della Commissione Affari sociali e, dal 2014, quasi senza interruzioni, anche quelli della Commissione Bilancio. Nel 2018 non fu rieletta per 159 voti. Scelse allora di sostenere gli esami da tassista: «Non è un piano B, è un piano A», disse.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-bragantini-paola",
+   "qp-bragantini",
+   "tpi-bragantini"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "camani",
+  "nome": "Vanessa",
+  "cognome": "Camani",
+  "nascita": "1976-09-15",
+  "vivente": true,
+  "luogo": "Vimercate",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2014 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Dalla Camera al Consiglio regionale del Veneto, dove guidò il suo gruppo.",
+  "biografia": "Laureata in Economia, si occupa di contabilità aziendale. Era consigliera comunale ad Abano Terme quando, nel giugno 2014, subentrò alla Camera ad Alessandra Moretti. Seguì le politiche europee, le attività produttive e l’inchiesta parlamentare sulla contraffazione. In seguito entrò nel Consiglio regionale del Veneto e fu capogruppo del suo partito; nel novembre 2025 si ricandidò nella circoscrizione di Padova.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-camani",
+   "vcam-camani",
+   "lp-camani"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "capozzolo",
+  "nome": "Sabrina",
+  "cognome": "Capozzolo",
+  "nascita": "1986-12-16",
+  "vivente": true,
+  "luogo": "Agropoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta alla Camera a ventisei anni, propose una patente europea per i pizzaioli.",
+  "biografia": "Era ancora studentessa, con una laurea in Scienze dell’educazione, quando arrivò alla Camera. Si divise tra la Commissione Finanze e quella dell’Agricoltura. Nel settembre 2015 propose di riconoscere la patente europea dei pizzaioli, tema su cui si lavorava anche al Senato. Presentò inoltre un testo sui consorzi agricoli innovativi e uno a tutela di chi compra tessuti e pellami importati. Dal settembre 2014 fece parte della segreteria nazionale del suo partito.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-capozzolo",
+   "cam-att-capozzolo",
+   "fq-capozzolo",
+   "ort-segreteria"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carinelli",
+  "nome": "Paola",
+  "cognome": "Carinelli",
+  "nascita": "1980-04-01",
+  "vivente": true,
+  "luogo": "Brescia",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Vicepresidente dei deputati del suo gruppo e della commissione per le politiche europee.",
+  "biografia": "Impiegata, laureata in mediazione linguistica, appena eletta diventò vicepresidente della commissione per le politiche dell’Unione europea. Nel marzo 2014 i deputati del Movimento 5 Stelle la scelsero come vicecapogruppo: ebbe 45 voti contro i 38 di Massimo Artini. Dal gennaio 2015 si occupò soprattutto di trasporti, e continuò a farlo nel secondo mandato fino al giugno 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-carinelli",
+   "cam-18-carinelli",
+   "fq-carinelli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carocci",
+  "nome": "Mara",
+  "cognome": "Carocci",
+  "nascita": "1954-03-07",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Preside a Genova, presentò la legge su Villa Lomellini a Santa Margherita.",
+  "biografia": "Insegnò lettere alle medie di Pontedecimo e Sampierdarena fino al 2007, poi diventò preside per concorso. Prima dell’elezione dirigeva a Genova l’istituto Einaudi Casaregis Galilei. In Commissione Cultura presentò norme sulla sicurezza degli edifici scolastici e un testo per una fondazione dedicata a Niccolò Paganini. Una sua proposta diventò legge nel dicembre 2017: tolse i vincoli del 1948 all’ex collegio di Villa Lomellini, così che il Comune potesse venderlo e investire il ricavato nell’istruzione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-carocci",
+   "cam-att-carocci",
+   "gt-carocci",
+   "cult-lomellini"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cimbro",
+  "nome": "Eleonora",
+  "cognome": "Cimbro",
+  "nascita": "1978-02-26",
+  "vivente": true,
+  "luogo": "Bollate",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1 – Movimento democratico e progressista",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Rappresentò la Camera all’Assemblea parlamentare del Consiglio d’Europa.",
+  "biografia": "Insegnante di scuola media, laureata in Lettere classiche, per cinque anni fece parte della Commissione Esteri e della delegazione italiana al Consiglio d’Europa. Quando nell’ottobre 2016 l’Assemblea respinse un rapporto sulla maternità surrogata, sottolineò il peso del voto italiano. L’anno prima aveva proposto di scrivere nella Costituzione l’accesso al cibo per chi è in povertà. Altri suoi testi riguardavano la formazione delle classi e la tutela di chi compra una casa ancora da costruire.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-cimbro",
+   "cam-att-cimbro",
+   "zen-cimbro"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "colonnese",
+  "nome": "Vega",
+  "cognome": "Colonnese",
+  "nascita": "1979-04-08",
+  "vivente": true,
+  "luogo": "Santa Maria Capua Vetere",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di ridurre i parti cesarei con l’informazione e la formazione dei medici.",
+  "biografia": "Nel maggio 2015 depositò una proposta per promuovere il parto naturale e ridurre i cesarei, che la Commissione Affari sociali prese in esame. Da settembre lavorò proprio in quella commissione. Con un’interrogazione chiese al ministero che cosa facesse contro i troppi parti chirurgici, e nella replica ricordò il ruolo delle ostetriche. Partecipò inoltre all’inchiesta parlamentare sui centri di accoglienza per migranti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-colonnese",
+   "cam-att-colonnese",
+   "qs-colonnese"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "corda",
+  "nome": "Emanuela",
+  "cognome": "Corda",
+  "nascita": "1974-11-23",
+  "vivente": true,
+  "luogo": "Cagliari",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto (Alternativa)",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Presentò la proposta per permettere ai militari di avere un sindacato.",
+  "biografia": "Per nove anni si occupò di Difesa. Già nel luglio 2014 aveva depositato un testo sulla libertà sindacale dei militari; nel luglio 2018, dopo una sentenza della Corte costituzionale, ne presentò un altro. Dal gennaio 2019 fu presidente della commissione parlamentare per le questioni regionali, che guidò fino all’ottobre 2022. Nel primo mandato aveva chiesto anche regole sull’informazione ai dipendenti pubblici in materia di vaccini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-corda",
+   "cam-att-corda",
+   "cam-18-corda",
+   "mes-corda"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fitzgerald-nissoli",
+  "nome": "Fucsia",
+  "cognome": "Fitzgerald Nissoli",
+  "nascita": "1963-04-17",
+  "vivente": true,
+  "luogo": "Treviglio",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Scelta Civica, poi Per l’Italia, Democrazia Solidale e Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta dagli italiani del Nord America, si batté per chi aveva perso la cittadinanza.",
+  "biografia": "Nata nella Bergamasca, fu eletta due volte nella circoscrizione dell’America settentrionale e centrale. La sua proposta più nota permetteva di riavere la cittadinanza, con una domanda al consolato, a chi era nato in Italia e l’aveva persa emigrando. La firmarono 317 deputati di tutti i gruppi; la Camera l’approvò e la trasmise al Senato. Propose inoltre norme sull’informazione per gli italiani all’estero e sul Museo nazionale dell’emigrazione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-fitzgerald-nissoli",
+   "cam-att-fitzgerald-nissoli",
+   "cam-18-fitzgerald-nissoli",
+   "vny-nissoli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gadda",
+  "nome": "Maria Chiara",
+  "cognome": "Gadda",
+  "nascita": "1980-02-06",
+  "vivente": true,
+  "luogo": "Tradate",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 2013",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata"
+  ],
+  "sintesi": "Porta il suo nome la legge del 2016 che facilita il dono del cibo invenduto.",
+  "biografia": "Ingegnera gestionale, lavorava in un’azienda privata. Nell’aprile 2015 presentò la proposta contro gli sprechi che un anno dopo diventò la legge 166 del 2016: rende più semplice donare cibo e medicine in eccedenza a chi ne ha bisogno. Un’altra sua proposta, sui lavoratori delle aziende confiscate alla criminalità, confluì nella riforma del codice antimafia del 2017. Rieletta nel 2018 e nel 2022, dal secondo mandato si occupa di agricoltura ed è vicepresidente della commissione dal novembre 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-gadda",
+   "cam-att-gadda",
+   "cam-18-gadda",
+   "cam-19-gadda",
+   "vita-gadda",
+   "gdc-gadda"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giacobbe",
+  "nome": "Anna",
+  "cognome": "Giacobbe",
+  "nascita": "1958-09-09",
+  "vivente": true,
+  "luogo": "Vado Ligure",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Seguì le pensioni e nel 2015 fu relatrice del decreto sul loro adeguamento.",
+  "biografia": "Impiegata, laureata in Lettere, entrò in Commissione Lavoro e non la cambiò fino al 2018. Nel giugno 2015 fu relatrice del decreto sull’adeguamento delle pensioni al costo della vita, nato da una decisione della Corte costituzionale. Due mesi più tardi propose di riformare le pensioni dei parlamentari e dei consiglieri regionali, con i contributi dei nuovi eletti versati all’Inps. Quel testo fu poi assorbito da un altro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-giacobbe",
+   "cam-att-giacobbe",
+   "nq-giacobbe",
+   "bn-giacobbe"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giordano-silvia",
+  "nome": "Silvia",
+  "cognome": "Giordano",
+  "nascita": "1986-04-13",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Una sua proposta è tra quelle da cui nacque la legge sul testamento biologico.",
+  "biografia": "Studentessa, entrò alla Camera a ventisei anni e fu segretaria della Commissione Affari sociali per l’intera legislatura. Aiutò a formare il gruppo di parlamentari di partiti diversi che lavorava sulle scelte di fine vita. Nel luglio 2016 presentò una proposta sul consenso informato e sulle disposizioni anticipate di trattamento, unita alle altre nella legge 219 del 2017. Aveva chiesto anche norme sui farmaci orfani e sulla cura delle malattie rare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-giordano-silvia",
+   "cam-att-giordano-silvia",
+   "el-giordano",
+   "qs-giordano"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gregori",
+  "nome": "Monica",
+  "cognome": "Gregori",
+  "nascita": "1980-11-02",
+  "vivente": true,
+  "luogo": "Tivoli",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Sinistra Italiana",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Assistente domiciliare, propose di riconoscere il lavoro degli operatori socio-sanitari.",
+  "biografia": "Era assistente domiciliare. Nel 2013 presentò proposte sui contratti a termine nella pubblica amministrazione, sulla garanzia per i giovani e sui congedi per la formazione. Con un altro testo chiese di vietare strade e monumenti intitolati a persone condannate per crimini di guerra, di mafia o di terrorismo. Nel giugno 2015 uscì dal gruppo del Partito Democratico, spiegando in una lettera ai cittadini le ragioni su scuola e lavoro. Un mese dopo propose di istituire la figura dell’operatore socio-sanitario.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-gregori",
+   "cam-att-gregori",
+   "tib-gregori"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "labriola",
+  "nome": "Vincenza",
+  "cognome": "Labriola",
+  "nascita": "1981-02-16",
+  "vivente": true,
+  "luogo": "Taranto",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Tarantina, si occupò di siti inquinati e di bonifiche.",
+  "biografia": "Nell’ottobre 2013 propose una commissione d’inchiesta sulla bonifica dei siti inquinati d’interesse nazionale. Intanto era già passata al Gruppo misto; nel giugno 2017 aderì a Forza Italia, con cui fu rieletta. Lavorò prima in Commissione Lavoro e poi in quella dell’Ambiente. Con Mauro D’Attis annunciò un emendamento perché i fondi per le bonifiche di Taranto non fossero destinati ad altro. Propose anche un sistema di emergenza sanitaria per il 118.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-labriola",
+   "cam-att-labriola",
+   "cam-18-labriola",
+   "fq-labriola",
+   "bs-labriola"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "la-terza",
+  "nome": "Valentina",
+  "cognome": "La Terza",
+  "nascita": "1981-06-03",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal gennaio al marzo 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Diventò deputata a Camere già sciolte, a meno di due mesi dal voto.",
+  "biografia": "Libera professionista, aveva lavorato per l’Arci. Alle elezioni del 2013 era stata la prima dei non eletti nella lista di Sinistra Ecologia Libertà. Il 9 gennaio 2018 prese il posto di Claudio Fava, passato all’Assemblea regionale siciliana. Le Camere erano già sciolte: lei stessa raccontò di aver telefonato al centralino di Montecitorio per sapere che cosa dovesse fare. Fu assegnata alla Commissione Difesa e il mandato finì a marzo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-la-terza",
+   "post-laterza"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "maestri",
+  "nome": "Patrizia",
+  "cognome": "Maestri",
+  "nascita": "1954-05-30",
+  "vivente": true,
+  "luogo": "Trecasali",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Sindacalista, lavorò per i fondi stabili al Festival Verdi di Parma e Busseto.",
+  "biografia": "Arrivò alla Camera dal sindacato e restò in Commissione Lavoro per tutta la legislatura. Nel gennaio 2014 depositò una proposta per sostenere il Festival Verdi, identica a quella del senatore Giorgio Pagliari: il testo del Senato diventò legge circa tre anni dopo. Chiese anche una durata diversa per l’indennità di disoccupazione degli stagionali, sgravi per chi paga un’assistente familiare e l’adeguamento delle pensioni degli invalidi di guerra.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-maestri",
+   "cam-att-maestri",
+   "gp-maestri"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "malisani",
+  "nome": "Gianna",
+  "cognome": "Malisani",
+  "nascita": "1954-02-07",
+  "vivente": true,
+  "luogo": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Architetta, da assessora chiuse alle auto piazza XX settembre a Udine.",
+  "biografia": "Laureata in Architettura, lavorava per il Ministero dei beni culturali. Era assessora ai Lavori pubblici di Udine quando fu eletta alla Camera; in città si deve a lei la pedonalizzazione di piazza XX settembre. In Commissione Cultura propose di portare l’educazione di genere nelle scuole e nelle università. Nel marzo 2016 chiese di dichiarare monumento nazionale il Monumento alla Resistenza della sua città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-malisani",
+   "cam-att-malisani",
+   "mv-malisani"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mariano",
+  "nome": "Elisa",
+  "cognome": "Mariano",
+  "nascita": "1977-06-16",
+  "vivente": true,
+  "luogo": "San Pietro Vernotico",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Portò alla Camera il problema dei posti letto negli ospedali del Brindisino.",
+  "biografia": "Arrivò a Montecitorio con un dottorato di ricerca. Dall’agosto 2014 lavorò in Commissione Affari sociali. Nel 2016 chiese al governo come garantire le cure in provincia di Brindisi, dove il piano regionale riduceva i posti letto pubblici da 1.085 a 901. Il suo unico testo da prima firmataria è del dicembre 2017: un fondo per le imprese che applicano la domotica all’assistenza sanitaria e sociale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-mariano",
+   "cam-att-mariano",
+   "qs-mariano"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "narduolo",
+  "nome": "Giulia",
+  "cognome": "Narduolo",
+  "nascita": "1984-11-23",
+  "vivente": true,
+  "luogo": "Montagnana",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Si occupò del restauro delle mura medievali di Montagnana.",
+  "biografia": "Insegnante precaria, laureata in Lingue, fu tra le più giovani elette nel Padovano. Accompagnò a Montagnana la sottosegretaria Ilaria Borletti Buitoni, e nel gennaio 2016 il ministero stanziò 900 mila euro per un tratto delle mura. Alla Camera era in Commissione Cultura. Presentò proposte per ratificare la Convenzione di Faro sul valore del patrimonio culturale, per tutelare il patrimonio immateriale e per celebrare gli ottocento anni dell’Università di Padova.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-narduolo",
+   "cam-att-narduolo",
+   "lp-narduolo"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "oliaro",
+  "nome": "Roberta",
+  "cognome": "Oliaro",
+  "nascita": "1965-01-29",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Civici e Innovatori",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Imprenditrice, guidò l’associazione degli spedizionieri di Genova.",
+  "biografia": "Amministrava la casa di spedizioni di famiglia. Nel 2008 diventò presidente di Spediporto, l’associazione che riunisce spedizionieri, corrieri e autotrasportatori di Genova. Eletta alla Camera cinque anni dopo, continuò a occuparsi di merci: nel gennaio 2014 presentò una proposta per sviluppare il trasporto ferroviario, che arrivò all’esame della commissione, e prima ancora un testo per ratificare un accordo internazionale sulle ferrovie.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-oliaro",
+   "cam-att-oliaro",
+   "em-oliaro"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palma",
+  "nome": "Giovanna",
+  "cognome": "Palma",
+  "nascita": "1974-08-11",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose di usare i droni per sorvegliare la Terra dei fuochi.",
+  "biografia": "Laureata in Giurisprudenza, seguì l’agricoltura per l’intera legislatura e dal luglio 2014 partecipò all’inchiesta parlamentare sui rifiuti. Nel febbraio 2015, parlando dei roghi di rifiuti nelle campagne, propose di controllare le zone più colpite con i droni, per individuare i veicoli e i responsabili. Dal 2016 fece parte anche della commissione d’inchiesta sulla morte del militare Emanuele Scieri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-palma",
+   "in-palma"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "paris-valentina",
+  "nome": "Valentina",
+  "cognome": "Paris",
+  "nascita": "1981-07-31",
+  "vivente": true,
+  "luogo": "Avellino",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Alla Camera si occupò di lavoro e propose nuove regole per i mercati all’aperto.",
+  "biografia": "Irpina, prima dell’elezione lavorava ai progetti di sviluppo locale. Alla Camera fu per cinque anni in Commissione Lavoro. Dal settembre 2014 fece parte della segreteria nazionale del suo partito: tenne i rapporti con gli enti locali, poi, dall’ottobre 2016, le attività produttive. Nell’aprile 2017 presentò una proposta sul commercio nelle aree pubbliche, che la commissione cominciò a esaminare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-paris-valentina",
+   "cam-att-paris-valentina",
+   "ort-segreteria",
+   "ort-paris"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "petitti",
+  "nome": "Emma",
+  "cognome": "Petitti",
+  "nascita": "1970-05-12",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2015",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Fu presidente dell’Assemblea legislativa dell’Emilia-Romagna.",
+  "biografia": "Laureata in Filosofia, si è specializzata in progetti europei e politiche di genere. Entrò nel Consiglio comunale di Rimini nel 2006 e alla Camera sette anni dopo. Nel gennaio 2015 passò dal Parlamento alla Regione: fu assessora al Bilancio, al riordino istituzionale e alle pari opportunità. Dal 2020 presiedette l’Assemblea legislativa, e nel 2024 fu rieletta consigliera. A Montecitorio aveva proposto agevolazioni e visti più semplici per il turismo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-petitti",
+   "cam-att-petitti",
+   "er-petitti"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pinna",
+  "nome": "Paola",
+  "cognome": "Pinna",
+  "nascita": "1974-11-11",
+  "vivente": true,
+  "luogo": "Cagliari",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Scelta Civica e Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese di ratificare la Carta europea delle lingue regionali o minoritarie.",
+  "biografia": "Laureata in Scienze politiche, fu segretaria della commissione per le politiche europee fino all’aprile 2015. Nell’ottobre 2013 presentò il testo per ratificare la Carta europea delle lingue regionali o minoritarie, firmata a Strasburgo nel 1992. Due anni dopo propose regole per chi rappresenta interessi particolari davanti alle istituzioni. Espulsa dal Movimento 5 Stelle nel novembre 2014, contestò la procedura; passò a Scelta Civica e nel 2016 al Partito Democratico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-pinna",
+   "cam-att-pinna",
+   "fq-pinna",
+   "sp-pinna"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rocchi-maria-grazia",
+  "nome": "Maria Grazia",
+  "cognome": "Rocchi",
+  "nascita": "1955-04-19",
+  "vivente": true,
+  "luogo": "Casciana Terme",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Dirigente scolastica, si occupò di insegnanti e di scuole dell’infanzia.",
+  "biografia": "Dirigeva una scuola e in Parlamento scelse la Commissione Cultura. Nel novembre 2013 propose che gli anni di servizio nelle scuole materne valessero anche per la carriera dei docenti delle superiori. Nel febbraio 2016, in un circolo di Stagno, spiegò agli abitanti la legge di stabilità, dall’Imu alle misure contro la povertà.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-rocchi-maria-grazia",
+   "cam-att-rocchi-maria-grazia",
+   "cn-rocchi"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rostellato",
+  "nome": "Gessica",
+  "cognome": "Rostellato",
+  "nascita": "1982-10-23",
+  "vivente": true,
+  "luogo": "Conselve",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose un registro unico per gli assistenti alla persona.",
+  "biografia": "Lavorava all’ufficio del personale di un’azienda e alla Camera si occupò soprattutto di lavoro. Nei primi mesi chiese norme sulle pensioni di reversibilità e sulle violenze psicologiche nei luoghi di lavoro. Visitò il carcere Due Palazzi di Padova, dove segnalò la carenza di personale; un suo testo riguardava gli affetti dei detenuti. Nel 2016 e nel 2017 presentò le proposte sul parto a domicilio e sul registro degli assistenti alla persona.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-rostellato",
+   "cam-att-rostellato",
+   "po-rostellato"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "santerini",
+  "nome": "Milena",
+  "cognome": "Santerini",
+  "nascita": "1953-02-25",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Per l’Italia e Democrazia Solidale",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Pedagogista, è sua la legge che istituì la Giornata dei Giusti dell’umanità.",
+  "biografia": "Professoressa ordinaria di pedagogia, fu eletta in Lombardia. Nel gennaio 2014 propose una Giornata per ricordare chi si oppose ai genocidi e salvò vite umane: diventò legge nel dicembre 2017 e cade il 6 marzo. La Camera approvò anche il suo testo che permetteva ai figli adottivi non riconosciuti alla nascita di conoscere le proprie origini. Propose norme contro il razzismo e contro il bullismo in rete. In seguito fu coordinatrice nazionale per la lotta contro l’antisemitismo, alla Presidenza del Consiglio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-santerini",
+   "cam-att-santerini",
+   "vita-santerini",
+   "mos-santerini",
+   "mos-santerini-2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "simoni",
+  "nome": "Elisa",
+  "cognome": "Simoni",
+  "nascita": "1973-07-26",
+  "vivente": true,
+  "luogo": "Figline Valdarno",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1 – Movimento democratico e progressista",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Da assessora portò nei tribunali fiorentini lavoratori in mobilità.",
+  "biografia": "Assessora al Lavoro della Provincia di Firenze, nel 2011 presentò un progetto che mandava lavoratori iscritti alle liste di mobilità ad aiutare gli uffici giudiziari, a corto di personale. Alle primarie del 2012 per la scelta dei candidati raccolse undicimila preferenze. Alla Camera si occupò di lavoro, di trasporti e di attività produttive. Nel luglio 2017 passò dal Partito Democratico al gruppo di Articolo 1.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-simoni",
+   "nove-simoni",
+   "tm-simoni"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tartaglione",
+  "nome": "Assunta",
+  "cognome": "Tartaglione",
+  "nascita": "1970-08-22",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata civilista, propose modifiche ai processi civili e ai giudici di pace.",
+  "biografia": "Avvocata, restò cinque anni in Commissione Giustizia. La prima proposta, dell’ottobre 2013, riguardava i giudici di pace e fu assorbita da un altro testo. Nel novembre 2015 ne depositò tre sul processo civile, comprese le regole sulle spese di giudizio. Nel febbraio 2014 aveva vinto le primarie per la segreteria campana del suo partito, con il 58,5 per cento dei voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-tartaglione",
+   "cam-att-tartaglione",
+   "lpr-tartaglione"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tidei",
+  "nome": "Marietta",
+  "cognome": "Tidei",
+  "nascita": "1975-11-20",
+  "vivente": true,
+  "luogo": "Civitavecchia",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Presentò una proposta per riconoscere la lingua dei segni italiana.",
+  "biografia": "Impiegata, laureata in Scienze dell’amministrazione. Nel marzo 2014 presentò con un collega una proposta per abbattere le barriere della comunicazione e riconoscere la lingua dei segni, anche quella tattile. L’anno prima aveva chiesto di ratificare la convenzione delle Nazioni Unite contro le sparizioni forzate. Seguì gli affari esteri e la delegazione all’Osce. Dopo la Camera entrò nel Consiglio regionale del Lazio, dove è capogruppo di Italia Viva.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-tidei",
+   "cam-att-tidei",
+   "laz-tidei"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "venittelli",
+  "nome": "Laura",
+  "cognome": "Venittelli",
+  "nascita": "1960-07-29",
+  "vivente": true,
+  "luogo": "Termoli",
+  "regione": "Molise",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Avvocata di Termoli, presentò la proposta sulla pesca approvata dalla Camera.",
+  "biografia": "Avvocata del lavoro, in Commissione Agricoltura si dedicò alla pesca. Nel luglio 2016 lanciò a Termoli l’idea di affidare piccoli tratti di mare a consorzi di pescatori. La sua proposta di riordino del settore, dell’aprile 2017, passò alla Camera e fu trasmessa al Senato. Diventò invece legge, nel novembre 2016, quella sugli aiuti di Stato che le imprese di Venezia e Chioggia dovevano restituire. Chiese anche il parco nazionale del Matese e il completamento della ricostruzione dopo il terremoto in Molise.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-venittelli",
+   "cam-att-venittelli",
+   "pn-venittelli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ventricelli",
+  "nome": "Liliana",
+  "cognome": "Ventricelli",
+  "nascita": "1986-01-12",
+  "vivente": true,
+  "luogo": "Altamura",
+  "regione": "Puglia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Seguì il progetto per proteggere le orme di dinosauro di Altamura.",
+  "biografia": "Era una studentessa di ventisette anni quando fu eletta. Seguì passo dopo passo la protezione della Valle dei dinosauri, la cava di Altamura con le impronte fossili, finanziata con un milione di euro. Nel novembre 2017 propose una legge per promuovere le università della terza età. Lavorò anche nella commissione per le politiche dell’Unione europea.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-ventricelli",
+   "cam-att-ventricelli",
+   "cult-ventricelli"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zanetti-veronica",
+  "nome": "Veronica",
+  "cognome": "Zanetti",
+  "nascita": "1976-05-30",
+  "vivente": true,
+  "luogo": "Forlì",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal novembre 2017 al marzo 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Vicesindaca"
+  ],
+  "sintesi": "Vicesindaca di Forlì, fu deputata negli ultimi quattro mesi della legislatura.",
+  "biografia": "Consulente assicurativa, laureata in Giurisprudenza, fu eletta più volte nel Consiglio comunale di Forlì. Dal 2014 al giugno 2016 fu vicesindaca, con deleghe che andavano dal centro storico all’innovazione tecnologica. Il 22 novembre 2017 entrò alla Camera al posto di Alessandro Bratti, passato a dirigere l’Ispra, e fu assegnata alla Commissione Trasporti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-17-zanetti-veronica",
+   "ft-zanetti"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
