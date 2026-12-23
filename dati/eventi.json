@@ -702,6 +702,18 @@
  },
  {
   "anno": 1981,
+  "quando": "4 febbraio",
+  "titolo": "Una proposta per gli sloveni d’Italia",
+  "testo": "Il Partito comunista presenta un testo per tutelare la minoranza slovena. Fra chi lo firma c’è la senatrice triestina Gabriella Gherbez, e a Trieste prende il suo nome.",
+  "donne": [
+   "gherbez"
+  ],
+  "fonti": [
+   "saranz-gherbez"
+  ]
+ },
+ {
+  "anno": 1981,
   "quando": "5 agosto",
   "titolo": "Fine del delitto d’onore",
   "testo": "Cadono lo sconto di pena per chi uccide “per onore” e il matrimonio riparatore. Relatrice alla Camera è Angela Bottari.",

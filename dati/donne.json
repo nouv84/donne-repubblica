@@ -6520,16 +6520,43 @@
    "Nona legislatura (1983–1987)",
    "Senatrice"
   ],
-  "sintesi": "Maestra triestina, rappresentò la minoranza slovena in Senato per undici anni.",
-  "biografia": "Insegnava alle elementari e il giornale del partito la presentò così: “insegnante elementare, slovena”. Eletta a Trieste nel 1976, fu confermata nel 1979 e nel 1983. Un documento della comunità slovena la elenca fra i propri rappresentanti in Parlamento, eletti nelle liste del Pci.",
-  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati del Senato e su documenti dell’epoca e della comunità slovena.",
+  "sintesi": "Partigiana da ragazza, poi maestra. In Senato rappresentò la minoranza slovena per undici anni.",
+  "biografia": "Per la comunità slovena di Trieste era Jelka. Il suo nome è rimasto legato a una proposta di legge per gli sloveni d’Italia.",
+  "nota": "La biografia segue la nota dell’archivio che conserva le sue carte. Il cognome compare anche come Grbec e Gerbec.",
   "fonti": [
    "senato-1119",
+   "saranz-gherbez",
    "un-76b",
    "camera-bandelj"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dusica",
+    "testo": [
+     "Nacque a Barcola, un rione di Trieste, in una famiglia slovena: il padre era panettiere, la madre sarta. Frequentava le scuole magistrali quando, nel 1943, entrò nella Resistenza con il nome di Dusica. Raccoglieva materiale per i partigiani e per gli internati, e intanto seguiva un corso clandestino di lingua e letteratura slovena."
+    ]
+   },
+   {
+    "titolo": "Cinque scuole in quattro anni",
+    "testo": [
+     "Finita la guerra seguì un corso per insegnanti e cominciò dalla scuola elementare slovena di Prosecco. Poi vennero Duttogliano, Povir, Prebenico e Pese. Smise per una malattia e per gli impegni nelle associazioni e nel partito. Nel 1947 aveva pubblicato un saggio su cinque staffette partigiane di Prebenico, uccise a Opicina."
+    ]
+   },
+   {
+    "titolo": "La proposta Gherbez",
+    "testo": [
+     "Fu eletta alla Provincia di Trieste nel 1964, in Comune nel 1966 e al Senato nel 1976. Si occupò della ricostruzione dopo il terremoto del Friuli e degli accordi di Osimo, sul confine con la Jugoslavia. Nel giugno del 1977 firmò con gli altri rappresentanti degli sloveni una lettera al presidente del Consiglio Andreotti: chiedevano il rispetto dei diritti previsti dai trattati e dalla Costituzione. Il 4 febbraio 1981 fu fra chi presentò il testo comunista per la tutela degli sloveni, ricordato come “proposta di legge Gherbez”. Lasciò il Senato nel 1987."
+    ]
+   },
+   {
+    "titolo": "Ottantotto faldoni",
+    "testo": [
+     "Dopo lo scioglimento del Pci, nel 1991, fu tra le promotrici di Rifondazione comunista. Lavorò anche per l’associazione dei partigiani e per quella degli emigrati. Le sue carte vanno dal 1944 al 1995: tredici metri di documenti, conservati all’Istituto Livio Saranz di Trieste."
+    ]
+   }
+  ]
  },
  {
   "id": "giovagnoli",
@@ -11987,12 +12014,14 @@
    "Sindaca"
   ],
   "sintesi": "Preside di liceo, vinse a Vercelli con il 67,5 per cento.",
-  "biografia": "Al primo turno aveva raccolto il 35,4 per cento. Prima ancora del ballottaggio qualcuno l’aveva già scritta su Wikipedia nell’elenco dei sindaci: il giornale ci fece il titolo. Nel 2019 si ricandidò, arrivò di nuovo al ballottaggio e perse con il 45,2 per cento.",
+  "biografia": "Al primo turno aveva raccolto il 35,4 per cento. Prima ancora del ballottaggio qualcuno l’aveva già scritta su Wikipedia nell’elenco dei sindaci: il giornale ci fece il titolo. Nel marzo 2019 accolse in città la Magna Charta: l’esemplare del 1217, custodito a Hereford, fu esposto nell’ex chiesa di San Marco. Quell’anno si ricandidò, arrivò di nuovo al ballottaggio e perse con il 45,2 per cento.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2014",
    "bl-forte",
-   "sole-vercelli"
+   "sole-vercelli",
+   "tgv-magna",
+   "tgv-forte"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -12489,14 +12518,15 @@
    "Consigliera regionale"
   ],
   "sintesi": "Fu la prima sindaca di Prato, dopo aver guidato Cantagallo.",
-  "biografia": "A Cantagallo, nell’Appennino pratese, fu eletta nel 2009. Poi fu eletta due volte in Consiglio regionale. A Prato vinse al primo turno con 42.946 voti. In campagna elettorale, raccontò, aveva trovato cinque quadrifogli. Si dimise dopo un anno e il Comune fu affidato a un commissario.",
+  "biografia": "A Cantagallo, nell’Appennino pratese, fu eletta nel 2009. Poi fu eletta due volte in Consiglio regionale. A Prato vinse al primo turno con 42.946 voti. In campagna elettorale, raccontò, aveva trovato cinque quadrifogli. Nel dicembre 2024 propose di intitolare un luogo della città ai sette operai cinesi morti nel 2013 nell’incendio della fabbrica Teresa Moda. Si dimise dopo un anno e il Comune fu affidato a un commissario.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2024",
    "min-2009",
    "naz-bugetti",
    "naz-bugetti2",
-   "naz-bugetti3"
+   "naz-bugetti3",
+   "naz-bugetti4"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
