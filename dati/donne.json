@@ -1629,7 +1629,7 @@
    "Eletta sindaca nel 1946",
    "Sindaca"
   ],
-  "sintesi": "A 24 anni guidava San Sosti. Alla fine lasciò ai cittadini il conto di tutto quello che aveva fatto.",
+  "sintesi": "A 24 anni guidava San Sosti. Alla fine lasciò ai cittadini il conto di ciò che aveva fatto.",
   "biografia": "Studiò in collegio a Roma, a Trinità dei Monti, e si laureò in Giurisprudenza a Napoli. Nel 1943 sposò l’avvocato Baldo Pisani, di San Sosti, da cui ebbe tre figli. Il Consiglio la elesse sindaca all’unanimità. Ottenne i fondi per il municipio, con un cinema annesso, e poi per scuole, strade, acquedotto e mercato coperto. Creò anche un servizio per le famiglie bisognose. Nel 1952 presentò un bilancio delle opere, scusandosi per quelle non realizzate. In seguito scrisse per diversi giornali e presiedette per oltre trent’anni le Dame di Carità.",
   "nota": "Il dizionario dell’istituto calabrese indica la nascita il 25 febbraio 1922, ma cita un atto di nascita del 26 gennaio dello stesso anno. Una delle due date è sbagliata: va controllato il registro di Nocara. Per l’elezione, le fonti lette riportano il 24 marzo 1946.",
   "fonti": [
@@ -7674,7 +7674,7 @@
   "ruoli": [
    "Consigliera regionale"
   ],
-  "sintesi": "Maestra e poetessa, tutti la conoscevano come Tanta Neïsse. Nel 1949 fu l’unica eletta in Consiglio regionale.",
+  "sintesi": "Maestra e poetessa, per tutti era Tanta Neïsse. Nel 1949 fu l’unica eletta in Consiglio regionale.",
   "biografia": "Negli anni Venti insegnava a Cogne. Vide che il pizzo al tombolo stava scomparendo e lo rilanciò, facendolo conoscere ai turisti. Scrisse tre libri di lettura per le elementari, un opuscolo sulle leggende di Cogne e le poesie di “Poésie campagnarde”, nate dalla vita nei campi. Nel 1948 fu fra i fondatori del Comité des Traditions Valdôtaines. L’anno dopo entrò in Consiglio regionale; fu rieletta nel 1954 e morì l’anno seguente.",
   "nota": "Delle date di nascita e di morte conosciamo solo l’anno. La fonte sul patois scrive “Aosta 1890 - 1955”: leggiamo Aosta come luogo di nascita.",
   "fonti": [
@@ -26443,6 +26443,109 @@
    "tds-pannarale"
   ],
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chimienti",
+  "nome": "Silvia",
+  "cognome": "Chimienti",
+  "nascita": "1985-12-22",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "In Parlamento si occupò dei precari della scuola.",
+  "biografia": "Insegnante di lettere classiche alle superiori, fu eletta a ventisette anni. Presentò una mozione perché fosse assunto chi aveva già lavorato tre anni nella scuola con contratti a termine. Una sua proposta sui requisiti del personale di asili nido e servizi sociali fu approvata dalla Camera nell’ottobre del 2016. Nello stesso mese un’altra, contro lo sfruttamento dei lavoratori, fu assorbita dalla legge sul caporalato.",
+  "fonti": [
+   "cam-4048",
+   "cam-4069",
+   "tds-chimienti",
+   "tds-chimienti-scuola"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/silvia-chimienti-19851222",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sgambato",
+  "nome": "Camilla",
+  "cognome": "Sgambato",
+  "nascita": "1963-05-12",
+  "vivente": true,
+  "luogo": "Santa Maria a Vico",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2014 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Docente delle superiori, guidò il settore scuola del suo partito.",
+  "biografia": "Entrò alla Camera nel giugno del 2014, al posto di Pina Picierno. Propose di cambiare il modo in cui si pagano le indennità di malattia e di maternità ai dipendenti, e le regole sui compensi degli avvocati. Dopo il Parlamento fu responsabile scuola del Partito democratico con Nicola Zingaretti. In quel ruolo lanciò a Napoli una “Costituente per la Scuola”: la riforma precedente, disse, non aveva coinvolto chi nella scuola lavora.",
+  "fonti": [
+   "cam-att-sgambato",
+   "tds-sgambato"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/camilla-sgambato-19630512",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ricciatti",
+  "nome": "Lara",
+  "cognome": "Ricciatti",
+  "nascita": "1985-07-14",
+  "vivente": true,
+  "luogo": "Fano",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, poi Sinistra italiana e Articolo 1",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose misure per le zone colpite dal terremoto del 2016.",
+  "biografia": "Studiava relazioni internazionali quando fu eletta, a ventisette anni. Dopo i terremoti del 2016 presentò una proposta sulle abitazioni costruite nei territori colpiti e una per i produttori alimentari di Abruzzo, Lazio, Marche e Umbria. Nel giugno del 2017 chiese al governo più uomini e più mezzi per i vigili del fuoco impegnati in quelle zone. Dal febbraio di quell’anno era vicepresidente del gruppo di Articolo 1.",
+  "fonti": [
+   "cam-att-ricciatti",
+   "usb-ricciatti"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/lara-ricciatti-19850714",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "moretto",
+  "nome": "Sara",
+  "cognome": "Moretto",
+  "nascita": "1980-09-28",
+  "vivente": true,
+  "luogo": "Portogruaro",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Alla Camera seguì commercio, artigianato e turismo.",
+  "biografia": "Laureata in economia aziendale, propose regole per gli estetisti e i tatuatori, per chi cucina in casa a pagamento e per chi si occupa della toelettatura degli animali. Nel 2021 chiese sgravi per i negozi che rinegoziavano l’affitto dopo la pandemia. Nel settembre 2019 passò a Italia Viva; dal luglio 2020 fu segretaria della commissione Attività produttive. Nel 2025 sedeva nel Consiglio comunale di Portogruaro, con un gruppo civico che porta il suo nome.",
+  "fonti": [
+   "cam-att-moretto",
+   "portogruaro-moretto"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "camera": "https://storia.camera.it/deputato/sara-moretto-19800928",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
  }

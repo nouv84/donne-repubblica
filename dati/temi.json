@@ -238,7 +238,7 @@
   "id": "lavoro",
   "titolo": "Il lavoro e i sindacati",
   "sotto": "Risaie, filande, fabbriche, uffici. E le leggi che ne sono nate.",
-  "descrizione": "Mondine, tabacchine, operaie tessili, sindacaliste e parlamentari: le donne che si occuparono di lavoro nella Repubblica italiana, dalle lavoratrici madri alla parità.",
+  "descrizione": "Mondine, tabacchine, operaie tessili, sindacaliste e parlamentari: le donne che si occuparono di lavoro, dalla tutela delle madri alla parità.",
   "intro": [
    "Alcune cominciarono da bambine, in risaia o in sartoria. Altre arrivarono al lavoro dai libri, dalle aule di tribunale o dai ministeri.",
    "Qui ci sono le sindacaliste e chi organizzò scioperi e cooperative, poi le parlamentari e le ministre che seguirono maternità, paghe, pensioni e sicurezza."
@@ -790,7 +790,9 @@
      "piccoli-nardelli": "Prima firmataria della legge sulla lettura.",
      "montevecchi": "Propose una classe di concorso per l’italiano agli stranieri.",
      "pellegrino": "Propose di insegnare la Costituzione a scuola.",
-     "pannarale": "Nel 2017 propose una legge sul diritto allo studio universitario."
+     "pannarale": "Nel 2017 propose una legge sul diritto allo studio universitario.",
+     "chimienti": "Chiese di assumere chi lavorava da tre anni con contratti a termine.",
+     "sgambato": "Docente e deputata, fu poi responsabile scuola del suo partito."
     }
    },
    {
@@ -1269,7 +1271,8 @@
      "terzoni": "Chiese un’inchiesta sul terremoto del 2016.",
      "cominelli": "Seguì il caso Caffaro in Parlamento e a Brescia.",
      "spessotto": "Propose misure per la laguna di Venezia.",
-     "daga": "Per due legislature lavorò a una legge sull’acqua pubblica."
+     "daga": "Per due legislature lavorò a una legge sull’acqua pubblica.",
+     "ricciatti": "Propose misure per le zone colpite dal terremoto del 2016."
     }
    }
   ]
