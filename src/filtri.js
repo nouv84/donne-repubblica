@@ -44,6 +44,13 @@ if(linea){
  decenni.forEach(x=>occhio.observe(x.s));
  $('l-filtri').hidden=false;mostra();addEventListener('hashchange',daIndirizzo);daIndirizzo();
 }
+if($('leggi')){
+ const voci=[...document.querySelectorAll('.norme>li')].map(li=>({li,t:' '+pulito(li.textContent).replace(/[^a-z0-9]+/g,' ')})),anni=[...document.querySelectorAll('.decennio-leggi')];
+ const cerca=()=>{const q=pulito($('g-q').value).replace(/[^a-z0-9]+/g,' ').trim(),n=voci.filter(v=>!(v.li.hidden=!v.t.includes(' '+q))).length;
+  anni.forEach(d=>{const k=d.querySelectorAll('.norme>li:not([hidden])').length;d.hidden=!k;d.open=q.length>2&&k>0;d.querySelector('summary span').textContent=k===1?'1 legge':k+' leggi'});
+  $('g-tot').textContent=!q?'':n?`${n} ${n===1?'legge':'leggi'} su ${voci.length}`:'Nessuna legge corrisponde. Prova con un’altra parola.'};
+ $('g-q').addEventListener('input',cerca);$('g-filtri').hidden=false;
+}
 const m=$('modulo');
 if(m){m.addEventListener('submit',async e=>{e.preventDefault();
  const a=m.dataset.a,v=i=>$(i).value.trim(),t=['Donna: '+v('c-donna'),'Tipo: '+$('c-tipo').value,'','Informazione:',v('c-info'),'','Fonte:',v('c-fonte')].join('\n');
