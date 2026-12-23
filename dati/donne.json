@@ -840,7 +840,9 @@
    "camera-21",
    "dbi-merlin",
    "sen2-665",
-   "sen2-692"
+   "sen2-692",
+   "sen2-733",
+   "sen2-1319"
   ],
   "camera": "https://storia.camera.it/deputato/angelina-merlin-18871015",
   "stato": "dati-verificati",
@@ -875,7 +877,8 @@
    {
     "titolo": "Il Polesine e gli ultimi anni",
     "testo": [
-     "Volle anche la legge che cancellò dai documenti la sigla “N. N.”, il marchio dei figli di genitori ignoti. Nel luglio del 1954 chiese che sulle eredità i figli adottivi pagassero le stesse tasse degli altri, e che le vedove e gli orfani di guerra trovassero davvero un lavoro. Dopo l’alluvione del 1951 si batté per la bonifica del Polesine, che l’aveva eletta.",
+     "Volle anche la legge che cancellò dai documenti la sigla “N. N.”, il marchio dei figli di genitori ignoti. Nel luglio del 1954 chiese che sulle eredità i figli adottivi pagassero le stesse tasse degli altri, e che le vedove e gli orfani di guerra trovassero davvero un lavoro. In settembre domandò una pensione per Isabella, la figlia di Giacomo Matteotti. Dopo l’alluvione del 1951 si batté per la bonifica del Polesine, che l’aveva eletta.",
+     "Nel gennaio del 1956 propose che i Comuni pagassero il ricovero in maternità alle donne povere. Troppe, scriveva, partorivano in case di una stanza sola, davanti agli altri figli, e dopo poche ore tornavano alle faccende o nei campi.",
      "Nell’ottobre 1961, in contrasto con i dirigenti del partito, si dimise dal Psi. Nel 1963 lasciò la politica. Tornò a farsi sentire nel 1974, quando si schierò contro il divorzio nel referendum. La sua autobiografia, “La mia vita”, uscì dieci anni dopo la sua morte."
     ]
    }
@@ -7237,14 +7240,15 @@
    "Sindaca"
   ],
   "sintesi": "Venticinque anni in Parlamento, poi sindaca della sua città.",
-  "biografia": "Insegnante laureata in Filosofia, entrò alla Camera a trentacinque anni e lavorò nella Commissione Giustizia. I diritti dei detenuti e la lotta alla camorra furono i suoi temi. Passata al Senato, nell’agosto del 1983 propose una commissione per le pari opportunità presso la Presidenza del Consiglio e in novembre un’indennità di maternità per contadine, artigiane e commercianti. Nel 1989 propose, con altre nove senatrici, di riscrivere sette articoli della Costituzione, fra cui quelli su famiglia e lavoro. Fu tra i cinque fondatori di Rifondazione comunista, nel 1991, e lasciò il partito nel 1998 per continuare a sostenere il governo Prodi. Del gruppo di Rifondazione al Senato era stata presidente dal 1993. Dal 1996 al 2001 fu vicepresidente dell’assemblea, dal 2002 al 2004 sindaca di Castellammare di Stabia.",
+  "biografia": "Insegnante laureata in Filosofia, entrò alla Camera a trentacinque anni e lavorò nella Commissione Giustizia. I diritti dei detenuti e la lotta alla camorra furono i suoi temi. Passata al Senato, nell’agosto del 1983 propose una commissione per le pari opportunità presso la Presidenza del Consiglio e in novembre un’indennità di maternità per contadine, artigiane e commercianti. Nel dicembre del 1987 fu la prima firmataria di una legge contro la violenza sessuale chiesta da dieci senatrici di gruppi diversi. Nel 1989 propose, con altre nove senatrici, di riscrivere sette articoli della Costituzione, fra cui quelli su famiglia e lavoro. Fu tra i cinque fondatori di Rifondazione comunista, nel 1991, e lasciò il partito nel 1998 per continuare a sostenere il governo Prodi. Del gruppo di Rifondazione al Senato era stata presidente dal 1993. Dal 1996 al 2001 fu vicepresidente dell’assemblea, dal 2002 al 2004 sindaca di Castellammare di Stabia.",
   "fonti": [
    "senato-2142",
    "post-salvato",
    "un-79c",
    "sen10-1734",
    "sen9-135",
-   "sen9-366"
+   "sen9-366",
+   "sen10-730"
   ],
   "camera": "https://storia.camera.it/deputato/ersilia-salvato-19410630",
   "raccolta": "parlamento",
@@ -8485,10 +8489,11 @@
    "Senatrice"
   ],
   "sintesi": "Raccontò la sua famiglia in un libro, “La casa dei cento Natali”.",
-  "biografia": "Giornalista, era la primogenita di Aldo Moro. Fu eletta al Senato con la Democrazia Cristiana. Nel 1991 passò, da indipendente, al gruppo di Rifondazione comunista e pochi mesi dopo al misto. Lavorò nelle commissioni Giustizia e Difesa. Nel 2016 si candidò al Consiglio comunale di Roma. Viveva a Fiano Romano.",
+  "biografia": "Giornalista, era la primogenita di Aldo Moro. Fu eletta al Senato con la Democrazia Cristiana. Nel dicembre del 1987 firmò, con altre nove senatrici di gruppi diversi, una proposta contro la violenza sessuale. Nel 1991 passò, da indipendente, al gruppo di Rifondazione comunista e pochi mesi dopo al misto. Lavorò nelle commissioni Giustizia e Difesa. Nel 2016 si candidò al Consiglio comunale di Roma. Viveva a Fiano Romano.",
   "fonti": [
    "senato-1646",
-   "agi-moro"
+   "agi-moro",
+   "sen10-730"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -8594,11 +8599,12 @@
    "Vicesindaca"
   ],
   "sintesi": "Fece l’avvocata per oltre cinquant’anni e ricevette la “toga d’oro”.",
-  "biografia": "Nata in Lombardia, lavorò e fece politica a Perugia, dove fu anche vicesindaca. L’Umbria la mandò al Senato per due legislature. Lavorò alla commissione Affari costituzionali e partecipò all’inchiesta sul terrorismo e sulle stragi. Fece parte della commissione che diede il parere al governo sul nuovo codice di procedura penale. Dal 1992 fu segretaria di presidenza del Senato. Entrò poi, come membro laico, nel Consiglio superiore della magistratura. Alla sua morte la ricordarono come una pioniera della parità nelle professioni.",
+  "biografia": "Nata in Lombardia, lavorò e fece politica a Perugia, dove fu anche vicesindaca. L’Umbria la mandò al Senato per due legislature. Pochi mesi dopo l’elezione firmò, con altre nove senatrici di gruppi diversi, una proposta contro la violenza sessuale. Lavorò alla commissione Affari costituzionali e partecipò all’inchiesta sul terrorismo e sulle stragi. Fece parte della commissione che diede il parere al governo sul nuovo codice di procedura penale. Dal 1992 fu segretaria di presidenza del Senato. Entrò poi, come membro laico, nel Consiglio superiore della magistratura. Alla sua morte la ricordarono come una pioniera della parità nelle professioni.",
   "fonti": [
    "senato-2408",
    "um-tossi",
-   "pg-tossi"
+   "pg-tossi",
+   "sen10-730"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -8647,14 +8653,15 @@
    "Governo"
   ],
   "sintesi": "Passò dalla guida di un liceo classico al ministero dei Beni culturali.",
-  "biografia": "Era preside quando fu eletta al Senato, nel 1987. L’anno dopo entrò nel governo De Mita come ministra per i Beni culturali e ambientali. Dal luglio 1989 all’aprile 1992 presiedette in Senato il gruppo socialdemocratico. Nel 1991 propose regole per i sondaggi prima del voto e una legge sulla prevenzione dei tumori. Fu eletta per una seconda legislatura e sedette nel gruppo misto. Fino al 1994 presiedette la commissione Difesa. Ha raccontato la sua esperienza nel libro “Una donna, una storia”.",
+  "biografia": "Era preside quando fu eletta al Senato, nel 1987. In dicembre fu una delle dieci senatrici, di gruppi diversi, che proposero insieme una legge contro la violenza sessuale. L’anno dopo entrò nel governo De Mita come ministra per i Beni culturali e ambientali. Dal luglio 1989 all’aprile 1992 presiedette in Senato il gruppo socialdemocratico. Nel 1991 propose regole per i sondaggi prima del voto e una legge sulla prevenzione dei tumori. Fu eletta per una seconda legislatura e sedette nel gruppo misto. Fino al 1994 presiedette la commissione Difesa. Ha raccontato la sua esperienza nel libro “Una donna, una storia”.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-325",
    "gov-demita",
    "rep-bono",
    "sen10-2868",
-   "sen10-3028"
+   "sen10-3028",
+   "sen10-730"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -8949,12 +8956,13 @@
    "Senatrice"
   ],
   "sintesi": "Ha scritto libri sui sentimenti e una commedia con l’attrice Paola Pitagora.",
-  "biografia": "Da ragazza si trasferì dalla Basilicata a Genova. Psicoterapeuta e giornalista, ha collaborato con il Corriere della Sera e Donna Moderna. Alla Camera fece parte della Commissione Giustizia, poi passò al Senato. Lì nel 1988 propose nuove regole per cinema, teatro e televisione: criticava la censura preventiva dei film. “La foresta d’argento”, scritta con Pitagora, andò in scena al Piccolo Teatro di Milano. Fra i suoi libri c’è “Perché ci sentiamo incompresi”.",
+  "biografia": "Da ragazza si trasferì dalla Basilicata a Genova. Psicoterapeuta e giornalista, ha collaborato con il Corriere della Sera e Donna Moderna. Alla Camera fece parte della Commissione Giustizia, poi passò al Senato. Con altre nove senatrici firmò nel 1987 una proposta contro la violenza sessuale. L’anno dopo propose nuove regole per cinema, teatro e televisione: criticava la censura preventiva dei film. “La foresta d’argento”, scritta con Pitagora, andò in scena al Piccolo Teatro di Milano. Fra i suoi libri c’è “Perché ci sentiamo incompresi”.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera la registra come Giovanna Bochicchio, il suo cognome di nascita.",
   "fonti": [
    "senato-290",
    "mac-schelotto",
-   "sen10-853"
+   "sen10-853",
+   "sen10-730"
   ],
   "camera": "https://storia.camera.it/deputato/giovanna-bochicchio-19390613",
   "raccolta": "parlamento",
@@ -14287,14 +14295,15 @@
    "Governo"
   ],
   "sintesi": "Antropologa, nel 2007 diventò la seconda donna alla guida dell’Enpa.",
-  "biografia": "La prima, Anna Winter, l’aveva fondata con Garibaldi nel 1871. Rocchi insegnava alla Sapienza. Al Senato, dal novembre 1992, presiedette il gruppo dei Verdi. Dal 1996 al 2000 fu sottosegretaria alla Pubblica istruzione, poi alla Sanità fino al 2001. Tornata ai banchi del Parlamento, propose un garante per i diritti degli animali e il divieto di usarli nei circhi. Finito il lavoro in Parlamento si dedicò alla protezione degli animali, di cui aveva già diretto la sezione romana.",
+  "biografia": "La prima, Anna Winter, l’aveva fondata con Garibaldi nel 1871. Rocchi insegnava alla Sapienza. Al Senato, dal novembre 1992, presiedette il gruppo dei Verdi. Un mese dopo propose nuove regole sul cognome dei coniugi e dei figli. Dal 1996 al 2000 fu sottosegretaria alla Pubblica istruzione, poi alla Sanità fino al 2001. Tornata ai banchi del Parlamento, propose un garante per i diritti degli animali e il divieto di usarli nei circhi. Finito il lavoro in Parlamento si dedicò alla protezione degli animali, di cui aveva già diretto la sezione romana.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2054",
    "enpa-rocchi",
    "ap-rocchi",
    "ddl-14122",
-   "ddl-14115"
+   "ddl-14115",
+   "sen11-828"
   ],
   "camera": "https://storia.camera.it/deputato/carla-rocchi-19420311",
   "raccolta": "parlamento",
