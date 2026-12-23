@@ -11798,5 +11798,65 @@
   "titolo": "Relazione della Giunta, documento IV-quater n. 115",
   "ente": "Camera dei deputati",
   "url": "https://documenti.camera.it/_dati/leg13/lavori/documentiparlamentari/indiceetesti/ivquater/115/relazione.htm"
+ },
+ "agi-draghi-senato": {
+  "titolo": "I senatori che votarono contro la fiducia al governo Draghi",
+  "ente": "Agi",
+  "url": "https://www.agi.it/politica/news/2021-02-18/m5s-voto-contrario-fiducia-draghi-saranno-espulsi-chi-sono-11453450/"
+ },
+ "agi-draghi-camera": {
+  "titolo": "I deputati che votarono contro la fiducia al governo Draghi",
+  "ente": "Agi",
+  "url": "https://www.agi.it/politica/news/2021-02-18/dissidenti-camera-m5s-fiducia-draghi-31-11465078/"
+ },
+ "agi-draghi-quaranta": {
+  "titolo": "Sono 40 i parlamentari espulsi, 19 febbraio 2021",
+  "ente": "Agi",
+  "url": "https://www.agi.it/politica/news/2021-02-19/m5s-espulsioni-parlamentari-governo-draghi-11478409/"
+ },
+ "pp-parita": {
+  "titolo": "Parità salariale: come funziona la legge approvata alla Camera",
+  "ente": "Pagella Politica",
+  "url": "https://pagellapolitica.it/articoli/parita-salariale-come-funziona-la-legge-approvata-alla-camera"
+ },
+ "fq-ciprini": {
+  "titolo": "Parità salariale, il sì in commissione, 23 giugno 2021",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2021/06/23/parita-salariale-tra-i-generi-ok-alla-proposta-in-commissione-alla-camera-e-il-pd-chiede-meno-tasse-per-le-donne-che-tornano-al-lavoro/6239784/"
+ },
+ "cam-3120": {
+  "titolo": "Orario flessibile e ferie cedute ai colleghi, atto 3120",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3120"
+ },
+ "cam-4103": {
+  "titolo": "Il fattore di pressione per le discariche, atto 4103",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=4103"
+ },
+ "cam-caffaro": {
+  "titolo": "La relazione sui siti contaminati dalla Caffaro, 17 ottobre 2017",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg17/resoconti/commissioni/bollettini/pdf/2017/10/17/leg.17.bol0894.data20171017.com39.pdf"
+ },
+ "bs-cominelli": {
+  "titolo": "Osservatorio sul sito Brescia-Caffaro, seduta del 28 ottobre 2021",
+  "ente": "Comune di Brescia",
+  "url": "https://brescia-prod.municipiumapp.it/s3/906/allegati/docpubbl/amb/osservatorio-sin-brescia-caffaro/resoconto-seduta-osservatorio-sin-brescia-caffaro-28-ottobre-2021.pdf"
+ },
+ "ilg-cominelli": {
+  "titolo": "La bonifica del parco di via Parenzo, 5 luglio 2022",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/brescia/cronaca/dopo-i-veleni-ecco-il-parco-nel-nome-di-annalisa-1adcbb47"
+ },
+ "cam-4276": {
+  "titolo": "Un’agenzia per la sicurezza dei trasporti, atto 4276",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=4276"
+ },
+ "avio-spessotto": {
+  "titolo": "L’interrogazione sul rischio attorno all’aeroporto di Venezia",
+  "ente": "Avionews",
+  "url": "https://www.avionews.it/item/1202424-interrogazione-su-piano-di-valutazione-del-rischio-anche-per-l-aeroporto-di-venezia.html"
  }
 }
