@@ -36836,5 +36836,31 @@
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "sarti",
+  "nome": "Giulia",
+  "cognome": "Sarti",
+  "nascita": "1986-08-13",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Eletta a ventisei anni, presiedette la Commissione Giustizia della Camera.",
+  "biografia": "Laureata in giurisprudenza, entrò alla Camera nel 2013, a ventisei anni, e fu rieletta nel 2018. In entrambe le legislature lavorò in Commissione Giustizia, che presiedette dal giugno 2018 al febbraio 2019, e fece parte della commissione d’inchiesta sulle mafie. Nel febbraio 2020 presentò in aula, come relatrice, il decreto sulle intercettazioni. Il primo agosto 2021 fece lo stesso con la riforma del processo penale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-18-sarti",
+   "cam-17-sarti",
+   "dait-pol18"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
