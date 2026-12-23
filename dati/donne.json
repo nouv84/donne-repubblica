@@ -23534,5 +23534,858 @@
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "amoddio",
+  "nome": "Sofia",
+  "cognome": "Amoddio",
+  "nascita": "1964-05-10",
+  "vivente": true,
+  "luogo": "Sortino",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la commissione d’inchiesta sulla morte di Emanuele Scieri.",
+  "biografia": "Avvocata penalista, alla Camera lavorò nella commissione Giustizia. Emanuele Scieri, siracusano, era un militare di leva: nell’agosto 1999 fu trovato morto nella caserma Gamerra di Pisa. Amoddio firmò una proposta per aprire un’inchiesta parlamentare e dal marzo 2016 presiedette la commissione. In venti mesi i deputati raccolsero quasi seimila pagine di documenti e 45 audizioni. La relazione, approvata il 5 dicembre 2017, escluse il suicidio. La procura di Pisa riaprì le indagini. Propose anche una legge per i cento anni dell’Istituto del dramma antico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-scieri",
+   "naz-scieri",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/sofia-amoddio-19640510",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "albanella",
+  "nome": "Luisella",
+  "cognome": "Albanella",
+  "nascita": "1954-03-01",
+  "vivente": true,
+  "luogo": "Cagliari",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Sindacalista, si occupò di lavoro e pensioni.",
+  "biografia": "Era una sindacalista. Eletta nella Sicilia orientale, per tutta la legislatura fece parte della commissione Lavoro. Le sue proposte partono spesso da casi precisi: la pensione anticipata per chi lavora in altezza, le regole per la consegna della busta paga, l’aiuto a trovare un impiego per i ragazzi cresciuti in affido o in comunità. Chiese anche che gli istituti musicali pareggiati passassero allo Stato e un contributo per il festival dedicato a Bellini a Catania.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/luisella-albanella-19540301",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cancelleri",
+  "nome": "Azzurra Pia Maria",
+  "cognome": "Cancelleri",
+  "nascita": "1984-05-05",
+  "vivente": true,
+  "luogo": "Caltanissetta",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Dal 2018 al 2022 fu segretaria di presidenza della Camera.",
+  "biografia": "Fu eletta a 28 anni nella Sicilia occidentale e confermata nel 2018. Si occupò soprattutto di fisco, nella commissione Finanze, e di attività produttive. Propose regole per chi cucina a casa propria per ospiti paganti e per il turismo all’aria aperta, e chiese un’inchiesta parlamentare sul crollo di due piloni dell’autostrada Catania-Palermo. Nella seconda legislatura fece parte dell’ufficio di presidenza, il gruppo ristretto che organizza la vita della Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/azzurra-pia-maria-cancelleri-19840505",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "culotta",
+  "nome": "Magda",
+  "cognome": "Culotta",
+  "nascita": "1985-01-21",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Pollina a 25 anni, fu deputata mentre guidava il paese.",
+  "biografia": "Diventò sindaca di Pollina, sulle Madonie, nel giugno 2010, a 25 anni. Tre anni dopo fu eletta alla Camera e nel 2015 i suoi concittadini la confermarono in Comune. Da sindaca fece abbattere edifici abusivi e ne destinò altri a usi pubblici: una casetta in campagna diventò la base dei volontari contro gli incendi. Da deputata lavorò nella commissione Trasporti. Chiese di riaprire il punto nascite di Petralia Sottana e propose aiuti agli artisti di strada e ai piccoli festival.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2010",
+   "sicilia-culotta",
+   "blog-culotta",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/magda-culotta-19850121",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "greco-maria-gaetana",
+  "nome": "Maria Gaetana",
+  "cognome": "Greco",
+  "nascita": "1958-02-23",
+  "vivente": true,
+  "luogo": "Agira",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, dal 2015 fu sindaca della sua città, Agira.",
+  "biografia": "Avvocata, alla Camera lavorò nella commissione Giustizia e fu segretaria della commissione d’inchiesta sulla morte di Emanuele Scieri. Molte sue proposte riguardano i tribunali: chiese di riaprire quelli soppressi nel 2012 e di crearne uno a Nicosia, per i paesi di montagna. Propose anche di riconoscere la cittadinanza italiana ai discendenti delle famiglie ebree della diaspora del 1492. Nel giugno 2015 fu eletta sindaca di Agira, e di nuovo nell’ottobre 2020.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2015",
+   "min-2020",
+   "cam-scieri",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-gaetana-greco-19580223",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gullo",
+  "nome": "Maria Tindara",
+  "cognome": "Gullo",
+  "nascita": "1964-02-27",
+  "vivente": true,
+  "luogo": "Patti",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Propose il riconoscimento della lingua dei segni italiana.",
+  "biografia": "Laureata in economia, fu eletta nella Sicilia orientale. Quattro sue proposte riguardano le persone sorde: il riconoscimento della lingua dei segni, la figura dell’interprete e regole più adatte per chi deve essere ascoltato in un processo. Un’altra avrebbe permesso ai lavoratori di cedere giorni di riposo ai colleghi con un figlio malato o disabile. Fece parte della commissione per l’infanzia e, dal 2015, della commissione Affari sociali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-tindara-gullo-19640227",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "iacono-maria",
+  "nome": "Maria",
+  "cognome": "Iacono",
+  "nascita": "1962-12-17",
+  "vivente": true,
+  "luogo": "Caltabellotta",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Prima firmataria della legge sulle ferrovie turistiche.",
+  "biografia": "Fu sindaca di Caltabellotta, il suo paese, dal 1994 al 1998, e lavorò alla Provincia di Agrigento. Nel giugno 2013, da poco deputata, presentò una proposta per far tornare i treni sulle linee chiuse o quasi abbandonate che attraversano luoghi di valore naturale e archeologico. La Camera la approvò nel gennaio 2017 all’unanimità. Ad agosto diventò la legge 128: l’Italia ebbe così le sue ferrovie turistiche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-iacono",
+   "gu-128-2017",
+   "mit-iacono",
+   "min-1994",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-iacono-19621217",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lorefice",
+  "nome": "Marialucia",
+  "cognome": "Lorefice",
+  "nascita": "1980-07-08",
+  "vivente": true,
+  "luogo": "Modica",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la commissione Affari sociali della Camera.",
+  "biografia": "Sedette per nove anni nella commissione Affari sociali, quella che si occupa di sanità e assistenza. Nel 2018 ne diventò presidente e fu confermata nel 2020: la guidò anche negli anni del Covid. Propose norme per la diagnosi e la cura dell’endometriosi, centri diurni per bambini e ragazzi malati, risarcimenti per chi era stato danneggiato da trasfusioni di sangue infetto e iniziative per gli anziani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "qs-lorefice",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/marialucia-lorefice-19800708",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lupo-loredana",
+  "nome": "Loredana",
+  "cognome": "Lupo",
+  "nascita": "1978-05-03",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Laureata in scienze agrarie, propose una legge sulla canapa.",
+  "biografia": "Laureata in scienze agrarie, lavorò quasi sempre nella commissione Agricoltura. Nel 2013 presentò una proposta per far crescere la coltivazione della canapa e le industrie che la usano. In un’altra chiese nuove pene contro il maltrattamento degli animali. Fece parte anche della commissione parlamentare per l’infanzia e l’adolescenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/loredana-lupo-19780503",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mannino",
+  "nome": "Claudia",
+  "cognome": "Mannino",
+  "nascita": "1978-08-26",
+  "vivente": true,
+  "luogo": "Carini",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Laureata in architettura, fu segretaria di presidenza della Camera.",
+  "biografia": "Laureata in architettura, per quattro anni fece parte della commissione Ambiente. Propose di vietare piatti, cannucce e imballaggi usa e getta che non si possono compostare, e di cambiare il modo in cui si scelgono i presidenti dei parchi. Per tutta la legislatura fu segretaria di presidenza della Camera. Entrò anche nella commissione d’inchiesta sulle periferie delle città.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/claudia-mannino-19780826",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marzana",
+  "nome": "Maria",
+  "cognome": "Marzana",
+  "nascita": "1982-06-22",
+  "vivente": true,
+  "luogo": "Ludwigshafen am Rhein",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Maestra elementare, chiese più spazio per la storia dell’arte.",
+  "biografia": "Maestra elementare, nella prima legislatura fu segretaria della commissione Cultura della Camera. Presentò due volte, nel 2014 e nel 2018, una proposta per rafforzare l’insegnamento della storia dell’arte nelle scuole superiori. Un’altra riguardava chi pulisce le scuole con contratti precari. Dal 2018 lavorò soprattutto nella commissione Agricoltura, dove propose un registro nazionale delle denominazioni comunali, per i prodotti legati a un paese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-marzana-19820622",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piccione",
+  "nome": "Teresa",
+  "cognome": "Piccione",
+  "nascita": "1955-04-12",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante di lettere, si occupò di affari sociali.",
+  "biografia": "Laureata in lettere moderne, insegnava alle superiori. Fu eletta nella Sicilia occidentale e per cinque anni lavorò nella commissione Affari sociali. Per lunghi periodi sedette anche nella commissione Affari costituzionali, al posto di un collega entrato al governo, e fece parte della giunta delle elezioni, che controlla la regolarità del voto. Fu tra i firmatari della proposta sulle ferrovie turistiche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-iacono",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/teresa-piccione-19550412",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "schiro",
+  "nome": "Gea",
+  "cognome": "Schirò",
+  "nascita": "1963-09-22",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Per l’Italia, poi Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Editrice, si occupò di Europa e di libri.",
+  "biografia": "Laureata in filosofia, faceva l’editrice. Alla Camera lavorò nella commissione per le Politiche europee e nella commissione d’inchiesta sulla morte di Emanuele Scieri. Tra le sue proposte ci sono un fondo per il coniuge più debole dal punto di vista economico, un aiuto alle famiglie con pochi soldi per andare in vacanza e una giornata per ricordare gli ebrei italiani partiti verso Israele nel dopoguerra.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-scieri",
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/gea-schiro-19630922",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scuvera",
+  "nome": "Chiara",
+  "cognome": "Scuvera",
+  "nascita": "1975-06-02",
+  "vivente": true,
+  "luogo": "Mazzarino",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Chiese che tutti i bambini potessero andare alla mensa scolastica.",
+  "biografia": "Nata nel Nisseno, lavorava in una Camera di commercio e fu eletta in Lombardia. La sua proposta del 2014 sulle mense voleva garantire a tutti i bambini lo stesso accesso al pasto a scuola. In altre chiese regole per far stare insieme orari di lavoro e vita privata, e nuove norme sui fanghi di depurazione sparsi nei campi. Lavorò nelle commissioni Affari sociali, Attività produttive e Infanzia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/chiara-scuvera-19750602",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-vita",
+  "nome": "Giulia",
+  "cognome": "Di Vita",
+  "nascita": "1984-11-24",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Ingegnera, si occupò di sanità e terzo settore.",
+  "biografia": "Laureata in ingegneria gestionale, fu eletta a 28 anni e lavorò per cinque nella commissione Affari sociali. Propose controlli negli asili nido, nelle scuole dell’infanzia e nelle strutture per anziani e persone con disabilità. Chiese un’agenzia pubblica per il terzo settore, cioè per le associazioni e le imprese senza scopo di lucro, e indennizzi per chi era stato danneggiato da trasfusioni e vaccini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/giulia-di-vita-19841124",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-benedetto",
+  "nome": "Chiara",
+  "cognome": "Di Benedetto",
+  "nascita": "1987-11-11",
+  "vivente": true,
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Fu eletta a 25 anni e lavorò nella commissione Cultura.",
+  "biografia": "Aveva studiato scienze e tecnologie dello spettacolo. Fu eletta a 25 anni e per tutta la legislatura fece parte della commissione Cultura; per un anno anche di quella per l’infanzia. Una sua proposta riguardava gli edifici scolastici. Un’altra, firmata con Claudia Mannino, partiva dall’articolo 42 della Costituzione, quello che parla della funzione sociale della proprietà privata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "ars-siciliane"
+  ],
+  "camera": "https://storia.camera.it/deputato/chiara-di-benedetto-19871111",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "incerti",
+  "nome": "Antonella",
+  "cognome": "Incerti",
+  "nascita": "1960-07-07",
+  "vivente": true,
+  "luogo": "Parma",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Albinea, alla Camera fu capogruppo in commissione Agricoltura.",
+  "biografia": "Laureata in lettere, lavorava nella cultura. Fu sindaca di Albinea, nel Reggiano, dal 2004 al 2013, quando passò alla Camera. Propose di dichiarare monumento nazionale la casa museo dei fratelli Cervi, a Gattatico, e di celebrare i novecento anni dalla morte di Matilde di Canossa. Nella seconda legislatura guidò i deputati del Pd nella commissione Agricoltura e fu tra i firmatari della proposta sul biologico. Chiese anche posti per le donne nei consigli dei consorzi agricoli.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2004",
+   "min-2009",
+   "cam-biologico"
+  ],
+  "camera": "https://storia.camera.it/deputato/antonella-incerti-19600707",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casellato",
+  "nome": "Floriana",
+  "cognome": "Casellato",
+  "nascita": "1956-01-08",
+  "vivente": true,
+  "luogo": "Maserada sul Piave",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Insegnante, fu sindaca di Maserada sul Piave per dieci anni.",
+  "biografia": "Faceva l’insegnante. Nel giugno 2004 diventò sindaca di Maserada sul Piave, il paese dov’era nata, e fu confermata nel 2009. Quando entrò alla Camera, nel marzo 2013, restò anche alla guida del Comune fino alla fine del mandato, nel maggio 2014. Fu deputata per una legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2004",
+   "min-2009",
+   "min-2013"
+  ],
+  "camera": "https://storia.camera.it/deputato/floriana-casellato-19560108",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sanna-giovanna",
+  "nome": "Giovanna",
+  "cognome": "Sanna",
+  "nascita": "1960-06-08",
+  "vivente": true,
+  "luogo": "Florinas",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Quattro volte sindaca di Florinas.",
+  "biografia": "Insegnava scienze alle medie. A 33 anni, nel novembre 1993, diventò sindaca di Florinas, nel Sassarese, e lo restò fino al 2002. Tornò nel 2007 per altri dieci anni, e per quattro fu insieme sindaca e deputata. La sua proposta di legge veniva da quell’esperienza: recuperare le case abbandonate dei piccoli Comuni e dei centri storici e trovare per loro un nuovo uso.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1993",
+   "min-1997",
+   "min-2007",
+   "min-2012"
+  ],
+  "camera": "https://storia.camera.it/deputato/giovanna-sanna-19600608",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "moretti",
+  "nome": "Alessandra",
+  "cognome": "Moretti",
+  "nascita": "1973-06-24",
+  "vivente": true,
+  "luogo": "Vicenza",
+  "regione": "Veneto",
+  "mandati": "Camera, eletta nel 2013; Parlamento europeo, dal 2014 al 2015 e dal 2019",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Parlamento europeo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Vicesindaca di Vicenza, poi deputata in Italia e in Europa.",
+  "biografia": "Avvocata, nel maggio 2008 diventò vicesindaca di Vicenza. Fu eletta alla Camera nel 2013 e un anno dopo passò al Parlamento europeo, con oltre 230.000 voti. A novembre si candidò alla presidenza del Veneto; nel maggio 2015 entrò nel consiglio regionale. Nel luglio 2019 è tornata al Parlamento europeo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2008",
+   "min-reg-2015",
+   "post-moretti",
+   "pt-moretti"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessandra-moretti-19730624",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "terrosi",
+  "nome": "Alessandra",
+  "cognome": "Terrosi",
+  "nascita": "1967-04-08",
+  "vivente": true,
+  "luogo": "Acquapendente",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Agronoma, dal 2021 è sindaca di Acquapendente.",
+  "biografia": "Laureata in scienze agrarie, faceva l’agronoma ed era assessora alla Cultura e al Turismo nel suo Comune. Fu deputata per una legislatura e firmò, tra le altre, la proposta sulle ferrovie turistiche. Nell’ottobre 2021 fu eletta sindaca di Acquapendente, la città del Viterbese in cui è nata.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2021",
+   "cam-iacono"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessandra-terrosi-19670408",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fabbri-marilena",
+  "nome": "Marilena",
+  "cognome": "Fabbri",
+  "nascita": "1969-10-21",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Sasso Marconi a 29 anni, chiese una giornata per gli internati militari.",
+  "biografia": "Fu sindaca di Sasso Marconi, vicino a Bologna, dal 1999 al 2009. Laureata in giurisprudenza, lavorava per la Regione. Alla Camera propose una giornata dedicata agli internati militari italiani, i soldati chiusi nei campi tedeschi dopo l’8 settembre 1943. Altre proposte riguardavano il cognome dei figli, i diritti delle vittime dei reati e la cittadinanza per i bambini stranieri adottati. Nel 2017 fu vicepresidente del comitato che controlla come sono scritte le leggi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1999",
+   "min-2004"
+  ],
+  "camera": "https://storia.camera.it/deputato/marilena-fabbri-19691021",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "manzi",
+  "nome": "Irene",
+  "cognome": "Manzi",
+  "nascita": "1977-08-16",
+  "vivente": true,
+  "luogo": "Macerata",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2018 e dal 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata"
+  ],
+  "sintesi": "Vicesindaca di Macerata, alla Camera si occupa di scuola e cultura.",
+  "biografia": "Laureata in giurisprudenza, fu vicesindaca di Macerata dall’aprile 2010 al marzo 2013, quando entrò alla Camera. Lì fu segretaria della commissione Cultura. Nella legislatura cominciata nel 2022 è di nuovo deputata: guida il suo gruppo nella stessa commissione ed è responsabile nazionale del partito per l’istruzione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2010",
+   "domani-manzi"
+  ],
+  "camera": "https://storia.camera.it/deputato/irene-manzi-19770816",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nardi",
+  "nome": "Martina",
+  "cognome": "Nardi",
+  "nascita": "1973-09-23",
+  "vivente": true,
+  "luogo": "Carrara",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Sinistra Ecologia Libertà, poi Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la commissione Attività produttive della Camera.",
+  "biografia": "Fu vicesindaca di Massa dal 2008 al 2013. Eletta alla Camera con Sinistra Ecologia Libertà, nel novembre 2014 passò al Pd. Nelle sue proposte torna il marmo: un marchio per quello di Carrara e per gli oggetti che se ne ricavano, e incentivi per riusare gli scarti della lavorazione. Dal luglio 2020 alla fine della legislatura presiedette la commissione che si occupa di industria, commercio e turismo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2008",
+   "min-2012"
+  ],
+  "camera": "https://storia.camera.it/deputato/martina-nardi-19730923",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mura-romina",
+  "nome": "Romina",
+  "cognome": "Mura",
+  "nascita": "1970-05-21",
+  "vivente": true,
+  "luogo": "Sadali",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Sadali, presiedette la commissione Lavoro della Camera.",
+  "biografia": "Nel 2010 diventò sindaca di Sadali, il suo paese, nel centro della Sardegna, e nel 2015 fu confermata. Intanto, dal 2013, era deputata. Propose la parità di trattamento fra lavoratrici e lavoratori negli appalti pubblici, contributi per la pensione di chi cura un familiare e nuove regole per formare le classi a scuola. Nell’aprile 2021 fu eletta presidente della commissione Lavoro e la guidò fino al 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2010",
+   "min-2015",
+   "cam-mura"
+  ],
+  "camera": "https://storia.camera.it/deputato/romina-mura-19700521",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "savino-sandra",
+  "nome": "Sandra",
+  "cognome": "Savino",
+  "nascita": "1960-02-07",
+  "vivente": true,
+  "luogo": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Il Popolo della Libertà, poi Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Assessora"
+  ],
+  "sintesi": "Assessora in Friuli-Venezia Giulia, poi deputata per due legislature.",
+  "biografia": "Imprenditrice nel settore dei servizi, fu assessora della Regione Friuli-Venezia Giulia dal 2008 al 2013. Alla Camera guidò i deputati del suo gruppo nella commissione Finanze. Propose zone con meno tasse lungo i confini con la Slovenia e l’Austria e una medaglia per i donatori di sangue. Nel 2016 e di nuovo nel 2018 presentò una proposta per punire chi diffonde immagini intime senza consenso.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-reg-2008",
+   "min-reg-2010"
+  ],
+  "camera": "https://storia.camera.it/deputato/sandra-savino-19600207",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gasparini",
+  "nome": "Daniela Matilde Maria",
+  "cognome": "Gasparini",
+  "nascita": "1950-05-28",
+  "vivente": true,
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Cinisello Balsamo negli anni novanta e di nuovo dal 2009.",
+  "biografia": "Fu sindaca di Cinisello Balsamo, alle porte di Milano, dal 1994 al 2004. Tornò alla guida della città nel giugno 2009 e lasciò nel gennaio 2013, poco prima di essere eletta alla Camera. Alcune sue proposte nascono da lì: regole per eleggere il sindaco e il consiglio delle città metropolitane, e il riconoscimento come museo nazionale per il Museo di fotografia contemporanea, che ha sede a Cinisello.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1994",
+   "min-1999",
+   "min-2009"
+  ],
+  "camera": "https://storia.camera.it/deputato/daniela-matilde-maria-gasparini-19500528",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "capua",
+  "nome": "Ilaria",
+  "cognome": "Capua",
+  "nascita": "1966-04-21",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2016",
+  "gruppo": "Scelta Civica",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Virologa, nel 2006 chiese di condividere i dati sui virus.",
+  "biografia": "Veterinaria e virologa, ha studiato le malattie che passano dagli animali alle persone. Nel 2001 mise a punto un sistema di vaccinazione contro l’influenza aviaria. Nel 2006 aprì un dibattito internazionale perché le sequenze genetiche dei virus fossero condivise fra tutti gli scienziati. Eletta alla Camera nel 2013, fu vicepresidente della commissione Cultura. Si dimise nel settembre 2016 per tornare alla ricerca, in Florida, dove ha diretto il centro One Health dell’università.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "uniss-capua",
+   "post-capua"
+  ],
+  "camera": "https://storia.camera.it/deputato/ilaria-capua-19660421",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scopelliti-rosanna",
+  "nome": "Rosanna",
+  "cognome": "Scopelliti",
+  "nascita": "1983-11-12",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Il Popolo della Libertà, poi Nuovo Centrodestra",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Presiede la fondazione dedicata al magistrato Antonino Scopelliti.",
+  "biografia": "Il padre, il magistrato Antonino Scopelliti, fu ucciso il 9 agosto 1991 in Calabria: doveva sostenere l’accusa in Cassazione nel maxiprocesso a Cosa nostra. Rosanna Scopelliti presiede la fondazione che porta il suo nome. Alla Camera fu capogruppo nella commissione Difesa. Tra le sue proposte ci sono aiuti ai familiari delle vittime e norme sulla responsabilità dei genitori che appartengono ad associazioni criminali. Nell’agosto 2026, a trentacinque anni dall’omicidio, ha chiesto ancora che si arrivi alla verità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "io-scopelliti"
+  ],
+  "camera": "https://storia.camera.it/deputato/rosanna-scopelliti-19831112",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "coccia",
+  "nome": "Laura",
+  "cognome": "Coccia",
+  "nascita": "1986-04-06",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Primatista dei 400 metri nella categoria T35, portò lo sport in Parlamento.",
+  "biografia": "Laureata in storia, quando fu eletta stava finendo il dottorato ed era primatista italiana dei 400 metri nella categoria paralimpica T35. Nel giugno 2013 raccontò sull’Unità il viaggio dal quartiere Quadraro alla Camera: stazioni senza ascensore, scale mobili che non arrivano in strada, marciapiedi pericolosi. Propose maestri di educazione fisica alle elementari, sport nelle carceri e la parità fra donne e uomini nello sport professionistico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "unita-coccia",
+   "feps-coccia"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-coccia-19860406",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vezzali",
+  "nome": "Maria Valentina",
+  "cognome": "Vezzali",
+  "nascita": "1974-02-14",
+  "vivente": true,
+  "luogo": "Jesi",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Scelta Civica, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Campionessa olimpica di scherma, fu sottosegretaria allo Sport.",
+  "biografia": "Nel fioretto ha vinto sei ori olimpici, tre dei quali di seguito nella gara individuale. A Londra, nel 2012, portò la bandiera italiana. L’anno dopo fu eletta alla Camera. Propose tutele per la maternità delle atlete non professioniste, l’insegnante di educazione motoria alle elementari e l’ingresso dello sport nella Costituzione. Nel marzo 2021 fu nominata sottosegretaria con delega allo Sport.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "sky-vezzali"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-valentina-vezzali-19740214",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marzano",
+  "nome": "Michela",
+  "cognome": "Marzano",
+  "nascita": "1970-08-20",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata"
+  ],
+  "sintesi": "Filosofa, si occupò di diritti e di bioetica.",
+  "biografia": "Filosofa, si è formata fra la Normale di Pisa e la Sorbona di Parigi ed è professoressa universitaria. Alla Camera presentò proposte sulla fecondazione assistita, sul fine vita, sulla lingua dei segni, sul bullismo in rete e sul diritto degli adottati a conoscere le proprie origini. Nel maggio 2016, dopo il voto sulle unioni civili, lasciò il gruppo del Pd: la legge non prevedeva l’adozione per le coppie dello stesso sesso.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "aff-marzano"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-marzano-19700820",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lombardi-roberta",
+  "nome": "Roberta",
+  "cognome": "Lombardi",
+  "nascita": "1973-08-15",
+  "vivente": true,
+  "luogo": "Orbetello",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Deputata, poi consigliera e assessora della Regione Lazio.",
+  "biografia": "Laureata in giurisprudenza, prima della politica lavorava come responsabile degli acquisti in una grande azienda. Fu eletta alla Camera nel 2013. Nel marzo 2018 entrò nel consiglio regionale del Lazio e poi nella giunta, come assessora alla Transizione ecologica e alla Trasformazione digitale. Poi si è occupata di sostenibilità ambientale delle imprese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-reg-2018",
+   "fatto-lombardi"
+  ],
+  "camera": "https://storia.camera.it/deputato/roberta-lombardi-19730815",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

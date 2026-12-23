@@ -10493,5 +10493,135 @@
   "titolo": "Laura Bignami, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/senatore/29048"
+ },
+ "min-2015": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2015",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2015"
+ },
+ "min-2021": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2021",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2021"
+ },
+ "min-reg-2008": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2008",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2008"
+ },
+ "min-reg-2015": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2015",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2015"
+ },
+ "min-reg-2018": {
+  "titolo": "Amministratori locali in carica al 31 dicembre 2018",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2018"
+ },
+ "cam-scieri": {
+  "titolo": "Relazione sulla morte di Emanuele Scieri, 5 dicembre 2017",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/_dati/leg17/lavori/documentiparlamentari/indiceetesti/022bis/017/intero.htm"
+ },
+ "naz-scieri": {
+  "titolo": "Caso Scieri, la relazione della commissione",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/pisa/cronaca/emanuele-scieri-e9a7fe52"
+ },
+ "sicilia-culotta": {
+  "titolo": "Pollina, via libera all’abbattimento dello scheletro di piazza Pertini",
+  "ente": "La Sicilia",
+  "url": "https://www.lasicilia.it/news/palermo/1032076/pollina-via-libera-all-abbattimento-dello-scheletro-di-piazza-pertini.html"
+ },
+ "blog-culotta": {
+  "titolo": "Punto nascite di Petralia Sottana, lettera al ministro",
+  "ente": "BlogSicilia",
+  "url": "https://www.blogsicilia.it/palermo/punto-nascite-petralia-sottana-lettera-al-ministro-lorenzin-per-chiedere-la-riapertura/365210/"
+ },
+ "mit-iacono": {
+  "titolo": "Unanimità alla Camera per la legge sulle ferrovie turistiche",
+  "ente": "Ministero delle Infrastrutture e dei Trasporti",
+  "url": "https://mit.gov.it/node/4495"
+ },
+ "cam-iacono": {
+  "titolo": "Istituzione di ferrovie turistiche, proposta di legge 1178",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=1178"
+ },
+ "gu-128-2017": {
+  "titolo": "Legge 9 agosto 2017, n. 128",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2017/08/23/17G00141/sg"
+ },
+ "qs-lorefice": {
+  "titolo": "Camera, formate le nuove commissioni",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=70403"
+ },
+ "domani-manzi": {
+  "titolo": "Irene Manzi, profilo",
+  "ente": "Domani",
+  "url": "https://www.editorialedomani.it/autore/irene-manzi-kc6sc4s9"
+ },
+ "cam-mura": {
+  "titolo": "Romina Mura, attività svolta nella XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-306053?tab=attivita_svolta"
+ },
+ "post-moretti": {
+  "titolo": "Alessandra Moretti si candida a presidente del Veneto",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2014/11/03/alessandra-moretti-presidente-veneto/"
+ },
+ "pt-moretti": {
+  "titolo": "Alessandra Moretti, mandati al Parlamento europeo",
+  "ente": "ParlTrack",
+  "url": "https://parltrack.org/mep/124799"
+ },
+ "post-capua": {
+  "titolo": "Perché Ilaria Capua si è dimessa",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2016/09/29/dimissioni-ilaria-capua/"
+ },
+ "uniss-capua": {
+  "titolo": "Curriculum di Ilaria Capua",
+  "ente": "Università di Sassari",
+  "url": "https://www.uniss.it/sites/default/files/2025-11/Capua_CV_november_2025.pdf"
+ },
+ "io-scopelliti": {
+  "titolo": "Omicidio del giudice Scopelliti, a 35 anni di distanza",
+  "ente": "ItaliaOggi",
+  "url": "https://www.italiaoggi.it/diritto-e-fisco/giustizia/omicidio-del-giudice-scopelliti-a-35-anni-di-distanza-non-ce-ancora-una-verita-iwbgufsd"
+ },
+ "feps-coccia": {
+  "titolo": "Laura Coccia, profilo",
+  "ente": "Foundation for European Progressive Studies",
+  "url": "https://feps-europe.eu/person/laura-coccia/"
+ },
+ "unita-coccia": {
+  "titolo": "Diario di viaggio di una deputata",
+  "ente": "L’Unità, 2 giugno 2013",
+  "url": "https://archivio.unita.news/assets/main/2013/06/02/page_008.pdf"
+ },
+ "sky-vezzali": {
+  "titolo": "Valentina Vezzali sottosegretaria allo Sport",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/approfondimenti/valentina-vezzali-sottosegretaria-sport"
+ },
+ "aff-marzano": {
+  "titolo": "Unioni civili, l’annuncio di Michela Marzano",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/politica/michela-marzano-lascio-il-gruppo-pd-421820.html"
+ },
+ "fatto-lombardi": {
+  "titolo": "Roberta Lombardi, profilo",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/autori/rlombardi/"
+ },
+ "cam-biologico": {
+  "titolo": "Produzione con metodo biologico, proposta di legge 290-B",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg18/pdl/pdf/leg.18.pdl.camera.290-B.18PDL0143730.pdf"
  }
 }

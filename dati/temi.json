@@ -366,7 +366,10 @@
      "donaggio": "Sindacalista, partecipò all’inchiesta sugli infortuni sul lavoro.",
      "fioroni": "Si occupò delle professioni senza albo.",
      "piloni": "Vicepresidente della commissione Lavoro del Senato e sottosegretaria al Lavoro.",
-     "fabbri-camilla": "Guidò la commissione sugli infortuni e lavorò alle norme sull’amianto."
+     "fabbri-camilla": "Guidò la commissione sugli infortuni e lavorò alle norme sull’amianto.",
+     "mura-romina": "Presiedette la commissione Lavoro della Camera.",
+     "albanella": "Sindacalista, chiese la pensione anticipata per chi lavora in altezza.",
+     "nardi": "Presiedette la commissione Attività produttive."
     }
    }
   ]
@@ -502,7 +505,8 @@
      "palermi": "Propose una legge organica contro la violenza sulle donne.",
      "murer": "Propose un comitato nazionale sulla violenza di genere.",
      "puglisi": "Presiedette la commissione d’inchiesta sul femminicidio.",
-     "valente": "Dal 2019 presiedette la commissione sul femminicidio."
+     "valente": "Dal 2019 presiedette la commissione sul femminicidio.",
+     "savino-sandra": "Propose di punire chi diffonde immagini intime senza consenso."
     }
    },
    {
@@ -639,7 +643,8 @@
      "golfo": "È fra le promotrici della legge sui consigli di amministrazione.",
      "bugnano": "Propose la parità di accesso ai consigli di amministrazione.",
      "carlino": "Presentò un testo sull’immagine delle donne nella pubblicità.",
-     "de-luca-anna-maria": "Propose di scrivere nell’articolo 51 della Costituzione l’accesso delle donne alle cariche elettive."
+     "de-luca-anna-maria": "Propose di scrivere nell’articolo 51 della Costituzione l’accesso delle donne alle cariche elettive.",
+     "marzano": "Propose di valutare l’effetto delle leggi su donne e uomini."
     }
    }
   ]
@@ -733,7 +738,11 @@
      "cattaneo-elena": "Insegna a Milano e studia le cellule staminali.",
      "donghia": "Al ministero seguì la riforma di accademie e conservatori.",
      "iori": "Propose regole e una laurea per chi fa l’educatore.",
-     "malpezzi": "Insegnante, alla Camera lavorò nella commissione Cultura."
+     "malpezzi": "Insegnante, alla Camera lavorò nella commissione Cultura.",
+     "marzana": "Maestra, chiese più storia dell’arte alle superiori.",
+     "manzi": "Alla Camera guida il suo gruppo nella commissione Cultura.",
+     "coccia": "Propose maestri di educazione fisica alle elementari.",
+     "vezzali": "Propose l’insegnante di educazione motoria alle elementari."
     }
    },
    {
@@ -794,7 +803,8 @@
      "melandri": "Da ministra seguì la legge che istituì il MAXXI.",
      "castelletti": "Vicesindaca di Brescia, seguì cultura, musei e biblioteche.",
      "cosenza": "È vicepresidente della commissione Cultura del Senato.",
-     "scaramucci": "Propose la legge che riordinava l’Ente teatrale italiano."
+     "scaramucci": "Propose la legge che riordinava l’Ente teatrale italiano.",
+     "gasparini": "Propose un museo nazionale della fotografia a Cinisello Balsamo."
     }
    }
   ]
@@ -907,7 +917,9 @@
      "giammanco": "Fu capogruppo nella commissione per l’infanzia.",
      "valetto-bitelli": "Propose un marchio per i prodotti fatti senza il lavoro dei bambini.",
      "ferrara-elena": "Propose la legge del 2017 contro il cyberbullismo.",
-     "puglisi": "Propose la legge del 2015 sui legami nati con l’affido."
+     "puglisi": "Propose la legge del 2015 sui legami nati con l’affido.",
+     "scuvera": "Chiese la mensa scolastica per tutti i bambini.",
+     "di-vita": "Propose controlli negli asili nido e nelle scuole dell’infanzia."
     }
    }
   ]
@@ -1008,7 +1020,8 @@
      "silvestro": "Infermiera, guidò per quindici anni la federazione della professione.",
      "boldrini-paola": "Propose la legge sulla medicina di genere.",
      "padua": "Relatrice della legge sull’autismo.",
-     "bignami": "Lavorò per il riconoscimento di chi cura un familiare."
+     "bignami": "Lavorò per il riconoscimento di chi cura un familiare.",
+     "lorefice": "Presiedette la commissione Affari sociali, anche negli anni del Covid."
     }
    },
    {
@@ -1046,7 +1059,8 @@
      "lanzarin": "Fu assessora alla Sanità del Veneto durante la pandemia.",
      "mancuso": "Ha fondato Salute Donna all’Istituto dei tumori di Milano.",
      "cattaneo-elena": "Studia la malattia di Huntington nel suo laboratorio di Milano.",
-     "bencini": "Infermiera a Careggi, lavorò in terapia intensiva durante il Covid."
+     "bencini": "Infermiera a Careggi, lavorò in terapia intensiva durante il Covid.",
+     "capua": "Virologa, si batté per condividere i dati sui virus."
     }
    },
    {
@@ -1067,7 +1081,8 @@
      "ferdinandi": "Aprì un ristorante dove lavorano persone con disturbi psichiatrici.",
      "biondelli": "Propose un fondo per le persone con disabilità grave.",
      "padua": "Seguì la legge del 2015 sull’autismo.",
-     "bignami": "Propose tutele per chi assiste un familiare non autosufficiente."
+     "bignami": "Propose tutele per chi assiste un familiare non autosufficiente.",
+     "gullo": "Propose il riconoscimento della lingua dei segni."
     }
    }
   ]
@@ -1090,7 +1105,8 @@
    "Nuove regole per la caccia",
    "L’Italia vieta l’amianto",
    "L’ambiente nella Costituzione",
-   "Sappada passa al Friuli"
+   "Sappada passa al Friuli",
+   "Le ferrovie turistiche"
   ],
   "gruppi": [
    {
@@ -1143,7 +1159,8 @@
      "zamparutti": "Propose una tassa sui combustibili fossili e più strade pedonali.",
      "cirinna": "A Roma si occupò dei diritti degli animali.",
      "puppato": "Si oppose a un inceneritore e guidò una sezione del Wwf.",
-     "fregolent": "Lavorò per l’assessorato all’Ambiente del Piemonte."
+     "fregolent": "Lavorò per l’assessorato all’Ambiente del Piemonte.",
+     "mannino": "Propose di vietare stoviglie e imballaggi non compostabili."
     }
    },
    {
@@ -1168,7 +1185,10 @@
      "de-micheli": "Fu commissaria alla ricostruzione dopo il terremoto del 2016.",
      "verrotti": "Fece progettare fontanini rurali e un acquedotto per le contrade.",
      "pezzopane": "Guidava la Provincia dell’Aquila durante il terremoto del 2009.",
-     "bellot": "Propose il passaggio di Sappada al Friuli e aiuti alla montagna."
+     "bellot": "Propose il passaggio di Sappada al Friuli e aiuti alla montagna.",
+     "iacono-maria": "Propose la legge sulle ferrovie turistiche.",
+     "sanna-giovanna": "Da sindaca e da deputata si occupò dei paesi che si svuotano.",
+     "culotta": "A Pollina fece abbattere edifici abusivi."
     }
    }
   ]
@@ -1227,7 +1247,8 @@
      "viale": "Fu segretaria della Commissione antimafia.",
      "santelli": "Fu vicepresidente della Commissione antimafia.",
      "capacchione": "Seguì da cronista i processi ai Casalesi e vive sotto scorta.",
-     "albano": "Denunciò le infiltrazioni della ’ndrangheta a Bordighera."
+     "albano": "Denunciò le infiltrazioni della ’ndrangheta a Bordighera.",
+     "scopelliti-rosanna": "Presiede la fondazione dedicata al magistrato Antonino Scopelliti."
     }
    },
    {
@@ -1275,7 +1296,9 @@
      "bongiorno": "Presiedette la Commissione Giustizia della Camera.",
      "melchiorre": "Magistrata militare, fu segretaria della Commissione Giustizia.",
      "lussana": "Presiede il consiglio che governa i giudici tributari.",
-     "della-monica": "Magistrata, propose norme contro lo sfruttamento del lavoro."
+     "della-monica": "Magistrata, propose norme contro lo sfruttamento del lavoro.",
+     "amoddio": "Guidò la commissione sulla morte di Emanuele Scieri.",
+     "greco-maria-gaetana": "Avvocata, si batté per i tribunali soppressi nel 2012."
     }
    },
    {
@@ -1297,7 +1320,8 @@
      "boccia": "Propose un difensore civico per le persone detenute.",
      "zamparutti": "Fu nel comitato europeo che ispeziona le carceri.",
      "bernardini": "Presiede Nessuno tocchi Caino e guida le visite nelle carceri.",
-     "poretti": "Chiese case famiglia per le detenute con figli piccoli."
+     "poretti": "Chiese case famiglia per le detenute con figli piccoli.",
+     "fabbri-marilena": "Propose di scrivere in Costituzione i diritti delle vittime."
     }
    }
   ]
@@ -1492,7 +1516,9 @@
      "de-girolamo": "Fu ministra delle Politiche agricole per nove mesi.",
      "cenni": "È la prima firmataria della legge sulla biodiversità agricola.",
      "faenzi": "Lavorò dieci anni nella commissione Agricoltura.",
-     "bertuzzi": "Propose la Banca delle terre agricole per i giovani."
+     "bertuzzi": "Propose la Banca delle terre agricole per i giovani.",
+     "incerti": "Capogruppo in commissione Agricoltura, firmò la proposta sul biologico.",
+     "lupo-loredana": "Propose una legge per la coltivazione della canapa."
     }
    }
   ]
@@ -1560,7 +1586,8 @@
      "contri": "Nel 1992 fu segretaria generale della presidenza del Consiglio.",
      "jervolino-russo": "Nel 1998 fu la prima ministra dell’Interno.",
      "kyenge": "Nel 2013 fu la prima ministra di origine africana.",
-     "meloni": "Dal 2022 è presidente del Consiglio, la prima."
+     "meloni": "Dal 2022 è presidente del Consiglio, la prima.",
+     "vezzali": "Fu sottosegretaria allo Sport."
     }
    },
    {
@@ -1614,7 +1641,14 @@
      "raggi": "Roma, dal 2016 al 2021.",
      "appendino": "Torino, dal 2016 al 2021.",
      "salis": "Genova, dal 2025.",
-     "ferdinandi": "Perugia, dal 2024."
+     "ferdinandi": "Perugia, dal 2024.",
+     "casellato": "Sindaca di Maserada sul Piave per dieci anni.",
+     "incerti": "Sindaca di Albinea dal 2004 al 2013.",
+     "sanna-giovanna": "Sindaca di Florinas per quattro mandati.",
+     "gasparini": "Sindaca di Cinisello Balsamo.",
+     "fabbri-marilena": "Sindaca di Sasso Marconi dal 1999 al 2009.",
+     "culotta": "Sindaca di Pollina a 25 anni.",
+     "terrosi": "Dal 2021 è sindaca di Acquapendente."
     }
    }
   ]
