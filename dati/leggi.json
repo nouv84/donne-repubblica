@@ -6626,6 +6626,20 @@
    ]
   },
   {
+   "id": "2019-31",
+   "anno": 2019,
+   "numero": 31,
+   "titolo": "Disposizioni in materia di azione di classe",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-04-12;31",
+   "proposte": [
+    {
+     "donna": "riccardi",
+     "anno": 2018,
+     "url": "https://dati.senato.it/ddl/50072"
+    }
+   ]
+  },
+  {
    "id": "2019-42",
    "anno": 2019,
    "numero": 42,
@@ -6665,6 +6679,25 @@
      "donna": "mura-romina",
      "anno": 2018,
      "url": "https://storia.camera.it/documenti/progetti-legge/20181219-1464-mura-ed-altri-modifica-all-articolo-7"
+    },
+    {
+     "donna": "floridia",
+     "anno": 2018,
+     "url": "https://dati.senato.it/ddl/50125"
+    }
+   ]
+  },
+  {
+   "id": "2019-118",
+   "anno": 2019,
+   "numero": 118,
+   "titolo": "Ratifica dell’accordo sull’ufficio del Consiglio d’Europa a Venezia",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2019-10-04;118",
+   "proposte": [
+    {
+     "donna": "vanin",
+     "anno": 2018,
+     "url": "https://dati.senato.it/ddl/50992"
     }
    ]
   },
@@ -6732,6 +6765,11 @@
     {
      "donna": "bernini",
      "url": "https://dati.senato.it/ddl/52970"
+    },
+    {
+     "donna": "papatheu",
+     "anno": 2020,
+     "url": "https://dati.senato.it/ddl/52923"
     }
    ]
   },
@@ -6808,6 +6846,11 @@
      "donna": "frassinetti",
      "anno": 2019,
      "url": "https://storia.camera.it/documenti/progetti-legge/20190405-1749-frassinetti-ed-altri-agevolazioni-4"
+    },
+    {
+     "donna": "fregolent-sonia",
+     "anno": 2019,
+     "url": "https://dati.senato.it/ddl/52268"
     }
    ]
   },
@@ -7073,6 +7116,20 @@
    ]
   },
   {
+   "id": "2025-46",
+   "anno": 2025,
+   "numero": 46,
+   "titolo": "Un fondo per i viaggi delle scuole nei campi nazisti",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-03-25;46",
+   "proposte": [
+    {
+     "donna": "pirovano",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/56140"
+    }
+   ]
+  },
+  {
    "id": "2026-35",
    "anno": 2026,
    "numero": 35,
@@ -7082,6 +7139,20 @@
     {
      "donna": "bongiorno",
      "url": "https://dati.senato.it/ddl/58982"
+    }
+   ]
+  },
+  {
+   "id": "2026-175",
+   "anno": 2026,
+   "numero": 175,
+   "titolo": "Istituzione della Giornata nazionale della meraviglia",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-10-05;175",
+   "proposte": [
+    {
+     "donna": "pirovano",
+     "anno": 2023,
+     "url": "https://dati.senato.it/ddl/57128"
     }
    ]
   }

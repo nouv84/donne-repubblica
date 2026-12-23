@@ -28266,5 +28266,842 @@
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "alderisi",
+  "nome": "Francesca",
+  "cognome": "Alderisi",
+  "nascita": "1968-03-29",
+  "vivente": true,
+  "luogo": "Treviso",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Dalla televisione per gli italiani all’estero al Senato, eletta in America.",
+  "biografia": "Per molti anni curò e condusse “Sportello Italia”, il programma che Rai International trasmetteva ogni giorno agli italiani nel mondo. Nel 2018 furono proprio gli elettori dell’America settentrionale e centrale a mandarla in Senato. Il suo primo disegno di legge, tre mesi dopo, riguardava chi aveva perso la cittadinanza emigrando. Nel 2020 votò no al referendum sul taglio dei parlamentari. Propose anche una Giornata nazionale per ambasciate e consolati.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32742",
+   "vny-alderisi",
+   "ddl-49805",
+   "ddl-54119"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "angrisani",
+  "nome": "Luisa",
+  "cognome": "Angrisani",
+  "nascita": "1963-11-09",
+  "vivente": true,
+  "luogo": "Sarno",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante di Sarno, propose una legge per il pomodoro San Marzano.",
+  "biografia": "Insegnava e in Senato seguì la scuola. Nel giugno 2020, mentre si preparava la riapertura delle classi, chiese un docente di sostegno per ogni alunno che ne ha bisogno e un lavoro stabile per i ricercatori universitari. Nell’ottobre 2019 aveva presentato un disegno di legge per salvaguardare il pomodoro San Marzano dell’Agro sarnese-nocerino, coltivato nella sua terra. Un altro testo riguardava la lingua dei segni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32580",
+   "rp-angrisani",
+   "ddl-52424",
+   "ddl-52707"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "biti",
+  "nome": "Caterina",
+  "cognome": "Biti",
+  "nascita": "1976-09-27",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Veterinaria, fu assessora a Firenze e presidente del Consiglio comunale.",
+  "biografia": "Medica veterinaria, entrò nel Consiglio comunale di Firenze dopo le elezioni del 2009. Nel gennaio 2012 diventò assessora all’Ambiente; dal 2014 presiedette l’assemblea di Palazzo Vecchio. In Senato lavorò in Commissione Agricoltura, dove si occupò dei consorzi di bonifica e di cui fu vicepresidente dal luglio 2020. Alla fine del 2021 propose di inserire lo sport nell’articolo 33 della Costituzione: il suo testo fu unito ad altri e approvato dal Senato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32588",
+   "gn-biti",
+   "ddl-54641"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bogo-deledda",
+  "nome": "Vittoria",
+  "cognome": "Bogo Deledda",
+  "nascita": "1967-01-01",
+  "vivente": false,
+  "morte": "2020-03-17",
+  "luogo": "Posada",
+  "regione": "Sardegna",
+  "mandati": "Senato, dal 2018 al 2020",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Responsabile dei servizi sociali a Budoni, fu senatrice della Gallura e di Sassari.",
+  "biografia": "Lavorava al Comune di Budoni, dove guidava i servizi sociali, la cultura e il turismo. Nel marzo 2018 vinse il collegio di Sassari e Olbia ed entrò in Senato, dove passò per quattro commissioni, dal lavoro all’ambiente. Morì due anni dopo, durante il mandato. Il deputato sardo Alberto Manca la ricordò come una donna curiosa e appassionata di cultura, capace di ascoltare. Per assegnare il suo seggio si tornò a votare.",
+  "fonti": [
+   "senato-32589",
+   "bq-bogo"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "borgonzoni",
+  "nome": "Lucia",
+  "cognome": "Borgonzoni",
+  "nascita": "1976-09-18",
+  "vivente": true,
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Sottosegretaria alla Cultura in tre governi, si occupa di cinema.",
+  "biografia": "Ha studiato arte. Eletta in Senato nel 2018, poche settimane dopo entrò al Ministero dei beni culturali come sottosegretaria del primo governo Conte. Tornò allo stesso incarico con Mario Draghi e poi con Giorgia Meloni; nell’estate 2025 seguiva le nuove regole sui contributi pubblici al cinema. Tra gennaio e febbraio 2021 aveva depositato sei disegni di legge sulla cultura: riguardavano, tra l’altro, gli attori di teatro, l’arte contemporanea e le opere chiuse nei depositi dei musei.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32590",
+   "fo-borgonzoni",
+   "ddl-53683",
+   "ddl-53685",
+   "ddl-53734"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "campagna",
+  "nome": "Antonella",
+  "cognome": "Campagna",
+  "nascita": "1966-09-04",
+  "vivente": true,
+  "luogo": "Termini Imerese",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Seguì gli operai dell’ex Fiat di Termini Imerese, la sua città.",
+  "biografia": "Nel dicembre 2020 annunciò il decreto sulla cassa integrazione per i lavoratori della Blutec, l’azienda subentrata alla Fiat nello stabilimento di Termini Imerese. Aveva seguito la pratica passo per passo. Fino al febbraio 2021 fu in Commissione Lavoro. Chiese di ratificare la convenzione internazionale sul lavoro nella pesca e propose un marchio etico per le imprese che rispettano la dignità di chi lavora. Dal giugno 2022 fu vicepresidente del gruppo Insieme per il futuro.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32594",
+   "bs-campagna",
+   "ddl-50911",
+   "ddl-53044"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casolati",
+  "nome": "Marzia",
+  "cognome": "Casolati",
+  "nascita": "1970-07-16",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Commerciante torinese, si occupò di violenza contro le donne.",
+  "biografia": "Dal 2019 al 2022 fece parte dell’inchiesta parlamentare sul femminicidio, in cui rappresentava il suo gruppo. Nel giugno 2022, dopo l’uccisione di due donne a Vicenza, disse che le segnalazioni erano cadute nel vuoto. L’anno prima aveva proposto di modificare la legge detta “Codice rosso” sui maltrattamenti in famiglia: il testo arrivò all’esame della commissione. Un suo disegno di legge del 2018 riguardava i libri di testo nelle scuole.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32599",
+   "it-casolati",
+   "ddl-54395",
+   "ddl-50895"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "d-angelo-grazia",
+  "nome": "Grazia",
+  "cognome": "D’Angelo",
+  "nascita": "1975-07-19",
+  "vivente": true,
+  "luogo": "Messina",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Avvocata messinese, chiese un commissario per demolire le baracche della città.",
+  "biografia": "Nell’aprile 2021 presentò, con Gianni Pittella, un emendamento perché il risanamento di Messina fosse affidato a un commissario del governo: in città c’erano ancora baraccopoli dopo più di un secolo. Avvocata, lavorò in Commissione Giustizia per tutta la legislatura e fu vicepresidente della Giunta delle elezioni. Il suo primo disegno di legge riguardava il processo telematico, un altro gli educatori che lavorano nelle carceri.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32612",
+   "sw-dangelo",
+   "ddl-49970",
+   "ddl-52852"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-lucia-danila",
+  "nome": "Danila",
+  "cognome": "De Lucia",
+  "nascita": "1961-12-03",
+  "vivente": true,
+  "luogo": "Benevento",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Giornalista, chiese che l’Arco di Traiano fosse monumento nazionale.",
+  "biografia": "Era giornalista a Benevento. In Commissione Istruzione presentò il disegno di legge che dichiarava monumento nazionale l’Arco di Traiano, costruito intorno al 114 dopo Cristo e simbolo della sua città. Il 23 marzo 2022 il Senato lo approvò con 213 voti favorevoli e nessun contrario; il testo passò poi alla Camera. Propose anche nuove regole sul cognome dei figli e una Giornata dedicata alla morte in gravidanza e dopo il parto.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32617",
+   "cult-delucia",
+   "ddl-53886",
+   "ddl-54806",
+   "ddl-54838"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-girolamo-gabriella",
+  "nome": "Gabriella",
+  "cognome": "Di Girolamo",
+  "nascita": "1977-05-15",
+  "vivente": true,
+  "luogo": "Sulmona",
+  "regione": "Abruzzo",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Da Sulmona segue la sicurezza e i pedaggi delle autostrade abruzzesi.",
+  "biografia": "Imprenditrice, lavora in Commissione Lavori pubblici dal 2018. Nel luglio 2022 invitò in Senato i sindaci dei 115 Comuni toccati dalle autostrade A24 e A25; quattro anni dopo contestò il modo in cui il governo voleva gestire i 527 milioni per le gallerie. Alle gallerie stradali aveva dedicato un disegno di legge nel 2020. Un altro vietava le carrozze trainate da animali nel servizio di piazza e di noleggio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32619",
+   "ra-digirolamo",
+   "ra-digirolamo-2",
+   "ddl-53509",
+   "ddl-51801"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "evangelista",
+  "nome": "Elvira Lucia",
+  "cognome": "Evangelista",
+  "nascita": "1968-08-20",
+  "vivente": true,
+  "luogo": "Nuoro",
+  "regione": "Sardegna",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Italia Viva",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose di punire chi diffonde immagini intime senza consenso.",
+  "biografia": "Avvocata, nel febbraio 2019 fu la prima firmataria di un disegno di legge contro la pubblicazione di foto e video sessuali senza il consenso di chi vi compare. Lo sostennero gran parte dei senatori del suo gruppo. Fu vicepresidente della Commissione Giustizia dal luglio 2020 al gennaio 2022. Tra le altre sue proposte ci sono il casco per chi va in bicicletta, il tribunale di Olbia e la dignità della persona nell’articolo 2 della Costituzione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32626",
+   "agi-evangelista",
+   "ddl-51326",
+   "ddl-50654",
+   "ddl-54271",
+   "ddl-54928"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ferrero",
+  "nome": "Roberta",
+  "cognome": "Ferrero",
+  "nascita": "1971-10-14",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Da consigliera comunale di Piossasco a senatrice in Commissione Bilancio.",
+  "biografia": "Imprenditrice, sedeva nel Consiglio comunale di Piossasco, alle porte di Torino. Alle elezioni del marzo 2018 vinse il collegio di Collegno, che lei stessa definì una vittoria inaspettata. Per tutta la legislatura lavorò in Commissione Bilancio e nella commissione per il federalismo fiscale; seguì inoltre la vigilanza sulla Cassa depositi e prestiti. Il suo unico disegno di legge da prima firmataria, del giugno 2019, riguardava le tasse sugli immobili delle imprese e i crediti degli artigiani.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32633",
+   "ts-ferrero",
+   "ddl-51943"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "floridia",
+  "nome": "Barbara",
+  "cognome": "Floridia",
+  "nascita": "1977-02-05",
+  "vivente": true,
+  "luogo": "Messina",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Insegnante di lettere, fu la seconda donna a presiedere la vigilanza sulla Rai.",
+  "biografia": "Laureata in Lettere moderne, insegnava alle superiori. Una sua proposta sull’educazione alla cittadinanza confluì nella legge del 2019 sull’educazione civica. Con il governo Draghi fu sottosegretaria all’Istruzione, poi guidò i senatori del suo gruppo. Il 4 aprile 2023 fu eletta presidente della commissione che vigila sulla Rai con 39 voti su 42: prima di lei c’era stata solo Rosa Russo Iervolino. Si dimise il 2 luglio 2026, denunciando l’impossibilità di far lavorare la commissione.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32634",
+   "ls-floridia",
+   "qn-floridia",
+   "op-floridia",
+   "ddl-50125",
+   "ddl-51527"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fregolent-sonia",
+  "nome": "Sonia",
+  "cognome": "Fregolent",
+  "nascita": "1974-03-26",
+  "vivente": true,
+  "luogo": "Conegliano",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Sernaglia della Battaglia, in Senato si occupò di salute.",
+  "biografia": "Prima del Senato era stata sindaca di Sernaglia della Battaglia, nel Trevigiano, e lavorava in un’azienda sanitaria. Eletta nel 2018, entrò in Commissione Sanità e presentò diciannove disegni di legge. Quello sui defibrillatori fuori dagli ospedali fu assorbito nella legge del 2021. Altri riguardavano la prevenzione delle malattie del cuore, le maculopatie e le sostanze Pfas nell’acqua potabile. Nell’ottobre 2022 il suo nome circolò per la guida provinciale del partito, mai affidata prima a una donna.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32635",
+   "gz-fregolent",
+   "ddl-52268",
+   "ddl-50769",
+   "ddl-54107"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gaudiano",
+  "nome": "Felicia",
+  "cognome": "Gaudiano",
+  "nascita": "1966-01-09",
+  "vivente": true,
+  "luogo": "Albanella",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022 e dal 2025",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante, chiese di riconoscere la fibromialgia come malattia.",
+  "biografia": "Docente di economia aziendale alle superiori, nell’ottobre 2018 presentò un disegno di legge per riconoscere la fibromialgia come malattia invalidante. Nel primo mandato fu vicepresidente della commissione di vigilanza sull’anagrafe tributaria. Tornò in Senato nel gennaio 2025, dopo la morte del collega Francesco Castiello, perché era la prima dei non eletti. Tra le proposte del secondo mandato c’è quella sulle cabine per le visite mediche a distanza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32640",
+   "cr-gaudiano",
+   "ddl-50834",
+   "ddl-59425"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giannuzzi",
+  "nome": "Silvana",
+  "cognome": "Giannuzzi",
+  "nascita": "1965-10-12",
+  "vivente": true,
+  "luogo": "Pozzuoli",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Di Pozzuoli, seguì in Senato i timori degli abitanti dei Campi Flegrei.",
+  "biografia": "Consulente per la comunicazione, lavorò nella commissione per le politiche dell’Unione europea e dal luglio 2020 ne fu vicepresidente. Poche settimane prima una perforazione ad Agnano aveva fatto uscire dal suolo una colonna di gas alta venti metri. Presentò un’interrogazione alla Protezione civile e andò a Roma dal presidente dell’Istituto di geofisica e vulcanologia, per riportare agli abitanti dei Campi Flegrei le risposte dei tecnici.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-31373",
+   "sn-giannuzzi"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "la-mura",
+  "nome": "Virginia",
+  "cognome": "La Mura",
+  "nascita": "1966-01-21",
+  "vivente": true,
+  "luogo": "Pompei",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose una legge quadro per proteggere il suolo e una per la vita del mare.",
+  "biografia": "Ha un dottorato di ricerca e per tutta la legislatura fu in Commissione Ambiente. Nel novembre 2018 depositò una legge quadro per la gestione sostenibile del suolo; la riscrisse nel 2022 con Paola Nugnes, dopo aver ascoltato le società scientifiche di agraria. Altri suoi testi riguardavano la cura dei letti dei fiumi, gli ecosistemi marini e le piante che il mare deposita sulle spiagge, come la posidonia, spesso finite in discarica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32648",
+   "gp-lamura",
+   "mb-lamura",
+   "ddl-50998",
+   "ddl-54999",
+   "ddl-53005"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "magoni",
+  "nome": "Lara",
+  "cognome": "Magoni",
+  "nascita": "1969-01-29",
+  "vivente": true,
+  "luogo": "Alzano Lombardo",
+  "regione": "Lombardia",
+  "mandati": "Senato, da marzo a luglio 2018",
+  "gruppo": "Fratelli d’Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Assessora"
+  ],
+  "sintesi": "Ex sciatrice, passò dal Senato alla giunta della Lombardia.",
+  "biografia": "Era stata una sciatrice professionista e aveva un albergo a Selvino, nella Bergamasca. Nel marzo 2018 fu eletta insieme in Senato e nel Consiglio regionale della Lombardia. Scelse Milano: diventò assessora regionale al Turismo, alla moda e al marketing territoriale, e a luglio finì il suo mandato a Palazzo Madama. «Sono pronta al cancelletto di partenza», disse il giorno della nomina.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32657",
+   "bn-magoni"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "messina-assuntela",
+  "nome": "Assuntela",
+  "cognome": "Messina",
+  "nascita": "1964-12-29",
+  "vivente": true,
+  "luogo": "Barletta",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Governo"
+  ],
+  "sintesi": "Insegnante, ebbe la delega alla transizione digitale nel governo Draghi.",
+  "biografia": "Docente di liceo con un dottorato in Lettere, fu tra le fondatrici del Partito Democratico; in Puglia ne fu vicepresidente e poi presidente dell’assemblea regionale. In Senato fu segretaria della Commissione Ambiente. Nel febbraio 2021 passò al governo come sottosegretaria alla Presidenza del Consiglio, con la delega all’innovazione tecnologica e alla transizione digitale, e ci restò fino all’ottobre 2022. Il suo disegno di legge, del novembre 2020, riguardava i reati contro gli animali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32669",
+   "tre-messina",
+   "cc-messina",
+   "ddl-53476"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "minuto",
+  "nome": "Anna Carmela",
+  "cognome": "Minuto",
+  "nascita": "1969-01-28",
+  "vivente": true,
+  "luogo": "Molfetta",
+  "regione": "Puglia",
+  "mandati": "Senato, dal 2018 al 2021",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Il suo seggio in Senato fu conteso per quasi quattro anni.",
+  "biografia": "Nel marzo 2018 fu proclamata senatrice in Puglia, ma Michele Boccardi, dello stesso partito, sostenne che c’era stato un errore nell’assegnazione dei seggi. La questione si trascinò a lungo e il suo mandato finì nel dicembre 2021. Fino ad allora era stata in Commissione Difesa e nella commissione contro l’intolleranza e il razzismo, di cui fu segretaria. Nel novembre 2025 fu eletta nel Consiglio regionale della Puglia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32765",
+   "ml-minuto",
+   "ml-minuto-2"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "papatheu",
+  "nome": "Urania",
+  "cognome": "Papatheu",
+  "nascita": "1965-07-25",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Di padre greco e madre siciliana, propose una legge per la Magna Grecia.",
+  "biografia": "Commercialista, è cresciuta in Sicilia tra due culture. Nel maggio 2022 presentò un disegno di legge per tutelare e far conoscere l’area della Magna Grecia; pochi giorni dopo fu premiata ad Atene con la medaglia intitolata a Lord Byron. Si occupò anche dei dialetti gallo-italici parlati nell’isola e dei lavoratori dello spettacolo. La sua proposta di una Giornata per medici e infermieri confluì nella legge del 2020 che la istituì.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-30396",
+   "cl-papatheu",
+   "ddl-55013",
+   "ddl-51351",
+   "ddl-51659",
+   "ddl-52923"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pirovano",
+  "nome": "Daisy",
+  "cognome": "Pirovano",
+  "nascita": "1977-12-19",
+  "vivente": true,
+  "luogo": "Romano di Lombardia",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Sindaca"
+  ],
+  "sintesi": "È sua la legge che finanzia i viaggi delle scuole nei campi nazisti.",
+  "biografia": "Era sindaca quando fu eletta in Senato. Nel gennaio 2020 propose un fondo per portare gli studenti delle superiori nei campi nazisti: ripresentata dopo le elezioni, l’idea diventò legge nel marzo 2025. L’anno dopo il Parlamento approvò un altro suo testo, la Giornata nazionale della meraviglia, dedicata ai bambini che vivono in guerra e ispirata al lavoro del clown Marco Rodari. Fa parte della delegazione italiana al Consiglio d’Europa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-18562",
+   "nim-pirovano",
+   "ddl-52708",
+   "ddl-56140",
+   "ddl-57128"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pirro",
+  "nome": "Elisa",
+  "cognome": "Pirro",
+  "nascita": "1973-07-15",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Biologa, ha presentato molte proposte sulla salute.",
+  "biografia": "Biologa, dal 2013 al 2018 fu consigliera comunale a Orbassano, vicino a Torino. In Senato ha firmato per prima oltre venti disegni di legge, in gran parte sulla sanità: l’assistenza psicologica ai malati di tumore, le cure a casa per chi non è autosufficiente, i diritti delle persone con epilessia e con fibromialgia. Con una proposta costituzionale chiese che la tutela della salute fosse di competenza esclusiva dello Stato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32691",
+   "opo-pirro",
+   "ns-pirro",
+   "ddl-55301",
+   "ddl-53425",
+   "ddl-55300",
+   "ddl-56789",
+   "ddl-55292"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "riccardi",
+  "nome": "Alessandra",
+  "cognome": "Riccardi",
+  "nascita": "1974-06-05",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Avvocata, si occupò di azioni collettive dei cittadini in tribunale.",
+  "biografia": "Avvocata, era stata consigliera comunale a Cinisello Balsamo. Fu segretaria della Commissione Giustizia per i primi due anni. Il suo disegno di legge sull’azione di classe, la causa che più persone possono fare insieme, fu assorbito nel testo approvato nell’aprile 2019. Nel giugno 2020 passò al gruppo della Lega: spiegò che non riusciva più a portare avanti i progetti per cui si era candidata. L’anno dopo propose regole per i contratti dei collaboratori parlamentari.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32700",
+   "7g-riccardi",
+   "ddl-50072",
+   "ddl-54077"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ricciardi-sabrina",
+  "nome": "Sabrina",
+  "cognome": "Ricciardi",
+  "nascita": "1968-11-21",
+  "vivente": true,
+  "luogo": "Benevento",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose il diritto a disconnettersi per chi lavora da casa.",
+  "biografia": "Avvocata esperta di famiglia, nel maggio 2020, nei mesi del lavoro a distanza, presentò un disegno di legge sul diritto alla disconnessione. Prevedeva orari concordati in cui essere raggiungibili, undici ore di riposo al giorno e quarantotto dopo cinque giorni di lavoro. Lo firmarono con lei altri venti senatori. In Parlamento fece parte della commissione di vigilanza sulla Rai per tutta la legislatura e, fino al febbraio 2021, di quella ai Lavori pubblici.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32701",
+   "cq-ricciardi",
+   "ddl-53042"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rojc",
+  "nome": "Tatjana",
+  "cognome": "Rojc",
+  "nascita": "1961-10-26",
+  "vivente": true,
+  "luogo": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Studiosa di letteratura slovena, rappresenta in Senato la sua comunità.",
+  "biografia": "Di madrelingua slovena, è scrittrice e ha pubblicato nel 2013 una biografia di Boris Pahor, che la considerava l’interprete più attenta della sua opera. Fu eletta nel 2018 come indipendente e si iscrisse al partito l’anno dopo. Ha chiesto di ratificare la Carta europea delle lingue minoritarie e di ridare l’onore ai soldati fucilati nella Prima guerra mondiale. Con un altro testo propose che la minoranza slovena avesse sempre una voce in Parlamento.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32703",
+   "pd-rojc",
+   "pit-rojc",
+   "ddl-51031",
+   "ddl-51082",
+   "ddl-54412"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "saponara",
+  "nome": "Maria Gabriella",
+  "cognome": "Saponara",
+  "nascita": "1961-08-21",
+  "vivente": true,
+  "luogo": "Parma",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Architetta, chiese che il Teatro Regio di Parma fosse monumento nazionale.",
+  "biografia": "Architetta, lavorò in Commissione Istruzione e in quella per l’infanzia. L’11 maggio 2022 il Senato approvò all’unanimità, con 218 voti, il suo disegno di legge per dichiarare monumento nazionale il Teatro Regio di Parma; il testo passò poi alla Camera. Aveva proposto di far studiare ai bambini dei piccoli paesi il patrimonio culturale del posto in cui vivono, e di celebrare i cento anni dalla morte di Giacomo Puccini.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32711",
+   "gp-saponara",
+   "ddl-54479",
+   "ddl-50429",
+   "ddl-54336"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sbrana",
+  "nome": "Rosellina",
+  "cognome": "Sbrana",
+  "nascita": "1962-11-21",
+  "vivente": true,
+  "luogo": "Pisa",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Lega, poi Gruppo misto",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Veterinaria, propose pene più severe per chi maltratta gli animali.",
+  "biografia": "Dirigente veterinaria del Ministero della Salute, era consigliera comunale a Cascina dal 2016. Nel 2018 vinse a Pisa il collegio in cui si presentava la ministra Valeria Fedeli. Il suo disegno di legge sugli animali, del gennaio 2019, voleva proteggerli direttamente e non più in nome del sentimento umano. Prevedeva anche l’interdizione per i veterinari condannati. Nel 2022 presentò testi sui borghi medievali e sull’uso del benzene.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32713",
+   "pt-sbrana",
+   "anmvi-sbrana",
+   "ddl-51216",
+   "ddl-54734",
+   "ddl-54735"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "stabile",
+  "nome": "Laura",
+  "cognome": "Stabile",
+  "nascita": "1957-01-04",
+  "vivente": true,
+  "luogo": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Medica d’urgenza a Trieste, propose una riforma del 118.",
+  "biografia": "Diresse la medicina d’urgenza dell’azienda ospedaliera di Trieste e, tra il 2003 e il 2004, il servizio 118 della città. In Senato fu segretaria della Commissione Sanità. Nel giugno 2019 definì un errore la scelta di concentrare in una sola centrale le chiamate di soccorso del Friuli-Venezia Giulia. Alla fine di quell’anno presentò un disegno di legge per riorganizzare il 118 in tutta Italia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32717",
+   "ls-stabile",
+   "fs-stabile",
+   "ddl-52589"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sudano",
+  "nome": "Valeria",
+  "cognome": "Sudano",
+  "nascita": "1975-09-26",
+  "vivente": true,
+  "luogo": "Catania",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2018 al 2022; Camera, dal 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva e Lega",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Deputata"
+  ],
+  "sintesi": "Chiese voli a prezzo agevolato per chi vive in Sicilia.",
+  "biografia": "Avvocata civilista, alla fine del 2019 fu la prima a firmare l’emendamento che estendeva ai siciliani le tariffe agevolate sui trasporti già previste per la Sardegna: la Commissione Bilancio del Senato lo approvò. Un anno e mezzo prima aveva chiesto di riconoscere la Sicilia come regione insulare. Dal 2022 è deputata: fa parte della Commissione Giustizia e di quella sugli svantaggi delle isole.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32719",
+   "cam-19-sudano",
+   "ars-sudano",
+   "ddl-50313"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vanin",
+  "nome": "Orietta",
+  "cognome": "Vanin",
+  "nascita": "1959-05-24",
+  "vivente": true,
+  "luogo": "Mirano",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 2018 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Si occupò della laguna di Venezia e dei siti protetti dall’Unesco.",
+  "biografia": "Insegnava nella formazione professionale. Nel 2018 chiese che le grandi navi da crociera restassero fuori dalla laguna di Venezia e che non si scavassero nuovi canali. Propose poi una legge sulla salvaguardia della laguna e una sui luoghi patrimonio dell’umanità. Diventò legge, nell’ottobre 2019, il suo testo sull’ufficio che il Consiglio d’Europa ha a Venezia. Fu segretaria della commissione per i diritti umani dal 2020 al 2022.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-32730",
+   "vt-vanin",
+   "m5s-vanin",
+   "ddl-52665",
+   "ddl-52949",
+   "ddl-50992"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]
