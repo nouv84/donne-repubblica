@@ -24387,5 +24387,640 @@
   "camera": "https://storia.camera.it/deputato/roberta-lombardi-19730815",
   "raccolta": "parlamento",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "de-monte",
+  "nome": "Isabella",
+  "cognome": "De Monte",
+  "nascita": "1971-06-23",
+  "vivente": true,
+  "luogo": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Senato, dal 2013 al 2014; Camera, dal 2022",
+  "gruppo": "Partito Democratico, poi Azione-Italia Viva, Italia Viva e Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Senatrice",
+   "Deputata",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Pontebba, portò in Parlamento il passaggio di Sappada al Friuli.",
+  "biografia": "Laureata in giurisprudenza, è dipendente pubblica. A Pontebba, paese di montagna vicino all’Austria, fu vicesindaca dal 1999 al 2004 e sindaca dal 2009 al 2014. In Senato chiese una zona franca per i comuni friulani lungo il confine. Nel luglio 2013 presentò il disegno di legge per spostare Sappada dal Veneto al Friuli-Venezia Giulia: unito a quello di Raffaela Bellot, diventò legge nel 2017. Lasciò il Senato il 30 giugno 2014. Dal 2022 è alla Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29082",
+   "cam-demonte",
+   "cam-sappada",
+   "cam-sappada2",
+   "min-1999",
+   "min-2009",
+   "ddl-43447"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "parente",
+  "nome": "Annamaria",
+  "cognome": "Parente",
+  "nascita": "1960-09-17",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2022",
+  "gruppo": "Partito Democratico, poi Italia Viva",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Senatrice"
+  ],
+  "sintesi": "Nel 2020 fu eletta presidente della commissione Sanità del Senato.",
+  "biografia": "Eletta nel Lazio, per anni si occupò di lavoro: guidò i senatori del suo partito nella commissione e fu relatrice del decreto sulle politiche attive, cioè sui servizi per chi cerca un impiego. Nel 2019 propose norme per la parità di paga fra donne e uomini e una commissione d’inchiesta sullo sfruttamento e sulla sicurezza nei luoghi di lavoro. Il 29 luglio 2020, nei mesi del Covid, passò alla presidenza della commissione Sanità. La tenne fino alla fine della legislatura.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29157",
+   "qs-parente",
+   "sen-parente",
+   "ddl-52081",
+   "ddl-39305"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chiavaroli",
+  "nome": "Federica",
+  "cognome": "Chiavaroli",
+  "nascita": "1970-09-25",
+  "vivente": true,
+  "luogo": "Penne",
+  "regione": "Abruzzo",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Popolo della libertà, poi Nuovo Centrodestra",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Governo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Dal gennaio 2016 fu sottosegretaria alla Giustizia.",
+  "biografia": "Entrò nel Consiglio regionale dell’Abruzzo nel gennaio 2009 e ci rimase fino all’elezione in Senato. Nel 2014 presentò due disegni di legge: uno per riconoscere la professione di musicoterapeuta, l’altro per far gestire i siti culturali anche a privati, imprese e associazioni senza scopo di lucro. Il 29 gennaio 2016 fu nominata sottosegretaria alla Giustizia nel governo Renzi. Il governo Gentiloni la confermò.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29199",
+   "gov-renzi",
+   "gov-gentiloni",
+   "min-reg-2010",
+   "ddl-43914",
+   "ddl-44912"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "petraglia",
+  "nome": "Alessia",
+  "cognome": "Petraglia",
+  "nascita": "1967-10-16",
+  "vivente": true,
+  "luogo": "Eboli",
+  "regione": "Campania",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Sinistra Ecologia Libertà, nel Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Chiese un’inchiesta parlamentare sul disastro del Moby Prince.",
+  "biografia": "Fu consigliera regionale in Toscana dal 2003 al 2010 e in Toscana fu eletta senatrice. Il 10 aprile 2014, nell’anniversario del disastro, propose una commissione d’inchiesta sul Moby Prince, il traghetto che nel 1991 prese fuoco davanti a Livorno. Fece parte della commissione Istruzione. Presentò testi sul consumo di suolo e sul diritto allo studio universitario. Nel 2016 chiese fondi per la ricerca in memoria di Giulio Regeni e Valeria Solesin.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29160",
+   "min-reg-2004",
+   "min-reg-2005",
+   "ddl-27787",
+   "ddl-41285",
+   "ddl-47198",
+   "reggio-mussini"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zanoni",
+  "nome": "Magda Angela",
+  "cognome": "Zanoni",
+  "nascita": "1955-07-19",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose uno dei testi da cui è nata la legge sull’autismo.",
+  "biografia": "Dal 1996 al 2001 fu vicesindaca di Pinerolo, in provincia di Torino. In Senato lavorò nella commissione Bilancio, di cui fu segretaria. Nel 2016 fu relatrice della legge che cambiava le regole sui bilanci di Regioni, Comuni e Province. Il suo testo sull’autismo, dell’ottobre 2013, fu unito ad altri e nell’agosto 2015 diventò legge: parla di diagnosi, cure e aiuto alle famiglie. Nel 2017 propose che i Comuni e le Regioni pubblicassero un bilancio di genere.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29195",
+   "min-1997",
+   "ance-zanoni",
+   "gu-134-2015",
+   "ddl-45834",
+   "ddl-48310"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mussini",
+  "nome": "Maria",
+  "cognome": "Mussini",
+  "nascita": "1967-01-02",
+  "vivente": true,
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Fece parte della commissione d’inchiesta sul Moby Prince.",
+  "biografia": "Il traghetto Moby Prince si scontrò con una petroliera davanti a Livorno il 10 aprile 1991: morirono 140 persone, sette venivano da Reggio Emilia e provincia. Mussini lavorò nella commissione d’inchiesta del Senato, che chiuse nel 2018, e tre anni dopo ne chiese una nuova. Fu segretaria della commissione Giustizia. Due suoi disegni di legge, uniti ad altri, sono diventati legge: la riforma del processo penale e la commissione d’inchiesta sulle banche.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29146",
+   "reggio-mussini",
+   "ddl-47840",
+   "ddl-47913"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mangili",
+  "nome": "Giovanna",
+  "cognome": "Mangili",
+  "nascita": "1967-08-01",
+  "vivente": true,
+  "luogo": "Monza",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Presentò una proposta sul cognome da dare ai figli.",
+  "biografia": "Appena eletta presentò le dimissioni, ma il Senato le respinse e lei restò fino alla fine della legislatura. Lavorò nella commissione Bilancio e nella commissione d’inchiesta sul rapimento e la morte di Aldo Moro. Nel marzo 2014 firmò un disegno di legge sul cognome dei figli. Nel 2016 propose un fondo per pagare le bonifiche ambientali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29127",
+   "blitz-mangili",
+   "ddl-44126",
+   "ddl-46880"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ricchiuti",
+  "nome": "Lucrezia",
+  "cognome": "Ricchiuti",
+  "nascita": "1956-07-15",
+  "vivente": true,
+  "luogo": "Cormano",
+  "regione": "Lombardia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico, poi Articolo 1",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "In Senato si occupò di beni confiscati alle mafie.",
+  "biografia": "Fece parte della commissione Antimafia. Nel dicembre 2013 propose un albo per chi amministra i beni confiscati alla criminalità organizzata, e nel 2014 una modifica al codice antimafia. Tutti e due i testi furono assorbiti da altre leggi in discussione. Nel 2017 presentò norme contro le cause usate per intimidire i giornalisti. Finito il mandato ha continuato in Brianza: nel 2025, da vicepresidente di Brianza Sicura, ha partecipato a Desio al consiglio comunale aperto sull’operazione Infinito contro la ’ndrangheta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29167",
+   "giorno-ricchiuti",
+   "ddl-43660",
+   "ddl-44085",
+   "ddl-47608"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valentini",
+  "nome": "Daniela",
+  "cognome": "Valentini",
+  "nascita": "1948-09-01",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Assessora all’Agricoltura del Lazio, in Senato scrisse di botteghe storiche e di pesca.",
+  "biografia": "Dal 2005 al 2010 guidò l’assessorato regionale all’Agricoltura del Lazio. Nel 2011 entrò nel Consiglio regionale e nel 2013 fu eletta in Senato. I suoi disegni di legge riguardavano le botteghe storiche e gli antichi mestieri, l’organizzazione dei vigili del fuoco, i dialetti e la pesca dilettantistica in mare.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29200",
+   "min-reg-2005",
+   "gr-valentini",
+   "ddl-41426",
+   "ddl-41495",
+   "ddl-46150",
+   "ddl-46524"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "maturani",
+  "nome": "Giuseppina",
+  "cognome": "Maturani",
+  "nascita": "1950-06-03",
+  "vivente": true,
+  "luogo": "Giuliano di Roma",
+  "regione": "Lazio",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Prima firmataria della legge sull’equilibrio fra donne e uomini nei consigli regionali.",
+  "biografia": "Negli anni Novanta fu consigliera provinciale a Roma. In Senato presentò, nel luglio 2014, il disegno di legge che è diventato la legge 20 del 2016. Vale per le elezioni regionali: in ogni lista i candidati dello stesso sesso non possono superare il 60 per cento, e chi dà due preferenze deve scegliere un uomo e una donna. Nel 2017 propose di introdurre nel codice penale il reato di matrimonio forzato.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29134",
+   "gu-20-2016",
+   "cam-3297",
+   "min-prov-1995",
+   "ddl-47671"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-pietro",
+  "nome": "Cristina",
+  "cognome": "De Pietro",
+  "nascita": "1957-04-19",
+  "vivente": true,
+  "luogo": "Aulla",
+  "regione": "Toscana",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Movimento 5 Stelle, poi Gruppo misto e Forza Italia",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Eletta in Liguria, propose un piano contro l’erosione delle coste e le frane.",
+  "biografia": "In Senato lavorò soprattutto nella commissione Esteri, di cui fu segretaria. Nell’ottobre 2014 passò al gruppo misto. Nel 2017 presentò un piano di sei anni contro l’erosione delle coste e il dissesto del territorio ligure, e un testo per sostenere il teatro Carlo Felice di Genova. Altri due disegni di legge riguardavano gli sprechi di cibo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29083",
+   "blitz-depietro",
+   "ddl-48006",
+   "ddl-47652",
+   "ddl-46384"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "orru",
+  "nome": "Pamela Giacoma Giovanna",
+  "cognome": "Orrù",
+  "nascita": "1967-01-07",
+  "vivente": true,
+  "luogo": "Trapani",
+  "regione": "Sicilia",
+  "mandati": "Senato, dal 2013 al 2018",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Senatrice"
+  ],
+  "sintesi": "Propose un tutor per accompagnare le donne che escono dalla violenza.",
+  "biografia": "Lavorava alla Provincia di Trapani. In Senato fece parte delle commissioni Industria e Lavori pubblici. Il suo disegno di legge sulla violenza contro le donne fu firmato da altri 46 senatori. Prevedeva un tutor per ogni donna, un contributo economico per tre mesi e un aiuto per tornare al lavoro. Chi non poteva rientrare a casa avrebbe avuto un alloggio, anche negli immobili confiscati alla mafia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-29150",
+   "ars-siciliane",
+   "sc-orru"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "businarolo",
+  "nome": "Francesca",
+  "cognome": "Businarolo",
+  "nascita": "1983-07-11",
+  "vivente": true,
+  "luogo": "Este",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Prima firmataria della legge che protegge chi segnala un illecito sul lavoro.",
+  "biografia": "È laureata in giurisprudenza. Presentò una prima proposta su questo tema già nel 2013. Il testo approvato, la legge 179 del 2017, riguarda chi scopre un reato o un’irregolarità nell’ufficio o nell’azienda in cui lavora e lo denuncia. Le tutele, prima previste per i dipendenti pubblici, arrivano anche nel settore privato. Alla Camera passò con 357 voti a favore. Dal marzo 2019 al luglio 2020 Businarolo presiedette la commissione Giustizia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-3365",
+   "gu-179-2017",
+   "fatto-whistle"
+  ],
+  "camera": "https://storia.camera.it/deputato/francesca-businarolo-19830711",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "spadoni-maria-edera",
+  "nome": "Maria Edera",
+  "cognome": "Spadoni",
+  "nascita": "1979-07-28",
+  "vivente": true,
+  "luogo": "Montecchio Emilia",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Vicepresidente della Camera dal 2018 al 2022.",
+  "biografia": "Laureata in lingue, faceva l’assistente di volo. Nella sua prima legislatura guidò il comitato della Camera sull’Agenda 2030, il programma delle Nazioni Unite per lo sviluppo sostenibile. Propose una riforma della cooperazione internazionale e l’inserimento delle donne vittime di violenza fra le categorie protette per il lavoro. Il 29 marzo 2018 fu eletta vicepresidente della Camera. Guidò anche il comitato che si occupa del personale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "qn-vice2018"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-edera-spadoni-19790728",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "liuzzi",
+  "nome": "Mirella",
+  "cognome": "Liuzzi",
+  "nascita": "1985-02-27",
+  "vivente": true,
+  "luogo": "Tricarico",
+  "regione": "Basilicata",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Fu sottosegretaria allo Sviluppo economico nel secondo governo Conte.",
+  "biografia": "Entrò alla Camera a 28 anni. Nella commissione Trasporti e Telecomunicazioni fu segretaria dal 2015 al 2018. Firmò proposte sul diritto d’autore, sulla diffamazione e contro le telefonate pubblicitarie non richieste. Nel 2019 presentò “Borghi digitali”, un programma per i piccoli comuni. Nel settembre dello stesso anno entrò nel governo come sottosegretaria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-conte2",
+   "corcom-liuzzi"
+  ],
+  "camera": "https://storia.camera.it/deputato/mirella-liuzzi-19850227",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ascani",
+  "nome": "Anna",
+  "cognome": "Ascani",
+  "nascita": "1987-10-17",
+  "vivente": true,
+  "luogo": "Città di Castello",
+  "regione": "Umbria",
+  "mandati": "Camera, dal 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Vicepresidente della Camera dal 2022, prima fu viceministra dell’Istruzione.",
+  "biografia": "Laureata in filosofia, si candidò al consiglio comunale di Città di Castello a 18 anni. Fu eletta alla Camera a 25. Lavorò nella commissione Cultura e guidò il gruppo dei giovani parlamentari. Fra le sue proposte ci sono l’educazione digitale a scuola e la ratifica della convenzione di Faro sul patrimonio culturale. Fu viceministra dell’Istruzione nel secondo governo Conte, con la delega all’edilizia scolastica, e sottosegretaria allo Sviluppo economico nel governo Draghi. Il 19 ottobre 2022 fu eletta vicepresidente della Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-ascani",
+   "luiss-ascani",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "camera": "https://storia.camera.it/deputato/anna-ascani-19871017",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tinagli",
+  "nome": "Irene",
+  "cognome": "Tinagli",
+  "nascita": "1974-04-16",
+  "vivente": true,
+  "luogo": "Empoli",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 2013 al 2018; Parlamento europeo, dal 2019",
+  "gruppo": "Scelta Civica, poi Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Deputata",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Economista, ha guidato la commissione Affari economici del Parlamento europeo.",
+  "biografia": "Studiò alla Bocconi e prese il dottorato negli Stati Uniti, alla Carnegie Mellon di Pittsburgh. Insegnava all’università Carlos III di Madrid quando le proposero la candidatura. Alla Camera si occupò di lavoro e pensioni. Il suo primo libro, “Talento da svendere”, parla di chi lascia l’Italia per lavorare all’estero. Nel 2019 fu eletta al Parlamento europeo e a settembre diventò presidente della commissione per i Problemi economici e monetari, fino al 2024. Poi ha guidato la commissione speciale sulla crisi degli alloggi.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "bocconi-tinagli",
+   "bruegel-tinagli",
+   "eunews-tinagli"
+  ],
+  "camera": "https://storia.camera.it/deputato/irene-tinagli-19740416",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ruocco",
+  "nome": "Carla",
+  "cognome": "Ruocco",
+  "nascita": "1973-07-28",
+  "vivente": true,
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "Presiedette la commissione d’inchiesta sulle banche.",
+  "biografia": "Laureata in economia e abilitata come commercialista, era funzionaria tributaria. Alla Camera fu prima vicepresidente e poi, dal giugno 2018, presidente della commissione Finanze. Le sue proposte riguardavano soprattutto le tasse, le fatture elettroniche e la contabilità delle piccole imprese. Nel febbraio 2020 diventò presidente della commissione d’inchiesta sul sistema bancario e finanziario, formata da deputati e senatori.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-ruocco"
+  ],
+  "camera": "https://storia.camera.it/deputato/carla-ruocco-19730728",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grande",
+  "nome": "Marta",
+  "cognome": "Grande",
+  "nascita": "1987-11-22",
+  "vivente": true,
+  "luogo": "Civitavecchia",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata"
+  ],
+  "sintesi": "A 30 anni fu eletta presidente della commissione Esteri della Camera.",
+  "biografia": "Si laureò negli Stati Uniti in lingue e commercio internazionale e proseguì gli studi in Italia, con un periodo in Cina. Fu eletta alla Camera a 25 anni. Presiedette la commissione Esteri dal giugno 2018 al luglio 2020. Dal 2021 guidò la delegazione italiana all’assemblea del Consiglio d’Europa. Propose un testo unico degli aiuti alle vittime del terrorismo, valido anche per gli attentati all’estero.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "esteri-grande",
+   "cv-grande"
+  ],
+  "camera": "https://storia.camera.it/deputato/marta-grande-19871122",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "morani",
+  "nome": "Alessia",
+  "cognome": "Morani",
+  "nascita": "1976-01-03",
+  "vivente": true,
+  "luogo": "Sassocorvaro",
+  "regione": "Marche",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Fu fra i relatori della legge sul divorzio breve.",
+  "biografia": "Avvocata civilista, seguì alla Camera la legge del 2015 sul divorzio breve, di cui fu relatrice insieme a Luca D’Alessandro. I due proposero poi di permettere accordi prima del matrimonio su come dividere i beni in caso di divorzio. Morani firmò anche proposte sui vaccini negli asili nido e sulle terme. Nel secondo governo Conte fu sottosegretaria allo Sviluppo economico.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "blitz-morani",
+   "gov-conte2"
+  ],
+  "camera": "https://storia.camera.it/deputato/alessia-morani-19760103",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nesci",
+  "nome": "Dalila",
+  "cognome": "Nesci",
+  "nascita": "1986-09-23",
+  "vivente": true,
+  "luogo": "Tropea",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Sottosegretaria per il Sud nel governo Draghi.",
+  "biografia": "Laureata in giurisprudenza e giornalista, a Tropea curò l’ufficio stampa di un premio letterario e di un festival del libro. Fu eletta alla Camera a 26 anni. Presentò proposte sui commissari che gestiscono la sanità delle Regioni in debito e sullo scioglimento dei Comuni infiltrati dalle mafie. Nel 2021 entrò nel governo come sottosegretaria per il Sud e la Coesione territoriale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cv-nesci",
+   "gov-draghi"
+  ],
+  "camera": "https://storia.camera.it/deputato/dalila-nesci-19860923",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gribaudo",
+  "nome": "Chiara",
+  "cognome": "Gribaudo",
+  "nascita": "1981-05-16",
+  "vivente": true,
+  "luogo": "Cuneo",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Diciannovesima legislatura (dal 2022)",
+   "Deputata"
+  ],
+  "sintesi": "Relatrice della legge del 2021 sulla parità di paga fra donne e uomini.",
+  "biografia": "Alla Camera si è occupata quasi sempre di lavoro. La legge sulla parità salariale riunì più proposte: Gribaudo ne aveva firmata una nel maggio 2018 e ne fu relatrice. Le aziende con più di 50 dipendenti devono presentare un rapporto sulle paghe di donne e uomini, e chi riduce le differenze può avere una certificazione e uno sconto sui contributi. Propose anche un parco nazionale delle Alpi Marittime. Dal giugno 2023 presiede la commissione d’inchiesta sulle condizioni di lavoro e sulla sicurezza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "cam-522",
+   "gu-162-2021",
+   "sky-parita",
+   "cam-gribaudo"
+  ],
+  "camera": "https://storia.camera.it/deputato/chiara-gribaudo-19810516",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castelli",
+  "nome": "Laura",
+  "cognome": "Castelli",
+  "nascita": "1986-09-14",
+  "vivente": true,
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 2013 al 2022",
+  "gruppo": "Movimento 5 Stelle, poi Insieme per il futuro",
+  "ruoli": [
+   "Diciassettesima legislatura (2013–2018)",
+   "Diciottesima legislatura (2018–2022)",
+   "Deputata",
+   "Governo"
+  ],
+  "sintesi": "Fu al ministero dell’Economia in tre governi di seguito.",
+  "biografia": "Fu eletta alla Camera a 26 anni e rappresentò il suo gruppo nella commissione Bilancio. Propose di far partecipare i cittadini alla scrittura dei bilanci e di misurare gli effetti delle leggi sull’economia e sulla società. Nel 2018 diventò sottosegretaria all’Economia nel primo governo Conte. Nel secondo governo Conte e nel governo Draghi fu viceministra.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "gov-conte1",
+   "gov-conte2",
+   "gov-draghi"
+  ],
+  "camera": "https://storia.camera.it/deputato/laura-castelli-19860914",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
  }
 ]

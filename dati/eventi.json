@@ -1532,6 +1532,19 @@
  },
  {
   "anno": 2016,
+  "quando": "15 febbraio",
+  "titolo": "Donne e uomini nei Consigli regionali",
+  "testo": "La legge 20 fissa una regola per le elezioni regionali: in ogni lista i candidati dello stesso sesso non superano il 60 per cento. La prima firma è della senatrice Giuseppina Maturani.",
+  "donne": [
+   "maturani"
+  ],
+  "fonti": [
+   "gu-20-2016",
+   "cam-3297"
+  ]
+ },
+ {
+  "anno": 2016,
   "quando": "11 maggio",
   "titolo": "Le unioni civili",
   "testo": "La Camera approva in via definitiva la legge sulle unioni civili fra persone dello stesso sesso e sulle convivenze. La prima firma è di Monica Cirinnà.",
@@ -1611,10 +1624,25 @@
  },
  {
   "anno": 2017,
+  "quando": "30 novembre",
+  "titolo": "Proteggere chi segnala un illecito",
+  "testo": "La legge 179 tutela chi denuncia un reato o un’irregolarità nel posto di lavoro, pubblico o privato. La prima firmataria è la deputata Francesca Businarolo.",
+  "donne": [
+   "businarolo"
+  ],
+  "fonti": [
+   "gu-179-2017",
+   "cam-3365",
+   "fatto-whistle"
+  ]
+ },
+ {
+  "anno": 2017,
   "quando": "5 dicembre",
   "titolo": "Sappada passa al Friuli",
   "testo": "Una legge sposta il paese dal Veneto al Friuli-Venezia Giulia. Il testo unisce le proposte delle senatrici Isabella De Monte e Raffaela Bellot.",
   "donne": [
+   "de-monte",
    "bellot"
   ],
   "fonti": [
@@ -1704,6 +1732,20 @@
   "fonti": [
    "tre-cartabia",
    "fq-contri"
+  ]
+ },
+ {
+  "anno": 2021,
+  "quando": "5 novembre",
+  "titolo": "La legge sulla parità salariale",
+  "testo": "Le aziende con più di 50 dipendenti devono presentare un rapporto sulle paghe di donne e uomini. Alla Camera la relatrice è Chiara Gribaudo.",
+  "donne": [
+   "gribaudo"
+  ],
+  "fonti": [
+   "gu-162-2021",
+   "cam-522",
+   "sky-parita"
   ]
  },
  {

@@ -254,7 +254,9 @@
    "L’Italia vieta l’amianto",
    "Centosettantamila emendamenti",
    "Contro le dimissioni in bianco",
-   "In Aula con il camice da operaia"
+   "In Aula con il camice da operaia",
+   "Proteggere chi segnala un illecito",
+   "La legge sulla parità salariale"
   ],
   "gruppi": [
    {
@@ -369,7 +371,10 @@
      "fabbri-camilla": "Guidò la commissione sugli infortuni e lavorò alle norme sull’amianto.",
      "mura-romina": "Presiedette la commissione Lavoro della Camera.",
      "albanella": "Sindacalista, chiese la pensione anticipata per chi lavora in altezza.",
-     "nardi": "Presiedette la commissione Attività produttive."
+     "nardi": "Presiedette la commissione Attività produttive.",
+     "parente": "Propose un’inchiesta sullo sfruttamento e sulla sicurezza.",
+     "gribaudo": "Presiede la commissione d’inchiesta sulle condizioni di lavoro.",
+     "businarolo": "Protesse per legge chi segnala un illecito sul lavoro."
     }
    }
   ]
@@ -433,7 +438,9 @@
      "alfonzi": "Partecipò al movimento femminista e alla campagna per il divorzio.",
      "boschi": "Al governo ebbe le deleghe alle Pari opportunità e alle adozioni internazionali.",
      "manieri": "Propose un assegno di maternità e i congedi per i genitori.",
-     "dioguardi": "Propose una legge sui diritti di chi partorisce e del neonato."
+     "dioguardi": "Propose una legge sui diritti di chi partorisce e del neonato.",
+     "morani": "Fu relatrice della legge sul divorzio breve.",
+     "mangili": "Propose una legge sul cognome dei figli."
     }
    },
    {
@@ -506,7 +513,9 @@
      "murer": "Propose un comitato nazionale sulla violenza di genere.",
      "puglisi": "Presiedette la commissione d’inchiesta sul femminicidio.",
      "valente": "Dal 2019 presiedette la commissione sul femminicidio.",
-     "savino-sandra": "Propose di punire chi diffonde immagini intime senza consenso."
+     "savino-sandra": "Propose di punire chi diffonde immagini intime senza consenso.",
+     "maturani": "Propose il reato di matrimonio forzato.",
+     "orru": "Propose un tutor per le donne che escono dalla violenza."
     }
    },
    {
@@ -542,7 +551,9 @@
    "Un terzo dei posti nei consigli di amministrazione",
    "La giunta sarda annullata perché mancavano le donne",
    "La doppia preferenza",
-   "Nove candidate su ottantasei"
+   "Nove candidate su ottantasei",
+   "Donne e uomini nei Consigli regionali",
+   "La legge sulla parità salariale"
   ],
   "gruppi": [
    {
@@ -644,7 +655,10 @@
      "bugnano": "Propose la parità di accesso ai consigli di amministrazione.",
      "carlino": "Presentò un testo sull’immagine delle donne nella pubblicità.",
      "de-luca-anna-maria": "Propose di scrivere nell’articolo 51 della Costituzione l’accesso delle donne alle cariche elettive.",
-     "marzano": "Propose di valutare l’effetto delle leggi su donne e uomini."
+     "marzano": "Propose di valutare l’effetto delle leggi su donne e uomini.",
+     "gribaudo": "Fu relatrice della legge sulla parità salariale.",
+     "maturani": "Prima firmataria della legge sull’equilibrio nei consigli regionali.",
+     "zanoni": "Propose il bilancio di genere per Comuni e Regioni."
     }
    }
   ]
@@ -742,7 +756,8 @@
      "marzana": "Maestra, chiese più storia dell’arte alle superiori.",
      "manzi": "Alla Camera guida il suo gruppo nella commissione Cultura.",
      "coccia": "Propose maestri di educazione fisica alle elementari.",
-     "vezzali": "Propose l’insegnante di educazione motoria alle elementari."
+     "vezzali": "Propose l’insegnante di educazione motoria alle elementari.",
+     "ascani": "Fu viceministra dell’Istruzione."
     }
    },
    {
@@ -1021,7 +1036,9 @@
      "boldrini-paola": "Propose la legge sulla medicina di genere.",
      "padua": "Relatrice della legge sull’autismo.",
      "bignami": "Lavorò per il riconoscimento di chi cura un familiare.",
-     "lorefice": "Presiedette la commissione Affari sociali, anche negli anni del Covid."
+     "lorefice": "Presiedette la commissione Affari sociali, anche negli anni del Covid.",
+     "parente": "Presiedette la commissione Sanità del Senato negli anni del Covid.",
+     "zanoni": "Presentò uno dei testi confluiti nella legge sull’autismo."
     }
    },
    {
@@ -1160,7 +1177,10 @@
      "cirinna": "A Roma si occupò dei diritti degli animali.",
      "puppato": "Si oppose a un inceneritore e guidò una sezione del Wwf.",
      "fregolent": "Lavorò per l’assessorato all’Ambiente del Piemonte.",
-     "mannino": "Propose di vietare stoviglie e imballaggi non compostabili."
+     "mannino": "Propose di vietare stoviglie e imballaggi non compostabili.",
+     "de-pietro": "Propose un piano contro l’erosione e le frane in Liguria.",
+     "petraglia": "Presentò un testo per limitare il consumo di suolo.",
+     "mangili": "Propose un fondo per le bonifiche."
     }
    },
    {
@@ -1188,7 +1208,8 @@
      "bellot": "Propose il passaggio di Sappada al Friuli e aiuti alla montagna.",
      "iacono-maria": "Propose la legge sulle ferrovie turistiche.",
      "sanna-giovanna": "Da sindaca e da deputata si occupò dei paesi che si svuotano.",
-     "culotta": "A Pollina fece abbattere edifici abusivi."
+     "culotta": "A Pollina fece abbattere edifici abusivi.",
+     "de-monte": "Sindaca di montagna, chiese il passaggio di Sappada al Friuli."
     }
    }
   ]
@@ -1218,7 +1239,8 @@
    "La legge contro lo sfruttamento dei minori",
    "Madri in carcere con i figli piccoli",
    "Una donna alla Giustizia",
-   "La Corte costituzionale ha una presidente"
+   "La Corte costituzionale ha una presidente",
+   "Proteggere chi segnala un illecito"
   ],
   "gruppi": [
    {
@@ -1248,7 +1270,8 @@
      "santelli": "Fu vicepresidente della Commissione antimafia.",
      "capacchione": "Seguì da cronista i processi ai Casalesi e vive sotto scorta.",
      "albano": "Denunciò le infiltrazioni della ’ndrangheta a Bordighera.",
-     "scopelliti-rosanna": "Presiede la fondazione dedicata al magistrato Antonino Scopelliti."
+     "scopelliti-rosanna": "Presiede la fondazione dedicata al magistrato Antonino Scopelliti.",
+     "ricchiuti": "Propose un albo per chi amministra i beni confiscati."
     }
    },
    {
@@ -1298,7 +1321,9 @@
      "lussana": "Presiede il consiglio che governa i giudici tributari.",
      "della-monica": "Magistrata, propose norme contro lo sfruttamento del lavoro.",
      "amoddio": "Guidò la commissione sulla morte di Emanuele Scieri.",
-     "greco-maria-gaetana": "Avvocata, si batté per i tribunali soppressi nel 2012."
+     "greco-maria-gaetana": "Avvocata, si batté per i tribunali soppressi nel 2012.",
+     "chiavaroli": "Fu sottosegretaria alla Giustizia.",
+     "businarolo": "Presiedette la commissione Giustizia della Camera."
     }
    },
    {
@@ -1321,7 +1346,9 @@
      "zamparutti": "Fu nel comitato europeo che ispeziona le carceri.",
      "bernardini": "Presiede Nessuno tocchi Caino e guida le visite nelle carceri.",
      "poretti": "Chiese case famiglia per le detenute con figli piccoli.",
-     "fabbri-marilena": "Propose di scrivere in Costituzione i diritti delle vittime."
+     "fabbri-marilena": "Propose di scrivere in Costituzione i diritti delle vittime.",
+     "mussini": "Lavorò all’inchiesta sul Moby Prince.",
+     "petraglia": "Chiese l’inchiesta sul disastro del Moby Prince."
     }
    }
   ]
@@ -1381,7 +1408,8 @@
      "capecchi": "Propose di riconoscere l’obiezione di coscienza al servizio militare.",
      "mammone": "Intervenne sul controllo delle esportazioni di armi.",
      "giai": "In Argentina aiutò i perseguitati della dittatura a mettersi in salvo.",
-     "contini": "Da cooperante e poi da governatrice lavorò in Iraq fra il 2003 e il 2004."
+     "contini": "Da cooperante e poi da governatrice lavorò in Iraq fra il 2003 e il 2004.",
+     "spadoni-maria-edera": "Propose una riforma della cooperazione internazionale."
     }
    },
    {
@@ -1419,7 +1447,8 @@
      "centemero": "Presiedette la commissione sull’uguaglianza del Consiglio d’Europa.",
      "serracchiani": "Al Parlamento europeo lavorò su trasporti e turismo.",
      "picierno": "È stata eletta vicepresidente del Parlamento europeo.",
-     "gambaro": "Fu vicepresidente dell’assemblea del Consiglio d’Europa."
+     "gambaro": "Fu vicepresidente dell’assemblea del Consiglio d’Europa.",
+     "tinagli": "Guidò la commissione economica del Parlamento europeo."
     }
    },
    {
@@ -1437,7 +1466,8 @@
      "craxi": "Fu sottosegretaria agli Esteri e guidò la commissione Esteri e Difesa del Senato.",
      "trenta": "Lavorò in Iraq per il ministero degli Esteri.",
      "mogherini": "Fu ministra degli Esteri e guidò la politica estera europea.",
-     "nirenstein": "Fu vicepresidente della commissione Esteri."
+     "nirenstein": "Fu vicepresidente della commissione Esteri.",
+     "grande": "Presiedette la commissione Esteri della Camera."
     }
    }
   ]
@@ -1518,7 +1548,8 @@
      "faenzi": "Lavorò dieci anni nella commissione Agricoltura.",
      "bertuzzi": "Propose la Banca delle terre agricole per i giovani.",
      "incerti": "Capogruppo in commissione Agricoltura, firmò la proposta sul biologico.",
-     "lupo-loredana": "Propose una legge per la coltivazione della canapa."
+     "lupo-loredana": "Propose una legge per la coltivazione della canapa.",
+     "valentini": "Fu assessora all’Agricoltura nel Lazio."
     }
    }
   ]
@@ -1561,7 +1592,8 @@
    "Una donna a Palazzo Chigi",
    "Due presidenti di Regione nello stesso anno",
    "Tre sindache nei capoluoghi di regione",
-   "Liliana Segre senatrice a vita"
+   "Liliana Segre senatrice a vita",
+   "Donne e uomini nei Consigli regionali"
   ],
   "gruppi": [
    {
@@ -1575,7 +1607,9 @@
      "boldrini": "Presidente della Camera dal 2013 al 2018.",
      "pivetti": "Presidente della Camera dal 1994 al 1996.",
      "segre": "Nel 2022 guidò la prima seduta del Senato.",
-     "di-giorgi": "Fu vicepresidente del Senato."
+     "di-giorgi": "Fu vicepresidente del Senato.",
+     "spadoni-maria-edera": "Fu vicepresidente della Camera dal 2018 al 2022.",
+     "ascani": "Dal 2022 è vicepresidente della Camera."
     }
    },
    {
@@ -1587,7 +1621,10 @@
      "jervolino-russo": "Nel 1998 fu la prima ministra dell’Interno.",
      "kyenge": "Nel 2013 fu la prima ministra di origine africana.",
      "meloni": "Dal 2022 è presidente del Consiglio, la prima.",
-     "vezzali": "Fu sottosegretaria allo Sport."
+     "vezzali": "Fu sottosegretaria allo Sport.",
+     "castelli": "Fu viceministra dell’Economia.",
+     "nesci": "Fu sottosegretaria per il Sud.",
+     "liuzzi": "Fu sottosegretaria allo Sviluppo economico."
     }
    },
    {
@@ -1648,7 +1685,8 @@
      "gasparini": "Sindaca di Cinisello Balsamo.",
      "fabbri-marilena": "Sindaca di Sasso Marconi dal 1999 al 2009.",
      "culotta": "Sindaca di Pollina a 25 anni.",
-     "terrosi": "Dal 2021 è sindaca di Acquapendente."
+     "terrosi": "Dal 2021 è sindaca di Acquapendente.",
+     "de-monte": "Sindaca di Pontebba dal 2009 al 2014."
     }
    }
   ]

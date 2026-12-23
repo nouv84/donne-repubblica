@@ -10623,5 +10623,345 @@
   "titolo": "Produzione con metodo biologico, proposta di legge 290-B",
   "ente": "Camera dei deputati",
   "url": "https://documenti.camera.it/leg18/pdl/pdf/leg.18.pdl.camera.290-B.18PDL0143730.pdf"
+ },
+ "cam-demonte": {
+  "titolo": "Isabella De Monte, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-306379?tab=anagrafica"
+ },
+ "qs-parente": {
+  "titolo": "Annamaria Parente alla guida della commissione Sanità",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/governo-e-parlamento/lorefice-m-s-confermata-alla-presidenza-della-commissione-affari-sociali-alla-camera-al-senato-eletta-parente-iv-alla-guida-della-commissione-sanit/"
+ },
+ "sen-parente": {
+  "titolo": "Relazione di Annamaria Parente sulle politiche del lavoro, 13 luglio 2015",
+  "ente": "Senatori del Partito Democratico",
+  "url": "https://senatoripd.it/wp-content/uploads/16f312e8-c442-465e-af1e-7a29aa9abdb6"
+ },
+ "ance-zanoni": {
+  "titolo": "L’equilibrio dei bilanci delle Regioni e degli enti locali, esame al Senato",
+  "ente": "Ance",
+  "url": "https://ance.it/2016/05/ddl-sull-equilibrio-dei-bilanci-delle-regioni-e-degli-enti-locali-avviato-l-esame-al-senato/?print=pdf"
+ },
+ "reggio-mussini": {
+  "titolo": "Moby Prince, parla l’ex senatrice Maria Mussini",
+  "ente": "Reggionline",
+  "url": "https://www.reggionline.com/sul-disastro-del-moby-prince-si-intrecciarono-incompetenze-omerta-video/"
+ },
+ "blitz-mangili": {
+  "titolo": "Il Senato respinge le dimissioni di Giovanna Mangili",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/m5s-giovanna-mangili-respinte-dimissioni-motivazioni-lacunose-1521030/"
+ },
+ "giorno-ricchiuti": {
+  "titolo": "Operazione Infinito, quindici anni dopo",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/monza-brianza/cronaca/operazione-infinito-15-anni-dopo-62079788"
+ },
+ "gr-valentini": {
+  "titolo": "La guida di Roma e del Lazio 2010, rassegna stampa",
+  "ente": "Gambero Rosso",
+  "url": "https://med.gamberorosso.it/media/2009/09/232696.pdf"
+ },
+ "blitz-depietro": {
+  "titolo": "Cristina De Pietro passa al gruppo misto",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/senato-cristina-de-pietro-lascia-il-gruppo-m5s-e-passa-al-misto-e-la-15esima-1994030/"
+ },
+ "sc-orru": {
+  "titolo": "Violenza sulle donne: tutor e contributo economico per tre mesi",
+  "ente": "Studio Cataldi",
+  "url": "https://www.studiocataldi.it/articoli/25050-violenza-donne-tutor-e-contributo-economico-per-3-mesi.asp"
+ },
+ "gu-20-2016": {
+  "titolo": "Legge 15 febbraio 2016, n. 20",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2016/02/25/16G00028/sg"
+ },
+ "cam-3297": {
+  "titolo": "Equilibrio fra donne e uomini nei consigli regionali, atto 3297",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3297"
+ },
+ "gu-179-2017": {
+  "titolo": "Legge 30 novembre 2017, n. 179",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2017/12/14/17G00193/sg"
+ },
+ "cam-3365": {
+  "titolo": "Tutela di chi segnala reati o irregolarità, atto 3365",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg17/126?pdl=3365"
+ },
+ "fatto-whistle": {
+  "titolo": "Whistleblowing, via libera definitivo della Camera",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2017/11/15/whistleblowing-via-libera-definitivo-della-camera-e-legge/"
+ },
+ "gu-162-2021": {
+  "titolo": "Legge 5 novembre 2021, n. 162",
+  "ente": "Gazzetta Ufficiale",
+  "url": "https://www.gazzettaufficiale.it/eli/id/2021/11/18/21G00175/sg"
+ },
+ "cam-522": {
+  "titolo": "Divario fra le retribuzioni di donne e uomini, atti 522 e abbinati",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/leg18/126?tab=&leg=18&idDocumento=522"
+ },
+ "sky-parita": {
+  "titolo": "Parità salariale, il testo è legge",
+  "ente": "Sky TG24",
+  "url": "https://tg24.sky.it/politica/2021/10/27/parita-salariale-legge"
+ },
+ "cam-gribaudo": {
+  "titolo": "Chiara Gribaudo, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-306008?tab=anagrafica"
+ },
+ "qn-vice2018": {
+  "titolo": "Camera, i quattro vicepresidenti",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/politica/vicepresidenti-camera-31af3b47"
+ },
+ "corcom-liuzzi": {
+  "titolo": "Mise, le Comunicazioni a Mirella Liuzzi?",
+  "ente": "CorCom",
+  "url": "https://www.corrierecomunicazioni.it/telco/mise-mirella-liuzzi-nuovo-sottosegretario-alle-comunicazioni"
+ },
+ "luiss-ascani": {
+  "titolo": "Anna Ascani, profilo",
+  "ente": "Luiss, scuola di giornalismo",
+  "url": "https://giornalismo.luiss.it/en/faculty/anna-ascani/"
+ },
+ "cam-ascani": {
+  "titolo": "Anna Ascani, scheda della deputata",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-305704?tab=anagrafica"
+ },
+ "bruegel-tinagli": {
+  "titolo": "Irene Tinagli, profilo",
+  "ente": "Bruegel",
+  "url": "https://www.bruegel.org/people/irene-tinagli"
+ },
+ "bocconi-tinagli": {
+  "titolo": "La politica? Un percorso sfidante",
+  "ente": "Università Bocconi",
+  "url": "https://www.unibocconi.it/it/news/la-politica-un-percorso-sfidante"
+ },
+ "eunews-tinagli": {
+  "titolo": "Irene Tinagli confermata alla commissione Affari economici",
+  "ente": "Eunews",
+  "url": "https://www.eunews.it/2022/01/24/tinagli-confermata-presidente-commissione-affari-economici/"
+ },
+ "cam-ruocco": {
+  "titolo": "Commissione d’inchiesta sulle banche, sedute del 15 aprile 2020",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg18/resoconti/commissioni/bollettini/pdf/2020/04/15/leg.18.bol0348.data20200415.com75.pdf"
+ },
+ "esteri-grande": {
+  "titolo": "Il ministro degli Esteri riceve la commissione della Camera",
+  "ente": "Ministero degli Affari Esteri",
+  "url": "https://www.esteri.it/en/sala_stampa/archivionotizie/comunicati/2018/10/riunione-del-ministro-moavero-milanesi-con-una-delegazione-di-parlamentari-della-commissione-affari-esteri-della-camera-dei-deputati/"
+ },
+ "cv-grande": {
+  "titolo": "Curriculum di Marta Grande",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/EUROPEE_20240609/Candidati/CI03/546641/1725251/18795_546641_1725251_marta_grande_20240530_cv.pdf"
+ },
+ "cv-nesci": {
+  "titolo": "Curriculum di Dalila Nesci",
+  "ente": "Ministero dell’Interno",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/POLITICHE_20220925/CAMERA_ITALIA_20220925/candidati/CI23/CU2314/1354777/6505_1354777_dalila_nesci_25092022_cv.pdf"
+ },
+ "blitz-morani": {
+  "titolo": "Dopo il divorzio breve, gli accordi prematrimoniali",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/accordo-prematrimoniale-dopo-il-divorzio-breve-nuova-sfida-laica-pd-fi-2167843"
+ },
+ "ddl-43447": {
+  "titolo": "Zona franca in Friuli-Venezia Giulia, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/43447"
+ },
+ "senato-29082": {
+  "titolo": "Isabella De Monte, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29082"
+ },
+ "ddl-52081": {
+  "titolo": "Parità retributiva fra donne e uomini, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/52081"
+ },
+ "ddl-39305": {
+  "titolo": "Commissione d’inchiesta sulle condizioni di lavoro, proposta",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/39305"
+ },
+ "senato-29157": {
+  "titolo": "Annamaria Parente, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29157"
+ },
+ "ddl-43914": {
+  "titolo": "La figura del musicoterapeuta, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/43914"
+ },
+ "ddl-44912": {
+  "titolo": "La gestione dei siti culturali, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44912"
+ },
+ "senato-29199": {
+  "titolo": "Federica Chiavaroli, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29199"
+ },
+ "ddl-27787": {
+  "titolo": "Commissione d’inchiesta sul Moby Prince, proposta",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/27787"
+ },
+ "ddl-41285": {
+  "titolo": "Consumo di suolo, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41285"
+ },
+ "ddl-47198": {
+  "titolo": "Fondi per la ricerca in memoria di Regeni e Solesin, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47198"
+ },
+ "senato-29160": {
+  "titolo": "Alessia Petraglia, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29160"
+ },
+ "ddl-45834": {
+  "titolo": "Disturbi dello spettro autistico, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/45834"
+ },
+ "ddl-48310": {
+  "titolo": "Il bilancio di genere degli enti territoriali, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/48310"
+ },
+ "senato-29195": {
+  "titolo": "Magda Angela Zanoni, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29195"
+ },
+ "ddl-47840": {
+  "titolo": "Riforma del codice e del processo penale, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47840"
+ },
+ "ddl-47913": {
+  "titolo": "Commissione d’inchiesta sulle banche, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47913"
+ },
+ "senato-29146": {
+  "titolo": "Maria Mussini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29146"
+ },
+ "ddl-44126": {
+  "titolo": "Il cognome dei figli, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44126"
+ },
+ "ddl-46880": {
+  "titolo": "Fondo per le passività ambientali, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46880"
+ },
+ "senato-29127": {
+  "titolo": "Giovanna Mangili, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29127"
+ },
+ "ddl-43660": {
+  "titolo": "Albo degli amministratori dei beni confiscati, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/43660"
+ },
+ "ddl-44085": {
+  "titolo": "Modifiche al codice antimafia, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/44085"
+ },
+ "ddl-47608": {
+  "titolo": "Cause temerarie contro i giornalisti, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47608"
+ },
+ "senato-29167": {
+  "titolo": "Lucrezia Ricchiuti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29167"
+ },
+ "ddl-41426": {
+  "titolo": "Botteghe storiche e antichi mestieri, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41426"
+ },
+ "ddl-41495": {
+  "titolo": "Il Corpo dei vigili del fuoco, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/41495"
+ },
+ "ddl-46150": {
+  "titolo": "I dialetti, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46150"
+ },
+ "ddl-46524": {
+  "titolo": "La pesca dilettantistica in mare, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46524"
+ },
+ "senato-29200": {
+  "titolo": "Daniela Valentini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29200"
+ },
+ "ddl-47671": {
+  "titolo": "Prevenzione e contrasto dei matrimoni forzati, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47671"
+ },
+ "senato-29134": {
+  "titolo": "Giuseppina Maturani, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29134"
+ },
+ "ddl-48006": {
+  "titolo": "Erosione costiera e dissesto in Liguria, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/48006"
+ },
+ "ddl-47652": {
+  "titolo": "Il teatro Carlo Felice di Genova, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/47652"
+ },
+ "ddl-46384": {
+  "titolo": "Gli sprechi alimentari, disegno di legge",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/ddl/46384"
+ },
+ "senato-29083": {
+  "titolo": "Cristina De Pietro, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29083"
+ },
+ "senato-29150": {
+  "titolo": "Pamela Giacoma Giovanna Orrù, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29150"
  }
 }
