@@ -16833,5 +16833,660 @@
   "titolo": "Accesso ai corsi di laurea in medicina, disegno di legge",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/ddl/57618"
+ },
+ "cam-19-albano-lucia": {
+  "titolo": "Lucia Albano, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-308421?tab=attivita_svolta"
+ },
+ "cam-18-albano-lucia": {
+  "titolo": "Lucia Albano, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-308421?tab=attivita_svolta"
+ },
+ "opo-albano-lucia": {
+  "titolo": "Lucia Albano, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/lucia-albano-1965-02-11"
+ },
+ "cam-19-andreuzza": {
+  "titolo": "Giorgia Andreuzza, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307686?tab=attivita_svolta"
+ },
+ "cam-18-andreuzza": {
+  "titolo": "Giorgia Andreuzza, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307686?tab=attivita_svolta"
+ },
+ "opo-andreuzza": {
+  "titolo": "Giorgia Andreuzza, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/giorgia-andreuzza-1973-12-11"
+ },
+ "cam-19-ascari": {
+  "titolo": "Stefania Ascari, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307302?tab=attivita_svolta"
+ },
+ "cam-18-ascari": {
+  "titolo": "Stefania Ascari, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307302?tab=attivita_svolta"
+ },
+ "opo-ascari": {
+  "titolo": "Stefania Ascari, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/stefania-ascari-1980-03-03"
+ },
+ "cam-19-baldino": {
+  "titolo": "Vittoria Baldino, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307435?tab=attivita_svolta"
+ },
+ "cam-18-baldino": {
+  "titolo": "Vittoria Baldino, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307435?tab=attivita_svolta"
+ },
+ "opo-baldino": {
+  "titolo": "Vittoria Baldino, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/vittoria-baldino-1988-05-28"
+ },
+ "cam-19-barzotti": {
+  "titolo": "Valentina Barzotti, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-308001?tab=attivita_svolta"
+ },
+ "cam-18-barzotti": {
+  "titolo": "Valentina Barzotti, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-308001?tab=attivita_svolta"
+ },
+ "opo-barzotti": {
+  "titolo": "Valentina Barzotti, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/valentina-barzotti-1986-02-05"
+ },
+ "temi-l106": {
+  "titolo": "Conservazione del posto di lavoro per i lavoratori con malattie oncologiche: l’iter",
+  "ente": "Camera dei deputati, Servizio studi",
+  "url": "https://temi.camera.it/leg19/provvedimento/a-c-nuovo-t-u-153-202-844-1104-1128-1395-a-r-conservazione-del-posto-di-lavoro-e-permessi-retribuiti-per-lavoratori-affetti-da-malattie-oncologiche-invalidanti-e-croniche.html"
+ },
+ "cam-19-bellucci": {
+  "titolo": "Maria Teresa Bellucci, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307426?tab=attivita_svolta"
+ },
+ "cam-18-bellucci": {
+  "titolo": "Maria Teresa Bellucci, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307426?tab=attivita_svolta"
+ },
+ "opo-bellucci": {
+  "titolo": "Maria Teresa Bellucci, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/maria-teresa-bellucci-1972-07-19"
+ },
+ "cam-19-bisa": {
+  "titolo": "Ingrid Bisa, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307689?tab=attivita_svolta"
+ },
+ "cam-18-bisa": {
+  "titolo": "Ingrid Bisa, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307689?tab=attivita_svolta"
+ },
+ "opo-bisa": {
+  "titolo": "Ingrid Bisa, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/ingrid-bisa-1978-01-10"
+ },
+ "cam-19-bordonali": {
+  "titolo": "Simona Bordonali, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307601?tab=attivita_svolta"
+ },
+ "cam-18-bordonali": {
+  "titolo": "Simona Bordonali, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307601?tab=attivita_svolta"
+ },
+ "opo-bordonali": {
+  "titolo": "Simona Bordonali, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/simona-bordonali-1971-08-01"
+ },
+ "cam-19-caretta": {
+  "titolo": "Maria Cristina Caretta, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307573?tab=attivita_svolta"
+ },
+ "cam-18-caretta": {
+  "titolo": "Maria Cristina Caretta, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307573?tab=attivita_svolta"
+ },
+ "opo-caretta": {
+  "titolo": "Maria Cristina Caretta, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/maria-cristina-caretta-1964-01-11"
+ },
+ "cam-19-cattoi-vanessa": {
+  "titolo": "Vanessa Cattoi, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307716?tab=attivita_svolta"
+ },
+ "cam-18-cattoi-vanessa": {
+  "titolo": "Vanessa Cattoi, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307716?tab=attivita_svolta"
+ },
+ "opo-cattoi-vanessa": {
+  "titolo": "Vanessa Cattoi, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/vanessa-cattoi-1980-07-12"
+ },
+ "cam-19-cavandoli": {
+  "titolo": "Laura Cavandoli, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307285?tab=attivita_svolta"
+ },
+ "cam-18-cavandoli": {
+  "titolo": "Laura Cavandoli, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307285?tab=attivita_svolta"
+ },
+ "opo-cavandoli": {
+  "titolo": "Laura Cavandoli, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/laura-cavandoli-1971-12-15-2"
+ },
+ "cam-19-ciaburro": {
+  "titolo": "Monica Ciaburro, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307511?tab=attivita_svolta"
+ },
+ "cam-18-ciaburro": {
+  "titolo": "Monica Ciaburro, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307511?tab=attivita_svolta"
+ },
+ "opo-ciaburro": {
+  "titolo": "Monica Ciaburro, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/monica-ciaburro-1970-04-12-2"
+ },
+ "cam-19-di-lauro": {
+  "titolo": "Carmen Di Lauro, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307210?tab=attivita_svolta"
+ },
+ "cam-18-di-lauro": {
+  "titolo": "Carmen Di Lauro, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307210?tab=attivita_svolta"
+ },
+ "tic-dilauro": {
+  "titolo": "Psicologo professionale nelle scuole: cosa prevede la proposta di legge",
+  "ente": "TiConsiglio",
+  "url": "https://www.ticonsiglio.com/psicologo-professionale-scuole/"
+ },
+ "cam-19-d-orso": {
+  "titolo": "Valentina D’Orso, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307388?tab=attivita_svolta"
+ },
+ "cam-18-d-orso": {
+  "titolo": "Valentina D’Orso, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307388?tab=attivita_svolta"
+ },
+ "tds-pedagogisti": {
+  "titolo": "Pedagogisti ed educatori socio-pedagogici vicini al traguardo",
+  "ente": "La Tecnica della Scuola",
+  "url": "https://www.tecnicadellascuola.it/pedagogisti-ed-educatori-socio-pedagogici-vicini-al-traguardo"
+ },
+ "cam-19-fascina": {
+  "titolo": "Marta Fascina, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307185?tab=attivita_svolta"
+ },
+ "cam-18-fascina": {
+  "titolo": "Marta Fascina, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307185?tab=attivita_svolta"
+ },
+ "opo-fascina": {
+  "titolo": "Marta Fascina, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/marta-antonia-fascina-1990-01-09-2"
+ },
+ "cam-19-ferro": {
+  "titolo": "Wanda Ferro, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307567?tab=attivita_svolta"
+ },
+ "cam-18-ferro": {
+  "titolo": "Wanda Ferro, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307567?tab=attivita_svolta"
+ },
+ "opo-ferro": {
+  "titolo": "Wanda Ferro, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/wanda-ferro-1968-03-24"
+ },
+ "qn-ferro": {
+  "titolo": "La partita calabrese: Wanda Ferro",
+  "ente": "Quotidiano Nazionale",
+  "url": "https://www.quotidiano.net/politica/la-partita-calabrese-ferro-sostiene-c8810bbf"
+ },
+ "blitz-ferro": {
+  "titolo": "Regionali Calabria, Wanda Ferro è la candidata di Forza Italia",
+  "ente": "Blitz quotidiano",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/regionali-calabria-wanda-ferro-e-la-candidata-di-forza-italia-1988357"
+ },
+ "cam-19-fontana-ilaria": {
+  "titolo": "Ilaria Fontana, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307459?tab=attivita_svolta"
+ },
+ "cam-18-fontana-ilaria": {
+  "titolo": "Ilaria Fontana, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307459?tab=attivita_svolta"
+ },
+ "opo-fontana-ilaria": {
+  "titolo": "Ilaria Fontana, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/ilaria-fontana-1984-06-26"
+ },
+ "cam-19-frassini": {
+  "titolo": "Rebecca Frassini, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307630?tab=attivita_svolta"
+ },
+ "cam-18-frassini": {
+  "titolo": "Rebecca Frassini, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307630?tab=attivita_svolta"
+ },
+ "opo-frassini": {
+  "titolo": "Rebecca Frassini, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/rebecca-frassini-1988-11-24"
+ },
+ "cam-19-gava": {
+  "titolo": "Vannia Gava, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307138?tab=attivita_svolta"
+ },
+ "cam-18-gava": {
+  "titolo": "Vannia Gava, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307138?tab=attivita_svolta"
+ },
+ "opo-gava": {
+  "titolo": "Vannia Gava, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/vannia-gava-1974-06-30-2"
+ },
+ "cam-19-giuliano": {
+  "titolo": "Carla Giuliano, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307370?tab=attivita_svolta"
+ },
+ "cam-18-giuliano": {
+  "titolo": "Carla Giuliano, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307370?tab=attivita_svolta"
+ },
+ "opo-giuliano": {
+  "titolo": "Carla Giuliano, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/carla-giuliano-1983-04-02"
+ },
+ "cam-19-latini": {
+  "titolo": "Giorgia Latini, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307173?tab=attivita_svolta"
+ },
+ "cam-18-latini": {
+  "titolo": "Giorgia Latini, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307173?tab=attivita_svolta"
+ },
+ "opo-latini": {
+  "titolo": "Giorgia Latini, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/giorgia-latini-1980-04-18-2"
+ },
+ "rdc-latini-unesco": {
+  "titolo": "Giorgia Latini: «Avviai la candidatura»",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/marche/cronaca/giorgia-latini-lega-avviai-la-f0afdfe0"
+ },
+ "rdc-giunta-marche-2020": {
+  "titolo": "Giunta Marche 2020, Acquaroli ufficializza i suoi assessori",
+  "ente": "il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/politica/giunta-marche-assessori-5b15bd44"
+ },
+ "cam-19-lazzarini": {
+  "titolo": "Arianna Lazzarini, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307570?tab=attivita_svolta"
+ },
+ "cam-18-lazzarini": {
+  "titolo": "Arianna Lazzarini, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307570?tab=attivita_svolta"
+ },
+ "opo-lazzarini": {
+  "titolo": "Arianna Lazzarini, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/arianna-lazzarini-1976-03-06"
+ },
+ "qs-lazzarini": {
+  "titolo": "Cefalea cronica: presto il riconoscimento come malattia sociale",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/?p=73428"
+ },
+ "cam-19-lucaselli": {
+  "titolo": "Ylenja Lucaselli, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307340?tab=attivita_svolta"
+ },
+ "cam-18-lucaselli": {
+  "titolo": "Ylenja Lucaselli, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307340?tab=attivita_svolta"
+ },
+ "opo-lucaselli": {
+  "titolo": "Ylenja Lucaselli, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/ylenja-lucaselli-1976-04-22-2"
+ },
+ "cam-19-mantovani-lucrezia": {
+  "titolo": "Lucrezia Maria Benedetta Mantovani, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-308101?tab=attivita_svolta"
+ },
+ "cam-18-mantovani-lucrezia": {
+  "titolo": "Lucrezia Maria Benedetta Mantovani, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-308101?tab=attivita_svolta"
+ },
+ "opo-mantovani-lucrezia": {
+  "titolo": "Lucrezia Maria Benedetta Mantovani, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/lucrezia-maria-benedetta-mantovani-1984-05-20"
+ },
+ "cam-19-marrocco": {
+  "titolo": "Patrizia Marrocco, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307466?tab=attivita_svolta"
+ },
+ "cam-18-marrocco": {
+  "titolo": "Patrizia Marrocco, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307466?tab=attivita_svolta"
+ },
+ "opo-marrocco": {
+  "titolo": "Patrizia Marrocco, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/patrizia-marrocco-1977-03-21-2"
+ },
+ "fq-oblio": {
+  "titolo": "Perché serve la legge sull’oblio oncologico",
+  "ente": "Il Fatto Quotidiano",
+  "url": "https://www.ilfattoquotidiano.it/2023/06/27/stop-alle-discriminazioni-nellaccesso-a-prestiti-assicurazioni-concorsi-e-adozioni-perche-serve-la-legge-sulloblio-oncologico/7205893/"
+ },
+ "cam-19-mazzetti": {
+  "titolo": "Erica Mazzetti, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307248?tab=attivita_svolta"
+ },
+ "cam-18-mazzetti": {
+  "titolo": "Erica Mazzetti, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307248?tab=attivita_svolta"
+ },
+ "opo-mazzetti": {
+  "titolo": "Erica Mazzetti, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/erica-mazzetti-1977-05-31"
+ },
+ "cam-19-montaruli": {
+  "titolo": "Augusta Montaruli, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307464?tab=attivita_svolta"
+ },
+ "cam-18-montaruli": {
+  "titolo": "Augusta Montaruli, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307464?tab=attivita_svolta"
+ },
+ "opo-montaruli": {
+  "titolo": "Augusta Montaruli, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/augusta-montaruli-1983-09-14"
+ },
+ "post-montaruli": {
+  "titolo": "Perché Montaruli si è dimessa da sottosegretaria",
+  "ente": "Il Post",
+  "url": "https://www.ilpost.it/2023/02/18/augusta-montaruli-peculato-dimissioni-sottosegretaria/"
+ },
+ "gno-gorla": {
+  "titolo": "Il Giorno del ricordo dei piccoli martiri di Gorla",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/milano/politica/giornata-martiri-gorla-aqdtk9fs"
+ },
+ "cam-19-orrico": {
+  "titolo": "Anna Laura Orrico, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307564?tab=attivita_svolta"
+ },
+ "cam-18-orrico": {
+  "titolo": "Anna Laura Orrico, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307564?tab=attivita_svolta"
+ },
+ "opo-orrico": {
+  "titolo": "Anna Laura Orrico, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/anna-laura-orrico-1980-12-29-2"
+ },
+ "fsa-orrico": {
+  "titolo": "Le nuove sottosegretarie alla cultura: Orrico e Bonaccorsi",
+  "ente": "Finestre sull’Arte",
+  "url": "https://www.finestresullarte.info/politica/anna-laura-orrico-lorenza-bonaccorsi-nuove-sottosegretarie-cultura"
+ },
+ "cam-19-prestipino": {
+  "titolo": "Patrizia Prestipino, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307430?tab=attivita_svolta"
+ },
+ "cam-18-prestipino": {
+  "titolo": "Patrizia Prestipino, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307430?tab=attivita_svolta"
+ },
+ "opo-prestipino": {
+  "titolo": "Patrizia Prestipino, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/patrizia-prestipino-1963-09-16"
+ },
+ "cam-19-raffa": {
+  "titolo": "Angela Raffa, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307406?tab=attivita_svolta"
+ },
+ "cam-18-raffa": {
+  "titolo": "Angela Raffa, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307406?tab=attivita_svolta"
+ },
+ "opo-raffa": {
+  "titolo": "Angela Raffa, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/angela-raffa-1993-01-26-2"
+ },
+ "cam-19-rossello": {
+  "titolo": "Cristina Rossello, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307678?tab=attivita_svolta"
+ },
+ "cam-18-rossello": {
+  "titolo": "Cristina Rossello, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307678?tab=attivita_svolta"
+ },
+ "opo-rossello": {
+  "titolo": "Cristina Rossello, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/cristina-rossello-1961-12-24"
+ },
+ "cam-19-ruffino": {
+  "titolo": "Daniela Ruffino, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307478?tab=attivita_svolta"
+ },
+ "cam-18-ruffino": {
+  "titolo": "Daniela Ruffino, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307478?tab=attivita_svolta"
+ },
+ "opo-ruffino": {
+  "titolo": "Daniela Ruffino, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/daniela-ruffino-1959-02-07"
+ },
+ "cam-19-saccani-jotti": {
+  "titolo": "Gloria Saccani Jotti, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307659?tab=attivita_svolta"
+ },
+ "cam-18-saccani-jotti": {
+  "titolo": "Gloria Saccani Jotti, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307659?tab=attivita_svolta"
+ },
+ "unipr-saccani": {
+  "titolo": "Gloria Saccani, pagina della docente",
+  "ente": "Università di Parma",
+  "url": "https://personale.unipr.it/en/ugovdocenti/person/18933"
+ },
+ "dom-saccani": {
+  "titolo": "Chi è Gloria Saccani Jotti",
+  "ente": "Domani",
+  "url": "https://www.editorialedomani.it/politica/italia/chi-e-gloria-saccani-jotti-ministra-universita-governo-meloni-jm0jihaf"
+ },
+ "cam-19-scutella": {
+  "titolo": "Elisa Scutellà, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307722?tab=attivita_svolta"
+ },
+ "cam-18-scutella": {
+  "titolo": "Elisa Scutellà, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307722?tab=attivita_svolta"
+ },
+ "opo-scutella": {
+  "titolo": "Elisa Scutellà, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/elisa-scutella-1987-10-31"
+ },
+ "cam-19-silvestri-rachele": {
+  "titolo": "Rachele Silvestri, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307175?tab=attivita_svolta"
+ },
+ "cam-18-silvestri-rachele": {
+  "titolo": "Rachele Silvestri, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307175?tab=attivita_svolta"
+ },
+ "opo-silvestri-rachele": {
+  "titolo": "Rachele Silvestri, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/rachele-silvestri-1986-08-30"
+ },
+ "cam-19-siracusano": {
+  "titolo": "Matilde Siracusano, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307402?tab=attivita_svolta"
+ },
+ "cam-18-siracusano": {
+  "titolo": "Matilde Siracusano, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307402?tab=attivita_svolta"
+ },
+ "opo-siracusano": {
+  "titolo": "Matilde Siracusano, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/matilde-siracusano-1985-04-26-2"
+ },
+ "ls-messina": {
+  "titolo": "Cento milioni e un commissario per la baraccopoli di Messina",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/cento-milioni-e-un-commissario-per-la-baraccopoli-di-messina/"
+ },
+ "cam-19-sportiello": {
+  "titolo": "Gilda Sportiello, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307202?tab=attivita_svolta"
+ },
+ "cam-18-sportiello": {
+  "titolo": "Gilda Sportiello, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307202?tab=attivita_svolta"
+ },
+ "opo-sportiello": {
+  "titolo": "Gilda Sportiello, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/gilda-sportiello-1987-02-19-2"
+ },
+ "avv-sportiello": {
+  "titolo": "Gilda Sportiello prima deputata ad allattare in Aula",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/gilda-sportiello-prima-deputata-ad-allattare-in-aula-giorno-storico_67589"
+ },
+ "cam-19-torto": {
+  "titolo": "Daniela Torto, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307234?tab=attivita_svolta"
+ },
+ "cam-18-torto": {
+  "titolo": "Daniela Torto, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307234?tab=attivita_svolta"
+ },
+ "opo-torto": {
+  "titolo": "Daniela Torto, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/daniela-torto-1985-08-18"
+ },
+ "cam-19-varchi": {
+  "titolo": "Maria Carolina Varchi, scheda della XIX legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/19-307400?tab=attivita_svolta"
+ },
+ "cam-18-varchi": {
+  "titolo": "Maria Carolina Varchi, scheda della XVIII legislatura",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco/18-307400?tab=attivita_svolta"
+ },
+ "opo-varchi": {
+  "titolo": "Maria Carolina Varchi, incarichi e attività",
+  "ente": "Openpolis, OpenParlamento",
+  "url": "https://parlamento19.openpolis.it/persone/maria-carolina-varchi-1983-10-14-2"
+ },
+ "avv-varchi": {
+  "titolo": "Utero in affitto come reato universale, primo sì in commissione",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/politica/utero-in-affitto-come-reato-universale-primo-si-in-commissione_67457"
  }
 }

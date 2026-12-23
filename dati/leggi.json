@@ -6767,6 +6767,11 @@
      "donna": "pini",
      "anno": 2018,
      "url": "https://storia.camera.it/documenti/progetti-legge/20180807-1109-pini-ed-altri-disposizioni-7"
+    },
+    {
+     "donna": "lazzarini",
+     "anno": 2018,
+     "url": "https://www.camera.it/deputati/elenco/18-307570?tab=attivita_svolta"
     }
    ]
   },
@@ -6922,6 +6927,20 @@
    ]
   },
   {
+   "id": "2021-175",
+   "anno": 2021,
+   "numero": 175,
+   "titolo": "Disposizioni per la cura delle malattie rare e per il sostegno della ricerca e della produzione dei farmaci orfani",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-11-10;175",
+   "proposte": [
+    {
+     "donna": "bellucci",
+     "anno": 2019,
+     "url": "https://www.camera.it/deputati/elenco/18-307426?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2021-220",
    "anno": 2021,
    "numero": 220,
@@ -7064,6 +7083,20 @@
    ]
   },
   {
+   "id": "2023-53",
+   "anno": 2023,
+   "numero": 53,
+   "titolo": "Istituzione di una Commissione parlamentare di inchiesta sulle attività illecite connesse al ciclo dei rifiuti e su altri illeciti ambientali e agroalimentari",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-05-10;53",
+   "proposte": [
+    {
+     "donna": "fontana-ilaria",
+     "anno": 2022,
+     "url": "https://www.camera.it/deputati/elenco/19-307459?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2023-76",
    "anno": 2023,
    "numero": 76,
@@ -7155,6 +7188,44 @@
    ]
   },
   {
+   "id": "2023-193",
+   "anno": 2023,
+   "numero": 193,
+   "titolo": "Disposizioni per la prevenzione delle discriminazioni e la tutela dei diritti delle persone che sono state affette da malattie oncologiche",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-07;193",
+   "proposte": [
+    {
+     "donna": "marrocco",
+     "anno": 2022,
+     "url": "https://www.camera.it/deputati/elenco/19-307466?tab=attivita_svolta"
+    },
+    {
+     "donna": "sportiello",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-307202?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
+   "id": "2024-55",
+   "anno": 2024,
+   "numero": 55,
+   "titolo": "Disposizioni in materia di ordinamento delle professioni pedagogiche ed educative e istituzione dei relativi albi professionali",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-04-15;55",
+   "proposte": [
+    {
+     "donna": "d-orso",
+     "anno": 2022,
+     "url": "https://www.camera.it/deputati/elenco/19-307388?tab=attivita_svolta"
+    },
+    {
+     "donna": "varchi",
+     "anno": 2022,
+     "url": "https://www.camera.it/deputati/elenco/19-307400?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2024-80",
    "anno": 2024,
    "numero": 80,
@@ -7164,6 +7235,48 @@
     {
      "donna": "malpezzi",
      "url": "https://dati.senato.it/ddl/58058"
+    }
+   ]
+  },
+  {
+   "id": "2024-142",
+   "anno": 2024,
+   "numero": 142,
+   "titolo": "Disposizioni in favore dell’Associazione Arena Sferisterio – Teatro di tradizione, per l’organizzazione del Macerata Opera Festival",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-09-24;142",
+   "proposte": [
+    {
+     "donna": "latini",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-307173?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
+   "id": "2024-169",
+   "anno": 2024,
+   "numero": 169,
+   "titolo": "Modifica all’articolo 12 della legge 19 febbraio 2004, n. 40, in materia di perseguibilità del reato di surrogazione di maternità commesso all’estero da cittadino italiano",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-11-04;169",
+   "proposte": [
+    {
+     "donna": "varchi",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-307400?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
+   "id": "2025-11",
+   "anno": 2025,
+   "numero": 11,
+   "titolo": "Istituzione del Parco ambientale per lo sviluppo sostenibile della laguna di Orbetello",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-01-24;11",
+   "proposte": [
+    {
+     "donna": "fontana-ilaria",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-307459?tab=attivita_svolta"
     }
    ]
   },
@@ -7243,6 +7356,20 @@
    ]
   },
   {
+   "id": "2025-106",
+   "anno": 2025,
+   "numero": 106,
+   "titolo": "Disposizioni concernenti la conservazione del posto di lavoro e i permessi retribuiti per esami e cure mediche in favore dei lavoratori affetti da malattie oncologiche, invalidanti e croniche",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-07-18;106",
+   "proposte": [
+    {
+     "donna": "barzotti",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-308001?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
    "id": "2026-35",
    "anno": 2026,
    "numero": 35,
@@ -7252,6 +7379,20 @@
     {
      "donna": "bongiorno",
      "url": "https://dati.senato.it/ddl/58982"
+    }
+   ]
+  },
+  {
+   "id": "2026-85",
+   "anno": 2026,
+   "numero": 85,
+   "titolo": "Istituzione del Giorno del ricordo dei piccoli martiri della strage di Gorla e delle piccole vittime di tutte le guerre",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-05-06;85",
+   "proposte": [
+    {
+     "donna": "montaruli",
+     "anno": 2023,
+     "url": "https://www.camera.it/deputati/elenco/19-307464?tab=attivita_svolta"
     }
    ]
   },
@@ -7294,6 +7435,20 @@
      "donna": "d-elia",
      "anno": 2024,
      "url": "https://dati.senato.it/ddl/57858"
+    }
+   ]
+  },
+  {
+   "id": "2026-214",
+   "anno": 2026,
+   "numero": 214,
+   "titolo": "Delega al Governo per la revisione e il riordino della disciplina del settore cinematografico e audiovisivo",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026-11-06;214",
+   "proposte": [
+    {
+     "donna": "latini",
+     "anno": 2026,
+     "url": "https://www.camera.it/deputati/elenco/19-307173?tab=attivita_svolta"
     }
    ]
   }
