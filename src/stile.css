@@ -56,9 +56,8 @@ nav b a{gap:10px;text-decoration:none;font:800 clamp(30px,3.4vw,42px)/1 "Sofia S
 .carta path{stroke:var(--bg);stroke-width:1.6;stroke-linejoin:round}.carta a:hover path,.carta a:focus-visible path{stroke:var(--eletta);stroke-width:4}.carta a:focus-visible{outline:none}
 path.m0{fill:light-dark(#f3eff8,#2a1e33)}path.m1{fill:light-dark(#eadcf7,#4b3360)}path.m2{fill:light-dark(#cdb2ea,#6d4a8b)}path.m3{fill:light-dark(#a884d4,#bf9fe8)}path.m4{fill:light-dark(#5b2a86,#ffd22e)}
 .carta text{pointer-events:none;text-anchor:middle;font:800 24px "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;fill:var(--ink)}.carta text.m4{fill:light-dark(#fff,#2a1a3d)}.carta text.m3{fill:#160820}
-.regioni section{border-top:2px solid var(--ink);padding:14px 0 24px;scroll-margin-top:16px}.regioni section:target{border-top:6px solid var(--eletta)}
-.regioni h2{font-size:32px}.regioni small{font:400 16px "Sofia Sans",sans-serif;color:var(--tenue);margin-left:6px}
-.regioni ul{list-style:none;margin:10px 0 0;padding:0}.regioni li{padding:5px 0}.regioni li a{font-weight:700}.regioni li span{display:block;font-size:15px;color:var(--tenue)}.regioni p{margin-top:8px}
+.regioni{list-style:none;margin:0;padding:0;border-bottom:2px solid var(--ink)}.regioni li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 16px;align-items:baseline;border-top:2px solid var(--ink);padding:8px 0 12px}
+.regioni a{font:800 28px/1.1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;padding:8px 0}.regioni span{font-size:15px;color:var(--tenue)}.regioni p{grid-column:1/-1;margin:0;font-size:16px}
 .tempo{list-style:none;margin:0 0 28px;padding:0;max-width:920px}.tempo li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 34px}
 .tempo li>div:last-child{border-left:3px solid var(--filo);padding:4px 0 40px 32px;position:relative}.tempo li>div:last-child::before{content:"";position:absolute;left:-11px;top:13px;width:19px;height:19px;border-radius:50%;background:#ffd22e;border:3px solid var(--filo)}
 .quando{text-align:right}.quando b{display:block;font:800 46px/1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif}.stesso .quando b{font-size:24px;color:var(--tenue);line-height:1.5}.quando span{font-size:15px;color:var(--tenue)}
@@ -116,3 +115,5 @@ path.m0{fill:light-dark(#f3eff8,#2a1e33)}path.m1{fill:light-dark(#eadcf7,#4b3360
 .norme{list-style:none;margin:0 0 26px;padding:0;max-width:860px}.norme li{padding:14px 0;border-top:1px solid var(--filo)}.norme li>a{font-weight:700}.norme p{margin:4px 0 0}#g-filtri .filtri{grid-template-columns:minmax(0,420px)}.ancora summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
 @media(max-width:860px){.scelte{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.scelte li{grid-template-columns:minmax(0,1fr)}.scelte .facce{grid-column:1}.scelte .facce .mini{width:52px;height:65px}.scelte li{padding-bottom:20px}}
 .verso-leggi{margin-top:26px}
+details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;font-weight:700;min-height:52px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}.altre[open]>summary{margin-bottom:14px}
+.intro+.gruppo{margin-top:34px}

@@ -1,0 +1,128 @@
+[
+ {
+  "regione": "Abruzzo",
+  "dove": "in Abruzzo",
+  "sotto": "Due costituenti e una maestra del dopoguerra.",
+  "intro": "{federici} fu relatrice della legge che tutelò le lavoratrici madri. {delli-castelli} passò dall’Assemblea Costituente al Comune di Montesilvano. A Pianella {verrotti} si occupò di scuole, strade e acqua per le campagne."
+ },
+ {
+  "regione": "Basilicata",
+  "dove": "in Basilicata",
+  "sotto": "Dal paese di Carlo Levi al ministero dell’Interno.",
+  "intro": "Nel 1973 {santomassimo} vinse le elezioni ad Aliano contro suo cognato. {lamorgese} entrò al Viminale come funzionaria nel 1979 e quarant’anni dopo lo guidò."
+ },
+ {
+  "regione": "Calabria",
+  "dove": "in Calabria",
+  "sotto": "Tre sindache nel 1946, l’anno del primo voto.",
+  "intro": "{toraldo-serra} guidò Tropea fino al 1960. A San Pietro in Amantea {nervi-carratelli} faceva la maestra e la sindaca insieme. {tufarelli-palumbo} aveva 24 anni quando le toccò San Sosti."
+ },
+ {
+  "regione": "Campania",
+  "dove": "in Campania",
+  "sotto": "Da Procida a Napoli, dalla guerra ai ministeri.",
+  "intro": "{bova} fu presa in ostaggio per far arrendere il figlio, e rimase in silenzio. {galdieri} morì mentre medicava un ferito. Molti anni dopo {severino}, penalista, fu la prima donna ministra della Giustizia."
+ },
+ {
+  "regione": "Emilia-Romagna",
+  "dove": "in Emilia-Romagna",
+  "sotto": "La regione con più medaglie della Resistenza in questo archivio.",
+  "intro": "{borellini} fu mondina e staffetta, poi per quindici anni deputata. {bandiera} portava armi ai partigiani bolognesi e non fece nomi sotto tortura. {iotti} presiedette la Camera dal 1979 al 1992."
+ },
+ {
+  "regione": "Friuli-Venezia Giulia",
+  "dove": "in Friuli-Venezia Giulia",
+  "sotto": "Il confine, le lingue, la Carnia.",
+  "intro": "{del-din} attraversò il fronte a piedi e tornò con il paracadute. {de-cillia} portò la voce delle donne nel governo della Carnia. {gherbez} rappresentò in Senato la minoranza slovena per undici anni."
+ },
+ {
+  "regione": "Lazio",
+  "dove": "nel Lazio",
+  "sotto": "Roma occupata, poi la prima donna al governo.",
+  "intro": "{capponi} si procurò un’arma su un autobus affollato. {ficca-monaco} abitava dentro Regina Coeli e da lì fece evadere Pertini e Saragat. {guidi-cingolani}, nel 1951, fu la prima donna in un governo italiano."
+ },
+ {
+  "regione": "Liguria",
+  "dove": "in Liguria",
+  "sotto": "Fabbriche, montagne e la più giovane della Costituente.",
+  "intro": "{mattei} entrò all’Assemblea Costituente a 25 anni. {corradini} coordinava i Gruppi di difesa della donna: tre volte i soldati si rifiutarono di spararle. {vincenzi}, figlia di un operaio dell’Ansaldo, fu la prima sindaca di Genova."
+ },
+ {
+  "regione": "Lombardia",
+  "dove": "in Lombardia",
+  "sotto": "La regione con più schede in questo archivio.",
+  "intro": "{bianchini} ospitò in casa le prime riunioni del Comitato di liberazione di Brescia. {rossi}, chimica, fu arrestata nel 1942 e andò poi alla Costituente. {ghilardotti} guidò la Regione negli anni di Tangentopoli."
+ },
+ {
+  "regione": "Marche",
+  "dove": "nelle Marche",
+  "sotto": "Una maestra sindaca, una senatrice della prima ora.",
+  "intro": "{natali} fu sindaca di Massa Fermana per tredici anni. {bei}, partigiana e sindacalista, fu tra le prime quattro senatrici. {terradura} comandava una squadra di soli uomini."
+ },
+ {
+  "regione": "Molise",
+  "dove": "in Molise",
+  "sotto": "Tre schede, per ora.",
+  "intro": "{forte}, dirigente scolastica, è la prima sindaca di Campobasso. Cerchiamo notizie sulle molisane del dopoguerra."
+ },
+ {
+  "regione": "Piemonte",
+  "dove": "in Piemonte",
+  "sotto": "Operaie, costituenti e la prima ministra degli Esteri.",
+  "intro": "{noce} firmò i progetti di legge sulla maternità e sulla parità di salario. {gobetti} organizzò le bande in Val di Susa e alla Liberazione fu vicesindaca di Torino. {agnelli}, nel 1995, fu la prima donna alla guida degli Esteri."
+ },
+ {
+  "regione": "Puglia",
+  "dove": "in Puglia",
+  "sotto": "Una maestra alla Costituente, una sindacalista al ministero.",
+  "intro": "{titomanlio} presentò 297 progetti di legge in vent’anni alla Camera. {bellanova} cominciò a lavorare da adolescente e fu sindacalista dei braccianti. {carluccio} vinse a Brindisi per 656 voti."
+ },
+ {
+  "regione": "Sardegna",
+  "dove": "in Sardegna",
+  "sotto": "Due sindache nel 1946, poi una presidente.",
+  "intro": "{bartoli} ebbe 332 voti su 372 e portò acqua ed elettricità nelle case di Borutta. {sanna} fu arrestata nel 1943 ed eletta sindaca di Orune tre anni dopo. {todde}, eletta nel 2024, è la prima donna alla guida della Regione."
+ },
+ {
+  "regione": "Sicilia",
+  "dove": "in Sicilia",
+  "sotto": "Due costituenti e una pediatra a Palermo.",
+  "intro": "{penna-buscemi} ebbe 32 voti nell’elezione del capo provvisorio dello Stato. {nicotra} firmò l’emendamento per aprire alle donne uffici e cariche pubbliche. {pucci-elda} visitava gratis i bambini dei quartieri poveri di Palermo."
+ },
+ {
+  "regione": "Toscana",
+  "dove": "in Toscana",
+  "sotto": "Una radio nascosta, il marmo di Carrara, la scuola.",
+  "intro": "Con una radio nel bagaglio {vassalle} fece arrivare 65 lanci di rifornimenti. {carloni}, casalinga, a 57 anni diventò la prima sindaca della Toscana. A Carrara {fazzi-contigli} fece pagare le concessioni a chi scavava il marmo."
+ },
+ {
+  "regione": "Trentino-Alto Adige",
+  "dove": "in Trentino-Alto Adige",
+  "sotto": "Due costituenti e due ragazze di Castello Tesino.",
+  "intro": "{conci} lavorò al testo definitivo della Costituzione. {menguzzato} e {marighetto} erano amiche: andarono tutte e due con i partigiani e furono uccise. {cogo}, insegnante, fu la prima presidente della Regione."
+ },
+ {
+  "regione": "Umbria",
+  "dove": "in Umbria",
+  "sotto": "Quattordici anni da sindaca, a Spello.",
+  "intro": "{damiani-prampolini} fu nominata dal prefetto e poi confermata dal Consiglio comunale. {marucci}, vedova con tre figli piccoli, nascose partigiani e prigionieri alleati. {marini} guidò la Regione per nove anni."
+ },
+ {
+  "regione": "Valle d’Aosta",
+  "dove": "in Valle d’Aosta",
+  "sotto": "Poche schede, quasi tutte sul Consiglio della Valle.",
+  "intro": "Il 10 gennaio 1946 {viglino} era l’unica donna fra 25 componenti. {ronc-desaymonet}, maestra e poetessa, fu l’unica eletta nel 1949. {vuillerminaz} guidava i partigiani fra la Svizzera e Cogne."
+ },
+ {
+  "regione": "Veneto",
+  "dove": "in Veneto",
+  "sotto": "Da Lina Merlin alla prima ministra della Repubblica.",
+  "intro": "{merlin}, nel 1953, fu l’unica donna eletta al Senato. {anselmi} era stata staffetta a diciassette anni; nel 1976 diventò la prima ministra della Repubblica. {fontana}, maestra, fu la prima sindaca della regione."
+ },
+ {
+  "regione": "Nata fuori dai confini di oggi",
+  "dove": "fuori dai confini di oggi",
+  "sotto": "Tunisi, Pola, Bogotà, Kambove: si può nascere lontano e sedere nel Parlamento italiano.",
+  "intro": "{gallico-spano}, nata a Tunisi, l’8 marzo 1947 parlò in Aula a nome delle donne italiane. {melandri} è nata a New York. {kyenge}, medica oculista, fu la prima ministra italiana di origine africana."
+ }
+]
