@@ -10159,11 +10159,6 @@
   "ente": "Ministero dell’Interno",
   "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2010"
  },
- "min-reg-2007": {
-  "titolo": "Amministratori locali in carica al 31 dicembre 2007",
-  "ente": "Ministero dell’Interno",
-  "url": "https://dait.interno.gov.it/elezioni/open-data/dati-amministratori-locali-in-carica-al-31-dicembre-2007"
- },
  "senato-32435": {
   "titolo": "Liliana Segre, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
@@ -11858,5 +11853,10 @@
   "titolo": "L’interrogazione sul rischio attorno all’aeroporto di Venezia",
   "ente": "Avionews",
   "url": "https://www.avionews.it/item/1202424-interrogazione-su-piano-di-valutazione-del-rischio-anche-per-l-aeroporto-di-venezia.html"
+ },
+ "cam-elenco-19": {
+  "titolo": "Elenco dei deputati della diciannovesima legislatura, con i gruppi",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco?leg=19&lettera=M"
  }
 }
