@@ -21183,5 +21183,285 @@
   "titolo": "Donatella Tesei, dati anagrafici e mandati",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "https://dati.senato.it/senatore/32720"
+ },
+ "ep-1073": {
+  "titolo": "Cristiana Muscardini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1073"
+ },
+ "ep-1114": {
+  "titolo": "Maria Adelaide Aglietta, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1114"
+ },
+ "ep-1115": {
+  "titolo": "Rosy Bindi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1115"
+ },
+ "ep-124779": {
+  "titolo": "Eleonora Evi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124779"
+ },
+ "ep-124799": {
+  "titolo": "Alessandra Moretti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124799"
+ },
+ "ep-124801": {
+  "titolo": "Cécile Kyenge, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124801"
+ },
+ "ep-124803": {
+  "titolo": "Isabella De Monte, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124803"
+ },
+ "ep-124804": {
+  "titolo": "Elly Schlein, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124804"
+ },
+ "ep-124814": {
+  "titolo": "Simona Bonafè, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124814"
+ },
+ "ep-124846": {
+  "titolo": "Pina Picierno, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124846"
+ },
+ "ep-124847": {
+  "titolo": "Elena Gentile, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124847"
+ },
+ "ep-124868": {
+  "titolo": "Alessia Maria Mosca, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/124868"
+ },
+ "ep-1497": {
+  "titolo": "Lalla Trupia, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1497"
+ },
+ "ep-1501": {
+  "titolo": "Vera Squarcialupi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1501"
+ },
+ "ep-1566": {
+  "titolo": "Emma Bonino, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1566"
+ },
+ "ep-1597": {
+  "titolo": "Francesca Maria Marinaro, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1597"
+ },
+ "ep-1705": {
+  "titolo": "Marisa Cinciari Rodano, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1705"
+ },
+ "ep-1816": {
+  "titolo": "Margherita Boniver, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1816"
+ },
+ "ep-1862": {
+  "titolo": "Elda Pucci, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1862"
+ },
+ "ep-197582": {
+  "titolo": "Gianna Gancia, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197582"
+ },
+ "ep-197591": {
+  "titolo": "Irene Tinagli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197591"
+ },
+ "ep-197788": {
+  "titolo": "Anna Cinzia Bonfrisco, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197788"
+ },
+ "ep-2024": {
+  "titolo": "Fiorella Ghilardotti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2024"
+ },
+ "ep-2051": {
+  "titolo": "Maria Paola Colombo Svevo, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2051"
+ },
+ "ep-2078": {
+  "titolo": "Marilena Marin, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2078"
+ },
+ "ep-2131": {
+  "titolo": "Monica Stefania Baldi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2131"
+ },
+ "ep-2142": {
+  "titolo": "Elena Marinucci, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2142"
+ },
+ "ep-2195": {
+  "titolo": "Ombretta Colli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2195"
+ },
+ "ep-257095": {
+  "titolo": "Elena Donazzan, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/257095"
+ },
+ "ep-257135": {
+  "titolo": "Valentina Palmisano, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/257135"
+ },
+ "ep-257149": {
+  "titolo": "Lara Magoni, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/257149"
+ },
+ "ep-257151": {
+  "titolo": "Letizia Moratti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/257151"
+ },
+ "ep-28335": {
+  "titolo": "Marta Vincenzi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/28335"
+ },
+ "ep-28340": {
+  "titolo": "Patrizia Toia, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/28340"
+ },
+ "ep-28346": {
+  "titolo": "Mercedes Bresso, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/28346"
+ },
+ "ep-28429": {
+  "titolo": "Alessandra Mussolini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/28429"
+ },
+ "ep-28976": {
+  "titolo": "Pia Elda Locatelli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/28976"
+ },
+ "ep-41006": {
+  "titolo": "Catiuscia Marini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/41006"
+ },
+ "ep-4428": {
+  "titolo": "Luciana Sbarbati, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4428"
+ },
+ "ep-4467": {
+  "titolo": "Adriana Poli Bortone, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4467"
+ },
+ "ep-58758": {
+  "titolo": "Elisabetta Gardini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/58758"
+ },
+ "ep-72727": {
+  "titolo": "Maria Grazia Pagano, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/72727"
+ },
+ "ep-741": {
+  "titolo": "Maria Antonietta Macciocchi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/741"
+ },
+ "ep-785": {
+  "titolo": "Leonilde (Nilde) Iotti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/785"
+ },
+ "ep-829": {
+  "titolo": "Paola Gaiotti De Biase, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/829"
+ },
+ "ep-900": {
+  "titolo": "Tullia Romagnoli Carettoni, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/900"
+ },
+ "ep-943": {
+  "titolo": "Susanna Agnelli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/943"
+ },
+ "ep-947": {
+  "titolo": "Luciana Castellina, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/947"
+ },
+ "ep-949": {
+  "titolo": "Maria Luisa Cassanmagnago Cerretti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/949"
+ },
+ "ep-96817": {
+  "titolo": "Erminia Mazzoni, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/96817"
+ },
+ "ep-96819": {
+  "titolo": "Licia Ronzulli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/96819"
+ },
+ "ep-96865": {
+  "titolo": "Debora Serracchiani, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/96865"
+ },
+ "ep-96917": {
+  "titolo": "Silvia Costa, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/96917"
+ },
+ "ep-97198": {
+  "titolo": "Mara Bizzotto, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/97198"
+ },
+ "ep-993": {
+  "titolo": "Adriana Ceci Bonifazi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/993"
+ },
+ "ep-994": {
+  "titolo": "Maria Magnani Noya, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/994"
  }
 }

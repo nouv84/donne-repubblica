@@ -696,7 +696,8 @@
    "senato-elette",
    "camera-21",
    "dbi-iotti",
-   "ue-iotti"
+   "ue-iotti",
+   "ep-785"
   ],
   "camera": "https://storia.camera.it/deputato/leonilde-iotti-19200410",
   "stato": "dati-verificati",
@@ -3949,7 +3950,7 @@
   "morte": "2023-12-02",
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1948 al 1968. Senato, dal 1968 al 1972",
+  "mandati": "Camera, dal 1948 al 1968. Senato, dal 1968 al 1972. Parlamento europeo, dal 1979 al 1989",
   "gruppo": "Partito Comunista Italiano",
   "ruoli": [
    "Prima legislatura (1948–1953)",
@@ -3969,7 +3970,8 @@
    "ee-cinciari-rodano-marisa",
    "edd-maria-lisa-cinciari-rodano",
    "sen5-420",
-   "sen5-931"
+   "sen5-931",
+   "ep-1705"
   ],
   "camera": "https://storia.camera.it/deputato/maria-lisa-cinciari-19210121",
   "raccolta": "parlamento",
@@ -4854,7 +4856,7 @@
   "morte": "2008-08-04",
   "luogo": "Bergamo",
   "regione": "Lombardia",
-  "mandati": "Camera, dal 1972 al 1979",
+  "mandati": "Camera, dal 1972 al 1979. Parlamento europeo, dal 1976 al 1994",
   "gruppo": "Democrazia Cristiana",
   "ruoli": [
    "Sesta legislatura (1972–1976)",
@@ -4866,7 +4868,8 @@
   "biografia": "Si laureò in Economia. Nel 1956 entrò nel Consiglio comunale di Vimercate, poi in Provincia a Milano e nel 1972 alla Camera. Lavorò alla riforma del diritto di famiglia e fu fra le firmatarie della legge sui consultori. La sua proposta era del marzo 1973, due anni prima della legge. Fu eletta nel primo Parlamento europeo votato direttamente dai cittadini, nel 1979. Vi rimase fino al 1994 e ne fu vicepresidente dal 1982 al 1987. Vimercate le ha dedicato una targa nel maggio del 2026.",
   "fonti": [
    "giorno-cassanmagnago",
-   "cam-atti-cassanmagnago"
+   "cam-atti-cassanmagnago",
+   "ep-949"
   ],
   "camera": "https://storia.camera.it/deputato/maria-luisa-cassanmagnago-19290407",
   "raccolta": "parlamento",
@@ -5136,7 +5139,7 @@
   "morte": "2007-04-15",
   "luogo": "Isola del Liri",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1968 al 1972 e nell’ottava legislatura",
+  "mandati": "Camera, dal 1968 al 1972 e nell’ottava legislatura. Parlamento europeo, dal 1979 al 1984",
   "gruppo": "Partito Comunista Italiano, poi Partito Radicale",
   "ruoli": [
    "Quinta legislatura (1968–1972)",
@@ -5149,7 +5152,8 @@
   "biografia": "Nella Roma occupata fu staffetta e partigiana con il nome di “Anita”. Diresse “Noi Donne” dal 1950 al 1956 e “Vie Nuove” fino al 1961, poi fu corrispondente dell’“Unità” da Parigi. Eletta nel 1968, pubblicò le lettere critiche verso il partito scritte a Louis Althusser durante la campagna elettorale, e poi un libro sulla Cina di Mao. Il partito non la ricandidò e nel 1977 la espulse. Insegnò a Parigi, all’università di Vincennes. Nel 1979 fu eletta al Parlamento europeo.",
   "nota": "Il portale della Camera la registra anche nell’ottava legislatura, nel gruppo radicale; “Elette ed eletti” non parla di questo secondo mandato.",
   "fonti": [
-   "ee-macciocchi-maria-antonietta"
+   "ee-macciocchi-maria-antonietta",
+   "ep-741"
   ],
   "camera": "https://storia.camera.it/deputato/maria-antonietta-macciocchi-19220723",
   "raccolta": "parlamento",
@@ -5273,7 +5277,7 @@
   "morte": "2011-12-09",
   "luogo": "Genova",
   "regione": "Liguria",
-  "mandati": "Camera, dal 1972 al 1983",
+  "mandati": "Camera, dal 1972 al 1983. Parlamento europeo, dal 1989 al 1994",
   "gruppo": "Partito Socialista Italiano",
   "ruoli": [
    "Sesta legislatura (1972–1976)",
@@ -5288,7 +5292,8 @@
   "biografia": "A Torino guidò il sindacato degli inquilini della provincia e fece parte dell’Unione Donne Italiane e della federazione per il divorzio. Alla Camera lavorò nella Commissione Giustizia. Nel 1974 propose centri di medicina preventiva e di controllo delle nascite: il testo confluì nella legge che istituì i consultori familiari. Dal 1976 al 1979 fu segretaria dell’Ufficio di presidenza. Fra il 1980 e il 1982 fu sottosegretaria all’Industria e poi alla Sanità. Fu sindaca dal 20 luglio 1987 al 30 luglio 1990. Sedette poi al Parlamento europeo, di cui fu vicepresidente dal 1992 al 1994.",
   "fonti": [
    "mt-sindache",
-   "cam-atti-magnani-noya"
+   "cam-atti-magnani-noya",
+   "ep-994"
   ],
   "camera": "https://storia.camera.it/deputato/maria-magnani-noya-19311024",
   "raccolta": "parlamento",
@@ -5382,7 +5387,7 @@
   "morte": "2015-11-24",
   "luogo": "Verona",
   "regione": "Veneto",
-  "mandati": "Senato, dal 1963 al 1979",
+  "mandati": "Senato, dal 1963 al 1979. Parlamento europeo, dal 1971 al 1976 e dal 1979 al 1984",
   "gruppo": "Partito Socialista Italiano, poi Sinistra indipendente",
   "ruoli": [
    "Quarta legislatura (1963–1968)",
@@ -5401,7 +5406,8 @@
    "sen7-4",
    "sen7-124",
    "sen7-144",
-   "sen4-589"
+   "sen4-589",
+   "ep-900"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -5640,7 +5646,7 @@
   "morte": "2009-05-15",
   "luogo": "Torino",
   "regione": "Piemonte",
-  "mandati": "Camera, dal 1976 al 1983. Senato, dal 1983 al 1992",
+  "mandati": "Camera, dal 1976 al 1983. Senato, dal 1983 al 1992. Parlamento europeo, dal 1979 al 1981",
   "gruppo": "Partito Repubblicano Italiano",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -5659,7 +5665,8 @@
    "treccani-agnelli-s",
    "150-agnelli-s",
    "esteri-agnelli",
-   "giornale-agnelli"
+   "giornale-agnelli",
+   "ep-943"
   ],
   "camera": "https://storia.camera.it/deputato/susanna-agnelli-19220424",
   "raccolta": "parlamento",
@@ -5703,20 +5710,22 @@
   "morte": "2000-05-20",
   "luogo": "Torino",
   "regione": "Piemonte",
-  "mandati": "Camera, dal gennaio 1979 al 1992",
+  "mandati": "Camera, dal gennaio 1979 al 1992. Parlamento europeo, dal 1989 al 1999",
   "gruppo": "Partito Radicale",
   "ruoli": [
    "Settima legislatura (1976–1979)",
    "Ottava legislatura (1979–1983)",
    "Nona legislatura (1983–1987)",
    "Decima legislatura (1987–1992)",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Segretaria di partito, nel 1978 fece la giurata al processo contro le Brigate Rosse.",
   "biografia": "Si avvicinò ai radicali torinesi nel 1974, per l’obiezione di coscienza. Nel 1976 il congresso di Napoli la elesse segretaria nazionale: guidò la raccolta di firme per otto referendum. Due anni dopo fu sorteggiata per la giuria popolare di Torino. L’anno prima era stato ucciso il presidente dell’Ordine degli avvocati, Fulvio Croce, e più di cento cittadini avevano rinunciato. Lei accettò e rifiutò la scorta. Entrò alla Camera nel gennaio del 1979 e dal 20 agosto presiedette il gruppo radicale. Si occupò di esteri, giustizia e ambiente, e digiunò per le condizioni delle carceri.",
   "nota": "Fu eletta già nel 1976, ma si dimise per lasciare il posto a un compagno di partito. La Camera la registra dal 23 gennaio 1979.",
   "fonti": [
-   "150-aglietta"
+   "150-aglietta",
+   "ep-1114"
   ],
   "camera": "https://storia.camera.it/deputato/maria-adelaide-aglietta-19400604",
   "raccolta": "parlamento",
@@ -5893,7 +5902,7 @@
   "morte": "2026-09-11",
   "luogo": "Bra",
   "regione": "Piemonte",
-  "mandati": "Camera, dal 1976 al 1994, poi dal 2006 al 2008. Senato, dal 2008 al 2013 e dal 2018 al 2022",
+  "mandati": "Camera, dal 1976 al 1994, poi dal 2006 al 2008. Senato, dal 2008 al 2013 e dal 2018 al 2022. Parlamento europeo, dal 1979 al 1984, dal 1986 al 1988 e dal 1999 al 2006",
   "gruppo": "Partito Radicale, poi Radicali italiani e +Europa",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -5916,7 +5925,8 @@
   "fonti": [
    "senato-321",
    "treccani-bonino",
-   "post-bonino"
+   "post-bonino",
+   "ep-1566"
   ],
   "camera": "https://storia.camera.it/deputato/emma-bonino-19480309",
   "raccolta": "parlamento",
@@ -5959,7 +5969,7 @@
   "vivente": true,
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Senato, dal 1979 al 1983 e dal 1992 al 1994. Camera, dal 1987 al 1992 e dal 2006 al 2013",
+  "mandati": "Senato, dal 1979 al 1983 e dal 1992 al 1994. Camera, dal 1987 al 1992 e dal 2006 al 2013. Parlamento europeo, dal 1987 al 1989",
   "gruppo": "Partito Socialista Italiano",
   "ruoli": [
    "Ottava legislatura (1979–1983)",
@@ -5969,7 +5979,8 @@
    "Sedicesima legislatura (2008–2013)",
    "Senatrice",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Parlamento europeo"
   ],
   "sintesi": "Nel 1991 ebbe un ministero nuovo, per gli italiani all’estero e l’immigrazione.",
   "biografia": "Esperta di relazioni internazionali, entrò in Senato con i socialisti e dal 1981 al 1983 fu vicepresidente della commissione Esteri. Una sua proposta del 1990 confluì nella legge sulla professione di maestro di sci. Nel governo Andreotti si occupò degli italiani all’estero e dell’immigrazione, dal 1991 al 1992; poi fu ministra del Turismo e dello spettacolo fino all’aprile del 1993. Dal 2001 al 2006 fu sottosegretaria agli Esteri. Alla Camera fu più volte ai vertici della Commissione Esteri, che presiedette dal giugno del 2008.",
@@ -5977,7 +5988,8 @@
   "fonti": [
    "senato-323",
    "gov-andreotti7",
-   "cam-atti-boniver"
+   "cam-atti-boniver",
+   "ep-1816"
   ],
   "camera": "https://storia.camera.it/deputato/margherita-boniver-19380311",
   "raccolta": "parlamento",
@@ -6148,7 +6160,7 @@
   "vivente": true,
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1976 al 1987 e nell’undicesima legislatura",
+  "mandati": "Camera, dal 1976 al 1987 e nell’undicesima legislatura. Parlamento europeo, dal 1979 al 1999",
   "gruppo": "Partito di Unità Proletaria per il Comunismo",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -6162,7 +6174,8 @@
   "biografia": "Iscritta al Pci dal 1947, fu radiata nel 1969 perché fra i fondatori del “Manifesto”. Eletta alla Camera nel 1976, dal luglio dell’anno dopo presiedette il gruppo di Democrazia proletaria e Pdup. Sedette anche al Parlamento europeo, dal 1979 al 1994, e vi presiedette la commissione per la cultura, i giovani e l’istruzione. Dal 1992 al 1994 diresse “Liberazione”. Ha scritto di Europa e di cinema. “La scoperta del mondo”, il suo romanzo autobiografico, arrivò in finale allo Strega nel 2011.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
-   "treccani-castellina"
+   "treccani-castellina",
+   "ep-947"
   ],
   "camera": "https://storia.camera.it/deputato/luciana-castellina-19290809",
   "raccolta": "parlamento",
@@ -7360,7 +7373,7 @@
   "morte": "2021-04-03",
   "luogo": "Pola",
   "regione": "Nata fuori dai confini di oggi",
-  "mandati": "Senato, dal 1976 al 1979 e dal 1996 al 2001. Camera, nell’ottava legislatura",
+  "mandati": "Senato, dal 1976 al 1979 e dal 1996 al 2001. Camera, nell’ottava legislatura. Parlamento europeo, dal 1976 al 1989",
   "gruppo": "Indipendente nelle liste del Partito Comunista Italiano",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -7377,7 +7390,8 @@
    "senato-3843",
    "ema-squarcialupi",
    "un-79a",
-   "sen7-256"
+   "sen7-256",
+   "ep-1501"
   ],
   "camera": "https://storia.camera.it/deputato/vera-squarcialupi-giuffrida-19280805",
   "raccolta": "parlamento",
@@ -8493,7 +8507,7 @@
   "morte": "2023-03-31",
   "luogo": "L’Aquila",
   "regione": "Abruzzo",
-  "mandati": "Senato, dal 1983 al 1994",
+  "mandati": "Senato, dal 1983 al 1994. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Partito Socialista Italiano",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -8512,7 +8526,8 @@
    "sen10-198",
    "sen9-557",
    "sen11-65",
-   "sen11-483"
+   "sen11-483",
+   "ep-2142"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -8601,7 +8616,7 @@
   "morte": "2010-04-19",
   "luogo": "Rho",
   "regione": "Lombardia",
-  "mandati": "Senato, dal 1983 al 1994",
+  "mandati": "Senato, dal 1983 al 1994. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Democrazia Cristiana",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -8620,7 +8635,8 @@
    "fon-svevo",
    "chi-svevo",
    "sen11-238",
-   "sen11-229"
+   "sen11-229",
+   "ep-2051"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -8750,7 +8766,7 @@
   "vivente": true,
   "luogo": "Firenze",
   "regione": "Toscana",
-  "mandati": "Camera, dal giugno 1985 al 1994",
+  "mandati": "Camera, dal giugno 1985 al 1994. Parlamento europeo, dal 2009 al 2019",
   "gruppo": "Democrazia Cristiana",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -8766,7 +8782,8 @@
   "fonti": [
    "eui-costa",
    "eun-costa",
-   "gov-ciampi"
+   "gov-ciampi",
+   "ep-96917"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-costa-19490612",
   "raccolta": "parlamento",
@@ -8930,7 +8947,7 @@
   "vivente": true,
   "luogo": "Cannobio",
   "regione": "Piemonte",
-  "mandati": "Camera, dal 1983 al 1987",
+  "mandati": "Camera, dal 1983 al 1987. Parlamento europeo, dal 1989 al 2014",
   "gruppo": "Movimento Sociale Italiano",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -8944,7 +8961,8 @@
   "fonti": [
    "eui-muscardini",
    "pe-muscardini",
-   "dib-muscardini"
+   "dib-muscardini",
+   "ep-1073"
   ],
   "camera": "https://storia.camera.it/deputato/cristiana-muscardini-19481106",
   "raccolta": "parlamento",
@@ -8958,7 +8976,7 @@
   "vivente": true,
   "luogo": "Lecce",
   "regione": "Puglia",
-  "mandati": "Camera, dal 1983 al 1999. Senato, dal 2008 al 2013",
+  "mandati": "Camera, dal 1983 al 1999. Senato, dal 2008 al 2013. Parlamento europeo, dal 1999 al 2008",
   "gruppo": "Movimento Sociale Italiano, Alleanza Nazionale, Popolo della libertà, gruppo misto, poi Coesione nazionale",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -8981,7 +8999,8 @@
    "senato-1919",
    "ency-poli",
    "qn-poli",
-   "min-2026"
+   "min-2026",
+   "ep-4467"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-poli-bortone-19430825",
   "raccolta": "parlamento",
@@ -9788,7 +9807,8 @@
    "gov-prodi1",
    "gov-dalema1",
    "gov-dalema2",
-   "gov-prodi2"
+   "gov-prodi2",
+   "ep-1115"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
@@ -9835,7 +9855,7 @@
   "id": "moratti",
   "nome": "Letizia",
   "cognome": "Moratti",
-  "nascita": "1949",
+  "nascita": "1949-11-26",
   "vivente": true,
   "luogo": "Milano",
   "regione": "Lombardia",
@@ -9852,7 +9872,8 @@
   "fonti": [
    "tre-moratti",
    "gov-berl2",
-   "gov-berl3"
+   "gov-berl3",
+   "ep-257151"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -11005,7 +11026,8 @@
    "Quattordicesima legislatura (2001–2006)",
    "Governo",
    "Deputata",
-   "Senatrice"
+   "Senatrice",
+   "Parlamento europeo"
   ],
   "sintesi": "Passò dalla Farnesina, da sottosegretaria, a due ministeri.",
   "biografia": "Alla Regione Lombardia diresse il servizio programmazione. Fu poi consigliera regionale e si occupò di sanità e bilancio. Deputata dal 1994, lavorò all’inchiesta sull’Acna di Cengio, la fabbrica chimica della Val Bormida. Passò al Senato nel 1996. Lì nel 2001 presentò una proposta a tutela dei malati di celiachia, che diventò legge nel luglio del 2005. Da sottosegretaria agli Esteri seguì l’America Latina, l’Asia e i diritti umani. Fu eletta al Parlamento europeo nel 2004 e altre tre volte. Nel 2014 fu la prima donna a guidare la delegazione del suo partito a Bruxelles.",
@@ -11017,7 +11039,8 @@
    "gov-amato2",
    "wt-toia",
    "eunews-toia",
-   "ddl-22610"
+   "ddl-22610",
+   "ep-28340"
   ],
   "camera": "https://storia.camera.it/deputato/patrizia-toia-19500317",
   "raccolta": "governo",
@@ -11181,14 +11204,16 @@
   "ruoli": [
    "Diciassettesima legislatura (2013–2018)",
    "Governo",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Medica oculista, fu la prima ministra italiana di origine africana.",
-  "biografia": "Nata nella Repubblica Democratica del Congo, arrivò in Italia nel 1983. Studiò Medicina alla Cattolica di Roma lavorando come domestica, poi fece l’oculista a Modena. Nel 2002 fondò l’associazione interculturale Dawa: in swahili vuol dire “medicina”. Fu consigliera provinciale dal 2009 e deputata dal 2013. Da ministra propose di cambiare la legge sulla cittadinanza, per chi nasce in Italia da genitori stranieri. In quei mesi ricevette insulti razzisti.",
+  "biografia": "Nata nella Repubblica Democratica del Congo, arrivò in Italia nel 1983. Studiò Medicina alla Cattolica di Roma lavorando come domestica, poi fece l’oculista a Modena. Nel 2002 fondò l’associazione interculturale Dawa: in swahili vuol dire “medicina”. Fu consigliera provinciale dal 2009 e deputata dal 2013. Da ministra propose di cambiare la legge sulla cittadinanza, per chi nasce in Italia da genitori stranieri. In quei mesi ricevette insulti razzisti. Dal 2014 al 2019 fu al Parlamento europeo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da BlackPast.",
   "fonti": [
    "bp-kyenge",
-   "gov-letta"
+   "gov-letta",
+   "ep-124801"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
@@ -11300,7 +11325,8 @@
    "aff-lombarde",
    "enc-ghilardotti",
    "cisl-ghilardotti",
-   "assoc-ghilardotti"
+   "assoc-ghilardotti",
+   "ep-2024"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11370,7 +11396,7 @@
   "id": "bresso",
   "nome": "Mercedes",
   "cognome": "Bresso",
-  "nascita": "1944",
+  "nascita": "1944-07-12",
   "vivente": true,
   "luogo": "Sanremo",
   "nataIn": "Liguria",
@@ -11391,7 +11417,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-bresso",
-   "bu-bresso"
+   "bu-bresso",
+   "ep-28346"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11451,7 +11478,8 @@
    "um-marini",
    "um-dimissioni",
    "dait-2010",
-   "dait-2017"
+   "dait-2017",
+   "ep-41006"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11480,7 +11508,8 @@
   "biografia": "Avvocata, vive a Udine. Entrò nel Consiglio provinciale nel 2006 e si occupò di ambiente ed energia. Nel 2009 fu eletta al Parlamento europeo con 144.000 preferenze e lavorò nella commissione Trasporti e turismo. Guidò il Friuli Venezia Giulia dal 2013 al 2018 e intanto fu vicesegretaria del Partito democratico. È deputata dal 2018. Presiedette la commissione Lavoro dal luglio 2020 all’aprile 2021 e fu vicepresidente della commissione d’inchiesta sulla morte di Giulio Regeni. Dal 2021 al 2023 ha guidato il gruppo del partito alla Camera.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "tre-serracchiani"
+   "tre-serracchiani",
+   "ep-96865"
   ],
   "camera": "https://storia.camera.it/deputato/debora-serracchiani-19701110",
   "raccolta": "locali",
@@ -11648,7 +11677,7 @@
   "nome": "Elda",
   "cognome": "Pucci",
   "nascita": "1928-02-21",
-  "morte": "2005",
+  "morte": "2005-10-14",
   "luogo": "Trapani",
   "nataIn": "Sicilia",
   "regione": "Sicilia",
@@ -11662,11 +11691,12 @@
   ],
   "sintesi": "Pediatra, visitava gratis i bambini dei quartieri poveri di Palermo.",
   "biografia": "Si laureò in Medicina a Palermo nel 1951 e lavorò all’Ospedale dei Bambini. Fu la prima donna in Italia a presiedere un ordine provinciale dei medici. Da sindaca fece costituire il Comune parte civile in un processo contro la mafia. Il Consiglio comunale la sfiduciò dopo 359 giorni. Sedette al Parlamento europeo dal 1992 al 1994. Nel 1993 si ricandidò a sindaca e perse contro Leoluca Orlando. Ottavia Piccolo ha portato la sua storia a teatro nel 2021.",
-  "nota": "I primati sono indicati dall’Università di Palermo e dal Giornale di Sicilia. Della morte la scheda dell’archivio dà soltanto l’anno.",
+  "nota": "I primati sono indicati dall’Università di Palermo e dal Giornale di Sicilia.",
   "fonti": [
    "unipa-pucci",
    "iris-pucci",
-   "gds-pucci"
+   "gds-pucci",
+   "ep-1862"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -11696,7 +11726,8 @@
    "pc-vincenzi",
    "cm-vincenzi",
    "fq-vincenzi",
-   "dire-vincenzi"
+   "dire-vincenzi",
+   "ep-28335"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -13178,12 +13209,13 @@
   "vivente": true,
   "luogo": "Barletta",
   "regione": "Puglia",
-  "mandati": "Camera, dal 1983 almeno fino all’ottobre 1989",
+  "mandati": "Camera, dal 1983 almeno fino all’ottobre 1989. Parlamento europeo, dal 1989 al 1994",
   "gruppo": "Partito Comunista Italiano",
   "ruoli": [
    "Nona legislatura (1983–1987)",
    "Decima legislatura (1987–1992)",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Pediatra, ha lavorato perché i farmaci siano provati anche per i bambini.",
   "biografia": "Insegnava all’università. Alla Camera seguì la sanità: dal 1987 all’ottobre del 1989 fu vicepresidente della Commissione Affari sociali. In seguito ha guidato la Fondazione Gianni Benzi, che si occupa di ricerca sui farmaci, e ha preso parte alle reti europee per gli studi clinici sui più piccoli. Propose una legge su come raccogliere, conservare e distribuire il sangue, discussa nel 1987. L’anno dopo interrogò il governo sul doping degli atleti.",
@@ -13191,7 +13223,8 @@
   "fonti": [
    "c4c-ceci",
    "ben-ceci",
-   "dib-ceci"
+   "dib-ceci",
+   "ep-993"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-ceci-19421209",
   "raccolta": "parlamento",
@@ -13793,7 +13826,7 @@
   "vivente": true,
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1992 al 2001. Senato, dal 2008 al 2013",
+  "mandati": "Camera, dal 1992 al 2001. Senato, dal 2008 al 2013. Parlamento europeo, dal 1999 al 2008",
   "gruppo": "Partito Repubblicano Italiano; al Senato gruppo del Partito Democratico, poi dell’Udc e delle autonomie",
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
@@ -13811,7 +13844,8 @@
    "senato-2194",
    "vj-sbarbati",
    "ddl-713",
-   "ddl-718"
+   "ddl-718",
+   "ep-4428"
   ],
   "camera": "https://storia.camera.it/deputato/luciana-sbarbati-19460510",
   "raccolta": "parlamento",
@@ -13880,13 +13914,14 @@
   "vivente": true,
   "luogo": "Vicenza",
   "regione": "Veneto",
-  "mandati": "Camera, dal 1992 al 1994 e dal 2001 al 2008",
+  "mandati": "Camera, dal 1992 al 1994 e dal 2001 al 2008. Parlamento europeo, dal 1984 al 1989",
   "gruppo": "Partito Democratico della Sinistra, poi Democratici di Sinistra, Ulivo e Sinistra democratica",
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
    "Quattordicesima legislatura (2001–2006)",
    "Quindicesima legislatura (2006–2008)",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Si oppose alla nuova base americana di Vicenza.",
   "biografia": "Era stata per anni dirigente del Pci veneto. Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera e presiedette il Comitato per le pari opportunità. Propose due volte una legge sulla pensione dei lavoratori delle Poste. Nel 2007 prese parte alla discussione sulla base, all’aeroporto Dal Molin.",
@@ -13895,7 +13930,8 @@
    "gdv-trupia",
    "man-trupia",
    "ddl-16883",
-   "ddl-28064"
+   "ddl-28064",
+   "ep-1497"
   ],
   "camera": "https://storia.camera.it/deputato/osvalda-trupia-19480531",
   "raccolta": "parlamento",
@@ -14053,7 +14089,7 @@
   "vivente": true,
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1992 al 2004 e dal 2008 al 2013. Senato, dal 2013 al 2014",
+  "mandati": "Camera, dal 1992 al 2004 e dal 2008 al 2013. Senato, dal 2013 al 2014. Parlamento europeo, dal 2004 al 2008, dal 2014 al 2019 e dal 2022 al 2024",
   "gruppo": "Movimento Sociale Italiano, poi Alleanza Nazionale, Popolo della libertà e Forza Italia",
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
@@ -14073,7 +14109,8 @@
    "ppe-mussolini",
    "qf-mussolini",
    "ddl-1202",
-   "ddl-1197"
+   "ddl-1197",
+   "ep-28429"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-mussolini-19621230",
   "raccolta": "parlamento",
@@ -14229,7 +14266,7 @@
   "morte": "2022-09-18",
   "luogo": "Napoli",
   "regione": "Campania",
-  "mandati": "Senato, dal 1992 al 2006",
+  "mandati": "Senato, dal 1992 al 2006. Parlamento europeo, dal 2008 al 2009",
   "gruppo": "Partito Democratico della Sinistra, poi Democratici di Sinistra e Partito Democratico",
   "ruoli": [
    "Undicesima legislatura (1992–1994)",
@@ -14248,7 +14285,8 @@
    "sky-pagano",
    "qn-pagano",
    "ddl-7625",
-   "sen11-1056"
+   "sen11-1056",
+   "ep-72727"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -14532,7 +14570,7 @@
   "morte": "2022-07-13",
   "luogo": "Napoli",
   "regione": "Campania",
-  "mandati": "Camera, dal 1994 al 1996",
+  "mandati": "Camera, dal 1994 al 1996. Parlamento europeo, dal 1979 al 1984",
   "gruppo": "Democrazia Cristiana, poi Partito Democratico della Sinistra",
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
@@ -14544,7 +14582,8 @@
   "nota": "Alcuni ricordi le attribuiscono 95 anni: quando morì, a Roma, ne aveva 94.",
   "fonti": [
    "edd-gaiotti",
-   "c3-gaiotti"
+   "c3-gaiotti",
+   "ep-829"
   ],
   "camera": "https://storia.camera.it/deputato/paola-de-biase-gaiotti-19270826",
   "raccolta": "parlamento",
@@ -15107,7 +15146,7 @@
   "vivente": true,
   "luogo": "Genova",
   "regione": "Liguria",
-  "mandati": "Camera, dal 1995 al 1996. Senato, dal 2006 al 2012",
+  "mandati": "Camera, dal 1995 al 1996. Senato, dal 2006 al 2012. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Forza Italia",
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
@@ -15125,7 +15164,8 @@
   "fonti": [
    "senato-651",
    "gio-colli",
-   "bz-colli"
+   "bz-colli",
+   "ep-2195"
   ],
   "camera": "https://storia.camera.it/deputato/ombretta-comelli-19430921",
   "raccolta": "parlamento",
@@ -15896,7 +15936,7 @@
   "vivente": true,
   "luogo": "Conegliano",
   "regione": "Veneto",
-  "mandati": "Camera, dal 1994 al 1996",
+  "mandati": "Camera, dal 1994 al 1996. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Lega Nord, gruppo misto, poi Federalisti e liberaldemocratici",
   "ruoli": [
    "Dodicesima legislatura (1994–1996)",
@@ -15909,7 +15949,8 @@
   "fonti": [
    "ene-marin",
    "lor-marin",
-   "blitz-lega"
+   "blitz-lega",
+   "ep-2078"
   ],
   "camera": "https://storia.camera.it/deputato/marilena-marin-19470724",
   "raccolta": "parlamento",
@@ -17032,7 +17073,7 @@
   "vivente": true,
   "luogo": "Napoli",
   "regione": "Campania",
-  "mandati": "Camera, dal 2001 al 2008",
+  "mandati": "Camera, dal 2001 al 2008. Parlamento europeo, dal 2009 al 2014",
   "gruppo": "Unione dei democratici cristiani e di centro",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
@@ -17044,7 +17085,8 @@
   "biografia": "Si laureò alla Sapienza dopo il diploma alla scuola per interpreti. Entrò in politica nel 1994 con il Ccd, poi confluito nell’Udc. Dal 2004 al 2007 si occupò di giustizia per il partito e dal 2005 ne fu vicesegretaria. Alla Camera guidò il suo gruppo nella commissione Giustizia. Eletta al Parlamento europeo nel 2009, si occupò dei fondi di coesione per il periodo dal 2014 al 2020.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "epp-mazzoni"
+   "epp-mazzoni",
+   "ep-96817"
   ],
   "camera": "https://storia.camera.it/deputato/erminia-mazzoni-19650428",
   "raccolta": "parlamento",
@@ -17453,7 +17495,7 @@
   "vivente": true,
   "luogo": "Pistoia",
   "regione": "Toscana",
-  "mandati": "Camera, dal 2001 al 2006",
+  "mandati": "Camera, dal 2001 al 2006. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Forza Italia",
   "ruoli": [
    "Quattordicesima legislatura (2001–2006)",
@@ -17467,7 +17509,8 @@
    "eui-baldi",
    "eui-baldi-carte",
    "ddl-17949",
-   "ddl-19548"
+   "ddl-19548",
+   "ep-2131"
   ],
   "camera": "https://storia.camera.it/deputato/monica-stefania-baldi-19590426",
   "raccolta": "parlamento",
@@ -18256,7 +18299,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-donazzan1",
-   "xv-donazzan2"
+   "xv-donazzan2",
+   "ep-257095"
   ],
   "camera": "https://storia.camera.it/deputato/elena-donazzan-19720622",
   "raccolta": "parlamento",
@@ -18270,7 +18314,7 @@
   "vivente": true,
   "luogo": "Padova",
   "regione": "Veneto",
-  "mandati": "Camera, eletta nel 2006, nel 2008 e nel 2022. Parlamento europeo",
+  "mandati": "Camera, eletta nel 2006, nel 2008 e nel 2022. Parlamento europeo, dal 2008 al 2019",
   "gruppo": "Forza Italia, poi Fratelli d’Italia",
   "ruoli": [
    "Quindicesima legislatura (2006–2008)",
@@ -18287,7 +18331,8 @@
    "xv-gardini1",
    "xv-gardini2",
    "ddl-25812",
-   "ddl-25449"
+   "ddl-25449",
+   "ep-58758"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-gardini-19560603",
   "raccolta": "parlamento",
@@ -19680,7 +19725,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22717",
-   "xv-bonfrisco1"
+   "xv-bonfrisco1",
+   "ep-197788"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -20732,7 +20778,8 @@
   "fonti": [
    "xvi-picierno2",
    "ddl-33142",
-   "ddl-33166"
+   "ddl-33166",
+   "ep-124846"
   ],
   "camera": "https://storia.camera.it/deputato/giuseppina-picierno-19810510",
   "raccolta": "parlamento",
@@ -21357,12 +21404,13 @@
   "vivente": true,
   "luogo": "Monza",
   "regione": "Lombardia",
-  "mandati": "Camera, dal 2008 al 2014",
+  "mandati": "Camera, dal 2008 al 2014. Parlamento europeo, dal 2014 al 2019",
   "gruppo": "Partito Democratico",
   "ruoli": [
    "Sedicesima legislatura (2008–2013)",
    "Diciassettesima legislatura (2013–2018)",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Porta il suo nome la legge che riserva alle donne una parte dei posti ai vertici delle società quotate.",
   "biografia": "Ricercatrice, con un dottorato, presentò il testo nel novembre del 2009. L’altra firma è quella di Lella Golfo, eletta con il Popolo della libertà. Il testo fu approvato il 28 giugno 2011. In dieci anni le donne nei consigli di amministrazione passarono dal 7 a quasi il 40 per cento. Propose regole simili per giunte e consigli degli enti locali. Fu segretaria della commissione Lavoro. Nel 2014 il suo partito la mise in testa alla lista per le europee e a giugno lasciò la Camera.",
@@ -21370,7 +21418,8 @@
   "fonti": [
    "sole-golfomosca",
    "aff-mosca",
-   "ddl-35527"
+   "ddl-35527",
+   "ep-124868"
   ],
   "camera": "https://storia.camera.it/deputato/alessia-maria-mosca-19750523",
   "raccolta": "parlamento",
@@ -22543,7 +22592,7 @@
   "vivente": true,
   "luogo": "Villarosa",
   "regione": "Sicilia",
-  "mandati": "Senato, dal 2008 al 2013",
+  "mandati": "Senato, dal 2008 al 2013. Parlamento europeo, dal 1984 al 1989",
   "gruppo": "Partito Comunista Italiano, poi Partito Democratico",
   "ruoli": [
    "Sedicesima legislatura (2008–2013)",
@@ -22556,7 +22605,8 @@
   "fonti": [
    "senato-25296",
    "friuli-marinaro",
-   "ddl-35574"
+   "ddl-35574",
+   "ep-1597"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -24573,7 +24623,8 @@
    "min-reg-2015",
    "post-moretti",
    "pt-moretti",
-   "cam-1053"
+   "cam-1053",
+   "ep-124799"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-moretti-19730624",
   "raccolta": "parlamento",
@@ -24924,14 +24975,15 @@
   "vivente": true,
   "luogo": "Udine",
   "regione": "Friuli-Venezia Giulia",
-  "mandati": "Senato, dal 2013 al 2014; Camera, dal 2022",
+  "mandati": "Senato, dal 2013 al 2014; Camera, dal 2022. Parlamento europeo, dal 2014 al 2019",
   "gruppo": "Partito Democratico, poi Azione-Italia Viva, Italia Viva e Forza Italia",
   "ruoli": [
    "Diciassettesima legislatura (2013–2018)",
    "Diciannovesima legislatura (dal 2022)",
    "Senatrice",
    "Deputata",
-   "Sindaca"
+   "Sindaca",
+   "Parlamento europeo"
   ],
   "sintesi": "Sindaca di Pontebba, portò in Parlamento il passaggio di Sappada al Friuli.",
   "biografia": "È dipendente pubblica. A Pontebba, paese di montagna vicino all’Austria, fu vicesindaca dal 1999 al 2004 e sindaca dal 2009 al 2014. In Senato chiese una zona franca per i comuni friulani lungo il confine. Nel luglio 2013 presentò il disegno di legge per spostare Sappada dal Veneto al Friuli-Venezia Giulia: unito a quello di Raffaela Bellot, diventò legge nel 2017. Lei aveva lasciato il Senato il 30 giugno 2014. Dal 2022 è alla Camera.",
@@ -24943,7 +24995,8 @@
    "cam-sappada2",
    "min-1999",
    "min-2009",
-   "ddl-43447"
+   "ddl-43447",
+   "ep-124803"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -25384,7 +25437,8 @@
   "fonti": [
    "bocconi-tinagli",
    "bruegel-tinagli",
-   "eunews-tinagli"
+   "eunews-tinagli",
+   "ep-197591"
   ],
   "camera": "https://storia.camera.it/deputato/irene-tinagli-19740416",
   "raccolta": "parlamento",
@@ -25855,7 +25909,8 @@
   "fonti": [
    "rm-bonafe",
    "cam-bonafe",
-   "pt-bonafe"
+   "pt-bonafe",
+   "ep-124814"
   ],
   "camera": "https://storia.camera.it/deputato/simona-bonafe-19730712",
   "raccolta": "parlamento",
@@ -26099,7 +26154,8 @@
   "fonti": [
    "feps-locatelli",
    "pt-locatelli",
-   "wt-locatelli"
+   "wt-locatelli",
+   "ep-28976"
   ],
   "camera": "https://storia.camera.it/deputato/pia-elda-locatelli-19490813",
   "raccolta": "parlamento",
@@ -28862,19 +28918,21 @@
   "vivente": true,
   "luogo": "Alzano Lombardo",
   "regione": "Lombardia",
-  "mandati": "Senato, da marzo a luglio 2018",
+  "mandati": "Senato, da marzo a luglio 2018. Parlamento europeo, dal 2024",
   "gruppo": "Fratelli d’Italia",
   "ruoli": [
    "Diciottesima legislatura (2018–2022)",
    "Senatrice",
-   "Assessora"
+   "Assessora",
+   "Parlamento europeo"
   ],
   "sintesi": "Ex sciatrice, passò dal Senato alla giunta della Lombardia.",
   "biografia": "Era stata una sciatrice professionista e aveva un albergo a Selvino, nella Bergamasca. Nel marzo 2018 fu eletta sia in Senato sia nel Consiglio regionale della Lombardia. Scelse Milano: diventò assessora regionale al Turismo, alla moda e al marketing territoriale, e a luglio finì il suo mandato a Palazzo Madama.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32657",
-   "bn-magoni"
+   "bn-magoni",
+   "ep-257149"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -29522,7 +29580,7 @@
   "vivente": true,
   "luogo": "Milano",
   "regione": "Lombardia",
-  "mandati": "Senato, dal 2018",
+  "mandati": "Senato, dal 2018. Parlamento europeo, dal 2009 al 2014",
   "gruppo": "Forza Italia",
   "ruoli": [
    "Diciottesima legislatura (2018–2022)",
@@ -29539,7 +29597,8 @@
    "s24-ronzulli",
    "ddl-51630",
    "ddl-52825",
-   "ddl-57876"
+   "ddl-57876",
+   "ep-96819"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -30998,7 +31057,8 @@
    "ansa-bizzotto",
    "ddl-57055",
    "ddl-57820",
-   "ddl-58625"
+   "ddl-58625",
+   "ep-97198"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -32971,7 +33031,7 @@
   "vivente": true,
   "luogo": "Milano",
   "regione": "Lombardia",
-  "mandati": "Camera, dal 2022",
+  "mandati": "Camera, dal 2022. Parlamento europeo, dal 2014 al 2022",
   "gruppo": "Movimento 5 Stelle, Alleanza Verdi e Sinistra, poi Partito Democratico",
   "ruoli": [
    "Diciannovesima legislatura (dal 2022)",
@@ -32983,7 +33043,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-evi",
-   "opo-evi"
+   "opo-evi",
+   "ep-124779"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -33964,7 +34025,7 @@
   "vivente": true,
   "luogo": "Lugano",
   "regione": "Nata fuori dai confini di oggi",
-  "mandati": "Camera, dal 2022",
+  "mandati": "Camera, dal 2022. Parlamento europeo, dal 2014 al 2019",
   "gruppo": "Partito Democratico",
   "ruoli": [
    "Diciannovesima legislatura (dal 2022)",
@@ -33980,7 +34041,8 @@
    "opo-schlein",
    "dait-2020",
    "avv-schlein",
-   "sky-schlein"
+   "sky-schlein",
+   "ep-124804"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -36007,18 +36069,20 @@
   "vivente": true,
   "luogo": "Brindisi",
   "regione": "Puglia",
-  "mandati": "Camera, dal 2018 al 2022",
+  "mandati": "Camera, dal 2018 al 2022. Parlamento europeo, dal 2024",
   "gruppo": "Movimento 5 Stelle",
   "ruoli": [
    "Diciottesima legislatura (2018–2022)",
-   "Deputata"
+   "Deputata",
+   "Parlamento europeo"
   ],
   "sintesi": "Avvocata, lavorò dalla giustizia alle attività produttive.",
   "biografia": "Avvocata con un master in politiche di sicurezza locali, fu eletta a trentacinque anni. Cominciò in Commissione Giustizia, passò poi alle Attività produttive e finì la legislatura agli Esteri. Fece parte anche della Giunta per il regolamento e dell’inchiesta sulla comunità Il Forteto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-18-palmisano",
-   "dait-pol18"
+   "dait-pol18",
+   "ep-257135"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
@@ -37137,7 +37201,8 @@
    "dait-2013",
    "provinci-gancia",
    "provinci-gancia-2",
-   "open-gancia"
+   "open-gancia",
+   "ep-197582"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -41274,7 +41339,8 @@
    "affarita-gentile",
    "dols-mag-gentile",
    "universi-gentile",
-   "parltrac-gentile"
+   "parltrac-gentile",
+   "ep-124847"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
