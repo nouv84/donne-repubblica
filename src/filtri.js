@@ -51,6 +51,18 @@ if($('leggi')){
   $('g-tot').textContent=!q?'':n?`${n} ${n===1?'legge':'leggi'} su ${voci.length}`:'Nessuna legge corrisponde. Prova con un’altra parola.'};
  $('g-q').addEventListener('input',cerca);$('g-filtri').hidden=false;
 }
+if($('elenco-luoghi')){
+ const regioni=[...document.querySelectorAll('.posti')].map(d=>({d,n:d.querySelector('summary span'),righe:[...d.querySelectorAll('li')].map(li=>({li,t:' '+pulito(li.textContent).replace(/[^a-z0-9]+/g,' ')}))})),totali=regioni.map(r=>r.n.textContent);
+ const cerca=()=>{const q=pulito($('d-q').value).replace(/[^a-z0-9]+/g,' ').trim();let n=0;
+  regioni.forEach((r,i)=>{const k=r.righe.filter(x=>!(x.li.hidden=!x.t.includes(' '+q))).length;n+=k;r.d.hidden=!k;
+   // Con una ricerca si aprono insieme tutte le regioni trovate; senza, una alla volta
+   q?r.d.removeAttribute('name'):r.d.setAttribute('name','posti');r.d.open=q.length>2&&k>0;r.n.textContent=q?k:totali[i]});
+  $('d-tot').textContent=!q?'':n?(n===1?'1 risultato':n+' risultati'):'Nessun luogo trovato. Se ne conosci uno, segnalacelo.'};
+ const apri=()=>{const d=location.hash.startsWith('#luoghi-')&&document.getElementById(location.hash.slice(1))?.closest('.posti');if(!d)return;if($('d-q').value){$('d-q').value='';cerca()}d.open=true;d.scrollIntoView({block:'start'});d.querySelector('summary').focus({preventScroll:true})};
+ $('d-q').addEventListener('input',cerca);$('d-filtri').hidden=false;addEventListener('hashchange',apri);
+ // Toccando di nuovo la stessa regione l’indirizzo non cambia: la riapriamo da qui
+ document.querySelectorAll('.carta a[href^="#luoghi-"]').forEach(a=>a.addEventListener('click',()=>{if(a.getAttribute('href')===location.hash)apri()}));apri();
+}
 const m=$('modulo');
 if(m){m.addEventListener('submit',async e=>{e.preventDefault();
  const a=m.dataset.a,v=i=>$(i).value.trim(),t=['Donna: '+v('c-donna'),'Tipo: '+$('c-tipo').value,'','Informazione:',v('c-info'),'','Fonte:',v('c-fonte')].join('\n');

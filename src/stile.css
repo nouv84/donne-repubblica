@@ -119,7 +119,9 @@ details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;fon
 .intro+.gruppo{margin-top:34px}
 
 .gruppo>h2+p{margin-bottom:1.25rem}
-.luoghi section{margin-top:30px;scroll-margin-top:16px}.luoghi h2{border-top:2px solid var(--ink);padding-top:12px}.luoghi p+p{margin-top:12px}.luoghi ul{margin:12px 0 0;padding-left:20px}.luoghi li{margin-bottom:8px}
+.luoghi>p+p{margin-top:12px}.luoghi h2{font-size:32px;margin:26px 0 12px}#elenco-luoghi{margin-bottom:26px}#d-filtri .filtri{grid-template-columns:minmax(0,1fr);margin-bottom:8px}#d-tot{font-weight:600}
+.posti{border-top:2px solid var(--ink)}.posti:last-of-type{border-bottom:2px solid var(--ink)}.posti summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:52px}.posti summary::-webkit-details-marker{display:none}.posti summary b{font:800 25px/1.1 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif}.posti summary:hover b{text-decoration:underline;text-underline-offset:4px}.posti summary span::after{content:" +";font-weight:700}.posti[open] summary span::after{content:" −"}
+.posti>div{padding:0 0 18px;scroll-margin-top:64px}.posti ul{margin:10px 0 0;padding-left:20px}.posti li{margin-bottom:7px}
 /* riquadro “Dove è ricordata”: fondo mimosa, un luogo per casella */
 .ricordo{margin:34px 0 10px;padding:22px 24px 20px;background:var(--fascia);border:1px solid var(--seggio);border-radius:14px}.corpo .ricordo h2{margin:0 0 14px}.corpo .ricordo ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:0 28px}
 .corpo .ricordo li{margin:0;padding:11px 0 12px;border-top:1px solid var(--seggio);overflow-wrap:break-word}.ricordo span,.ricordo b{display:block}.ricordo span{font-size:15px;line-height:1.35;color:var(--tenue)}.ricordo b{font:800 24px/1.12 "Sofia Sans Extra Condensed","Arial Narrow",sans-serif;margin-top:3px}
