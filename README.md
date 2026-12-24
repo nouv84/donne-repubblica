@@ -15,6 +15,7 @@ Il sito è su https://www.donnerepubblica.it
 - `dati/leggi.json`: le leggi nate anche da una proposta con la prima firma di una donna, con il collegamento al testo e alla proposta
 - `dati/regioni.json`: la presentazione delle pagine regionali; i nomi fra parentesi graffe diventano collegamenti alle schede
 - `dati/percorsi.json`: i percorsi di lettura della pagina iniziale, con le donne in ordine e poche righe per ognuna
+- `dati/dediche.json`: vie, scuole, sale, premi e francobolli dedicati alle donne delle schede, un luogo per riga con la sua fonte (senza Comune se vale per tutta l’Italia; `*costituenti` se riguarda tutte e ventuno)
 - `dati/foto.json`: autore, licenza e origine di ogni foto (i file sono in `src/foto/`)
 - `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
 - `sito.json`: nome, indirizzo e contatti

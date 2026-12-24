@@ -1,0 +1,2228 @@
+[
+ {
+  "donna": "abbiati",
+  "cosa": "Via",
+  "comune": "Brescia",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "antinori",
+  "cosa": "Via",
+  "comune": "Fano",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Argelato",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Carbonia",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Casalecchio di Reno",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Castel San Pietro Terme",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Castelfiorentino",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Castelnovo di Sotto",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Civitavecchia",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Collecchio",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Crespellano",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Gallarate",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Guspini",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Molinella",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Monte San Pietro",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Montesilvano",
+  "regione": "Abruzzo",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Rosignano Marittimo",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Rovigo",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "San Giorgio di Piano",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Sant’Arpino",
+  "regione": "Campania",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Sant’Ilario d’Enza",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Terni",
+  "regione": "Umbria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Valenza",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bedeschi",
+  "cosa": "Piazzale",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bedeschi",
+  "cosa": "Via",
+  "comune": "Conselice",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bedeschi",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "bedeschi",
+  "cosa": "Via",
+  "comune": "San Secondo Parmense",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "binda",
+  "cosa": "Sentiero",
+  "comune": "Verbania",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "binda",
+  "cosa": "Lapide in via Gioberti, a Suna",
+  "comune": "Verbania",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "borellini",
+  "cosa": "Via",
+  "comune": "Villamassargia",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "borgato",
+  "cosa": "Piazza principale",
+  "comune": "Saonara",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "calzetta",
+  "cosa": "Via",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "calzetta",
+  "cosa": "Via",
+  "comune": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "capponi",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "cerasuolo",
+  "cosa": "Ponte della Sanità",
+  "comune": "Napoli",
+  "regione": "Campania",
+  "anno": "2011",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via",
+  "comune": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via",
+  "comune": "Corsico",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "de-cillia",
+  "cosa": "Via",
+  "comune": "Mereto di Tomba",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "de-cillia",
+  "cosa": "Via",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "d-este",
+  "cosa": "Rotonda a Mestre",
+  "comune": "Venezia",
+  "regione": "Veneto",
+  "anno": "2010",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via",
+  "comune": "Fagagna",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via",
+  "comune": "Mortegliano",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via",
+  "comune": "Oderzo",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Scuola",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Bomporto",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Carpi",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Castelfranco Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Castelnuovo Rangone",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Modena",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Nonantola",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via",
+  "comune": "San Cesario sul Panaro",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Certaldo",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Livorno",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Sesto Fiorentino",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "floreanini",
+  "cosa": "Via",
+  "comune": "Domodossola",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "floreanini",
+  "cosa": "Via",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "galeotti-bianchi",
+  "cosa": "Giardino a Niguarda",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "anno": "2005",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gessi",
+  "cosa": "Via",
+  "comune": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Castenaso",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Cepagatti",
+  "regione": "Abruzzo",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Orsenigo",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Prato",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "San Giovanni in Persiceto",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Sinalunga",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Vibo Valentia",
+  "regione": "Calabria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "giuffrida",
+  "cosa": "Lapide in via Bellia",
+  "comune": "Catania",
+  "regione": "Sicilia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "giuffrida",
+  "cosa": "Cippo in via dei Corvi",
+  "comune": "Genova",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Istituto professionale",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Scuola materna",
+  "comune": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Via",
+  "comune": "Prato",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Via",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Via",
+  "comune": "Albareto",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Via",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Piazza",
+  "comune": "Varese Ligure",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "guarnieri-calo-carducci",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "part-guarnieri-calo-carducci"
+ },
+ {
+  "donna": "guarnieri-calo-carducci",
+  "cosa": "Piazza",
+  "comune": "Castel del Piano",
+  "regione": "Toscana",
+  "fonte": "part-guarnieri-calo-carducci"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Ales",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Bentivoglio",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cadelbosco di Sopra",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Carbonia",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cardano al Campo",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Caserta",
+  "regione": "Campania",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Casoria",
+  "regione": "Campania",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Corsico",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Crespellano",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Genazzano",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Luzzara",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Mantova",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Minturno",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Monterotondo",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Musei",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Nichelino",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Nuoro",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Olbia",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Palaia",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Piombino",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pontedera",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Rivalta di Torino",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Rozzano",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Donà di Piave",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Piero a Sieve",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Savignano sul Rubicone",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Vibo Valentia",
+  "regione": "Calabria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Scuola materna",
+  "comune": "Sarzana",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via",
+  "comune": "Bagno a Ripoli",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via",
+  "comune": "Castelfiorentino",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via",
+  "comune": "Empoli",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via",
+  "comune": "Macerata",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Via, insieme al padre Giovanni",
+  "comune": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "macellari",
+  "cosa": "Via",
+  "comune": "Piacenza",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Carovigno",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Ciampino",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Figline Valdarno",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Livorno",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Modena",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marighetto",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "marighetto",
+  "cosa": "Via",
+  "comune": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "menguzzato",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "menguzzato",
+  "cosa": "Via",
+  "comune": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Crotone",
+  "regione": "Calabria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Minturno",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Rovigo",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "minella-molinari",
+  "cosa": "Biblioteca comunale",
+  "comune": "Noli",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "musu",
+  "cosa": "Biblioteca comunale di Rosignano Solvay",
+  "comune": "Rosignano Marittimo",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "musu",
+  "cosa": "Via",
+  "comune": "Cinisello Balsamo",
+  "regione": "Lombardia",
+  "anno": "2005",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "musu",
+  "cosa": "Sezione dell’ANPI, insieme a Maria Teresa Regard",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2011",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "regard",
+  "cosa": "Sezione dell’ANPI, insieme a Marisa Musu",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2011",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "natali",
+  "cosa": "Via",
+  "comune": "Fermo",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "natali",
+  "cosa": "Via",
+  "comune": "Massa Fermana",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "nicolosi-grasso",
+  "cosa": "Via",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Mosciano Sant’Angelo",
+  "regione": "Abruzzo",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Roggiano Gravina",
+  "regione": "Calabria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noli",
+  "cosa": "Scuola media",
+  "comune": "Campomorone",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "noli",
+  "cosa": "Via",
+  "comune": "Genova",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "peron",
+  "cosa": "Scuola elementare di Rovegro",
+  "comune": "San Bernardino Verbano",
+  "regione": "Piemonte",
+  "fonte": "part-peron"
+ },
+ {
+  "donna": "picech",
+  "cosa": "Via",
+  "comune": "Tarvisio",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Via",
+  "comune": "Rieti",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Alessandria",
+  "regione": "Piemonte",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Castel Maggiore",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Monte San Giusto",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Orta Nova",
+  "regione": "Puglia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Ponsacco",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Rignano sull’Arno",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "San Pier d’Isonzo",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Sant’Elpidio a Mare",
+  "regione": "Marche",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Suzzara",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Via",
+  "comune": "Grezzana",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Via",
+  "comune": "Negrar",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Via",
+  "comune": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Via",
+  "comune": "Verona",
+  "regione": "Veneto",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Lapide all’ingresso della sinagoga",
+  "comune": "Verona",
+  "regione": "Veneto",
+  "fonte": "anpi-rosani"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Lapide nella Scuola ebraica",
+  "comune": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "anpi-rosani"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Arezzo",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Bucine",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Civitella in Val di Chiana",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Laterina",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Monte San Savino",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Via",
+  "comune": "Olbia",
+  "regione": "Sardegna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "tonelli",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "tonelli",
+  "cosa": "Via",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "vacchi",
+  "cosa": "Piazza",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "vacchi",
+  "cosa": "Via",
+  "comune": "Bagnacavallo",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "vassalle",
+  "cosa": "Via",
+  "comune": "Viareggio",
+  "regione": "Toscana",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "vassalle",
+  "cosa": "Scuola elementare di Cavi",
+  "comune": "Lavagna",
+  "regione": "Liguria",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Istituto superiore",
+  "comune": "Cesano Maderno",
+  "regione": "Lombardia",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Istituto superiore",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "viglino",
+  "cosa": "Via",
+  "comune": "Étroubles",
+  "regione": "Valle d’Aosta",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "vuillerminaz",
+  "cosa": "Via",
+  "comune": "Aosta",
+  "regione": "Valle d’Aosta",
+  "fonte": "topo-partigiane"
+ },
+ {
+  "donna": "carloni",
+  "cosa": "Biblioteca comunale",
+  "comune": "Castiglion Fibocchi",
+  "regione": "Toscana",
+  "anno": "2018",
+  "fonte": "arezzo-80"
+ },
+ {
+  "donna": "damiani-prampolini",
+  "cosa": "Sala consiliare",
+  "comune": "Spello",
+  "regione": "Umbria",
+  "anno": "2016",
+  "fonte": "isuc-giornata"
+ },
+ {
+  "donna": "fontana",
+  "cosa": "Targa in municipio",
+  "comune": "Veronella",
+  "regione": "Veneto",
+  "anno": "2016",
+  "fonte": "arena-fontana"
+ },
+ {
+  "donna": "arisi",
+  "cosa": "Sala consiliare",
+  "comune": "Borgosatollo",
+  "regione": "Lombardia",
+  "anno": "2021",
+  "fonte": "bruno-arisi"
+ },
+ {
+  "donna": "bartolotti",
+  "cosa": "Scuola primaria di Savarna",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "carlino-bartolotti"
+ },
+ {
+  "donna": "chiarini",
+  "cosa": "Centro di documentazione sull’antifascismo, insieme al marito Remo Scappini",
+  "comune": "Empoli",
+  "regione": "Toscana",
+  "fonte": "vinciarese-chiarini"
+ },
+ {
+  "donna": "fittaioli",
+  "cosa": "Associazione di ricerca culturale",
+  "comune": "Foligno",
+  "regione": "Umbria",
+  "anno": "2008",
+  "fonte": "ee-fittaioli-luciana"
+ },
+ {
+  "donna": "fazio-longo",
+  "cosa": "Largo",
+  "comune": "Termoli",
+  "regione": "Molise",
+  "anno": "2019",
+  "fonte": "bertolini-fazio"
+ },
+ {
+  "donna": "balconi",
+  "cosa": "Parco dei bambini",
+  "comune": "Novara",
+  "regione": "Piemonte",
+  "anno": "2012",
+  "fonte": "ee-balconi-marcella"
+ },
+ {
+  "donna": "cassanmagnago",
+  "cosa": "Targa ai giardini di via Donizetti",
+  "comune": "Vimercate",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "giorno-cassanmagnago"
+ },
+ {
+  "donna": "farneti",
+  "cosa": "Fondazione di studi e ricerca",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "anno": "2007",
+  "fonte": "ee-farneti-ariella"
+ },
+ {
+  "donna": "marucci",
+  "cosa": "Largo",
+  "comune": "Norcia",
+  "regione": "Umbria",
+  "anno": "2008",
+  "fonte": "pg-partigiane"
+ },
+ {
+  "donna": "ghilardotti",
+  "cosa": "Sala di Palazzo Pirelli",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "anno": "2015",
+  "fonte": "lq-ghilardotti"
+ },
+ {
+  "donna": "ghilardotti",
+  "cosa": "Associazione che aiuta le ragazze a studiare",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "fonte": "assoc-ghilardotti"
+ },
+ {
+  "donna": "calvo",
+  "cosa": "Via",
+  "comune": "Alessandria",
+  "regione": "Piemonte",
+  "anno": "2021",
+  "fonte": "pic-calvo"
+ },
+ {
+  "donna": "nonnis",
+  "cosa": "Hospice",
+  "comune": "Oristano",
+  "regione": "Sardegna",
+  "anno": "2020",
+  "fonte": "orn-nonnis"
+ },
+ {
+  "donna": "nardini",
+  "cosa": "Giardino in via Martiri d’Otranto",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "ba-nardini"
+ },
+ {
+  "donna": "cardon",
+  "cosa": "Via",
+  "comune": "Torre Pellice",
+  "regione": "Piemonte",
+  "fonte": "part-cardon-3"
+ },
+ {
+  "donna": "pasi",
+  "cosa": "Area verde a Villanova",
+  "comune": "Bagnacavallo",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "part-pasi-2"
+ },
+ {
+  "donna": "piazza",
+  "cosa": "Sezione dell’ANPI",
+  "comune": "Guidonia Montecelio",
+  "regione": "Lazio",
+  "fonte": "part-piazza-2"
+ },
+ {
+  "donna": "benincasa",
+  "cosa": "Lapide in via Mentana",
+  "comune": "Monza",
+  "regione": "Lombardia",
+  "fonte": "part-benincasa-2"
+ },
+ {
+  "donna": "contu",
+  "cosa": "Sala dell’assessorato regionale alla Programmazione",
+  "comune": "Cagliari",
+  "regione": "Sardegna",
+  "anno": "2026",
+  "fonte": "sardinia-contu"
+ },
+ {
+  "donna": "nicosia-caruselli",
+  "cosa": "Premio per giovani avvocate",
+  "comune": "Agrigento",
+  "regione": "Sicilia",
+  "anno": "2007",
+  "fonte": "scrivo-l-nicosia-caruselli"
+ },
+ {
+  "donna": "nicosia-caruselli",
+  "cosa": "Via al Villaggio Mosè",
+  "comune": "Agrigento",
+  "regione": "Sicilia",
+  "anno": "2020",
+  "fonte": "agrigent-nicosia-caruselli"
+ },
+ {
+  "donna": "pieralli",
+  "cosa": "Teatro Studio",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "feel-flo-pieralli"
+ },
+ {
+  "donna": "galdieri",
+  "cosa": "Via del centro medico di Villa Silvia",
+  "comune": "Roccapiemonte",
+  "regione": "Campania",
+  "fonte": "vv-galdieri"
+ },
+ {
+  "donna": "russo",
+  "cosa": "Aula consiliare",
+  "comune": "Roccaforte del Greco",
+  "regione": "Calabria",
+  "anno": "2018",
+  "fonte": "part-russo-2"
+ },
+ {
+  "donna": "tosetti",
+  "cosa": "Sala consiliare",
+  "comune": "Fanano",
+  "regione": "Emilia-Romagna",
+  "anno": "2017",
+  "fonte": "modena-tosetti"
+ },
+ {
+  "donna": "sanna",
+  "cosa": "Sala della commissione Autonomia del Consiglio regionale, insieme a Ninetta Bartoli",
+  "comune": "Cagliari",
+  "regione": "Sardegna",
+  "fonte": "sardegnalive-sanna"
+ },
+ {
+  "donna": "bartoli",
+  "cosa": "Sala della commissione Autonomia del Consiglio regionale, insieme a Margherita Sanna",
+  "comune": "Cagliari",
+  "regione": "Sardegna",
+  "fonte": "sardegnalive-sanna"
+ },
+ {
+  "donna": "bartoli",
+  "cosa": "Piazza",
+  "comune": "Borutta",
+  "regione": "Sardegna",
+  "anno": "2018",
+  "fonte": "topo-borutta"
+ },
+ {
+  "donna": "barbolini",
+  "cosa": "Parco",
+  "comune": "Sassuolo",
+  "regione": "Emilia-Romagna",
+  "fonte": "anpi-barbolini"
+ },
+ {
+  "donna": "guidetti",
+  "cosa": "Via",
+  "comune": "Sant’Ilario d’Enza",
+  "regione": "Emilia-Romagna",
+  "fonte": "anpi-guidetti"
+ },
+ {
+  "donna": "guidetti",
+  "cosa": "Ritratto nel monumento alla Resistenza, sulla strada da Quara a Cerrè Marabino",
+  "comune": "Toano",
+  "regione": "Emilia-Romagna",
+  "anno": "1981",
+  "fonte": "anpi-guidetti"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Sesto Fiorentino",
+  "regione": "Toscana",
+  "fonte": "anpi-gobetti"
+ },
+ {
+  "donna": "verrotti",
+  "cosa": "Stanza del sindaco",
+  "comune": "Pianella",
+  "regione": "Abruzzo",
+  "anno": "2025",
+  "fonte": "ilpescara-verrotti"
+ },
+ {
+  "donna": "antinori",
+  "cosa": "Sezione dell’ANPI",
+  "comune": "Fano",
+  "regione": "Marche",
+  "anno": "2011",
+  "fonte": "part-antinori-2"
+ },
+ {
+  "donna": "del-rio",
+  "cosa": "Piazza",
+  "comune": "Bibbiano",
+  "regione": "Emilia-Romagna",
+  "anno": "2019",
+  "fonte": "part-del-rio-3"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Bellaria-Igea Marina",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Calderara di Reno",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Canicattì",
+  "regione": "Sicilia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Carpi",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Colbordolo",
+  "regione": "Marche",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Modica",
+  "regione": "Sicilia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Moncalieri",
+  "regione": "Piemonte",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Ozzano dell’Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pescara",
+  "regione": "Abruzzo",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pianezza",
+  "regione": "Piemonte",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pomigliano d’Arco",
+  "regione": "Campania",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Ragusa",
+  "regione": "Sicilia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Quirico d’Orcia",
+  "regione": "Toscana",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Fondazione",
+  "comune": "",
+  "regione": "",
+  "fonte": "nazione-poggibonsi"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Carpi",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Pessano con Bornago",
+  "regione": "Lombardia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Pisa",
+  "regione": "Toscana",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Passaggio pedonale sul Canale Emissario",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Piazza",
+  "comune": "Adria",
+  "regione": "Veneto",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Chioggia",
+  "regione": "Veneto",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Giardino",
+  "comune": "Padova",
+  "regione": "Veneto",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "L’Aquila",
+  "regione": "Abruzzo",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Monteleone Sabino",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Perugia",
+  "regione": "Umbria",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Cantiano",
+  "regione": "Marche",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Percorso d’arte in via Nilde Iotti",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "anno": "2020",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Vicchio",
+  "regione": "Toscana",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Area verde in via della Lucchesina",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "anno": "2020",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bianchini",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Brescia",
+  "regione": "Lombardia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bianchini",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Castenedolo",
+  "regione": "Lombardia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "bianchini",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "de-unterrichter-jervolino",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Salerno",
+  "regione": "Campania",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Area verde",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "penna-buscemi",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Caltagirone",
+  "regione": "Sicilia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Area verde",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "rossi",
+  "cosa": "Via o altro spazio pubblico",
+  "comune": "Codevilla",
+  "regione": "Lombardia",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "rossi",
+  "cosa": "Area verde in via Casarosa",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "anno": "2020",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "rossi",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "montagnana",
+  "cosa": "Tratto della ciclabile di Monte Mario",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "imp-madri"
+ },
+ {
+  "donna": "gallico-spano",
+  "cosa": "Area verde in via Gagarin",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "anno": "2020",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "minella-molinari",
+  "cosa": "Area verde in via Allori",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "anno": "2020",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Pista ciclabile di Fornacette",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "fonte": "gonews-calcinaia"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Rotatoria de La Gabella",
+  "comune": "Calci",
+  "regione": "Toscana",
+  "anno": "2021",
+  "fonte": "gonews-calci"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Bellusco",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "giorno-bellusco"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Casa delle Associazioni",
+  "comune": "Arese",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "giorno-arese"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Aula consiliare",
+  "comune": "Paderno Dugnano",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "giorno-paderno"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Cambiago",
+  "regione": "Lombardia",
+  "anno": "2025",
+  "fonte": "giorno-cambiago"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Rotonda a Viserba Monte",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "2024",
+  "fonte": "piazza-rimini"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Parco",
+  "comune": "Chivasso",
+  "regione": "Piemonte",
+  "anno": "2025",
+  "fonte": "topo-chivasso"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via a Mestre",
+  "comune": "Venezia",
+  "regione": "Veneto",
+  "anno": "2019",
+  "fonte": "topo-mestre"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Premio annuale",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "fonte": "bo-premio-anselmi"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Borse di studio per laureate",
+  "comune": "Venezia",
+  "regione": "Veneto",
+  "anno": "2024",
+  "fonte": "unive-borse-anselmi"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Francobollo per i quarant’anni dalla nomina a ministra",
+  "comune": "",
+  "regione": "",
+  "anno": "2016",
+  "fonte": "postalista-2016"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Premio per tesi di laurea",
+  "comune": "",
+  "regione": "",
+  "fonte": "polito-premio-conti"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Giardino",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "polito-ravera"
+ },
+ {
+  "donna": "lagostena-bassi",
+  "cosa": "Fondazione",
+  "comune": "",
+  "regione": "",
+  "anno": "2024",
+  "fonte": "pan-lagostena"
+ },
+ {
+  "donna": "colombo-svevo",
+  "cosa": "Fondazione",
+  "comune": "",
+  "regione": "",
+  "fonte": "fon-svevo"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Piazzale della stazione, dedicato a tutte le ventuno Costituenti",
+  "comune": "Monza",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "giorno-costituenti"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Sala del Consiglio comunale, dedicata a tutte le ventuno Costituenti",
+  "comune": "Poggibonsi",
+  "regione": "Toscana",
+  "anno": "2026",
+  "fonte": "nazione-poggibonsi"
+ },
+ {
+  "donna": "rodano",
+  "cosa": "Francobollo",
+  "comune": "",
+  "regione": "",
+  "anno": "2025",
+  "fonte": "postalista-2025"
+ }
+]

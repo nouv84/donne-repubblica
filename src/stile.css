@@ -119,3 +119,4 @@ details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;fon
 .intro+.gruppo{margin-top:34px}
 
 .gruppo>h2+p{margin-bottom:1.25rem}
+.luoghi section{margin-top:30px;scroll-margin-top:16px}.luoghi h2{border-top:2px solid var(--ink);padding-top:12px}.luoghi p+p{margin-top:12px}.luoghi ul{margin:12px 0 0;padding-left:20px}.luoghi li{margin-bottom:8px}

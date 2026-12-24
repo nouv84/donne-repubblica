@@ -21463,5 +21463,100 @@
   "titolo": "Maria Magnani Noya, mandati al Parlamento europeo",
   "ente": "Parlamento europeo, dati aperti",
   "url": "https://data.europarl.europa.eu/api/v2/meps/994"
+ },
+ "imp-madri": {
+  "titolo": "Le Madri della Repubblica",
+  "ente": "impagine.it",
+  "url": "https://www.impagine.it/in-evidenza/italia-le-madri-della-repubblica/?print=pdf"
+ },
+ "gonews-calcinaia": {
+  "titolo": "Altre aree di Calcinaia intitolate alle madri costituenti, 1º settembre 2020",
+  "ente": "gonews.it",
+  "url": "https://www.gonews.it/?p=1062946"
+ },
+ "gonews-calci": {
+  "titolo": "Calci, la rotatoria de La Gabella intitolata a Teresa Mattei, 28 ottobre 2021",
+  "ente": "gonews.it",
+  "url": "https://www.gonews.it/2021/10/28/calci-la-rotatoria-de-la-gabella-intitolata-a-teresa-mattei/amp/"
+ },
+ "topo-borutta": {
+  "titolo": "Borutta omaggia la figura di Ninetta Bartoli, 10 giugno 2018",
+  "ente": "Sardegna Live, rassegna stampa di Toponomastica femminile",
+  "url": "https://toponomasticafemminile.com/sito/images/dicono-di-noi/rassegna-stampa/2018/doc/toponomastica_femminile/sardegna%20live%20100618.pdf"
+ },
+ "giorno-bellusco": {
+  "titolo": "Una piazza per Tina Anselmi, 26 aprile 2026",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/monza-brianza/cronaca/una-piazza-per-tina-anselmi-15ebd06b"
+ },
+ "giorno-arese": {
+  "titolo": "Le donne della Casa delle Associazioni, 12 maggio 2026",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/milano/cronaca/da-tina-anselmi-a-lea-d54caf00"
+ },
+ "giorno-paderno": {
+  "titolo": "Aula consiliare intitolata a Tina Anselmi, 4 giugno 2026",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/milano/cronaca/aula-consiliare-intitolata-a-tina-0ac7e5b0"
+ },
+ "giorno-cambiago": {
+  "titolo": "Cambiago, una via per Tina Anselmi, 3 agosto 2025",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/milano/cronaca/cambiago-una-via-per-tina-7ef2f59a"
+ },
+ "piazza-rimini": {
+  "titolo": "Intitolata a Tina Anselmi una rotonda, 24 aprile 2024",
+  "ente": "La Piazza, Rimini",
+  "url": "https://lapiazzarimini.it/2024/rimini-strade-intitolata-a-tina-anselmi-una-rotonda"
+ },
+ "topo-chivasso": {
+  "titolo": "Chivasso dedica un giardino a Tina Anselmi, 8 marzo 2025",
+  "ente": "La Stampa, rassegna stampa di Toponomastica femminile",
+  "url": "https://toponomasticafemminile.com/sito/images/dicono-di-noi/rassegna-stampa/2025/doc/4La_Stampa_080325.pdf"
+ },
+ "topo-mestre": {
+  "titolo": "Intitolata a Tina Anselmi la strada tra via Vespucci e via Vallenari, 7 giugno 2019",
+  "ente": "Rassegna stampa di Toponomastica femminile",
+  "url": "https://toponomasticafemminile.com/sito/images/dicono-di-noi/rassegna-stampa/2019/doc/toponomastica_femminile/vicenza%20pi%C3%B9_070619.pdf"
+ },
+ "postalista-2016": {
+  "titolo": "I francobolli per i 70 anni della Repubblica e per la prima ministra, 1º giugno 2016",
+  "ente": "Il Postalista",
+  "url": "https://www.ilpostalista.it/emissioni2016/italia/20160601.pdf"
+ },
+ "bo-premio-anselmi": {
+  "titolo": "Premio Tina Anselmi 2026, decima edizione: le premiate",
+  "ente": "Comune di Bologna",
+  "url": "https://www.comune.bologna.it/novita/comunicati-stampa/sites/default/files/2026-05/Elenco%20premiate%20con%20motivazioni%20-PREMIO%20TINA%20ANSELMI%202026_definitivo.pdf"
+ },
+ "unive-borse-anselmi": {
+  "titolo": "Nove borse di studio “Tina Anselmi” 2024",
+  "ente": "Università Ca’ Foscari Venezia",
+  "url": "https://apps.unive.it/common2/file/download/borse_studio/660fb8141d743"
+ },
+ "polito-premio-conti": {
+  "titolo": "Premio ICU Laura Conti 2025, ventiseiesima edizione",
+  "ente": "Politecnico di Torino",
+  "url": "https://www.polito.it/ateneo/comunicazione-e-ufficio-stampa/avvisi/news?idn=26567"
+ },
+ "polito-ravera": {
+  "titolo": "Camminata dal giardino Camilla Ravera, 30 aprile 2026",
+  "ente": "Politecnico di Torino",
+  "url": "https://www.polito.it/ateneo/comunicazione-e-ufficio-stampa/appuntamenti/news?idn=28924"
+ },
+ "giorno-costituenti": {
+  "titolo": "La piazza delle Costituenti, 6 giugno 2026",
+  "ente": "Il Giorno",
+  "url": "https://www.ilgiorno.it/monza-brianza/cronaca/la-piazza-delle-costituenti-davanti-dd784fe8"
+ },
+ "nazione-poggibonsi": {
+  "titolo": "Sala del Consiglio comunale intitolata alle Madri Costituenti, 6 giugno 2026",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/siena/cronaca/poggibonsi-scelta-importante-sala-del-476ff65d"
+ },
+ "postalista-2025": {
+  "titolo": "Francobollo dedicato a Maria Lisa Cinciari Rodano, 8 marzo 2025",
+  "ente": "Il Postalista",
+  "url": "https://ilpostalista.it/emissioni2025it/pdf_francobolli/16.pdf"
  }
 }
