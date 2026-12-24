@@ -1,0 +1,1 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:390,height:844}});await p.goto('file://@PROGETTO@/pubblico/privacy.html');await p.screenshot({path:'pv.png',fullPage:true});await b.close()})()

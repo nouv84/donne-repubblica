@@ -1,0 +1,2 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();for(const [i,w,s] of [['rossa-sabina',390,'light'],['ferraguti',1280,'light'],['battaggia',390,'dark'],['pisa',1280,'dark']]){const p=await b.newPage({viewport:{width:w,height:900},colorScheme:s});await p.goto('file://@PROGETTO@/pubblico/donne/'+i+'.html');console.log(i,await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth));await p.screenshot({path:`@LAVORO@/lungo-${i}.png`,fullPage:true});}
+await b.close()})()

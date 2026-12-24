@@ -1,0 +1,7 @@
+const{chromium}=require('playwright');(async()=>{const b=await chromium.launch(),D='file://@PROGETTO@/pubblico/';const p=await b.newPage({viewport:{width:390,height:844}});p.on('pageerror',e=>console.log('ERR',e.message));let st=200,got;
+await p.route('https://submit-form.com/**',async r=>{const h={'access-control-allow-origin':'*','access-control-allow-headers':'*'};if(r.request().method()==='OPTIONS')return r.fulfill({status:204,headers:h});got=[r.request().url(),r.request().postData()];r.fulfill({status:st,headers:h,contentType:'application/json',body:'{}'})});
+await p.goto(D+'contribuisci.html');const fill=async m=>{await p.fill('#c-donna','Nilde Iotti');await p.fill('#c-info','Una data');await p.fill('#c-fonte','Libro');if(m)await p.fill('#c-email',m)};
+await fill('sbagliata');await p.click('#modulo button');await p.waitForTimeout(300);console.log('email errata, inviato?',!!got);
+await fill('prova@example.com');await p.click('#modulo button');await p.waitForTimeout(500);console.log(got,await p.textContent('#c-inviata'),'| svuotato',await p.inputValue('#c-donna')==='');await p.screenshot({path:'inv.png',fullPage:true});
+got=0;st=500;await fill();await p.click('#modulo button');await p.waitForTimeout(500);console.log(got[1],'|',await p.textContent('#c-msg'),'| testo tenuto',await p.inputValue('#c-donna'));
+await p.goto(D+'privacy.html');console.log((await p.textContent('main')).match(/Chi ci scrive[\s\S]{0,1100}/)[0]);await b.close()})()
