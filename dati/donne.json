@@ -10002,7 +10002,7 @@
   "id": "idem",
   "nome": "Josefa",
   "cognome": "Idem",
-  "nascita": "1964",
+  "nascita": "1964-09-23",
   "vivente": true,
   "luogo": "Goch",
   "regione": "Nata fuori dai confini di oggi",
@@ -10017,7 +10017,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-idem",
-   "gov-letta"
+   "gov-letta",
+   "senato-29112"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -10275,7 +10276,7 @@
   "id": "giannini-stefania",
   "nome": "Stefania",
   "cognome": "Giannini",
-  "nascita": "1960",
+  "nascita": "1960-11-18",
   "vivente": true,
   "luogo": "Lucca",
   "regione": "Toscana",
@@ -10290,7 +10291,8 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-giannini-stefania",
-   "gov-renzi"
+   "gov-renzi",
+   "senato-29211"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -10358,7 +10360,7 @@
   "id": "stefani",
   "nome": "Erika",
   "cognome": "Stefani",
-  "nascita": "1971",
+  "nascita": "1971-07-18",
   "vivente": true,
   "luogo": "Valdagno",
   "regione": "Veneto",
@@ -10380,7 +10382,8 @@
    "gov-conte1",
    "gov-draghi",
    "f36-stefani",
-   "f36-stefani2"
+   "f36-stefani2",
+   "senato-29185"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -10389,7 +10392,7 @@
   "id": "lezzi",
   "nome": "Barbara",
   "cognome": "Lezzi",
-  "nascita": "1972",
+  "nascita": "1972-04-24",
   "vivente": true,
   "luogo": "Lecce",
   "regione": "Puglia",
@@ -10408,7 +10411,8 @@
    "tre-lezzi",
    "gov-conte1",
    "agi-draghi-senato",
-   "agi-draghi-quaranta"
+   "agi-draghi-quaranta",
+   "senato-29117"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -10664,7 +10668,7 @@
   "id": "catalfo",
   "nome": "Nunzia",
   "cognome": "Catalfo",
-  "nascita": "1967",
+  "nascita": "1967-07-29",
   "vivente": true,
   "luogo": "Catania",
   "regione": "Sicilia",
@@ -10682,7 +10686,8 @@
   "fonti": [
    "tre-catalfo",
    "gov-conte2",
-   "f36-catalfo"
+   "f36-catalfo",
+   "senato-29066"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -11215,7 +11220,7 @@
   "id": "casellati",
   "nome": "Maria Elisabetta",
   "cognome": "Alberti Casellati",
-  "nascita": "1946",
+  "nascita": "1946-08-12",
   "vivente": true,
   "luogo": "Rovigo",
   "regione": "Veneto",
@@ -11241,7 +11246,8 @@
    "gov-berl2",
    "gov-berl3",
    "gov-berl4",
-   "gov-meloni"
+   "gov-meloni",
+   "senato-32"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati"
@@ -11515,7 +11521,7 @@
   "id": "tesei",
   "nome": "Donatella",
   "cognome": "Tesei",
-  "nascita": "1958",
+  "nascita": "1958-06-17",
   "vivente": true,
   "luogo": "Foligno",
   "nataIn": "Umbria",
@@ -11537,7 +11543,8 @@
    "um-tesei",
    "open-tesei",
    "post-proietti",
-   "naz-tesei-sisma"
+   "naz-tesei-sisma",
+   "senato-32720"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -23086,6 +23093,54 @@
    "senato-136",
    "at-baldelli",
    "sen12-60"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barin",
+  "nome": "Luigia",
+  "cognome": "Barin",
+  "nascita": "1935-06-01",
+  "morte": "1985-08-23",
+  "luogo": "Ceregnano",
+  "regione": "Veneto",
+  "mandati": "Senato, dal 1982 al 1983",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Ottava legislatura (1979–1983)",
+   "Senatrice"
+  ],
+  "sintesi": "Impiegata del Polesine, entrò al Senato nel settembre del 1982.",
+  "biografia": "Nel giugno del 1979 si candidò al Senato nel collegio di Rovigo, la città dove viveva. Prese 39.730 voti, più di tutti gli altri candidati del collegio, ma in quel momento non ottenne il seggio. Entrò a Palazzo Madama tre anni dopo, il 2 settembre 1982, a legislatura già iniziata. Lavorò alla commissione Agricoltura fino alle elezioni del 1983. Morì due anni più tardi, a cinquant’anni.",
+  "fonti": [
+   "senato-7314",
+   "min-sen-1979"
+  ],
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vevante-scioletti",
+  "nome": "Maria",
+  "cognome": "Vevante Scioletti",
+  "nascita": "1941-08-08",
+  "vivente": true,
+  "luogo": "Rimini",
+  "regione": "Emilia-Romagna",
+  "mandati": "Senato, dal 1994 al 1996",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Senatrice"
+  ],
+  "sintesi": "Insegnante di lettere alle medie, fu eletta al Senato in Abruzzo.",
+  "biografia": "Nata a Rimini, viveva a Pescara e insegnava lettere alle scuole medie. Nel 1992 si candidò al Senato nel collegio di Pescara con il Movimento sociale italiano e non fu eletta. Ci riprovò nel marzo del 1994 a Lanciano, con Alleanza nazionale: ebbe 36.220 voti ed entrò a Palazzo Madama con la quota proporzionale. Dal maggio di quell’anno fino alla fine della legislatura fece parte della commissione che si occupa di scuola e beni culturali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "senato-2486",
+   "min-sen-1992",
+   "min-sen-1994"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"

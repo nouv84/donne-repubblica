@@ -21123,5 +21123,65 @@
   "titolo": "La vita piena di Rossana Rossanda, 24 settembre 2020",
   "ente": "Internazionale",
   "url": "https://www.internazionale.it/magazine/jerome-gautheret/2020/09/24/la-vita-piena-di-rossana-rossanda"
+ },
+ "min-sen-1979": {
+  "titolo": "Elezioni del Senato del 1979, liste e candidati",
+  "ente": "Ministero dell’Interno, archivio delle elezioni",
+  "url": "https://dait.interno.gov.it/documenti/opendata/senato/senato-19790603.zip"
+ },
+ "min-sen-1992": {
+  "titolo": "Elezioni del Senato del 1992, liste e candidati",
+  "ente": "Ministero dell’Interno, archivio delle elezioni",
+  "url": "https://dait.interno.gov.it/documenti/opendata/senato/senato-19920405.zip"
+ },
+ "min-sen-1994": {
+  "titolo": "Elezioni del Senato del 1994, liste e candidati",
+  "ente": "Ministero dell’Interno, archivio delle elezioni",
+  "url": "https://dait.interno.gov.it/documenti/opendata/senato/senato-19940327.zip"
+ },
+ "senato-7314": {
+  "titolo": "Luigia Barin, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/7314"
+ },
+ "senato-2486": {
+  "titolo": "Maria Vevante Scioletti, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/2486"
+ },
+ "senato-29112": {
+  "titolo": "Josefa Idem, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29112"
+ },
+ "senato-29211": {
+  "titolo": "Stefania Giannini, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29211"
+ },
+ "senato-29185": {
+  "titolo": "Erika Stefani, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29185"
+ },
+ "senato-29117": {
+  "titolo": "Barbara Lezzi, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29117"
+ },
+ "senato-29066": {
+  "titolo": "Nunzia Catalfo, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/29066"
+ },
+ "senato-32": {
+  "titolo": "Maria Elisabetta Alberti Casellati, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/32"
+ },
+ "senato-32720": {
+  "titolo": "Donatella Tesei, dati anagrafici e mandati",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/senatore/32720"
  }
 }
