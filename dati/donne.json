@@ -40014,5 +40014,677 @@
    "bol-viani-2"
   ],
   "stato": "dati-verificati"
+ },
+ {
+  "id": "giuffrida",
+  "nome": "Graziella",
+  "cognome": "Giuffrida",
+  "nascita": "1923",
+  "morte": "1945",
+  "luogo": "Catania",
+  "regione": "Liguria",
+  "nataIn": "Sicilia",
+  "attiva": "Genova, val Polcevera",
+  "formazione": "Squadre di azione patriottica (SAP)",
+  "sintesi": "Fermata su un tram di Genova con una rivoltella, fu uccisa dai tedeschi in val Polcevera nel 1945.",
+  "biografia": "Crebbe a Catania, in via Bellia, nel quartiere di San Cristoforo. A vent’anni si trasferì a Genova con il fratello per cercare lavoro. Voleva fare la maestra. In città entrò nelle SAP, le Squadre di azione patriottica. Nel marzo 1945 soldati tedeschi la fermarono su un tram e le trovarono addosso una rivoltella. Fu portata in un comando tedesco in val Polcevera, dove erano prigionieri altri quattro partigiani. Tutti e cinque furono torturati e uccisi, probabilmente tra il 23 e il 25 marzo. I corpi furono trovati il 28 aprile a Rocca dei Corvi. A Catania una lapide tra via Bellia e piazza Machiavelli ricorda lei e Salvatore Giuffrida.",
+  "nota": "Le fonti danno date di nascita diverse: 15 novembre 1923 (Atlante delle stragi), 13 novembre 1923 (Patria indipendente), 1924 (LiveUniCT). Il giorno della morte non è certo. L’Atlante la chiama Grazia o Graziella.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-giuffrida",
+   "part-giuffrida-2",
+   "part-giuffrida-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "benincasa",
+  "nome": "Salvatrice",
+  "cognome": "Benincasa",
+  "nascita": "1924-01-05",
+  "morte": "1944-12-17",
+  "luogo": "Catania",
+  "regione": "Lombardia",
+  "nataIn": "Sicilia",
+  "attiva": "Milano e Monza, Brigate Matteotti",
+  "formazione": "Brigate Matteotti",
+  "battaglia": "Mara",
+  "sintesi": "Operaia alla Montecatini di Milano, fu staffetta delle Brigate Matteotti e fu uccisa a Monza a vent’anni.",
+  "biografia": "Lasciò Catania da bambina: la famiglia si trasferì a Trieste e nel 1939 a Milano. Qui lavorò come operaia alla Montecatini. Nel luglio 1944 entrò nelle Brigate Matteotti come staffetta, con il nome di “Mara”. Fu arrestata mentre eseguiva un incarico. A Monza la interrogarono nei locali della GIL, l’organizzazione giovanile fascista, e la torturarono. Fu poi lasciata sul ponte di via Mentana, dove morì il 17 dicembre 1944. Non aveva documenti: la madre la riconobbe solo nel 1945. Una lapide la ricorda in via Mentana.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-benincasa",
+   "part-benincasa-2",
+   "part-giuffrida-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sapienza",
+  "nome": "Goliarda",
+  "cognome": "Sapienza",
+  "nascita": "1924-05-10",
+  "morte": "1996-08-30",
+  "luogo": "Catania",
+  "regione": "Lazio",
+  "nataIn": "Sicilia",
+  "attiva": "Roma, Brigata Vespri",
+  "formazione": "Brigata Vespri",
+  "sintesi": "A Roma fece parte della Brigata Vespri, organizzata dal padre; fu poi attrice e scrittrice.",
+  "biografia": "Nel 1941 lasciò Catania per Roma, dove studiò all’Accademia nazionale d’arte drammatica con una borsa di studio. Nel 1943 il padre Giuseppe organizzò a Roma la Brigata Vespri e lei ne fece parte. In settembre la polizia fascista la cercava: si rifugiò in un convento e per alcuni mesi non frequentò le lezioni. Dopo la guerra fondò la compagnia teatrale T45 e recitò anche per il cinema, con registi come Blasetti e Visconti. Dagli anni Sessanta si dedicò alla scrittura. Pubblicò “Lettera aperta” nel 1967 e “L’università di Rebibbia” nel 1983. “L’arte della gioia”, scritto tra il 1969 e il 1976, uscì intero solo dopo la sua morte.",
+  "nota": "Fu registrata all’anagrafe il 19 giugno 1924.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-sapienza",
+   "part-sapienza-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-falco",
+  "nome": "Laura",
+  "cognome": "Di Falco",
+  "nascita": "1910-09-03",
+  "morte": "2002-02-05",
+  "luogo": "Canicattini Bagni",
+  "regione": "Lazio",
+  "nataIn": "Sicilia",
+  "attiva": "Roma, Partito d’Azione",
+  "formazione": "Partito d’Azione",
+  "sintesi": "Insegnante a Roma, collaborò alla Resistenza con il Partito d’Azione; nel 1976 arrivò in finale allo Strega.",
+  "biografia": "All’anagrafe era Laura Anna Lucia Carpinteri. Studiò al liceo Gargallo di Siracusa e poi filosofia alla Scuola normale superiore di Pisa. Insegnò per un breve periodo a Siracusa e dal 1935 a Roma. Con il marito Felice Di Falco collaborò alla Resistenza e militò nel Partito d’Azione, accanto a Ugo La Malfa. Nel 1948 uscirono i suoi primi racconti sul giornale “Il Momento”. Dal 1950 al 1966 scrisse per “Il Mondo”. Pubblicò diversi romanzi, tra cui “Paura del giorno” nel 1954. “L’inferriata”, ambientato a Ortigia, fu finalista al premio Strega nel 1976.",
+  "nota": "Le fonti non precisano quali compiti ebbe nella Resistenza. Della collaborazione alla lotta partigiana parla il Comune di Siracusa; Artribune parla di attività politica per il Partito d’Azione.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza"
+  ],
+  "fonti": [
+   "part-di-falco",
+   "part-di-falco-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "di-marzio",
+  "nome": "Maria",
+  "cognome": "Di Marzio",
+  "nascita": "1906",
+  "luogo": "Campo di Giove",
+  "regione": "Abruzzo",
+  "attiva": "Conca di Sulmona, banda Sciuba",
+  "formazione": "Banda Sciuba",
+  "sintesi": "Nascose e sfamò per circa quaranta giorni sette prigionieri fuggiti dal campo di Fonte d’Amore.",
+  "biografia": "Nell’autunno del 1943 accolse sette prigionieri alleati fuggiti dal campo di Fonte d’Amore, vicino a Sulmona. Diede loro vestiti e cibo e sotterrò gli zaini. L’aiuto durò circa quaranta giorni. Dopo una spiata il figlio portò gli uomini in una capanna vicino a Fonte Romana, e la famiglia continuò a rifornirli. I tedeschi la interrogarono con il fucile puntato: lei negò tutto. Fu riconosciuta partigiana combattente della banda Sciuba, dal 15 settembre 1943 al 10 giugno 1944, con il grado di sergente. Ebbe un attestato di benemerenza, un premio di 4.000 lire e la Médaille de la Reconnaissance Française.",
+  "nota": "La data di nascita è il 15 dicembre 1906 per l’elenco dell’Archivio di Stato di Chieti, il 6 dicembre per l’articolo di La Morgia e Setta. La data di morte non è indicata dalle fonti.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-di-marzio",
+   "part-di-marzio-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "imperoli",
+  "nome": "Iride",
+  "cognome": "Imperoli",
+  "nascita": "1918-04-13",
+  "luogo": "Valmontone",
+  "regione": "Abruzzo",
+  "nataIn": "Lazio",
+  "attiva": "Conca di Sulmona",
+  "sintesi": "Guidò da Sulmona a Roma un gruppo di prigionieri alleati fuggiti dal campo 78.",
+  "biografia": "Agì nella Conca di Sulmona, dove si trovava il campo 78 per prigionieri di guerra alleati. Fu la prima del piccolo gruppo di Sulmona a prendere contatto a Roma con l’organizzazione di Derry, che dal Vaticano aiutava i prigionieri fuggiti. John Furman, evaso dal campo, rimase nascosto per alcuni mesi al Borgo Pacentrano: lei guidò lui e altri compagni fino a Roma. Fu riconosciuta partigiana combattente per il periodo dall’8 settembre 1943 al 10 giugno 1944, come comandante di squadra, con il grado di maresciallo ordinario. Nel 1996 la rivista “Abruzzo contemporaneo” pubblicò il suo racconto autobiografico.",
+  "nota": "È ricordata anche come Iride Imperoli Colaprete. La data di morte non è indicata dalle fonti lette. La formazione partigiana non è indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-di-marzio",
+   "part-imperoli-2",
+   "part-imperoli-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tallarico",
+  "nome": "Nina",
+  "cognome": "Tallarico",
+  "nascita": "1918",
+  "luogo": "Marcedusa",
+  "regione": "Piemonte",
+  "nataIn": "Calabria",
+  "attiva": "Val Sangone, brigata “Frico”",
+  "formazione": "Brigata “Frico”",
+  "sintesi": "Medico in Val Sangone, curò i partigiani feriti e anche i tedeschi e i fascisti prigionieri.",
+  "biografia": "Si laureò in medicina a Torino nelle settimane dopo l’armistizio del settembre 1943. Scelse poi di seguire nella Resistenza i fratelli Antonio e Federico. Federico comandava in Val Sangone la brigata “Frico”. Lei fece il medico per i partigiani feriti e per i tedeschi e i fascisti catturati. All’inizio del 1945 raggiunse Giaveno con i due fratelli, che furono arrestati dai tedeschi. Federico fu condannato a morte, ma la sentenza non venne eseguita. Il 25 aprile 1945 Nina si presentò al carcere di Torino con un ordine di scarcerazione del Comitato di liberazione nazionale, e il fratello uscì nel pomeriggio.",
+  "nota": "L’ICSAIC la dice laureata poco dopo l’armistizio; Novecento.org la chiama “giovane universitaria in medicina”. Data completa di nascita e data di morte non sono indicate.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-tallarico",
+   "part-tallarico-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "russo",
+  "nome": "Giuseppina",
+  "cognome": "Russo",
+  "morte": "1991",
+  "regione": "Liguria",
+  "nataIn": "Calabria",
+  "attiva": "La Spezia, brigata “Gramsci”",
+  "formazione": "Brigata “Gramsci”",
+  "sintesi": "Operaia in uno jutificio della Spezia, prese parte agli scioperi in fabbrica e fu detenuta dodici giorni.",
+  "biografia": "Nel 1936 emigrò dalla Calabria alla Spezia con il marito Marco Perpiglia, operaio all’Arsenale. Lei lavorò nello jutificio Montecatini. Insieme al marito fu tra i principali promotori delle lotte sindacali nelle fabbriche della città. Durante la Resistenza fece parte della brigata “Gramsci” e partecipò agli scioperi e alle proteste nelle fabbriche. Fu arrestata con altre due attiviste, Elvira e Dora Fidolfi, e rimase in carcere dodici giorni. Dopo la Liberazione tornò a Roccaforte del Greco, in provincia di Reggio Calabria, dove morì nel 1991. Nel 2018 il Comune le intitolò l’aula consiliare.",
+  "nota": "La data di nascita non è indicata dalle fonti lette. Il Comune di nascita non è scritto in modo esplicito: Strill.it parla del ritorno “nella sua Roccaforte del Greco”.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-russo",
+   "part-russo-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mileo",
+  "nome": "Adele",
+  "cognome": "Mileo",
+  "nascita": "1907-03-07",
+  "luogo": "Lecce",
+  "regione": "Emilia-Romagna",
+  "nataIn": "Puglia",
+  "attiva": "Bologna e Sasso Marconi",
+  "formazione": "8ª brigata Masia e 9ª brigata Santa Justa",
+  "battaglia": "Lina",
+  "sintesi": "Nata a Lecce, fu staffetta dell’8ª brigata Masia a Bologna; nella Resistenza c’era anche la sorella Amelia.",
+  "biografia": "Nel 1943 abitava a Bologna. Aveva il diploma di abilitazione magistrale ed era casalinga. Con il nome di “Lina” fu staffetta della 1ª compagnia del 3° battaglione dell’8ª brigata Masia, una formazione di Giustizia e Libertà. Militò anche nella 9ª brigata Santa Justa e operò a Sasso Marconi. Nelle stesse due formazioni entrò la sorella Amelia. Adele fu riconosciuta partigiana dal 15 aprile 1944 alla Liberazione.",
+  "nota": "Il Dizionario bolognese mette prima la Masia e poi la Santa Justa; il saggio dell’ICSAIC indica l’ordine inverso. Data di morte non indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-mileo",
+   "part-russo"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mileo-amelia",
+  "nome": "Amelia",
+  "cognome": "Mileo",
+  "nascita": "1901-05-06",
+  "luogo": "Lecce",
+  "regione": "Emilia-Romagna",
+  "nataIn": "Puglia",
+  "attiva": "Bologna e Sasso Marconi",
+  "formazione": "8ª brigata Masia e 9ª brigata Santa Justa",
+  "sintesi": "Casalinga leccese a Bologna, collaborò con due brigate partigiane dal settembre 1944.",
+  "biografia": "Nel 1943 era domiciliata a Bologna e faceva la casalinga. Collaborò con l’8ª brigata Masia, formazione di Giustizia e Libertà attiva a Bologna. Militò anche nella 9ª brigata Santa Justa, che operava nella zona di Sasso Marconi. Nelle stesse formazioni c’era la sorella minore Adele, staffetta. Amelia fu riconosciuta partigiana dal 15 settembre 1944 alla Liberazione. Il suo fascicolo è conservato all’Archivio centrale dello Stato, tra le carte della commissione per l’Emilia-Romagna.",
+  "nota": "Il Dizionario bolognese mette prima la Masia e poi la Santa Justa; il saggio dell’ICSAIC indica l’ordine inverso. La data di morte non è indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-mileo",
+   "part-russo"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pascolini",
+  "nome": "Aurora",
+  "cognome": "Pascolini",
+  "nascita": "1918-08-25",
+  "morte": "2009-05-06",
+  "luogo": "Gualdo Tadino",
+  "regione": "Umbria",
+  "attiva": "Monti tra Gualdo Tadino e Nocera Umbra, poi Alfonsine",
+  "formazione": "4ª Brigata Garibaldi di Foligno, poi 28ª Brigata Garibaldi “Mario Gordini”",
+  "sintesi": "Nel gennaio 1945 partì volontaria da Foligno per continuare la guerra in Romagna.",
+  "biografia": "Viveva a Colle di Nocera Umbra. Dal 25 novembre 1943 fece parte della IV brigata Garibaldi di Foligno, comandata da Domenico Tittarelli, con il grado di sergente. Assisteva i compagni e dava sepoltura ai caduti. Dopo la liberazione di Foligno chiese di entrare nel gruppo di combattimento “Cremona”, che non accettava donne. Si unì allora alla 28ª brigata Garibaldi “Mario Gordini”, guidata da Arrigo Boldrini. Per la liberazione di Alfonsine, il 10 aprile 1945, ebbe la Croce al merito di guerra. Dopo la guerra fu impiegata comunale.",
+  "nota": "Il dizionario dell’ISUC la dice impiegata del Comune di Nocera Umbra fino al 1977, TRG Media del Comune di Foligno. TRG Media la colloca nella divisione “Cremona”, il dizionario nella 28ª brigata Garibaldi.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-pascolini",
+   "part-pascolini-2",
+   "part-pascolini-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lupidi",
+  "nome": "Britania",
+  "cognome": "Lupidi",
+  "nascita": "1922-01-16",
+  "morte": "2003-07-30",
+  "luogo": "Foligno",
+  "regione": "Umbria",
+  "attiva": "Foligno e montagna folignate",
+  "formazione": "Brigata Garibaldi di Foligno",
+  "sintesi": "Riportò in città su un asino il fratello partigiano, ferito in montagna.",
+  "biografia": "Lavorava all’ufficio anagrafe del Comune di Foligno. Quando il fratello Franco, comandante del battaglione “Angelo Morlupo”, fu ferito, lo raggiunse in montagna e lo portò in città sul dorso di un asino. Contro di lei fu emesso un mandato di cattura e dovette tornare sui monti. Nella brigata Garibaldi di Foligno curava feriti e malati, seppelliva i caduti, trasportava e nascondeva armi, cercava viveri. Non prese parte ad azioni militari. Il CLN provinciale la riconobbe viceintendente sanitario, con il grado di sottotenente. Nel dopoguerra militò nel Partito repubblicano.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-pascolini",
+   "part-pascolini-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "formica",
+  "nome": "Giorgina",
+  "cognome": "Formica",
+  "nascita": "1925",
+  "luogo": "Spello",
+  "regione": "Umbria",
+  "attiva": "Foligno, Monte Subasio, Perugia",
+  "formazione": "Brigata Garibaldi di Foligno",
+  "sintesi": "Teneva i collegamenti tra la brigata Garibaldi di Foligno e il Comitato di liberazione.",
+  "biografia": "Entrò nella Resistenza con i fratelli Luciano e Marcello, dopo l’arresto del padre Settimio, repubblicano. Con loro aiutò due slavi, Paul e Milan, a fuggire dall’ospedale di Foligno, poi li seguì sul Monte Subasio. Era informatrice e addetta ai collegamenti tra la brigata Garibaldi di Foligno e il CLN. Fu arrestata due volte e subì violenze. Nel carcere di Perugia si rifiutò di rammendare le tende dei tedeschi e convinse le altre detenute a fare lo stesso. Fuggì quando un bombardamento colpì l’infermeria. Nel 2010 il Comune di Foligno le consegnò il Baiocco d’Argento.",
+  "nota": "Il giorno di nascita non è indicato. Nessuna fonte letta indica la morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-pascolini-2",
+   "part-formica-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frosone-tiriduzzi",
+  "nome": "Luigina",
+  "cognome": "Frosone Tiriduzzi",
+  "nascita": "1927",
+  "luogo": "Preci",
+  "regione": "Umbria",
+  "attiva": "Abeto di Preci e Norcia",
+  "formazione": "Banda Melis",
+  "sintesi": "Faceva ventiquattro chilometri al giorno a piedi per portare viveri al comandante Melis.",
+  "biografia": "Aveva sedici anni nel 1943 e abitava ad Abeto di Preci. Collaborava con la banda di Ernesto Melis. In casa sua trovavano riparo i partigiani, e le armi venivano nascoste nell’orto. Quando Melis, malato e con una taglia sulla testa, fu spostato a Norcia dalle sorelle Marucci, Luigina gli portava ogni giorno carne, biscotti o ricotta in uno zaino: dodici chilometri all’andata e altrettanti al ritorno. Superò due posti di blocco con l’oro raccolto per riscattare il partigiano Sergio Forti, ma arrivò quando era già stato ucciso. Dopo la guerra fece volontariato nei paesi distrutti e partecipò al Centro italiano femminile.",
+  "nota": "L’anno di nascita è ricavato dall’età: sedici anni nel 1943. Le fonti la dicono di Abeto di Preci, senza un atto di nascita. La data di morte non è indicata. Il profilo della Provincia riprende in parte l’intervista pubblicata dall’ISUC.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-frosone-tiriduzzi",
+   "part-pascolini-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "antinori",
+  "nome": "Leda",
+  "cognome": "Antinori",
+  "nascita": "1927",
+  "morte": "1945-04-03",
+  "luogo": "Fano",
+  "regione": "Marche",
+  "attiva": "Fano e valle del Metauro",
+  "sintesi": "Dal carcere chiese ai compagni di non tentare di liberarla, per evitare rappresaglie.",
+  "biografia": "Imparava il mestiere in una sartoria. Sfollata a Sant’Andrea in Villis, cuciva indumenti per i partigiani e faceva la staffetta: portava ordini, viveri e armi. Il 20 luglio 1944 i tedeschi la fermarono durante un trasporto di armi, mentre i compagni riuscirono a scappare. Fu interrogata a Carignano, Novilara e Mondolfo e non fece nomi. Passò poi nelle carceri di Forlì e di Bologna, da dove fuggì durante un bombardamento. Secondo l’ANPI riprese a fare la staffetta a Faenza. Rientrò a Fano malata e morì in ospedale. Fu riconosciuta partigiana combattente, con il grado di sottotenente.",
+  "nota": "Il giorno di nascita cambia: 27 febbraio 1927 nel Quaderno del Consiglio regionale, 17 febbraio 1927 per l’ANPI. La formazione partigiana non è indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-antinori",
+   "part-antinori-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scandali",
+  "nome": "Derna",
+  "cognome": "Scandali",
+  "nascita": "1912-02-12",
+  "morte": "2010-03-10",
+  "luogo": "Ancona",
+  "regione": "Marche",
+  "attiva": "Agugliano, Cingoli, Montemarciano; poi Ancona",
+  "formazione": "GAP di Jesi",
+  "sintesi": "Comunicava ai partigiani gli orari di treni e camion con parole in codice come “mela cotta”.",
+  "biografia": "Operaia in un’azienda di abbigliamento, sfollò ad Agugliano per sfuggire ai bombardamenti. Qui entrò in un distaccamento del GAP di Jesi e nel gennaio 1944 divenne segretaria della cellula comunista. In bicicletta portava messaggi verso Cingoli, dove li lasciava in una bottega di alimentari, e accompagnava i renitenti in montagna. Aiutava anche a ricoverare i feriti. Dal 1945 al 1955 diresse la Commissione femminile della Camera del lavoro di Ancona, con una parentesi a Macerata. Dal 1970 al 1978 fece parte della direzione nazionale del Sindacato pensionati.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-scandali",
+   "part-scandali-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cisero-dati",
+  "nome": "Anna",
+  "cognome": "Cisero Dati",
+  "nascita": "1923-07-26",
+  "luogo": "Montafia",
+  "regione": "Valle d’Aosta",
+  "nataIn": "Piemonte",
+  "attiva": "Aosta e Trois-Villes di Quart",
+  "formazione": "13° gruppo “Émile Chanoux”, poi SAP “Giorgio Elter”",
+  "sintesi": "Impiegata nella caserma Testafochi di Aosta, passava notizie e munizioni ai partigiani.",
+  "biografia": "Aderì al 13° gruppo “Émile Chanoux”, che operava a Trois-Villes, sopra Quart. Dalla caserma Testafochi, dove lavorava come impiegata civile, faceva arrivare al comando informazioni, medicinali, armi e munizioni. Fu arrestata il 29 agosto 1944 e portata nelle carceri di Aosta, poi alle Nuove di Torino. Liberata, riparò nell’Astigiano. Nel gennaio 1945 tornò ad Aosta e lavorò con la SAP “Giorgio Elter” fino al 28 aprile. Fu impiegata all’assistenza post-bellica fino al 1954. Dal 1955 tenne la segreteria regionale dell’ANPI, seguendo le pratiche dei partigiani e la posa di cippi e lapidi.",
+  "nota": "La Regione scrive “Mortafia (AT)”: si tratta con ogni probabilità di Montafia. Le fonti dell’Istituto storico confermano solo la detenzione ad Aosta e la presenza nel consiglio direttivo. Il volume del 2024 la ricorda come scomparsa, ma la data di morte non è stata trovata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-cisero-dati",
+   "part-cisero-dati-2",
+   "part-cisero-dati-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "desandre",
+  "nome": "Ida",
+  "cognome": "Désandré",
+  "nascita": "1922-10-10",
+  "luogo": "Saint-Christophe",
+  "regione": "Valle d’Aosta",
+  "attiva": "Aosta",
+  "formazione": "Banda “Chanoux”",
+  "sintesi": "Nella sua stanza di Aosta si rifugiarono due partigiani in fuga: fu arrestata e deportata.",
+  "biografia": "Nel 1942 era operaia tessile nel Biellese. Tornata ad Aosta, con il marito aiutò i partigiani della banda “Chanoux”. Nel luglio 1944 due di loro, fallita la cattura di funzionari della Prefettura, si nascosero nella sua stanza. Fu arrestata e passò per le carceri di Aosta, Torino e Milano e per il campo di Bolzano. In ottobre fu deportata a Ravensbrück, poi a Salzgitter, dove lavorò in una fabbrica di bombe. Gli inglesi la liberarono a Bergen-Belsen il 15 aprile 1945. Rientrò ad Aosta in settembre. Molti anni dopo cominciò a raccontare la deportazione in pubblico e scrisse “Vita da donne” (1992).",
+  "nota": "L’Istituto storico e l’ANED indicano Saint-Christophe come luogo di nascita, la Regione Aosta. Per l’arresto si trovano il 15 e il 17 luglio 1944; per la partenza da Bolzano il 5, il 7 e il 10 ottobre. Nessuna fonte letta indica la morte: nel 2013 la Regione la dava vivente.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-cisero-dati-2",
+   "part-desandre-2",
+   "part-desandre-3",
+   "part-desandre-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "turra",
+  "nome": "Franca",
+  "cognome": "Turra",
+  "nascita": "1918-06-11",
+  "morte": "2003",
+  "luogo": "Avio",
+  "regione": "Trentino-Alto Adige",
+  "attiva": "Bolzano",
+  "formazione": "Comitato clandestino di Bolzano",
+  "battaglia": "Anita",
+  "sintesi": "Annotava in registri clandestini i pacchi e le lettere per i prigionieri del lager di Bolzano.",
+  "biografia": "Il cognome di nascita era Sosi. Era impiegata all’Ufficio del Lavoro di Bolzano. Dopo l’8 settembre 1943 raccoglieva i biglietti lanciati dai treni dei soldati prigionieri e avvisava le famiglie. Entrò nel comitato clandestino di Manlio Longon e Ferdinando Visco Gilardi, che assisteva i detenuti del lager. Nel dicembre 1944, dopo il loro arresto, ne prese il coordinamento. Raccoglieva denaro, spediva pacchi, smistava la posta e preparava evasioni. Teneva i contatti tra la resistenza interna al campo, il CLN di Bolzano e quello dell’Alta Italia a Milano.",
+  "nota": "Giorno di morte non indicato: il libro di Venegoni dice solo inverno del 2003. La testimonianza pubblicata dal Comune di Cinisello Balsamo la nomina in breve, come “Anita” del CLN di Bolzano.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-turra",
+   "part-desandre-4",
+   "part-turra-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "lilli-mascagni",
+  "nome": "Nella",
+  "cognome": "Lilli Mascagni",
+  "nascita": "1921-09-18",
+  "morte": "2009-02-27",
+  "luogo": "Villalvernia",
+  "regione": "Trentino-Alto Adige",
+  "nataIn": "Piemonte",
+  "attiva": "Val di Fiemme, Trento e Bolzano",
+  "formazione": "Comitato di liberazione",
+  "sintesi": "Addetta alle pulizie delle celle nel lager di Bolzano, passava messaggi ai compagni.",
+  "biografia": "Il padre, ferroviere antifascista, era stato trasferito da Genova a Bolzano. Nella insegnava a Cavalese e faceva la staffetta per il CLN: teneva i collegamenti della val di Fiemme con Bolzano e Trento. Il 29 novembre 1944 la Gestapo la arrestò a scuola. Fu interrogata nel carcere di via Pilati a Trento e poi rilasciata. Ripresa nel febbraio 1945, finì nel lager di Bolzano con la matricola 10599. Era addetta alle pulizie del blocco celle e ne approfittava per portare messaggi al comitato clandestino. Dopo la guerra insegnò nelle scuole della provincia di Bolzano.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-desandre-4",
+   "part-lilli-mascagni-2",
+   "part-lilli-mascagni-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "brambilla-pesce",
+  "nome": "Onorina",
+  "cognome": "Brambilla Pesce",
+  "nascita": "1923-08-27",
+  "morte": "2011-11-06",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "attiva": "Milano",
+  "formazione": "3° GAP “Egisto Rubini”",
+  "battaglia": "Sandra",
+  "sintesi": "Per l’azione alla stazione di Greco portò gli ordigni destinati alle locomotive.",
+  "biografia": "Impiegata, dopo l’8 settembre 1943 distribuì stampa clandestina per i Gruppi di difesa della donna. Nel marzo 1944 lasciò il lavoro e divenne ufficiale di collegamento del III GAP “Egisto Rubini”. In bicicletta trasportava armi, munizioni ed esplosivo. Il 24 giugno 1944 portò con la compagna Narva quattordici ordigni per l’azione contro le locomotive alla stazione di Greco. Arrestata il 12 settembre, fu tenuta in isolamento a Monza e subì violenze. L’11 novembre partì per il lager di Bolzano, dove rimase fino alla liberazione. In seguito fu sindacalista e presiedette a Milano l’associazione dei perseguitati politici antifascisti.",
+  "nota": "Per la liberazione dal lager si trovano il 29 e il 30 aprile 1945.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-brambilla-pesce",
+   "part-brambilla-pesce-2",
+   "part-brambilla-pesce-3",
+   "part-brambilla-pesce-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "galeotti-bianchi",
+  "nome": "Gina",
+  "cognome": "Galeotti Bianchi",
+  "nascita": "1913-04-04",
+  "morte": "1945-04-24",
+  "luogo": "Mantova",
+  "regione": "Lombardia",
+  "attiva": "Milano",
+  "formazione": "Gruppi di difesa della donna",
+  "battaglia": "Lia",
+  "sintesi": "Fu uccisa a Niguarda mentre andava a incontrare partigiani feriti in ospedale.",
+  "biografia": "Ragioniera, cominciò da ragazza l’attività antifascista. Nel 1943 fu arrestata e deferita al Tribunale speciale, perché tra gli organizzatori degli scioperi di marzo a Milano. Restò in carcere quattro mesi e uscì con la caduta del fascismo. Dopo l’8 settembre fece parte del comitato provinciale milanese dei Gruppi di difesa della donna. Lavorò nel servizio informazioni e assistette le famiglie dei caduti. Il 24 aprile 1945 andava all’ospedale di Niguarda, dove alcuni partigiani feriti erano ricoverati sotto falso nome. La uccise una raffica sparata da un camion di soldati tedeschi in ritirata. Nel 2005 il Comune di Milano le intitolò un giardino nel quartiere.",
+  "nota": "La biografia viene dalla scheda dell’Atlante, uguale nel testo a quella dell’ANPI, che perciò non è contata. Gli articoli del Giorno confermano nome di battaglia, uccisione e giardino.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-galeotti-bianchi",
+   "part-galeotti-bianchi-2",
+   "part-galeotti-bianchi-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martini-teresa",
+  "nome": "Teresa",
+  "cognome": "Martini",
+  "nascita": "1919-09-16",
+  "morte": "2016-12-24",
+  "luogo": "Sandrigo",
+  "regione": "Veneto",
+  "attiva": "Padova, con viaggi verso Milano e il lago di Como",
+  "formazione": "Rete di padre Placido Cortese",
+  "sintesi": "Accompagnava in treno gli ex prigionieri alleati da Padova verso la Svizzera.",
+  "biografia": "Studiava chimica all’Università di Padova. Dopo l’8 settembre 1943 portò cibo e vestiti ai prigionieri alleati nascosti nelle campagne. Entrò nella rete di padre Placido Cortese e Armando Romani. La casa di via Galilei 18 diventò il punto di raccolta: lì si preparavano abiti e documenti falsi. I gruppi viaggiavano in treno fino a Milano e al lago di Como, poi passavano in Svizzera. Il 14 marzo 1944 fu arrestata dalle SS con la sorella Liliana. Dopo il carcere a Venezia fu deportata a Mauthausen, poi lavorò alla fresatrice a Linz e a Grein. Tornò a Padova il 5 giugno 1945 e divenne insegnante.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-martini-teresa",
+   "part-martini-teresa-2",
+   "part-martini-teresa-3",
+   "part-martini-teresa-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martini-carla",
+  "nome": "Carla Liliana",
+  "cognome": "Martini",
+  "nascita": "1926-08-07",
+  "morte": "2017-09-25",
+  "luogo": "Rovigo",
+  "regione": "Veneto",
+  "attiva": "Padova e Saonara",
+  "formazione": "Rete di padre Placido Cortese",
+  "sintesi": "Andava in bicicletta a Saonara a concordare le partenze dei prigionieri in fuga.",
+  "biografia": "Con le sorelle Teresa e Lidia aiutava i prigionieri alleati a lasciare Padova. Il 13 marzo 1944 andò in bicicletta a Saonara, da Maria e Delfina Borgato, per fissare la data di un viaggio e procurare documenti e abiti. I cinque uomini da accompagnare erano spie. Il giorno dopo fu arrestata con Teresa. Dopo quattro mesi di carcere a Venezia fu deportata a Mauthausen, matricola 18974. Lavorò al tornio a Linz e a Grein, in turni di dodici ore. Nel maggio 1945 fuggì dal campo con la sorella. Si laureò in Lettere nel 1955 e insegnò. Raccontò questi fatti nel libro “Catena di salvezza”.",
+  "nota": "Nacque a Boara Polesine, oggi frazione di Rovigo. Il profilo di Resistenze Veneto indica come anno di nascita il 1927.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-martini-teresa",
+   "part-martini-teresa-2",
+   "part-martini-teresa-3",
+   "part-martini-teresa-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martini-lidia",
+  "nome": "Lidia",
+  "cognome": "Martini",
+  "nascita": "1921-06-02",
+  "morte": "2011-09-20",
+  "luogo": "Torre di Mosto",
+  "regione": "Veneto",
+  "attiva": "Padova, Milano e Oggiono",
+  "formazione": "Rete di padre Placido Cortese",
+  "sintesi": "Sfuggita al primo arresto, continuò ad assistere i prigionieri e a raccogliere notizie militari.",
+  "biografia": "Era studentessa di Scienze naturali a Padova. Con le sorelle Teresa e Liliana accompagnava in treno verso la Svizzera ex prigionieri alleati ed ebrei. Il 14 marzo 1944, quando le SS arrestarono le sorelle, era in viaggio tra Milano e Oggiono. Si nascose per un periodo ad Annone Brianza. Poi riprese l’assistenza ai prigionieri con Armando Romani e raccolse informazioni militari. Arrestata a sua volta a Padova, passò per le carceri di Venezia e di Verona. Nel lager di Bolzano lavò i panni dei prigionieri fino alla liberazione. Si laureò nel novembre 1946 e divenne insegnante.",
+  "nota": "La data del secondo arresto cambia: autunno 1944 per la tesi, fine 1944 per Resistenze Veneto, 17 gennaio 1945 per Il Bo Live.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-martini-teresa",
+   "part-martini-teresa-2",
+   "part-martini-teresa-3",
+   "part-desandre-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zambon",
+  "nome": "Milena",
+  "cognome": "Zambon",
+  "nascita": "1922-12-13",
+  "morte": "2005",
+  "luogo": "Malo",
+  "regione": "Veneto",
+  "attiva": "Padova, con viaggi verso Como",
+  "formazione": "Rete di padre Placido Cortese",
+  "sintesi": "Impiegata della Banca d’Italia, scortava in treno verso Como ex prigionieri ed ebrei.",
+  "biografia": "Lavorava alla Banca d’Italia di Padova. Le amiche Martini le chiesero aiuto per la rete di padre Placido Cortese e lei accettò. Accompagnava in treno, verso il confine di Como, ex prigionieri alleati, ebrei e perseguitati politici. Fu arrestata e detenuta a Venezia, dove subì violenze e non fece i nomi della rete. Nel luglio 1944 fu portata a Bolzano, poi a Ravensbrück e a Wittenberg. Fuggì all’arrivo dei soldati sovietici e tornò in Italia. Nel 1948 scelse la vita religiosa: fu suor Rosaria, benedettina nel monastero di Sant’Antonio in Polesine a Ferrara. Il suo nome è sulla stele del Giardino dei Giusti di Padova.",
+  "nota": "Il giorno della morte non è indicato. La tesi e il profilo di Resistenze Veneto confermano la rete, Bolzano e Ravensbrück; il resto viene da Avvenire.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-zambon",
+   "part-martini-teresa",
+   "part-martini-teresa-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "borgato",
+  "nome": "Maria",
+  "cognome": "Borgato",
+  "nascita": "1898-09-07",
+  "luogo": "Saonara",
+  "regione": "Veneto",
+  "attiva": "Saonara e campagne di Padova",
+  "formazione": "Rete di padre Placido Cortese",
+  "sintesi": "Guidava a piedi, di notte, gruppi di soldati alleati da Saonara fino alle porte di Padova.",
+  "biografia": "Veniva da una famiglia di contadini. Dopo l’8 settembre 1943 entrò con la nipote Delfina nella rete di padre Placido Cortese. Riceveva da Liliana Martini notizie sui soldati alleati nascosti e portava loro cibo e abiti borghesi. Di notte li accompagnava attraverso i campi da Saonara a Padova, dove altre staffette li scortavano al treno. La sera del 13 marzo 1944 la Gestapo perquisì la casa e la arrestò con la nipote e il fratello Giovanni. Fu detenuta a Venezia e in luglio trasferita a Bolzano. Da lì venne deportata a Ravensbrück, da dove non tornò. Il suo nome è sulla stele del Giardino dei Giusti di Padova.",
+  "nota": "All’anagrafe Luigia Maria Pulcheria. Morì in deportazione, ma le pagine lette non dicono quando. Per l’arresto si trovano il 13 e il 14 marzo 1944.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-borgato",
+   "part-martini-teresa",
+   "part-martini-teresa-3"
+  ],
+  "stato": "dati-verificati"
  }
 ]

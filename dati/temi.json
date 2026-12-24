@@ -6,7 +6,7 @@
   "descrizione": "Le partigiane e le staffette della Resistenza italiana: le decorate e le donne arrivate poi in Parlamento e nei Comuni, con biografie e fonti.",
   "intro": [
    "Portarono ordini, armi e giornali. Nascosero soldati e prigionieri in fuga, curarono i feriti, combatterono.",
-   "Qui trovi le decorate e le donne che, dopo la Liberazione, entrarono in Parlamento, nei Comuni o nelle Regioni. Molte altre non ebbero né medaglie né incarichi, e i loro nomi sono ancora da raccogliere."
+   "Qui trovi le decorate, altre partigiane e staffette e le donne che, dopo la Liberazione, entrarono in Parlamento, nei Comuni o nelle Regioni. Molte altre non ebbero né medaglie né incarichi: stiamo raccogliendo i loro nomi, regione per regione."
   ],
   "eventi": [
    "La difesa di Roma",
@@ -143,6 +143,38 @@
      "sandretti": "",
      "viani": "",
      "zanti-tondi": ""
+    }
+   },
+   {
+    "titolo": "Partigiane e staffette senza medaglia",
+    "donne": {
+     "giuffrida": "",
+     "benincasa": "",
+     "sapienza": "",
+     "di-falco": "",
+     "di-marzio": "",
+     "imperoli": "",
+     "tallarico": "",
+     "russo": "",
+     "mileo": "",
+     "mileo-amelia": "",
+     "pascolini": "",
+     "lupidi": "",
+     "formica": "",
+     "frosone-tiriduzzi": "",
+     "antinori": "",
+     "scandali": "",
+     "cisero-dati": "",
+     "desandre": "",
+     "turra": "",
+     "lilli-mascagni": "",
+     "brambilla-pesce": "",
+     "galeotti-bianchi": "",
+     "martini-teresa": "",
+     "martini-carla": "",
+     "martini-lidia": "",
+     "zambon": "",
+     "borgato": ""
     }
    },
    {
