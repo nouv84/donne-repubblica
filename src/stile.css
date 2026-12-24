@@ -128,3 +128,11 @@ details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;fon
 .ricordo .tanti,.ricordo li:only-child{grid-column:1/-1}.ricordo .tanti b{font:400 17px/1.55 "Sofia Sans",system-ui,sans-serif}.ricordo p{max-width:none;border-top:1px solid var(--seggio);padding-top:12px;font-size:15px}
 @media(max-width:560px){.ricordo{padding:18px 16px 16px}.corpo .ricordo ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}}
 @media print{.ricordo{break-inside:avoid}}
+/* mappa dei luoghi: un punto per Comune, le regioni si ingrandiscono */
+.carta-luoghi svg{touch-action:manipulation}.carta-luoghi path{fill:light-dark(#e6d9f5,#3b2650);stroke-width:1.6px;vector-effect:non-scaling-stroke}.carta-luoghi .terra{cursor:zoom-in}.carta-luoghi .terra:hover path{fill:light-dark(#d6c2ee,#4c3366);stroke:var(--bg);stroke-width:1.6px}.carta-luoghi .terra:focus-visible path{stroke:var(--eletta);stroke-width:4px}
+.punto{pointer-events:none}.punto circle{fill:var(--eletta);fill-opacity:.82;stroke:var(--bg);stroke-width:1px;vector-effect:non-scaling-stroke}.vicina .punto{pointer-events:auto;cursor:pointer}.vicina .terra:not(.qui) path{fill:light-dark(#f3edfa,#2a1a3a)}.vicina .punto:not(.qui){display:none}.punto.spento{opacity:.16}
+.vicina .punto:hover circle,.punto:focus-visible circle{stroke:var(--ink);stroke-width:3px}.punto.scelto circle{fill:#ffd22e;fill-opacity:1;stroke:light-dark(#35184a,#fff);stroke-width:3px}
+.carta-luoghi #nomi-luoghi text{font-family:"Sofia Sans",system-ui,sans-serif;font-weight:600;text-anchor:start;fill:var(--ink);paint-order:stroke;stroke:light-dark(#e6d9f5,#3b2650);stroke-linejoin:round}
+#tutta-italia{position:absolute;top:0;right:0}#luogo{margin:0 0 22px}#luogo ul{list-style:none;margin:0;padding:0}#luogo li{margin:0;padding:9px 0;border-top:1px solid var(--seggio)}#luogo h2{margin:0 0 10px}#luogo h2+p{border-top:0;padding-top:0;font-size:17px}
+@media(max-width:860px){.carta-luoghi{position:relative}#luogo{scroll-margin:12px}}
+.geo{scroll-margin-top:12px}

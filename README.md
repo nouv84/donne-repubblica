@@ -16,6 +16,7 @@ Il sito è su https://www.donnerepubblica.it
 - `dati/regioni.json`: la presentazione delle pagine regionali; i nomi fra parentesi graffe diventano collegamenti alle schede
 - `dati/percorsi.json`: i percorsi di lettura della pagina iniziale, con le donne in ordine e poche righe per ognuna
 - `dati/dediche.json`: vie, scuole, sale, premi e francobolli dedicati alle donne delle schede, un luogo per riga con la sua fonte (senza Comune se vale per tutta l’Italia; `*costituenti` se riguarda tutte e ventuno)
+- `dati/comuni.json`: dove sta ogni Comune sulla mappa dei luoghi, in punti della mappa di `src/mappa.json` (da GeoNames, CC BY 4.0, proiezione UTM 32); serve una riga per ogni Comune nuovo in `dediche.json`
 - `dati/foto.json`: autore, licenza e origine di ogni foto (i file sono in `src/foto/`)
 - `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
 - `sito.json`: nome, indirizzo e contatti
