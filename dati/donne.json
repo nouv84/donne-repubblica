@@ -42681,5 +42681,461 @@
   "stato": "dati-verificati",
   "vivente": true,
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "laureti",
+  "nome": "Camilla",
+  "cognome": "Laureti",
+  "nascita": "1975-05-20",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2022",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Giornalista di Spoleto, prese a Strasburgo il posto di David Sassoli.",
+  "biografia": "Giornalista professionista, vive a Spoleto. Nel 2016 fu assessora comunale alla cultura e al turismo. Due anni dopo perse il ballottaggio per il sindaco per pochi voti, poi guidò il gruppo del suo partito in consiglio. Nel gennaio 2022, alla morte di David Sassoli, presidente del Parlamento europeo, entrò al suo posto. Lavora nella commissione per l’agricoltura e nella prima legislatura seguì anche i bilanci. Rieletta nel 2024, è diventata vicepresidente del gruppo dei Socialisti e democratici.",
+  "fonti": [
+   "ep-230085",
+   "nazione-laureti",
+   "watcher-laureti"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "ghidoni",
+  "nome": "Paola",
+  "cognome": "Ghidoni",
+  "nascita": "1963-07-08",
+  "luogo": "Montecchio Maggiore",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2022 al 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Commercialista a Padova, in Europa si occupò di agricoltura.",
+  "biografia": "Nata nel Vicentino, lavorava a Padova come commercialista. Alle europee del 2019 fu fra le prime dei non eletti della sua lista nel Nord-Est. Entrò al Parlamento europeo nel novembre 2022, quando Mara Bizzotto passò al Senato. Fino alla fine della legislatura, nel luglio 2024, lavorò nella commissione per l’agricoltura e lo sviluppo rurale. Nel primo discorso da deputata indicò fra i suoi temi l’energia e la tutela dei prodotti italiani.",
+  "fonti": [
+   "ep-239256",
+   "padova-ghidoni",
+   "piazza-ghidoni",
+   "eunews-nuovi-2022"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "danzi",
+  "nome": "Maria Angela",
+  "cognome": "Danzì",
+  "nascita": "1957-07-05",
+  "luogo": "Librizzi",
+  "regione": "Sicilia",
+  "mandati": "Parlamento europeo, dal 2022 al 2024",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Segretaria generale di grandi Comuni e Province, portò in Europa il tema della salute mentale.",
+  "biografia": "Laureata in Scienze politiche, cominciò nel 1982 in piccoli Comuni del Messinese e poi lavorò in Lombardia. Nel 2007 arrivò a Genova, dove fu segretaria e direttrice generale del Comune. Ebbe lo stesso incarico nella Provincia di Varese e nella Città metropolitana di Roma. Dopo il terremoto del 2016 lavorò con la Protezione civile nel Centro Italia. Entrò al Parlamento europeo nel novembre 2022. Nella commissione per l’ambiente e la sanità chiese piani nazionali per la salute mentale e seguì le norme sugli imballaggi.",
+  "fonti": [
+   "ep-239258",
+   "m5s-danzi",
+   "lbj-danzi",
+   "eunews-nuovi-2022"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "de-blasis",
+  "nome": "Elisabetta",
+  "cognome": "De Blasis",
+  "nascita": "1974-04-30",
+  "luogo": "Avezzano",
+  "regione": "Abruzzo",
+  "mandati": "Parlamento europeo, dal 2022 al 2024",
+  "gruppo": "Lega, poi Fratelli d’Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Cardiologa all’Aquila, al Parlamento europeo seguì la cooperazione e i fondi regionali.",
+  "biografia": "Specializzata in cardiologia nel 2003, lavorò all’ospedale di Avezzano e poi a quello dell’Aquila. Nel giugno 2017 entrò nel consiglio comunale dell’Aquila, dove seguì le politiche sociali e culturali. Candidata alle europee nel 2019, arrivò a Strasburgo nel novembre 2022, al posto di Andrea Caroppo. Lavorò nella commissione per lo sviluppo, che si occupa dei Paesi più poveri. Dal novembre 2023 passò a quella per lo sviluppo regionale.",
+  "fonti": [
+   "ep-239262",
+   "eco-deblasis",
+   "capoluogo-deblasis",
+   "abruzzo-deblasis",
+   "eunews-nuovi-2022"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "covassi",
+  "nome": "Beatrice",
+  "cognome": "Covassi",
+  "nascita": "1968-12-01",
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "mandati": "Parlamento europeo, dal 2022 al 2024",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Diplomatica europea, fu la prima donna a dirigere la Rappresentanza della Commissione in Italia.",
+  "biografia": "Lavorò a lungo alla Commissione europea, dove si occupò di economia digitale. Fra il 2010 e il 2014 fu alla delegazione dell’Unione a Washington. Dal 2016 al 2019 diresse la Rappresentanza della Commissione europea in Italia, prima donna in quel ruolo. Dopo la Brexit andò a Londra, come ministra consigliera della nuova delegazione. Nel dicembre 2022 entrò al Parlamento europeo. Lavorò nella commissione per l’industria e la ricerca e un anno dopo diventò vicepresidente di quella che controlla i bilanci.",
+  "fonti": [
+   "ep-240478",
+   "eunews-covassi",
+   "lucca-covassi",
+   "5g-covassi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "peppucci",
+  "nome": "Francesca",
+  "cognome": "Peppucci",
+  "nascita": "1993-06-02",
+  "luogo": "Todi",
+  "regione": "Umbria",
+  "mandati": "Parlamento europeo, dal 2023 al 2024",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera comunale",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Da Todi all’Europa: in Umbria lavorò a due leggi per le persone con disabilità.",
+  "biografia": "Entrò nel consiglio comunale di Todi nel 2017. Due anni dopo fu eletta in quello regionale dell’Umbria, dove era la consigliera più giovane. Lavorò alla legge che istituì il garante regionale dei diritti delle persone con disabilità e a quella contro la doppia discriminazione delle donne disabili. Nell’aprile 2023 entrò al Parlamento europeo, a ventinove anni, la più giovane fra gli italiani. Fece parte della commissione per l’ambiente e la sanità pubblica e del gruppo di deputati che segue la disabilità.",
+  "fonti": [
+   "ep-243979",
+   "umbria7-peppucci",
+   "nazione-peppucci"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "rossi-veronica",
+  "nome": "Maria Veronica",
+  "cognome": "Rossi",
+  "nascita": "1988-09-22",
+  "luogo": "Ferentino",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2023 al 2024",
+  "gruppo": "Lega, poi Fratelli d’Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Ciociara, a trentaquattro anni entrò al Parlamento europeo.",
+  "biografia": "È di Ferentino, in provincia di Frosinone, dove guidò i giovani del suo partito. Alle europee del 2019 prese oltre 23.000 preferenze, che non bastarono per essere eletta. Entrò al Parlamento europeo nell’aprile 2023, quando due colleghe diventarono assessore della Regione Lazio. Lavorò nella commissione per l’ambiente e la sanità pubblica e in quella per i diritti della donna. Restò a Strasburgo fino alla fine della legislatura, nel luglio 2024.",
+  "fonti": [
+   "ep-243912",
+   "ciociaria-rossi",
+   "messaggero-rossi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "strada",
+  "nome": "Cecilia",
+  "cognome": "Strada",
+  "nascita": "1979-03-12",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Partito Democratico, indipendente",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Operatrice umanitaria, guidò Emergency e poi salvò vite nel Mediterraneo con ResQ.",
+  "biografia": "Figlia di Teresa Sarti e di Gino Strada, fu presidente di Emergency. Più tardi lavorò con ResQ, che soccorre in mare chi attraversa il Mediterraneo. Raccontò che a farle scegliere la politica fu un naufragio del settembre 2023, vissuto a bordo della nave. L’anno dopo si candidò da indipendente e fu eletta al Parlamento europeo con oltre 282.000 preferenze. Lavora nella commissione per le libertà civili e la giustizia, che segue anche le migrazioni.",
+  "fonti": [
+   "ep-257101",
+   "varese-strada",
+   "espresso-strada",
+   "open-strada"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "sberna",
+  "nome": "Antonella",
+  "cognome": "Sberna",
+  "nascita": "1982-01-11",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Fratelli d’Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Da assessora a Viterbo a vicepresidente del Parlamento europeo.",
+  "biografia": "A Viterbo fu assessora ai servizi sociali, alla famiglia e alle politiche europee. In precedenza aveva lavorato al Parlamento europeo. Ci tornò da deputata nel luglio 2024 e il 16 luglio, primo giorno della legislatura, fu eletta fra i quattordici vicepresidenti dell’assemblea con 314 voti. Lavora nella commissione per lo sviluppo regionale. Dal gennaio 2025 ha fatto parte anche della commissione speciale sulla crisi degli alloggi.",
+  "fonti": [
+   "ep-257113",
+   "viterbo-sberna",
+   "messaggero-sberna"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "annunziata",
+  "nome": "Lucia",
+  "cognome": "Annunziata",
+  "nascita": "1950-08-08",
+  "luogo": "Sarno",
+  "regione": "Campania",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Giornalista, diresse il Tg3 e fu presidente della Rai. Dal 2024 è deputata europea.",
+  "biografia": "Laureata in Filosofia, insegnò e nel 1976 diventò giornalista. Fu corrispondente dagli Stati Uniti per “il manifesto” e per “la Repubblica” e negli anni Ottanta raccontò le guerre dell’America Centrale. Diresse il Tg3 dal 1996 al 1998. Nel marzo 2003 diventò presidente della Rai, seconda donna dopo Letizia Moratti, e si dimise nel maggio 2004. Condusse a lungo “In mezz’ora” e dal 2012 al 2020 diresse “HuffPost Italia”. Eletta al Parlamento europeo nel 2024, lavora nella commissione per gli affari esteri.",
+  "fonti": [
+   "ep-257123",
+   "lapresse-annunziata",
+   "feps-annunziata"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "princi",
+  "nome": "Giusi",
+  "cognome": "Princi",
+  "nascita": "1972-09-27",
+  "luogo": "Reggio Calabria",
+  "regione": "Calabria",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Preside di liceo a Reggio Calabria, inventò il percorso biomedico diffuso in molte scuole.",
+  "biografia": "Per dodici anni diresse il liceo scientifico Leonardo da Vinci di Reggio Calabria. Lì ideò il percorso di biologia con curvatura biomedica, fatto con gli ordini dei medici e poi arrivato in 206 licei italiani. Nel novembre 2021 diventò vicepresidente della Regione Calabria, con le deleghe all’istruzione, all’università e al lavoro. Nel 2024 fu eletta al Parlamento europeo. Lavora nelle commissioni per la cultura e l’istruzione e per i diritti della donna e presiede la delegazione per i rapporti con l’Asia centrale.",
+  "fonti": [
+   "ep-257128",
+   "tecnica-princi-1",
+   "tecnica-princi-2"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "guarda",
+  "nome": "Cristina",
+  "cognome": "Guarda",
+  "nascita": "1990-03-03",
+  "luogo": "Cologna Veneta",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Europa Verde, eletta con Alleanza Verdi e Sinistra",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera regionale",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Agricoltrice di Lonigo, a venticinque anni entrò nel Consiglio regionale del Veneto.",
+  "biografia": "Dal 2014 conduce un’azienda agricola a Lonigo, nel Vicentino, dove coltiva la vite. Fu eletta al Consiglio regionale del Veneto nel 2015, la più giovane dell’aula, e di nuovo nel 2020. Fu vicepresidente della commissione per l’agricoltura e seguì anche ambiente e sanità. Per un anno fu anche consigliera comunale a Lonigo. Nel 2024 fu eletta al Parlamento europeo. Lavora nella commissione per l’agricoltura ed è fra i vicepresidenti di quella che esamina le petizioni dei cittadini.",
+  "fonti": [
+   "ep-257130",
+   "dait-guarda",
+   "rm-guarda",
+   "eunews-avs-2024"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "scuderi",
+  "nome": "Benedetta",
+  "cognome": "Scuderi",
+  "nascita": "1991-09-08",
+  "luogo": "Agropoli",
+  "regione": "Campania",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Europa Verde, eletta con Alleanza Verdi e Sinistra",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Portavoce dei giovani Verdi europei, fu eletta a Strasburgo a trentadue anni.",
+  "biografia": "Laureata in Legge, prese un master in sostenibilità ed energia alla Bocconi e uno in politiche pubbliche a Londra. Partecipò alla fondazione dei Giovani Verdi italiani e fu portavoce della federazione dei giovani Verdi europei. Nel 2024 fu eletta al Parlamento europeo nella circoscrizione del Nord-Ovest. Lavora nella commissione per l’industria, la ricerca e l’energia e in quella per i diritti della donna e l’uguaglianza di genere.",
+  "fonti": [
+   "ep-257139",
+   "rm-scuderi",
+   "eunews-avs-2024"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "morace",
+  "nome": "Carolina",
+  "cognome": "Morace",
+  "nascita": "1964-02-05",
+  "luogo": "Venezia",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Attaccante della Nazionale, fu la prima donna ad allenare una squadra maschile di professionisti.",
+  "biografia": "Esordì in Nazionale da ragazzina, nel 1978, e segnò 105 gol in maglia azzurra. Vinse dodici scudetti e lasciò il campo nel 1998. Allenò la Viterbese, in serie C, prima donna alla guida di una squadra maschile di professionisti. Fu poi commissaria tecnica della Nazionale femminile italiana e di quella del Canada. È la prima donna entrata nella Hall of Fame del calcio italiano. Laureata in Legge, fa l’avvocata. Dal 2024 è al Parlamento europeo, nelle commissioni per i diritti della donna e, dal 2026, per gli affari costituzionali.",
+  "fonti": [
+   "ep-257140",
+   "agi-morace",
+   "virgilio-morace"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "vivaldini",
+  "nome": "Mariateresa",
+  "cognome": "Vivaldini",
+  "nascita": "1967-11-22",
+  "luogo": "Brescia",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Fratelli d’Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Imprenditrice agricola, è sindaca di Pavone del Mella e deputata europea.",
+  "biografia": "Laureata in Scienze politiche, è imprenditrice agricola nella Bassa bresciana. In Provincia di Brescia fu assessora ai lavori pubblici e poi consigliera con le deleghe alla scuola, allo sport e all’ambiente. Nel giugno 2024 i cittadini di Pavone del Mella la confermarono sindaca per la terza volta. Negli stessi giorni fu eletta al Parlamento europeo con 18.787 preferenze. Lavora nella commissione per l’occupazione e gli affari sociali e in quella per l’industria e l’energia.",
+  "fonti": [
+   "ep-257143",
+   "quibrescia-vivaldini",
+   "gdb-vivaldini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "corrado-annalisa",
+  "nome": "Annalisa",
+  "cognome": "Corrado",
+  "nascita": "1973-09-08",
+  "luogo": "Civitavecchia",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Ingegnera, dal lavoro sulle energie pulite passò al Parlamento europeo.",
+  "biografia": "Ingegnera meccanica, curò progetti per ridurre le emissioni con la società AzzeroCO₂ e lavorò con il Kyoto Club. È fra gli ideatori del progetto “Green Heroes”. Nel 2023 entrò nella segreteria nazionale del Partito Democratico, con l’incarico per il clima e la conversione ecologica. L’anno dopo fu eletta al Parlamento europeo nel Nord-Est. Lavora nella commissione per l’ambiente e, dal marzo 2026, in quella per l’industria, la ricerca e l’energia.",
+  "fonti": [
+   "ep-257169",
+   "rm-corrado",
+   "sd-corrado"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "cisint",
+  "nome": "Anna Maria",
+  "cognome": "Cisint",
+  "nascita": "1963-10-07",
+  "luogo": "Cormons",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Sindaca",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Sindaca di Monfalcone per due mandati, in Europa si occupa di trasporti.",
+  "biografia": "È originaria di Panzano, il quartiere operaio di Monfalcone cresciuto accanto al cantiere navale. Fu eletta sindaca della città nell’autunno 2016, al ballottaggio, e confermata nel giugno 2022 al primo turno. Nel 2024 fu eletta al Parlamento europeo e lasciò la guida del Comune. A Strasburgo lavora nella commissione per i trasporti e il turismo. Dall’aprile 2025 è di nuovo in consiglio comunale a Monfalcone.",
+  "fonti": [
+   "ep-257131",
+   "tuttitalia-monfalcone",
+   "tuttitalia-monfalcone-2",
+   "foglio-cisint"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "tramacere",
+  "nome": "Georgia",
+  "cognome": "Tramacere",
+  "nascita": "1987-01-12",
+  "luogo": "Galatina",
+  "regione": "Puglia",
+  "mandati": "Parlamento europeo, dal 2026",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo",
+   "Vicesindaca",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Vicesindaca di Aradeo, nel Salento, e operatrice culturale. È in Europa dal febbraio 2026.",
+  "biografia": "Lavorò come operatrice culturale nel Salento, vicina al Teatro Koreja di Lecce, che la sua famiglia ha contribuito a fondare. Fu eletta consigliera comunale ad Aradeo nel 2017, poi diventò vicesindaca e assessora alla cultura. Alle europee del 2024 fu la prima dei non eletti della sua lista nel Sud. Entrò al Parlamento europeo nel febbraio 2026, quando Antonio Decaro diventò presidente della Puglia. Lavora nella commissione per il mercato interno e la protezione dei consumatori e in quella per le petizioni.",
+  "fonti": [
+   "ep-275087",
+   "fatto-tramacere",
+   "csf-tramacere"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
  }
 ]

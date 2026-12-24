@@ -11,7 +11,6 @@ gruppo() {
     echo "$p $?"
   done
 }
-gruppo t3a &
 
 gruppo gu &
 gruppo w &
@@ -25,6 +24,12 @@ gruppo occ17 perco &
 (timeout 100 python3 seo.py > o_seo.txt 2>&1; echo "seo $?") &
 (python3 date.py 2>/dev/null | grep -E 'INVERT|FONT|EVENTO|VIVA') &
 wait
-gruppo temi
-gruppo t3b
-tail -q -n 1 o_t3a.txt o_t3b.txt | sort -u
+# Tutte le pagine una per una, in due parti
+rm -f pagine-*.json
+for i in 0 1; do (PARTE=$i/2 timeout 110 node t3a.cjs > o_t3a$i.txt 2>&1; echo "t3a$i $?") & done
+wait
+python3 t3c.py > o_t3c.txt 2>&1; echo "t3c $?"
+gruppo temi &
+gruppo t3b &
+wait
+tail -q -n 1 o_t3a0.txt o_t3a1.txt o_t3c.txt o_t3b.txt | sort -u
