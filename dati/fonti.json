@@ -22068,5 +22068,250 @@
   "titolo": "Eleonora Forenza, mandati al Parlamento europeo",
   "ente": "Parlamento europeo, dati aperti",
   "url": "https://data.europarl.europa.eu/api/v2/meps/125193"
+ },
+ "lazio-baldassarre": {
+  "titolo": "Simona Renata Baldassarre, scheda dell’assessora",
+  "ente": "Regione Lazio",
+  "url": "https://regione.lazio.it/la-regione/giunta/simona-renata-baldassarre"
+ },
+ "lazio-regimenti": {
+  "titolo": "Luisa Regimenti, scheda dell’assessora",
+  "ente": "Regione Lazio",
+  "url": "https://regione.lazio.it/la-regione/giunta/luisa-regimenti"
+ },
+ "lazio-giunta-2023": {
+  "titolo": "Presentata la nuova Giunta",
+  "ente": "Regione Lazio, marzo 2023",
+  "url": "https://regione.lazio.it/notizie/presentata-nuova-giunta"
+ },
+ "foglio-regimenti": {
+  "titolo": "Parla l’assessore Regimenti",
+  "ente": "Il Foglio, 27 aprile 2023",
+  "url": "https://ilfoglio.it/roma-capoccia/2023/04/27/news/i-sogni-di-roma-expo-e-la-sicurezza-che-manca-parla-lassessore-regimenti--169461"
+ },
+ "giorno-sardone": {
+  "titolo": "Silvia Sardone, chi è",
+  "ente": "Il Giorno, 15 maggio 2025",
+  "url": "https://www.ilgiorno.it/politica/silvia-sardone-lega-chi-e-j0zmeifd"
+ },
+ "giornale-sardone-1": {
+  "titolo": "I dieci Paperoni delle preferenze",
+  "ente": "Il Giornale, 7 marzo 2018",
+  "url": "https://www.ilgiornale.it/news/milano/i-dieci-paperoni-delle-preferenze-1502081.html"
+ },
+ "giornale-sardone-2": {
+  "titolo": "Le miss preferenze sono Tinagli e Sardone",
+  "ente": "Il Giornale, 28 maggio 2019",
+  "url": "https://www.ilgiornale.it/news/milano/pisapia-batte-salvini-miss-preferenze-sono-tinagli-e-sardone-1702356.html"
+ },
+ "varese-tovaglieri-1": {
+  "titolo": "Isabella Tovaglieri saluta Busto e la giunta",
+  "ente": "VareseNews, agosto 2019",
+  "url": "https://www.varesenews.it/2019/08/isabella-tovaglieri-saluta-busto-la-giunta-fiera-quello/849241/"
+ },
+ "varese-tovaglieri-2": {
+  "titolo": "La presentazione della candidatura di Isabella Tovaglieri",
+  "ente": "VareseNews, aprile 2019",
+  "url": "https://www.varesenews.it/2019/04/mezzo-governo-busto-tutti-spingere-isabella-tovaglieri/814059/"
+ },
+ "unibo-gualmini": {
+  "titolo": "Elisabetta Gualmini, curriculum",
+  "ente": "Università di Bologna",
+  "url": "https://www.unibo.it/sitoweb/elisabetta.gualmini/cv"
+ },
+ "carlino-gualmini": {
+  "titolo": "Chi è Elisabetta Gualmini",
+  "ente": "Il Resto del Carlino, 4 marzo 2025",
+  "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/qatargate-chi-e-elisabetta-gualmini-pd-r4okbrgi"
+ },
+ "fatto-ceccardi": {
+  "titolo": "Ballottaggi 2016, Cascina con Susanna Ceccardi",
+  "ente": "Il Fatto Quotidiano, 20 giugno 2016",
+  "url": "https://www.ilfattoquotidiano.it/2016/06/20/comunali-cascina-susanna-ceccardi-ecco-chi-e-la-prima-leghista-a-guidare-unamministrazione-toscana/2847073/"
+ },
+ "tuttitalia-cascina": {
+  "titolo": "Storico delle elezioni comunali di Cascina",
+  "ente": "Tuttitalia",
+  "url": "https://www.tuttitalia.it/toscana/37-cascina/storico-elezioni-comunali/"
+ },
+ "nazione-ceccardi": {
+  "titolo": "Regionali, sarà Susanna Ceccardi a sfidare Eugenio Giani",
+  "ente": "La Nazione, 21 giugno 2020",
+  "url": "https://www.lanazione.it/politica/ceccardi-1.5249241"
+ },
+ "ecr-gemma": {
+  "titolo": "Chiara Gemma joins the European Conservatives and Reformists Group",
+  "ente": "Gruppo dei Conservatori e riformisti europei, 15 febbraio 2023",
+  "url": "https://ecrgroup.eu/article/chiara_gemma_joins_the_european_conservatives_and_reformists_group"
+ },
+ "eunews-gemma": {
+  "titolo": "Chiara Gemma entra nel gruppo dei Conservatori",
+  "ente": "Eunews, 15 febbraio 2023",
+  "url": "https://www.eunews.it/2023/02/15/chiara-gemma-eletta-nei-5-stelle-dopo-il-passaggio-con-di-maio-entra-nel-gruppo-dei-conservatori-e-riformisti-europei/"
+ },
+ "carlino-basso": {
+  "titolo": "L’eurodeputata Alessandra Basso racconta il suo lavoro",
+  "ente": "Il Resto del Carlino, 26 gennaio 2023",
+  "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/basso-nella-commissione-del-qatargate-altro-che-lega-scandali-a-sinistra-ln6d8m0c"
+ },
+ "agenparl-basso": {
+  "titolo": "Delegazione della Regione Emilia-Romagna a Bruxelles",
+  "ente": "Agenparl, 5 marzo 2024",
+  "url": "https://agenparl.eu/2024/03/05/delegazione-regione-e-r-a-bruxelles-con-alessandra-basso-lega-id/"
+ },
+ "mv-lizzi": {
+  "titolo": "Europee, a Bruxelles Elena Lizzi e Marco Dreosto",
+  "ente": "Messaggero Veneto, 27 maggio 2019",
+  "url": "https://www.messaggeroveneto.it/cronaca/europee-la-lega-manda-a-bruxelles-elena-lizzi-e-marco-dreosto-r8oae6bg"
+ },
+ "manzini-lizzi": {
+  "titolo": "Studenti del Manzini ospiti al Parlamento europeo",
+  "ente": "Istituto Vincenzo Manzini, San Daniele del Friuli",
+  "url": "https://www.isismanzini.edu.it/pagine/studenti-del-manzini-di-san-daniele-ospiti-al-parlamento-europeo-a-strasburgo"
+ },
+ "friulioggi-lizzi": {
+  "titolo": "Intervista a Elena Lizzi",
+  "ente": "Friuli Oggi, 4 aprile 2024",
+  "url": "https://www.friulioggi.it/friuli-venezia-giulia/lizzi-europa-deve-essere-guidata-buon-senso/"
+ },
+ "open-conte": {
+  "titolo": "Minacce a Rosanna Conte",
+  "ente": "Open, 30 luglio 2019",
+  "url": "https://www.open.online/2019/07/30/lega-minacce-a-rosanna-conte-leurodeputata-riceve-una-foto-con-proiettile/"
+ },
+ "tuttitalia-veneto": {
+  "titolo": "Presidente e consiglio della Regione Veneto",
+  "ente": "Tuttitalia",
+  "url": "https://www.tuttitalia.it/veneto/58-amministrazione/"
+ },
+ "gazzettino-conte": {
+  "titolo": "Regionali, Rosanna Conte la più votata dopo Zaia",
+  "ente": "Il Gazzettino, 25 novembre 2025",
+  "url": "https://www.ilgazzettino.it/nordest/venezia/rosanna_conte_elezioni_regionali_risultati_caorle_jesolo_chioggia-9209537.html"
+ },
+ "jfund-pignedoli": {
+  "titolo": "Sabrina Pignedoli, profilo",
+  "ente": "Journalismfund Europe",
+  "url": "https://journalismfund.eu/journalists/sabrina-pignedoli"
+ },
+ "m5s-pignedoli": {
+  "titolo": "Sabrina Pignedoli, curriculum per le elezioni europee",
+  "ente": "Movimento 5 Stelle Europa, aprile 2024",
+  "url": "https://www.movimento5stelle.eu/wp-content/uploads/2024/04/Pignedoli.pdf"
+ },
+ "sito-rondinelli": {
+  "titolo": "Chi sono",
+  "ente": "Sito di Daniela Rondinelli",
+  "url": "https://www.danielarondinelli.it/chi-sono/"
+ },
+ "ic-rondinelli": {
+  "titolo": "Curriculum di Daniela Rondinelli",
+  "ente": "Impegno Civico, settembre 2022",
+  "url": "https://www.impegno-civico.it/wp-content/uploads/2022/09/CV-Daniela-Rondinelli-PDF_A.pdf"
+ },
+ "adsp-tardino": {
+  "titolo": "Curriculum di Annalisa Tardino",
+  "ente": "Autorità di sistema portuale del Mare di Sicilia occidentale",
+  "url": "https://www.adsppalermo.it/sites/default/files/allegati/CV_Annalisa_Tardino.pdf"
+ },
+ "balarm-tardino": {
+  "titolo": "Chi è Annalisa Tardino",
+  "ente": "Balarm, 30 giugno 2025",
+  "url": "https://www.balarm.it/news/la-prima-donna-di-matteo-salvini-a-capo-dell-autorita-portuale-chi-e-annalisa-tardino-156529"
+ },
+ "sicilia-tardino": {
+  "titolo": "Autorità portuale, Annalisa Tardino ora presidente",
+  "ente": "La Sicilia, 28 marzo 2026",
+  "url": "https://www.lasicilia.it/news/politica/3027384/autorita-portuale-del-mare-di-sicilia-occidentale-si-scioglie-il-nodo-annalisa-tardino-ora-presidente.html"
+ },
+ "balarm-donato": {
+  "titolo": "Chi è la candidata sindaco Francesca Donato",
+  "ente": "Balarm, 2022",
+  "url": "https://www.balarm.it/news/chi-e-la-candidata-sindaco-francesca-donato-la-sua-rinascita-palermo-in-8-punti-129717"
+ },
+ "livesicilia-donato": {
+  "titolo": "Donato dice addio alla Lega",
+  "ente": "LiveSicilia, 21 settembre 2021",
+  "url": "https://livesicilia.it/donato-dice-addio-alla-lega-sottomessi-a-draghi/"
+ },
+ "ep-197789": {
+  "titolo": "Simona Baldassarre, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197789"
+ },
+ "ep-197790": {
+  "titolo": "Luisa Regimenti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197790"
+ },
+ "ep-197578": {
+  "titolo": "Silvia Sardone, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197578"
+ },
+ "ep-197580": {
+  "titolo": "Isabella Tovaglieri, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197580"
+ },
+ "ep-197618": {
+  "titolo": "Elisabetta Gualmini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197618"
+ },
+ "ep-197786": {
+  "titolo": "Susanna Ceccardi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197786"
+ },
+ "ep-197794": {
+  "titolo": "Chiara Gemma, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197794"
+ },
+ "ep-197610": {
+  "titolo": "Alessandra Basso, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197610"
+ },
+ "ep-197611": {
+  "titolo": "Elena Lizzi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197611"
+ },
+ "ep-197616": {
+  "titolo": "Rosanna Conte, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197616"
+ },
+ "ep-197619": {
+  "titolo": "Sabrina Pignedoli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197619"
+ },
+ "ep-197792": {
+  "titolo": "Daniela Rondinelli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197792"
+ },
+ "ep-197798": {
+  "titolo": "Lucia Vuolo, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197798"
+ },
+ "ep-197806": {
+  "titolo": "Annalisa Tardino, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197806"
+ },
+ "ep-197822": {
+  "titolo": "Francesca Donato, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197822"
+ },
+ "agenda-vuolo": {
+  "titolo": "Pagani, comunali 2026",
+  "ente": "Agenda Politica, 2026",
+  "url": "https://www.agendapolitica.it/pagani-comunali-2026-la-lega-con-lucia-vuolo-ufficializza-il-sostegno-per-nicola-campitiello/"
  }
 }

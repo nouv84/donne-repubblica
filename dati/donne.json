@@ -42302,5 +42302,384 @@
   "stato": "dati-verificati",
   "vivente": true,
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "baldassarre",
+  "nome": "Simona",
+  "cognome": "Baldassarre",
+  "nascita": "1970-11-12",
+  "luogo": "Giurdignano",
+  "regione": "Puglia",
+  "mandati": "Parlamento europeo, dal 2019 al 2023",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Medica del lavoro, lasciò Strasburgo nel 2023 per la giunta della Regione Lazio.",
+  "biografia": "Nata nel Salento, è medica chirurga, specialista in medicina del lavoro. Cominciò la politica a Roma: nel 2013 fu eletta consigliera del I Municipio. Nel 2019 entrò al Parlamento europeo. Lavorò nella commissione per l’ambiente e la sanità pubblica e, dal febbraio 2020, in quella per i diritti della donna e l’uguaglianza di genere. Lasciò il seggio nell’aprile 2023, dopo la nomina ad assessora della Regione Lazio. Le sono affidate la cultura, le pari opportunità, le politiche giovanili e della famiglia, il servizio civile.",
+  "fonti": [
+   "ep-197789",
+   "lazio-baldassarre",
+   "lazio-giunta-2023"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "regimenti",
+  "nome": "Luisa",
+  "cognome": "Regimenti",
+  "nascita": "1958-06-05",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2019 al 2023",
+  "gruppo": "Lega, poi Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Medica legale e docente, in Europa lavorò nella commissione speciale sul cancro.",
+  "biografia": "Specializzata in medicina legale, insegna all’università e presiede un’associazione nazionale di medici legali. Nel 2019 fu eletta al Parlamento europeo. Lavorò prima sul commercio internazionale, poi nella commissione per l’ambiente e la sanità pubblica. Fece parte anche delle commissioni speciali sulla lotta contro il cancro e sulla pandemia di Covid-19. Lasciò il seggio nell’aprile 2023, quando era già assessora della Regione Lazio. Segue il personale, la polizia locale, gli enti locali e la sicurezza urbana; più tardi ha avuto anche l’università.",
+  "fonti": [
+   "ep-197790",
+   "lazio-regimenti",
+   "lazio-giunta-2023",
+   "foglio-regimenti"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "sardone",
+  "nome": "Silvia",
+  "cognome": "Sardone",
+  "nascita": "1982-12-25",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera comunale",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Dal consiglio di zona a Milano al Parlamento europeo, dove è stata eletta due volte.",
+  "biografia": "Cresciuta a Sesto San Giovanni, si laureò in Legge alla Bocconi e lavorò come giuslavorista. Entrò in politica con Forza Italia nel consiglio di Zona 2, a Milano, e poi nel consiglio comunale. Nel marzo 2018 fu eletta al Consiglio regionale della Lombardia con 11.312 preferenze, più di ogni altra donna. Passata alla Lega, nel 2019 lasciò la Regione per il Parlamento europeo, dove è stata confermata nel 2024. Ha lavorato soprattutto nella commissione per l’ambiente e la sanità pubblica.",
+  "fonti": [
+   "ep-197578",
+   "giorno-sardone",
+   "giornale-sardone-1",
+   "giornale-sardone-2"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "tovaglieri",
+  "nome": "Isabella",
+  "cognome": "Tovaglieri",
+  "nascita": "1987-06-25",
+  "luogo": "Busto Arsizio",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Vicesindaca di Busto Arsizio, a trentadue anni entrò al Parlamento europeo.",
+  "biografia": "Cominciò da giovanissima nell’amministrazione di Busto Arsizio, dove fu vicesindaca e assessora all’urbanistica. In giunta seguì soprattutto il recupero dell’area delle Nord. Fu eletta al Parlamento europeo nel maggio 2019 e in agosto lasciò gli incarichi in città. Da allora lavora nella commissione per l’industria, la ricerca e l’energia. Nella prima legislatura fece parte anche di quella per i diritti della donna. È stata rieletta nel 2024.",
+  "fonti": [
+   "ep-197580",
+   "varese-tovaglieri-1",
+   "varese-tovaglieri-2",
+   "giornale-sardone-2"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "gualmini",
+  "nome": "Elisabetta",
+  "cognome": "Gualmini",
+  "nascita": "1968",
+  "luogo": "Modena",
+  "regione": "Emilia-Romagna",
+  "mandati": "Parlamento europeo, dal 2019",
+  "gruppo": "Partito Democratico, poi Azione",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Politologa, in Europa fu relatrice della direttiva sul lavoro tramite piattaforme digitali.",
+  "biografia": "Insegna Scienza politica all’Università di Bologna, dove si era laureata nel 1991; dal 2005 è professoressa ordinaria. Nel 2011 diventò presidente dell’Istituto Cattaneo, che studia la società e il voto in Italia. Dal 2014 al 2019 fu vicepresidente dell’Emilia-Romagna, con la delega al welfare, e introdusse il Reddito di solidarietà per le famiglie in difficoltà. È stata eletta al Parlamento europeo nel 2019 e nel 2024. Fu relatrice della direttiva sul lavoro tramite piattaforme digitali, quella che riguarda anche i rider.",
+  "fonti": [
+   "ep-197618",
+   "unibo-gualmini",
+   "carlino-gualmini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "ceccardi",
+  "nome": "Susanna",
+  "cognome": "Ceccardi",
+  "nascita": "1987-03-19",
+  "luogo": "Pisa",
+  "regione": "Toscana",
+  "mandati": "Parlamento europeo, dal 2019",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Sindaca",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Sindaca di Cascina a ventinove anni, dal 2019 è al Parlamento europeo.",
+  "biografia": "Nel 2011 fu eletta consigliera comunale a Cascina, vicino a Pisa. Cinque anni dopo vinse il ballottaggio e diventò sindaca, a ventinove anni: era la prima donna della Lega a guidare un Comune toscano. Nel 2019 fu eletta al Parlamento europeo e lasciò il Comune, perché i due incarichi non sono compatibili. Nel 2020 si candidò alla presidenza della Toscana. A Strasburgo ha lavorato nella commissione per gli affari esteri e, dopo la rielezione del 2024, in quella per le libertà civili e la giustizia.",
+  "fonti": [
+   "ep-197786",
+   "fatto-ceccardi",
+   "tuttitalia-cascina",
+   "nazione-ceccardi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "gemma",
+  "nome": "Chiara",
+  "cognome": "Gemma",
+  "nascita": "1968-09-20",
+  "luogo": "Brindisi",
+  "regione": "Puglia",
+  "mandati": "Parlamento europeo, dal 2019",
+  "gruppo": "Movimento 5 Stelle, poi Fratelli d’Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Docente a Bari, in Europa si è impegnata per le persone con disabilità e con autismo.",
+  "biografia": "È professoressa ordinaria all’Università di Bari, dove insegna didattica e pedagogia speciale. Nel 2019 fu eletta al Parlamento europeo. Accolse nel suo ufficio tirocinanti con disabilità fisiche e mentali, prima fra i deputati della legislatura secondo il suo gruppo. Ha fondato la rete italiana “Generazione Aut”, che riunisce le famiglie di persone con autismo. Ha lavorato nelle commissioni per lo sviluppo regionale e per l’occupazione. Rieletta nel 2024, è anche in quella per i diritti della donna.",
+  "fonti": [
+   "ep-197794",
+   "ecr-gemma",
+   "eunews-gemma"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "basso",
+  "nome": "Alessandra",
+  "cognome": "Basso",
+  "nascita": "1967-03-14",
+  "luogo": "Treviso",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Avvocata a Bologna, in Europa seguì il mercato interno e i diritti dei consumatori.",
+  "biografia": "Veneta d’origine, ha lo studio legale a Bologna. Nel 2019 fu eletta al Parlamento europeo. Per cinque anni lavorò nella commissione per il mercato interno e la protezione dei consumatori. Dal settembre 2020 al marzo 2022 fece parte della commissione speciale sull’intelligenza artificiale. Seguì per il suo gruppo le norme sugli affitti brevi e quelle che proteggono i prodotti artigianali legati a un territorio, come le ceramiche di Faenza e i mosaici di Ravenna.",
+  "fonti": [
+   "ep-197610",
+   "carlino-basso",
+   "agenparl-basso"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "lizzi",
+  "nome": "Elena",
+  "cognome": "Lizzi",
+  "nascita": "1967-10-30",
+  "luogo": "San Daniele del Friuli",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Assessora a Buja, in Europa seguì il lavoro e poi l’agricoltura.",
+  "biografia": "Vive a Buja, in Friuli, e si diplomò all’istituto Manzini di San Daniele. Era assessora nel suo Comune quando, nel maggio 2019, fu eletta al Parlamento europeo. Per tutto il mandato lavorò nella commissione per l’occupazione e gli affari sociali, dal 2022 anche in quella per l’agricoltura. Si occupò della tutela dei prodotti alimentari tradizionali contro le imitazioni. Portò più volte a Bruxelles e a Strasburgo le classi delle scuole friulane, a vedere come nasce una legge europea.",
+  "fonti": [
+   "ep-197611",
+   "mv-lizzi",
+   "manzini-lizzi",
+   "friulioggi-lizzi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "conte",
+  "nome": "Rosanna",
+  "cognome": "Conte",
+  "nascita": "1968-04-17",
+  "luogo": "Portogruaro",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera comunale",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Consigliera a Caorle, in Europa lavorò per cinque anni sulla pesca.",
+  "biografia": "Era consigliera comunale di minoranza a Caorle, sulla costa veneziana, quando nel 2019 fu eletta al Parlamento europeo. In quell’estate presentò in Comune un’interrogazione su possibili infiltrazioni mafiose nell’economia del paese. Ricevette in un plico minacce e la foto di un proiettile, e le rese pubbliche. A Bruxelles lavorò per tutto il mandato nella commissione per la pesca e per un periodo in quella per lo sviluppo regionale. Nel novembre 2025 è stata eletta al Consiglio regionale del Veneto.",
+  "fonti": [
+   "ep-197616",
+   "open-conte",
+   "tuttitalia-veneto",
+   "gazzettino-conte"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "pignedoli-sabrina",
+  "nome": "Sabrina",
+  "cognome": "Pignedoli",
+  "nascita": "1983-10-24",
+  "luogo": "Castelnovo ne’ Monti",
+  "regione": "Emilia-Romagna",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Movimento 5 Stelle",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Giornalista, raccontò la ’ndrangheta in Emilia prima di essere eletta in Europa.",
+  "biografia": "Laureata al Dams di Bologna, lavorò come cronista di nera e giudiziaria per “il Resto del Carlino”. Seguì le cosche calabresi che si erano radicate al Nord e nel 2015 pubblicò il libro “Operazione Aemilia”, premiato al Premio Estense. Nel 2019 fu consulente della commissione parlamentare antimafia e poi fu eletta al Parlamento europeo. Lavorò nella commissione che controlla i bilanci e in quella giuridica. Si occupò di criminalità organizzata, frodi sui fondi europei e libertà di stampa.",
+  "fonti": [
+   "ep-197619",
+   "jfund-pignedoli",
+   "m5s-pignedoli"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "rondinelli",
+  "nome": "Daniela",
+  "cognome": "Rondinelli",
+  "nascita": "1967-08-19",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Movimento 5 Stelle, poi Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Sindacalista del commercio e del turismo, portò in Europa i temi del lavoro.",
+  "biografia": "Si laureò in Scienze politiche alla Luiss con una tesi sul dialogo sociale europeo. Lavorò per la Cisl nella federazione del commercio e del turismo, trattò contratti nazionali e aziendali e guidò il coordinamento delle donne. Dal 2010 al 2015 fu consigliera del Comitato economico e sociale europeo, poi entrò nell’ufficio del suo presidente. Nel 2019 fu eletta al Parlamento europeo. Nella commissione per l’occupazione si occupò di salario minimo, trasparenza delle paghe e diritti di chi lavora per le piattaforme digitali.",
+  "fonti": [
+   "ep-197792",
+   "sito-rondinelli",
+   "ic-rondinelli"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "vuolo",
+  "nome": "Lucia",
+  "cognome": "Vuolo",
+  "nascita": "1963-02-15",
+  "luogo": "Pagani",
+  "regione": "Campania",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega, poi Forza Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Eletta nel Sud nel 2019, al Parlamento europeo si occupò di trasporti e turismo.",
+  "biografia": "È di Pagani, in provincia di Salerno. Nel maggio 2019 fu eletta al Parlamento europeo nella circoscrizione meridionale, con la Lega. Lavorò nella commissione per i trasporti e il turismo per quasi tutto il mandato. Nel 2021 passò a Forza Italia e al gruppo del Partito popolare europeo. Fece parte anche della commissione d’inchiesta su Pegasus e sugli altri programmi usati per spiare i telefoni. Nel 2024 si ricandidò. In seguito è tornata alla Lega.",
+  "fonti": [
+   "ep-197798",
+   "mattino-24-europee",
+   "agenda-vuolo"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "tardino",
+  "nome": "Annalisa",
+  "cognome": "Tardino",
+  "nascita": "1979-04-30",
+  "luogo": "Licata",
+  "regione": "Sicilia",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Avvocata di Licata, in Europa seguì le regole sui dati sanitari. Oggi guida i porti di Palermo.",
+  "biografia": "Avvocata cassazionista, prese a Palermo la laurea in Legge e un dottorato in diritto comparato. Nel 2018 si candidò a sindaca di Licata. L’anno dopo fu eletta al Parlamento europeo. Per tutto il mandato lavorò nella commissione per le libertà civili e la giustizia, dove coordinò il suo gruppo. Fu fra i relatori del regolamento sullo spazio europeo dei dati sanitari. Nell’agosto 2025 fu nominata commissaria dell’autorità portuale della Sicilia occidentale, che comprende Palermo e Trapani. Dal marzo 2026 ne è presidente.",
+  "fonti": [
+   "ep-197806",
+   "adsp-tardino",
+   "balarm-tardino",
+   "sicilia-tardino"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "donato",
+  "nome": "Francesca",
+  "cognome": "Donato",
+  "nascita": "1969-08-25",
+  "luogo": "Ancona",
+  "regione": "Marche",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega, poi Democrazia Cristiana",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Avvocata, fondò un’associazione critica verso l’euro e nel 2019 fu eletta in Europa.",
+  "biografia": "Crebbe tra il Veneto e l’Emilia-Romagna, si laureò in Legge a Modena e si trasferì a Palermo, dove fece l’avvocata. Nel 2012 fondò il progetto “Eurexit”, critico verso la moneta unica. Si candidò alle europee del 2014 e fu eletta a quelle del 2019, nelle Isole. Lavorò nelle commissioni per lo sviluppo regionale, per i problemi economici e per le petizioni. Lasciò la Lega nel settembre 2021. Nel 2022 si candidò a sindaca di Palermo con una lista indipendente, poi aderì alla Democrazia Cristiana.",
+  "fonti": [
+   "ep-197822",
+   "balarm-donato",
+   "livesicilia-donato"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
  }
 ]
