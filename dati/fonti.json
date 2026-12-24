@@ -21558,5 +21558,155 @@
   "titolo": "Francobollo dedicato a Maria Lisa Cinciari Rodano, 8 marzo 2025",
   "ente": "Il Postalista",
   "url": "https://ilpostalista.it/emissioni2025it/pdf_francobolli/16.pdf"
+ },
+ "eui-baduel": {
+  "titolo": "Fabrizia Baduel Glorioso, scheda biografica",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/isaar/84"
+ },
+ "eui-napoletano": {
+  "titolo": "Pasqualina Napoletano, scheda biografica",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/isaar/717"
+ },
+ "eui-frassoni": {
+  "titolo": "Monica Frassoni, scheda biografica",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/isaar/708"
+ },
+ "rm-frassoni": {
+  "titolo": "Monica Frassoni, profilo dell’autrice",
+  "ente": "Materia Rinnovabile",
+  "url": "https://www.renewablematter.eu/authors/author/Monica-Frassoni"
+ },
+ "un-90-agricoltura": {
+  "titolo": "Agricoltura: produrre meno, produrre meglio, 19 ottobre 1990, p. 15",
+  "ente": "l’Unità, archivio storico",
+  "url": "https://archivio.unita.news/assets/main/1990/10/19/page_015.pdf"
+ },
+ "livesicilia-valent": {
+  "titolo": "Morta Dacia Valent, fu europarlamentare",
+  "ente": "LiveSicilia, 26 gennaio 2015",
+  "url": "https://livesicilia.it/?p=268481"
+ },
+ "fatto-valent": {
+  "titolo": "Morta Dacia Valent, fu eurodeputata Pci",
+  "ente": "Il Fatto Quotidiano, 26 gennaio 2015",
+  "url": "https://www.ilfattoquotidiano.it/2015/01/26/morta-dacia-valent-fu-eurodeputata-pci-sua-lotta-antirazzista-denuncio-ex-colleghi/1371495/"
+ },
+ "larchivi-camera-lavoro-mi": {
+  "titolo": "Camera confederale del lavoro di Milano e provincia",
+  "ente": "Lombardia Archivi, Regione Lombardia",
+  "url": "https://lombardiarchivi.servizirl.it/creators/6772"
+ },
+ "gu-coppo": {
+  "titolo": "Curriculum di Maria Teresa Coppo Gavazzi, allegato al decreto pubblicato il 26 febbraio 2007",
+  "ente": "Gazzetta Ufficiale della Repubblica Italiana",
+  "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.versione=1&art.idGruppo=0&art.flagTipoArticolo=1&art.codiceRedazionale=07A01724&art.idArticolo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.dataPubblicazioneGazzetta=2007-02-26&art.progressivo=0"
+ },
+ "smau-angelilli": {
+  "titolo": "Roberta Angelilli, profilo",
+  "ente": "Smau",
+  "url": "https://www.smau.it/speakers/roberta.angelilli"
+ },
+ "post-todini": {
+  "titolo": "Cose da sapere su Luisa Todini",
+  "ente": "Il Post, 15 aprile 2014",
+  "url": "https://www.ilpost.it/2014/04/15/luisa-todini/"
+ },
+ "net-todini": {
+  "titolo": "Curriculum di Luisa Todini",
+  "ente": "Net Insurance",
+  "url": "https://www.netinsurance.it/wp-content/uploads/2022/10/CV_Todini.pdf"
+ },
+ "marsilio-sartori": {
+  "titolo": "Amalia Sartori, profilo dell’autrice",
+  "ente": "Marsilio Editori",
+  "url": "https://www.marsilioeditori.it/lista-autori/scheda-autore/1236-amalia-sartori"
+ },
+ "clodia-sartori": {
+  "titolo": "Le donne nell’ufficio di presidenza del Consiglio regionale del Veneto",
+  "ente": "Radio Clodia, 15 ottobre 2020",
+  "url": "http://www.radioclodia.it/2020/10/15/erika-baldin-nellufficio-di-presidenza-del-consiglio-regionale-del-veneto-2/"
+ },
+ "pressenza-morgantini": {
+  "titolo": "Luisa Morgantini: una donna indispensabile, intervista",
+  "ente": "Pressenza, dicembre 2020",
+  "url": "https://www.pressenza.com/it/2020/12/luisa-morgantini-una-donna-indispensabile/"
+ },
+ "peacewomen-morgantini": {
+  "titolo": "Luisa Morgantini",
+  "ente": "PeaceWomen Across the Globe",
+  "url": "https://1000peacewomen.org/en/network/1000-peacewomen/luisa-morgantini-30"
+ },
+ "tre-paciotti": {
+  "titolo": "Paciotti, Elena Ornella",
+  "ente": "Treccani, Enciclopedia on line",
+  "url": "https://www.treccani.it/enciclopedia/elena-ornella-paciotti/"
+ },
+ "edd-paciotti": {
+  "titolo": "Elena Paciotti, di Edmondo Bruti Liberati",
+  "ente": "Enciclopedia delle donne",
+  "url": "https://www.enciclopediadelledonne.it/biografie/elena-paciotti/"
+ },
+ "ep-1773": {
+  "titolo": "Carla Barbarella, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1773"
+ },
+ "ep-906": {
+  "titolo": "Fabrizia Baduel Glorioso, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/906"
+ },
+ "ep-1065": {
+  "titolo": "Pasqualina Napoletano, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1065"
+ },
+ "ep-1066": {
+  "titolo": "Dacia Valent, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1066"
+ },
+ "ep-1116": {
+  "titolo": "Anna Catasta, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1116"
+ },
+ "ep-1879": {
+  "titolo": "Maria Teresa Coppo Gavazzi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1879"
+ },
+ "ep-1941": {
+  "titolo": "Roberta Angelilli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/1941"
+ },
+ "ep-2255": {
+  "titolo": "Luisa Todini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/2255"
+ },
+ "ep-4423": {
+  "titolo": "Amalia Sartori, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4423"
+ },
+ "ep-4254": {
+  "titolo": "Monica Frassoni, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4254"
+ },
+ "ep-4453": {
+  "titolo": "Luisa Morgantini, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4453"
+ },
+ "ep-4415": {
+  "titolo": "Elena Ornella Paciotti, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/4415"
  }
 }

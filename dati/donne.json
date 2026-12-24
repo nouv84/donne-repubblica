@@ -41428,5 +41428,292 @@
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "barbarella",
+  "nome": "Carla",
+  "cognome": "Barbarella",
+  "nascita": "1940-02-04",
+  "luogo": "Magione",
+  "regione": "Umbria",
+  "mandati": "Parlamento europeo, dal 1979 al 1989",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Eletta alle prime elezioni europee, si occupò dei conti della Comunità e di agricoltura.",
+  "biografia": "Entrò al Parlamento europeo con le prime elezioni dirette, nel luglio 1979, e vi rimase dieci anni. Cominciò dalla commissione per l’agricoltura. Dal 1982 al gennaio 1987 fu vicepresidente di quella per i bilanci, che esamina le spese della Comunità. Fu anche vicepresidente della delegazione per i rapporti con i paesi dell’America del Sud. Tornata in Italia, seguì l’agricoltura nel governo ombra del Pci. Nell’ottobre 1990, a un dibattito a Milano, disse che la qualità non sta solo nel prodotto finale, ma anche nel modo di produrre.",
+  "fonti": [
+   "ep-1773",
+   "un-90-agricoltura"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "baduel-glorioso",
+  "nome": "Fabrizia",
+  "cognome": "Baduel Glorioso",
+  "nascita": "1927-07-02",
+  "morte": "2017-04-08",
+  "luogo": "Perugia",
+  "regione": "Umbria",
+  "mandati": "Parlamento europeo, dal 1979 al 1984",
+  "gruppo": "Indipendente di sinistra, eletta nelle liste del Pci",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Sindacalista, guidò il Comitato economico e sociale europeo prima di entrare al Parlamento di Strasburgo.",
+  "biografia": "Si laureò in Legge a Perugia nel 1953, quando lavorava già all’ufficio studi e formazione della Cisl. Dal 1965 al 1978 fu responsabile delle relazioni internazionali del sindacato. Partecipò alla nascita della Confederazione europea dei sindacati e lavorò perché vi entrasse anche la Cgil. Dal 1970 sedette nel Comitato economico e sociale delle Comunità europee e ne fu presidente fra il 1978 e il 1979. Quell’anno fu eletta al Parlamento europeo, dove si occupò di lavoro e poi di commercio con l’estero. Scrisse da giornalista di sindacato e di Europa. Le sue carte sono agli Archivi storici dell’Unione europea.",
+  "fonti": [
+   "ep-906",
+   "eui-baduel"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "nota": "Nei registri del Parlamento europeo compare come Maria Fabrizia."
+ },
+ {
+  "id": "napoletano",
+  "nome": "Pasqualina",
+  "cognome": "Napoletano",
+  "nascita": "1949-09-28",
+  "luogo": "Molfetta",
+  "regione": "Puglia",
+  "mandati": "Parlamento europeo, dal 1989 al 1994 e dal 1996 al 2009",
+  "gruppo": "Partito Comunista Italiano, Partito Democratico della Sinistra, Democratici di Sinistra, poi Sinistra Democratica",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Dal Consiglio regionale del Lazio all’Europa, dove lavorò sui rapporti con i paesi del Mediterraneo.",
+  "biografia": "Si iscrisse al Pci nel 1971 e a Roma fu responsabile della sezione femminile. Nel 1980 entrò nel Consiglio regionale del Lazio, dove fu anche capogruppo. Arrivò al Parlamento europeo nel 1989. Seguì lo sviluppo, i diritti delle donne e i conti della Comunità, e fu vicepresidente della commissione per il controllo dei bilanci e poi di quella per la politica regionale. Tornò a Strasburgo nel novembre 1996 e vi restò fino al 2009. In quegli anni si occupò soprattutto di politica estera e di Maghreb, e per dieci anni fu fra i vicepresidenti del gruppo socialista.",
+  "fonti": [
+   "ep-1065",
+   "eui-napoletano"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "valent",
+  "nome": "Dacia",
+  "cognome": "Valent",
+  "nascita": "1963-02-12",
+  "morte": "2015-01-22",
+  "luogo": "Mogadiscio",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Parlamento europeo, dal 1989 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Rifondazione Comunista",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Poliziotta, denunciò un’aggressione razzista. Lo stesso anno fu eletta al Parlamento europeo.",
+  "biografia": "Nacque in Somalia e nel 1980 si trasferì a Udine. Entrò in polizia e fu assegnata al servizio scorte. Nel 1989 denunciò un’aggressione razzista subita in servizio e disse che i colleghi di pattuglia non l’avevano difesa. Quell’anno il Pci la candidò alle europee: ebbe circa 76 mila preferenze. Al Parlamento europeo lavorò nella commissione giuridica e per i diritti dei cittadini, poi in quella per le libertà pubbliche e in quella per lo sviluppo. Dal 1991 fu con Rifondazione Comunista. Continuò a occuparsi di diritti civili anche dopo il mandato.",
+  "fonti": [
+   "ep-1066",
+   "fatto-valent",
+   "livesicilia-valent"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "nota": "Per le date di nascita e di morte seguiamo il Parlamento europeo. I giornali diedero la notizia il 26 gennaio 2015 e la dicono nata nel 1962."
+ },
+ {
+  "id": "catasta",
+  "nome": "Anna",
+  "cognome": "Catasta",
+  "nascita": "1952-05-06",
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Parlamento europeo, dal 1989 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Dal lavoro con le donne della Cgil di Milano alle commissioni europee sul lavoro e sui diritti.",
+  "biografia": "Nel gennaio 1980 la Camera del lavoro di Milano affidò a tre donne la segreteria organizzativa dell’attività femminile della Cgil: lei era una delle tre, con Paola Brivio e Pina Madami. Fu eletta al Parlamento europeo nel 1989. Per tutto il mandato lavorò nella commissione per gli affari sociali, l’occupazione e le condizioni di lavoro. Dal 1992 fece parte anche di quella per i diritti della donna.",
+  "fonti": [
+   "ep-1116",
+   "larchivi-camera-lavoro-mi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "coppo-gavazzi",
+  "nome": "Maria Teresa",
+  "cognome": "Coppo Gavazzi",
+  "nascita": "1937-03-26",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 1993 al 1994",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Consigliera comunale a Milano, mise in rete le elette dei Comuni e delle Regioni d’Europa.",
+  "biografia": "Giornalista pubblicista, per vent’anni lavorò nel Centro studi cinematografici e tenne corsi sull’immagine nelle scuole milanesi. Dal 1985 al 1993 fu consigliera comunale a Milano, dove fece parte della commissione donne. Nel 1991, con altre amministratrici, fondò la commissione delle elette nel Consiglio dei Comuni e delle Regioni d’Europa. Nel maggio 1993 entrò al Parlamento europeo, nelle commissioni per l’ambiente e per le petizioni. Dal 2004 fece parte della Commissione nazionale per la parità. Nel 2005 era nella delegazione italiana alla conferenza dell’Onu a New York, dieci anni dopo quella di Pechino.",
+  "fonti": [
+   "ep-1879",
+   "gu-coppo"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Il curriculum pubblicato in Gazzetta indica il 1992 come inizio del mandato europeo. Seguiamo i registri del Parlamento, che danno il 18 maggio 1993. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "angelilli",
+  "nome": "Roberta",
+  "cognome": "Angelilli",
+  "nascita": "1965-02-01",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 1994 al 2014",
+  "gruppo": "Alleanza Nazionale, Il Popolo della Libertà, poi Nuovo Centrodestra",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora"
+  ],
+  "sintesi": "Vent’anni al Parlamento europeo, cinque da vicepresidente. Poi la Regione Lazio.",
+  "biografia": "Fu eletta al Parlamento europeo nel 1994, a ventinove anni, e vi rimase per quattro legislature. Dal 1997 lavorò nella commissione che si occupa di libertà, giustizia e affari interni. Fra il 2007 e il 2009 fece parte anche di quella per i diritti della donna. Dal luglio 2009 al giugno 2014 fu vicepresidente del Parlamento. In seguito è diventata vicepresidente della Regione Lazio, con la delega allo sviluppo economico, al commercio e all’artigianato.",
+  "fonti": [
+   "ep-1941",
+   "smau-angelilli"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "todini",
+  "nome": "Luisa",
+  "cognome": "Todini",
+  "nascita": "1966-10-22",
+  "luogo": "Perugia",
+  "regione": "Umbria",
+  "mandati": "Parlamento europeo, dal 1994 al 1999",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Imprenditrice, a ventisette anni fu eletta in Europa. Più tardi presiedette Poste Italiane.",
+  "biografia": "Laureata in Legge a Roma, entrò nell’impresa di costruzioni della famiglia e ne seguì gli investimenti all’estero. Nel 1994 fu eletta al Parlamento europeo. Lavorò nella commissione per la cultura e l’istruzione, poi in quella per la politica regionale. Dal 2010 al 2012 guidò la federazione europea dei costruttori. Fu consigliera di amministrazione della Rai e, dal maggio 2014 all’aprile 2017, presidente di Poste Italiane.",
+  "fonti": [
+   "ep-2255",
+   "post-todini",
+   "net-todini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "sartori-amalia",
+  "nome": "Amalia",
+  "cognome": "Sartori",
+  "nascita": "1947-08-02",
+  "luogo": "Valdastico",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 1999 al 2014",
+  "gruppo": "Forza Italia, poi Il Popolo della Libertà",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Prima donna alla presidenza del Consiglio regionale del Veneto, poi quindici anni a Strasburgo.",
+  "biografia": "Insegnante, si dedicò alla politica dal 1980. Nel 1985 entrò nel Consiglio regionale del Veneto con il Partito Socialista, sola eletta in una lista di dieci candidati. Nel 1990 fu la prima donna a presiederlo: durò quaranta giorni, perché passò in giunta come vicepresidente e assessora alle infrastrutture. Tornò alla presidenza nella legislatura cominciata nel 1995. Dal 1999 fu al Parlamento europeo. Per molti anni lavorò nella commissione per i diritti della donna e dal 2012 al 2014 presiedette quella per l’industria, la ricerca e l’energia.",
+  "fonti": [
+   "ep-4423",
+   "marsilio-sartori",
+   "clodia-sartori"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "frassoni",
+  "nome": "Monica",
+  "cognome": "Frassoni",
+  "nascita": "1963-09-10",
+  "luogo": "Veracruz",
+  "regione": "Nata fuori dai confini di oggi",
+  "mandati": "Parlamento europeo, dal 1999 al 2009",
+  "gruppo": "Ecolo (Verdi belgi), poi Federazione dei Verdi",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Italiana eletta in Belgio, guidò per sette anni il gruppo dei Verdi al Parlamento europeo.",
+  "biografia": "Studiò Scienze politiche a Firenze e dal 1983 fu nel Movimento federalista europeo. Nel 1987 andò a Bruxelles come segretaria dei Giovani federalisti. Tre anni dopo cominciò a lavorare per il gruppo dei Verdi, accanto ad Adelaide Aglietta e Alex Langer. Nel 1999 fu eletta al Parlamento europeo in Belgio, nelle liste di Ecolo. Nel 2004 fu rieletta in Italia. Dal gennaio 2002 al 2009 presiedette il gruppo dei Verdi insieme a Daniel Cohn-Bendit. Fino al 2019 fu alla guida del Partito verde europeo. Dal 2010 lavora con un’associazione europea che promuove il risparmio di energia.",
+  "fonti": [
+   "ep-4254",
+   "eui-frassoni",
+   "rm-frassoni"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "morgantini",
+  "nome": "Luisa",
+  "cognome": "Morgantini",
+  "nascita": "1940-11-05",
+  "luogo": "Villadossola",
+  "regione": "Piemonte",
+  "mandati": "Parlamento europeo, dal 1999 al 2009",
+  "gruppo": "Indipendente, eletta nelle liste di Rifondazione Comunista",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Sindacalista e pacifista, fu vicepresidente del Parlamento europeo e lavorò per la Palestina.",
+  "biografia": "Figlia di un partigiano della valle dell’Ossola, a diciotto anni prese il treno per Bologna e cominciò a lavorare nel sindacato. A Milano fu la prima donna nella segreteria dei metalmeccanici. Nel 1980, dopo il terremoto, partì per Teora, in Irpinia, per una settimana: vi rimase un anno e aiutò a far nascere una cooperativa di donne. Fu fra le Donne in nero, il gruppo nato nel 1988 con israeliane e palestinesi. Al Parlamento europeo presiedette la delegazione per i rapporti con il Consiglio legislativo palestinese, poi la commissione per lo sviluppo. Fu vicepresidente dal gennaio 2007 al luglio 2009.",
+  "fonti": [
+   "ep-4453",
+   "pressenza-morgantini",
+   "peacewomen-morgantini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "paciotti",
+  "nome": "Elena Ornella",
+  "cognome": "Paciotti",
+  "nascita": "1941-01-09",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Parlamento europeo, dal 1999 al 2004",
+  "gruppo": "Democratici di Sinistra",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Magistrata, prima donna eletta al Csm, lavorò alla Carta dei diritti dell’Unione europea.",
+  "biografia": "Entrò in magistratura nel 1967, con il secondo concorso aperto alle donne, e fu a lungo giudice a Milano. Nel 1986 fu la prima donna eletta al Consiglio superiore della magistratura. Presiedette due volte l’Associazione nazionale magistrati, nel 1994–95 e nel 1997–98. Quando fu eletta al Parlamento europeo, nel 1999, si dimise dalla magistratura, anche se nessuna norma lo chiedeva. Fece parte della Convenzione che scrisse la Carta dei diritti fondamentali e di quella che preparò la Costituzione europea. Fino al gennaio 2018 fu presidente della Fondazione Basso.",
+  "fonti": [
+   "ep-4415",
+   "tre-paciotti",
+   "edd-paciotti"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
  }
 ]
