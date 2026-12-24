@@ -140,3 +140,12 @@ details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;fon
 .dati dt{padding-top:12px;font-size:14px;line-height:1.35;color:var(--tenue)}.dati dd{margin:2px 0 0;padding-bottom:12px;border-bottom:1px solid var(--riga);line-height:1.45;overflow-wrap:break-word}.dati p{margin:14px 0 0;font-size:15px}
 @media(max-width:560px){.dati{padding:12px 16px 16px}}
 @media print{.dati{break-inside:avoid}}
+/* ricerca in ogni pagina */
+.lente{gap:7px;font-weight:700}.lente svg{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round}
+#cerca{width:min(620px,calc(100vw - 24px));max-height:min(680px,calc(100dvh - 32px));margin:16px auto auto;padding:20px 22px;border:0;border-top:7px solid var(--eletta);border-radius:14px;background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}@media(min-width:701px){#cerca{margin-top:9vh}}
+#cerca::backdrop{background:rgb(30 12 48/.62);overflow:hidden;overscroll-behavior:contain}#cerca form{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}#cerca h2{font-size:34px}#cerca input{grid-column:1/-1}
+#cerca p{margin-top:12px;font-size:15px;color:var(--tenue)}#cerca ul{list-style:none;margin:8px 0 0;padding:0}#cerca li{border-top:1px solid var(--riga)}#cerca li a{display:block;padding:10px 0;font-weight:700;text-decoration:none}#cerca li a:hover{text-decoration:underline}#cerca li span{display:block;font-weight:400;font-size:15px;color:var(--tenue)}
+#cerca-tutte{display:flex;align-items:center;min-height:48px;font-weight:700;border-top:1px solid var(--riga)}
+.tutte{margin-top:14px}.segnala{margin-top:14px;font-size:15.5px}.elenchi .vai{margin:0 0 18px}.nomi{list-style:none;columns:280px;column-gap:36px}.posti ul.nomi{padding:0}.nomi li{break-inside:avoid;margin:0;padding:7px 0}.nomi span{font-size:15px;color:var(--tenue)}
+@media(min-width:1100px){.testa nav,.casa nav{column-gap:17px}nav b a{font-size:clamp(30px,3vw,40px)}}
+.elenchi h2{margin:36px 0 12px;font-size:32px}.sparse{padding-left:20px;margin:0}.sparse li{margin-bottom:8px;overflow-wrap:anywhere}

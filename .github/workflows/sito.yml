@@ -21,6 +21,11 @@ jobs:
         run: |
           if [ -z "$TITOLARE_DATI" ]; then echo "Manca il segreto TITOLARE_DATI"; exit 1; fi
           node costruisci.mjs
+      - name: Disegna le immagini per chi condivide
+        run: |
+          python3 -m venv /tmp/disegno
+          /tmp/disegno/bin/pip install --quiet pillow==13.0.0 fonttools==4.69.1 brotli==1.2.1
+          /tmp/disegno/bin/python strumenti/anteprime.py
       - uses: actions/upload-pages-artifact@v5
         with:
           path: pubblico

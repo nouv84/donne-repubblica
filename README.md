@@ -23,6 +23,7 @@ Il sito è su https://www.donnerepubblica.it
 - `strumenti/controlla-date-di-morte.py`: ogni settimana confronta le schede senza data di morte con gli elenchi di Senato, Parlamento europeo e Wikidata (quest’ultimo solo come segnalazione: la data entra dopo due fonti lette)
 - `strumenti/controlli/`: `prove.sh` prova pagine, moduli, SEO e date (servono Playwright e Python); `settimanale.py` controlla privacy, leggibilità, frasi ripetute e collegamenti alle fonti
 - `costruisci.mjs`: genera il sito in `pubblico/`
+- `strumenti/anteprime.py`: disegna le immagini che compaiono quando si condivide una scheda (servono `pillow`, `fonttools` e `brotli`)
 
 Serve solo Node.js 20 o successivo:
 

@@ -1,30 +1,71 @@
 {
 const $=i=>document.getElementById(i),lista=$('lista'),pulito=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/’/g,"'").toLowerCase();
+// Ricerca: l’indice si scarica solo quando serve. Nell’anteprima in un solo file è già nella pagina
+const io=document.currentScript?.getAttribute('src')||'',radice=io.replace(/filtri\.js.*$/,''),versione=io.replace(/^[^?]*/,''),unica=!io;
+const parole=t=>pulito(t).replace(/[^a-z0-9]+/g,' ').trim();
+const prendi=f=>new Promise((si,no)=>{const s=document.createElement('script');s.src=radice+'dati/'+f+versione;s.onload=si;s.onerror=()=>{s.remove();no(Error(f))};document.head.append(s)});
+let elenco,attesaIndice,attesaTesti;
+const carica=()=>attesaIndice??=(unica?Promise.resolve():prendi('indice.js')).then(()=>{elenco=INDICE.d.map(([id,nome,cognome,anno,r,u,t,riga,sintesi,foto,battaglia])=>{const n=parole(nome+' '+cognome+' '+(battaglia||''));return {id,nome:nome+' '+cognome,cognome,anno,r:INDICE.r[r],u:u.map(i=>INDICE.u[i]),t:t.map(i=>INDICE.t[i]),riga,sintesi,foto,n:' '+n,pezzi:n.split(' '),b:' '+parole([riga,sintesi,INDICE.r[r],...u.map(i=>INDICE.u[i])].join(' ')),x:''}})}).catch(e=>{attesaIndice=null;throw e});
+const caricaTesti=()=>attesaTesti??=(unica?Promise.resolve():Promise.all([carica(),prendi('testi.js')])).then(()=>carica()).then(()=>elenco.forEach((x,i)=>x.x=' '+TESTI[i])).catch(e=>{attesaTesti=null;throw e});
+const vuote=new Set('il lo la i gli le l di a da in e ed del della dei delle d'.split(' '));
+// Quante lettere cambiano fra due parole; uno scambio di lettere vicine conta uno
+const distanza=(a,b,max)=>{if(Math.abs(a.length-b.length)>max)return 9;let p,q=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const r=[i];for(let j=1;j<=b.length;j++){r[j]=Math.min(q[j]+1,r[j-1]+1,q[j-1]+(a[i-1]!==b[j-1]));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])r[j]=Math.min(r[j],p[j-2]+1)}p=q;q=r}return q[b.length]};
+// Prima chi ha la parola nel nome, poi nella riga di presentazione, poi nella biografia. Se il nome non c’è, i nomi più simili
+const cerca=(q,fra)=>{let w=parole(q).split(' ').filter(Boolean);if(w.some(x=>!vuote.has(x)))w=w.filter(x=>!vuote.has(x));if(!w.length)return {trovate:fra.map(x=>[x,0]),simili:false};
+ const trovate=[];for(const x of fra){let v=0;for(const p of w){const k=x.n.includes(' '+p)?0:p.length>2&&x.n.includes(p)?1:x.b.includes(' '+p)?2:x.x.includes(' '+p)?3:9;v=Math.max(v,k)}if(v<9)trovate.push([x,v])}
+ if(trovate.length>3)return {trovate,simili:false};
+ const vicine=[];for(const x of fra){let v=0;for(const p of w){const max=p.length<4?0:p.length<7?1:2;v+=x.n.includes(' '+p)?0:Math.min(...x.pezzi.map(z=>{const d=distanza(p,z,max);return d<=max?d:9}))}if(v>0&&v<9)vicine.push([x,1+v/10])}
+ const col=trovate.some(t=>t[1]<2);return {trovate:[...trovate.filter(t=>!vicine.some(v=>v[0]===t[0])),...vicine],simili:!col&&vicine.length>0,anche:col&&vicine.length>0}};
+const indirizzo=id=>unica?'#'+id:radice+'donne/'+id+'.html',indiceMancante='La ricerca non si è caricata. Controlla la connessione e riprova.';
+const carta=x=>{const a=document.createElement('article'),h=document.createElement('h3'),l=document.createElement('a'),s=document.createElement('span'),p=document.createElement('p');
+ if(x.foto){const i=new Image(76,95);i.className='mini';i.alt='';i.loading='lazy';i.decoding='async';if(x.foto!==1)i.style.objectPosition=x.foto;i.src=unica?fotoDi(x.id):radice+'foto/'+x.id+'.webp';a.append(i)}
+ l.href=indirizzo(x.id);l.textContent=x.nome;h.append(l);s.textContent=x.riga;p.textContent=x.sintesi;a.append(h,s,p);return a};
 if(lista){
- const schede=[...lista.children],totale=schede.length,
-  primo=matchMedia('(max-width:700px)').matches?8:24;let quante=history.state?.quante||primo,viste=[];
- const mostra=()=>{const q=pulito($('q').value.trim()),r=$('reg').value,u=$('ruo').value,t=$('tem').value;viste=[];
-  // Chi ha la parola cercata nel nome viene prima di chi ce l’ha solo nel testo
-  const nel=e=>q&&pulito(e.querySelector('h3').textContent).includes(q)?0:1;
-  schede.sort((a,b)=>nel(a)-nel(b)||($('ord').value==='a'?a.dataset.anno-b.dataset.anno:a.dataset.cognome.localeCompare(b.dataset.cognome,'it'))).forEach(e=>{
-   const ok=(!r||e.dataset.regione===r)&&(!u||e.dataset.ruoli.split('|').includes(u))&&(!t||e.dataset.temi.split('|').includes(t))&&pulito(e.textContent+' '+e.dataset.cerca).includes(q);if(ok)viste.push(e);e.hidden=!ok||viste.length>quante;lista.append(e)});
-  const n=viste.length;$('altre').parentElement.hidden=n<=quante;$('altre').textContent=`Mostra altre ${Math.min(24,n-quante)} schede`;
-  $('tot').textContent=n?`${n} ${n===1?'scheda':'schede'} su ${totale}`:'Nessuna scheda corrisponde. Prova con un’altra parola o azzera i filtri.';
-  $('via').hidden=!(q||r||u||t)};
- ['q','reg','ruo','tem','ord'].forEach(i=>$(i).addEventListener('input',()=>{quante=primo;mostra()}));
- // Il numero di schede aperte resta nella cronologia: tornando indietro si ritrova il punto
- $('altre').addEventListener('click',()=>{const da=quante;quante+=24;history.replaceState({quante},'');mostra();viste[da]?.querySelector('a').focus({preventScroll:true})});
- $('via').addEventListener('click',()=>{['q','reg','ruo','tem'].forEach(i=>$(i).value='');quante=primo;mostra()});
- $('filtri').hidden=false;mostra();
+ const campi=['q','reg','ruo','tem','ord'],primo=matchMedia('(max-width:700px)').matches?8:24,base=[...lista.children],totale=+$('tot').textContent.split(' ')[0];let quante=primo,viste=[],giro=0;
+ const bottone=n=>{$('altre').parentElement.hidden=n<=quante;$('altre').textContent=`Mostra altre ${Math.min(24,n-quante)} schede`};
+ const disegna=()=>{const q=$('q').value.trim(),r=$('reg').value,u=$('ruo').value,t=$('tem').value,c=cerca(q,elenco.filter(x=>(!r||x.r===r)&&(!u||x.u.includes(u))&&(!t||x.t.includes(t))));
+  // elenco è già in ordine di cognome e sort non cambia l’ordine di chi è alla pari
+  viste=c.trovate.sort((a,b)=>a[1]-b[1]||($('ord').value==='a'?a[0].anno-b[0].anno:0)).map(t=>t[0]);
+  lista.replaceChildren(...viste.slice(0,quante).map(carta));const n=viste.length;bottone(n);
+  $('tot').textContent=!n?'Nessuna scheda corrisponde. Prova con un’altra parola o azzera i filtri.':c.simili?`Nessun nome è proprio “${q}”. ${n===1?'Il più simile':'I più simili'}:`:`${n} ${n===1?'scheda':'schede'} su ${totale}${c.anche?', compresi i nomi simili':''}`;
+  $('via').hidden=!(q||r||u||t);ricorda()};
+ // Filtri, schede aperte e punto della pagina restano nella cronologia: tornando indietro si ritrovano
+ const ricorda=y=>history.replaceState({...history.state,quante,filtri:campi.map(i=>$(i).value),y},'');
+ const mostra=async()=>{const g=++giro;try{await carica();if(g!==giro)return;disegna();if($('q').value.trim()&&!elenco[0].x){await caricaTesti();if(g===giro)disegna()}}catch{$('tot').textContent=indiceMancante}};
+ campi.forEach(i=>{$(i).addEventListener('input',()=>{quante=primo;mostra()});$(i).addEventListener('focus',()=>carica().catch(()=>{}),{once:true})});
+ $('altre').addEventListener('click',async()=>{const da=quante;quante+=24;await mostra();lista.children[da]?.querySelector('a').focus({preventScroll:true})});
+ $('via').addEventListener('click',()=>{campi.slice(0,4).forEach(i=>$(i).value='');quante=primo;mostra()});
+ lista.addEventListener('click',e=>{if(e.target.closest('a'))ricorda(scrollY)});
+ base.forEach((a,i)=>a.hidden=i>=primo);bottone(totale);$('filtri').hidden=false;
+ const daCercare=()=>{const m=location.hash.match(/^#q=(.*)$/);if(!m)return false;let q='';try{q=decodeURIComponent(m[1])}catch{}campi.slice(0,4).forEach(i=>$(i).value='');$('q').value=q;quante=primo;history.replaceState({},'','#schede');mostra();$('schede').scrollIntoView();return true};
+ const s=history.state;
+ if(!daCercare()&&s?.filtri){campi.forEach((k,i)=>$(k).value=s.filtri[i]);quante=s.quante;if(quante>primo||s.filtri.some((v,i)=>v&&!(i===4&&v==='n')))mostra().then(()=>{if(s.y)scrollTo(0,s.y)})}
+ addEventListener('hashchange',daCercare);
  document.querySelectorAll('#aula a').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>$('nome').textContent=a.getAttribute('aria-label'))));
 }
+// “Cerca” nel menu di ogni pagina: senza JavaScript porta all’elenco, con JavaScript apre una finestra
+{let f,giro=0;const apri=()=>{if(!f){f=document.createElement('dialog');f.id='cerca';f.setAttribute('closedby','any');f.setAttribute('aria-labelledby','cerca-t');
+  f.innerHTML='<form><h2 id="cerca-t">Cerca una donna</h2><button type="button" id="cerca-via">Chiudi</button><input id="cerca-q" type="search" autofocus autocomplete="off" enterkeyhint="search" aria-labelledby="cerca-t" placeholder="Nome, città, argomento"></form><p id="cerca-tot" role="status"></p><ul id="cerca-lista"></ul><a id="cerca-tutte" hidden></a>';
+  document.body.append(f);const campo=$('cerca-q'),tutte=$('cerca-tutte');
+  const disegna=()=>{const q=campo.value.trim(),c=q?cerca(q,elenco):{trovate:[]},v=c.trovate.sort((a,b)=>a[1]-b[1]).map(t=>t[0]),n=v.length;
+   $('cerca-lista').replaceChildren(...v.slice(0,8).map(x=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('span');a.href=indirizzo(x.id);a.textContent=x.nome;s.textContent=x.riga;a.append(s);li.append(a);return li}));
+   $('cerca-tot').textContent=!q?'':!n?'Nessuna scheda corrisponde.':c.simili?`Nessun nome è proprio “${q}”. ${n===1?'Il più simile':'I più simili'}:`:(n===1?'1 scheda':n+' schede')+(c.anche?', compresi i nomi simili':'');
+   tutte.hidden=n<=8;tutte.textContent=`Vedi tutte le ${n} schede`;tutte.href=(unica?'':radice+'index.html')+'#q='+encodeURIComponent(q)};
+  const mostra=async()=>{const g=++giro;try{await carica();if(g!==giro)return;disegna();if(campo.value.trim()&&!elenco[0].x){await caricaTesti();if(g===giro)disegna()}}catch{$('cerca-tot').textContent=indiceMancante}};
+  campo.addEventListener('input',mostra);$('cerca-via').addEventListener('click',()=>f.close());
+  f.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const a=tutte.hidden?$('cerca-lista').querySelector('a'):tutte;if(a){f.close();a.click()}});
+  f.addEventListener('click',e=>{if(e.target.closest('a'))f.close()});
+  // Safari non conosce ancora closedby: il tocco fuori dalla finestra la chiude lo stesso
+  if(!('closedBy' in f)){let giu=false;const fuori=e=>{const r=f.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom};f.addEventListener('pointerdown',e=>giu=fuori(e));f.addEventListener('pointerup',e=>{if(giu&&fuori(e))f.close()})}}
+  f.showModal();$('cerca-q').select();carica().catch(()=>{})};
+ document.addEventListener('click',e=>{if(e.target.closest('[data-cerca]')&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();apri()}})}
 const linea=$('linea');
 if(linea){
- const parole=t=>' '+pulito(t).replace(/[^a-z0-9]+/g,' ').trim(),
-  date=[...linea.querySelectorAll('.tempo>li')].map(li=>({li,d:li.querySelector('details'),testo:parole(li.innerHTML.replace(/<[^>]*>/g,' '))})),
+ const scritte=t=>' '+parole(t),
+  date=[...linea.querySelectorAll('.tempo>li')].map(li=>({li,d:li.querySelector('details'),testo:scritte(li.innerHTML.replace(/<[^>]*>/g,' '))})),
   decenni=[...linea.querySelectorAll('.decennio')].map(s=>({s,a:linea.querySelector(`.decenni a[href="#${s.id}"]`),n:s.querySelector('h2').textContent}));let viste=date;
  const scritta=()=>{$('l-tutte').textContent=viste.length&&viste.every(x=>x.d.open)?'Chiudi tutte':'Apri tutte'};
- const mostra=()=>{const q=parole($('l-q').value),t=$('l-tema').value;
+ const mostra=()=>{const q=scritte($('l-q').value),t=$('l-tema').value;
   viste=date.filter(x=>(!t||x.li.dataset.temi.split('|').includes(t))&&x.testo.includes(q));
   // Se la ricerca trova poche date si aprono da sole: la parola può stare nel testo
   const apri=q.length>3&&viste.length<=10;date.forEach(x=>{x.li.hidden=!viste.includes(x);x.d.open=apri&&!x.li.hidden});
@@ -105,7 +146,10 @@ if($('elenco-luoghi')){
  if(document.readyState!=='complete')addEventListener('load',()=>setTimeout(apri,60));
 }
 const m=$('modulo');
-if(m){m.addEventListener('submit',async e=>{e.preventDefault();
+if(m){
+ // Da “Segnalalo” in una scheda: il nome arriva già scritto
+ const chi=location.hash.match(/^#donna=(.+)$/);if(chi)try{$('c-donna').value=decodeURIComponent(chi[1]).slice(0,200);m.scrollIntoView();$('c-info').focus({preventScroll:true})}catch{}
+ m.addEventListener('submit',async e=>{e.preventDefault();
  const a=m.dataset.a,v=i=>$(i).value.trim(),t=['Donna: '+v('c-donna'),'Tipo: '+$('c-tipo').value,'','Informazione:',v('c-info'),'','Fonte:',v('c-fonte')].join('\n');
  const u='mailto:'+a+'?subject='+encodeURIComponent('Segnalazione: '+v('c-donna'))+'&body=',b=encodeURIComponent(t.replace(/\n/g,'\r\n')),lungo=u.length+b.length>1900;
  $('c-testo').value=t;

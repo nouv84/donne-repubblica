@@ -17,6 +17,7 @@ gruppo w &
 gruppo lungo anc &
 gruppo prev &
 gruppo pv el &
+gruppo cerca &
 gruppo home scuro luo &
 gruppo lg ant2 &
 gruppo inv2 lt &
@@ -32,4 +33,4 @@ python3 t3c.py > o_t3c.txt 2>&1; echo "t3c $?"
 gruppo temi &
 gruppo t3b &
 wait
-tail -q -n 1 o_t3a0.txt o_t3a1.txt o_t3c.txt o_t3b.txt | sort -u
+tail -q -n 1 o_t3a0.txt o_t3a1.txt o_t3c.txt o_t3b.txt o_cerca.txt | sort -u
