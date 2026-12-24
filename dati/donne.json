@@ -2879,8 +2879,8 @@
   "formazione": "SAP Ravenna, poi 28ª Brigata Garibaldi “Mario Gordini”",
   "battaglia": "Piera",
   "sintesi": "Figlia di un mezzadro, organizzò gli scioperi delle mondine e poi una rete di staffette.",
-  "biografia": "Era una di otto figli. Entrò nelle Squadre di azione patriottica dopo l’8 settembre 1943, con il fidanzato Terzo Lori. Insieme ad altre donne mise in piedi i collegamenti per i partigiani di Arrigo Boldrini, “Bulow”, e istruì un gruppo di giovani staffette. Lori fu ucciso nell’aprile del 1944. Lei continuò. All’inizio del 1945 passò alla 28ª Brigata Garibaldi, aggregata al Gruppo di combattimento “Cremona”, e vi rimase fino alla Liberazione.",
-  "nota": "Le due fonti vengono dalla stessa associazione. Cerchiamo un riscontro in archivio. La data di morte compare soltanto nel catalogo.",
+  "biografia": "Era una di otto figli. Entrò nelle Squadre di azione patriottica dopo l’8 settembre 1943, con il fidanzato Terzo Lori. Insieme ad altre donne mise in piedi i collegamenti per i partigiani di Arrigo Boldrini, “Bulow”, e istruì un gruppo di giovani staffette. Lori fu ucciso nell’aprile del 1944. Lei continuò. All’inizio del 1945 passò alla 28ª Brigata Garibaldi, aggregata al Gruppo di combattimento “Cremona”, e vi rimase fino alla Liberazione. A Savarna, frazione di Ravenna, la scuola primaria porta il suo nome.",
+  "nota": "La data esatta della morte compare soltanto nel catalogo dell’ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -2888,7 +2888,8 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "anpi-bartolotti"
+   "anpi-bartolotti",
+   "carlino-bartolotti"
   ],
   "stato": "dati-verificati"
  },
@@ -2914,7 +2915,8 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "anpire-becchi"
+   "anpire-becchi",
+   "bol-becchi"
   ],
   "stato": "dati-verificati"
  },
@@ -3093,7 +3095,8 @@
   "fonti": [
    "anpi-decorate",
    "anpi-davoli",
-   "anpire-cavriago"
+   "anpire-cavriago",
+   "bol-davoli"
   ],
   "stato": "dati-verificati"
  },
@@ -3109,8 +3112,8 @@
   "formazione": "Divisione Garibaldi Sud Arzino",
   "battaglia": "Paola, Luciana",
   "sintesi": "Infermiera a Udine, organizzò ospedali clandestini e portò la voce delle donne nel governo della Carnia.",
-  "biografia": "Crebbe in Francia, dove i suoi erano emigrati, e tornò nel 1940. All’ospedale di Udine conobbe Fidalma Garosi e un gruppo che mandava medicinali ai partigiani sloveni. Il 10 ottobre 1943 le due amiche salirono in montagna. Jole curava i feriti e lavorava alla stampa clandestina. Allestì infermerie nascoste e una sartoria dove un centinaio di donne cuciva divise a turno. Nell’estate del 1944 rappresentò i Gruppi di difesa della donna nella Giunta della zona libera della Carnia. A dicembre rimase a Palcoda accanto al compagno Giannino Bosi, che non riusciva a camminare. Morirono entrambi nell’assalto della Decima Mas.",
-  "nota": "Secondo il catalogo dell’ANPI Jole e Giannino furono uccisi. La biografia sul sito della stessa associazione racconta che si tolsero la vita per non essere catturati.",
+  "biografia": "Crebbe in Francia, dove i suoi erano emigrati, e tornò nel 1940. All’ospedale di Udine conobbe Fidalma Garosi e un gruppo che mandava medicinali ai partigiani sloveni. Il 10 ottobre 1943 le due amiche salirono in montagna. Jole curava i feriti e lavorava alla stampa clandestina: con Regina Franceschino e Rosa Cantoni diresse “La Donna friulana”. Allestì infermerie nascoste e una sartoria dove un centinaio di donne cuciva divise a turno. Nell’estate del 1944 rappresentò i Gruppi di difesa della donna nella Giunta della zona libera della Carnia. A dicembre rimase a Palcoda accanto al compagno Giannino Bosi, che non riusciva a camminare. Morirono entrambi nell’assalto della Decima Mas.",
+  "nota": "Le fonti raccontano la morte in modi diversi. Per il catalogo dell’ANPI Jole e Giannino furono uccisi a Palcoda; la biografia sul sito della stessa associazione dice che si tolsero la vita per non essere catturati. Il Bollettino della Difesa parla di un combattimento sul Monte Rosa, in Friuli, il 5 dicembre 1944.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -3118,7 +3121,9 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "anpi-de-cillia"
+   "anpi-de-cillia",
+   "bol-de-cillia",
+   "dea-carnia-donne"
   ],
   "stato": "dati-verificati"
  },
@@ -3170,9 +3175,11 @@
   "fonti": [
    "anpi-decorate",
    "anpi-guidetti",
-   "anpire-guidetti"
+   "anpire-guidetti",
+   "bol-guidetti"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "nota": "Il Bollettino della Difesa la dice di Toano; per l’ANPI nacque a Sant’Ilario d’Enza."
  },
  {
   "id": "lussu",
@@ -3277,7 +3284,8 @@
   "fonti": [
    "anpi-decorate",
    "anpi-ottobrini",
-   "anpiroma-ottobrini"
+   "anpiroma-ottobrini",
+   "bol-ottobrini"
   ],
   "stato": "dati-verificati"
  },
@@ -3423,7 +3431,6 @@
   "battaglia": "Ortensia",
   "sintesi": "Faceva chilometri in bicicletta con gli ordini nascosti nella biancheria. “Non ero la sola”, diceva.",
   "biografia": "Entrò nella Resistenza subito dopo l’armistizio e contribuì a creare la rete delle staffette ravennati, con Maria Bartolotti e altre. Dall’estate del 1944 lavorò per il distaccamento “Terzo Lori”, nascosto all’isola degli Spinaroni. Si occupava di propaganda, rifornimenti e collegamenti. Raccoglieva informazioni in territorio occupato e le faceva arrivare agli Alleati. Quando la perquisivano si mostrava spavalda. Nel 1982 le fu consegnata una medaglia.",
-  "nota": "Le due fonti vengono dalla stessa associazione. Cerchiamo un riscontro in archivio.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -3431,7 +3438,8 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "anpi-trombini"
+   "anpi-trombini",
+   "bol-trombini"
   ],
   "stato": "dati-verificati"
  },
@@ -22195,7 +22203,8 @@
   "fonti": [
    "senato-25202",
    "ddl-35476",
-   "ddl-37872"
+   "ddl-37872",
+   "blitz-carlino"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati"
