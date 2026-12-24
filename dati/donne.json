@@ -40695,5 +40695,546 @@
    "part-martini-teresa-3"
   ],
   "stato": "dati-verificati"
+ },
+ {
+  "id": "baracchi-bavagnoli",
+  "nome": "Mietta",
+  "cognome": "Baracchi Bavagnoli",
+  "nascita": "1940-08-09",
+  "vivente": true,
+  "luogo": "Bibbiena",
+  "nataIn": "Toscana",
+  "regione": "Piemonte",
+  "ente": "Comune di Vercelli",
+  "mandato": "Sindaca, dal 30 giugno 1993 al 22 novembre 1994",
+  "titolo": "sindaca di Vercelli",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Docente universitaria, fu eletta sindaca di Vercelli al ballottaggio del 1993.",
+  "biografia": "Docente universitaria, nel 1993 si candidò a sindaca di Vercelli con la Lega Nord. Al primo turno raccolse il 26,1 per cento dei voti; al ballottaggio vinse con il 56,62. In quella tornata le donne elette sindaca ai ballottaggi furono sei. Guidò il Comune fino al novembre 1994. Dieci anni dopo tornò in Consiglio comunale, con Forza Italia, e vi rimase fino al 2009.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1993",
+   "lunita-baracchi-bavagnoli",
+   "lunita-baracchi-bavagnoli-2",
+   "lunita-baracchi-bavagnoli-3",
+   "prima-ve-baracchi-bavagnoli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "repole",
+  "nome": "Rosanna",
+  "cognome": "Repole",
+  "nascita": "1950-02-20",
+  "vivente": true,
+  "luogo": "Sant’Angelo dei Lombardi",
+  "nataIn": "Campania",
+  "regione": "Campania",
+  "ente": "Provincia di Avellino",
+  "mandato": "Presidente, dal 30 giugno 1993 al 24 aprile 1995",
+  "titolo": "presidente della Provincia di Avellino",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Sant’Angelo dei Lombardi due giorni dopo il terremoto del 1980, eletta sotto una tenda.",
+  "biografia": "Insegnante e poi dirigente scolastica. Il terremoto del 23 novembre 1980 uccise il sindaco di Sant’Angelo dei Lombardi. Due giorni dopo quel che restava del Consiglio comunale votò sotto una tenda ed elesse lei. Coordinò i soccorsi, gli aiuti e la ricostruzione. Entrò in Consiglio provinciale nel 1990 e dal 1993 al 1995 fu presidente della Provincia di Avellino. Tornò sindaca del suo Comune dal 1995 al 1999, dal 2013 al 2018 e ancora dal maggio 2023. Ha presieduto anche il consorzio dei servizi sociali dell’Alta Irpinia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1994",
+   "agi-repole",
+   "irpinian-repole",
+   "fondazio-repole",
+   "anteprim-repole"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pessina",
+  "nome": "Paola",
+  "cognome": "Pessina",
+  "nascita": "1955-09-28",
+  "vivente": true,
+  "luogo": "Rho",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Rho",
+  "mandato": "Sindaca, dal 28 maggio 2002 al 29 maggio 2007",
+  "titolo": "sindaca di Rho",
+  "gruppo": "Coalizione di centrosinistra",
+  "ruoli": [
+   "Sindaca",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante di Lettere, guidò Rho negli anni in cui si costruì il nuovo polo della Fiera di Milano.",
+  "biografia": "Si laureò in Lettere moderne alla Cattolica nel 1979 e insegnò nelle superiori di Milano e Legnano fino al 1995. Entrò in Consiglio comunale a Rho nel 1980, con la Democrazia Cristiana. Dal 1998 fu assessora a cultura, istruzione e sport, dal 2000 anche vicesindaca. Nel 2002 fu eletta sindaca al primo turno. Durante il suo mandato aprì il polo esterno di Fieramilano, costruito su un’area che era stata petrolchimica. Ha diretto e presieduto la Biblioteca Popolare di Rho. Nel 2019 fu nominata vicepresidente della Fondazione Cariplo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2004",
+   "diocesi-pessina",
+   "comune-d-pessina",
+   "varesene-pessina",
+   "varesene-pessina-2",
+   "il-giorn-pessina"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "contu",
+  "nome": "Cecilia",
+  "cognome": "Contu",
+  "nascita": "1937-01-17",
+  "morte": "2022-12",
+  "luogo": "Codrongianos",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Provincia di Cagliari",
+  "mandato": "Presidente, dal 7 gennaio 1994 all’8 maggio 1995",
+  "titolo": "presidente della Provincia di Cagliari",
+  "gruppo": "Partito Sardo d’Azione",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante, fu la prima presidente della Provincia di Cagliari.",
+  "biografia": "Insegnò per molti anni all’Itis Grazia Deledda di Cagliari. In Provincia fu assessora all’Ambiente fino al 1990, poi consigliera del Partito Sardo d’Azione. Nel gennaio 1994 ne diventò presidente, prima donna in quell’incarico, e lo tenne fino al maggio 1995. Negli stessi anni fu segretaria nazionale del partito: anche lì non c’era mai stata una donna. Nel novembre 2026 la Regione Sardegna le ha intitolato una sala dell’assessorato alla Programmazione.",
+  "nota": "Le fonti lette non danno il giorno della morte. I giornali la dicono presidente dal 1992, il Ministero dell’Interno dal gennaio 1994.",
+  "fonti": [
+   "min-1994",
+   "casteddu-contu",
+   "lunione-contu",
+   "sardinia-contu"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "russo-rosa",
+  "nome": "Rosa",
+  "cognome": "Russo",
+  "nascita": "1940-09-11",
+  "morte": "2019-03",
+  "luogo": "Sorrento",
+  "nataIn": "Campania",
+  "regione": "Campania",
+  "ente": "Provincia di Napoli",
+  "mandato": "Presidente, dal 6 luglio 1993 al 24 aprile 1995",
+  "titolo": "presidente della Provincia di Napoli",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Per tutti Rosellina, guidò la Provincia di Napoli dal 1993 al 1995.",
+  "biografia": "Si chiamava Rosa Russo Gargiulo. Entrò in Consiglio provinciale a Napoli nel 1990 con la Democrazia Cristiana. Dal luglio 1993 all’aprile 1995 fu presidente della Provincia, l’unica donna fino ad allora. In seguito fu dirigente regionale di Azzurro Donna, l’organizzazione femminile di Forza Italia. Si occupò anche di associazioni e di tradizioni della penisola sorrentina. Nel 2009 il Comune di Piano di Sorrento le assegnò la Medaglia d’oro.",
+  "nota": "Le fonti lette non danno il giorno della morte.",
+  "fonti": [
+   "min-1994",
+   "il-matti-russo-rosa",
+   "sciscian-russo-rosa"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "galeazzi-saracinelli",
+  "nome": "Marisa",
+  "cognome": "Galeazzi Saracinelli",
+  "nascita": "1930-05-13",
+  "morte": "2014-04",
+  "luogo": "Ancona",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Provincia di Ancona",
+  "mandato": "Presidente, dal 4 luglio 1994 al 25 maggio 1998",
+  "titolo": "presidente della Provincia di Ancona",
+  "gruppo": "Partito Democratico della Sinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante e studiosa dei movimenti delle donne, fu la prima presidente della Provincia di Ancona.",
+  "biografia": "Insegnò storia e italiano alle superiori e fece ricerca sui movimenti delle donne. Nel 1988 curò con Massimo Pacetti e Massimo Papini il volume “La cultura della pace dalla Resistenza al Patto atlantico”. Presiedette l’Istituto di storia del movimento di Liberazione nelle Marche. Assessora provinciale all’Istruzione dal 1992 al 1993, nel giugno 1994 fu eletta presidente della Provincia di Ancona al primo turno, con il 50,14 per cento dei voti. Rimase in carica fino al maggio 1998.",
+  "nota": "I giornali diedero la notizia della morte il 21 aprile 2014, senza indicare il giorno.",
+  "fonti": [
+   "min-1995",
+   "ansa-galeazzi-saracinelli",
+   "anconato-galeazzi-saracinelli",
+   "lunita-galeazzi-saracinelli",
+   "istituto-galeazzi-saracinelli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cavicchioli",
+  "nome": "Arianna",
+  "cognome": "Cavicchioli",
+  "nascita": "1959-11-28",
+  "morte": "2020-07-11",
+  "luogo": "Rho",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Rho",
+  "mandato": "Sindaca, dal 27 giugno 1994 al 28 maggio 2002",
+  "titolo": "sindaca di Rho",
+  "gruppo": "Pds, poi L’Ulivo",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Assistente sociale, guidò Rho per due mandati e poi sedette in Regione Lombardia.",
+  "biografia": "Dopo il liceo scientifico studiò da operatrice sociale. Nel 1983 entrò come assistente sociale nell’Unità socio-sanitaria di Rho. Eletta in consiglio comunale nel 1990 con il Pci, quattro anni dopo vinse il ballottaggio per il Comune: Rho non aveva mai avuto una sindaca. Fu confermata nel 1998. Da sindaca seguì la realizzazione del polo fieristico, poi inaugurato nel 2005. Tornò in consiglio comunale nel 2002 e lo presiedette per un periodo. Dal 2004 al 2009 fu consigliera provinciale di Milano, dal 2010 al 2013 consigliera regionale per il Partito Democratico.",
+  "fonti": [
+   "min-1994",
+   "comune-d-cavicchioli",
+   "legnanon-cavicchioli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "altomare",
+  "nome": "Annalisa",
+  "cognome": "Altomare",
+  "nascita": "1958-05-28",
+  "vivente": true,
+  "luogo": "Molfetta",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Molfetta",
+  "mandato": "Sindaca, dal 3 settembre 1992 al 27 giugno 1994",
+  "titolo": "sindaca di Molfetta",
+  "gruppo": "Democrazia Cristiana, poi Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Medica, prima donna sindaca di Molfetta, è tornata in giunta nel 2026.",
+  "biografia": "All’anagrafe Anna Elisabetta, è medica. Fu eletta in consiglio comunale nel 1989 con la Democrazia Cristiana e nel settembre 1992 diventò sindaca: nessuna donna aveva mai guidato Molfetta. Restò in carica fino al giugno 1994. In consiglio comunale è tornata altre due volte, dal 2006 al 2008 e dal 2013 al 2016, la seconda con il Partito Democratico. Nel giugno 2026 è stata nominata vicesindaca nella giunta di Manuel Minervini, con le deleghe a bilancio, patrimonio, personale, affari legali e sanità.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1992",
+   "molfetta-altomare",
+   "il-fatto-altomare",
+   "molfetta-altomare-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "corradini-claudia",
+  "nome": "Claudia",
+  "cognome": "Corradini",
+  "nascita": "1938-03-09",
+  "vivente": true,
+  "luogo": "Mantova",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Mantova",
+  "mandato": "Sindaca, dal 15 aprile 1993 all’8 maggio 1995",
+  "titolo": "sindaca di Mantova",
+  "gruppo": "Partito Repubblicano Italiano",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Repubblicana, fu sindaca di Mantova dal 1993 al 1995.",
+  "biografia": "Laureata, fu eletta in consiglio comunale nel 1990 con il Partito Repubblicano. Il 15 aprile 1993 diventò sindaca di Mantova e restò in carica fino al maggio 1995. Per la durata dell’incarico fu accademica d’onore dell’Accademia Nazionale Virgiliana. Alla fine del 2012 partecipò a un incontro pubblico con altri cinque ex sindaci della città, sul futuro di Mantova.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1993",
+   "accademi-corradini-claudia",
+   "gazzetta-corradini-claudia"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "popolizio",
+  "nome": "Rachele",
+  "cognome": "Popolizio",
+  "nascita": "1964-11-02",
+  "vivente": true,
+  "luogo": "Altamura",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Altamura",
+  "mandato": "Sindaca, dal 14 maggio 2001 al 16 novembre 2004",
+  "titolo": "sindaca di Altamura",
+  "gruppo": "Centrosinistra con liste civiche",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, prima sindaca di Altamura, ha poi diretto uffici della sanità barese.",
+  "biografia": "Avvocata, si è specializzata in Diritto amministrativo all’Università Federico II di Napoli. Ha lavorato come direttrice amministrativa all’Accademia di Belle Arti di Venezia e al Conservatorio di Matera. Consigliera comunale dal 1997 con il Partito Popolare, nel maggio 2001 fu eletta sindaca al primo turno. Con alcune ordinanze vietò di spargere materiali sui terreni della Murgia: ne parlò nel 2003 in un’audizione alla Camera. Si dimise nel novembre 2004. Dal 2010 lavora all’Asl di Bari, che nell’aprile 2025 l’ha nominata direttrice amministrativa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2001",
+   "corriere-popolizio",
+   "altamura-popolizio",
+   "camera-d-popolizio"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casiraghi",
+  "nome": "Nicoletta",
+  "cognome": "Casiraghi",
+  "nascita": "1948-07-14",
+  "morte": "2011-08-18",
+  "luogo": "Torino",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Provincia di Torino",
+  "mandato": "Presidente, dal luglio 1985 al 25 luglio 1990",
+  "titolo": "presidente della Provincia di Torino",
+  "gruppo": "Partito Liberale Italiano",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Liberale, fu la prima donna eletta presidente della Provincia di Torino.",
+  "biografia": "Nata Vacca Orrù, militò da ragazza nella Gioventù Liberale. Lavorava alla Regione Piemonte, nel settore della programmazione economica. Già consigliera provinciale, nel luglio 1985 fu eletta presidente della Provincia di Torino: era la prima donna. Guidò anche l’unione regionale delle Province piemontesi. Nel 1988 l’ente contribuì alla prima edizione del Salone del libro. Si impegnò per il collegamento stradale con Pinerolo. Lasciata la Provincia nel 1990, ebbe incarichi in vari enti, tra cui il Cesmeo e l’Ires.",
+  "fonti": [
+   "min-1989",
+   "citta-me-casiraghi",
+   "torinoto-casiraghi",
+   "pannunzi-casiraghi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ripamonti",
+  "nome": "Fiorina",
+  "cognome": "Ripamonti",
+  "nascita": "1939-09-07",
+  "vivente": true,
+  "luogo": "Malnate",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Provincia di Varese",
+  "mandato": "Presidente, dal 3 agosto 1992 al 3 agosto 1993",
+  "titolo": "presidente della Provincia di Varese",
+  "gruppo": "Pci, poi Pds",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Fu la prima donna a presiedere la Provincia di Varese, dal 1992 al 1993.",
+  "biografia": "All’anagrafe Maria Fiorina. Nel 1990 fu eletta in consiglio provinciale a Varese con il Pci, poi diventato Pds. Il 3 agosto 1992 assunse la presidenza della Provincia, mai affidata prima a una donna, e la tenne per un anno. Nel 2007 fu tra le protagoniste del video “La nostra storia”, dedicato alle donne del territorio e presentato a Varese.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1992",
+   "varesene-ripamonti",
+   "ilbustes-ripamonti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "nicosia-caruselli",
+  "nome": "Marika",
+  "cognome": "Nicosia Caruselli",
+  "nascita": "1924-12-22",
+  "luogo": "Torino",
+  "nataIn": "Piemonte",
+  "regione": "Sicilia",
+  "ente": "Provincia di Agrigento",
+  "mandato": "Presidente, dal 2 aprile 1993 al 27 giugno 1994",
+  "titolo": "presidente della Provincia di Agrigento",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Avvocata penalista, guidò la Provincia di Agrigento e la Fidapa nazionale.",
+  "biografia": "All’anagrafe Maria Camilla. Avvocata penalista, esercitò nel foro di Agrigento quando era formato solo da uomini. Fondò la sezione agrigentina della Fidapa, federazione di donne delle arti, delle professioni e degli affari. Entrata in consiglio provinciale nel 1990 con la Democrazia Cristiana, dall’aprile 1993 al giugno 1994 fu presidente della Provincia. Della Fidapa fu presidente nazionale dal 1995 al 1997. Dal 2007 un premio biennale con il suo nome va a giovani avvocate. Nel 2020 il Comune di Agrigento ha scelto di intitolarle una via.",
+  "nota": "Dal 2007 un premio è dedicato alla sua memoria, ma le fonti lette non danno la data della morte.",
+  "fonti": [
+   "min-1993",
+   "provinci-nicosia-caruselli",
+   "scrivo-l-nicosia-caruselli",
+   "fidapa-b-nicosia-caruselli",
+   "agrigent-nicosia-caruselli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marcolini",
+  "nome": "Monica",
+  "cognome": "Marcolini",
+  "nascita": "1965-09-16",
+  "vivente": true,
+  "luogo": "Gorizia",
+  "nataIn": "Friuli-Venezia Giulia",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Provincia di Gorizia",
+  "mandato": "Presidente, dal 9 luglio 1993 al 12 maggio 1997",
+  "titolo": "presidente della Provincia di Gorizia",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "A 27 anni vinse il ballottaggio per la Provincia di Gorizia.",
+  "biografia": "Era alla prima esperienza politica quando la Lega la candidò alla Provincia di Gorizia. Nel giugno 1993, a 27 anni, vinse il ballottaggio contro il democristiano Alberto Bergamin, vicepresidente uscente. Restò in carica fino al maggio 1997. In quegli anni fu anche vicepresidente per Gorizia dell’ente Friuli nel Mondo. Continuò poi come consigliera provinciale della Lega Nord fino al giugno 2001.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1993",
+   "lunita-baracchi-bavagnoli",
+   "ente-fri-marcolini",
+   "forum-go-marcolini"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rossi-lucia",
+  "nome": "Lucia",
+  "cognome": "Rossi",
+  "nascita": "1942-10-24",
+  "vivente": true,
+  "luogo": "Vigevano",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Vigevano",
+  "mandato": "Sindaca, dal 24 novembre 1989 al 23 giugno 1993",
+  "titolo": "sindaca di Vigevano",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Vigevano quando si completava il Sacrario dei Caduti della Resistenza.",
+  "biografia": "Laureata, impiegata, fu eletta in Consiglio comunale a Vigevano nel 1988 con la Democrazia Cristiana. Da sindaca guidò la città fino al giugno 1993. In quegli anni il Comune portò a termine il Sacrario dei Caduti della Resistenza, nel cimitero cittadino: i lavori si chiusero nell’ottobre 1990. Nell’archivio del progettista, Mario Bonzanini, resta il loro carteggio, con una lettera del 1989 sul riuso dell’arco del monumento. Tornò in Consiglio comunale dal 2005 al 2008, eletta con la lista Uniti nell’Ulivo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1992",
+   "soprinte-rossi-lucia"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gentile",
+  "nome": "Elena",
+  "cognome": "Gentile",
+  "nascita": "1953-11-02",
+  "vivente": true,
+  "luogo": "Cerignola",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Cerignola",
+  "mandato": "Sindaca, dal 6 luglio 1991 al 4 giugno 1992",
+  "titolo": "sindaca di Cerignola",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Sindaca",
+   "Assessora",
+   "Consigliera regionale",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Medica, da Cerignola passò alla Regione Puglia e poi al Parlamento europeo.",
+  "biografia": "Medica specialista, fu sindaca di Cerignola tra il 1991 e il 1992. Nel 2005 entrò nel Consiglio regionale della Puglia e nella Giunta, dove rimase assessora fino al 2014. Seguì il welfare, le pari opportunità e poi anche la sanità. All’inizio del 2014 il suo assessorato presentò ai centri antiviolenza una proposta di legge regionale per prevenire la violenza di genere e sostenere le donne e i minori che la subiscono. Eletta al Parlamento europeo con il Partito Democratico, vi rimase fino al 2019 e fece parte della commissione per l’occupazione e gli affari sociali.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1991",
+   "affarita-gentile",
+   "dols-mag-gentile",
+   "universi-gentile",
+   "parltrac-gentile"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pieralli",
+  "nome": "Mila",
+  "cognome": "Pieralli",
+  "nascita": "1932-02-05",
+  "luogo": "Firenze",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Firenze",
+  "mandato": "Presidente, dal 3 agosto 1990 al 24 aprile 1995",
+  "titolo": "presidente della Provincia di Firenze",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Guidò prima il Comune di Scandicci e poi la Provincia di Firenze.",
+  "biografia": "Negli anni Ottanta guidò il Comune di Scandicci: l’ultimo mandato da sindaca durò dal giugno 1985 al luglio 1990. Eletta in Consiglio provinciale nel maggio 1990, ad agosto diventò presidente della Provincia di Firenze e lo rimase fino al 1995. Nel 2012 fu tra le donne intervistate nel libro “Cittadine a Scandicci”, curato da Alessandra Zanzi. Il Teatro Studio della città, di proprietà comunale, porta il suo nome.",
+  "nota": "Il teatro porta il suo nome, ma nelle fonti lette non abbiamo trovato né la notizia né la data della sua morte.",
+  "fonti": [
+   "min-1992",
+   "universi-pieralli",
+   "la-nazio-pieralli",
+   "feel-flo-pieralli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dal-santo",
+  "nome": "Giuseppina",
+  "cognome": "Dal Santo",
+  "nascita": "1928-09-27",
+  "vivente": true,
+  "luogo": "Vicenza",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Provincia di Vicenza",
+  "mandato": "Presidente, dall’11 agosto 1993 al 24 aprile 1995",
+  "titolo": "presidente della Provincia di Vicenza",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Insegnante, presiedette la Provincia di Vicenza dal 1993 al 1995.",
+  "biografia": "Laureata, insegnava nelle scuole superiori. Dal 1985 al 1990 fu segretaria del Consiglio regionale del Veneto. Nel maggio 1990 fu eletta al Consiglio provinciale di Vicenza con la Democrazia Cristiana e nell’agosto 1993 prese il posto di Delio Giacometti alla presidenza. Restò in carica fino all’aprile 1995, quando la Provincia passò al nuovo ordinamento con l’elezione diretta del presidente.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1994",
+   "provinci-dal-santo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vindigni",
+  "nome": "Concetta",
+  "cognome": "Vindigni",
+  "nascita": "1956-01-23",
+  "vivente": true,
+  "luogo": "Pozzallo",
+  "nataIn": "Sicilia",
+  "regione": "Sicilia",
+  "ente": "Provincia di Ragusa",
+  "mandato": "Presidente, dal 10 luglio 1989 al 18 ottobre 1991",
+  "titolo": "presidente della Provincia di Ragusa",
+  "gruppo": "Partito Socialista Italiano",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora"
+  ],
+  "sintesi": "Alla guida della Provincia di Ragusa quando la città ottenne il corso in Scienze tropicali.",
+  "biografia": "Impiegata, fu presidente della Provincia di Ragusa dal luglio 1989 all’ottobre 1991. In quel periodo la Provincia e il Comune ottennero per Ragusa il corso di laurea in Scienze tropicali e subtropicali, collegato all’Università di Catania. Assessora provinciale una prima volta tra il 1992 e il 1993, tornò in Giunta dal 2002 al 2004 con i servizi sociali. Predispose un contributo ai disabili per adattare l’auto alla guida e rinnovò il servizio telefonico “Ponte”, che metteva in contatto persone sorde e udenti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1990",
+   "provinci-vindigni",
+   "provinci-vindigni-2",
+   "provinci-vindigni-3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
