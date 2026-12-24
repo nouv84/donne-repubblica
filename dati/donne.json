@@ -41715,5 +41715,299 @@
   "stato": "dati-verificati",
   "vivente": true,
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "gruber",
+  "nome": "Lilli",
+  "cognome": "Gruber",
+  "nascita": "1957-04-19",
+  "luogo": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Parlamento europeo, dal 2004 al 2008",
+  "gruppo": "Indipendente, eletta nella lista Uniti nell’Ulivo, poi Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Dal Tg1 delle 20 al Parlamento europeo, dove si occupò di libertà civili e di paesi del Golfo.",
+  "biografia": "Cominciò da giornalista a Telebolzano. Passò al Tg2 nel 1986 e poi al Tg1, di cui condusse l’edizione delle 20. Fu inviata nella ex Jugoslavia e in Iraq. Nell’aprile 2004 lasciò la Rai. Alle elezioni europee fu capolista nel Centro per Uniti nell’Ulivo. Al Parlamento europeo lavorò nella commissione per le libertà civili, la giustizia e gli affari interni, e presiedette la delegazione per i rapporti con i paesi del Golfo e lo Yemen. Si dimise nel settembre 2008 e tornò al giornalismo, su La7. Ha scritto saggi e romanzi sulla storia dell’Alto Adige.",
+  "fonti": [
+   "ep-28368",
+   "un-04-gruber",
+   "qf-gruber"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "gottardi",
+  "nome": "Donata",
+  "cognome": "Gottardi",
+  "nascita": "1950-10-17",
+  "luogo": "Verona",
+  "regione": "Veneto",
+  "mandati": "Parlamento europeo, dal 2006 al 2009",
+  "gruppo": "Democratici di Sinistra, poi Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Giurista del lavoro, guidò la commissione che scrisse il testo unico su maternità e paternità.",
+  "biografia": "Si laureò nel 1974 in Economia e commercio e insegnò diritto del lavoro all’Università di Verona fino al 2021. Dal 1995 al 2002 fu viceconsigliera nazionale di parità al ministero del Lavoro. Presiedette la commissione tecnica che preparò il testo unico su maternità, paternità e congedi, diventato decreto nel marzo 2001. Entrò al Parlamento europeo nel maggio 2006 e lavorò nella commissione per i problemi economici e monetari. Poi tornò a Verona, dove ha diretto il dipartimento di Scienze giuridiche ed è stata prorettrice. L’ateneo l’ha nominata professoressa emerita.",
+  "fonti": [
+   "ep-36395",
+   "lde-gottardi",
+   "univr-gottardi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "zanicchi",
+  "nome": "Iva",
+  "cognome": "Zanicchi",
+  "nascita": "1940-01-18",
+  "luogo": "Ligonchio",
+  "regione": "Emilia-Romagna",
+  "mandati": "Parlamento europeo, dal 2008 al 2014",
+  "gruppo": "Forza Italia, poi Il Popolo della Libertà",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Cantante, vinse tre volte il Festival di Sanremo. In Europa si occupò di cooperazione allo sviluppo.",
+  "biografia": "Studiò canto a Reggio Emilia e nel 1962 partecipò al concorso di Castrocaro. Vinse il Festival di Sanremo nel 1967, nel 1969 e nel 1974. Cantò a New York, in Unione Sovietica, in Sudamerica e in Giappone. Entrò al Parlamento europeo nel maggio 2008, a legislatura in corso, e fu rieletta l’anno dopo. Fece parte della commissione per i diritti della donna. Dal luglio 2009 al 2014 fu vicepresidente di quella per lo sviluppo, che segue gli aiuti ai paesi più poveri.",
+  "fonti": [
+   "ep-41007",
+   "ppe-zanicchi",
+   "vn-09-europa"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "lo-curto",
+  "nome": "Eleonora",
+  "cognome": "Lo Curto",
+  "nascita": "1955-09-23",
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Parlamento europeo, dal 2008 al 2009",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Più volte deputata regionale in Sicilia, per un anno seguì i conti dell’Unione europea.",
+  "biografia": "Ha fatto politica soprattutto a Marsala, nelle assemblee locali e poi in quella regionale. Entrò al Parlamento europeo nel luglio 2008, a legislatura in corso, e vi rimase fino all’estate successiva. Lavorò in due commissioni: quella per i bilanci e quella che controlla come vengono spesi. Nel novembre 2017 fu eletta all’Assemblea regionale siciliana con l’Udc. In seguito è passata alla Lega, di cui è stata coordinatrice in provincia di Trapani.",
+  "fonti": [
+   "ep-93515",
+   "circ-lo-curto",
+   "itaca-lo-curto"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "L’Assemblea regionale siciliana è il Consiglio regionale della Sicilia: chi ne fa parte ha il titolo di deputata. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "calia",
+  "nome": "Maddalena",
+  "cognome": "Calia",
+  "nascita": "1958-08-26",
+  "luogo": "Lula",
+  "regione": "Sardegna",
+  "mandati": "Parlamento europeo, dal 2008 al 2009",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Avvocata, fu sindaca di Lula, il suo paese, e poi per un anno al Parlamento europeo.",
+  "biografia": "Si laureò in Legge a Cagliari e divenne avvocata nel 1990. Dal 1988 al 1992 fu nella giunta comunale di Lula, dove si occupò di servizi sociali. Fece poi parte della commissione regionale per le pari opportunità. Nel maggio 2002 fu eletta sindaca di Lula, a quarantatré anni, e lo rimase fino al 2007. Entrò al Parlamento europeo nel settembre 2008, a legislatura in corso. Lavorò nella commissione per le libertà civili, la giustizia e gli affari interni e nella delegazione per i rapporti con il Maghreb.",
+  "fonti": [
+   "ep-93776",
+   "tutt-lula",
+   "pb-calia"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "giuntini",
+  "nome": "Monica",
+  "cognome": "Giuntini",
+  "nascita": "1963-11-29",
+  "luogo": "Volterra",
+  "regione": "Toscana",
+  "mandati": "Parlamento europeo, dal 2008 al 2009",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Entrò al Parlamento europeo nell’ottobre 2008 e lavorò nella commissione per lo sviluppo regionale.",
+  "biografia": "Arrivò al Parlamento europeo nell’ottobre 2008, meno di un anno prima della fine della legislatura. Fece parte della commissione per lo sviluppo regionale, quella che segue i fondi europei per i territori. Tornata in Toscana, fu nella segreteria regionale del Partito Democratico. Continuò a occuparsi di Europa in un’associazione legata al partito e intervenne in incontri pubblici sulle donne e la questione meridionale.",
+  "fonti": [
+   "ep-94391",
+   "etrusco-giuntini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "matera-barbara",
+  "nome": "Barbara",
+  "cognome": "Matera",
+  "nascita": "1981-12-09",
+  "luogo": "Foggia",
+  "regione": "Puglia",
+  "mandati": "Parlamento europeo, dal 2009 al 2019",
+  "gruppo": "Il Popolo della Libertà, poi Forza Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Per quasi dieci anni fu vicepresidente della commissione europea per i diritti della donna.",
+  "biografia": "Lavorava in televisione e nel cinema quando fu eletta al Parlamento europeo, nel 2009. Vi rimase due legislature. Fu vicepresidente della commissione per i diritti della donna e l’uguaglianza di genere in entrambe. Preparò relazioni sulle migranti senza documenti, sulle donne nella pesca e sulla parità negli accordi commerciali. Nel 2017 fu relatrice sulla Procura europea, che indaga sulle frodi ai danni del bilancio dell’Unione. In un’intervista del 2016 disse che avrebbe voluto più uomini in quella commissione: su sessantasette componenti erano nove.",
+  "fonti": [
+   "ep-96813",
+   "ppe-matera",
+   "pm-matera"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "borsellino",
+  "nome": "Rita",
+  "cognome": "Borsellino",
+  "nascita": "1945-06-02",
+  "morte": "2018-08-15",
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "mandati": "Parlamento europeo, dal 2009 al 2014",
+  "gruppo": "Indipendente, eletta nelle liste del Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Farmacista, dopo la strage di via D’Amelio portò nelle scuole la memoria del fratello Paolo.",
+  "biografia": "Lavorava in farmacia a Palermo. Il 19 luglio 1992 la mafia uccise suo fratello Paolo, magistrato, e gli agenti della scorta. Da allora girò le scuole per parlare di legalità. Dal 1995 al 2005 fu vicepresidente di Libera e fu tra chi diede vita alla Carovana antimafie. Nel 2006 si candidò alla presidenza della Regione Siciliana e raccolse più di un milione di voti, senza vincere. Fu eletta al Parlamento europeo nel 2009, con quasi 230 mila preferenze. Lavorò nella commissione per le libertà civili e in quella speciale sulla criminalità organizzata. Dal 2015 presiedette il Centro studi Paolo Borsellino.",
+  "fonti": [
+   "ep-96916",
+   "agi-borsellino",
+   "sky-borsellino"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "balzani",
+  "nome": "Francesca",
+  "cognome": "Balzani",
+  "nascita": "1966-10-31",
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Parlamento europeo, dal 2009 al 2014",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo",
+   "Assessora",
+   "Vicesindaca"
+  ],
+  "sintesi": "Avvocata tributarista, seguì i conti di Genova, dell’Unione europea e di Milano.",
+  "biografia": "Lavorava come avvocata tributarista a Genova. Nel 2007 la sindaca Marta Vincenzi la chiamò in giunta come assessora al Bilancio. Due anni dopo fu eletta al Parlamento europeo con più di 45 mila preferenze ed entrò nella commissione per i bilanci. Rappresentò il Parlamento nella trattativa sul bilancio dell’Unione per il 2012. Dal 2013 fu assessora al Bilancio a Milano con il sindaco Giuliano Pisapia. Nel luglio 2015 diventò vicesindaca. L’anno dopo si presentò alle primarie del centrosinistra per il sindaco di Milano.",
+  "fonti": [
+   "ep-96979",
+   "pan-balzani",
+   "aff-balzani"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "alfano",
+  "nome": "Sonia",
+  "cognome": "Alfano",
+  "nascita": "1971-10-15",
+  "luogo": "Messina",
+  "regione": "Sicilia",
+  "mandati": "Parlamento europeo, dal 2009 al 2014",
+  "gruppo": "Italia dei Valori",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Presiedette la commissione del Parlamento europeo contro la criminalità organizzata.",
+  "biografia": "È figlia di Beppe Alfano, il giornalista ucciso da Cosa nostra nel 1993. Fu eletta al Parlamento europeo nel 2009. Fu relatrice del testo che chiedeva una commissione speciale sulle mafie, sostenuto anche da Rita Borsellino e Rosario Crocetta. La commissione nacque nel 2012 e lei ne fu presidente fino alla chiusura, l’anno dopo. Il lavoro finale chiedeva che il reato di associazione mafiosa valesse in tutta l’Unione e che fosse abolito il segreto bancario.",
+  "fonti": [
+   "ep-97086",
+   "un-11-antimafia",
+   "esp-alfano"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "barracciu",
+  "nome": "Francesca",
+  "cognome": "Barracciu",
+  "nascita": "1966-06-11",
+  "luogo": "Sorgono",
+  "regione": "Sardegna",
+  "mandati": "Parlamento europeo, dal 2012 al 2014",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Parlamento europeo",
+   "Sindaca",
+   "Consigliera regionale",
+   "Governo"
+  ],
+  "sintesi": "Sindaca di Sorgono e consigliera regionale, passò dal Parlamento europeo al governo.",
+  "biografia": "Entrò nel Consiglio regionale della Sardegna nel 2004. Nel maggio 2005 fu eletta anche sindaca di Sorgono, il suo paese. Arrivò al Parlamento europeo nel dicembre 2012, a legislatura in corso, e lavorò nella commissione per lo sviluppo regionale. Lo lasciò nel febbraio 2014 per diventare sottosegretaria ai Beni culturali nel governo Renzi. Si dimise nell’ottobre 2015, quando fu rinviata a giudizio. È stata condannata in via definitiva per peculato, per l’uso dei fondi del gruppo in Consiglio regionale: due anni e nove mesi, pena ricalcolata in appello nel febbraio 2022. Ha sempre respinto le accuse.",
+  "fonti": [
+   "ep-116823",
+   "tutt-sorgono",
+   "fsa-barracciu",
+   "nuova-barracciu"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "de-martini",
+  "nome": "Susy",
+  "cognome": "De Martini",
+  "nascita": "1952-06-17",
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "mandati": "Parlamento europeo, dal 2013 al 2014",
+  "gruppo": "Il Popolo della Libertà, poi indipendente e Forza Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Neurologa e docente a Genova, in Europa lavorò nella commissione per gli affari esteri.",
+  "biografia": "Medica, si specializzò in neurologia. Insegnò psicologia medica ed economia sanitaria all’Università di Genova, dove diresse un laboratorio di ricerca sulle colture di neuroni. Entrò al Parlamento europeo nell’aprile 2013, a legislatura in corso. Fece parte della commissione per gli affari esteri e della delegazione per i rapporti con gli Stati Uniti. È stata anche ufficiale medico di bordo. Nel 2021 il sindaco di Genova la nominò ambasciatrice della città nel mondo.",
+  "fonti": [
+   "ep-118708",
+   "lbj-de-martini"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Il nome completo è Isabella Susy. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
  }
 ]
