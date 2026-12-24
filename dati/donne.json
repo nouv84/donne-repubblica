@@ -11421,7 +11421,9 @@
   "fonti": [
    "um-marini2010",
    "um-marini",
-   "um-dimissioni"
+   "um-dimissioni",
+   "dait-2010",
+   "dait-2017"
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
@@ -25323,7 +25325,8 @@
   "biografia": "Laureata in economia e abilitata come commercialista, era funzionaria tributaria. Alla Camera fu prima vicepresidente e poi, dal giugno 2018, presidente della commissione Finanze. Le sue proposte riguardavano soprattutto le tasse, le fatture elettroniche e la contabilità delle piccole imprese. Nel febbraio 2020 diventò presidente della commissione d’inchiesta sul sistema bancario e finanziario, formata da deputati e senatori.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "cam-ruocco"
+   "cam-ruocco",
+   "dait-pol18"
   ],
   "camera": "https://storia.camera.it/deputato/carla-ruocco-19730728",
   "raccolta": "parlamento",
@@ -36907,6 +36910,1030 @@
    "dait-pol18"
   ],
   "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bassa-poropat",
+  "nome": "Maria Teresa",
+  "cognome": "Bassa Poropat",
+  "nascita": "1946-11-23",
+  "vivente": true,
+  "luogo": "Trieste",
+  "nataIn": "Friuli-Venezia Giulia",
+  "regione": "Friuli-Venezia Giulia",
+  "ente": "Provincia di Trieste",
+  "mandato": "Presidente, eletta nel 2006 e nel 2011",
+  "titolo": "presidente della Provincia di Trieste",
+  "gruppo": "Lista civica dei Cittadini, coalizione di centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Insegnava all’università ed entrò in politica nel 1996, con una lista civica.",
+  "biografia": "Cominciò nella lista dei Cittadini di Riccardo Illy e fu eletta prima in Comune e poi in Consiglio regionale. Nel 2006 vinse il ballottaggio per la Provincia di Trieste con il 50,8 per cento dei voti. Un secondo mandato cominciò il 1° giugno 2011. Come presidente rappresentò la Provincia nel protocollo del 5 aprile 2016 sulla Ferriera di Servola: gli enti si impegnavano a scambiarsi informazioni per prevenire le malattie professionali degli operai. Dal luglio 2016 fu consigliera comunale di Trieste.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2010",
+   "blitz-qu-bassa-poropat",
+   "regione-bassa-poropat"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casagrande-esposto",
+  "nome": "Patrizia",
+  "cognome": "Casagrande Esposto",
+  "nascita": "1951-10-29",
+  "morte": "2017-12-12",
+  "luogo": "Senigallia",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Provincia di Ancona",
+  "mandato": "Presidente, dal 29 maggio 2007 al 2 giugno 2012",
+  "titolo": "presidente della Provincia di Ancona",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora"
+  ],
+  "sintesi": "Dal Consiglio comunale di Senigallia alla guida della Provincia di Ancona e dell’Upi Marche.",
+  "biografia": "Diplomata, lavorava come impiegata. Cominciò nel Consiglio comunale di Senigallia, la città dove era nata. Nel 1988 entrò nella giunta della Provincia di Ancona. Quasi vent’anni dopo, nel 2007, ne fu eletta presidente, alla testa di una coalizione di centrosinistra. L’Upi è l’associazione che riunisce le Province. Nella sua attività politica si occupò dei diritti delle donne.",
+  "fonti": [
+   "dait-2011",
+   "blitz-qu-casagrande-esposto"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gancia",
+  "nome": "Gianna",
+  "cognome": "Gancia",
+  "nascita": "1972-12-31",
+  "vivente": true,
+  "luogo": "Bra",
+  "nataIn": "Piemonte",
+  "regione": "Piemonte",
+  "ente": "Provincia di Cuneo",
+  "mandato": "Presidente, dall’8 giugno 2009 al 3 luglio 2014",
+  "titolo": "presidente della Provincia di Cuneo",
+  "gruppo": "Lega Nord, poi Lega",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Consigliera regionale",
+   "Parlamento europeo"
+  ],
+  "sintesi": "Imprenditrice degli spumanti, a trentasei anni fu eletta alla guida della Provincia di Cuneo.",
+  "biografia": "Lasciata Giurisprudenza al primo anno, prese le redini di un’azienda che esporta spumanti. Militava nella Lega dal 1991. Nel giugno 2009 fu eletta presidente della Provincia di Cuneo con 179.172 voti, il 54,1%. L’anno dopo, su sua richiesta, l’Anas presentò un progetto meno costoso per la variante di Demonte, sulla statale del Colle della Maddalena: una galleria al posto di due. Entrò nel Consiglio regionale del Piemonte nel 2014 e al Parlamento europeo nel 2019. Dal giugno 2024 è di nuovo consigliera regionale, con la lista Per il Piemonte.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2013",
+   "provinci-gancia",
+   "provinci-gancia-2",
+   "open-gancia"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zaccariotto",
+  "nome": "Francesca",
+  "cognome": "Zaccariotto",
+  "nascita": "1962-03-01",
+  "vivente": true,
+  "luogo": "San Donà di Piave",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Provincia di Venezia",
+  "mandato": "Presidente, dal 23 giugno 2009 al 12 gennaio 2015",
+  "titolo": "presidente della Provincia di Venezia",
+  "gruppo": "Centrodestra; Fratelli d’Italia dal 2020",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca di San Donà e presidente della Provincia, poi assessora ai Lavori pubblici di Venezia.",
+  "biografia": "Laureata, fu eletta sindaca di San Donà di Piave nel 2003 e confermata nel 2008. Dal 2009 guidò anche la Provincia di Venezia. Nel giugno 2015 entrò nella giunta comunale di Venezia, dove si è occupata di Lavori pubblici. Seguì, fra gli altri, gli interventi alla scuola Zendrini, con solai rinforzati e la copertura della palestra rifatta. Nel febbraio 2026 la giunta approvò, su sua proposta, il progetto per rifare in legno più resistente il Ponte Loredan, a Cannaregio.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2014",
+   "italpres-zaccariotto",
+   "italpres-zaccariotto-2",
+   "italpres-zaccariotto-3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "livio",
+  "nome": "Maria Rita",
+  "cognome": "Livio",
+  "nascita": "1950-11-12",
+  "vivente": true,
+  "luogo": "Como",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Provincia di Como",
+  "mandato": "Presidente, dal 13 ottobre 2014 al 2 novembre 2018",
+  "titolo": "presidente della Provincia di Como",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Professoressa delle superiori, guidò insieme il Comune di Olgiate Comasco e la Provincia di Como.",
+  "biografia": "Laureata, insegnava nelle scuole superiori. Fu consigliera a Olgiate Comasco dal 2006 e alla Provincia di Como dal 2007. Nel 2011 gli olgiatesi la elessero sindaca con la lista civica Svolta. Tre anni dopo diventò anche presidente della Provincia, nel periodo in cui i dipendenti scesero da 470 a 183. Durante il mandato l’ente avviò gare per oltre 163 milioni di euro e ne investì 20 nella manutenzione straordinaria di strade e scuole. Dal 2016 fu assessora a Olgiate. All’inizio del 2019 entrò nella segreteria regionale del Pd, con l’incarico per le aree urbane.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2017",
+   "espansio-livio",
+   "espansio-livio-2",
+   "espansio-livio-3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "canigola",
+  "nome": "Moira",
+  "cognome": "Canigola",
+  "nascita": "1966-12-12",
+  "vivente": true,
+  "luogo": "Fermo",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Provincia di Fermo",
+  "mandato": "Presidente, eletta nel dicembre 2016",
+  "titolo": "presidente della Provincia di Fermo",
+  "gruppo": "Lista civica di centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Vicesindaca"
+  ],
+  "sintesi": "Fu sindaca di Monte Urano e, con la nuova legge, presidente della Provincia di Fermo.",
+  "biografia": "Laureata, impiegata amministrativa, fu vicesindaca di Monte Urano per due mandati, dal 2004 al 2014. Subito dopo ne diventò sindaca, con una lista civica di centrosinistra, e fu confermata nel maggio 2019. Dalla fine del 2016 guidò anche la Provincia di Fermo. Nel 2020, durante la pandemia, chiese più risorse per le Province e parlò della loro utilità nelle emergenze. Dal giugno 2024 è consigliera comunale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2021",
+   "il-resto-canigola",
+   "il-resto-canigola-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chiassai-martini",
+  "nome": "Silvia",
+  "cognome": "Chiassai Martini",
+  "nascita": "1978-07-19",
+  "vivente": true,
+  "luogo": "Firenze",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Arezzo",
+  "mandato": "Presidente, eletta nell’ottobre 2018",
+  "titolo": "presidente della Provincia di Arezzo",
+  "gruppo": "Centrodestra, con liste civiche",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Fece riprendere dagli archivi il progetto del 2004 per la ferrovia tra Arezzo e Sansepolcro.",
+  "biografia": "Diventò sindaca di Montevarchi nel giugno 2016. Dal gennaio 2017 fu anche consigliera provinciale di Arezzo. Alla fine di ottobre 2018 sindaci e consiglieri la elessero presidente della Provincia. Il progetto per la ferrovia, approvato dall’ente, fu consegnato da lei al Ministero delle Infrastrutture nella primavera del 2022. Montevarchi l’aveva intanto confermata sindaca nell’ottobre 2021. Nel marzo 2025 il Comune finì di costruire una mensa per le scuole dell’istituto Magiotti, in gran parte con il Pnrr.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2021",
+   "gonews-i-chiassai-martini",
+   "la-nazio-chiassai-martini",
+   "la-nazio-chiassai-martini-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pernazza",
+  "nome": "Laura",
+  "cognome": "Pernazza",
+  "nascita": "1972-05-16",
+  "vivente": true,
+  "luogo": "Amelia",
+  "nataIn": "Umbria",
+  "regione": "Umbria",
+  "ente": "Provincia di Terni",
+  "mandato": "Presidente, eletta nel dicembre 2021",
+  "titolo": "presidente della Provincia di Terni",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Con lei la Provincia di Terni cominciò a controllare i ponti dal satellite.",
+  "biografia": "Laureata, ha lavorato nel settore contabile e commerciale. Entrò nel Consiglio comunale di Amelia nel 2006 e ne fu vicepresidente dal 2011. Sindaca della città dal giugno 2016, fu confermata nel 2021. Nel dicembre dello stesso anno assunse la presidenza della Provincia di Terni e nel febbraio 2022 quella dell’Upi Umbria. Il controllo via satellite riguarda circa 60 ponti e viadotti. Ad Amelia indicò tra i risultati la piscina all’aperto e i fondi per la scuola di Fornole. Eletta consigliera regionale nel novembre 2024, si dimise da sindaca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2023",
+   "umbriaon-pernazza",
+   "terni-in-pernazza",
+   "la-nazio-pernazza"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "succurro",
+  "nome": "Rosaria",
+  "cognome": "Succurro",
+  "nascita": "1976-08-15",
+  "vivente": true,
+  "luogo": "Cosenza",
+  "nataIn": "Calabria",
+  "regione": "Calabria",
+  "ente": "Provincia di Cosenza",
+  "mandato": "Presidente, eletta nel marzo 2022",
+  "titolo": "presidente della Provincia di Cosenza",
+  "gruppo": "Forza Italia e liste civiche; Occhiuto Presidente dal 2025",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Sindaca di San Giovanni in Fiore, in Sila, e poi presidente della Provincia di Cosenza.",
+  "biografia": "Laureata, fu assessora al Comune di Cosenza dal 2011, con più incarichi successivi. Nell’ottobre 2020 diventò sindaca di San Giovanni in Fiore. Il Comune indica fra i lavori di quegli anni tre parchi gioco e due aree pedonali, una delle quali sul lago a Lorica, e la raccolta differenziata porta a porta in tutto il territorio. Furono inoltre stabilizzati 104 lavoratori socialmente utili e di pubblica utilità. Dal marzo 2022 guidò anche la Provincia di Cosenza. Nell’ottobre 2025 fu eletta consigliera regionale della Calabria.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "associaz-succurro",
+   "la-citta-succurro"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palli",
+  "nome": "Valentina",
+  "cognome": "Palli",
+  "nascita": "1985-04-18",
+  "vivente": true,
+  "luogo": "Lugo",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Ravenna",
+  "mandato": "Presidente, dal 2 marzo 2025",
+  "titolo": "presidente della Provincia di Ravenna",
+  "gruppo": "Insieme per la Provincia di Ravenna (centrosinistra)",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Russi, è la prima donna alla presidenza della Provincia di Ravenna.",
+  "biografia": "Laureata, di professione legale, entrò nel Consiglio comunale di Russi nel 2014. Cinque anni dopo ne diventò sindaca, con la lista Insieme per Russi, e fu confermata nel 2024. Dal dicembre 2021 era vicepresidente della Provincia. Nel novembre 2024 prese il posto del presidente Michele de Pascale, passato alla guida della Regione, fino al nuovo voto. L’incarico pieno cominciò il 2 marzo 2025. Poche settimane dopo, con i sindaci del territorio, presentò alla Regione un documento sulle infrastrutture. È anche vicepresidente dell’Upi Emilia-Romagna, l’associazione delle Province.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "il-resto-palli",
+   "il-resto-palli-2",
+   "provinci-palli"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sangiorgi",
+  "nome": "Manuela",
+  "cognome": "Sangiorgi",
+  "nascita": "1972-01-22",
+  "vivente": true,
+  "luogo": "Imola",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Comune di Imola",
+  "mandato": "Sindaca, dal 26 giugno 2018 al 19 novembre 2019",
+  "titolo": "sindaca di Imola",
+  "gruppo": "Movimento 5 Stelle; Fratelli d’Italia dal 2026",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Dal lavoro in un patronato al Comune: fu la prima sindaca del Movimento 5 Stelle a Imola.",
+  "biografia": "Diplomata, lavorava al patronato Ital-Uil. Nel 2013 entrò nel Consiglio comunale di Imola con il Movimento 5 Stelle. Cinque anni dopo vinse il ballottaggio e diventò sindaca. Tra le priorità indicò nuove assunzioni nella polizia municipale, il Piano operativo comunale e un censimento di alloggi sfitti, capannoni e aree inutilizzate. Si dimise nell’ottobre 2019. Nell’agosto 2023 annunciò che avrebbe coordinato a Cervia la lista civica Romagna cervese. Nel maggio 2026 è tornata nel Consiglio comunale di Imola, eletta con Fratelli d’Italia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2018",
+   "sabato-s-sangiorgi",
+   "il-resto-sangiorgi",
+   "il-resto-sangiorgi-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "draghetti",
+  "nome": "Beatrice",
+  "cognome": "Draghetti",
+  "nascita": "1950-03-03",
+  "vivente": true,
+  "luogo": "Bologna",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Bologna",
+  "mandato": "Presidente, dal 14 giugno 2004 al 1° gennaio 2015",
+  "titolo": "presidente della Provincia di Bologna",
+  "gruppo": "Margherita, coalizione di centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante alle medie, guidò la Provincia di Bologna per due mandati.",
+  "biografia": "Laureata in Filosofia, dal 1974 insegnò nelle scuole medie di Bologna e provincia, e anche nell’istituto di osservazione minorile di via del Pratello. Nel 1996 entrò in Provincia come assessora all’Istruzione e all’Edilizia scolastica, poi anche alla Formazione professionale. Presidente dal 2004, tenne per sé le Politiche di pace e il governo metropolitano. Il bilancio di metà mandato contava 45 milioni di euro per nuove aule. Fu rieletta nel 2009. Il 9 luglio 2013 presentò il patto del Piano strategico metropolitano.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2010",
+   "provinci-draghetti",
+   "provinci-draghetti-2",
+   "comune-d-draghetti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giudici",
+  "nome": "Alessandra",
+  "cognome": "Giudici",
+  "nascita": "1955-09-10",
+  "vivente": true,
+  "luogo": "Cagliari",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Provincia di Sassari",
+  "mandato": "Presidente, dal 17 maggio 2005 al 29 maggio 2015",
+  "titolo": "presidente della Provincia di Sassari",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Nel 2010 il Consiglio provinciale si riunì con lei sull’isola dell’Asinara per parlare di lavoro.",
+  "biografia": "Laureata, negli elenchi del Ministero figura tra gli imprenditori. Diventò presidente della Provincia di Sassari nel maggio 2005 e cominciò un secondo mandato nel giugno 2010. Poche settimane dopo ci fu la seduta all’Asinara, dove erano i cassintegrati della Vinyls: chiese unità e pianificazione per difendere l’occupazione, a partire dalla chimica. Nel 2012 la Provincia fu tra gli enti dell’accordo per la mobilità ciclabile nell’area di Sassari, con la Regione e i Comuni. L’incarico terminò nel maggio 2015.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2012",
+   "blitz-qu-giudici",
+   "regione-giudici"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "degani",
+  "nome": "Barbara",
+  "cognome": "Degani",
+  "nascita": "1966-08-11",
+  "vivente": true,
+  "luogo": "Torino",
+  "nataIn": "Piemonte",
+  "regione": "Veneto",
+  "ente": "Provincia di Padova",
+  "mandato": "Presidente, dall’8 giugno 2009 al 14 aprile 2014",
+  "titolo": "presidente della Provincia di Padova",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Governo",
+   "Presidente di Provincia",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Sostenne la ciclabile Treviso-Ostiglia, sul tracciato di una vecchia ferrovia.",
+  "biografia": "Dal 1994 al 1996 fu assistente parlamentare. Entrò nel Consiglio regionale del Veneto nel 2000 e nel secondo mandato presiedette la commissione Affari istituzionali e bilancio. Nel 2009 fu eletta presidente della Provincia di Padova. Due anni dopo indicò come priorità il completamento della Treviso-Ostiglia, 118 chilometri di ferrovia dismessa da trasformare in pista ciclabile. Nel 2014 fu nominata sottosegretaria all’Ambiente. Con questo incarico guidò la delegazione italiana all’Assemblea per l’ambiente delle Nazioni Unite, a Nairobi, nel maggio 2016.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2012",
+   "minister-degani",
+   "fiab-degani"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zappaterra",
+  "nome": "Marcella",
+  "cognome": "Zappaterra",
+  "nascita": "1972-12-17",
+  "vivente": true,
+  "luogo": "Portomaggiore",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Ferrara",
+  "mandato": "Presidente, dal 25 giugno 2009 al 29 settembre 2014",
+  "titolo": "presidente della Provincia di Ferrara",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Era alla guida della Provincia di Ferrara durante il terremoto dell’Emilia del 2012.",
+  "biografia": "Impiegata amministrativa, nel 2004 entrò nel Consiglio provinciale di Ferrara con i Democratici di sinistra. Cinque anni dopo diventò presidente della Provincia. Il 29 maggio 2012, dopo nuove scosse, chiese all’Ufficio scolastico regionale di chiudere in anticipo l’anno scolastico, garantendo gli esami di Stato. Dal dicembre 2014 è consigliera regionale dell’Emilia-Romagna, confermata nel 2020 con 5.406 preferenze. Nel dicembre 2024 l’Assemblea legislativa la elesse questora con 33 voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2012",
+   "blitz-qu-zappaterra",
+   "il-resto-zappaterra",
+   "il-resto-zappaterra-2",
+   "regione-zappaterra"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giuliano-monica",
+  "nome": "Monica",
+  "cognome": "Giuliano",
+  "nascita": "1973-05-09",
+  "vivente": true,
+  "luogo": "Savona",
+  "nataIn": "Liguria",
+  "regione": "Liguria",
+  "ente": "Provincia di Savona",
+  "mandato": "Presidente, dal 13 ottobre 2014 al 31 ottobre 2018",
+  "titolo": "presidente della Provincia di Savona",
+  "gruppo": "Partito Democratico, poi lista civica",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Vicesindaca"
+  ],
+  "sintesi": "Sindaca di Vado Ligure, firmò l’intesa sulle opere legate al porto e alla diga.",
+  "biografia": "Laureata, impiegata amministrativa, entrò nel Consiglio comunale di Vado Ligure nel 2004 e tre anni dopo diventò vicesindaca. Nel maggio 2014 fu eletta sindaca con una lista civica. Da ottobre guidò anche la Provincia di Savona, fino al 2018. L’anno seguente i cittadini la confermarono in Comune. Il protocollo del 31 maggio 2023, con Ministero, Regione e Autorità portuale, riguardava la costruzione a Vado dei cassoni per la nuova diga di Genova. Tra le opere previste c’erano una strada lungo il torrente Segno e il rifacimento del ponte di via alla Costa.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2016",
+   "liguria-giuliano-monica"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "della-penna",
+  "nome": "Eleonora",
+  "cognome": "Della Penna",
+  "nascita": "1983-02-07",
+  "vivente": true,
+  "luogo": "Latina",
+  "nataIn": "Lazio",
+  "regione": "Lazio",
+  "ente": "Provincia di Latina",
+  "mandato": "Presidente, dal 12 ottobre 2014 al 29 aprile 2018",
+  "titolo": "presidente della Provincia di Latina",
+  "gruppo": "Lista civica",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "A trentun anni era sindaca di Cisterna e presidente della Provincia di Latina.",
+  "biografia": "Avvocata, nel giugno 2014 diventò sindaca di Cisterna di Latina. Quattro mesi più tardi fu eletta presidente della Provincia. Nel novembre 2017 annunciò quasi 10 milioni di euro dal Ministero dell’Istruzione per gli istituti superiori: erano finanziati 39 dei 41 progetti presentati dalla Provincia. I lavori riguardavano strutture, risparmio energetico e impianti antincendio. L’incarico di sindaca terminò il 3 gennaio 2018, quello in Provincia alla fine di aprile dello stesso anno.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2016",
+   "latinapr-della-penna",
+   "minister-della-penna"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bessi",
+  "nome": "Marida",
+  "cognome": "Bessi",
+  "nascita": "1961-04-13",
+  "vivente": true,
+  "luogo": "Capraia Isola",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Livorno",
+  "mandato": "Presidente, eletta nel 2018",
+  "titolo": "presidente della Provincia di Livorno",
+  "gruppo": "Lista civica",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca di Capraia Isola, guidò la Provincia di Livorno.",
+  "biografia": "Lavora nel commercio. Nel 2016 fu assessora a Capraia Isola, il comune dove è nata. Due anni dopo ne diventò sindaca e, a novembre, presidente della Provincia di Livorno. Nel discorso di insediamento si definì sindaca del Comune “più lontano e isolato” e propose un lavoro comune sui progetti europei. Nel marzo 2020 illustrò il bilancio provinciale: prevedeva lavori sulle strade e il progetto di un nuovo istituto scolastico a Portoferraio. Il mandato da sindaca si chiuse nel 2023. A maggio 2026 Capraia l’ha eletta di nuovo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2020",
+   "quilivor-bessi",
+   "gonews-i-bessi",
+   "panorama-bessi",
+   "tuttital-bessi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "patelli-monica",
+  "nome": "Monica",
+  "cognome": "Patelli",
+  "nascita": "1979-08-26",
+  "vivente": true,
+  "luogo": "Castel San Giovanni",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Piacenza",
+  "mandato": "Presidente, dal 25 settembre 2022",
+  "titolo": "presidente della Provincia di Piacenza",
+  "gruppo": "Lista civica",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Borgonovo Val Tidone e presidente della Provincia di Piacenza.",
+  "biografia": "Laureata, impiegata, nell’ottobre 2021 diventò sindaca con la lista civica Borgo Nuova. L’anno dopo fu eletta presidente della Provincia. Il 31 gennaio 2024 firmò un protocollo di tre anni con il Comune di Piacenza e la consigliera di parità: prevede attività nelle scuole e azioni contro la violenza sulle donne. A marzo la Provincia avviò un tavolo tecnico sulla peste suina. È anche amministratrice unica dell’Epis, l’ente nato nel 1948 per sostenere l’Università Cattolica a Piacenza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2024",
+   "piacenza-patelli-monica",
+   "caccia-p-patelli-monica",
+   "piacenza-patelli-monica-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cuneo",
+  "nome": "Roberta",
+  "cognome": "Cuneo",
+  "nascita": "1970-01-02",
+  "vivente": true,
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Lazio",
+  "ente": "Provincia di Rieti",
+  "mandato": "Presidente, dal 29 gennaio 2023",
+  "titolo": "presidente della Provincia di Rieti",
+  "gruppo": "Lista di centrodestra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Vicesindaca"
+  ],
+  "sintesi": "Sindaca di Fara in Sabina, da presidente della Provincia di Rieti segue le scuole dopo il sisma.",
+  "biografia": "Dirigente pubblica, nel 2016 diventò vicesindaca di Fara in Sabina. È sindaca dal settembre 2020 e presidente della Provincia dal gennaio 2023. Nel maggio di quell’anno partecipò al vertice per avviare 31 interventi sulle scuole del Reatino, per oltre 93 milioni di euro. In luglio incontrò il commissario alla ricostruzione: si preparava un’intesa per dare più personale a Provincia e Comune di Rieti. Nel marzo 2024, a Fara, aprì la cerimonia per la sala del Carro di Eretum, nel museo archeologico. È stata rieletta sindaca nel maggio 2026.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2024",
+   "commissa-cuneo",
+   "commissa-cuneo-2",
+   "viaggian-cuneo",
+   "tuttital-cuneo"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "schembari",
+  "nome": "Maria Rita",
+  "cognome": "Schembari",
+  "nascita": "1969-01-01",
+  "vivente": true,
+  "luogo": "Comiso",
+  "nataIn": "Sicilia",
+  "regione": "Sicilia",
+  "ente": "Provincia di Ragusa",
+  "mandato": "Presidente, dal 28 aprile 2025",
+  "titolo": "presidente della Provincia di Ragusa",
+  "gruppo": "Lista civica, coalizione di centrodestra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Insegnante di lettere e latino, fu la prima donna eletta sindaca di Comiso.",
+  "biografia": "Dopo la laurea in Lettere a Catania insegnò negli istituti superiori. Dal 2008 fu assessora alla Pubblica istruzione e alla Cultura del Comune di Comiso, poi consigliera comunale. Diventò sindaca nel 2018 e fu confermata nel 2023. Il 28 aprile 2025 fu eletta presidente del Libero Consorzio di Ragusa, la ex Provincia regionale, con il 47 per cento dei voti. Nel novembre dello stesso anno l’ente rientrò nell’Unione delle Province d’Italia dopo tredici anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "blogsici-schembari",
+   "quotidia-schembari",
+   "la-sicil-schembari"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "melodia",
+  "nome": "Rosa",
+  "cognome": "Melodia",
+  "nascita": "1965-09-26",
+  "vivente": true,
+  "luogo": "Altamura",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Altamura",
+  "mandato": "Sindaca, eletta nel giugno 2018",
+  "titolo": "sindaca di Altamura",
+  "gruppo": "Lista civica",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Avvocata, fu sindaca di Altamura dopo due mandati da consigliera comunale.",
+  "biografia": "Entrò nel Consiglio comunale di Altamura nel 2010 con una lista civica. Ci tornò nel 2015 con Abc, Altamura Bene Comune. Nel giugno 2018 fu eletta sindaca al ballottaggio. Le linee programmatiche del mandato prevedevano un regolamento per la cura dei beni comuni, scuole aperte nel pomeriggio e un piano contro le barriere architettoniche. Nel novembre 2021 invitò i cittadini a candidarsi per la Commissione toponomastica, che esamina le proposte sui nomi delle vie. Il mandato finì con le elezioni del maggio 2023.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2020",
+   "comune-d-melodia",
+   "comune-d-melodia-2",
+   "tuttital-melodia"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "masini-sonia",
+  "nome": "Sonia",
+  "cognome": "Masini",
+  "nascita": "1953-05-04",
+  "vivente": true,
+  "luogo": "Ramiseto",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Reggio nell’Emilia",
+  "mandato": "Presidente, dal 24 giugno 2004 al 13 ottobre 2014",
+  "titolo": "presidente della Provincia di Reggio nell’Emilia",
+  "gruppo": "Centrosinistra (Democratici di Sinistra, poi Partito Democratico)",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Dai servizi sociali per i disabili a dieci anni alla guida della Provincia reggiana.",
+  "biografia": "Diplomata all’Istituto Magistrale di Castelnovo ne’ Monti, lavorò nei servizi sociali reggiani per l’inserimento dei disabili e come operatrice culturale. Dal 1985 al 1995 fu sindaca di Ramiseto, in montagna. In Consiglio provinciale entrò nel 1990; dal 2000 al 2004 fu vicepresidente della Provincia. Eletta presidente nel giugno 2004, fu confermata nel 2009. Dopo le frane del 2013 riunì sindaci e parlamentari per chiedere più fondi per il territorio. Aveva interrotto gli studi di Lettere per gli impegni pubblici: li concluse con la laurea nel 2018.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2013",
+   "provinci-masini-sonia",
+   "redacon-masini-sonia",
+   "reggionl-masini-sonia"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "murrighile",
+  "nome": "Pietrina",
+  "cognome": "Murrighile",
+  "nascita": "1955-07-31",
+  "vivente": true,
+  "luogo": "Olbia",
+  "nataIn": "Sardegna",
+  "regione": "Sardegna",
+  "ente": "Provincia di Olbia-Tempio",
+  "mandato": "Presidente, dal 26 giugno 2005 al 1° giugno 2010",
+  "titolo": "presidente della Provincia di Olbia-Tempio",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia"
+  ],
+  "sintesi": "Avvocata di Olbia, fu la prima a presiedere la nuova Provincia della Gallura.",
+  "biografia": "Avvocata, nel 2005 vinse con il centrosinistra le prime elezioni della Provincia di Olbia-Tempio, istituita con una legge regionale del 2001. Nell’agosto 2008 presentò il progetto della nuova Sassari-Olbia a quattro corsie, 78 chilometri per collegare porti e aeroporti delle due province. In quei giorni annunciò anche che la Provincia avrebbe comprato gli autovelox per la strada e li avrebbe dati in comodato ai comuni senza fondi. Rimase in carica cinque anni, fino al giugno 2010.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2009",
+   "lunione-murrighile",
+   "la-nuova-murrighile",
+   "la-nuova-murrighile-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "virgili",
+  "nome": "Tiziana",
+  "cognome": "Virgili",
+  "nascita": "1959-04-25",
+  "vivente": true,
+  "luogo": "Fratta Polesine",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Provincia di Rovigo",
+  "mandato": "Presidente, dal 26 giugno 2009 al 14 ottobre 2014",
+  "titolo": "presidente della Provincia di Rovigo",
+  "gruppo": "Centrosinistra",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Medica, guidò la Provincia di Rovigo e il suo paese, Fratta Polesine.",
+  "biografia": "Medica, dal 2004 al 2009 fu assessora provinciale a Rovigo. Nel giugno 2009 diventò presidente della Provincia. Durante il mandato l’ente allestì spazi espositivi al secondo piano di Villa Badoer, a Fratta Polesine, e con fondi europei finanziò la sezione dedicata al Rinascimento nel Museo dei Grandi Fiumi. Il territorio si diede anche un marchio turistico comune, “Polesine”, dopo incontri con oltre 400 soggetti. Dal 2012 al 2017 fu sindaca di Fratta Polesine, dove poi sedette in Consiglio comunale.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2013",
+   "provinci-virgili",
+   "la-voce-virgili",
+   "blitz-qu-virgili"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "fratoni",
+  "nome": "Federica",
+  "cognome": "Fratoni",
+  "nascita": "1972-06-08",
+  "vivente": true,
+  "luogo": "Firenze",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Pistoia",
+  "mandato": "Presidente, dall’8 giugno 2009 al 20 aprile 2015",
+  "titolo": "presidente della Provincia di Pistoia",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Assessora",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Prima donna alla guida della Provincia di Pistoia.",
+  "biografia": "Nel 1997 si laureò in Economia e commercio a Firenze con una tesi sul Centro di sperimentazione vivaistica di Pistoia. Lavorò al Comune di Buggiano come responsabile dei servizi finanziari. Nel 2009 fu eletta presidente della Provincia di Pistoia. Cinque anni dopo la rielessero, con il nuovo voto riservato agli amministratori locali. Nel 2015 entrò nella giunta della Toscana come assessora all’Ambiente e alla difesa del suolo, con delega alla Protezione civile. Tornò in Consiglio regionale con il voto del 2020.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2013",
+   "provinci-fratoni",
+   "regione-fratoni",
+   "pd-tosca-fratoni"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "serrani",
+  "nome": "Liana",
+  "cognome": "Serrani",
+  "nascita": "1964-06-24",
+  "vivente": true,
+  "luogo": "Montemarciano",
+  "nataIn": "Marche",
+  "regione": "Marche",
+  "ente": "Provincia di Ancona",
+  "mandato": "Presidente, dal 12 ottobre 2014 al 31 ottobre 2018",
+  "titolo": "presidente della Provincia di Ancona",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Montemarciano per dieci anni, per quattro guidò anche la Provincia di Ancona.",
+  "biografia": "Sindaca di Montemarciano dal 2009, fu confermata nel 2014 con una lista civica. Nell’ottobre dello stesso anno fu eletta presidente della Provincia di Ancona: candidata unica, ricevette 508 voti da sindaci e consiglieri comunali. In quel ruolo seguì la vendita di immobili dell’ente, tra cui la sede della prefettura di Ancona, e destinò gli incassi a scuole e strade. Nel suo Comune furono intanto ricostruito il nido d’infanzia, rifatta via IV Novembre e realizzate tre scogliere a difesa della spiaggia. Il mandato di sindaca finì nel maggio 2019.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2017",
+   "senigall-serrani",
+   "cronache-serrani",
+   "vivere-s-serrani"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "paron",
+  "nome": "Barbara",
+  "cognome": "Paron",
+  "nascita": "1970-02-08",
+  "vivente": true,
+  "luogo": "Ferrara",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Emilia-Romagna",
+  "ente": "Provincia di Ferrara",
+  "mandato": "Presidente, dal 31 ottobre 2018 all’ottobre 2020",
+  "titolo": "presidente della Provincia di Ferrara",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca negli anni del terremoto in Emilia, poi presidente della Provincia di Ferrara.",
+  "biografia": "Assessora a Vigarano Mainarda dal 2006, ne diventò sindaca nel maggio 2011. L’anno dopo il terremoto colpì l’Emilia: con il contributo regionale il Comune costruì una nuova palestra scolastica, pronta nel maggio 2014, e avviò accanto il nuovo polo scolastico. Rieletta nel 2016, fu anche coordinatrice di Cittaslow Italia, una rete di comuni. Nell’ottobre 2018 fu eletta presidente della Provincia di Ferrara. I due incarichi, di sindaca e di presidente, finirono nell’autunno 2020.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2019",
+   "estense-paron",
+   "la-nuova-paron",
+   "cittaslo-paron",
+   "la-nuova-paron-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "hofmann",
+  "nome": "Alessandra",
+  "cognome": "Hofmann",
+  "nascita": "1976-10-25",
+  "vivente": true,
+  "luogo": "Giussano",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Provincia di Lecco",
+  "mandato": "Presidente, dal 19 dicembre 2021",
+  "titolo": "presidente della Provincia di Lecco",
+  "gruppo": "Lista civica (sostenuta dal centrodestra)",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Sindaca di Monticello Brianza e presidente della Provincia di Lecco.",
+  "biografia": "Eletta sindaca di Monticello Brianza nel maggio 2019, nel dicembre 2021 diventò presidente della Provincia di Lecco, sostenuta da amministratori civici e di centrodestra. Nel bilancio dei primi due anni e mezzo indicò oltre 16 milioni di euro del Pnrr per sistemare otto scuole superiori e costruire due palestre, e altri 20 milioni da Stato e Regione per le strade. Nel giugno 2024 fu rieletta sindaca. Il voto provinciale del 24 gennaio 2026 l’ha confermata alla presidenza; tra le sue deleghe c’è Villa Monastero.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "provinci-hofmann",
+   "leccoonl-hofmann",
+   "leccotod-hofmann",
+   "il-giorn-hofmann"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "scarpellini",
+  "nome": "Sandra",
+  "cognome": "Scarpellini",
+  "nascita": "1968-12-14",
+  "vivente": true,
+  "luogo": "Rosignano Marittimo",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Livorno",
+  "mandato": "Presidente, eletta nel novembre 2022",
+  "titolo": "presidente della Provincia di Livorno",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca"
+  ],
+  "sintesi": "Da impiegata del Comune di Rosignano a presidente della Provincia di Livorno.",
+  "biografia": "Dopo il liceo classico a Cecina si laureò in Scienze politiche a Pisa. Ha lavorato al Comune di Rosignano Marittimo, nell’ufficio di supporto agli organi di governo. Consigliera comunale a Castagneto Carducci dal 2009, ne diventò sindaca nel 2014 e fu rieletta nel 2019 e nel 2024. Nel novembre 2022 vinse le elezioni provinciali di Livorno con il 69,3 per cento e all’insediamento propose un piano comune per scuole, strade e trasporti. Nel 2025 la Provincia avviò procedure per oltre 16 milioni di euro sulla viabilità, tra frane, ponti e rotatorie.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "livornot-scarpellini",
+   "qui-news-scarpellini",
+   "quilivor-scarpellini"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carletti",
+  "nome": "Agnese",
+  "cognome": "Carletti",
+  "nascita": "1985-01-05",
+  "vivente": true,
+  "luogo": "Chiusi",
+  "nataIn": "Toscana",
+  "regione": "Toscana",
+  "ente": "Provincia di Siena",
+  "mandato": "Presidente, dal 30 settembre 2024",
+  "titolo": "presidente della Provincia di Siena",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Sindaca del paese dei bronzi etruschi, è la prima donna presidente della Provincia di Siena.",
+  "biografia": "Assessora e vicesindaca di San Casciano dei Bagni dal 2014, ne diventò sindaca nel maggio 2019. Nel Comune, 1.400 abitanti, si trova lo scavo del santuario termale etrusco-romano: i reperti sono andati in mostra a Napoli e a Reggio Calabria, mentre in paese si lavora a un museo e a un parco archeologico. Dal 2021 sedette in Consiglio provinciale. Fu rieletta sindaca nel giugno 2024. A settembre passò da vicepresidente a presidente della Provincia di Siena, con il 65 per cento dei voti.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "la-nazio-carletti",
+   "la-nazio-carletti-2",
+   "provinci-carletti"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "larese-filon",
+  "nome": "Daniela",
+  "cognome": "Larese Filon",
+  "nascita": "1952-03-10",
+  "vivente": true,
+  "luogo": "Auronzo di Cadore",
+  "nataIn": "Veneto",
+  "regione": "Veneto",
+  "ente": "Provincia di Belluno",
+  "mandato": "Presidente, dal 13 ottobre 2014 al 12 giugno 2017",
+  "titolo": "presidente della Provincia di Belluno",
+  "gruppo": "Partito Socialista",
+  "ruoli": [
+   "Presidente di Provincia",
+   "Sindaca",
+   "Vicesindaca",
+   "Assessora"
+  ],
+  "sintesi": "Guidò la Provincia di Belluno quando tornò ad avere un’amministrazione eletta.",
+  "biografia": "Dal 2004 al 2009 fu assessora della Provincia di Belluno, con delega al lavoro. Nel maggio 2012 diventò sindaca di Auronzo di Cadore. L’ente provinciale era commissariato da tre anni quando, nell’ottobre 2014, i consiglieri comunali del territorio la elessero presidente: era candidata unica. Entrambi i mandati si chiusero nel giugno 2017. Tornò in giunta ad Auronzo nel 2022 come vicesindaca, con delega al bilancio. Nel gennaio 2025 annunciò lo studio di un parcheggio su prenotazione per ridurre le code di auto alle Tre Cime di Lavaredo.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2016",
+   "ladige-larese-filon",
+   "il-gazze-larese-filon",
+   "comune-d-larese-filon",
+   "corriere-larese-filon"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "chitto",
+  "nome": "Monica",
+  "cognome": "Chittò",
+  "nascita": "1962-08-19",
+  "morte": "2026-10",
+  "luogo": "Sesto San Giovanni",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Sesto San Giovanni",
+  "mandato": "Sindaca, dal 22 maggio 2012 al 27 giugno 2017",
+  "titolo": "sindaca di Sesto San Giovanni",
+  "gruppo": "Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Assessora"
+  ],
+  "sintesi": "Consulente editoriale, passò dai libri alla guida di Sesto San Giovanni.",
+  "biografia": "Laureata in Lettere alla Statale di Milano, lavorò per case editrici come Longanesi e Guanda. A Sesto San Giovanni presiedette il circolo culturale Rondottanta. Entrò in Consiglio comunale nel 2002 e tre anni dopo diventò assessora alla Cultura e all’Educazione. Fu eletta sindaca nel 2012. Nel novembre di quell’anno la sua giunta fissò gli impegni per ospitare la Città della salute e della ricerca sulle aree ex Falck, dal terreno bonificato al parco urbano. Guidò il Comune fino al 2017. È morta nell’ottobre 2026.",
+  "fonti": [
+   "dait-2016",
+   "il-giorn-chitto",
+   "il-giorn-chitto-2"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "francese-cecilia",
+  "nome": "Cecilia",
+  "cognome": "Francese",
+  "nascita": "1958-06-23",
+  "vivente": true,
+  "luogo": "Battipaglia",
+  "nataIn": "Campania",
+  "regione": "Campania",
+  "ente": "Comune di Battipaglia",
+  "mandato": "Sindaca, dal 21 giugno 2016 al 1° ottobre 2026",
+  "titolo": "sindaca di Battipaglia",
+  "gruppo": "Lista civica",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Endocrinologa, fu la prima donna sindaca di Battipaglia.",
+  "biografia": "Si candidò a sindaca di Battipaglia già nel 2009 ed entrò in Consiglio comunale. Vinse nel giugno 2016 al ballottaggio, con le sue liste civiche e alcuni partiti di centrodestra. Nel gennaio 2017 inaugurò la nuova sede della scuola “Sandro Penna”. Rieletta nel 2021, l’anno dopo aprì un asilo nido da trenta posti nel Rione Turco; nel marzo 2024 fu la volta del centro polifunzionale di via Coppi, destinato alle attività sociali. Il secondo mandato è terminato nell’ottobre 2026.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2025",
+   "salernot-francese-cecilia",
+   "politica-francese-cecilia",
+   "zerotton-francese-cecilia",
+   "battipag-francese-cecilia",
+   "salernot-francese-cecilia-2",
+   "salernot-francese-cecilia-3"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "natalicchio",
+  "nome": "Paola",
+  "cognome": "Natalicchio",
+  "nascita": "1978-11-03",
+  "vivente": true,
+  "luogo": "Molfetta",
+  "nataIn": "Puglia",
+  "regione": "Puglia",
+  "ente": "Comune di Molfetta",
+  "mandato": "Sindaca, dal 12 giugno 2013 al 22 maggio 2016",
+  "titolo": "sindaca di Molfetta",
+  "gruppo": "Centrosinistra; poi Sinistra Italiana",
+  "ruoli": [
+   "Sindaca"
+  ],
+  "sintesi": "Giornalista e autrice tv, da sindaca creò la zona a traffico limitato nel centro di Molfetta.",
+  "biografia": "Scrisse per l’Unità, Pubblico e l’Espresso e collaborò a programmi di La7 e Rai. Con Einaudi pubblicò il romanzo “Il Regno di Op”. Nel giugno 2013 vinse il ballottaggio a Molfetta, sostenuta dal centrosinistra. Nel primo anno la sua giunta istituì la zona a traffico limitato nel centro storico, trasmise in streaming le sedute del Consiglio comunale e legò le tariffe della mensa scolastica al reddito. Una nuova linea di autobus collegò il centro alla zona industriale. Finito il mandato nel 2016, fu consigliera comunale dal 2017.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "dait-2015",
+   "domani-natalicchio",
+   "blitz-qu-natalicchio",
+   "quindici-natalicchio"
+  ],
+  "raccolta": "locali",
   "stato": "dati-verificati"
  }
 ]

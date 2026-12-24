@@ -2560,6 +2560,14 @@
   "l": 120,
   "a": 165
  },
+ "de-feo": {
+  "autore": "Sannita, ritagliata",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Diana_De_Feo.jpg",
+  "l": 200,
+  "a": 250
+ },
  "de-giorgi-rosalba": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY 4.0",
@@ -2637,6 +2645,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Loredana_De_Petris_datisenato_2018.jpg",
   "l": 120,
   "a": 180
+ },
+ "de-pietro": {
+  "autore": "Assemblea parlamentare dell’Osce, su Flickr",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cristina_de_Pietro_-_October_2016_(cropped).jpg",
+  "l": 420,
+  "a": 525
  },
  "de-simone": {
   "autore": "Camera dei deputati",
@@ -3107,6 +3123,14 @@
   "da": "Portale storico della Camera",
   "l": 120,
   "a": 165
+ },
+ "fattorini": {
+  "autore": "Assemblea parlamentare dell’Osce, su Flickr, ritagliata",
+  "licenza": "CC BY-SA 2.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Emma_Fattorini_-_September_2016_(cropped).jpg",
+  "l": 418,
+  "a": 523
  },
  "faverio": {
   "autore": "Camera dei deputati",
@@ -3997,6 +4021,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Alessandra_Guerra.jpg",
   "l": 120,
   "a": 155
+ },
+ "guerra-maria-cecilia": {
+  "autore": "Niccolò Caranti, ritagliata",
+  "licenza": "CC BY-SA 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maria_Cecilia_Guerra_-_Trento.JPG",
+  "l": 390,
+  "a": 488
  },
  "guidetti-serra": {
   "autore": "Camera dei deputati",
