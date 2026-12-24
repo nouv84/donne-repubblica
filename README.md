@@ -20,6 +20,7 @@ Il sito è su https://www.donnerepubblica.it
 - `dati/foto.json`: autore, licenza e origine di ogni foto (i file sono in `src/foto/`)
 - `src/mappa.json`: i confini delle regioni (Istat, CC BY, versione openpolis semplificata)
 - `sito.json`: nome, indirizzo e contatti
+- `strumenti/controlla-date-di-morte.py`: una volta al mese confronta le schede senza data di morte con gli elenchi di Senato, Parlamento europeo e Wikidata (quest’ultimo solo come segnalazione: la data entra dopo due fonti lette)
 - `costruisci.mjs`: genera il sito in `pubblico/`
 
 Serve solo Node.js 20 o successivo:
