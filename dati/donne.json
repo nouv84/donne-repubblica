@@ -1939,7 +1939,8 @@
   "cognome": "Bianchi",
   "nascita": "1919-07-19",
   "morte": "1945-01-21",
-  "luogo": "Melara (Rovigo)",
+  "luogo": "Melara",
+  "nataIn": "Veneto",
   "regione": "Lombardia",
   "attiva": "Lago di Lugano e basso Lario",
   "formazione": "52ª Brigata Garibaldi “Luigi Clerici”",
@@ -2163,7 +2164,8 @@
   "nascita": "1923-08-22",
   "morte": "",
   "vivente": true,
-  "luogo": "Pieve di Cadore (Belluno)",
+  "luogo": "Pieve di Cadore",
+  "nataIn": "Veneto",
   "regione": "Friuli-Venezia Giulia",
   "attiva": "Friuli",
   "formazione": "Gruppo divisioni Osoppo Friuli",
@@ -2215,6 +2217,7 @@
   "nascita": "1907-09-14",
   "morte": "1944-06-12",
   "luogo": "Bologna",
+  "nataIn": "Emilia-Romagna",
   "regione": "Toscana",
   "attiva": "Roma e Firenze",
   "formazione": "Divisione Giustizia e Libertà; Movimento cristiano sociale",
@@ -2266,6 +2269,7 @@
   "nascita": "1918-08-15",
   "morte": "1944-08-21",
   "luogo": "Macerata",
+  "nataIn": "Marche",
   "regione": "Toscana",
   "attiva": "Firenze",
   "formazione": "Brigata Giustizia e Libertà",
@@ -2314,6 +2318,7 @@
   "nascita": "1911-02-06",
   "morte": "1944-11-26",
   "luogo": "Firenze",
+  "nataIn": "Toscana",
   "regione": "Emilia-Romagna",
   "attiva": "Appennino modenese",
   "formazione": "Battaglione “Matteotti”, Brigata Garibaldi “Roveda”",
@@ -2535,6 +2540,7 @@
   "nascita": "1920-11-20",
   "morte": "1944-09-17",
   "luogo": "Trieste",
+  "nataIn": "Friuli-Venezia Giulia",
   "regione": "Veneto",
   "attiva": "Verona e Valpolicella",
   "formazione": "Banda “Aquila”",
@@ -3020,6 +3026,7 @@
   "nascita": "1909-12-16",
   "morte": "1995-10-20",
   "luogo": "Empoli",
+  "nataIn": "Toscana",
   "regione": "Liguria",
   "attiva": "Genova",
   "formazione": "Comando regionale ligure delle Brigate Garibaldi",
@@ -3122,6 +3129,7 @@
   "nascita": "1910-06-18",
   "morte": "1999-09-10",
   "luogo": "Revine Lago",
+  "nataIn": "Veneto",
   "regione": "Piemonte",
   "attiva": "Villanova Mondovì e Langhe",
   "formazione": "Servizio X",
@@ -3173,6 +3181,7 @@
   "nascita": "1912-05-08",
   "morte": "1998-11-04",
   "luogo": "Firenze",
+  "nataIn": "Toscana",
   "regione": "Lazio",
   "attiva": "Francia, Portogallo e Roma",
   "formazione": "Giustizia e Libertà",
@@ -3200,6 +3209,7 @@
   "nascita": "1922-03-18",
   "morte": "1945-03-10",
   "luogo": "Bobbio",
+  "nataIn": "Emilia-Romagna",
   "regione": "Liguria",
   "attiva": "Val d’Aveto e Val Trebbia",
   "formazione": "59ª Brigata Garibaldi “Caio”",
@@ -3382,6 +3392,7 @@
   "nascita": "1924-01-09",
   "morte": "2023-07-05",
   "luogo": "Gubbio",
+  "nataIn": "Umbria",
   "regione": "Marche",
   "attiva": "Monti del Burano, tra Umbria e Marche",
   "formazione": "V Brigata Garibaldi Pesaro, battaglione “Panichi”",
@@ -5598,13 +5609,15 @@
    "Sesta legislatura (1972–1976)",
    "Deputata",
    "Senatrice",
-   "Resistenza"
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
   ],
   "sintesi": "Staffetta del padre, fu riconosciuta partigiana con il grado di capitano.",
   "biografia": "Crebbe in Francia, dove il padre Angelo era emigrato per motivi politici. Rientrò di nascosto nel 1940 e lavorò con lui alla Resistenza reggiana; nell’agosto del 1944 passò al comando regionale di Modena. Il padre fu fucilato l’8 gennaio 1945. Dal 1957 al 1963 fu segretaria della Federazione democratica internazionale delle donne, a Berlino Est. In Parlamento lavorò per sciogliere l’Opera nazionale maternità e infanzia e per aprire asili nido in tutto il Paese. Dal 1972 al 1975 fu vicepresidente della commissione Sanità del Senato.",
   "fonti": [
    "senato-9742",
-   "ee-zanti-tondi-carmen-paola"
+   "ee-zanti-tondi-carmen-paola",
+   "anpi-decorate"
   ],
   "camera": "https://storia.camera.it/deputato/carmen-paola-zanti-19231010",
   "raccolta": "parlamento",
@@ -38405,6 +38418,1601 @@
    "min-reg-1986"
   ],
   "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "binda",
+  "nome": "Teresa Adele",
+  "cognome": "Binda",
+  "nascita": "1904",
+  "morte": "1944-06-27",
+  "luogo": "Verbania",
+  "regione": "Piemonte",
+  "attiva": "Verbano e Ossola",
+  "sintesi": "Maestra di telaio a Pallanza, raggiunse in montagna il figlio partigiano e poi non rivelò nulla di lui.",
+  "biografia": "Lavorava come maestra di telaio alla Rhodiaceta di Pallanza. Quando il figlio Gianni salì in montagna con i partigiani di Superti, lo raggiunse e visse con loro. Sfinita, tornò a Suna, nella casa di via Gioberti. Lì i fascisti la presero per avere notizie sui partigiani. In carcere fu torturata e non diede informazioni. Il 27 giugno 1944 un autocarro portò lei e altri otto prigionieri in un prato presso Beura, dove furono fucilati. La medaglia, assegnata nel 2008, fu consegnata al figlio dal presidente Giorgio Napolitano.",
+  "nota": "Il catalogo ANPI la dice nata a Suna nel 1904; l’Atlante delle stragi a Trobaso il 24 ottobre 1900 (entrambi i luoghi sono oggi nel comune di Verbania). Il catalogo parla del carcere di Domodossola, l’Atlante di quello di Verbania. Il cognome del figlio è scritto Saffaglio o Soffaglio.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’oro al merito civile"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-binda"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "salvadori",
+  "nome": "Giulia",
+  "cognome": "Salvadori",
+  "nascita": "1884-05-30",
+  "morte": "1944-08-18",
+  "luogo": "San Miniato",
+  "regione": "Toscana",
+  "attiva": "Fucecchio",
+  "sintesi": "A Fucecchio fu uccisa mentre chiedeva a un soldato tedesco di fermare l’aggressione a una vicina.",
+  "biografia": "Nell’estate del 1944 era sfollata con il marito Geremia Ficini nella frazione di Torre. I due tornarono poi nella loro casa di Fucecchio, in via Donateschi 10, e si ripararono in cantina con altri due inquilini. La sera del 18 agosto entrarono un maresciallo e un soldato tedeschi. Il maresciallo aggredì una giovane donna. Giulia Salvadori si avvicinò al soldato di guardia per farlo smettere e fu uccisa con un colpo di pistola. Il marito andò verso di lei e fu ucciso a sua volta. Nel 2008 ai coniugi fu assegnata la medaglia d’oro al merito civile. Fucecchio ha dedicato loro una piazza.",
+  "nota": "Le fonti le attribuiscono 70 anni al momento della morte, ma la data di nascita data dal catalogo ANPI (1884) ne indica 60. Non risulta appartenente a una formazione partigiana. È ricordata anche come Giulia Ficini, dal cognome del marito.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Medaglia d’oro al merito civile"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-salvadori"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "formenti-barbiani",
+  "nome": "Maria",
+  "cognome": "Formenti Barbiani",
+  "nascita": "1884-05-25",
+  "luogo": "Milano",
+  "regione": "Lazio",
+  "nataIn": "Lombardia",
+  "attiva": "Roma",
+  "formazione": "Monte Sacro Sant’Agnese",
+  "sintesi": "Milanese, a Roma entrò in una banda armata e vi restò attiva fino al 4 giugno 1944.",
+  "biografia": "Nata a Milano, dopo l’armistizio dell’8 settembre 1943 prese parte alla Resistenza a Roma. Fece parte della formazione Monte Sacro Sant’Agnese come gregaria e fu riconosciuta partigiana combattente. Secondo la motivazione della medaglia svolse per la banda numerose missioni. Individuata dai tedeschi, continuò l’attività clandestina. Il suo servizio è registrato dal 9 settembre 1943 al 4 giugno 1944, giorno della liberazione di Roma. La medaglia d’argento fu pubblicata nel Bollettino ufficiale del 1954.",
+  "nota": "Il catalogo ANPI la dice nata il 25 maggio 1884, il Bollettino ufficiale la indica della classe 1889. Le fonti non precisano quali missioni svolse né la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’argento al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-formenti-barbiani"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bergonzini",
+  "nome": "Nadia",
+  "cognome": "Bergonzini",
+  "nascita": "1902",
+  "luogo": "Milano",
+  "regione": "Lazio",
+  "nataIn": "Lombardia",
+  "attiva": "Roma",
+  "formazione": "Fronte militare clandestino di resistenza",
+  "sintesi": "Collaborò a Roma con il Fronte militare clandestino, sotto la vigilanza della polizia.",
+  "biografia": "Era nata a Milano nel 1902. Durante l’occupazione tedesca di Roma collaborò con il Fronte militare clandestino, l’organizzazione della Resistenza nata tra i militari. La motivazione della medaglia dice che era sospettata e che le polizie nazifasciste vigilavano. Lei proseguì il lavoro clandestino e portò a termine le missioni che le furono affidate. La sua attività è registrata dal settembre 1943 al giugno 1944. La medaglia di bronzo comparve nel Bollettino ufficiale del 1952.",
+  "nota": "Le fonti non dicono quali missioni svolse, che mestiere faceva né quando morì. Nel Bollettino ufficiale compare come Bergonzini Nadia in Pacinotti.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-bergonzini"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cannarsa",
+  "nome": "Clara",
+  "cognome": "Cannarsa",
+  "nascita": "1903",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte militare clandestino, Centro X",
+  "sintesi": "Portava nella borsa per le vie di Roma le copie clandestine del “Bollettino Giallo”.",
+  "biografia": "A Roma, durante l’occupazione tedesca, entrò con altre antifasciste nel Comitato di coordinamento che organizzava assistenza e appoggio ai combattenti civili e militari. Ne facevano parte donne di idee politiche diverse, tra cui Adele Bei e Laura Lombardo Radice. Lavorò anche con il Centro X del Fronte militare clandestino. Distribuiva il “Bollettino Giallo”, un foglio di notizie militari stampato di nascosto dal novembre 1943, e lo trasportava nella borsa. Sapeva di essere ricercata e continuò fino al 4 giugno 1944. La medaglia di bronzo fu pubblicata nel 1955.",
+  "nota": "Le fonti non indicano la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-cannarsa",
+   "bol-cannarsa-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cerasuolo",
+  "nome": "Maddalena",
+  "cognome": "Cerasuolo",
+  "nascita": "1920-02-03",
+  "morte": "1999-10-23",
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "attiva": "Napoli, rione Materdei; poi con i servizi britannici",
+  "formazione": "Gruppo combattente del rione Materdei",
+  "battaglia": "Lenuccia; per i britannici “Maria Esposito”, sigla C22",
+  "sintesi": "Operaia in una fabbrica di scarpe, avvisò i compagni che i tedeschi puntavano al ponte della Sanità.",
+  "biografia": "Viveva a Materdei e lavorava in una fabbrica di scarpe. Nelle Quattro Giornate di Napoli, a fine settembre 1943, procurò armi agli insorti e si oppose con loro ai tedeschi che volevano saccheggiare e distruggere una fabbrica. Portò agli ufficiali tedeschi una richiesta di resa, che fu respinta. Combatté poi con il padre Carlo per salvare il ponte della Sanità, che era stato minato. Dall’ottobre 1943 lavorò per i servizi segreti britannici: tentò più volte di passare le linee e raccolse informazioni a Roma. Dopo la guerra raccontò quei fatti. Il ponte porta oggi il suo nome.",
+  "nota": "Il catalogo ANPI e il figlio Gennaro Morgese raccontano in modo diverso le missioni per i britannici: per il primo i viaggi verso la Liguria fallirono, per il secondo sbarcò a Genova. Cambia anche il nome dell’artista che la coprì a Roma: Anna d’Andria o Anna D’Auria.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-cerasuolo",
+   "part-cerasuolo-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dal-cero",
+  "nome": "Elisa Maria",
+  "cognome": "Dal Cero",
+  "nascita": "1918-03-23",
+  "morte": "2002",
+  "luogo": "Monteforte d’Alpone",
+  "regione": "Veneto",
+  "attiva": "Verona e provincia",
+  "formazione": "Brigata L. Manara",
+  "battaglia": "Lisetta",
+  "sintesi": "Laureata in fisica, tenne i collegamenti tra Verona e Roma e poi ebbe il comando di una brigata.",
+  "biografia": "Si laureò in fisica a Padova nel 1941. Dopo l’armistizio lavorò con il fratello Luciano ai primi gruppi partigiani veronesi: fu staffetta tra Verona e Roma e portò armi e munizioni. Arrestata nel novembre 1943, subì interrogatori e violenze per due mesi. Il 29 aprile 1945 il fratello, comandante della brigata Manara, fu ucciso e il comando passò a lei per alcune settimane. Fu l’unica donna nel Comitato di liberazione provinciale. Con la Democrazia Cristiana entrò nel Consiglio comunale di Verona nel 1951 e fu assessora dal 1956 al 1964. Insegnò matematica e dal 1969 fu preside.",
+  "nota": "Per la motivazione della medaglia uscì dal carcere aiutata a fuggire, per le note del catalogo ANPI fu rilasciata il 23 dicembre 1943. Una ricerca citata dal blog Movimentando Cia Verona dice che portò le armi solo alla sfilata del 4 maggio 1945 e la indica insegnante di chimica.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-dal-cero",
+   "bol-dal-cero-2",
+   "part-dal-cero-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "duce",
+  "nome": "Marcella",
+  "cognome": "Duce",
+  "nascita": "1923-07-12",
+  "morte": "2007",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
+  "sintesi": "Ospitò in casa le riunioni dei carabinieri clandestini e fece da collegamento tra loro.",
+  "biografia": "Era moglie di Romeo Rodriguez Pereira, tenente dei carabinieri. Dopo il 7 ottobre 1943 il marito riorganizzò a Roma i militari sbandati e lei tenne i contatti con i sottufficiali. In casa sua il gruppo trovava viveri, denaro e vestiti. Lui fu arrestato il 10 dicembre. Con Rina Innocenti, moglie del tenente Fontana, lei raccolse denaro e gioielli per corrompere un sottufficiale tedesco di guardia. Era un inganno: il 24 febbraio 1944 le due donne furono arrestate e chiuse a Regina Coeli. Interrogata, non fece nomi. Il marito fu ucciso alle Fosse Ardeatine il 24 marzo. Libera dal 4 aprile, riprese ad aiutare i carabinieri clandestini.",
+  "nota": "La motivazione riportata dal catalogo ANPI è diversa da quella stampata nel Bollettino ufficiale del 1955, uguale a quella di Rina Innocenti.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-duce",
+   "part-duce-2",
+   "bol-duce-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ghini",
+  "nome": "Wilma",
+  "cognome": "Ghini",
+  "nascita": "1925-08-07",
+  "luogo": "Ozzano dell’Emilia",
+  "regione": "Emilia-Romagna",
+  "attiva": "Bologna",
+  "formazione": "7ª brigata GAP Garibaldi Gianni",
+  "battaglia": "Bruna",
+  "sintesi": "Operaia, lavorò alla fabbricazione di bombe a mano per i partigiani di Bologna.",
+  "biografia": "Aveva la licenza elementare e faceva l’operaia. Nel 1943 abitava a Bologna ed entrò nella 7ª brigata GAP come staffetta. Con Diego Orlandi fabbricò bombe a mano per i partigiani della provincia e della regione. Custodì anche i magazzini di rifornimento delle formazioni. Fu arrestata due volte e ogni volta riprese il suo posto. Rimase in carcere a Bologna dal 1° gennaio al 10 febbraio 1945. Prese parte ad azioni in città e soccorse compagni feriti. Il fratello Antonino, partigiano in Veneto, fu fucilato a Treviso nel dicembre 1944. Lei fu riconosciuta partigiana con il grado di capitano.",
+  "nota": "Il servizio partigiano comincia il 1° giugno 1944 per il catalogo ANPI, il 1° gennaio 1944 per Storia e Memoria di Bologna. Il nome è scritto anche Vilma. Le fonti non indicano la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-ghini",
+   "bol-ghini-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "innocenti",
+  "nome": "Rina",
+  "cognome": "Innocenti",
+  "nascita": "1920-10-19",
+  "luogo": "Vicchio",
+  "regione": "Lazio",
+  "nataIn": "Toscana",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
+  "sintesi": "Staffetta dei carabinieri clandestini a Roma, trovava per loro cibo, soldi e abiti civili.",
+  "biografia": "Suo marito, il tenente dei carabinieri Genserico Fontana, sfuggì alla deportazione del 7 ottobre 1943 e passò alla clandestinità. Lei fece la staffetta tra lui e i sottufficiali del gruppo, che si riuniva in casa loro. Dopo l’arresto del marito, il 10 dicembre, cercò con Marcella Duce di comprare la fuga dei due ufficiali da un sottufficiale tedesco. Il 24 febbraio 1944, al momento della consegna, le due donne furono arrestate e messe in isolamento a Regina Coeli. Minacciata negli interrogatori, non parlò. Fontana fu ucciso alle Fosse Ardeatine il 24 marzo. Lei uscì il 4 aprile e continuò a lavorare per il Fronte.",
+  "nota": "Il catalogo ANPI la dice nata a Vicchio, il Bollettino ufficiale del 1956 la indica “da Roma”, classe 1920. Le fonti non danno la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-innocenti",
+   "part-duce",
+   "part-duce-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marx",
+  "nome": "Lily Elena",
+  "cognome": "Marx",
+  "nascita": "1912-02-03",
+  "morte": "1999-01-05",
+  "luogo": "Berlino",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte militare clandestino, Centro X",
+  "sintesi": "Berlinese, a Roma raccolse notizie per il “Bollettino Giallo”, foglio clandestino della Resistenza.",
+  "biografia": "Nata a Berlino in una famiglia ebraica, laureata in scienze sociali, viveva e lavorava a Roma. Le leggi razziali del 1938 la misero tra gli ebrei stranieri obbligati a lasciare l’Italia. Nel giugno 1940 le fu vietato di lavorare e un mese dopo la Questura ne perse le tracce. Dal settembre 1943 fu informatrice del Centro X e redattrice del “Bollettino Giallo”, che diffondeva notizie militari e politiche. Ricercata, sfuggì alla cattura e continuò fino al 4 giugno 1944. Nel dopoguerra fu giornalista e segretaria di redazione dell’“Espresso” fin dagli inizi.",
+  "nota": "Il Bollettino ufficiale conferma nascita, attività a Roma e medaglia; le notizie sul lavoro e sul “Bollettino Giallo” vengono dal solo catalogo ANPI.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-marx"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "noli",
+  "nome": "Felicita",
+  "cognome": "Noli",
+  "nascita": "1906-11-21",
+  "morte": "1944-08-08",
+  "luogo": "Campomorone",
+  "regione": "Liguria",
+  "attiva": "Valpolcevera, Genova",
+  "formazione": "III Brigata Liguria",
+  "battaglia": "Alice",
+  "sintesi": "Fermò un camion tedesco e chiese al capitano di non fare del male ai soldati italiani che portava via.",
+  "biografia": "A sedici anni cominciò a cucire borse in una ditta di Pontedecimo e ne diresse poi il reparto pelletteria. Nel 1943 fermò in strada un camion che portava via soldati italiani prigionieri. Fu arrestata una prima volta per aver gridato “Vigliacchi!” a un posto di blocco. Collaborò con i Gruppi di difesa della donna e nel gennaio 1944 entrò nella III Brigata Liguria: raccoglieva viveri, fondi, vestiti e medicine. Dopo la strage della Benedicta aiutò a seppellire gli uccisi. Nell’agosto 1944 fu presa, picchiata e interrogata; non parlò. Fu fucilata a Campomorone con altri cinque arrestati. Una brigata di donne prese il suo nome.",
+  "nota": "Il catalogo ANPI scrive in due punti 8 agosto 1945: è un errore, il Bollettino ufficiale dice 8 agosto 1944. L’opuscolo del Comune di Genova data la medaglia al 1989, ma fu concessa con decreto del 31 ottobre 1955.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-noli",
+   "part-noli-2",
+   "bol-noli-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pallavicini",
+  "nome": "Elvina",
+  "cognome": "Pallavicini",
+  "nascita": "1914-01-22",
+  "morte": "2004-08-29",
+  "luogo": "Genova",
+  "regione": "Lazio",
+  "nataIn": "Liguria",
+  "attiva": "Roma",
+  "formazione": "Collaborò con il Fronte militare clandestino",
+  "sintesi": "Mise il suo palazzo sul Quirinale a disposizione della Resistenza monarchica romana.",
+  "biografia": "Nata Medici del Vascello, dal 1940 era proprietaria di Palazzo Rospigliosi Pallavicini, sul colle del Quirinale. Durante l’occupazione tedesca di Roma il palazzo diventò un centro della Resistenza monarchica. Lei collaborò con il colonnello Giuseppe Cordero Lanza di Montezemolo, capo del Fronte militare clandestino, e fece da tramite tra i partigiani monarchici e gli Alleati. I tedeschi cercarono di catturarla: riuscì a sottrarsi e continuò le missioni fino alla liberazione della città, il 4 giugno 1944. La medaglia di bronzo fu pubblicata nel 1956.",
+  "nota": "Il catalogo ANPI scrive “alla memoria”, ma nel Bollettino ufficiale del 1956 la dicitura non compare e lei morì nel 2004. Nel Bollettino è indicata come Pallavicino Evelina nata Medici del Vascello.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-pallavicini",
+   "part-pallavicini-2",
+   "bol-pallavicini-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pezzoli",
+  "nome": "Bruna",
+  "cognome": "Pezzoli",
+  "nascita": "1923-05-17",
+  "morte": "2015-12-03",
+  "luogo": "Castenaso",
+  "regione": "Emilia-Romagna",
+  "attiva": "Bologna, Corticella e Porta Lame",
+  "formazione": "7ª brigata GAP Garibaldi Gianni",
+  "battaglia": "Lina",
+  "sintesi": "Nella battaglia di Porta Lame riempì i caricatori dei compagni e portò fuori i feriti.",
+  "biografia": "Lavorava la terra con la famiglia a Corticella, alla periferia di Bologna. Dopo l’8 settembre 1943 la casa colonica diventò una base della 7ª brigata GAP. Con la sorella Rina e altre ragazze formò Gruppi di difesa della donna, che raccoglievano medicinali e viveri. Nell’autunno 1944 le due sorelle furono assegnate alla base nell’ex macello comunale, vicino a Porta Lame. Il 7 novembre i nazifascisti la circondarono e lei restò dentro per tutta la battaglia. Al buio i partigiani uscirono lungo il canale, con l’acqua alla cintola, e Bruna sorresse i feriti. Tornò poi a Corticella e continuò fino alla Liberazione.",
+  "nota": "Il catalogo ANPI attribuisce a Bruna anche la stampa di volantini con macchina da scrivere e ciclostile; nella testimonianza della sorella è Rina a raccontarlo di sé, perciò nella biografia non se ne parla.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-pezzoli",
+   "part-pezzoli-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "prada",
+  "nome": "Rosetta",
+  "cognome": "Prada",
+  "nascita": "1923-11-29",
+  "luogo": "Misinto",
+  "regione": "Lombardia",
+  "attiva": "Milano",
+  "formazione": "Brigata Nemo",
+  "sintesi": "A vent’anni lavorò a Milano per una missione informativa in territorio occupato.",
+  "biografia": "Nata a Misinto, in Brianza, nel giugno 1944 entrò in contatto con una missione informativa che operava a Milano, nel territorio occupato dai tedeschi. Offrì la sua collaborazione e ricevette incarichi rischiosi, che svolse fino al maggio 1945. Il controspionaggio la cercava: riuscì a non farsi prendere e non interruppe il lavoro. Fece parte della Brigata Nemo. Nel Bollettino ufficiale del 1955, che pubblicò la medaglia di bronzo, è indicata come civile.",
+  "nota": "Le fonti non dicono quali incarichi ebbe. Il catalogo ANPI indica Saronno come luogo di morte, senza data. La motivazione parla di attività “per oltre un anno”, ma le date vanno da giugno 1944 a maggio 1945.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-prada"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "tedeschi",
+  "nome": "Argia",
+  "cognome": "Tedeschi",
+  "nascita": "1919-12-24",
+  "luogo": "Fidenza",
+  "regione": "Emilia-Romagna",
+  "attiva": "Provincia di Parma",
+  "formazione": "12ª Brigata Garibaldi “Ognibene”, Comando unico operativo",
+  "battaglia": "Bruna",
+  "sintesi": "Sotto il fuoco di un’autoblinda si caricò sulle spalle un compagno ferito e lo portò nei boschi.",
+  "biografia": "Nata a Fidenza, fu partigiana dal 1° aprile 1944 al 25 aprile 1945, nella 12ª Brigata Garibaldi “Ognibene” e presso il Comando unico operativo. Il 22 giugno 1944, al Ponte dei Lanzoni, durante uno scontro con forze tedesche più numerose, ebbe il compito di sgomberare i feriti. Ne stava spostando sei in un luogo meno esposto quando un’autoblinda aprì il fuoco. Uno dei feriti non poteva camminare: lo prese sulle spalle e lo portò nei boschi vicini, salvandogli la vita. Fu riconosciuta partigiana combattente.",
+  "nota": "Le fonti non indicano il mestiere né la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-tedeschi"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vittucci",
+  "nome": "Amelia",
+  "cognome": "Vittucci",
+  "nascita": "1907-06-18",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino di resistenza, Brigata Matteotti, Gruppo Vassalli",
+  "sintesi": "Fece parte di un gruppo che segnalava via radio al governo del Sud i movimenti delle truppe tedesche.",
+  "biografia": "Dal settembre 1943 lavorò a Roma nel gruppo clandestino guidato dal marito, il capitano Fabrizio Vassalli. Il gruppo raccoglieva dati sul traffico di truppe e mezzi tedeschi, che via radio arrivavano al governo del Sud. Il marito fu arrestato il 13 marzo 1944; anche lei fu presa e interrogata, e non rivelò nulla. Il tribunale tedesco li processò il 27 aprile e condannò a morte tutto il gruppo per spionaggio. Il 24 maggio Vassalli e gli altri uomini furono fucilati a Forte Bravetta. Lei, Bice Bertini e Iolanda Gatti furono risparmiate.",
+  "nota": "Il catalogo ANPI chiama il marito Bruno Vassalli, l’ANFIM Fabrizio. Per il catalogo furono arrestati tutti insieme il 13 marzo in via Margutta; per l’ANFIM lui fu preso in via del Babuino e lei più tardi; il Museo storico della Liberazione data l’arresto del gruppo al 13 gennaio. Il Bollettino ufficiale la dice graziata, il catalogo salvata dall’arrivo degli Alleati. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-vittucci",
+   "bol-vittucci-2",
+   "part-vittucci-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "del-rio",
+  "nome": "Francesca",
+  "cognome": "Del Rio",
+  "nascita": "1925-03-01",
+  "morte": "2008-11-30",
+  "luogo": "Bibbiano",
+  "regione": "Emilia-Romagna",
+  "attiva": "Val d’Enza, tra Bibbiano, San Polo e Ciano d’Enza",
+  "formazione": "144ª Brigata Garibaldi “Antonio Gramsci”",
+  "battaglia": "Mimma",
+  "sintesi": "Nel gennaio 1945 scappò dalla caserma tedesca di Ciano d’Enza calandosi lungo una grondaia.",
+  "biografia": "Il padre, antifascista, era stato picchiato dalle squadre fasciste quando lei aveva dieci anni. Entrò nella Resistenza come staffetta della 144ª Brigata Garibaldi: portava volantini e raccoglieva notizie sui movimenti delle truppe tedesche in Val d’Enza. L’11 dicembre 1944, dopo una delazione, fu arrestata e portata nella caserma di Ciano d’Enza. Fu torturata per settimane e non fece i nomi dei compagni. Il 9 gennaio 1945 uscì dal finestrino di una latrina, scalza nella neve, e tornò alla sua formazione. Prese la licenza media alle scuole serali. Il 7 febbraio 2007 raccontò la sua storia ai ragazzi della scuola media di Bibbiano. La medaglia arrivò nel 2021, dopo la sua morte.",
+  "nota": "L’ANPI di Reggio Emilia la dice nata a San Polo d’Enza; il catalogo nazionale e il Memoriale “Noi, partigiani” a Bibbiano. Il catalogo la vuole attiva dall’8 settembre 1943, l’ANPI di Reggio riporta un riconoscimento dall’11 dicembre 1944. La medaglia è del 10 marzo 2021 secondo l’ANPI di Reggio.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’oro al merito civile"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-del-rio",
+   "part-del-rio-2",
+   "part-del-rio-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barbiani",
+  "nome": "Anita Maria",
+  "cognome": "Barbiani",
+  "nascita": "1910-07-22",
+  "luogo": "Varese",
+  "regione": "Lazio",
+  "nataIn": "Lombardia",
+  "attiva": "Roma",
+  "formazione": "Banda Monte Sacro-Sant’Agnese",
+  "sintesi": "Fece parte di una banda armata a Roma e continuò anche dopo essere stata individuata.",
+  "biografia": "Nata a Varese, era a Roma durante l’occupazione tedesca. Dal 9 settembre 1943, il giorno dopo l’annuncio dell’armistizio, fino alla liberazione della città, il 4 giugno 1944, fece parte della banda Monte Sacro-Sant’Agnese, un gruppo armato del Fronte della Resistenza. Le furono affidate molte missioni operative. A un certo punto il nemico la individuò, ma lei continuò il lavoro clandestino. Il Bollettino ufficiale del Ministero della Difesa pubblicò la sua medaglia nel 1954, con la qualifica di patriota.",
+  "nota": "Le fonti non dicono quali missioni svolse, che mestiere faceva, né quando morì. Il Bollettino la chiama solo Anita.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’argento al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-barbiani"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "angelini",
+  "nome": "Carla",
+  "cognome": "Angelini",
+  "nascita": "1923-02-08",
+  "morte": "1995",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma, rione Salario",
+  "formazione": "GAP di Roma",
+  "sintesi": "Studentessa di medicina, fu detenuta in via Tasso e poi alle Mantellate, fino alla liberazione di Roma.",
+  "biografia": "Era al secondo anno di medicina alla Sapienza quando Roma fu occupata. Fece la staffetta nel rione Salario, dove trasportava armi e stampa clandestina, e lavorò per il servizio informazioni del Partito comunista, diretto da Luciano Lusana. Il 28 gennaio 1944 un uomo che si diceva collaboratore di Lusana le chiese notizie di Pietro Amendola. Lei capì la trappola e avvertì i genitori, che nascondevano alcuni giovani ricercati. Fu arrestata e chiusa per un mese in via Tasso. Minacciata di fucilazione, non parlò. Il 25 febbraio passò alle Mantellate, il reparto femminile di Regina Coeli, e ne uscì il 4 giugno. Dopo la guerra si laureò in medicina e si specializzò in neuropsichiatria.",
+  "nota": "Gli studi, la specializzazione e l’anno di morte si leggono solo nel catalogo ANPI, che la dice anche prima donna specializzata in neuropsichiatria: non c’è una seconda conferma.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-angelini",
+   "part-cannarsa"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "boetto-testori",
+  "nome": "Lucia",
+  "cognome": "Boetto Testori",
+  "nascita": "1920-12-15",
+  "morte": "2015",
+  "luogo": "Castelletto Stura",
+  "regione": "Piemonte",
+  "attiva": "Cuneese e Torino",
+  "formazione": "1° Gruppo Divisioni Alpine, formazioni autonome del maggiore Mauri",
+  "battaglia": "Bala, Bianca",
+  "sintesi": "In bicicletta portò, sotto il cappotto, la bandiera destinata ai partigiani del Nord.",
+  "biografia": "Figlia di un mugnaio, abitava a Cuneo. Dopo l’8 settembre 1943 partecipò all’organizzazione della Resistenza nel Cuneese con Renato Testori, sottotenente degli alpini. Diventò ufficiale di collegamento tra il Comitato di liberazione piemontese e le formazioni autonome del maggiore Mauri: faceva la spola con Torino per consegnare armi e documenti segreti. Dall’estate del 1944 tenne i contatti con la missione alleata del maggiore Temple, poi con quella del colonnello Stevens. Nel dopoguerra fece parte del consiglio dell’Associazione volontari della libertà e del comitato direttivo dell’Istituto storico della Resistenza di Torino, al quale donò carte sulle formazioni Mauri.",
+  "nota": "Morì a Torino il 23 ottobre 2015 secondo l’Istoreto, il 26 secondo il catalogo ANPI. La Stampa annunciò i funerali il 26. L’episodio della bandiera è nel catalogo ANPI.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-boetto-testori",
+   "part-boetto-testori-2",
+   "part-boetto-testori-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cardon",
+  "nome": "Jenny Pierina",
+  "cognome": "Cardon",
+  "nascita": "1917-03-11",
+  "morte": "1945-04-26",
+  "luogo": "Torre Pellice",
+  "regione": "Piemonte",
+  "attiva": "Val Pellice",
+  "formazione": "Brigata Val Pellice, V Divisione alpina Giustizia e Libertà",
+  "sintesi": "Portava un ordine ai partigiani dell’alta valle quando la colonna nemica in ritirata la fermò.",
+  "biografia": "Fu staffetta e portaordini in Val Pellice dal dicembre 1944, con la V Divisione alpina di Giustizia e Libertà. Il 26 aprile 1945 si offrì di portare un messaggio ai partigiani dell’alta valle al posto di un compagno: pensava che una donna avrebbe destato meno sospetti. La intercettò una colonna di tedeschi e fascisti che scendeva da Bobbio Pellice. La costrinsero a camminare in mezzo a loro come scudo umano. A Rio Cros i partigiani attaccarono la colonna e Jenny Cardon fu uccisa nello scontro. Aveva ventotto anni. Nello stesso giorno a Torre Pellice morirono tre civili. Il paese le ha dedicato una via.",
+  "nota": "Nella scheda anagrafica del catalogo ANPI la morte è al 23 aprile 1945 e la motivazione porta l’anno 1944; la biografia dello stesso catalogo, il Bollettino e l’Atlante delle stragi danno il 26 aprile 1945. Dol’s Magazine cita una proposta di medaglia che racconta i fatti in modo diverso: sarebbe stata lei a frapporsi ai nemici in fuga. Nel Bollettino figura con il cognome da sposata, Peyronel.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-cardon",
+   "bol-cardon-2",
+   "part-cardon-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cipparoli",
+  "nome": "Ester",
+  "cognome": "Cipparoli",
+  "nascita": "1921-10-21",
+  "luogo": "Alessandria",
+  "regione": "Piemonte",
+  "attiva": "Alessandria e Lager di Bolzano",
+  "formazione": "Comando 15ª Divisione Alessandria",
+  "battaglia": "Ester",
+  "sintesi": "Prima dell’arresto distrusse i messaggi e i cifrari della radio che parlava con gli Alleati.",
+  "biografia": "Entrò nella Resistenza ad Alessandria il 2 giugno 1944. Con il fratello organizzò un servizio radio per comunicare con le forze alleate. Quando capì che i nemici avevano individuato la postazione, non fuggì: restò a distruggere i messaggi e i cifrari. Fu arrestata e torturata per giorni, senza rivelare nulla sul gruppo di informatori. La mandarono nel Lager di Bolzano, dove ebbe la matricola 4704 e fu assegnata al blocco F. Era sorvegliata in modo particolare, ma entrò nel comitato segreto del campo e aiutò gli altri reclusi. Ebbe la medaglia con un decreto del 15 maggio 1979.",
+  "nota": "Il catalogo ANPI scrive che distrusse “messaggi e circolari”, il Bollettino ufficiale “messaggi e cifrari”. Il libro di Venegoni registra nome, matricola e blocco, senza data né luogo di nascita. Non è nota la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-cipparoli",
+   "part-cipparoli-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dao",
+  "nome": "Anna Maria",
+  "cognome": "Dao",
+  "nascita": "1876-08-25",
+  "morte": "1944-08-28",
+  "luogo": "Elva",
+  "regione": "Piemonte",
+  "attiva": "Stroppo, Val Maira",
+  "formazione": "11ª Divisione Garibaldi, 104ª Brigata “Carlo Fissore”",
+  "battaglia": "Maria",
+  "sintesi": "Dall’ufficio postale di Stroppo intercettava le comunicazioni tedesche e avvertiva i partigiani.",
+  "biografia": "Era la ricevitrice postale di Stroppo, in Val Maira. Dall’aprile del 1944, quando i partigiani occuparono la valle, usò il suo posto per segnalare i movimenti dei nemici. Aiutava i giovani telefonisti partigiani e trasmetteva di persona le notizie ai comandi. Il 25 agosto 1944, giorno in cui compiva 68 anni, i tedeschi attaccarono la valle in forze. Per quattro giorni e quattro notti restò all’ufficio a comunicare la loro avanzata, e le formazioni poterono ripiegare. Le consigliarono di andarsene e rifiutò. Fu sorpresa al lavoro e uccisa il 28 agosto, dopo un giudizio sommario. Il 25 aprile 2025 il paese l’ha ricordata a Paschero di Stroppo.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-dao",
+   "part-dao-2",
+   "bol-dao-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ferrato-bellero",
+  "nome": "Ebba Olga",
+  "cognome": "Ferrato Bellero",
+  "nascita": "1902-06-18",
+  "luogo": "Torino",
+  "regione": "Piemonte",
+  "attiva": "San Damiano d’Asti e Cisterna d’Asti",
+  "formazione": "VI Divisione alpina Asti",
+  "battaglia": "La Grisa",
+  "sintesi": "Nel combattimento di Bricco Gallo portò munizioni in prima linea e medicò il figlio ferito.",
+  "biografia": "Con il marito Francesco Bellero, detto “il Gris”, e i tre figli Vincenzo, Chiaffredo e Augusto prese parte alla nascita del gruppo partigiano di San Damiano d’Asti, che poi diventò la 21ª Brigata. In casa nascondeva e curava i partigiani feriti. Nel novembre 1944, durante un attacco nemico a Bricco Gallo, andò in prima linea a rifornire di munizioni i combattenti. Uno dei figli cadde ferito gravemente: lo medicò, lo fece portare al sicuro e tornò al suo posto fino al termine dello scontro. La qualifica di partigiana le fu riconosciuta dal 10 maggio 1944 all’8 giugno 1945.",
+  "nota": "Il catalogo ANPI la dice nata a San Damiano d’Asti; l’Istoreto e il Bollettino ufficiale a Torino. Il combattimento è datato 11 novembre 1944 nella motivazione della medaglia, 14 novembre nella biografia del catalogo e in Strade delle memorie partigiane. Nel Bollettino figura come Ebba Bellero. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-ferrato-bellero",
+   "bol-ferrato-bellero-2",
+   "part-ferrato-bellero-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "giovara",
+  "nome": "Antonia",
+  "cognome": "Giovara",
+  "nascita": "1899-05-05",
+  "luogo": "San Damiano d’Asti",
+  "regione": "Piemonte",
+  "attiva": "Torino",
+  "formazione": "Comitato militare regionale piemontese",
+  "sintesi": "Ferita in un attentato, passò tre mesi in ospedale e poi riprese a nascondere partigiani.",
+  "biografia": "Abitava a Torino, in piazza Statuto. Dal settembre 1943 fu addetta ai collegamenti del Comitato militare regionale piemontese. In casa ospitava partigiani e nascondeva armi e documenti; raccoglieva anche informazioni per la Resistenza. Rischiò più volte l’arresto. Un attentato organizzato dai nazifascisti la ferì gravemente e la tenne tre mesi in ospedale. Era ancora convalescente quando ricominciò, e continuò fino alla liberazione di Torino. Nella banca dati del partigianato piemontese risulta con la qualifica di invalida. La sua medaglia fu pubblicata nel Bollettino ufficiale già nel 1946.",
+  "nota": "Nel Bollettino e nella banca dati dell’Istoreto figura anche con il cognome Bellone. Le fonti non dicono la data dell’attentato, il mestiere né l’anno di morte. L’indirizzo di piazza Statuto è quello registrato nella scheda dell’Istoreto.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-giovara",
+   "bol-giovara-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "malaguti",
+  "nome": "Carolina",
+  "cognome": "Malaguti",
+  "nascita": "1924-04-12",
+  "luogo": "Argelato",
+  "regione": "Emilia-Romagna",
+  "attiva": "Argelato, Castel Maggiore e Bologna",
+  "formazione": "7ª Brigata GAP Garibaldi “Gianni”",
+  "battaglia": "Prima",
+  "sintesi": "Contadina di Argelato, combatté a Porta Lame con il fratello Carlo, comandante partigiano.",
+  "biografia": "Aveva la licenza elementare e lavorava la terra ad Argelato. Nel novembre 1943 entrò nella 7ª Brigata GAP, attiva nella pianura a nord di Bologna. Anche il padre e il fratello erano partigiani. Agì tra Argelato e Castel Maggiore e prese parte alle principali operazioni della brigata, anche se era sospettata. Il 7 novembre 1944 era a Bologna nella battaglia di Porta Lame. Tre giorni dopo il fratello Carlo, comandante di battaglione, fu ucciso in uno scontro in via Croce Coperta. Lei continuò fino alla Liberazione. Fu riconosciuta partigiana con il grado di sottotenente.",
+  "nota": "Il catalogo ANPI indica la morte a Praga il 14 aprile 1954, ma con un punto interrogativo; il sito del Comune di Bologna non riporta la data.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-malaguti"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "massucci-blundo",
+  "nome": "Valeria",
+  "cognome": "Massucci Blundo",
+  "nascita": "1916",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
+  "sintesi": "Di notte stampava documenti falsi nella tipografia del padre, in via Capo d’Africa 54.",
+  "biografia": "Dopo la deportazione dei carabinieri romani, il 7 ottobre 1943, aiutò quelli sfuggiti alla cattura: trovava rifugi, vestiti e armi. Il marito, il capitano Carmelo Blundo, era nella Banda Caruso, l’organizzazione clandestina dei carabinieri. Lei stampava documenti falsi. Il 27 ottobre le SS entrarono in casa sua, trovarono armi e due carabinieri nascosti e rimasero due giorni. Subì interrogatori, minacce e maltrattamenti, ma riuscì ad avvertire il marito di non tornare. Le ordinarono di presentarsi in via Tasso: fuggì, si nascose in un convento e poi da amici, e riprese il lavoro. Nella notte del 1° giugno 1944 stampò con il padre duemila tesserini di riconoscimento.",
+  "nota": "Il catalogo ANPI scrive che la medaglia è alla memoria; il Bollettino del 1952 non lo dice. Il racconto della tipografia e della perquisizione viene dal catalogo ANPI, il Bollettino conferma la cellula clandestina, gli interrogatori e la fuga. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-massucci-blundo"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "novaro",
+  "nome": "Bianca",
+  "cognome": "Novaro",
+  "nascita": "1923-12-28",
+  "luogo": "Imperia",
+  "regione": "Liguria",
+  "attiva": "Imperia e Montalto Ligure",
+  "formazione": "Comando operativo I Zona Liguria",
+  "battaglia": "Rossana",
+  "sintesi": "Nascose i comandanti partigiani in una cisterna e ne coprì l’ingresso con dei sacchi.",
+  "biografia": "Nell’estate del 1944 partecipò con altre donne alla costituzione dei Gruppi di difesa della donna di Imperia. Lavorò poi come addetta al Comando operativo della I Zona Liguria. Il 3 gennaio 1945 era in una casa colonica nella zona di Montalto Ligure, dove i comandanti partigiani tenevano una riunione, quando arrivarono i nemici in rastrellamento. Fece nascondere i comandanti in una cisterna e rimase sul posto ad aspettare i soldati, per proteggere i compagni con la sua presenza. La medaglia le fu concessa con un decreto del 29 agosto 1986.",
+  "nota": "Il catalogo ANPI scrive che la medaglia è alla memoria; il Bollettino ufficiale non lo dice. La data di morte non è indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-novaro"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pasi",
+  "nome": "Ada",
+  "cognome": "Pasi",
+  "nascita": "1917-07-26",
+  "morte": "2004",
+  "luogo": "Bagnacavallo",
+  "regione": "Emilia-Romagna",
+  "attiva": "Bologna",
+  "formazione": "7ª Brigata GAP Garibaldi “Gianni”",
+  "sintesi": "Curò i feriti di Porta Lame in un ospedale partigiano nascosto in una villetta di Bologna.",
+  "biografia": "Aveva la terza elementare e faceva l’operaia a Bologna. Con il marito, Costante Ricci, raccoglieva viveri e indumenti per i partigiani. Lui fu arrestato nel giugno 1944 e fucilato il 29 luglio. Lei fece la staffetta verso Ravenna e Modena, poi lavorò nel piccolo ospedale clandestino di via Andrea Costa, dove furono ricoverati i feriti delle battaglie di Porta Lame e della Bolognina. In dicembre, dopo una delazione, i fascisti fecero irruzione. Pasi scappò calandosi da una grondaia, ma il 16 fu presa. In carcere subì torture e due finte impiccagioni; si finse demente e non disse nulla. Uscì il 14 marzo 1945. Nel 2023 Bagnacavallo le ha dedicato un’area verde a Villanova.",
+  "nota": "L’irruzione nell’ospedale è del 9 dicembre 1944 secondo il catalogo ANPI, del 13 dicembre secondo i Comuni di Bologna e di Bagnacavallo. Il comunicato di Bagnacavallo parla di medaglia al valor civile: le altre fonti dicono al valor militare.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-pasi",
+   "part-pasi-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pianella",
+  "nome": "Matilde",
+  "cognome": "Pianella",
+  "nascita": "1906-03-10",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Comando del Fronte clandestino di resistenza",
+  "sintesi": "Sfuggì alla cattura che le avevano preparato e riprese le missioni nella Roma occupata.",
+  "biografia": "Romana, dal 15 ottobre 1943 fece parte dell’organizzazione clandestina che faceva capo al Comando del Fronte clandestino di resistenza. Aveva la qualifica di gregaria. Le polizie tedesca e fascista la cercavano e le prepararono una cattura, ma riuscì a sottrarsi. Continuò a lavorare in clandestinità e portò a termine numerose missioni, fino alla liberazione di Roma, il 4 giugno 1944. Passarono quasi quarant’anni prima del riconoscimento: la medaglia le fu concessa con un decreto del presidente della Repubblica del 30 aprile 1982.",
+  "nota": "Le fonti non dicono quali missioni svolse, che mestiere faceva, né quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-pianella"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rijavec",
+  "nome": "Vida Maria",
+  "cognome": "Rijavec",
+  "nascita": "1912-12-06",
+  "luogo": "Montespino, oggi Dornberk",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
+  "sintesi": "Dopo l’arresto del marito, il generale Caruso, proseguì il lavoro clandestino a Roma.",
+  "biografia": "Era nata a Montespino, un paese allora in provincia di Gorizia e oggi in Slovenia. A Roma, dal 9 settembre 1943, lavorò nella Resistenza con il marito, il generale Filippo Caruso, comandante del Fronte clandestino di resistenza dei carabinieri. Insieme cercarono di rafforzare i gruppi clandestini, sotto la sorveglianza delle polizie tedesca e fascista. Quando il marito fu arrestato, lei andò avanti nonostante le persecuzioni, fino alla liberazione della città, il 4 giugno 1944. Il Bollettino ufficiale del Ministero della Difesa pubblicò la sua medaglia nel 1952.",
+  "nota": "Le fonti non dicono quali incarichi ebbe, né quando morì. Nel Bollettino figura come Rijavec in Caruso.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-rijavec"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "vacchi",
+  "nome": "Natalina",
+  "cognome": "Vacchi",
+  "nascita": "1914-05-20",
+  "morte": "1944-08-25",
+  "luogo": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "attiva": "Ravenna",
+  "formazione": "28ª Brigata Garibaldi “Mario Gordini”, distaccamento “Terzo Lori”",
+  "battaglia": "Lina, La Bionda",
+  "sintesi": "Operaia della Callegari, guidò le proteste in fabbrica e gli scioperi di Ravenna del 1944.",
+  "biografia": "Fu sarta, poi operaia alla Callegari di Ravenna. Nel 1942 si iscrisse al Partito comunista clandestino. L’8 settembre 1943, dopo un comizio di Arrigo Boldrini, il comandante “Bulow”, lo portò via in bicicletta per sottrarlo all’arresto. Contribuì agli scioperi di Ravenna tra marzo e maggio del 1944. Fece la staffetta e diresse il servizio sanitario del distaccamento “Terzo Lori”. In agosto fu arrestata, su denuncia del capo del personale della fabbrica, dopo l’uccisione di un fascista da parte del gappista Umberto Ricci. La condannarono per rappresaglia. Fu impiccata con Ricci al Ponte degli Allocchi, dopo la fucilazione di altri dieci prigionieri. Oggi è il Ponte dei Martiri.",
+  "nota": "L’esecuzione è del 25 agosto 1944 secondo il catalogo ANPI e la motivazione della medaglia; la Regione e la Fondazione Altobelli scrivono 24 agosto. L’arresto è del 24 agosto per il catalogo, del 18 per la Fondazione Altobelli.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-vacchi",
+   "part-vacchi-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "guarnieri-calo-carducci",
+  "nome": "Rosa",
+  "cognome": "Guarnieri Calò Carducci",
+  "morte": "1943-10-07",
+  "luogo": "Castel del Piano",
+  "regione": "Lazio",
+  "nataIn": "Toscana",
+  "attiva": "Roma",
+  "sintesi": "Fermò sulla porta di casa, a Roma, gli uomini che cercavano suo figlio.",
+  "biografia": "Nata Tiberi, si trasferì a Roma dopo il matrimonio. Era casalinga e abitava in viale delle Milizie 72. La mattina del 7 ottobre 1943 militi fascisti e uomini della Polizia dell’Africa italiana perquisirono le case della zona, in cerca di chi si sottraeva al lavoro obbligatorio. Rosa Guarnieri si oppose all’ingresso nel suo appartamento. Il figlio, nascosto in un armadio, ebbe così il tempo di scappare con altri giovani che aveva con sé. Lei fu uccisa con un colpo d’arma da fuoco. Nel dopoguerra Roma le intitolò la via che portava il nome di Rosa Maltoni Mussolini. Anche Castel del Piano le dedicò una piazza.",
+  "nota": "La data di nascita non è indicata dalle fonti lette. Il catalogo ANPI parla di medaglia d’oro al merito civile, l’Atlante delle stragi di medaglia d’oro al valor civile, attribuita il 3 gennaio 1947. La motivazione parla di più colpi di pistola e di moschetto, le due ricostruzioni di un solo colpo di moschetto.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’oro al merito civile"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-guarnieri-calo-carducci",
+   "part-guarnieri-calo-carducci-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bertini",
+  "nome": "Bice",
+  "cognome": "Bertini",
+  "nascita": "1916-03-06",
+  "luogo": "Castelnuovo Val di Cecina",
+  "regione": "Lazio",
+  "nataIn": "Toscana",
+  "attiva": "Roma",
+  "formazione": "Fronte militare clandestino",
+  "sintesi": "Prima dell’arresto riuscì a nascondere alcuni documenti importanti.",
+  "biografia": "Entrò nel Fronte militare clandestino di Roma nel settembre 1943. Per cinque mesi si occupò di informazioni e controspionaggio, e andò a raccogliere notizie in zone pericolose. Quando la arrestarono aveva già nascosto documenti importanti. Durante gli interrogatori diede notizie false, per sviare le ricerche. Fu condannata a morte. Le offrirono la libertà immediata in cambio del nome dei capi e lei rifiutò. Uscì dal carcere con l’arrivo delle truppe alleate a Roma, nel giugno 1944.",
+  "nota": "Le fonti lette non dicono che lavoro facesse, in quale carcere fu detenuta, né che cosa fece dopo la guerra. Il catalogo ANPI ne data l’attività dal 20 settembre 1943, la motivazione dal 4 ottobre 1943. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’argento al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-bertini"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "barbero",
+  "nome": "Anna Rosalia",
+  "cognome": "Barbero",
+  "nascita": "1924-07-12",
+  "morte": "2008",
+  "luogo": "Morozzo",
+  "regione": "Piemonte",
+  "attiva": "Cuneo, Boves, Valle Stura e Valle Grana",
+  "formazione": "1ª Divisione Giustizia e Libertà",
+  "battaglia": "Anita",
+  "sintesi": "Sarta, portò esplosivo e informazioni tra Cuneo e i partigiani in montagna.",
+  "biografia": "Faceva la sarta e abitava a Cuneo. Dopo l’8 settembre 1943 seguì in montagna il fratello Carlo e aderì alle formazioni di Giustizia e Libertà. Come staffetta collegò la pianura, la città e la montagna: portava informazioni, indumenti, cibo e anche esplosivo, prima verso Boves, poi in Valle Stura e in Valle Grana. Catturata dall’Ufficio politico investigativo di Cuneo, fu torturata e non parlò. Condannata a morte, si salvò grazie a uno scambio di prigionieri. Il 28 aprile 1945 era nei combattimenti per liberare Cuneo, in cui il fratello morì. Nel dopoguerra testimoniò nel processo per l’uccisione di Duccio Galimberti.",
+  "nota": "Il catalogo ANPI dice la medaglia “alla memoria”, ma il Bollettino del 1971 non lo scrive e lei morì nel 2008.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-barbero",
+   "bol-barbero-2",
+   "part-barbero-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "borghigiani",
+  "nome": "Aida",
+  "cognome": "Borghigiani",
+  "nascita": "1913-03-21",
+  "morte": "1996",
+  "luogo": "Massa Marittima",
+  "regione": "Toscana",
+  "attiva": "Niccioleta e Massa Marittima",
+  "formazione": "“Camicia rossa”",
+  "sintesi": "Attraversò il bosco e il fronte per avvisare le famiglie di 26 ostaggi.",
+  "biografia": "Figlia di un minatore, lavorò in un emporio, poi alla foresteria della miniera di Niccioleta. Il 22 giugno 1944, pochi giorni dopo la strage di 83 minatori, 26 uomini rastrellati a Massa Marittima furono chiusi nella caserma del villaggio, senza cibo. Con la vicina Reanda Basarri preparò loro un pasto. Partì poi da sola attraverso il bosco e raggiunse Massa Marittima, dove chiese aiuto per farli liberare. Al ritorno una scheggia di granata la ferì gravemente a una gamba. Restò sei mesi in ospedale. Nel dopoguerra fu riconosciuta partigiana combattente. La medaglia arrivò nel 1967.",
+  "nota": "Il catalogo ANPI ipotizza che fu ferita nella notte tra il 12 e il 13 giugno 1944. Lei stessa, in una dichiarazione del 1978, indicò il 24 giugno; la motivazione porta la data del 26 giugno. La Nazione scrive in un punto medaglia d’argento: fu proposta per l’argento e ricevette il bronzo.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "toscana-plurale",
+   "part-borghigiani-2",
+   "bol-borghigiani-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "carletti-jolanda",
+  "nome": "Jolanda",
+  "cognome": "Carletti",
+  "nascita": "1902-02-25",
+  "morte": "1983-07-11",
+  "luogo": "Larnaca (Cipro)",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Fronte clandestino della Resistenza",
+  "sintesi": "Nel 1945 pubblicò come Jo’ Di Benigno un diario della Roma del 1943-1944.",
+  "biografia": "Scrittrice, pubblicò con lo pseudonimo Jo’ Di Benigno. Nel 1943 aveva contatti frequenti con il Ministero della Guerra e con il ministro Antonio Sorice, di cui fu assistente. Prese parte ai tentativi di rovesciare il regime. Dopo l’armistizio operò a Roma con il Fronte clandestino della Resistenza e portò a termine missioni fino al giugno 1944. L’anno dopo uscì il suo “Occasioni mancate. Roma in un diario segreto 1943-1944”, che descrive anche lo spionaggio fascista dentro il ministero. Lo storico Piero Pieri lo citò tra le memorie utili sul 25 luglio e sull’8 settembre. Dal 1945 al 1949 fu vicepresidente della FIDAPA, la federazione delle donne nelle arti, professioni e affari.",
+  "nota": "Il catalogo ANPI la dice impiegata al ministero e assistente di Sorice. Pieri parla solo di contatti frequenti con il ministero e con il ministro.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-carletti-jolanda",
+   "bol-carletti-jolanda-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "coppa",
+  "nome": "Maddalena",
+  "cognome": "Coppa",
+  "nascita": "1911-01-28",
+  "luogo": "Casale Monferrato",
+  "regione": "Piemonte",
+  "attiva": "Monferrato e alto Varesotto",
+  "formazione": "79ª Brigata Garibaldi, poi 10ª Divisione Garibaldi",
+  "battaglia": "Porta Pia Vanda",
+  "sintesi": "Dopo la fucilazione del marito tornò nel Monferrato e continuò a combattere.",
+  "biografia": "Casalinga, dopo l’8 settembre 1943 fornì armi ai partigiani insieme al marito Pietro Pagliolico, falegname e comandante di una formazione. Tra novembre e dicembre fu incarcerata per una settimana. Nel gennaio 1944 Pagliolico passò nell’alto Varesotto. Fu preso in casa a Cugliate e fucilato l’8 marzo. Lei cambiò zona e fece la staffetta. Tornata nel Monferrato, combatté nella 79ª Brigata Garibaldi. Nel settembre 1944 fu ferita a una gamba, ma rimase sul posto con i compagni. L’8 gennaio 1946 prese la parola davanti alla Corte d’assise nel processo per l’uccisione del marito.",
+  "nota": "Nacque a Casale Popolo, frazione di Casale Monferrato. La motivazione della medaglia dice il marito ucciso dai tedeschi. L’Atlante delle stragi e il catalogo ANPI attribuiscono la fucilazione alla Guardia nazionale repubblicana. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-coppa",
+   "part-coppa-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "frazzoni",
+  "nome": "Ena",
+  "cognome": "Frazzoni",
+  "nascita": "1917-12-13",
+  "morte": "1975",
+  "luogo": "Bologna",
+  "regione": "Emilia-Romagna",
+  "attiva": "Bologna",
+  "formazione": "CUMER, Comando unico militare Emilia-Romagna",
+  "battaglia": "Nicoletta",
+  "sintesi": "La sede del comando partigiano dell’Emilia-Romagna era in casa sua, a Bologna.",
+  "biografia": "Laureata in lingua e letteratura inglese, insegnava. Dopo il 25 luglio 1943, sfollata a Funo di Argelato, tentò di organizzare una manifestazione di donne per la fine della guerra. Dopo l’8 settembre entrò nell’ufficio organizzazione del comando militare partigiano, che nel giugno 1944 diventò il CUMER, guidato da Ilio Barontini. Ne fu la responsabile di segreteria e curò la rete delle staffette. Andò anche in missione fuori città per riallacciare i collegamenti interrotti dagli arresti. Fu riconosciuta partigiana con il grado di capitano. Nel 1963 fu tra i fondatori della Deputazione per la storia della Resistenza in Emilia-Romagna. Nel 1972 pubblicò “Note di vita partigiana a Bologna”.",
+  "nota": "Morì nel novembre 1975 secondo il catalogo ANPI, che non dà il giorno. La scheda di Storia e Memoria di Bologna non indica la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-frazzoni",
+   "bol-frazzoni-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gottardo",
+  "nome": "Anna",
+  "cognome": "Gottardo",
+  "nascita": "1916-04-15",
+  "luogo": "Cividale del Friuli",
+  "regione": "Lazio",
+  "nataIn": "Friuli-Venezia Giulia",
+  "attiva": "Roma",
+  "sintesi": "Ricercata a Roma dalle polizie civili e militari, sfuggì alla cattura.",
+  "biografia": "Friulana, nei nove mesi dell’occupazione tedesca di Roma collaborò con il fronte della Resistenza. La sua attività è registrata dal settembre 1943 al 4 giugno 1944, giorno dell’arrivo degli Alleati. Il nemico aveva preparato la sua cattura, ma lei riuscì a sottrarsi. Anche se le polizie civili e militari continuavano a cercarla, non interruppe il lavoro clandestino e portò a termine le missioni che le erano affidate. La medaglia fu pubblicata nel 1954. Il Bollettino del Ministero della Difesa la indica come “civile”.",
+  "nota": "Le fonti lette non dicono quali missioni svolse, che mestiere faceva, né che cosa fece dopo la guerra. Il catalogo ANPI indica come formazione “Isolato (Filippo)”, senza spiegazioni. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-gottardo"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "manfredi",
+  "nome": "Rosetta",
+  "cognome": "Manfredi",
+  "nascita": "1909-05-14",
+  "luogo": "Parma",
+  "regione": "Emilia-Romagna",
+  "attiva": "Appennino parmense",
+  "formazione": "31ª Brigata Garibaldi “Copelli”",
+  "battaglia": "Rosetta",
+  "sintesi": "Portò a spalla due partigiani feriti, di rifugio in rifugio, per un mese.",
+  "biografia": "Fu infermiera della 31ª Brigata Garibaldi “Copelli”, che combatteva sull’Appennino parmense. Dal maggio 1944 alla Liberazione seguì i partigiani nei combattimenti e curò i feriti. Durante un vasto rastrellamento le furono affidati due uomini feriti. Per un mese li guidò e li curò fra boschi e casolari. Per sottrarli agli inseguimenti li trasportò a spalla da un rifugio all’altro. Una fotografia conservata dall’Istituto storico di Parma la mostra in prima fila accanto all’infermiere Angelo Anversa. Fu riconosciuta partigiana combattente.",
+  "nota": "Catalogo ANPI e Istituto storico di Parma la registrano partigiana dal 1° ottobre 1943. La motivazione della medaglia parte dal 19 maggio 1944. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-manfredi",
+   "bol-manfredi-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "menozzi",
+  "nome": "Antonietta",
+  "cognome": "Menozzi",
+  "nascita": "1922-11-03",
+  "luogo": "Carpi",
+  "regione": "Emilia-Romagna",
+  "attiva": "Budrione di Carpi, Rovereto di Novi e Modenese",
+  "formazione": "GAP, Brigata Dimes",
+  "battaglia": "Lina, detta Bionda",
+  "sintesi": "Bracciante e mondina, fece la staffetta dei GAP nella Brigata Dimes.",
+  "biografia": "Nacque a Budrione, in una famiglia di braccianti. Frequentò la scuola fino alla quinta elementare, poi lavorò nei campi e come mondina. Dopo l’8 settembre 1943 diede abiti civili ai soldati sbandati che si rifugiavano in campagna. Dall’aprile 1944 fu staffetta dei GAP nella Brigata Dimes. Portò a termine missioni come volontaria, assistette i feriti e prese le armi negli scontri di Rovereto di Novi e di Budrione. Il suo nome di battaglia era “Lina”, ma la chiamavano più spesso “Bionda”. Nel dopoguerra lavorò come cuoca e bidella.",
+  "nota": "Il catalogo ANPI dice la medaglia “alla memoria”, il Bollettino del 1948 no: lei visse e lavorò nel dopoguerra. Il Bollettino stampa per errore il cognome “Renozzi”. La motivazione indica l’Appennino modenese, ma i luoghi che nomina sono in pianura. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-menozzi",
+   "bol-menozzi-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "odone",
+  "nome": "Mariolina",
+  "cognome": "Odone",
+  "nascita": "1923-08-12",
+  "luogo": "Alessandria",
+  "regione": "Lazio",
+  "nataIn": "Piemonte",
+  "attiva": "Roma",
+  "formazione": "Fronte militare clandestino, comando",
+  "sintesi": "Continuò il lavoro clandestino a Roma anche dopo l’arresto del padre generale.",
+  "biografia": "Il padre, il generale Angelo Odone, era capo di stato maggiore del Fronte clandestino della Resistenza a Roma. Lei, ventenne, lavorò come addetta al comando della stessa organizzazione. Contribuì a organizzare la rete clandestina e portò a termine diverse missioni operative. Quando il padre fu arrestato non lasciò l’incarico e aumentò la sua attività. La sua partecipazione è riconosciuta dal 18 dicembre 1943 al 5 giugno 1944, il giorno dopo la liberazione della città. La medaglia fu pubblicata nel 1954.",
+  "nota": "Le fonti lette non dicono quali missioni svolse, né che cosa fece dopo la guerra. La motivazione fa partire la sua attività dal 9 settembre 1943, il catalogo ANPI dal 18 dicembre 1943. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-odone"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pergamo",
+  "nome": "Teresa",
+  "cognome": "Pergamo",
+  "nascita": "1920",
+  "luogo": "Napoli",
+  "regione": "Lazio",
+  "nataIn": "Campania",
+  "attiva": "Roma",
+  "sintesi": "Teneva i collegamenti fra i partigiani di Roma durante il coprifuoco.",
+  "biografia": "Nel settembre 1943 lasciò la casa e la famiglia per unirsi ai partigiani. A Roma fece la staffetta. Si offrì per i compiti più rischiosi e per i collegamenti nelle ore del coprifuoco, che resero possibili alcune azioni di sabotaggio. Fu catturata per una delazione. Durante gli interrogatori subì torture e non rivelò nulla sui compagni. Le violenze la lasciarono invalida. Fu riconosciuta partigiana combattente. La medaglia le fu conferita con un decreto del 1° dicembre 1948.",
+  "nota": "Le fonti lette non indicano il giorno di nascita, la formazione, il mestiere, né che cosa fece dopo la guerra. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-pergamo"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piazza",
+  "nome": "Concetta",
+  "cognome": "Piazza",
+  "nascita": "1910-11-19",
+  "luogo": "Delia",
+  "regione": "Lazio",
+  "nataIn": "Sicilia",
+  "attiva": "Montecelio (oggi Guidonia Montecelio) e Roma",
+  "formazione": "Banda Ferraris",
+  "sintesi": "Ostetrica di Montecelio, nascose una quarantina di prigionieri alleati in fuga.",
+  "biografia": "Lasciò la Sicilia per studiare a Roma e diventò ostetrica a Montecelio. Dall’ottobre 1943 trovò nascondigli e assistenza per una quarantina di prigionieri alleati, fuggiti dai campi e dispersi nelle campagne del paese. Era in contatto con la banda di Pierino Ferraris. Nella notte del 28 gennaio 1944 le SS la arrestarono dopo una delazione e la portarono in via Tasso. Subì percosse e torture e non rivelò nulla. Mentre era in carcere la Confederazione fascista dei professionisti la sostituì, perché mancava dal servizio da oltre quindici giorni. Fu liberata con l’arrivo degli Alleati. La sezione ANPI di Guidonia Montecelio porta il suo nome.",
+  "nota": "Oltre il Ponte la dice detenuta in via Tasso fino al giugno 1944 e riconosciuta partigiana “isolata”. Per il catalogo ANPI passò il 27 febbraio a Regina Coeli, poi all’infermeria delle Mantellate, e apparteneva alla Banda Ferraris. I prigionieri aiutati sono 40 nella motivazione, 41 nel catalogo. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-piazza",
+   "part-piazza-2",
+   "bol-piazza-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "ronchi",
+  "nome": "Teresa",
+  "cognome": "Ronchi",
+  "nascita": "1927-08-25",
+  "morte": "2016",
+  "luogo": "Castel San Pietro Terme",
+  "regione": "Emilia-Romagna",
+  "attiva": "Castel San Pietro Terme, Sassoleone e Bologna",
+  "formazione": "Battaglione Avoni, 66ª Brigata Garibaldi Jacchia",
+  "sintesi": "Studentessa, sottrasse il tritolo messo dai tedeschi sotto il ponte del paese.",
+  "biografia": "Era studentessa quando cominciò a lavorare per la Resistenza con il fratello Geremia. Sapeva il tedesco e raccolse notizie dagli ufficiali che si erano installati nella casa del padre. Con una sporta e una bicicletta portò armi in montagna, un po’ per giorno. Tolse il tritolo che i tedeschi avevano messo sotto il ponte di Castel San Pietro. Fermata da una pattuglia mentre portava un messaggio al comando di Bologna, lo inghiottì e proseguì a piedi per venti chilometri. Nell’aprile 1945 raggiunse con Wilma Limacci il comando dell’VIII Armata alleata. Guidò poi le truppe polacche fino a Bologna.",
+  "nota": "Storia e Memoria di Bologna attribuisce la medaglia agli Alleati, ma è pubblicata nel Bollettino del Ministero della Difesa. Il riconoscimento da partigiana finisce il 17 aprile 1945 per la scheda bolognese, il 21 aprile per il catalogo ANPI.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-ronchi",
+   "bol-ronchi-2",
+   "bol-ronchi-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valerio",
+  "nome": "Ada",
+  "cognome": "Valerio",
+  "nascita": "1904-05-04",
+  "luogo": "Milano",
+  "regione": "Emilia-Romagna",
+  "nataIn": "Lombardia",
+  "attiva": "Parmense, con missioni verso la Svizzera",
+  "formazione": "3ª Brigata Julia",
+  "battaglia": "Nora",
+  "sintesi": "Portò in salvo una compagna ferita sotto il fuoco tedesco a Tizzano.",
+  "biografia": "Fu staffetta della 3ª Brigata Julia, che operava nel Parmense. Teneva i collegamenti fra il Comitato di liberazione e la Svizzera e svolse numerose missioni nel territorio controllato dai tedeschi. Il 30 ottobre 1944, a Tizzano, una pattuglia tedesca aprì il fuoco. Una compagna rimase ferita gravemente. Ada Valerio si fermò a raccoglierla e si nascose con lei per diverse ore, mentre i soldati le cercavano. Poi, dopo un lungo cammino, la portò nelle linee partigiane. Fu riconosciuta partigiana combattente. La medaglia le fu conferita con un decreto del 16 gennaio 1957.",
+  "nota": "Il catalogo ANPI la dice nata il 4 maggio 1904 e partigiana dal 1° aprile 1944. L’Istituto storico di Parma indica il 9 maggio 1904 e il 9 ottobre 1943. Il catalogo dice la medaglia “alla memoria”, il Bollettino del 1957 no. Le fonti che abbiamo letto non dicono quando morì.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-valerio",
+   "bol-valerio-2",
+   "bol-valerio-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "panzica",
+  "nome": "Giuseppina Giovanna",
+  "cognome": "Panzica",
+  "nascita": "1905-08-01",
+  "morte": "1976-02-15",
+  "luogo": "Caltanissetta",
+  "regione": "Lombardia",
+  "nataIn": "Sicilia",
+  "attiva": "Ponte Chiasso (Como), sul confine svizzero",
+  "formazione": "Gruppo Fra.Ma",
+  "sintesi": "Dal giardino di casa, a Ponte Chiasso, fece passare i fuggiaschi attraverso la rete del confine svizzero.",
+  "biografia": "Abitava con il marito, ex finanziere e calzolaio, in via Vela 1 a Ponte Chiasso. Il giardino dava sulla rete di confine, e dall’8 settembre 1943 da lì passarono in Svizzera ebrei e disertori. Quando il marito partì per la Germania, lei continuò. Con il finanziere Gavino Tolis faceva arrivare oltre la rete lettere, denaro e documenti del gruppo Fra.Ma, che riforniva le brigate partigiane. Nell’aprile del 1944 Tolis fu preso mentre le passava due involucri di banconote. Lei fu arrestata e portata nel carcere di San Donnino a Como, poi a San Vittore, a Bolzano e a Ravensbrück. Tornò a casa nell’ottobre del 1945.",
+  "nota": "Il catalogo ANPI mette il ritorno “dopo l’estate del ’45”; Patria indipendente e Avvenire indicano ottobre 1945, la figlia “alla fine del 1945”. La medaglia fu conferita alla memoria nel 2018.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’oro al merito civile"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-panzica",
+   "part-panzica-2",
+   "part-panzica-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "dalla-ca",
+  "nome": "Maria Antonietta",
+  "cognome": "Dalla Ca’",
+  "nascita": "1922-02-07",
+  "luogo": "Schio",
+  "regione": "Veneto",
+  "attiva": "Schio, Posina e i monti tra Vicentino e Trentino",
+  "formazione": "Brigata Martiri di Val Leogra, Divisione Garemi",
+  "battaglia": "Mimì",
+  "sintesi": "Dopo cinque giorni senza cibo uscì dal nascondiglio a cercare viveri per i partigiani braccati.",
+  "biografia": "Dal 1° gennaio 1944 fu portaordini e infermiera nella brigata Martiri di Val Leogra. Nell’agosto di quell’anno, durante un rastrellamento tedesco nella zona di Posina, restò nascosta con un gruppo di compagni in un luogo disabitato. Al quinto giorno di digiuno si offrì di andare in cerca di cibo nella zona occupata, e lo trovò nonostante le raffiche di mitra. In quel periodo curò anche “Fracassa”, l’unico partigiano scampato alla fucilazione di Malga Zonta. Lo assisteva di notte. Di giorno scendeva in paese per i viveri, con i vestiti da donna infilati sopra quelli da partigiana, come raccontò il compagno Antonio Orfeo Vangelista.",
+  "nota": "Nessuna delle fonti lette dà la data di morte. L’assistenza a “Fracassa” è riportata solo dal catalogo ANPI, che cita la testimonianza di Vangelista.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia d’argento al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-dalla-ca",
+   "bol-dalla-ca-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bellini",
+  "nome": "Graziella",
+  "cognome": "Bellini",
+  "nascita": "1906",
+  "morte": "2004",
+  "luogo": "Falconara Marittima",
+  "regione": "Veneto",
+  "nataIn": "Marche",
+  "attiva": "Venezia, Noale, Padova, Vicentino e monte Grappa",
+  "formazione": "Gruppo Tonetti",
+  "battaglia": "Grazia Bini",
+  "sintesi": "Crocerossina di guerra, lavorò per la Resistenza veneta con documenti falsi intestati a Grazia Bini.",
+  "biografia": "Di famiglia antifascista e iscritta al Partito socialista, fu crocerossina sulle navi ospedale e in Africa, dove gli inglesi la fecero prigioniera. Tornata a Venezia, entrò nel gruppo di Giovanni Tonetti. Fu arrestata e interrogata in Questura per ventiquattr’ore. Ricercata, lasciò la città con la sorella Biancaspina. Le due si spostarono tra Noale, Castelfranco, Vicenza, Recoaro e il Grappa, sulla traccia dei lanci alleati di armi e denaro. Raccontò di essere stata l’unica donna nel Comitato di liberazione veneto in Prefettura. Dopo la guerra fu delegata regionale dell’UDI, che a Venezia pubblicava il quindicinale “La donna italiana”, e consigliera dell’ospedale Giustinian.",
+  "nota": "L’Iveser e il catalogo ANPI la dicono nata nel 1906; il Bollettino ufficiale del 1951 la registra della classe 1914. Il catalogo parla di medaglia “alla memoria”, ma nel Bollettino la formula non c’è e lei morì nel 2004.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-bellini",
+   "bol-bellini-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bracci-devoti",
+  "nome": "Giulia",
+  "cognome": "Bracci Devoti",
+  "nascita": "1908",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Banda Mosconi",
+  "sintesi": "Aprì la sua casa di Roma alle riunioni dei capi militari clandestini.",
+  "biografia": "Prese parte alla Resistenza romana dal 9 settembre 1943 all’arrivo degli Alleati, nel giugno del 1944. Il catalogo dell’ANPI la registra nella banda Mosconi, il Bollettino della Difesa con la qualifica di patriota. Mise la propria abitazione a disposizione dei capi del comando militare, che vi tenevano convegni e riunioni operative. Molte volte fece da collegamento tra le bande armate e le cellule cittadine. La polizia la sospettava e la sorvegliava, ma lei portò a termine gli incarichi. La motivazione della medaglia fu pubblicata nel 1954.",
+  "nota": "Le fonti lette riportano quasi solo la motivazione della medaglia: mancano mestiere, indirizzo della casa e data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-bracci-devoti",
+   "bol-bracci-devoti-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "casati",
+  "nome": "Maria",
+  "cognome": "Casati",
+  "nascita": "1925-04-29",
+  "morte": "1989-10-16",
+  "luogo": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "attiva": "Cimolais e Val Tramontina",
+  "formazione": "Battaglione Vittoria, 5ª Brigata, I Divisione Osoppo Friuli",
+  "battaglia": "Zarasa",
+  "sintesi": "Dattilografa e staffetta della Osoppo, fu catturata mentre assisteva un comandante ferito.",
+  "biografia": "Entrò nella Osoppo nell’estate del 1944 e fu caposquadra nel battaglione Vittoria, a Cimolais. Passò poi al comando di divisione in Val Tramontina, dove era dattilografa, staffetta e infermiera e organizzava i rifornimenti di viveri. Il 13 dicembre 1944 i cosacchi la presero sul Col di Luna mentre assisteva l’intendente Gino Mittoni, ferito. Negli interrogatori non rivelò nulla. L’11 gennaio 1945 partì da Udine su un carro bestiame per Ravensbrück; fu poi ad Abteroda e a Penig. Durante la marcia di evacuazione fuggì con altre prigioniere e si nascose in un cimitero. Il 27 ottobre 1945 era di nuovo a Udine.",
+  "nota": "La fuga con il nascondiglio nel cimitero è nel catalogo ANPI; l’Associazione Partigiani Osoppo parla solo di fuga durante la marcia e di liberazione all’arrivo dei sovietici.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-casati",
+   "bol-casati-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "cristianelli",
+  "nome": "Nandina",
+  "cognome": "Cristianelli",
+  "nascita": "1921",
+  "luogo": "Gromo",
+  "regione": "Lombardia",
+  "attiva": "Milano",
+  "sintesi": "La sua casa di Milano era il punto di raccolta delle informazioni per i servizi americani.",
+  "biografia": "Nata a Gromo, nel Bergamasco, operò a Milano dal 1° agosto 1944 al 9 febbraio 1945. Nella sua casa si raccoglievano le informazioni del movimento clandestino e si teneva il collegamento con il servizio segreto americano. Quando la polizia tedesca la sorprese, riuscì a fuggire. Prima di riparare in Svizzera avvertì tutti i compagni, e così si salvarono le persone e i documenti della rete. Nel 1949 la Gazzetta Ufficiale e il Bollettino della Difesa pubblicarono la motivazione della medaglia, con la qualifica di partigiana combattente.",
+  "nota": "Nessuna fonte letta indica la formazione, il mestiere o la data di morte. Le notizie vengono dalla motivazione della medaglia.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-cristianelli",
+   "bol-cristianelli-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "de-riso",
+  "nome": "Liliana",
+  "cognome": "De Riso",
+  "nascita": "1919",
+  "luogo": "Verona",
+  "regione": "Lazio",
+  "nataIn": "Veneto",
+  "attiva": "Roma",
+  "sintesi": "Nella Roma occupata trasportava armi per le bande clandestine.",
+  "biografia": "Veronese, prese parte alla Resistenza a Roma dal 1° ottobre 1943 al 4 giugno 1944, giorno della liberazione della città. Trasportava armi e teneva i collegamenti tra le bande armate e le cellule dell’organizzazione clandestina. Era sospettata e sorvegliata, ma continuò a svolgere le missioni che le venivano affidate. Il Bollettino ufficiale della Difesa pubblicò la motivazione della medaglia nel 1955 e la indicò con la qualifica di patriota.",
+  "nota": "Le fonti lette riportano solo la motivazione della medaglia: mancano formazione, mestiere e data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-de-riso",
+   "bol-de-riso-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "gatti-jolanda",
+  "nome": "Jolanda",
+  "cognome": "Gatti",
+  "nascita": "1917-05-22",
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "attiva": "Roma",
+  "formazione": "Gruppo Vassalli, Fronte clandestino di resistenza – Brigata Matteotti",
+  "sintesi": "Condannata a morte da un tribunale tedesco, uscì da Regina Coeli il giorno della liberazione di Roma.",
+  "biografia": "Con il marito Corrado Vinci, sergente maggiore, faceva parte del gruppo di Fabrizio Vassalli, che raccoglieva dati sul traffico di truppe e mezzi tedeschi e li inviava via radio al governo del Sud. Il 13 marzo 1944 fu arrestata con il gruppo nello studio del pittore Giordano Bruno Ferrari, in via Margutta. Interrogata a lungo, non diede notizie. Il 27 aprile il tribunale militare tedesco condannò a morte tutti gli imputati. La sua pena fu commutata in cinque anni di carcere duro in Germania. Il 24 maggio il marito fu fucilato a Forte Bravetta. Lei restò a Regina Coeli fino al 4 giugno, quando arrivarono gli Alleati.",
+  "nota": "La motivazione colloca la sua attività dal dicembre 1943, il catalogo ANPI dal 20 settembre 1943. La data di morte non è indicata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-vittucci",
+   "bol-gatti-jolanda-2",
+   "bol-gatti-jolanda-3"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grassi-giovannina",
+  "nome": "Giovannina",
+  "cognome": "Grassi",
+  "nascita": "1925-03-24",
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "attiva": "Reggiano, Villa Minozzo",
+  "formazione": "37ª Brigata",
+  "battaglia": "Bruna",
+  "sintesi": "A Coriano di Villa Minozzo tornò sotto il fuoco ad avvisare il reparto di un attacco.",
+  "biografia": "Aveva quasi diciannove anni quando, il 3 marzo 1944, entrò nella Resistenza reggiana. Assisteva i partigiani e teneva i collegamenti tra i reparti. Il 13 aprile 1945, a Coriano di Villa Minozzo, si offrì per una ricognizione nella zona occupata dal nemico. Vide che si preparava un attacco e rientrò alla base mentre le sparavano addosso, in tempo perché il reparto prendesse le sue misure. L’elenco dei decorati reggiani la registra nella 37ª Brigata.",
+  "nota": "Il catalogo ANPI la chiama “Giovannina o Giovanna” e scrive “37ª Brigata SAP”, ma per Iside Viani la stessa 37ª è detta GAP. Manca la data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-grassi-giovannina",
+   "bol-grassi-giovannina-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "mariani-marianna",
+  "nome": "Marianna",
+  "cognome": "Mariani",
+  "nascita": "1923",
+  "luogo": "Terranuova Bracciolini",
+  "regione": "Liguria",
+  "nataIn": "Toscana",
+  "attiva": "Zona di Genova e Val Trebbia",
+  "battaglia": "Maruscenka",
+  "sintesi": "Toscana, assistette i feriti nei combattimenti della Val Trebbia.",
+  "biografia": "Nata nel Valdarno, operò lontano da casa, nella zona di Genova. Aderì al movimento partigiano fin dal settembre del 1943 e vi rimase fino all’aprile del 1945. Il suo territorio era quello della VI Zona operativa, tra la valle dell’Orba e la valle dell’Aveto. Nei combattimenti della Val Trebbia portò assistenza ai feriti. Ebbe anche compiti informativi e concluse missioni difficili. Il Bollettino della Difesa, che nel 1951 pubblicò la motivazione della medaglia, la qualifica come partigiana combattente.",
+  "nota": "Nessuna fonte letta indica la formazione, il mestiere o la data di morte. Una scheda della Provincia di Arezzo esiste, ma il sito ha rifiutato l’accesso.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-mariani-marianna"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "muratti",
+  "nome": "Lucilla",
+  "cognome": "Muratti",
+  "nascita": "1888-09-05",
+  "morte": "1964-04-04",
+  "luogo": "Tricesimo",
+  "regione": "Friuli-Venezia Giulia",
+  "attiva": "Udine e Trieste",
+  "formazione": "2ª Osoppo Friuli, poi Brigata Miglioranza",
+  "battaglia": "Giustina",
+  "sintesi": "Nascose una radio trasmittente sotto le assi del pavimento di casa, a Udine.",
+  "biografia": "Nel settembre del 1943 assisteva alla stazione di Udine i soldati deportati in Germania. Con i pacchi di viveri passava anche lime per segare i sigilli dei vagoni. Grazie al tedesco riuscì a far scendere quattro prigionieri. Nella Osoppo si occupò di controspionaggio e di carte d’identità false. Il 15 giugno 1944 accolse in casa “Nando”, radiotelegrafista di una missione italo-alleata, e nascose l’apparecchio. In seguito cifrò e decifrò messaggi. All’inizio del 1945 fu arrestata a Trieste e tenuta dieci giorni sotto sorveglianza. Nell’insurrezione presidiò il Forno municipale di Udine. Nel 1946 fece propaganda per la monarchia; nel 1957 pubblicò un libro su Maria Adelaide di Savoia.",
+  "nota": "Il catalogo ANPI parla di dieci giorni nel carcere del Coroneo, nel febbraio 1945. Nel diario citato da Picotti lei racconta invece di essere stata chiusa in casa dei parenti, sorvegliata da tre poliziotti. La scansione del Bollettino indicata dal catalogo riguarda un’altra decorata.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-muratti",
+   "part-muratti-2"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "paganelli",
+  "nome": "Giuseppina",
+  "cognome": "Paganelli",
+  "luogo": "Cesenatico",
+  "regione": "Campania",
+  "nataIn": "Emilia-Romagna",
+  "attiva": "Aversa, ospedale",
+  "sintesi": "Superiora delle suore, di notte mise in salvo viveri e medicinali dell’ospedale di Aversa.",
+  "biografia": "Suora, nata a Cesenatico, era la superiora delle religiose in servizio nell’ospedale di Aversa. Tra l’agosto e l’ottobre del 1943 vi assisteva i feriti ricoverati. Quando i tedeschi occuparono e saccheggiarono l’ospedale, tenne loro testa e con le altre suore salvò gran parte del materiale sanitario che le era affidato. Di notte, sotto la minaccia dei fucili, portò al sicuro cibo e medicine. Alla ripresa dell’attività i degenti non rimasero un solo giorno senza vitto e senza medicinali. La motivazione della medaglia uscì sul Bollettino ufficiale già nel 1945.",
+  "nota": "Nessuna delle fonti lette dà la data di nascita, la data di morte o la congregazione.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-paganelli"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "peron",
+  "nome": "Maria",
+  "cognome": "Peron",
+  "nascita": "1915-03-28",
+  "morte": "1976-11-09",
+  "luogo": "Borgoricco",
+  "regione": "Piemonte",
+  "nataIn": "Veneto",
+  "attiva": "Milano, ospedale di Niguarda; Val Grande e Ossola",
+  "formazione": "Brigata Valgrande Martire",
+  "sintesi": "In una baita della Val Grande operò un ferito all’addome a lume di candela e senza guanti.",
+  "biografia": "Infermiera diplomata nel 1942, lavorava in sala operatoria a Niguarda. Dopo l’8 settembre 1943 aiutò a far fuggire dall’ospedale ebrei e antifascisti. Scoperta nel maggio del 1944, scappò da una finestra e raggiunse i partigiani in Val Grande. Le affidarono una cassetta con pochi medicinali e qualche benda: ne ricavò infermerie nelle baite e un pronto soccorso. Seguì i feriti nel rastrellamento di giugno e ottenne il grado di medico di brigata. Nel marzo del 1945, all’alpe dell’Alpino, fece suonare un grammofono ad alto volume per coprire la fuga dei malati. Curò anche valligiani e prigionieri. Non volle mai portare armi. Dopo la guerra restò nel Verbano a fare l’infermiera.",
+  "nota": "VareseNews mette la fuga da Milano nell’aprile 1944, il catalogo ANPI, Zona Nove e Pressenza a maggio. Per l’attacco dell’11 giugno 1944 il Bollettino ufficiale scrive 13 giorni, il catalogo 3.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-peron",
+   "part-peron-2",
+   "part-peron-3",
+   "bol-peron-4"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "pollet",
+  "nome": "Maria",
+  "cognome": "Pollet",
+  "nascita": "1913-07-07",
+  "luogo": "Brusson",
+  "regione": "Piemonte",
+  "nataIn": "Valle d’Aosta",
+  "attiva": "Torino e Castagneto Po",
+  "formazione": "Divisione Italo Rossi, Gruppo De Franchi",
+  "battaglia": "Anselmina De Franchi",
+  "sintesi": "Arrestata due volte, evase la prima e fu liberata la seconda in uno scambio di prigionieri.",
+  "biografia": "Valdostana, fu staffetta e infermiera nella zona di Torino dal 9 settembre 1943 alla Liberazione, nel gruppo De Franchi della divisione Italo Rossi. Arrestata durante una missione, riuscì a evadere e portò a termine l’incarico. Fu presa di nuovo a Castagneto Po, nel corso di un combattimento. Sotto tortura non rivelò nulla. Tornò libera con uno scambio di prigionieri, riprese il suo posto e partecipò alle ultime azioni per la liberazione di Torino. La medaglia le fu concessa con un decreto dell’11 giugno 1979.",
+  "nota": "Il catalogo ANPI non ha note biografiche: la formazione e il nome di battaglia vengono da lì, i fatti dalla motivazione. Mancano mestiere e data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-pollet"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "sandretti",
+  "nome": "Luciana",
+  "cognome": "Sandretti",
+  "nascita": "1905-03-12",
+  "luogo": "Cascine San Giacomo, nel Vercellese",
+  "regione": "Piemonte",
+  "attiva": "Canavese, Cuorgnè e Torino",
+  "formazione": "Brigate Matteotti",
+  "sintesi": "Fondò le brigate Matteotti nel Canavese e le guidò in combattimento come comandante.",
+  "biografia": "Vercellese, operò nella Resistenza piemontese dall’8 settembre 1943. Fondò e animò le brigate Matteotti nel Canavese e per sedici mesi preparò azioni di guerra e guidò il proprio reparto nei combattimenti, fino alla liberazione di gran parte del territorio di Cuorgnè. Fu arrestata in seguito a una denuncia. Torturata, non rivelò nulla. Uscì dal carcere nei giorni dell’insurrezione, riprese il comando ed entrò a Torino con i suoi partigiani. Il Bollettino ufficiale della Difesa pubblicò la motivazione della medaglia quasi quarant’anni dopo.",
+  "nota": "Mancano nome di battaglia, mestiere e data di morte.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "bol-sandretti"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "viani",
+  "nome": "Iside",
+  "cognome": "Viani",
+  "nascita": "1916-10-06",
+  "luogo": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "attiva": "Pianura reggiana, Bibbiano e Rivalta",
+  "formazione": "37ª Brigata GAP",
+  "sintesi": "Casalinga e staffetta della 37ª Brigata GAP, fu nei combattimenti di Bibbiano e di San Rigo.",
+  "biografia": "Era nata a San Bartolomeo, una frazione di Reggio Emilia, e faceva la casalinga. Dal 1° ottobre 1943 al 25 aprile 1945 fu staffetta nella 37ª Brigata GAP. Nella pianura reggiana tenne i collegamenti tra i partigiani. La motivazione della medaglia ricorda in particolare i combattimenti di Bibbiano e di San Rigo di Rivalta, nell’aprile del 1945. La decorazione le fu concessa con un decreto del dicembre 1964. Nel 1975 il suo nome era nell’elenco dei decorati reggiani pubblicato da “RS-Ricerche Storiche”.",
+  "nota": "Le notizie sono poche. Manca la data di morte. Il catalogo ANPI scrive “Bibiano”, il Bollettino ufficiale “Bibbiano”.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza",
+   "Medaglia di bronzo al valor militare"
+  ],
+  "fonti": [
+   "anpi-decorate",
+   "part-grassi-giovannina",
+   "bol-viani-2"
+  ],
   "stato": "dati-verificati"
  }
 ]

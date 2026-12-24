@@ -117,3 +117,5 @@ path.m0{fill:light-dark(#f3eff8,#2a1e33)}path.m1{fill:light-dark(#eadcf7,#4b3360
 .verso-leggi{margin-top:26px}
 details.altre{margin-bottom:34px;padding-top:0}.altre>summary{cursor:pointer;font-weight:700;min-height:52px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}.altre[open]>summary{margin-bottom:14px}
 .intro+.gruppo{margin-top:34px}
+
+.gruppo>h2+p{margin-bottom:1.25rem}
