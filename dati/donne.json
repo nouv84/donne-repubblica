@@ -37935,5 +37935,476 @@
   ],
   "raccolta": "locali",
   "stato": "dati-verificati"
+ },
+ {
+  "id": "bellei-trenti",
+  "nome": "Angela",
+  "cognome": "Bellei Trenti",
+  "nascita": "1949-03-14",
+  "vivente": true,
+  "luogo": "Modena",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Modenese, alla Camera si occupò di difesa e di missioni all’estero.",
+  "biografia": "Pubblicista, fu eletta in Emilia-Romagna nella quota proporzionale. Lavorò nella Commissione Difesa per tutta la legislatura. Intervenne sull’impiego delle Forze armate nel controllo del territorio e nelle missioni umanitarie, oltre che sul bilancio per il 1995. Dal luglio di quell’anno fece parte della commissione d’inchiesta sul terrorismo e sulle stragi. Alla Camera risultano a suo nome 78 proposte di legge e 343 fra interrogazioni e altri atti di controllo.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/angela-bellei-trenti-19490314",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bracci",
+  "nome": "Lia",
+  "cognome": "Bracci",
+  "nascita": "1932-06-05",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Giornalista romana, fu eletta alla Camera a sessantuno anni.",
+  "biografia": "Laureata in Lettere e filosofia, entrò alla Camera nel 1994 con la lista del Lazio. Per un anno lavorò nella Commissione Difesa, poi in quella dell’Ambiente. Dal giugno del 1995 fece parte anche della commissione speciale per l’infanzia. Alla Camera risultano a suo nome 35 proposte di legge e 35 fra interrogazioni e altri atti di controllo.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/lia-bracci-19320605",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "martinelli-paola",
+  "nome": "Paola",
+  "cognome": "Martinelli",
+  "nascita": "1955-12-22",
+  "vivente": true,
+  "luogo": "Parma",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Forza Italia",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Ingegnera e imprenditrice, nel 1994 vinse a Fidenza per meno di settecento voti.",
+  "biografia": "Nel collegio di Fidenza raccolse 38.180 voti, contro i 37.506 del secondo. Alla Camera cominciò dalla Commissione Ambiente e dal febbraio del 1995 passò al Bilancio. Fece parte della commissione d’inchiesta sul ciclo dei rifiuti e di quella speciale per l’infanzia. In aula parlò di zone alluvionate, pensioni e imprese. Nell’ottobre del 1994 entrò nel direttivo del suo gruppo.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-martinelli-19551222",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "salvo",
+  "nome": "Tomasa",
+  "cognome": "Salvo",
+  "nascita": "1955-04-30",
+  "vivente": true,
+  "luogo": "Barcellona Pozzo di Gotto",
+  "regione": "Sicilia",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Alleanza Nazionale",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata siciliana, fu segretaria della commissione speciale per l’infanzia.",
+  "biografia": "Fu eletta nella Sicilia orientale, nella quota proporzionale. Per tutta la legislatura lavorò nella Commissione Affari sociali. Nel luglio del 1995 diventò segretaria della commissione speciale per l’infanzia e lo restò fino al maggio seguente. Alla Camera risultano a suo nome 55 proposte di legge e 105 fra interrogazioni e altri atti di controllo.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/tomasa-salvo-19550430",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "valenti",
+  "nome": "Franca",
+  "cognome": "Valenti",
+  "nascita": "1959-10-27",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Lega Nord, poi Federalisti e liberaldemocratici",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Biologa, nel 1994 vinse nel collegio di Abbiategrasso con cinquantamila voti.",
+  "biografia": "Fu eletta alla Camera con 50.003 voti, più del doppio della seconda arrivata. Cominciò dalla Commissione Affari sociali e cambiò più volte incarico, fino alla Commissione Finanze. Per oltre un anno fece parte della commissione speciale per le politiche comunitarie. In aula intervenne sulla cooperazione con gli Stati Uniti nella cura dei tumori e sulle tossicodipendenze.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/franca-valenti-19591027",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grassi",
+  "nome": "Alda",
+  "cognome": "Grassi",
+  "nascita": "1937-07-23",
+  "vivente": true,
+  "luogo": "Casale Monferrato",
+  "regione": "Piemonte",
+  "mandati": "Camera, dal 1992 al 1994",
+  "gruppo": "Lega Nord, poi Gruppo misto",
+  "ruoli": [
+   "Undicesima legislatura (1992–1994)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante di Casale Monferrato, lavorò nella Commissione Giustizia.",
+  "biografia": "Si candidò nel 1992 fra Cuneo, Alessandria e Asti e raccolse 3.401 preferenze. In aula intervenne sulla legge contro la discriminazione razziale, etnica e religiosa. Parlò anche delle misure per i lavoratori dell’amianto, nel 1993. Alla Camera risultano a suo nome 98 proposte di legge.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/alda-grassi-19370723",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calini",
+  "nome": "Emilia",
+  "cognome": "Calini",
+  "nascita": "1954-07-13",
+  "vivente": true,
+  "luogo": "Legnano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1992 al 1994",
+  "gruppo": "Rifondazione comunista",
+  "ruoli": [
+   "Undicesima legislatura (1992–1994)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata di Legnano, si occupò di lavoro e pensioni.",
+  "biografia": "Fu candidata nel 1992 a Milano e Pavia, dove ebbe 2.416 preferenze. Per tutta la legislatura fece parte della Commissione Lavoro. In aula intervenne sulla finanziaria per il 1993, sulla riforma del pubblico impiego e della previdenza e sulla nascita dell’istituto di previdenza dei dipendenti pubblici. In due anni firmò 250 fra interrogazioni e altri atti di controllo.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/emilia-calini-19540713",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "castellazzi",
+  "nome": "Elisabetta Simona",
+  "cognome": "Castellazzi",
+  "nascita": "1966-06-05",
+  "vivente": true,
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1993 al 1996",
+  "gruppo": "Lega Nord",
+  "ruoli": [
+   "Undicesima legislatura (1992–1994)",
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Entrò alla Camera a ventisette anni e si occupò di bilancio e tasse.",
+  "biografia": "Laureata in Scienze economiche, si era candidata nel 1992 a Milano. Prese posto alla Camera nel settembre del 1993 ed entrò nella Commissione Bilancio. L’anno dopo vinse nel collegio di Agrate Brianza con 41.781 voti e passò alla Commissione Finanze. Intervenne soprattutto sulle leggi di bilancio, sulle norme fiscali e sulla vendita delle società pubbliche.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1992",
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-simona-castellazzi-19660605",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bertotti",
+  "nome": "Elisabetta",
+  "cognome": "Bertotti",
+  "nascita": "1966-12-08",
+  "vivente": true,
+  "luogo": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "mandati": "Camera, dal 1992 al 1996",
+  "gruppo": "Lega Nord, poi Gruppo misto",
+  "ruoli": [
+   "Undicesima legislatura (1992–1994)",
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "A venticinque anni era segretaria dell’Ufficio di presidenza della Camera.",
+  "biografia": "Fu eletta nel 1992 e pochi giorni dopo entrò nell’Ufficio di presidenza, dove restò per due legislature. Nel 1994 vinse nel collegio di Trento con 24.165 voti. Lavorò nella Commissione Giustizia e poi in quella degli Esteri. Prese la parola sull’elezione diretta dei sindaci e sulla convenzione dell’Onu contro l’uso dei mercenari.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1992",
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/elisabetta-bertotti-19661208",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "serra-gianna",
+  "nome": "Gianna",
+  "cognome": "Serra",
+  "nascita": "1950-08-13",
+  "vivente": true,
+  "luogo": "San Giovanni in Persiceto",
+  "regione": "Emilia-Romagna",
+  "mandati": "Camera, dal 1987 al 1994",
+  "gruppo": "Partito Comunista Italiano, poi Partito Democratico della Sinistra",
+  "ruoli": [
+   "Decima legislatura (1987–1992)",
+   "Undicesima legislatura (1992–1994)",
+   "Deputata"
+  ],
+  "sintesi": "Fu vicepresidente della Commissione Finanze della Camera.",
+  "biografia": "Eletta a Bologna nel 1987, fu confermata cinque anni dopo con 11.809 preferenze. Lavorò sempre nella Commissione Finanze e ne fu vicepresidente dal giugno del 1992. Intervenne sulla finanza dei Comuni, sulla riforma delle autonomie locali e sulle imposte sospese nelle zone terremotate. Dal 1988 al 1992 fece parte della commissione d’inchiesta sul terrorismo e sulle stragi.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1987",
+   "voto-camera-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/gianna-serra-19500813",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "belussi",
+  "nome": "Ernesta",
+  "cognome": "Belussi",
+  "nascita": "1920-06-06",
+  "morte": "1987-06-26",
+  "luogo": "Villongo",
+  "regione": "Lombardia",
+  "mandati": "Camera, dal 1975 al 1983",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Sesta legislatura (1972–1976)",
+   "Settima legislatura (1976–1979)",
+   "Ottava legislatura (1979–1983)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante bergamasca, seguì le leggi per i ciechi e per gli invalidi.",
+  "biografia": "Si candidò più volte prima di entrare alla Camera, nel gennaio del 1975. L’anno dopo ebbe 33.534 preferenze. Lavorò soprattutto nella Commissione Interni: ne fu a lungo segretaria e, negli ultimi mesi, vicepresidente. Fu la prima firmataria di una proposta sulle scuole elementari per ciechi. Seguì anche l’indennità di accompagnamento e gli aiuti agli invalidi per causa di servizio.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno.",
+  "fonti": [
+   "voto-camera-1972",
+   "voto-camera-1976",
+   "voto-camera-1979"
+  ],
+  "camera": "https://storia.camera.it/deputato/ernesta-belussi-19200606",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "buro",
+  "nome": "Maria Luigia",
+  "cognome": "Buro",
+  "nascita": "1941-02-08",
+  "vivente": true,
+  "luogo": "Verona",
+  "regione": "Veneto",
+  "mandati": "Camera, dal 1976 al 1979",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Settima legislatura (1976–1979)",
+   "Deputata"
+  ],
+  "sintesi": "Impiegata veronese, partecipò alla discussione della legge sulla parità nel lavoro.",
+  "biografia": "Fu eletta nel 1976 con 34.217 preferenze. Entrò nella Commissione Lavoro e intervenne quando la Camera discusse la parità di trattamento fra uomini e donne, nel 1977. Si occupò anche di pensioni in agricoltura, contratti stagionali nel turismo e consulenti del lavoro. Nel 1979 si candidò di nuovo, senza essere eletta.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1976",
+   "voto-camera-1979"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-luigia-buro-19410208",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "marchionni",
+  "nome": "Renata",
+  "cognome": "Marchionni Zanchi",
+  "nascita": "1905-09-09",
+  "morte": "1982-05-17",
+  "luogo": "Pistoia",
+  "regione": "Toscana",
+  "mandati": "Camera, dal 1953 al 1958",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Seconda legislatura (1953–1958)",
+   "Deputata"
+  ],
+  "sintesi": "Pistoiese, alla Camera si occupò di scuola e di cinema.",
+  "biografia": "Si presentò nel 1953 fra Firenze e Pistoia, nelle liste del Pci. Nei primi due anni lavorò nella Commissione Interni, poi in quella dell’Istruzione. Fece parte anche della commissione speciale sulla legge per il cinema. In aula intervenne sul bilancio del ministero della Pubblica istruzione.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno.",
+  "fonti": [
+   "voto-camera-1953"
+  ],
+  "camera": "https://storia.camera.it/deputato/renata-marchionni-zanchi-19050909",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "palomby",
+  "nome": "Adriana",
+  "cognome": "Palomby",
+  "nascita": "1922-07-08",
+  "morte": "2001-09-29",
+  "luogo": "Napoli",
+  "regione": "Campania",
+  "mandati": "Camera, dal 1976 al 1979",
+  "gruppo": "Movimento Sociale Italiano, poi Democrazia Nazionale",
+  "ruoli": [
+   "Settima legislatura (1976–1979)",
+   "Deputata"
+  ],
+  "sintesi": "Docente universitaria napoletana, seguì le leggi sul lavoro dei giovani.",
+  "biografia": "Laureata in Scienze politiche, si era già candidata nel 1972. Fu eletta quattro anni dopo, a Napoli e Caserta, con 29.219 preferenze. Nella Commissione Lavoro si occupò di occupazione giovanile, pensioni agricole e giorni festivi. Dal dicembre del 1976 fece parte del gruppo di Democrazia Nazionale e ne diventò segretaria nel 1978.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno.",
+  "fonti": [
+   "voto-camera-1972",
+   "voto-camera-1976"
+  ],
+  "camera": "https://storia.camera.it/deputato/adriana-palomby-19220708",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "perquis",
+  "nome": "Maddalena",
+  "cognome": "Perquis Moretti",
+  "nascita": "1947-12-21",
+  "vivente": true,
+  "luogo": "Canonica d’Adda",
+  "regione": "Lombardia",
+  "mandati": "Camera, settima legislatura (1976–1979)",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Settima legislatura (1976–1979)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante bergamasca, è registrata fra le deputate della settima legislatura.",
+  "biografia": "Si candidò nel 1976 fra Brescia e Bergamo e raccolse 8.383 preferenze. Aveva ventotto anni. La Camera la conta fra le deputate di quella legislatura, ma nella sua pagina non compaiono commissioni, interventi o proposte di legge.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1976"
+  ],
+  "camera": "https://storia.camera.it/deputato/maddalena-perquis-moretti-19471221",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "piccoli",
+  "nome": "Maria Santa",
+  "cognome": "Piccoli",
+  "nascita": "1933-01-06",
+  "vivente": true,
+  "luogo": "Mereto di Tomba",
+  "regione": "Friuli-Venezia Giulia",
+  "mandati": "Camera, dal 1979 al 1983",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Ottava legislatura (1979–1983)",
+   "Deputata",
+   "Consigliera regionale"
+  ],
+  "sintesi": "Friulana, propose una modifica alla legge sul prosciutto di San Daniele.",
+  "biografia": "Impiegata, fu eletta nel 1979 con 23.816 preferenze. Lavorò nelle commissioni Agricoltura e Lavoro. Fu la prima firmataria di una proposta per cambiare la legge del 1970 che tutela il nome del prosciutto di San Daniele. Alla Camera risultano a suo nome 178 proposte di legge. Dal 1988 al 1993 fu consigliera regionale del Friuli-Venezia Giulia e segretaria del Consiglio.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1979",
+   "min-reg-1992"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-santa-piccoli-19330106",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "rosso",
+  "nome": "Maria Chiara",
+  "cognome": "Rosso",
+  "nascita": "1941-04-16",
+  "vivente": true,
+  "luogo": "Busachi",
+  "regione": "Sardegna",
+  "mandati": "Camera, dal 1982 al 1983",
+  "gruppo": "Democrazia Cristiana",
+  "ruoli": [
+   "Ottava legislatura (1979–1983)",
+   "Deputata"
+  ],
+  "sintesi": "Insegnante sarda, entrò alla Camera a legislatura iniziata.",
+  "biografia": "Si era candidata nel 1979 nella circoscrizione della Sardegna e aveva avuto 11.436 preferenze. Prese posto alla Camera nel novembre del 1982 e lavorò nella Commissione Sanità fino al luglio seguente. Nel 1983 si ripresentò: le preferenze salirono a 19.070, ma non fu eletta.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1979",
+   "voto-camera-1983"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-chiara-rosso-19410416",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "calabretta",
+  "nome": "Maria Anna",
+  "cognome": "Calabretta Manzara",
+  "nascita": "1929-11-24",
+  "vivente": true,
+  "luogo": "Chiaravalle Centrale",
+  "regione": "Calabria",
+  "mandati": "Camera, dal 1994 al 1996",
+  "gruppo": "Partito Popolare Italiano",
+  "ruoli": [
+   "Dodicesima legislatura (1994–1996)",
+   "Deputata"
+  ],
+  "sintesi": "Calabrese, funzionaria pubblica, seguì le leggi su lavoro e pensioni.",
+  "biografia": "Laureata in Giurisprudenza, fu eletta in Calabria nel 1994, nella quota proporzionale. Entrò nella Commissione Lavoro e nella Giunta delle elezioni. Intervenne sull’occupazione, sulle pensioni anticipate, sul personale delle carceri e sul pubblico impiego. Dall’agosto del 1995 fece parte della commissione che controlla gli enti di previdenza.",
+  "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Ministero dell’Interno. Non abbiamo notizie sulla sua vita dopo il mandato: trattiamo la scheda come quella di una persona vivente.",
+  "fonti": [
+   "voto-camera-1994"
+  ],
+  "camera": "https://storia.camera.it/deputato/maria-anna-calabretta-19291124",
+  "raccolta": "parlamento",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "riviello",
+  "nome": "Anna Maria",
+  "cognome": "Riviello",
+  "nascita": "1939-07-15",
+  "vivente": true,
+  "luogo": "Potenza",
+  "regione": "Basilicata",
+  "ente": "Consiglio regionale della Basilicata",
+  "mandato": "Consigliera regionale, dal 1980 al 1990",
+  "gruppo": "Partito Comunista Italiano",
+  "ruoli": [
+   "Consigliera regionale"
+  ],
+  "sintesi": "Insegnante di Potenza, fu consigliera regionale della Basilicata per due legislature.",
+  "biografia": "Laureata in Filosofia, insegnò materie letterarie. Dal 1974 fu presidente dell’Unione donne italiane della Basilicata e nel 1980 entrò in Consiglio regionale, dove restò dieci anni. Dal 1997 al 2000 fu vicepresidente della Commissione nazionale per le Pari opportunità. Per dieci anni condiresse la rivista “Decanter”. È fra le promotrici di “Se non ora quando” e ha scritto libri sulla libertà delle donne, fra cui “Lo Spariglio”, con Francesca Izzo, del 2019.",
+  "nota": "Il registro del Ministero che abbiamo letto documenta il secondo mandato, dal 1985 al 1990. Le altre notizie vengono dalla pagina del suo editore.",
+  "fonti": [
+   "castelvecchi-riviello",
+   "min-reg-1986"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]
