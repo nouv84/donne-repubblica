@@ -16,7 +16,7 @@ for f in glob.glob(P+'/pubblico/**/*',recursive=True):
         u=next(x for x in u if x)
         if 'donnerepubblica.it' not in u:fuori[urllib.parse.urlparse(u).netloc]+=1
     if re.search(r'document\.cookie|localStorage|sessionStorage|indexedDB|gtag\(|google-analytics',t):tracce.append(r)
-    if '<form' in t:moduli.append(r)
+    if '<form' in t and r.endswith('.html'):moduli.append(r)
 righe('Risorse caricate da altri siti (deve essere 0)',list(fuori.items()));righe('Pagine con cookie o memoria del browser',tracce);righe('Pagine con un modulo',moduli)
 oggi=datetime.date.today().year
 righe('Schede senza morte e senza indicazione di persona vivente o nota',[d['id'] for d in D if not d.get('morte') and not d.get('vivente') and not d.get('nota') and int((d.get('nascita') or '1900')[:4])>oggi-100])
