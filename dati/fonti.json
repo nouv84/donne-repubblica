@@ -22608,5 +22608,25 @@
   "titolo": "Georgia Tramacere, mandati al Parlamento europeo",
   "ente": "Parlamento europeo, dati aperti",
   "url": "https://data.europarl.europa.eu/api/v2/meps/275087"
+ },
+ "lapresse-salis": {
+  "titolo": "Chi è Ilaria Salis",
+  "ente": "LaPresse, 15 giugno 2024",
+  "url": "https://www.lapresse.it/cronaca/2024/06/15/chi-e-ilaria-salis-da-maestra-a-monza-a-militante-antifascista-in-ungheria/"
+ },
+ "sito-ilaria-salis": {
+  "titolo": "Chi sono, biografia",
+  "ente": "Sito ufficiale di Ilaria Salis",
+  "url": "https://www.ilariasalis.it/en/about-2/"
+ },
+ "mbnews-salis": {
+  "titolo": "Ilaria Salis agita le chiavi in Europarlamento",
+  "ente": "MBNews, 7 ottobre 2026",
+  "url": "https://www.mbnews.it/2026/10/ilaria-salis-chiavi-europarlamento-casa-diritto/"
+ },
+ "ep-257127": {
+  "titolo": "Ilaria Salis, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/257127"
  }
 }

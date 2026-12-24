@@ -43137,5 +43137,30 @@
   "stato": "dati-verificati",
   "vivente": true,
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "salis-ilaria",
+  "nome": "Ilaria",
+  "cognome": "Salis",
+  "nascita": "1984-06-17",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2024",
+  "gruppo": "Alleanza Verdi e Sinistra, poi Sinistra Italiana",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "Maestra e supplente di lettere, in Europa si occupa del diritto alla casa.",
+  "biografia": "Cresciuta a Monza, si laureò in Scienze storiche all’Università degli Studi di Milano. Lavorò come educatrice con gli adolescenti e poi come maestra elementare. Nel 2021 prese una seconda laurea, in lettere antiche, e fece supplenze a scuola. Nel giugno 2024 fu eletta al Parlamento europeo con 178.202 preferenze. Lavora nella commissione per le libertà civili e la giustizia ed è supplente in quella speciale sulla crisi degli alloggi. Nell’ottobre 2026 ne ha parlato in aula, ricordando anche gli alloggi popolari vuoti.",
+  "fonti": [
+   "ep-257127",
+   "lapresse-salis",
+   "sito-ilaria-salis",
+   "mbnews-salis"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
  }
 ]
