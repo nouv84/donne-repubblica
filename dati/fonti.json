@@ -22708,5 +22708,45 @@
   "titolo": "Stefania Zambelli, mandati al Parlamento europeo",
   "ente": "Parlamento europeo, dati aperti",
   "url": "https://data.europarl.europa.eu/api/v2/meps/197586"
+ },
+ "pm-picierno": {
+  "titolo": "Nasce Spazio pubblico, 8 giugno 2026",
+  "ente": "Policy Maker",
+  "url": "https://www.policymakermag.it/italia/nasce-spazio-pubblicoo-ecco-cose-il-movimento-riformista-di-pina-picierno/"
+ },
+ "cam-elenco-19-r": {
+  "titolo": "Elenco dei deputati della diciannovesima legislatura, lettera R",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco?leg=19&lettera=R"
+ },
+ "cam-elenco-19-b": {
+  "titolo": "Elenco dei deputati della diciannovesima legislatura, lettera B",
+  "ente": "Camera dei deputati",
+  "url": "https://www.camera.it/deputati/elenco?leg=19&lettera=B"
+ },
+ "cam-kyenge-gruppi": {
+  "titolo": "Cécile Kyenge, gruppi parlamentari",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/deputato/kashetu-kyenge-19640828/gruppi"
+ },
+ "cam-melandri-gruppi": {
+  "titolo": "Giovanna Melandri, gruppi parlamentari",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/deputato/giovanna-melandri-19620128/gruppi"
+ },
+ "cam-toia-gruppi": {
+  "titolo": "Patrizia Toia, gruppi parlamentari",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/deputato/patrizia-toia-19500317/gruppi"
+ },
+ "cam-lanzillotta-gruppi": {
+  "titolo": "Linda Lanzillotta, gruppi parlamentari",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/deputato/linda-lanzillotta-19480907/gruppi"
+ },
+ "cam-pollastrini-barbara-gruppi": {
+  "titolo": "Barbara Pollastrini, gruppi parlamentari",
+  "ente": "Camera dei deputati, Portale storico",
+  "url": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930/gruppi"
  }
 }

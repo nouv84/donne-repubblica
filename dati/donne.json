@@ -5902,7 +5902,7 @@
   "morte": "2026-09-11",
   "luogo": "Bra",
   "regione": "Piemonte",
-  "mandati": "Camera, dal 1976 al 1994, poi dal 2006 al 2008. Senato, dal 2008 al 2013 e dal 2018 al 2022. Parlamento europeo, dal 1979 al 1984, dal 1986 al 1988 e dal 1999 al 2006",
+  "mandati": "Camera, eletta dal 1976 al 1994, poi dal 2006 al 2008. Senato, dal 2008 al 2013 e dal 2018 al 2022. Parlamento europeo, dal 1979 al 1984, dal 1986 al 1988 e dal 1999 al 2006",
   "gruppo": "Partito Radicale, poi Radicali italiani e +Europa",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -6161,7 +6161,7 @@
   "luogo": "Roma",
   "regione": "Lazio",
   "mandati": "Camera, dal 1976 al 1987 e nell’undicesima legislatura. Parlamento europeo, dal 1979 al 1999",
-  "gruppo": "Partito di Unità Proletaria per il Comunismo",
+  "gruppo": "Partito di Unità Proletaria per il Comunismo, Partito Comunista Italiano, Rifondazione comunista, poi Comunisti unitari",
   "ruoli": [
    "Settima legislatura (1976–1979)",
    "Ottava legislatura (1979–1983)",
@@ -6171,7 +6171,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Giornalista e scrittrice, sedette alla Camera e al Parlamento europeo.",
-  "biografia": "Iscritta al Pci dal 1947, fu radiata nel 1969 perché fra i fondatori del “Manifesto”. Eletta alla Camera nel 1976, dal luglio dell’anno dopo presiedette il gruppo di Democrazia proletaria e Pdup. Sedette anche al Parlamento europeo, dal 1979 al 1994, e vi presiedette la commissione per la cultura, i giovani e l’istruzione. Dal 1992 al 1994 diresse “Liberazione”. Ha scritto di Europa e di cinema. “La scoperta del mondo”, il suo romanzo autobiografico, arrivò in finale allo Strega nel 2011.",
+  "biografia": "Iscritta al Pci dal 1947, fu radiata nel 1969 perché fra i fondatori del “Manifesto”. Eletta alla Camera nel 1976, dal luglio dell’anno dopo presiedette il gruppo di Democrazia proletaria e Pdup. Sedette anche al Parlamento europeo, dal 1979 al 1999, e vi presiedette due commissioni: prima quella per la cultura, i giovani e l’istruzione, poi quella per le relazioni economiche esterne. Dal 1992 al 1994 diresse “Liberazione”. Ha scritto di Europa e di cinema. “La scoperta del mondo”, il suo romanzo autobiografico, arrivò in finale allo Strega nel 2011.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "treccani-castellina",
@@ -10972,11 +10972,13 @@
    "gov-amato2",
    "gov-prodi2",
    "maxxi-melandri",
-   "eef-melandri"
+   "eef-melandri",
+   "cam-melandri-gruppi"
   ],
   "camera": "https://storia.camera.it/deputato/giovanna-melandri-19620128",
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Progressisti, Democratici di Sinistra, poi Partito Democratico"
  },
  {
   "id": "bellillo",
@@ -11040,11 +11042,13 @@
    "wt-toia",
    "eunews-toia",
    "ddl-22610",
-   "ep-28340"
+   "ep-28340",
+   "cam-toia-gruppi"
   ],
   "camera": "https://storia.camera.it/deputato/patrizia-toia-19500317",
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Partito Popolare Italiano, Margherita, poi Partito Democratico"
  },
  {
   "id": "lanzillotta",
@@ -11068,11 +11072,13 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi2",
-   "wpl-lanzillotta"
+   "wpl-lanzillotta",
+   "cam-lanzillotta-gruppi"
   ],
   "camera": "https://storia.camera.it/deputato/linda-lanzillotta-19480907",
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Alla Camera: Partito Democratico, poi gruppo misto"
  },
  {
   "id": "pollastrini-barbara",
@@ -11102,11 +11108,13 @@
    "ddl-32238",
    "ddl-36589",
    "ddl-27699",
-   "ddl-29148"
+   "ddl-29148",
+   "cam-pollastrini-barbara-gruppi"
   ],
   "camera": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930",
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Partito Democratico della Sinistra, Democratici di Sinistra, poi Partito Democratico"
  },
  {
   "id": "brambilla",
@@ -11132,7 +11140,7 @@
    "gov-berl4",
    "f36-brambilla",
    "ddl-37709",
-   "cam-elenco-19"
+   "cam-elenco-19-b"
   ],
   "camera": "https://storia.camera.it/deputato/michela-vittoria-brambilla-19671026",
   "raccolta": "governo",
@@ -11162,7 +11170,7 @@
    "gov-berl4",
    "gov-meloni",
    "agi-roccella",
-   "cam-elenco-19"
+   "cam-elenco-19-r"
   ],
   "camera": "https://storia.camera.it/deputato/eugenia-maria-roccella-19531115",
   "raccolta": "governo",
@@ -11213,11 +11221,13 @@
   "fonti": [
    "bp-kyenge",
    "gov-letta",
-   "ep-124801"
+   "ep-124801",
+   "cam-kyenge-gruppi"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/kashetu-kyenge-19640828"
+  "camera": "https://storia.camera.it/deputato/kashetu-kyenge-19640828",
+  "gruppo": "Partito Democratico"
  },
  {
   "id": "messa",
@@ -11275,7 +11285,8 @@
    "senato-32"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "gruppo": "Forza Italia, Popolo della Libertà, poi di nuovo Forza Italia"
  },
  {
   "id": "calderone",
@@ -20764,8 +20775,8 @@
   "vivente": true,
   "luogo": "Santa Maria Capua Vetere",
   "regione": "Campania",
-  "mandati": "Camera, eletta nel 2008 e nel 2013. Parlamento europeo, eletta nel 2014 e nel 2019",
-  "gruppo": "Partito Democratico",
+  "mandati": "Camera, eletta nel 2008 e nel 2013. Parlamento europeo, dal 2014",
+  "gruppo": "Partito Democratico, poi Spazio Pubblico",
   "ruoli": [
    "Sedicesima legislatura (2008–2013)",
    "Diciassettesima legislatura (2013–2018)",
@@ -20773,13 +20784,14 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel gennaio 2022 fu eletta vicepresidente del Parlamento europeo con 527 voti.",
-  "biografia": "Era l’unica italiana fra le quattordici persone scelte per affiancare la presidente Roberta Metsola. Era arrivata alla Camera a ventisei anni, dopo aver guidato i giovani della Margherita. Propose una giornata del servizio civile e un premio per i giovani volontari, gli “angeli del fango”. Alle europee del 2014 prese oltre 200 mila preferenze. A Strasburgo si è occupata di diritti delle donne e di violenza di genere.",
+  "biografia": "Era l’unica italiana fra le quattordici persone scelte per affiancare la presidente Roberta Metsola. Era arrivata alla Camera a ventisei anni, dopo aver guidato i giovani della Margherita. Propose una giornata del servizio civile e un premio per i giovani volontari, gli “angeli del fango”. Alle europee del 2014 prese oltre 200 mila preferenze. A Strasburgo si è occupata di diritti delle donne e di violenza di genere. Rieletta nel 2024, fu confermata vicepresidente. Nel giugno 2026 ha lasciato il Partito Democratico e ha fondato il movimento Spazio Pubblico.",
   "nota": "All’anagrafe Giuseppina. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-picierno2",
    "ddl-33142",
    "ddl-33166",
-   "ep-124846"
+   "ep-124846",
+   "pm-picierno"
   ],
   "camera": "https://storia.camera.it/deputato/giuseppina-picierno-19810510",
   "raccolta": "parlamento",
