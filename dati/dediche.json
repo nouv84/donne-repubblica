@@ -648,17 +648,17 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Bentivoglio",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "od-galliera"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Cadelbosco di Sopra",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "od-cadelbosco"
  },
  {
   "donna": "iotti",
@@ -697,10 +697,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Cesena",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "od-cesena"
  },
  {
   "donna": "iotti",
@@ -739,10 +739,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Lecce",
   "regione": "Puglia",
-  "fonte": "topo-partigiane"
+  "fonte": "od-lecce"
  },
  {
   "donna": "iotti",
@@ -1739,10 +1739,11 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Giardino",
   "comune": "Bologna",
   "regione": "Emilia-Romagna",
-  "fonte": "imp-madri"
+  "fonte": "od-bologna",
+  "anno": 2012
  },
  {
   "donna": "iotti",
@@ -1795,10 +1796,11 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Piazza",
   "comune": "Pescara",
   "regione": "Abruzzo",
-  "fonte": "imp-madri"
+  "fonte": "ded-pescara",
+  "anno": 2022
  },
  {
   "donna": "iotti",
@@ -2240,5 +2242,1854 @@
   "regione": "Toscana",
   "anno": "2022",
   "fonte": "vp-figline"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Piazzale",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Via",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Via",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Piazzale",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Piazzale",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Piazzale",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Rotonda",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Rotonda",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Rotonda",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Piazzale",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Rotonda Donne della Costituente",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cesena"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Mercato Saraceno",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-mercato"
+ },
+ {
+  "donna": "frazzoni",
+  "cosa": "Giardino",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "sabbi",
+  "cosa": "Giardino",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "2015",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Giardino",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "1990",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Parco",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Giardino",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "2019",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Giardino",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "od-bologna"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Bentivoglio",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-galliera"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Castel Maggiore",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-galliera"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Castel Maggiore",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-galliera"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "San Giorgio di Piano",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-galliera"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "San Giorgio di Piano",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-galliera"
+ },
+ {
+  "donna": "nespolo",
+  "cosa": "Piazza",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Piazzetta",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "lorenzoni",
+  "cosa": "Ponte",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "fonte": "od-firenze"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Prato",
+  "regione": "Toscana",
+  "fonte": "od-prato"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzale",
+  "comune": "Prato",
+  "regione": "Toscana",
+  "fonte": "od-prato"
+ },
+ {
+  "donna": "del-vecchio-guelfi",
+  "cosa": "Via",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "od-bari"
+ },
+ {
+  "donna": "chieco-bianchi",
+  "cosa": "Via",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "od-bari"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "od-lecce"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "od-lecce"
+ },
+ {
+  "donna": "zanti-tondi",
+  "cosa": "Via",
+  "comune": "Cadelbosco di Sopra",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-cadelbosco"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Riolo Terme",
+  "regione": "Emilia-Romagna",
+  "fonte": "od-riolo"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Casola Valsenio",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "od-casola"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Zevio",
+  "regione": "Veneto",
+  "fonte": "od-zevio"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Occhiobello",
+  "regione": "Veneto",
+  "fonte": "od-occhiobello"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Bagno a Ripoli",
+  "regione": "Toscana",
+  "fonte": "od-ripoli"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Rotonda",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "od-rimini"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Rotonda",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "2013",
+  "fonte": "od-rimini"
+ },
+ {
+  "donna": "lagostena-bassi",
+  "cosa": "Rotonda",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "2024",
+  "fonte": "od-rimini"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "1967",
+  "fonte": "od-rimini"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "anno": "2022",
+  "fonte": "od-rimini"
+ },
+ {
+  "donna": "conci",
+  "cosa": "Giardino",
+  "comune": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "od-trento"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Corigliano-Rossano",
+  "regione": "Calabria",
+  "fonte": "od-corigliano"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzetta",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "fonte": "od-palermo"
+ },
+ {
+  "donna": "sapienza",
+  "cosa": "Via",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "fonte": "od-palermo"
+ },
+ {
+  "donna": "giuffrida",
+  "cosa": "Via",
+  "comune": "Genova",
+  "regione": "Liguria",
+  "fonte": "od-genova"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Piazzetta",
+  "comune": "Genova",
+  "regione": "Liguria",
+  "fonte": "od-genova"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Monterosso al Mare",
+  "regione": "Liguria",
+  "anno": "2023",
+  "fonte": "ded-monterosso"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Sestri Levante",
+  "regione": "Liguria",
+  "anno": "2025",
+  "fonte": "ded-sestri"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzale davanti alla scuola",
+  "comune": "San Salvatore Monferrato",
+  "regione": "Piemonte",
+  "anno": "2026",
+  "fonte": "ded-sansalvatore"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Cittadella della Giustizia",
+  "comune": "Verona",
+  "regione": "Veneto",
+  "anno": "2026",
+  "fonte": "ded-verona"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Pula",
+  "regione": "Sardegna",
+  "anno": "2022",
+  "fonte": "ded-pula"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza, con una stele",
+  "comune": "Riese Pio X",
+  "regione": "Veneto",
+  "anno": "2021",
+  "fonte": "ded-riese"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Ome",
+  "regione": "Lombardia",
+  "anno": "2025",
+  "fonte": "ded-ome"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Scuola secondaria",
+  "comune": "Ravarino",
+  "regione": "Emilia-Romagna",
+  "anno": "2025",
+  "fonte": "ded-ravarino"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Parco a Casenuove",
+  "comune": "Empoli",
+  "regione": "Toscana",
+  "anno": "2026",
+  "fonte": "ded-empoli"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza",
+  "comune": "Medolla",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "ded-medolla"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Medolla",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "ded-medolla"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Cortile della biblioteca Caversazzi",
+  "comune": "Bergamo",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "ded-bergamo"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza, intitolata a Nilde Iotti e Tina Anselmi",
+  "comune": "Montelupo Fiorentino",
+  "regione": "Toscana",
+  "anno": "2024",
+  "fonte": "ded-montelupo2"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazza, intitolata a Nilde Iotti e Tina Anselmi",
+  "comune": "Montelupo Fiorentino",
+  "regione": "Toscana",
+  "anno": "2024",
+  "fonte": "ded-montelupo2"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Castelfranco di Sotto",
+  "regione": "Toscana",
+  "anno": "2023",
+  "fonte": "ded-castelfranco"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Castelfranco di Sotto",
+  "regione": "Toscana",
+  "anno": "2023",
+  "fonte": "ded-castelfranco"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Parco di San Rocco",
+  "comune": "Gualdo Tadino",
+  "regione": "Umbria",
+  "anno": "2025",
+  "fonte": "ded-gualdo"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "fonte": "ded-cernusco"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "fonte": "ded-cernusco"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Giardino",
+  "comune": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "fonte": "ded-cernusco"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Largo",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "anno": "2023",
+  "fonte": "ded-cuneo"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Largo",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "anno": "2023",
+  "fonte": "ded-cuneo"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzale",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "anno": "2023",
+  "fonte": "ded-cuneo"
+ },
+ {
+  "donna": "barbero",
+  "cosa": "Area pedonale a Cerialdo",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "anno": "2023",
+  "fonte": "ded-cuneo"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Largo e monumento, per tutte le ventuno Costituenti",
+  "comune": "Montefiascone",
+  "regione": "Lazio",
+  "anno": "2026",
+  "fonte": "ded-montefiascone"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Parco, per tutte le ventuno Costituenti",
+  "comune": "Merate",
+  "regione": "Lombardia",
+  "anno": "2025",
+  "fonte": "ded-merate"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Piazza con una stele, per tutte le ventuno Costituenti",
+  "comune": "Acquedolci",
+  "regione": "Sicilia",
+  "anno": "2026",
+  "fonte": "ded-acquedolci"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Parco, per tutte le ventuno Costituenti",
+  "comune": "Nichelino",
+  "regione": "Piemonte",
+  "anno": "2026",
+  "fonte": "ded-nichelino"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Via Donne della Costituente",
+  "comune": "Villasanta",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "ded-villasanta"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Giardino del Pincio, per tutte le ventuno Costituenti",
+  "comune": "Civitavecchia",
+  "regione": "Lazio",
+  "anno": "2025",
+  "fonte": "ded-civitavecchia2"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Giardino, per tutte le ventuno Costituenti",
+  "comune": "Vicenza",
+  "regione": "Veneto",
+  "anno": "2026",
+  "fonte": "ded-vicenza"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Giardino in viale Dante, per tutte le ventuno Costituenti",
+  "comune": "Potenza",
+  "regione": "Basilicata",
+  "anno": "2026",
+  "fonte": "ded-potenza"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Giardini di piazza Dante, per tutte le ventuno Costituenti",
+  "comune": "Ragusa",
+  "regione": "Sicilia",
+  "anno": "2021",
+  "fonte": "ded-ragusa"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Via Madri Costituenti",
+  "comune": "Teramo",
+  "regione": "Abruzzo",
+  "anno": "2023",
+  "fonte": "ded-teramo"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza a San Nicolò",
+  "comune": "Teramo",
+  "regione": "Abruzzo",
+  "anno": "2023",
+  "fonte": "ded-teramo"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via a San Nicolò",
+  "comune": "Teramo",
+  "regione": "Abruzzo",
+  "anno": "2023",
+  "fonte": "ded-teramo"
+ },
+ {
+  "donna": "nicotra",
+  "cosa": "Via",
+  "comune": "Catania",
+  "regione": "Sicilia",
+  "fonte": "ded-catania"
+ },
+ {
+  "donna": "penna-buscemi",
+  "cosa": "Via",
+  "comune": "Catania",
+  "regione": "Sicilia",
+  "fonte": "ded-catania"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Ciampino",
+  "regione": "Lazio",
+  "anno": "2026",
+  "fonte": "ded-ciampino"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Via",
+  "comune": "Ciampino",
+  "regione": "Lazio",
+  "anno": "2026",
+  "fonte": "ded-ciampino"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Parco",
+  "comune": "Ciampino",
+  "regione": "Lazio",
+  "anno": "2026",
+  "fonte": "ded-ciampino"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza a Montecavolo",
+  "comune": "Quattro Castella",
+  "regione": "Emilia-Romagna",
+  "anno": "2020",
+  "fonte": "ded-montecavolo"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Capannoli",
+  "regione": "Toscana",
+  "anno": "2018",
+  "fonte": "ded-capannoli"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "San Maurizio Canavese",
+  "regione": "Piemonte",
+  "anno": "2022",
+  "fonte": "ded-sanmaurizio"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "San Maurizio Canavese",
+  "regione": "Piemonte",
+  "anno": "2022",
+  "fonte": "ded-sanmaurizio"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Giardino di piazza Dante",
+  "comune": "Castiglione del Lago",
+  "regione": "Umbria",
+  "anno": "2021",
+  "fonte": "ded-castiglionelago"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Parco",
+  "comune": "Aprilia",
+  "regione": "Lazio",
+  "anno": "2022",
+  "fonte": "ded-aprilia"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "San Clemente",
+  "regione": "Emilia-Romagna",
+  "anno": "2019",
+  "fonte": "ded-sanclemente"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Rubiera",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "ded-rubiera"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Giardino tra piazza Emilia e corso XXII Marzo",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "anno": "2021",
+  "fonte": "ded-milanoiotti3"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Parco a Pisignano",
+  "comune": "Cervia",
+  "regione": "Emilia-Romagna",
+  "anno": "2024",
+  "fonte": "ded-pisignano"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Giardino",
+  "comune": "Poli",
+  "regione": "Lazio",
+  "anno": "2023",
+  "fonte": "ded-poli2"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Giardini pubblici",
+  "comune": "Bastia Umbra",
+  "regione": "Umbria",
+  "anno": "2026",
+  "fonte": "ded-bastia"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Parco",
+  "comune": "Budrio",
+  "regione": "Emilia-Romagna",
+  "anno": "2017",
+  "fonte": "ded-budrio"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Parco a San Bartolo",
+  "comune": "Santarcangelo di Romagna",
+  "regione": "Emilia-Romagna",
+  "anno": "2026",
+  "fonte": "ded-santarcangelo"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Palestra di autonomia",
+  "comune": "Collegno",
+  "regione": "Piemonte",
+  "anno": "2026",
+  "fonte": "ded-collegno"
+ },
+ {
+  "donna": "rame",
+  "cosa": "Parco",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "anno": "2016",
+  "fonte": "ded-rame2"
+ },
+ {
+  "donna": "rame",
+  "cosa": "Asilo nido",
+  "comune": "Sant’Arpino",
+  "regione": "Campania",
+  "anno": "2016",
+  "fonte": "ded-santarpino"
+ },
+ {
+  "donna": "santelli",
+  "cosa": "Cittadella regionale",
+  "comune": "Catanzaro",
+  "regione": "Calabria",
+  "anno": "2020",
+  "fonte": "ded-catanzaro"
+ },
+ {
+  "donna": "santelli",
+  "cosa": "Piazza",
+  "comune": "Altilia",
+  "regione": "Calabria",
+  "anno": "2020",
+  "fonte": "ded-altilia"
+ },
+ {
+  "donna": "borsellino",
+  "cosa": "Scuola primaria",
+  "comune": "Caltanissetta",
+  "regione": "Sicilia",
+  "anno": "2023",
+  "fonte": "ded-caltanissetta"
+ },
+ {
+  "donna": "borsellino",
+  "cosa": "Istituto comprensivo, insieme al fratello Paolo",
+  "comune": "Valenza",
+  "regione": "Piemonte",
+  "anno": "2021",
+  "fonte": "ded-valenza"
+ },
+ {
+  "donna": "borsellino",
+  "cosa": "Istituto comprensivo",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "anno": "2018",
+  "fonte": "ded-palermo"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Biblioteca comunale a San Paolo",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2023",
+  "fonte": "ded-romalussu"
+ },
+ {
+  "donna": "tufarelli-palumbo",
+  "cosa": "Via",
+  "comune": "Nocara",
+  "regione": "Calabria",
+  "anno": "2017",
+  "fonte": "ded-nocara"
+ },
+ {
+  "donna": "natali",
+  "cosa": "Targa sulla casa natale",
+  "comune": "Massa Fermana",
+  "regione": "Marche",
+  "anno": "2016",
+  "fonte": "ded-massafermana"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Parco di via Mascagni",
+  "comune": "Bergamo",
+  "regione": "Lombardia",
+  "anno": "2021",
+  "fonte": "ded-bergamolevi2"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzale della stazione",
+  "comune": "Castellaneta",
+  "regione": "Puglia",
+  "anno": "2026",
+  "fonte": "ded-castellaneta"
+ },
+ {
+  "donna": "aglietta",
+  "cosa": "Piazza",
+  "comune": "Trinità",
+  "regione": "Piemonte",
+  "anno": "2015",
+  "fonte": "ded-trinita"
+ },
+ {
+  "donna": "ongaro-basaglia",
+  "cosa": "Viale all’Osservanza",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "anno": "2026",
+  "fonte": "ded-imola"
+ },
+ {
+  "donna": "aglietta",
+  "cosa": "Via",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "anno": "2013",
+  "fonte": "ded-torinoaglietta"
+ },
+ {
+  "donna": "agnelli",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Monte Argentario",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Scuola primaria",
+  "comune": "Carbonera",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Istituto comprensivo",
+  "comune": "Dolo",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Scuola primaria",
+  "comune": "Gragnano Trebbiense",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Scuola primaria",
+  "comune": "Marcon",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Scuola primaria",
+  "comune": "Montebelluna",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Scuola secondaria",
+  "comune": "Buccinasco",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Istituto comprensivo",
+  "comune": "Latisana",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Scuola primaria",
+  "comune": "Bagno a Ripoli",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Formigine",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-paritarie"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-paritarie"
+ },
+ {
+  "donna": "lagorio",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Bra",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto superiore",
+  "comune": "Acqui Terme",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Afragola",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Agrigento",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Alatri",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Andria",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Appiano sulla strada del vino",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "mim-aut"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto superiore",
+  "comune": "Argenta",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Bagnolo Cremasco",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Barletta",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Battipaglia",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Bellaria-Igea Marina",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Bitritto",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Bollate",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Bologna",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Borgo Valsugana",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "mim-aut"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Bra",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Bressanone/Brixen",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "mim-aut"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Buccinasco",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Calvi Risorta",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Camaiore",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Campolongo Maggiore",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Capannoli",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Capurso",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Casandrino",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Liceo",
+  "comune": "Casarano",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Cassino",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Castiglione Torinese",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Cernusco sul Naviglio",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Cesena",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Chiaravalle",
+  "regione": "Marche",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Concordia Sagittaria",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Cuggiono",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Felino",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Filadelfia",
+  "regione": "Calabria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Fiumicino",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Fontanafredda",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto professionale",
+  "comune": "Gagliano Castelferrato",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Gela",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Giugliano in Campania",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Gorgonzola",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "La Spezia",
+  "regione": "Liguria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Lanuvio",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Lavagno",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Legnano",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Lequile",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Lissone",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Locate di Triulzi",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Lucignano",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Marsciano",
+  "regione": "Umbria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Martina Franca",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Melara",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Missaglia",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Mogliano Veneto",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Liceo",
+  "comune": "Molfetta",
+  "regione": "Puglia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Moncalvo",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Montagna in Valtellina",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Monte Castello di Vibio",
+  "regione": "Umbria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Montespertoli",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Montichiari",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Monticiano",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Nerviano",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Nichelino",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Noceto",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Novara",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Partanna",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Peschiera Borromeo",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Pescia",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Pianoro",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Poncarale",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Porto Sant’Elpidio",
+  "regione": "Marche",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Potenza Picena",
+  "regione": "Marche",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Pozzuoli",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto superiore",
+  "comune": "Quarto",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Reggio nell’Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-paritarie"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto tecnico",
+  "comune": "Sabaudia",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Salerno",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "San Felice a Cancello",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "San Giorgio Bigarello",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "San Giorgio del Sannio",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "San Piero Patti",
+  "regione": "Sicilia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "San Stino di Livenza",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "San Tammaro",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "San Vito di Leguzzano",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Santa Maria Capua Vetere",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto superiore",
+  "comune": "Saviano",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Savona",
+  "regione": "Liguria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Scandiano",
+  "regione": "Emilia-Romagna",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto superiore",
+  "comune": "Sersale",
+  "regione": "Calabria",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Settimo Torinese",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Spoltore",
+  "regione": "Abruzzo",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Suisio",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Suzzara",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Turbigo",
+  "regione": "Lombardia",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Vairano Patenora",
+  "regione": "Campania",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola primaria",
+  "comune": "Venezia",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Vigasio",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Scuola secondaria",
+  "comune": "Villafranca di Verona",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Istituto comprensivo",
+  "comune": "Zagarolo",
+  "regione": "Lazio",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Montecosaro",
+  "regione": "Marche",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Istituto comprensivo",
+  "comune": "Bagno a Ripoli",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "ongaro-basaglia",
+  "cosa": "Istituto comprensivo",
+  "comune": "Venezia",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Scuola primaria",
+  "comune": "Piombino",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "peron",
+  "cosa": "Scuola primaria",
+  "comune": "Verbania",
+  "regione": "Piemonte",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "mim-paritarie"
+ },
+ {
+  "donna": "rosani",
+  "cosa": "Scuola primaria",
+  "comune": "Verona",
+  "regione": "Veneto",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Arezzo",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Scuola primaria",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "vassalle",
+  "cosa": "Scuola primaria",
+  "comune": "Viareggio",
+  "regione": "Toscana",
+  "fonte": "mim-statali"
+ },
+ {
+  "donna": "viglino",
+  "cosa": "Istituto professionale",
+  "comune": "Villeneuve",
+  "regione": "Valle d’Aosta",
+  "fonte": "mim-aut"
  }
 ]

@@ -22753,5 +22753,405 @@
   "titolo": "Figline, aperta la variantina. Intitolata a Tina Anselmi e Nilde Iotti, 3 gennaio 2022",
   "ente": "ValdarnoPost",
   "url": "https://valdarnopost.it/primo-piano/figline-aperta-la-variantina-intitolata-a-tina-anselmi-e-nilde-iotti"
+ },
+ "od-cesena": {
+  "titolo": "Stradario ed altri luoghi d’interesse toponomastico",
+  "ente": "Unione Valle del Savio",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=406bb39f-b50e-42f8-bafd-1e89ac089cd7"
+ },
+ "od-mercato": {
+  "titolo": "Numeri civici, Mercato Saraceno",
+  "ente": "Unione Valle del Savio",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=e6776f6c-ea5b-4651-a137-aefea1db9847"
+ },
+ "od-bologna": {
+  "titolo": "Le aree verdi, piazze e vie di Bologna dedicate alle donne",
+  "ente": "Comune di Bologna",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=81ce2589-f0a6-4bce-9956-15b200b3b3ed"
+ },
+ "od-galliera": {
+  "titolo": "Numerazione civica",
+  "ente": "Unione Reno Galliera",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=756f89db-b22a-47b4-8b30-7f8edc7b50fa"
+ },
+ "od-firenze": {
+  "titolo": "Toponomastica femminile",
+  "ente": "Comune di Firenze",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=2f484ed3-e4f9-4eeb-afe4-fc7dfeba5f36"
+ },
+ "od-prato": {
+  "titolo": "Stradario",
+  "ente": "Comune di Prato",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=1e1cde72-64bb-4317-a19a-fa01271316ba"
+ },
+ "od-bari": {
+  "titolo": "Stradario, anno 2026",
+  "ente": "Comune di Bari",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=a586e620-7f72-43a9-844f-77b48ce94366"
+ },
+ "od-lecce": {
+  "titolo": "Elenco vie aggiornate al 2017",
+  "ente": "Comune di Lecce",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=a724b155-4a32-47d4-adcb-679187e8da3d"
+ },
+ "od-cadelbosco": {
+  "titolo": "Stradari comunali, Cadelbosco di Sopra",
+  "ente": "Provincia di Reggio Emilia",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=0b265b77-5417-4a0c-8487-61e7d6a9cad6"
+ },
+ "od-riolo": {
+  "titolo": "Elenco delle vie comunali, Riolo Terme",
+  "ente": "Unione della Romagna Faentina",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=f3f33d33-f4ed-4de5-baf8-5d8ddc48648e"
+ },
+ "od-casola": {
+  "titolo": "Elenco delle vie comunali, Casola Valsenio",
+  "ente": "Unione della Romagna Faentina",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=9944939a-44e6-4f81-8da5-8fcada4861c1"
+ },
+ "od-zevio": {
+  "titolo": "Stradario comunale, Zevio",
+  "ente": "Regione Veneto",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=8bc736e6-c473-475c-9c72-430e36c94c61"
+ },
+ "od-occhiobello": {
+  "titolo": "Stradario comunale, Occhiobello",
+  "ente": "Regione Veneto",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=a1e94812-1f39-4431-a1b6-7381db17b659"
+ },
+ "od-ripoli": {
+  "titolo": "Stradario del Comune di Bagno a Ripoli",
+  "ente": "Comune di Bagno a Ripoli",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=5d663b21-a99a-4d7d-9487-2c42f43dd506"
+ },
+ "od-rimini": {
+  "titolo": "Stradario",
+  "ente": "Comune di Rimini",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=47d1c0b0-ada9-4400-9dca-7c82a084cedb"
+ },
+ "od-trento": {
+  "titolo": "Stradario",
+  "ente": "Provincia Autonoma di Trento",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=0a115783-a2dc-4905-aaca-79fb4b86cc42"
+ },
+ "od-corigliano": {
+  "titolo": "Stradario Corigliano-Rossano",
+  "ente": "Comune di Corigliano-Rossano",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=a3cb438d-238b-445e-b300-cf28a63873cc"
+ },
+ "od-palermo": {
+  "titolo": "Indirizzario e stradario del Comune di Palermo",
+  "ente": "Comune di Palermo",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=b0d4e88e-53e0-413f-8d9d-80d8266ac59f"
+ },
+ "od-genova": {
+  "titolo": "Stradario Comune di Genova",
+  "ente": "Comune di Genova",
+  "url": "https://www.dati.gov.it/view-dataset/dataset?id=8992c3ad-0134-474a-84a2-ef600adc8e91"
+ },
+ "ded-monterosso": {
+  "titolo": "Monterosso, una piazza per Tina Anselmi",
+  "ente": "Città della Spezia",
+  "url": "https://www.cittadellaspezia.com/2023/06/04/monterosso-una-piazza-per-tina-anselmi-499029/"
+ },
+ "ded-sestri": {
+  "titolo": "Sestri Levante ha intitolato piazza Tina Anselmi",
+  "ente": "Prima il Levante",
+  "url": "https://primaillevante.it/cronaca/sestri-levante-ha-intitolato-piazza-tina-anselmi/"
+ },
+ "ded-sansalvatore": {
+  "titolo": "Cerimonia di intitolazione di un piazzale a Tina Anselmi",
+  "ente": "Monferrato Web TV",
+  "url": "https://www.monferratowebtv.it/2026/03/03/san-salvatore-monferrato-cerimonia-di-intitolazione-di-un-piazzale-a-tina-anselmi/"
+ },
+ "ded-verona": {
+  "titolo": "Verona, nasce la Cittadella della Giustizia",
+  "ente": "Comune di Verona",
+  "url": "https://www.comune.verona.it/Novita/Comunicati/Verona-nasce-la-cittadella-della-giustizia.-Uno-spazio-in-cui-giustizia-e-sicurezza-passano-attraverso-l-ascolto-e-la-costruzione-dei-legami-tra-le-persone"
+ },
+ "ded-pula": {
+  "titolo": "Inaugurazione piazza Tina Anselmi",
+  "ente": "ANPI",
+  "url": "https://www.anpi.it/inaugurazione-piazza-tina-anselmi"
+ },
+ "ded-riese": {
+  "titolo": "Stele a Tina Anselmi, Riese Pio X",
+  "ente": "Pietre della Memoria",
+  "url": "https://www.pietredellamemoria.it/pietre/stele-a-tina-anselmi-riese-pio-x/"
+ },
+ "ded-ome": {
+  "titolo": "Ome, intestata la piazza a Tina Anselmi",
+  "ente": "Bresciaoggi",
+  "url": "https://www.bresciaoggi.it/territorio-bresciano/sebino-franciacorta/ome-intestata-la-piazza-a-tina-anselmi-1.12661982"
+ },
+ "ded-ravarino": {
+  "titolo": "Intitolazione della scuola secondaria di I grado a Tina Anselmi",
+  "ente": "Ufficio scolastico di Modena",
+  "url": "https://mo.istruzioneer.gov.it/2025/03/12/i-c-2-ravarino-intitolazione-della-scuola-secondaria-di-i-grado-a-tina-anselmi/"
+ },
+ "ded-empoli": {
+  "titolo": "A Casenuove il Parco Tina Anselmi",
+  "ente": "Comune di Empoli",
+  "url": "https://www.comune.empoli.fi.it/Novita/Comunicati/A-Casenuove-il-Parco-Tina-Anselmi-Ministra-della-Repubblica-Italiana"
+ },
+ "ded-medolla": {
+  "titolo": "A Medolla ecco piazza Tina Anselmi",
+  "ente": "Sul Panaro",
+  "url": "https://www.sulpanaro.net/2023/06/dopo-piazza-nilde-iotti-unintitolazione-a-una-donna-a-medolla-ecco-piazza-tina-anselmi/"
+ },
+ "ded-bergamo": {
+  "titolo": "Alla memoria di Tina Anselmi il cortile della biblioteca Caversazzi",
+  "ente": "CISL Bergamo",
+  "url": "https://cisl-bergamo.it/2026/06/03/alla-memoria-della-sindacalista-tina-anselmi-il-cortile-della-biblioteca-caversazzi/"
+ },
+ "ded-montelupo2": {
+  "titolo": "Intitolazione di una piazza a Nilde Iotti e Tina Anselmi",
+  "ente": "Comune di Montelupo Fiorentino",
+  "url": "https://www.comune.montelupo-fiorentino.fi.it/novita/intitolazione-di-una-piazza-a-nilde-iotti-e-tina-anselmi-nellarea-ex-artinvetro-adiacente-a-via-santanna-domenica-7-aprile-alle-ore-11-00-la-cerimonia/"
+ },
+ "ded-castelfranco": {
+  "titolo": "Nilde Iotti e Tina Anselmi: a loro intitolate due strade",
+  "ente": "La Nazione",
+  "url": "https://www.lanazione.it/pontedera/cronaca/nilde-iotti-e-tina-anselmi-a-loro-intitolate-due-strade-c0b79b14"
+ },
+ "ded-gualdo": {
+  "titolo": "Gualdo Tadino, intitolato il parco di San Rocco a Tina Anselmi",
+  "ente": "Radio Tadino",
+  "url": "https://radiotadino.it/2025/11/22/gualdo-tadino-intitolato-il-parco-di-s-rocco-a-tina-anselmi/"
+ },
+ "ded-cernusco": {
+  "titolo": "Venti nuovi luoghi porteranno nomi di donne",
+  "ente": "Prima la Martesana",
+  "url": "https://primalamartesana.it/attualita/a-cernusco-sul-naviglio-venti-nuovi-luoghi-porteranno-nomi-di-donne/"
+ },
+ "ded-cuneo": {
+  "titolo": "21 nuove denominazioni per gli spazi della città",
+  "ente": "Comune di Cuneo",
+  "url": "https://www.comune.cuneo.it/novita/21-nuove-denominazioni-per-gli-spazi-della-citta/"
+ },
+ "ded-montefiascone": {
+  "titolo": "Montefiascone dedica una piazza alle 21 Madri Costituenti",
+  "ente": "Tuscia Times",
+  "url": "https://www.tusciatimes.eu/montefiascone-dedica-una-piazza-alle-21-madri-costituenti/"
+ },
+ "ded-merate": {
+  "titolo": "Merate, il parco di via Allende è intitolato alle 21 Madri Costituenti",
+  "ente": "La Provincia Unica TV",
+  "url": "https://www.laprovinciaunicatv.it/stories/lecco/merate-e-casatese/merate-parco-via-allende-e-intitolato-alle-21-madri-costituenti-o_3084476_11/"
+ },
+ "ded-acquedolci": {
+  "titolo": "Acquedolci consegna la piazza delle Madri Costituenti",
+  "ente": "Indelebili",
+  "url": "https://www.indelebiliweb.it/2026/06/14/acquedolci-consegna-la-piazza-delle-madri-costituenti/"
+ },
+ "ded-nichelino": {
+  "titolo": "Nichelino, nuovo parco dedicato alle Madri Costituenti",
+  "ente": "Torino Sud",
+  "url": "https://www.torinosud.it/politica/nichelino-nuovo-parco-oltestazione-madri-costituenti-inaugurazione-36574"
+ },
+ "ded-villasanta": {
+  "titolo": "Intitolazione di via Donne della Costituente",
+  "ente": "Comune di Villasanta",
+  "url": "https://www.comune.villasanta.mb.it/it/news/intitolazione-via-donne-della-costituente"
+ },
+ "ded-civitavecchia2": {
+  "titolo": "Il Giardino del Pincio porta il nome delle Madri Costituenti",
+  "ente": "Civonline",
+  "url": "https://www.civonline.it/amministrazione/un-tributo-alle-madri-costituenti-il-giardino-del-pincio-porta-il-loro-nome-neom8llp"
+ },
+ "ded-vicenza": {
+  "titolo": "Inaugurato il giardino delle 21 Madri Costituenti",
+  "ente": "Comune di Vicenza",
+  "url": "https://www.comune.vicenza.it/Novita/Comunicati/Al-parco-di-via-Cattaneo-e-stato-inaugurato-Il-giardino-delle-21-madri-Costituenti"
+ },
+ "ded-potenza": {
+  "titolo": "Potenza, inaugurato il Giardino delle Madri Costituenti",
+  "ente": "Ufficio Stampa Basilicata",
+  "url": "https://ufficiostampabasilicata.it/2026/07/29/potenza-inaugurato-il-giardino-delle-madri-costituenti/"
+ },
+ "ded-ragusa": {
+  "titolo": "Ventuno donne per la Costituzione: intitolati i giardini di piazza Dante",
+  "ente": "RagusaH24",
+  "url": "https://www.ragusah24.it/2021/07/14/ventuno-donne-per-la-costituzione-intitolati-i-giardini-di-piazza-dante/"
+ },
+ "ded-teramo": {
+  "titolo": "Tre nuovi nomi in omaggio alle donne costituenti",
+  "ente": "Comune di Teramo",
+  "url": "https://pagamentipa.comune.teramo.it/it/news/toponomastica-tre-nuovi-nomi-in-omaggio-alle-donne-costituenti"
+ },
+ "ded-catania": {
+  "titolo": "Catania, la proposta di intitolare una piazza alle Madri Costituenti",
+  "ente": "CataniaToday",
+  "url": "https://www.cataniatoday.it/cronaca/catania-intitolazione-madri-costituenti-commissione-toponomastica.html"
+ },
+ "ded-ciampino": {
+  "titolo": "Ciampino intitola tre luoghi pubblici alle Madri Costituenti",
+  "ente": "Il Mamilio",
+  "url": "https://www.ilmamilio.it/wp/2026/12/ciampino-intitola-tre-luoghi-pubblici-alle-madri-costituenti-omaggio-a-nilde-iotti-bianca-bianchi-e-maria-federici/"
+ },
+ "ded-montecavolo": {
+  "titolo": "A Montecavolo si inaugura la piazza dedicata a Nilde Iotti",
+  "ente": "Il Resto del Carlino",
+  "url": "https://www.ilrestodelcarlino.it/reggio-emilia/cronaca/a-montecavolo-si-inaugura-la-piazza-dedicata-a-nilde-iotti-ychile39"
+ },
+ "ded-capannoli": {
+  "titolo": "La piazza di Capannoli dedicata a Nilde Iotti",
+  "ente": "Fondazione Nilde Iotti",
+  "url": "https://www.fondazionenildeiotti.it/pagina.php?id=590"
+ },
+ "ded-pescara": {
+  "titolo": "Inaugurata piazza Nilde Iotti ai Colli",
+  "ente": "IlPescara",
+  "url": "https://www.ilpescara.it/politica/inaugurazione-piazza-nilde-iotti-foto.html"
+ },
+ "ded-sanmaurizio": {
+  "titolo": "Una via e una piazza per due grandi donne",
+  "ente": "Comune di San Maurizio Canavese",
+  "url": "https://www.comune.sanmauriziocanavese.to.it/it-it/avvisi/2022/una-via-e-una-piazza-per-due-grandi-donne-229425-1-e89b7f6b2d79a1721fdc88ea3cb9f4eb"
+ },
+ "ded-castiglionelago": {
+  "titolo": "Castiglione del Lago intitola uno spazio pubblico a Nilde Iotti",
+  "ente": "Provincia di Perugia",
+  "url": "https://www.provincia.perugia.it/news/castiglione-del-lago-intitola-uno-spazio-pubblico-nilde-iotti"
+ },
+ "ded-aprilia": {
+  "titolo": "Aprilia intitola a Nilde Iotti un’area verde del centro",
+  "ente": "LatinaToday",
+  "url": "https://www.latinatoday.it/politica/aprilia-parco-nilde-iotti-intitolazione.html"
+ },
+ "ded-sanclemente": {
+  "titolo": "San Clemente, intitolata piazza a Nilde Iotti",
+  "ente": "La Piazza",
+  "url": "https://lapiazzarimini.it/2019/san-clemente-rimini-intitolata-piazza-a-nilde-iotti"
+ },
+ "ded-rubiera": {
+  "titolo": "A Rubiera intitolata una via a Nilde Iotti",
+  "ente": "Reggionline",
+  "url": "https://www.reggionline.com/rubiera-intitolata-via-nilde-iotti"
+ },
+ "ded-milanoiotti3": {
+  "titolo": "Milano, intitolato un giardino a Nilde Iotti",
+  "ente": "Fondazione Nilde Iotti",
+  "url": "https://www.fondazionenildeiotti.it/pagina.php?id=982"
+ },
+ "ded-pisignano": {
+  "titolo": "Inaugurato a Pisignano il parco Nilde Iotti",
+  "ente": "Ravenna24ore",
+  "url": "https://www.ravenna24ore.it/notizie/cronaca/2024/04/19/a-pisignano-e-stato-inaugurato-il-parco-nilde-iotti/"
+ },
+ "ded-poli2": {
+  "titolo": "Poli dedica un giardino a Nilde Iotti",
+  "ente": "Il Messaggero",
+  "url": "https://www.ilmessaggero.it/roma/metropoli/nilde_iotti_giardino_poli-7442376.html"
+ },
+ "ded-bastia": {
+  "titolo": "Bastia Umbra, inaugurate le intitolazioni a Mirella Zampericoli e Nilde Iotti",
+  "ente": "Terrenostre",
+  "url": "https://terrenostre.info/2026/10/bastia_u-inaugurate-intitolazioni-m_zampericoli-n_iotti/"
+ },
+ "ded-budrio": {
+  "titolo": "Intitolazione del parco a Lina Merlin a Budrio",
+  "ente": "AICS Bologna",
+  "url": "https://www.aicsbologna.it/2017/03/10/intitolazione-parco-a-lina-merlin-a-budrio/"
+ },
+ "ded-santarcangelo": {
+  "titolo": "Intitolato a Teresa Mattei il parco di San Bartolo",
+  "ente": "Comune di Santarcangelo di Romagna",
+  "url": "https://www.comune.santarcangelo.rn.it/it/news/intitolato-a-teresa-mattei-il-parco-di-san-bartolo?type=2"
+ },
+ "ded-collegno": {
+  "titolo": "Inaugurata la struttura Teresa Noce",
+  "ente": "Comune di Collegno",
+  "url": "https://www.comune.collegno.to.it/novita/inaugurata-teresa-noce/"
+ },
+ "ded-rame2": {
+  "titolo": "Milano dedica un parco a Franca Rame",
+  "ente": "Archivio Dario Fo",
+  "url": "https://archivioblog.dariofo.it/content/milano-dedica-un-parco-franca-rame"
+ },
+ "ded-santarpino": {
+  "titolo": "Intitolato a Franca Rame l’asilo nido comunale",
+  "ente": "AtellaNews",
+  "url": "https://www.atellanews.it/intitolato-a-franca-rame-lasilo-nido-comunale/"
+ },
+ "ded-catanzaro": {
+  "titolo": "La Cittadella regionale intitolata a Jole Santelli",
+  "ente": "Regioni.it",
+  "url": "https://www.regioni.it/dalleregioni/2020/12/28/calabria-la-cittadella-regionale-intitolata-a-jole-santelli-625301/"
+ },
+ "ded-altilia": {
+  "titolo": "Altilia: a Jole Santelli intitolata una piazza",
+  "ente": "Kmetro0",
+  "url": "https://kmetro0.eu/2020/11/10/comune-di-altilia-a-jole-santelli-intitolata-una-piazza/"
+ },
+ "ded-caltanissetta": {
+  "titolo": "Intitolata a Rita Borsellino la scuola primaria di Santa Barbara",
+  "ente": "Il Fatto Nisseno",
+  "url": "https://www.ilfattonisseno.it/2023/02/caltanissetta-intitolata-a-rita-borsellino-scuola-primaria-del-villaggio-santa-barbara/"
+ },
+ "ded-valenza": {
+  "titolo": "Valenza, scuola intitolata a Paolo e Rita Borsellino",
+  "ente": "Radio Gold",
+  "url": "https://radiogold.it/news-alessandria/cronaca/298667-istituto-comprensivo-valenza-paolo-rita-borsellino/"
+ },
+ "ded-palermo": {
+  "titolo": "La storia della scuola",
+  "ente": "IC Rita Borsellino",
+  "url": "https://www.icsritaborsellino.edu.it/la-scuola/"
+ },
+ "ded-romalussu": {
+  "titolo": "Nuova biblioteca Joyce Lussu",
+  "ente": "Biblioteche di Roma",
+  "url": "https://www.bibliotechediroma.it/opac/news/nuova-biblioteca-joyce-lussu/33517"
+ },
+ "ded-nocara": {
+  "titolo": "Nocara dedica una via al primo sindaco donna d’Italia",
+  "ente": "Paese24",
+  "url": "https://www.paese24.it/45532/alto-jonio/nocara-dedica-una-via-al-primo-sindaco-donna-ditalia-calabrese-di-24-anni-eletta-nel-1946.html"
+ },
+ "ded-massafermana": {
+  "titolo": "Targa in memoria di Ada Natali",
+  "ente": "Terra di memorie",
+  "url": "https://www.terradimemorie.it/targa-in-memoria-di-ada-natali-a-massa-fermana/"
+ },
+ "ded-bergamolevi2": {
+  "titolo": "Il parco di via Mascagni intitolato a Rita Levi Montalcini",
+  "ente": "Socialbg",
+  "url": "https://www.socialbg.it/il-parco-di-via-mascagni-intitolato-a-rita-levi-montalcini-grazie-ai-bimbi-della-cavezzali/"
+ },
+ "ded-castellaneta": {
+  "titolo": "Castellaneta, tre luoghi pubblici intitolati a donne",
+  "ente": "ViviWebTv",
+  "url": "https://www.viviwebtv.it/articolo/castellaneta-celebra-l8-marzo-tre-luoghi-pubblici-intitolati-a-grandi-icone-femminili_107440"
+ },
+ "ded-trinita": {
+  "titolo": "Trinità intitola una piazza a Adelaide Aglietta",
+  "ente": "La Fedeltà",
+  "url": "https://www.lafedelta.it/2015/05/19/trinita-intitola-una-piazza-a-adelaide-aglietta/"
+ },
+ "ded-imola": {
+  "titolo": "Osservanza: intitolati due viali a Franco Basaglia e Franca Ongaro",
+  "ente": "Leggilanotizia",
+  "url": "https://www.leggilanotizia.it/2026/11/23/osservanza-intitolati-due-viali-a-franco-basaglia-e-franca-ongaro/"
+ },
+ "ded-torinoaglietta": {
+  "titolo": "Da oggi Torino ha una via dedicata ad Adelaide Aglietta",
+  "ente": "Comune di Torino",
+  "url": "https://comunicatistampa.comune.torino.it/archivio/2013/article_529.shtml"
+ },
+ "mim-statali": {
+  "titolo": "Anagrafe delle scuole statali, anno scolastico 2026/27",
+  "ente": "Ministero dell’Istruzione e del Merito",
+  "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0400SCUANAGRAFESTAT"
+ },
+ "mim-paritarie": {
+  "titolo": "Anagrafe delle scuole paritarie, anno scolastico 2026/27",
+  "ente": "Ministero dell’Istruzione e del Merito",
+  "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0410SCUANAGRAFEPAR"
+ },
+ "mim-aut": {
+  "titolo": "Anagrafe delle scuole di Aosta, Trento e Bolzano, anno scolastico 2026/27",
+  "ente": "Ministero dell’Istruzione e del Merito",
+  "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/?area=Scuole&datasetId=DS0420SCUANAAUTSTAT"
  }
 }

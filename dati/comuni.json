@@ -1,205 +1,1386 @@
 {
- "Abruzzo|Cepagatti": [363.0, 310.9],
- "Abruzzo|L’Aquila": [329.8, 313.7],
- "Abruzzo|Montesilvano": [365.9, 300.9],
- "Abruzzo|Mosciano Sant’Angelo": [352.4, 286.0],
- "Abruzzo|Pescara": [368.9, 304.3],
- "Abruzzo|Pianella": [361.5, 308.7],
- "Calabria|Crotone": [534.0, 517.7],
- "Calabria|Roccaforte del Greco": [475.1, 591.8],
- "Calabria|Roggiano Gravina": [481.0, 486.2],
- "Calabria|Vibo Valentia": [482.8, 549.1],
- "Campania|Caserta": [381.1, 396.0],
- "Campania|Casoria": [379.7, 407.1],
- "Campania|Napoli": [378.7, 410.9],
- "Campania|Pomigliano d’Arco": [384.3, 406.7],
- "Campania|Roccapiemonte": [400.5, 415.7],
- "Campania|Salerno": [406.0, 421.0],
- "Campania|Sant’Arpino": [377.4, 404.0],
- "Emilia-Romagna|Albareto": [206.1, 162.6],
- "Emilia-Romagna|Argelato": [224.1, 165.4],
- "Emilia-Romagna|Bagnacavallo": [254.7, 179.5],
- "Emilia-Romagna|Bellaria-Igea Marina": [279.0, 196.6],
- "Emilia-Romagna|Bentivoglio": [227.6, 165.6],
- "Emilia-Romagna|Bibbiano": [182.7, 164.9],
- "Emilia-Romagna|Bologna": [224.1, 175.2],
- "Emilia-Romagna|Bomporto": [209.3, 159.6],
- "Emilia-Romagna|Cadelbosco di Sopra": [188.5, 157.9],
- "Emilia-Romagna|Calderara di Reno": [220.8, 170.7],
- "Emilia-Romagna|Carpi": [201.7, 156.6],
- "Emilia-Romagna|Casalecchio di Reno": [221.1, 176.5],
- "Emilia-Romagna|Castel Maggiore": [225.0, 169.6],
- "Emilia-Romagna|Castel San Pietro Terme": [236.1, 181.2],
- "Emilia-Romagna|Castelfranco Emilia": [210.2, 168.9],
- "Emilia-Romagna|Castelnovo di Sotto": [187.0, 154.9],
- "Emilia-Romagna|Castelnuovo Rangone": [204.7, 172.0],
- "Emilia-Romagna|Castenaso": [230.2, 173.7],
- "Emilia-Romagna|Cesena": [268.1, 197.3],
- "Emilia-Romagna|Collecchio": [170.4, 159.2],
- "Emilia-Romagna|Conselice": [247.4, 173.3],
- "Emilia-Romagna|Crespellano": [214.3, 174.2],
- "Emilia-Romagna|Fanano": [198.7, 194.5],
- "Emilia-Romagna|Ferrara": [236.8, 151.9],
- "Emilia-Romagna|Forlì": [258.2, 192.2],
- "Emilia-Romagna|Imola": [242.2, 183.6],
- "Emilia-Romagna|Luzzara": [192.6, 145.0],
- "Emilia-Romagna|Modena": [204.2, 165.4],
- "Emilia-Romagna|Molinella": [239.5, 166.5],
- "Emilia-Romagna|Monte San Pietro": [214.5, 179.1],
- "Emilia-Romagna|Nonantola": [209.5, 163.3],
- "Emilia-Romagna|Ozzano dell’Emilia": [230.7, 178.3],
- "Emilia-Romagna|Parma": [175.6, 155.9],
- "Emilia-Romagna|Piacenza": [145.5, 139.5],
- "Emilia-Romagna|Ravenna": [265.4, 179.1],
- "Emilia-Romagna|Reggio Emilia": [190.2, 162.4],
- "Emilia-Romagna|Rimini": [283.8, 202.1],
- "Emilia-Romagna|San Cesario sul Panaro": [209.5, 170.9],
- "Emilia-Romagna|San Giorgio di Piano": [225.5, 164.9],
- "Emilia-Romagna|San Giovanni in Persiceto": [216.5, 165.8],
- "Emilia-Romagna|San Secondo Parmense": [170.9, 147.8],
- "Emilia-Romagna|Sant’Ilario d’Enza": [181.4, 158.5],
- "Emilia-Romagna|Sassuolo": [197.7, 172.6],
- "Emilia-Romagna|Savignano sul Rubicone": [275.7, 200.3],
- "Emilia-Romagna|Toano": [187.3, 183.9],
- "Friuli-Venezia Giulia|Fagagna": [302.2, 64.6],
- "Friuli-Venezia Giulia|Mereto di Tomba": [300.1, 68.4],
- "Friuli-Venezia Giulia|Mortegliano": [306.4, 75.1],
- "Friuli-Venezia Giulia|San Pier d’Isonzo": [320.5, 81.1],
- "Friuli-Venezia Giulia|Tarvisio": [323.5, 36.8],
- "Friuli-Venezia Giulia|Trieste": [335.6, 93.2],
- "Friuli-Venezia Giulia|Udine": [309.0, 66.7],
- "Lazio|Ciampino": [291.9, 352.1],
- "Lazio|Civitavecchia": [251.3, 334.1],
- "Lazio|Genazzano": [310.3, 349.5],
- "Lazio|Guidonia Montecelio": [297.4, 339.0],
- "Lazio|Minturno": [350.8, 385.1],
- "Lazio|Monteleone Sabino": [303.4, 322.8],
- "Lazio|Monterotondo": [292.1, 335.4],
- "Lazio|Rieti": [302.9, 311.4],
- "Lazio|Roma": [287.2, 346.2],
- "Liguria|Campomorone": [107.3, 175.7],
- "Liguria|Genova": [110.1, 182.7],
- "Liguria|Lavagna": [129.7, 189.2],
- "Liguria|Noli": [84.8, 195.8],
- "Liguria|Sarzana": [158.9, 201.9],
- "Liguria|Varese Ligure": [141.1, 184.4],
- "Lombardia|Arese": [116.4, 106.5],
- "Lombardia|Bellusco": [132.3, 101.8],
- "Lombardia|Borgosatollo": [170.8, 110.9],
- "Lombardia|Brescia": [169.6, 107.0],
- "Lombardia|Cambiago": [133.1, 104.4],
- "Lombardia|Cardano al Campo": [102.0, 99.9],
- "Lombardia|Castenedolo": [173.2, 111.1],
- "Lombardia|Cernusco sul Naviglio": [128.4, 108.1],
- "Lombardia|Cesano Maderno": [119.9, 101.2],
- "Lombardia|Cinisello Balsamo": [122.8, 106.0],
- "Lombardia|Codevilla": [115.5, 145.5],
- "Lombardia|Corsico": [118.0, 114.4],
- "Lombardia|Gallarate": [103.1, 99.2],
- "Lombardia|Mantova": [197.4, 131.5],
- "Lombardia|Milano": [121.7, 112.2],
- "Lombardia|Monza": [125.5, 104.5],
- "Lombardia|Orsenigo": [121.1, 91.3],
- "Lombardia|Paderno Dugnano": [120.5, 105.2],
- "Lombardia|Pessano con Bornago": [130.6, 106.5],
- "Lombardia|Rozzano": [120.1, 117.7],
- "Lombardia|Suzzara": [195.1, 142.7],
- "Lombardia|Vimercate": [130.0, 102.1],
- "Marche|Cantiano": [288.5, 241.0],
- "Marche|Colbordolo": [292.0, 217.5],
- "Marche|Fano": [306.1, 215.5],
- "Marche|Fermo": [342.7, 258.8],
- "Marche|Macerata": [329.1, 250.5],
- "Marche|Massa Fermana": [330.7, 260.5],
- "Marche|Monte San Giusto": [336.1, 254.3],
- "Marche|Sant’Elpidio a Mare": [340.7, 254.4],
- "Molise|Termoli": [410.1, 332.2],
- "Piemonte|Alessandria": [94.4, 149.1],
- "Piemonte|Chivasso": [60.6, 130.0],
- "Piemonte|Domodossola": [80.1, 68.7],
- "Piemonte|Moncalieri": [50.6, 142.6],
- "Piemonte|Nichelino": [49.2, 142.6],
- "Piemonte|Novara": [95.0, 113.3],
- "Piemonte|Pianezza": [44.5, 135.6],
- "Piemonte|Rivalta di Torino": [43.0, 140.3],
- "Piemonte|San Bernardino Verbano": [90.5, 79.4],
- "Piemonte|Torino": [50.9, 137.9],
- "Piemonte|Torre Pellice": [28.4, 154.1],
- "Piemonte|Valenza": [96.0, 142.2],
- "Piemonte|Verbania": [92.0, 81.8],
- "Puglia|Bari": [508.5, 383.1],
- "Puglia|Carovigno": [551.0, 406.9],
- "Puglia|Lecce": [579.5, 427.7],
- "Puglia|Orta Nova": [449.1, 374.2],
- "Sardegna|Ales": [103.3, 490.9],
- "Sardegna|Borutta": [99.8, 440.8],
- "Sardegna|Cagliari": [118.9, 526.7],
- "Sardegna|Carbonia": [88.0, 531.0],
- "Sardegna|Guspini": [94.0, 506.1],
- "Sardegna|Musei": [95.5, 521.9],
- "Sardegna|Nuoro": [129.3, 454.2],
- "Sardegna|Olbia": [137.9, 414.1],
- "Sardegna|Oristano": [91.9, 481.9],
- "Sardegna|Villamassargia": [94.2, 523.7],
- "Sicilia|Agrigento": [355.7, 648.3],
- "Sicilia|Caltagirone": [405.8, 650.5],
- "Sicilia|Canicattì": [369.9, 644.4],
- "Sicilia|Catania": [434.2, 631.8],
- "Sicilia|Modica": [420.3, 675.0],
- "Sicilia|Palermo": [341.9, 595.3],
- "Sicilia|Ragusa": [418.2, 670.6],
- "Toscana|Arezzo": [252.3, 242.9],
- "Toscana|Bagno a Ripoli": [224.7, 224.6],
- "Toscana|Bucine": [239.4, 242.4],
- "Toscana|Calci": [186.0, 227.2],
- "Toscana|Calcinaia": [190.8, 229.9],
- "Toscana|Castel del Piano": [236.9, 281.4],
- "Toscana|Castelfiorentino": [207.9, 234.4],
- "Toscana|Castiglion Fibocchi": [246.4, 238.8],
- "Toscana|Certaldo": [211.4, 238.5],
- "Toscana|Civitella in Val di Chiana": [244.8, 246.2],
- "Toscana|Empoli": [206.7, 227.3],
- "Toscana|Figline Valdarno": [232.2, 233.1],
- "Toscana|Firenze": [221.0, 222.8],
- "Toscana|Laterina": [244.3, 240.6],
- "Toscana|Livorno": [176.9, 239.4],
- "Toscana|Monte San Savino": [245.1, 251.9],
- "Toscana|Palaia": [198.3, 234.9],
- "Toscana|Piombino": [187.3, 280.4],
- "Toscana|Pisa": [180.5, 228.4],
- "Toscana|Pistoia": [205.2, 213.1],
- "Toscana|Poggibonsi": [216.8, 243.5],
- "Toscana|Ponsacco": [191.4, 233.9],
- "Toscana|Pontedera": [191.5, 231.4],
- "Toscana|Prato": [213.6, 216.3],
- "Toscana|Rignano sull’Arno": [231.0, 226.4],
- "Toscana|Rosignano Marittimo": [184.2, 248.4],
- "Toscana|San Piero a Sieve": [224.4, 210.5],
- "Toscana|San Quirico d’Orcia": [239.8, 270.3],
- "Toscana|Scandicci": [218.2, 224.6],
- "Toscana|Sesto Fiorentino": [218.7, 219.4],
- "Toscana|Sinalunga": [246.3, 259.6],
- "Toscana|Viareggio": [172.9, 218.0],
- "Toscana|Vicchio": [231.0, 212.2],
- "Trentino-Alto Adige|Bolzano": [220.3, 42.3],
- "Trentino-Alto Adige|Trento": [211.0, 70.8],
- "Umbria|Foligno": [293.6, 275.1],
- "Umbria|Norcia": [313.4, 285.1],
- "Umbria|Perugia": [277.9, 265.3],
- "Umbria|Spello": [291.7, 272.7],
- "Umbria|Terni": [291.9, 301.3],
- "Valle d’Aosta|Aosta": [34.4, 93.2],
- "Valle d’Aosta|Étroubles": [30.5, 87.6],
- "Veneto|Adria": [256.9, 136.8],
- "Veneto|Chioggia": [266.9, 125.4],
- "Veneto|Grezzana": [207.1, 107.1],
- "Veneto|Negrar": [203.4, 106.8],
- "Veneto|Oderzo": [275.4, 87.6],
- "Veneto|Padova": [248.0, 113.5],
- "Veneto|Rovigo": [244.3, 136.2],
- "Veneto|San Donà di Piave": [279.3, 97.5],
- "Veneto|Saonara": [252.7, 116.2],
- "Veneto|Venezia": [268.9, 110.8],
- "Veneto|Verona": [206.1, 112.8],
- "Veneto|Veronella": [221.9, 120.0]
+ "Abruzzo|Cepagatti": [
+  363.0,
+  310.9
+ ],
+ "Abruzzo|L’Aquila": [
+  329.8,
+  313.7
+ ],
+ "Abruzzo|Montesilvano": [
+  365.9,
+  300.9
+ ],
+ "Abruzzo|Mosciano Sant’Angelo": [
+  352.4,
+  286.0
+ ],
+ "Abruzzo|Pescara": [
+  368.9,
+  304.3
+ ],
+ "Abruzzo|Pianella": [
+  361.5,
+  308.7
+ ],
+ "Abruzzo|Spoltore": [
+  365.9,
+  304.7
+ ],
+ "Abruzzo|Teramo": [
+  343.4,
+  292.2
+ ],
+ "Basilicata|Potenza": [
+  457.6,
+  419.5
+ ],
+ "Calabria|Altilia": [
+  520.6,
+  512.2
+ ],
+ "Calabria|Catanzaro": [
+  507.8,
+  533.3
+ ],
+ "Calabria|Corigliano-Rossano": [
+  504.8,
+  485.2
+ ],
+ "Calabria|Crotone": [
+  534.0,
+  517.7
+ ],
+ "Calabria|Filadelfia": [
+  492.2,
+  541.1
+ ],
+ "Calabria|Nocara": [
+  494.8,
+  452.8
+ ],
+ "Calabria|Roccaforte del Greco": [
+  475.1,
+  591.8
+ ],
+ "Calabria|Roggiano Gravina": [
+  481.0,
+  486.2
+ ],
+ "Calabria|Sersale": [
+  513.7,
+  524.2
+ ],
+ "Calabria|Vibo Valentia": [
+  482.8,
+  549.1
+ ],
+ "Campania|Afragola": [
+  380.5,
+  406.1
+ ],
+ "Campania|Battipaglia": [
+  415.9,
+  424.8
+ ],
+ "Campania|Calvi Risorta": [
+  370.4,
+  387.1
+ ],
+ "Campania|Casandrino": [
+  377.4,
+  405.9
+ ],
+ "Campania|Caserta": [
+  381.1,
+  396.0
+ ],
+ "Campania|Casoria": [
+  379.7,
+  407.1
+ ],
+ "Campania|Giugliano in Campania": [
+  375.1,
+  406.0
+ ],
+ "Campania|Napoli": [
+  378.7,
+  410.9
+ ],
+ "Campania|Pomigliano d’Arco": [
+  384.3,
+  406.7
+ ],
+ "Campania|Pozzuoli": [
+  370.0,
+  412.0
+ ],
+ "Campania|Quarto": [
+  372.3,
+  409.5
+ ],
+ "Campania|Roccapiemonte": [
+  400.5,
+  415.7
+ ],
+ "Campania|Salerno": [
+  406.0,
+  421.0
+ ],
+ "Campania|San Felice a Cancello": [
+  389.1,
+  399.2
+ ],
+ "Campania|San Giorgio del Sannio": [
+  407.3,
+  394.6
+ ],
+ "Campania|San Tammaro": [
+  375.9,
+  396.1
+ ],
+ "Campania|Santa Maria Capua Vetere": [
+  377.0,
+  395.7
+ ],
+ "Campania|Sant’Arpino": [
+  377.4,
+  404.0
+ ],
+ "Campania|Saviano": [
+  390.4,
+  406.6
+ ],
+ "Campania|Vairano Patenora": [
+  369.9,
+  379.1
+ ],
+ "Emilia-Romagna|Albareto": [
+  206.1,
+  162.6
+ ],
+ "Emilia-Romagna|Argelato": [
+  224.1,
+  165.4
+ ],
+ "Emilia-Romagna|Argenta": [
+  247.5,
+  166.4
+ ],
+ "Emilia-Romagna|Bagnacavallo": [
+  254.7,
+  179.5
+ ],
+ "Emilia-Romagna|Bellaria-Igea Marina": [
+  279.0,
+  196.6
+ ],
+ "Emilia-Romagna|Bentivoglio": [
+  227.6,
+  165.6
+ ],
+ "Emilia-Romagna|Bibbiano": [
+  182.7,
+  164.9
+ ],
+ "Emilia-Romagna|Bologna": [
+  224.1,
+  175.2
+ ],
+ "Emilia-Romagna|Bomporto": [
+  209.3,
+  159.6
+ ],
+ "Emilia-Romagna|Budrio": [
+  233.3,
+  172.0
+ ],
+ "Emilia-Romagna|Cadelbosco di Sopra": [
+  188.5,
+  157.9
+ ],
+ "Emilia-Romagna|Calderara di Reno": [
+  220.8,
+  170.7
+ ],
+ "Emilia-Romagna|Carpi": [
+  201.7,
+  156.6
+ ],
+ "Emilia-Romagna|Casalecchio di Reno": [
+  221.1,
+  176.5
+ ],
+ "Emilia-Romagna|Casola Valsenio": [
+  238.3,
+  192.7
+ ],
+ "Emilia-Romagna|Castel Maggiore": [
+  225.0,
+  169.6
+ ],
+ "Emilia-Romagna|Castel San Pietro Terme": [
+  236.1,
+  181.2
+ ],
+ "Emilia-Romagna|Castelfranco Emilia": [
+  210.2,
+  168.9
+ ],
+ "Emilia-Romagna|Castelnovo di Sotto": [
+  187.0,
+  154.9
+ ],
+ "Emilia-Romagna|Castelnuovo Rangone": [
+  204.7,
+  172.0
+ ],
+ "Emilia-Romagna|Castenaso": [
+  230.2,
+  173.7
+ ],
+ "Emilia-Romagna|Cervia": [
+  272.8,
+  188.9
+ ],
+ "Emilia-Romagna|Cesena": [
+  268.1,
+  197.3
+ ],
+ "Emilia-Romagna|Collecchio": [
+  170.4,
+  159.2
+ ],
+ "Emilia-Romagna|Conselice": [
+  247.4,
+  173.3
+ ],
+ "Emilia-Romagna|Crespellano": [
+  214.3,
+  174.2
+ ],
+ "Emilia-Romagna|Fanano": [
+  198.7,
+  194.5
+ ],
+ "Emilia-Romagna|Felino": [
+  171.5,
+  162.7
+ ],
+ "Emilia-Romagna|Ferrara": [
+  236.8,
+  151.9
+ ],
+ "Emilia-Romagna|Forlì": [
+  258.2,
+  192.2
+ ],
+ "Emilia-Romagna|Formigine": [
+  200.6,
+  170.5
+ ],
+ "Emilia-Romagna|Gragnano Trebbiense": [
+  139.7,
+  142.2
+ ],
+ "Emilia-Romagna|Imola": [
+  242.2,
+  183.6
+ ],
+ "Emilia-Romagna|Luzzara": [
+  192.6,
+  145.0
+ ],
+ "Emilia-Romagna|Medolla": [
+  210.6,
+  152.1
+ ],
+ "Emilia-Romagna|Mercato Saraceno": [
+  266.3,
+  209.1
+ ],
+ "Emilia-Romagna|Modena": [
+  204.2,
+  165.4
+ ],
+ "Emilia-Romagna|Molinella": [
+  239.5,
+  166.5
+ ],
+ "Emilia-Romagna|Monte San Pietro": [
+  214.5,
+  179.1
+ ],
+ "Emilia-Romagna|Noceto": [
+  168.5,
+  155.4
+ ],
+ "Emilia-Romagna|Nonantola": [
+  209.5,
+  163.3
+ ],
+ "Emilia-Romagna|Ozzano dell’Emilia": [
+  230.7,
+  178.3
+ ],
+ "Emilia-Romagna|Parma": [
+  175.6,
+  155.9
+ ],
+ "Emilia-Romagna|Piacenza": [
+  145.5,
+  139.5
+ ],
+ "Emilia-Romagna|Pianoro": [
+  224.5,
+  182.1
+ ],
+ "Emilia-Romagna|Quattro Castella": [
+  182.8,
+  166.7
+ ],
+ "Emilia-Romagna|Ravarino": [
+  212.2,
+  160.1
+ ],
+ "Emilia-Romagna|Ravenna": [
+  265.4,
+  179.1
+ ],
+ "Emilia-Romagna|Reggio Emilia": [
+  190.2,
+  162.4
+ ],
+ "Emilia-Romagna|Reggio nell’Emilia": [
+  190.2,
+  162.4
+ ],
+ "Emilia-Romagna|Rimini": [
+  283.8,
+  202.1
+ ],
+ "Emilia-Romagna|Riolo Terme": [
+  243.1,
+  189.1
+ ],
+ "Emilia-Romagna|Rubiera": [
+  197.3,
+  165.4
+ ],
+ "Emilia-Romagna|San Cesario sul Panaro": [
+  209.5,
+  170.9
+ ],
+ "Emilia-Romagna|San Clemente": [
+  287.1,
+  210.3
+ ],
+ "Emilia-Romagna|San Giorgio di Piano": [
+  225.5,
+  164.9
+ ],
+ "Emilia-Romagna|San Giovanni in Persiceto": [
+  216.5,
+  165.8
+ ],
+ "Emilia-Romagna|San Secondo Parmense": [
+  170.9,
+  147.8
+ ],
+ "Emilia-Romagna|Santarcangelo di Romagna": [
+  278.1,
+  201.9
+ ],
+ "Emilia-Romagna|Sant’Ilario d’Enza": [
+  181.4,
+  158.5
+ ],
+ "Emilia-Romagna|Sassuolo": [
+  197.7,
+  172.6
+ ],
+ "Emilia-Romagna|Savignano sul Rubicone": [
+  275.7,
+  200.3
+ ],
+ "Emilia-Romagna|Scandiano": [
+  193.4,
+  169.0
+ ],
+ "Emilia-Romagna|Toano": [
+  187.3,
+  183.9
+ ],
+ "Friuli-Venezia Giulia|Fagagna": [
+  302.2,
+  64.6
+ ],
+ "Friuli-Venezia Giulia|Fontanafredda": [
+  278.3,
+  74.5
+ ],
+ "Friuli-Venezia Giulia|Latisana": [
+  299.3,
+  87.3
+ ],
+ "Friuli-Venezia Giulia|Mereto di Tomba": [
+  300.1,
+  68.4
+ ],
+ "Friuli-Venezia Giulia|Mortegliano": [
+  306.4,
+  75.1
+ ],
+ "Friuli-Venezia Giulia|San Pier d’Isonzo": [
+  320.5,
+  81.1
+ ],
+ "Friuli-Venezia Giulia|Tarvisio": [
+  323.5,
+  36.8
+ ],
+ "Friuli-Venezia Giulia|Trieste": [
+  335.6,
+  93.2
+ ],
+ "Friuli-Venezia Giulia|Udine": [
+  309.0,
+  66.7
+ ],
+ "Lazio|Alatri": [
+  329.0,
+  355.0
+ ],
+ "Lazio|Aprilia": [
+  295.1,
+  365.7
+ ],
+ "Lazio|Cassino": [
+  354.2,
+  370.0
+ ],
+ "Lazio|Ciampino": [
+  291.9,
+  352.1
+ ],
+ "Lazio|Civitavecchia": [
+  251.3,
+  334.1
+ ],
+ "Lazio|Fiumicino": [
+  273.9,
+  354.8
+ ],
+ "Lazio|Genazzano": [
+  310.3,
+  349.5
+ ],
+ "Lazio|Guidonia Montecelio": [
+  297.4,
+  339.0
+ ],
+ "Lazio|Lanuvio": [
+  296.9,
+  360.4
+ ],
+ "Lazio|Minturno": [
+  350.8,
+  385.1
+ ],
+ "Lazio|Montefiascone": [
+  261.8,
+  303.9
+ ],
+ "Lazio|Monteleone Sabino": [
+  303.4,
+  322.8
+ ],
+ "Lazio|Monterotondo": [
+  292.1,
+  335.4
+ ],
+ "Lazio|Poli": [
+  306.0,
+  345.6
+ ],
+ "Lazio|Rieti": [
+  302.9,
+  311.4
+ ],
+ "Lazio|Roma": [
+  287.2,
+  346.2
+ ],
+ "Lazio|Sabaudia": [
+  314.7,
+  384.4
+ ],
+ "Lazio|Zagarolo": [
+  302.5,
+  348.9
+ ],
+ "Liguria|Campomorone": [
+  107.3,
+  175.7
+ ],
+ "Liguria|Genova": [
+  110.1,
+  182.7
+ ],
+ "Liguria|La Spezia": [
+  152.3,
+  202.6
+ ],
+ "Liguria|Lavagna": [
+  129.7,
+  189.2
+ ],
+ "Liguria|Monterosso al Mare": [
+  144.1,
+  199.7
+ ],
+ "Liguria|Noli": [
+  84.8,
+  195.8
+ ],
+ "Liguria|Sarzana": [
+  158.9,
+  201.9
+ ],
+ "Liguria|Savona": [
+  87.8,
+  189.0
+ ],
+ "Liguria|Sestri Levante": [
+  131.7,
+  191.4
+ ],
+ "Liguria|Varese Ligure": [
+  141.1,
+  184.4
+ ],
+ "Lombardia|Arese": [
+  116.4,
+  106.5
+ ],
+ "Lombardia|Bagnolo Cremasco": [
+  141.5,
+  119.0
+ ],
+ "Lombardia|Bellusco": [
+  132.3,
+  101.8
+ ],
+ "Lombardia|Bergamo": [
+  143.9,
+  96.7
+ ],
+ "Lombardia|Bollate": [
+  118.4,
+  106.7
+ ],
+ "Lombardia|Borgosatollo": [
+  170.8,
+  110.9
+ ],
+ "Lombardia|Brescia": [
+  169.6,
+  107.0
+ ],
+ "Lombardia|Buccinasco": [
+  117.9,
+  116.0
+ ],
+ "Lombardia|Cambiago": [
+  133.1,
+  104.4
+ ],
+ "Lombardia|Cardano al Campo": [
+  102.0,
+  99.9
+ ],
+ "Lombardia|Castenedolo": [
+  173.2,
+  111.1
+ ],
+ "Lombardia|Cernusco sul Naviglio": [
+  128.4,
+  108.1
+ ],
+ "Lombardia|Cesano Maderno": [
+  119.9,
+  101.2
+ ],
+ "Lombardia|Cinisello Balsamo": [
+  122.8,
+  106.0
+ ],
+ "Lombardia|Codevilla": [
+  115.5,
+  145.5
+ ],
+ "Lombardia|Corsico": [
+  118.0,
+  114.4
+ ],
+ "Lombardia|Cuggiono": [
+  104.2,
+  109.4
+ ],
+ "Lombardia|Gallarate": [
+  103.1,
+  99.2
+ ],
+ "Lombardia|Gorgonzola": [
+  131.7,
+  107.8
+ ],
+ "Lombardia|Legnano": [
+  108.8,
+  103.3
+ ],
+ "Lombardia|Lissone": [
+  124.0,
+  102.4
+ ],
+ "Lombardia|Locate di Triulzi": [
+  123.3,
+  119.3
+ ],
+ "Lombardia|Mantova": [
+  197.4,
+  131.5
+ ],
+ "Lombardia|Merate": [
+  132.4,
+  97.2
+ ],
+ "Lombardia|Milano": [
+  121.7,
+  112.2
+ ],
+ "Lombardia|Missaglia": [
+  128.4,
+  96.1
+ ],
+ "Lombardia|Montagna in Valtellina": [
+  154.5,
+  64.5
+ ],
+ "Lombardia|Montichiari": [
+  178.3,
+  115.0
+ ],
+ "Lombardia|Monza": [
+  125.5,
+  104.5
+ ],
+ "Lombardia|Nerviano": [
+  111.8,
+  106.3
+ ],
+ "Lombardia|Ome": [
+  165.1,
+  101.0
+ ],
+ "Lombardia|Orsenigo": [
+  121.1,
+  91.3
+ ],
+ "Lombardia|Paderno Dugnano": [
+  120.5,
+  105.2
+ ],
+ "Lombardia|Peschiera Borromeo": [
+  128.2,
+  114.0
+ ],
+ "Lombardia|Pessano con Bornago": [
+  130.6,
+  106.5
+ ],
+ "Lombardia|Poncarale": [
+  168.0,
+  112.0
+ ],
+ "Lombardia|Rozzano": [
+  120.1,
+  117.7
+ ],
+ "Lombardia|San Giorgio Bigarello": [
+  199.6,
+  131.3
+ ],
+ "Lombardia|Suisio": [
+  136.2,
+  99.3
+ ],
+ "Lombardia|Suzzara": [
+  195.1,
+  142.7
+ ],
+ "Lombardia|Turbigo": [
+  100.5,
+  107.8
+ ],
+ "Lombardia|Villasanta": [
+  127.2,
+  102.7
+ ],
+ "Lombardia|Vimercate": [
+  130.0,
+  102.1
+ ],
+ "Marche|Cantiano": [
+  288.5,
+  241.0
+ ],
+ "Marche|Chiaravalle": [
+  321.8,
+  230.7
+ ],
+ "Marche|Colbordolo": [
+  292.0,
+  217.5
+ ],
+ "Marche|Fano": [
+  306.1,
+  215.5
+ ],
+ "Marche|Fermo": [
+  342.7,
+  258.8
+ ],
+ "Marche|Macerata": [
+  329.1,
+  250.5
+ ],
+ "Marche|Massa Fermana": [
+  330.7,
+  260.5
+ ],
+ "Marche|Monte San Giusto": [
+  336.1,
+  254.3
+ ],
+ "Marche|Montecosaro": [
+  338.0,
+  248.8
+ ],
+ "Marche|Porto Sant’Elpidio": [
+  344.1,
+  252.7
+ ],
+ "Marche|Potenza Picena": [
+  337.0,
+  245.5
+ ],
+ "Marche|Sant’Elpidio a Mare": [
+  340.7,
+  254.4
+ ],
+ "Molise|Termoli": [
+  410.1,
+  332.2
+ ],
+ "Piemonte|Acqui Terme": [
+  87.6,
+  164.6
+ ],
+ "Piemonte|Alessandria": [
+  94.4,
+  149.1
+ ],
+ "Piemonte|Bra": [
+  58.3,
+  162.8
+ ],
+ "Piemonte|Castiglione Torinese": [
+  56.6,
+  134.8
+ ],
+ "Piemonte|Chivasso": [
+  60.6,
+  130.0
+ ],
+ "Piemonte|Collegno": [
+  45.3,
+  137.3
+ ],
+ "Piemonte|Cuneo": [
+  43.6,
+  183.0
+ ],
+ "Piemonte|Domodossola": [
+  80.1,
+  68.7
+ ],
+ "Piemonte|Moncalieri": [
+  50.6,
+  142.6
+ ],
+ "Piemonte|Moncalvo": [
+  78.0,
+  139.6
+ ],
+ "Piemonte|Nichelino": [
+  49.2,
+  142.6
+ ],
+ "Piemonte|Novara": [
+  95.0,
+  113.3
+ ],
+ "Piemonte|Pianezza": [
+  44.5,
+  135.6
+ ],
+ "Piemonte|Rivalta di Torino": [
+  43.0,
+  140.3
+ ],
+ "Piemonte|San Bernardino Verbano": [
+  90.5,
+  79.4
+ ],
+ "Piemonte|San Maurizio Canavese": [
+  48.4,
+  128.1
+ ],
+ "Piemonte|San Salvatore Monferrato": [
+  92.3,
+  143.4
+ ],
+ "Piemonte|Settimo Torinese": [
+  54.9,
+  133.4
+ ],
+ "Piemonte|Torino": [
+  50.9,
+  137.9
+ ],
+ "Piemonte|Torre Pellice": [
+  28.4,
+  154.1
+ ],
+ "Piemonte|Trinità": [
+  53.6,
+  175.4
+ ],
+ "Piemonte|Valenza": [
+  96.0,
+  142.2
+ ],
+ "Piemonte|Verbania": [
+  92.0,
+  81.8
+ ],
+ "Puglia|Andria": [
+  479.1,
+  378.3
+ ],
+ "Puglia|Bari": [
+  508.5,
+  383.1
+ ],
+ "Puglia|Barletta": [
+  477.8,
+  372.8
+ ],
+ "Puglia|Bitritto": [
+  506.8,
+  388.5
+ ],
+ "Puglia|Capurso": [
+  511.6,
+  387.8
+ ],
+ "Puglia|Carovigno": [
+  551.0,
+  406.9
+ ],
+ "Puglia|Casarano": [
+  581.3,
+  450.6
+ ],
+ "Puglia|Castellaneta": [
+  514.7,
+  415.6
+ ],
+ "Puglia|Lecce": [
+  579.5,
+  427.7
+ ],
+ "Puglia|Lequile": [
+  578.2,
+  431.1
+ ],
+ "Puglia|Martina Franca": [
+  534.8,
+  408.7
+ ],
+ "Puglia|Molfetta": [
+  494.4,
+  379.0
+ ],
+ "Puglia|Orta Nova": [
+  449.1,
+  374.2
+ ],
+ "Sardegna|Ales": [
+  103.3,
+  490.9
+ ],
+ "Sardegna|Borutta": [
+  99.8,
+  440.8
+ ],
+ "Sardegna|Cagliari": [
+  118.9,
+  526.7
+ ],
+ "Sardegna|Carbonia": [
+  88.0,
+  531.0
+ ],
+ "Sardegna|Guspini": [
+  94.0,
+  506.1
+ ],
+ "Sardegna|Musei": [
+  95.5,
+  521.9
+ ],
+ "Sardegna|Nuoro": [
+  129.3,
+  454.2
+ ],
+ "Sardegna|Olbia": [
+  137.9,
+  414.1
+ ],
+ "Sardegna|Oristano": [
+  91.9,
+  481.9
+ ],
+ "Sardegna|Pula": [
+  112.9,
+  541.5
+ ],
+ "Sardegna|Villamassargia": [
+  94.2,
+  523.7
+ ],
+ "Sicilia|Acquedolci": [
+  406.3,
+  595.8
+ ],
+ "Sicilia|Agrigento": [
+  355.7,
+  648.3
+ ],
+ "Sicilia|Caltagirone": [
+  405.8,
+  650.5
+ ],
+ "Sicilia|Caltanissetta": [
+  380.8,
+  635.1
+ ],
+ "Sicilia|Canicattì": [
+  369.9,
+  644.4
+ ],
+ "Sicilia|Catania": [
+  434.2,
+  631.8
+ ],
+ "Sicilia|Gagliano Castelferrato": [
+  405.0,
+  619.1
+ ],
+ "Sicilia|Gela": [
+  391.8,
+  662.2
+ ],
+ "Sicilia|Modica": [
+  420.3,
+  675.0
+ ],
+ "Sicilia|Palermo": [
+  341.9,
+  595.3
+ ],
+ "Sicilia|Partanna": [
+  318.0,
+  622.3
+ ],
+ "Sicilia|Ragusa": [
+  418.2,
+  670.6
+ ],
+ "Sicilia|San Piero Patti": [
+  426.4,
+  594.9
+ ],
+ "Toscana|Arezzo": [
+  252.3,
+  242.9
+ ],
+ "Toscana|Bagno a Ripoli": [
+  224.7,
+  224.6
+ ],
+ "Toscana|Bucine": [
+  239.4,
+  242.4
+ ],
+ "Toscana|Calci": [
+  186.0,
+  227.2
+ ],
+ "Toscana|Calcinaia": [
+  190.8,
+  229.9
+ ],
+ "Toscana|Camaiore": [
+  175.1,
+  212.9
+ ],
+ "Toscana|Campi Bisenzio": [
+  215.3,
+  220.0
+ ],
+ "Toscana|Capannoli": [
+  193.7,
+  236.2
+ ],
+ "Toscana|Castel del Piano": [
+  236.9,
+  281.4
+ ],
+ "Toscana|Castelfiorentino": [
+  207.9,
+  234.4
+ ],
+ "Toscana|Castelfranco di Sotto": [
+  197.0,
+  228.4
+ ],
+ "Toscana|Castiglion Fibocchi": [
+  246.4,
+  238.8
+ ],
+ "Toscana|Certaldo": [
+  211.4,
+  238.5
+ ],
+ "Toscana|Civitella in Val di Chiana": [
+  244.8,
+  246.2
+ ],
+ "Toscana|Empoli": [
+  206.7,
+  227.3
+ ],
+ "Toscana|Figline Valdarno": [
+  232.2,
+  233.1
+ ],
+ "Toscana|Firenze": [
+  221.0,
+  222.8
+ ],
+ "Toscana|Laterina": [
+  244.3,
+  240.6
+ ],
+ "Toscana|Livorno": [
+  176.9,
+  239.4
+ ],
+ "Toscana|Lucignano": [
+  246.2,
+  255.8
+ ],
+ "Toscana|Monte Argentario": [
+  217.2,
+  312.4
+ ],
+ "Toscana|Monte San Savino": [
+  245.1,
+  251.9
+ ],
+ "Toscana|Montelupo Fiorentino": [
+  209.7,
+  226.4
+ ],
+ "Toscana|Montespertoli": [
+  212.9,
+  232.1
+ ],
+ "Toscana|Monticiano": [
+  218.8,
+  265.4
+ ],
+ "Toscana|Palaia": [
+  198.3,
+  234.9
+ ],
+ "Toscana|Pescia": [
+  194.0,
+  216.3
+ ],
+ "Toscana|Piombino": [
+  187.3,
+  280.4
+ ],
+ "Toscana|Pisa": [
+  180.5,
+  228.4
+ ],
+ "Toscana|Pistoia": [
+  205.2,
+  213.1
+ ],
+ "Toscana|Poggibonsi": [
+  216.8,
+  243.5
+ ],
+ "Toscana|Ponsacco": [
+  191.4,
+  233.9
+ ],
+ "Toscana|Pontedera": [
+  191.5,
+  231.4
+ ],
+ "Toscana|Prato": [
+  213.6,
+  216.3
+ ],
+ "Toscana|Rignano sull’Arno": [
+  231.0,
+  226.4
+ ],
+ "Toscana|Rosignano Marittimo": [
+  184.2,
+  248.4
+ ],
+ "Toscana|San Piero a Sieve": [
+  224.4,
+  210.5
+ ],
+ "Toscana|San Quirico d’Orcia": [
+  239.8,
+  270.3
+ ],
+ "Toscana|Scandicci": [
+  218.2,
+  224.6
+ ],
+ "Toscana|Sesto Fiorentino": [
+  218.7,
+  219.4
+ ],
+ "Toscana|Sinalunga": [
+  246.3,
+  259.6
+ ],
+ "Toscana|Viareggio": [
+  172.9,
+  218.0
+ ],
+ "Toscana|Vicchio": [
+  231.0,
+  212.2
+ ],
+ "Trentino-Alto Adige|Appiano sulla strada del vino": [
+  216.6,
+  44.6
+ ],
+ "Trentino-Alto Adige|Bolzano": [
+  220.3,
+  42.3
+ ],
+ "Trentino-Alto Adige|Borgo Valsugana": [
+  226.6,
+  71.4
+ ],
+ "Trentino-Alto Adige|Bressanone/Brixen": [
+  234.4,
+  27.4
+ ],
+ "Trentino-Alto Adige|Trento": [
+  211.0,
+  70.8
+ ],
+ "Umbria|Bastia Umbra": [
+  285.7,
+  268.2
+ ],
+ "Umbria|Castiglione del Lago": [
+  260.8,
+  265.1
+ ],
+ "Umbria|Foligno": [
+  293.6,
+  275.1
+ ],
+ "Umbria|Gualdo Tadino": [
+  296.5,
+  256.7
+ ],
+ "Umbria|Marsciano": [
+  276.5,
+  278.1
+ ],
+ "Umbria|Monte Castello di Vibio": [
+  276.8,
+  283.5
+ ],
+ "Umbria|Norcia": [
+  313.4,
+  285.1
+ ],
+ "Umbria|Perugia": [
+  277.9,
+  265.3
+ ],
+ "Umbria|Spello": [
+  291.7,
+  272.7
+ ],
+ "Umbria|Terni": [
+  291.9,
+  301.3
+ ],
+ "Valle d’Aosta|Aosta": [
+  34.4,
+  93.2
+ ],
+ "Valle d’Aosta|Villeneuve": [
+  29.2,
+  95.5
+ ],
+ "Valle d’Aosta|Étroubles": [
+  30.5,
+  87.6
+ ],
+ "Veneto|Adria": [
+  256.9,
+  136.8
+ ],
+ "Veneto|Campolongo Maggiore": [
+  255.6,
+  118.9
+ ],
+ "Veneto|Carbonera": [
+  265.8,
+  93.9
+ ],
+ "Veneto|Chioggia": [
+  266.9,
+  125.4
+ ],
+ "Veneto|Concordia Sagittaria": [
+  290.8,
+  88.2
+ ],
+ "Veneto|Dolo": [
+  257.3,
+  112.0
+ ],
+ "Veneto|Grezzana": [
+  207.1,
+  107.1
+ ],
+ "Veneto|Lavagno": [
+  212.7,
+  112.6
+ ],
+ "Veneto|Marcon": [
+  266.9,
+  102.4
+ ],
+ "Veneto|Melara": [
+  216.5,
+  137.4
+ ],
+ "Veneto|Mogliano Veneto": [
+  264.3,
+  103.1
+ ],
+ "Veneto|Montebelluna": [
+  254.7,
+  88.8
+ ],
+ "Veneto|Negrar": [
+  203.4,
+  106.8
+ ],
+ "Veneto|Occhiobello": [
+  234.8,
+  146.3
+ ],
+ "Veneto|Oderzo": [
+  275.4,
+  87.6
+ ],
+ "Veneto|Padova": [
+  248.0,
+  113.5
+ ],
+ "Veneto|Riese Pio X": [
+  248.7,
+  92.2
+ ],
+ "Veneto|Rovigo": [
+  244.3,
+  136.2
+ ],
+ "Veneto|San Donà di Piave": [
+  279.3,
+  97.5
+ ],
+ "Veneto|San Stino di Livenza": [
+  284.7,
+  90.9
+ ],
+ "Veneto|San Vito di Leguzzano": [
+  224.2,
+  95.9
+ ],
+ "Veneto|Saonara": [
+  252.7,
+  116.2
+ ],
+ "Veneto|Venezia": [
+  268.9,
+  110.8
+ ],
+ "Veneto|Verona": [
+  206.1,
+  112.8
+ ],
+ "Veneto|Veronella": [
+  221.9,
+  120.0
+ ],
+ "Veneto|Vicenza": [
+  231.9,
+  104.8
+ ],
+ "Veneto|Vigasio": [
+  204.0,
+  120.9
+ ],
+ "Veneto|Villafranca di Verona": [
+  199.3,
+  118.6
+ ],
+ "Veneto|Zevio": [
+  212.6,
+  117.0
+ ]
 }
