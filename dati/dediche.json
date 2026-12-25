@@ -2224,5 +2224,21 @@
   "regione": "",
   "anno": "2025",
   "fonte": "postalista-2025"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via, intitolata insieme a Nilde Iotti",
+  "comune": "Figline Valdarno",
+  "regione": "Toscana",
+  "anno": "2022",
+  "fonte": "vp-figline"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, intitolata insieme a Tina Anselmi",
+  "comune": "Figline Valdarno",
+  "regione": "Toscana",
+  "anno": "2022",
+  "fonte": "vp-figline"
  }
 ]
