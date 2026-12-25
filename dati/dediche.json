@@ -6338,5 +6338,43 @@
   "comune": "Montegridolfo",
   "regione": "Emilia-Romagna",
   "fonte": "ded-montegridolfo"
+ },
+ {
+  "donna": "malan",
+  "cosa": "Via, decisa dalla Commissione Toponomastica",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "malan-via",
+  "anno": 2022
+ },
+ {
+  "donna": "borgato-delfina",
+  "cosa": "Sala polivalente",
+  "comune": "San Bonifacio",
+  "regione": "Veneto",
+  "fonte": "delfina-aned"
+ },
+ {
+  "donna": "zonta",
+  "cosa": "Centro culturale di via Coletti, scelto dalla Consulta di quartiere",
+  "comune": "Padova",
+  "regione": "Veneto",
+  "fonte": "zonta-mattino",
+  "anno": 2022
+ },
+ {
+  "donna": "maretici",
+  "cosa": "Lapide alla Biblioteca degli Arconi",
+  "comune": "Perugia",
+  "regione": "Umbria",
+  "fonte": "maretici-unesco",
+  "anno": 2024
+ },
+ {
+  "donna": "turziani",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "pg-partigiane"
  }
 ]

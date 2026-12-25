@@ -3415,7 +3415,9 @@
   "fonti": [
    "anpi-decorate",
    "anpi-terradura",
-   "odg-terradura"
+   "odg-terradura",
+   "part-pascolini",
+   "pg-partigiane"
   ],
   "stato": "dati-verificati"
  },
@@ -43581,6 +43583,280 @@
    "gov-prodi2"
   ],
   "raccolta": "governo",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "malan",
+  "nome": "Frida",
+  "cognome": "Malan",
+  "nascita": "1917-03-10",
+  "morte": "2002-02-03",
+  "luogo": "Catania",
+  "nataIn": "Sicilia",
+  "regione": "Piemonte",
+  "attiva": "Torino e Val Pellice",
+  "formazione": "Gruppi di difesa della donna, poi Giustizia e Libertà",
+  "sintesi": "Partigiana in Val Pellice, poi assessora alla sanità di Torino e voce delle pari opportunità in Piemonte.",
+  "biografia": "Figlia di un pastore valdese, studiò lettere a Torino e insegnò. Dal settembre 1943 fu nella Resistenza con il Partito d’Azione, come i fratelli Roberto e Gustavo. Lavorò nei Gruppi di difesa della donna, fece la staffetta e combatté in Val Pellice con Giustizia e Libertà. Il 10 settembre 1944 fu arrestata a Pinerolo e interrogata a Torino, in via Asti. Tornò libera con uno scambio di prigionieri. Nel 1960 entrò in Consiglio comunale a Torino con il Partito socialista. Fu assessora all’igiene e sanità dal 1966 al 1972, poi si occupò di cultura e di lavori pubblici fino al 1975. Promosse la Consulta femminile regionale e presiedette la Commissione pari opportunità del Piemonte nel 1988 e nel 1989.",
+  "nota": "Le fonti non concordano sulla durata della prigionia: due giorni per alcune, un mese per altre.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Staffetta",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "fonti": [
+   "malan-mt",
+   "malan-fnism",
+   "malan-archos",
+   "malan-beidana"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "borgato-delfina",
+  "nome": "Delfina",
+  "cognome": "Borgato",
+  "nascita": "1927-04-07",
+  "morte": "2015-05-13",
+  "luogo": "Saonara",
+  "regione": "Veneto",
+  "attiva": "Saonara e campagne di Padova",
+  "formazione": "Brigata Garibaldi di Padova, 7º battaglione",
+  "sintesi": "A sedici anni, con la zia Maria, aiutava a fuggire i prigionieri alleati nascosti nelle campagne.",
+  "biografia": "Lasciò la scuola dopo la quinta elementare e faceva l’apprendista sarta. Con la zia Maria Borgato soccorse almeno trenta prigionieri alleati, che andavano nascosti, sfamati e accompagnati. La notte del 13 marzo 1944 fu arrestata con lei e con il padre. Passò dal carcere di Venezia e dal campo di Bolzano, poi fu deportata a Mauthausen e a Linz. La zia finì a Ravensbrück e non tornò. Delfina riuscì a fuggire nell’aprile del 1945 e arrivò a casa il 29 giugno. Fu riconosciuta partigiana combattente. Da anziana portò la sua testimonianza e nel 2002 la raccolse nel libro “Non si poteva dire di no”.",
+  "nota": "Un volume del Centro studi Luccini la chiama anche Adelina. Morì a San Bonifacio, in provincia di Verona.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "delfina-aned",
+   "bo-cinque",
+   "negrello"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "zonta",
+  "nome": "Maria",
+  "cognome": "Zonta",
+  "regione": "Veneto",
+  "attiva": "Padova",
+  "formazione": "Brigata garibaldina “Sabatucci”",
+  "sintesi": "Il 10 aprile 1944 chiamò allo sciopero le operaie della Viscosa di Padova, sotto l’occupazione tedesca.",
+  "biografia": "Era di famiglia antifascista e a quindici anni entrò alla Snia Viscosa di Padova. Si avvicinò al sindacato, organizzò scioperi e distribuì stampa clandestina. Il 10 aprile 1944 gridò “Fuori tutte!” e le operaie lasciarono il lavoro. Dieci giorni dopo fu arrestata. Negli interrogatori non tradì i compagni. Passò dal carcere di Venezia al campo di Bolzano, e in ottobre arrivò a Ravensbrück. Tornò a Padova alla fine di agosto del 1945 e trovò lavoro all’ospedale Busonera. Le furono riconosciuti il grado di sergente e la croce al merito di guerra.",
+  "nota": "Le fonti lette non danno il luogo e le date di nascita e di morte.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "bo-cinque",
+   "negrello",
+   "zonta-patria",
+   "zonta-mattino"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "bietolini",
+  "nome": "Anna",
+  "cognome": "Bietolini",
+  "nascita": "1895-07-25",
+  "morte": "1977-02-19",
+  "luogo": "Perugia",
+  "nataIn": "Umbria",
+  "regione": "Veneto",
+  "attiva": "Vicenza e Cadoneghe",
+  "formazione": "Brigate Garibaldi del Veneto",
+  "battaglia": "Rosa",
+  "sintesi": "Tre arresti, sette anni fra confino e internamento. Tornata libera, ricominciò nel Veneto occupato.",
+  "biografia": "Ragioniera, comunista, si trasferì a Roma nei primi anni Venti. La polizia l’arrestò nel 1929, nel 1933 e nel 1935, per i contatti con la rete clandestina del partito. Nel gennaio 1936 fu mandata al confino a Ponza, e due anni dopo a Ventotene. Finita la pena la trattennero come internata: uscì solo il 28 agosto 1943. Raggiunse nel Nord il fratello Antonio, ispettore delle brigate Garibaldi. Da Cadoneghe e da Vicenza indirizzava i partigiani ai comandi, in pianura e in montagna. Antonio fu ucciso a Malga Campetto il 3 luglio 1944.",
+  "nota": "Per la morte seguiamo il dizionario dell’ISUC, che indica Roma, 19 febbraio 1977. Il volume del Centro studi Luccini riporta il 1999.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana"
+  ],
+  "fonti": [
+   "part-pascolini",
+   "negrello"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "maretici",
+  "nome": "Fernanda",
+  "cognome": "Maretici Menghini",
+  "nascita": "1916-10-01",
+  "morte": "2018-02-28",
+  "luogo": "Parma",
+  "nataIn": "Emilia-Romagna",
+  "regione": "Umbria",
+  "attiva": "Padova, Perugia e Firenze",
+  "formazione": "Giustizia e Libertà",
+  "gruppo": "Partito Comunista Italiano",
+  "sintesi": "Fra le prime due elette al Consiglio comunale di Perugia, portò latte e scarpe nelle scuole di campagna.",
+  "biografia": "Studiava filosofia a Padova, con Norberto Bobbio, quando cominciò a portare informazioni ai gruppi clandestini. Ricercata dalla polizia politica, riparò a Perugia e lì tenne i collegamenti con Firenze. Il 7 aprile 1946 entrò in Consiglio comunale insieme a Elena Benvenuti Binni. Il 2 giugno fu candidata alla Costituente. Dal 1952 al 1960 fu assessora all’istruzione e visitò le scuole una per una. “Abbiamo fatto molto con poco”, raccontava. Insegnò storia e filosofia nei licei. Nel 1986 fu tra le promotrici di un centro di documentazione sui libri di scuola di tutto il mondo. Nel 2016 il Comune le consegnò il Baiocco d’oro.",
+  "nota": "Il Comune e la Provincia di Perugia indicano la morte il 28 febbraio 2018, il dizionario dell’ISUC il 27.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "fonti": [
+   "part-pascolini",
+   "pg-partigiane",
+   "maretici-lutto",
+   "maretici-unesco",
+   "perugia-ottanta"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "benvenuti",
+  "nome": "Elena",
+  "cognome": "Benvenuti Binni",
+  "nascita": "1912-09-16",
+  "morte": "2016-01-10",
+  "luogo": "Lucca",
+  "nataIn": "Toscana",
+  "regione": "Umbria",
+  "ente": "Comune di Perugia",
+  "mandato": "Consigliera comunale, eletta il 7 aprile 1946",
+  "titolo": "consigliera comunale di Perugia",
+  "gruppo": "Partito socialista (Psiup)",
+  "raccolta": "locali",
+  "sintesi": "Nel 1946 fu una delle prime due donne elette al Consiglio comunale di Perugia.",
+  "biografia": "Studiò lettere a Pisa e nel 1939 si stabilì a Perugia. Con il marito, il critico letterario Walter Binni, frequentò Aldo Capitini e gli antifascisti della città. Alle prime elezioni libere, il 7 aprile 1946, entrò in Consiglio comunale con i socialisti; con lei fu eletta la comunista Fernanda Maretici Menghini. Il primo Consiglio si riunì il 30 aprile. Lasciò la città nel 1948. Dal 1997 riordinò l’archivio di Binni: più di quattordicimila lettere, in gran parte all’Archivio di Stato di Perugia. A cento anni trascrisse ancora un carteggio per la stampa.",
+  "ruoli": [
+   "Consigliera comunale"
+  ],
+  "fonti": [
+   "benvenuti-u24",
+   "maretici-lutto",
+   "perugia-ottanta",
+   "part-pascolini",
+   "pg-partigiane"
+  ],
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "abatini",
+  "nome": "Marcella",
+  "cognome": "Abatini Biscossa",
+  "nascita": "1920-03-25",
+  "morte": "2013-08-16",
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Umbria",
+  "attiva": "Perugia e Migliano",
+  "formazione": "Comitato di liberazione di Perugia",
+  "gruppo": "Partito Repubblicano Italiano",
+  "sintesi": "Nascose due soldati alleati, fece la staffetta e raccontò tutto in “Lo scialle arancione”.",
+  "biografia": "Maestra, era figlia di un avvocato repubblicano perseguitato dal regime. Dopo l’armistizio la famiglia si nascose, prima in un convento e poi a Migliano, in campagna. Con la sorella Lia protesse il padre, rimasto in clandestinità. Portava messaggi per il Comitato di liberazione di Perugia. Vide cadere un aereo e diede rifugio ai due soldati alleati sopravvissuti. Finita la guerra rifiutò la nomina a patriota. Aderì all’Unione donne italiane, organizzò i gruppi femminili repubblicani e seguì i comizi del padre, candidato alla Costituente. La sua autobiografia è all’Archivio diaristico nazionale.",
+  "nota": "Morì a Padova, dove viveva dagli anni Sessanta.",
+  "ruoli": [
+   "Resistenza",
+   "Staffetta"
+  ],
+  "fonti": [
+   "abatini-adn",
+   "part-pascolini",
+   "pg-partigiane"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "grilli",
+  "nome": "Ermengarda",
+  "cognome": "Grilli Simonucci",
+  "nascita": "1920-01-02",
+  "morte": "2002-01-22",
+  "luogo": "Gubbio",
+  "regione": "Umbria",
+  "attiva": "Gubbio e Umbertide",
+  "formazione": "Brigata “Proletaria d’urto - San Faustino”",
+  "battaglia": "Stella",
+  "gruppo": "Partito Comunista Italiano",
+  "sintesi": "Le vicine le dicevano che non erano cose da donne. Lei portava armi e messaggi fra Gubbio e Umbertide.",
+  "biografia": "Figlia di un calzolaio e di una sarta, si formò alla politica con le amiche Walkiria e Lionella Terradura. Fra Gubbio e Umbertide trasportava viveri, medicinali, munizioni e ordini per la brigata San Faustino. Fu arrestata due volte. Nel febbraio 1944 la chiusero nel carcere di Perugia e la interrogarono, poi la rilasciarono per mancanza di prove. Dopo la guerra fu tra le fondatrici dell’Unione donne italiane di Perugia ed entrò nel comitato federale del Pci. Presiedette l’Ente comunale di assistenza. Da adulta prese la licenza elementare e quella media, alle scuole serali.",
+  "nota": "Il dizionario dell’ISUC ricorda anche il soprannome “Ganga”. Morì a Perugia.",
+  "ruoli": [
+   "Resistenza",
+   "Staffetta"
+  ],
+  "fonti": [
+   "part-pascolini",
+   "grilli-vv",
+   "pg-partigiane"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "alloisio",
+  "nome": "Mirella",
+  "cognome": "Alloisio",
+  "nascita": "1925-11-11",
+  "vivente": true,
+  "luogo": "Genova",
+  "regione": "Liguria",
+  "attiva": "Genova",
+  "formazione": "Segreteria del Comitato di liberazione della Liguria",
+  "battaglia": "Olga, Marika, Rossella",
+  "sintesi": "Cambiò tre nomi di battaglia e portò ai partigiani le mappe delle mine nel porto di Genova.",
+  "biografia": "Nata a Sestri Ponente in una famiglia operaia, era studentessa quando entrò nella Resistenza. Cominciò dalla propaganda e dai Gruppi di difesa della donna. Passò poi alla segreteria clandestina del Comitato di liberazione ligure e tenne i contatti con gli altri comitati. Riuscì a consegnare ai partigiani le mappe delle mine tedesche nel porto. Dopo la guerra fu segretaria provinciale dell’Unione donne italiane. Nel 1952 andò a Perugia per il voto amministrativo. Quattro anni dopo fu eletta in Provincia, con l’assessorato all’istruzione. Insegnò per trent’anni. Con Giuliana Beltrami Gadola ha scritto “Volontarie della libertà”. Perugia le ha dato la cittadinanza onoraria nel giorno dei cento anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Assessora"
+  ],
+  "fonti": [
+   "pg-partigiane",
+   "alloisio-naz",
+   "alloisio-pt"
+  ],
+  "raccolta": "resistenza",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "turziani",
+  "nome": "Eleonora",
+  "cognome": "Benveduti Turziani",
+  "nascita": "1908-03-30",
+  "morte": "1993",
+  "luogo": "Roma",
+  "nataIn": "Lazio",
+  "regione": "Toscana",
+  "attiva": "Firenze",
+  "formazione": "Partito d’Azione, Divisione Giustizia e Libertà",
+  "gruppo": "Partito d’Azione, poi Partito Comunista Italiano",
+  "sintesi": "Arrestata dalla banda Carità, divenne sindaca di Scandicci nel 1951 e guidò il Comune per due mandati.",
+  "biografia": "Maestra nelle campagne umbre, dal 1934 fece parte di Giustizia e Libertà. A Firenze insegnò filosofia e lavorò all’università. Nella rete del Partito d’Azione procurava nascondigli, documenti falsi e rifornimenti ai partigiani dell’Appennino. Fu arrestata dalla banda Carità e interrogata per giorni. Nel 1946 entrò in Consiglio comunale a Firenze e nel 1949 divenne assessora all’infanzia. Da sindaca di Scandicci fece approvare lo statuto della biblioteca e i lavori nelle scuole. Nel 1955 fu tra i fondatori dell’Istituto storico della Resistenza in Toscana. Lasciò la politica nel 1965 e tornò a Gubbio, dove morì.",
+  "nota": "Le fonti lette danno solo l’anno della morte. Il secondo mandato finì nel 1960 per la Biblioteca di Scandicci, nel 1961 per la Provincia di Perugia. Entrambe la dicono prima sindaca della Toscana, ma Elisa Carloni lo era stata a Castiglion Fibocchi nel 1946.",
+  "ruoli": [
+   "Resistenza",
+   "Partigiana",
+   "Sindaca",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "fonti": [
+   "turziani-scan",
+   "turziani-edd",
+   "pg-partigiane"
+  ],
+  "raccolta": "resistenza",
   "stato": "dati-verificati"
  }
 ]
