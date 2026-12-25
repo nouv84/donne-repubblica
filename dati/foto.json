@@ -8075,5 +8075,49 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Grazia_Zuffa.jpg",
   "l": 120,
   "a": 160
+ },
+ "spadoni-urbani": {
+  "autore": "Charlie27it, ritagliata",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Premio_Caravella_Tricolore_2025_a_Ada_Spadoni_Urbani.jpg",
+  "l": 325,
+  "a": 433
+ },
+ "patelli-monica": {
+  "autore": "Comune di Borgonovo Val Tidone, ritagliata",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://www.comune.borgonovo.pc.it/it/persone/patelli-monica",
+  "l": 138,
+  "a": 184,
+  "da": "sito del Comune"
+ },
+ "pernazza": {
+  "autore": "Provincia di Terni, ritagliata",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://www.provincia.terni.it/portal/web/guest/presidente",
+  "l": 270,
+  "a": 360,
+  "da": "sito della Provincia"
+ },
+ "chiassai-martini": {
+  "autore": "Comune di Montevarchi, ritagliata",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://www.comune.montevarchi.ar.it/persone/1895094/chiassai-martini-silvia",
+  "l": 194,
+  "a": 259,
+  "da": "sito del Comune"
+ },
+ "scarpellini": {
+  "autore": "Provincia di Livorno, ritagliata",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://www.provincia.livorno.it/il-presidente",
+  "l": 180,
+  "a": 240,
+  "da": "sito della Provincia"
  }
 }

@@ -662,17 +662,17 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Carbonia",
   "regione": "Sardegna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-10070"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Cardano al Campo",
   "regione": "Lombardia",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-13852"
  },
  {
   "donna": "iotti",
@@ -718,10 +718,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Forlì",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-15008"
  },
  {
   "donna": "iotti",
@@ -732,10 +732,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Imola",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-14847"
  },
  {
   "donna": "iotti",
@@ -746,10 +746,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Luzzara",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-15726"
  },
  {
   "donna": "iotti",
@@ -774,10 +774,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Musei",
   "regione": "Sardegna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-10068"
  },
  {
   "donna": "iotti",
@@ -788,17 +788,17 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Nuoro",
   "regione": "Sardegna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-10425"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Olbia",
   "regione": "Sardegna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-10518"
  },
  {
   "donna": "iotti",
@@ -809,24 +809,24 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Rotatoria",
   "comune": "Parma",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-15233"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Piombino",
   "regione": "Toscana",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-9632"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Pistoia",
   "regione": "Toscana",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-9761"
  },
  {
   "donna": "iotti",
@@ -858,10 +858,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Rozzano",
   "regione": "Lombardia",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-13498"
  },
  {
   "donna": "iotti",
@@ -879,17 +879,17 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Savignano sul Rubicone",
   "regione": "Emilia-Romagna",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-15024"
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Vibo Valentia",
   "regione": "Calabria",
-  "fonte": "topo-partigiane"
+  "fonte": "tf-16563"
  },
  {
   "donna": "iotti",
@@ -1261,7 +1261,7 @@
  {
   "donna": "rosani",
   "cosa": "Via",
-  "comune": "Negrar",
+  "comune": "Negrar di Valpolicella",
   "regione": "Veneto",
   "fonte": "topo-partigiane"
  },
@@ -1747,10 +1747,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Calderara di Reno",
   "regione": "Emilia-Romagna",
-  "fonte": "imp-madri"
+  "fonte": "tf-14819"
  },
  {
   "donna": "iotti",
@@ -1789,10 +1789,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Ozzano dell’Emilia",
   "regione": "Emilia-Romagna",
-  "fonte": "imp-madri"
+  "fonte": "tf-14806"
  },
  {
   "donna": "iotti",
@@ -1804,10 +1804,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Pianezza",
   "regione": "Piemonte",
-  "fonte": "imp-madri"
+  "fonte": "tf-11582"
  },
  {
   "donna": "iotti",
@@ -1825,10 +1825,10 @@
  },
  {
   "donna": "iotti",
-  "cosa": "Via, piazza o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Ravenna",
   "regione": "Emilia-Romagna",
-  "fonte": "imp-madri"
+  "fonte": "tf-15350"
  },
  {
   "donna": "iotti",
@@ -1937,10 +1937,10 @@
  },
  {
   "donna": "bei",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Cantiano",
   "regione": "Marche",
-  "fonte": "imp-madri"
+  "fonte": "tf-12408"
  },
  {
   "donna": "bei",
@@ -1974,17 +1974,17 @@
  },
  {
   "donna": "bianchini",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Brescia",
   "regione": "Lombardia",
-  "fonte": "imp-madri"
+  "fonte": "tf-12677"
  },
  {
   "donna": "bianchini",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Castenedolo",
   "regione": "Lombardia",
-  "fonte": "imp-madri"
+  "fonte": "tf-12847"
  },
  {
   "donna": "bianchini",
@@ -1995,17 +1995,17 @@
  },
  {
   "donna": "de-unterrichter-jervolino",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Salerno",
   "regione": "Campania",
-  "fonte": "imp-madri"
+  "fonte": "tf-15441"
  },
  {
   "donna": "guidi-cingolani",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Ravenna",
   "regione": "Emilia-Romagna",
-  "fonte": "imp-madri"
+  "fonte": "tf-15350"
  },
  {
   "donna": "guidi-cingolani",
@@ -2037,10 +2037,10 @@
  },
  {
   "donna": "rossi",
-  "cosa": "Via o altro spazio pubblico",
+  "cosa": "Via",
   "comune": "Codevilla",
   "regione": "Lombardia",
-  "fonte": "imp-madri"
+  "fonte": "tf-13717"
  },
  {
   "donna": "rossi",
@@ -3822,7 +3822,7 @@
  {
   "donna": "levi-montalcini",
   "cosa": "Scuola dell’infanzia",
-  "comune": "Reggio nell’Emilia",
+  "comune": "Reggio Emilia",
   "regione": "Emilia-Romagna",
   "fonte": "mim-paritarie"
  },
@@ -4091,5 +4091,2252 @@
   "comune": "Villeneuve",
   "regione": "Valle d’Aosta",
   "fonte": "mim-aut"
+ },
+ {
+  "donna": "menapace",
+  "cosa": "Via",
+  "comune": "Novara",
+  "regione": "Piemonte",
+  "fonte": "tf-11536"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Sala nel complesso culturale eFFeMMe23",
+  "comune": "Maiolati Spontini",
+  "regione": "Marche",
+  "fonte": "tf-12089"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza a Pagliare",
+  "comune": "Spinetoli",
+  "regione": "Marche",
+  "anno": "2024",
+  "fonte": "tf-12113"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Oltrona di San Mamette",
+  "regione": "Lombardia",
+  "anno": "2019",
+  "fonte": "tf-12978"
+ },
+ {
+  "donna": "di-lascia",
+  "cosa": "Belvedere",
+  "comune": "Ariano Irpino",
+  "regione": "Campania",
+  "fonte": "tf-14655"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Baricella",
+  "regione": "Emilia-Romagna",
+  "anno": "2011",
+  "fonte": "tf-14817"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Fontanellato",
+  "regione": "Emilia-Romagna",
+  "anno": "2013",
+  "fonte": "tf-15213"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Giardino a Santo Stefano",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "bianchini",
+  "cosa": "Giardino",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Giardino",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pollica",
+  "regione": "Campania",
+  "anno": "2021",
+  "fonte": "tf-15428"
+ },
+ {
+  "donna": "baioletti",
+  "cosa": "Sala della minoranza a Palazzo Spada",
+  "comune": "Terni",
+  "regione": "Umbria",
+  "fonte": "tf-9039"
+ },
+ {
+  "donna": "salvadori",
+  "cosa": "Piazza, insieme al marito Geremia",
+  "comune": "Fucecchio",
+  "regione": "Toscana",
+  "fonte": "tf-9561"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Pista ciclabile",
+  "comune": "Pontedera",
+  "regione": "Toscana",
+  "anno": "2024",
+  "fonte": "tf-9718"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Pista ciclabile",
+  "comune": "Pontedera",
+  "regione": "Toscana",
+  "anno": "2024",
+  "fonte": "tf-9718"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Parco",
+  "comune": "Montecatini-Terme",
+  "regione": "Toscana",
+  "anno": "2017",
+  "fonte": "tf-9753"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Buggiano",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9755"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Piazza",
+  "comune": "Quarrata",
+  "regione": "Toscana",
+  "fonte": "tf-9756"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazza",
+  "comune": "Ponte Buggianese",
+  "regione": "Toscana",
+  "anno": "2022",
+  "fonte": "tf-9757"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Sala della Provincia, insieme a Teresa Mattei",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "fonte": "tf-9761"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Sala della Provincia, insieme a Bianca Bianchi",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "fonte": "tf-9761"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Sala d’ingresso dell’ospedale San Jacopo",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "anno": "2013",
+  "fonte": "tf-9761"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Parco",
+  "comune": "Montemurlo",
+  "regione": "Toscana",
+  "fonte": "tf-9764"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Viale della Villa Comunale",
+  "comune": "Licata",
+  "regione": "Sicilia",
+  "fonte": "tf-9876"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via nel quartiere Monticello",
+  "comune": "San Donato Milanese",
+  "regione": "Lombardia",
+  "anno": "2021",
+  "fonte": "tf-13390"
+ },
+ {
+  "donna": "galeotti-bianchi",
+  "cosa": "Via nel quartiere Monticello",
+  "comune": "San Donato Milanese",
+  "regione": "Lombardia",
+  "anno": "2021",
+  "fonte": "tf-13390"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via e parco",
+  "comune": "Torre de’ Picenardi",
+  "regione": "Lombardia",
+  "fonte": "tf-13111"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via a Forone",
+  "comune": "Uzzano",
+  "regione": "Toscana",
+  "fonte": "tf-9743"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Viale delle Ventuno Madri Costituenti",
+  "comune": "Taranto",
+  "regione": "Puglia",
+  "fonte": "tf-10794"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Portici, per tutte le ventuno Costituenti",
+  "comune": "Asti",
+  "regione": "Piemonte",
+  "anno": "2022",
+  "fonte": "tf-11081"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Galleria 21 Donne Costituenti",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14847"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Via Donne della Costituente",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15008"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Rotonda Madri Costituenti",
+  "comune": "Rimini",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15370"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Largo 21 donne dell’Assemblea Costituente",
+  "comune": "Viareggio",
+  "regione": "Toscana",
+  "fonte": "tf-9664"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Parco Madri Costituenti",
+  "comune": "Francavilla Fontana",
+  "regione": "Puglia",
+  "fonte": "tf-9949"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Santa Croce sull’Arno",
+  "regione": "Toscana",
+  "fonte": "tf-9720"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Piazza",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Piazza",
+  "comune": "Campi Bisenzio",
+  "regione": "Toscana",
+  "anno": "2019",
+  "fonte": "tf-9578"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Siliqua",
+  "regione": "Sardegna",
+  "fonte": "tf-10009"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Siliqua",
+  "regione": "Sardegna",
+  "fonte": "tf-10009"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Gonnesa",
+  "regione": "Sardegna",
+  "fonte": "tf-10064"
+ },
+ {
+  "donna": "nenni",
+  "cosa": "Via",
+  "comune": "Domusnovas",
+  "regione": "Sardegna",
+  "fonte": "tf-10069"
+ },
+ {
+  "donna": "di-lascia",
+  "cosa": "Largo",
+  "comune": "Ascoli Satriano",
+  "regione": "Puglia",
+  "fonte": "tf-10169"
+ },
+ {
+  "donna": "di-lascia",
+  "cosa": "Via",
+  "comune": "Foggia",
+  "regione": "Puglia",
+  "fonte": "tf-10210"
+ },
+ {
+  "donna": "de-lauro-matera",
+  "cosa": "Piazzale",
+  "comune": "Foggia",
+  "regione": "Puglia",
+  "fonte": "tf-10210"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Alezio",
+  "regione": "Puglia",
+  "fonte": "tf-10223"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Via",
+  "comune": "Casarano",
+  "regione": "Puglia",
+  "fonte": "tf-10236"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Collepasso",
+  "regione": "Puglia",
+  "fonte": "tf-10242"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazza",
+  "comune": "Lecce",
+  "regione": "Puglia",
+  "fonte": "tf-10256"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Martano",
+  "regione": "Puglia",
+  "fonte": "tf-10261"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Montesano Salentino",
+  "regione": "Puglia",
+  "fonte": "tf-10270"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Morciano di Leuca",
+  "regione": "Puglia",
+  "fonte": "tf-10271"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Otranto",
+  "regione": "Puglia",
+  "fonte": "tf-10278"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Soleto",
+  "regione": "Puglia",
+  "fonte": "tf-10299"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Specchia",
+  "regione": "Puglia",
+  "fonte": "tf-10300"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Specchia",
+  "regione": "Puglia",
+  "fonte": "tf-10300"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Specchia",
+  "regione": "Puglia",
+  "fonte": "tf-10300"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzetta",
+  "comune": "Trepuzzi",
+  "regione": "Puglia",
+  "fonte": "tf-10310"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Trepuzzi",
+  "regione": "Puglia",
+  "fonte": "tf-10310"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "minella-molinari",
+  "cosa": "Largo",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "conci",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "bianchini",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "de-unterrichter-jervolino",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "nicotra",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "gallico-spano",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "penna-buscemi",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "montagnana",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "titomanlio",
+  "cosa": "Via",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "delli-castelli",
+  "cosa": "Vico",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Vico",
+  "comune": "Messina",
+  "regione": "Sicilia",
+  "fonte": "tf-10405"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Ottana",
+  "regione": "Sardegna",
+  "fonte": "tf-10471"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Vittoria",
+  "regione": "Sicilia",
+  "fonte": "tf-10671"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Comiso",
+  "regione": "Sicilia",
+  "fonte": "tf-10672"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via",
+  "comune": "Sorso",
+  "regione": "Sardegna",
+  "fonte": "tf-10716"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Mara",
+  "regione": "Sardegna",
+  "fonte": "tf-10729"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Taranto",
+  "regione": "Puglia",
+  "fonte": "tf-10794"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Taranto",
+  "regione": "Puglia",
+  "fonte": "tf-10794"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazza",
+  "comune": "Vigliano d’Asti",
+  "regione": "Piemonte",
+  "fonte": "tf-11136"
+ },
+ {
+  "donna": "lagorio",
+  "cosa": "Via",
+  "comune": "Chiusa di Pesio",
+  "regione": "Piemonte",
+  "fonte": "tf-11277"
+ },
+ {
+  "donna": "guidetti-serra",
+  "cosa": "Via",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "fonte": "tf-11281"
+ },
+ {
+  "donna": "minella-molinari",
+  "cosa": "Via",
+  "comune": "Cuneo",
+  "regione": "Piemonte",
+  "fonte": "tf-11281"
+ },
+ {
+  "donna": "balconi",
+  "cosa": "Via",
+  "comune": "Granozzo con Monticello",
+  "regione": "Piemonte",
+  "fonte": "tf-11575"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Orbassano",
+  "regione": "Piemonte",
+  "fonte": "tf-11745"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Collegno",
+  "regione": "Piemonte",
+  "fonte": "tf-11769"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Brandizzo",
+  "regione": "Piemonte",
+  "fonte": "tf-11792"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Rivoli",
+  "regione": "Piemonte",
+  "fonte": "tf-11818"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Venaria Reale",
+  "regione": "Piemonte",
+  "fonte": "tf-11832"
+ },
+ {
+  "donna": "gobetti",
+  "cosa": "Via",
+  "comune": "Caselle Torinese",
+  "regione": "Piemonte",
+  "fonte": "tf-11846"
+ },
+ {
+  "donna": "lussu",
+  "cosa": "Via",
+  "comune": "Ancona",
+  "regione": "Marche",
+  "fonte": "tf-12058"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Largo",
+  "comune": "San Benedetto del Tronto",
+  "regione": "Marche",
+  "fonte": "tf-12129"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Porto San Giorgio",
+  "regione": "Marche",
+  "fonte": "tf-12241"
+ },
+ {
+  "donna": "natali",
+  "cosa": "Via",
+  "comune": "Montappone",
+  "regione": "Marche",
+  "fonte": "tf-12248"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Castelpetroso",
+  "regione": "Molise",
+  "fonte": "tf-12311"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Via",
+  "comune": "Macerata",
+  "regione": "Marche",
+  "fonte": "tf-12357"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Macerata",
+  "regione": "Marche",
+  "fonte": "tf-12357"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzale",
+  "comune": "Mondolfo",
+  "regione": "Marche",
+  "fonte": "tf-12382"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Urbania",
+  "regione": "Marche",
+  "fonte": "tf-12401"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Fano",
+  "regione": "Marche",
+  "fonte": "tf-12406"
+ },
+ {
+  "donna": "quarenghi",
+  "cosa": "Via",
+  "comune": "Mapello",
+  "regione": "Lombardia",
+  "fonte": "tf-12434"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Curno",
+  "regione": "Lombardia",
+  "fonte": "tf-12556"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Bienno",
+  "regione": "Lombardia",
+  "fonte": "tf-12726"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Urago d’Oglio",
+  "regione": "Lombardia",
+  "fonte": "tf-12728"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Spino d’Adda",
+  "regione": "Lombardia",
+  "fonte": "tf-13145"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Giorgio Bigarello",
+  "regione": "Lombardia",
+  "fonte": "tf-13302"
+ },
+ {
+  "donna": "galeotti-bianchi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Curtatone",
+  "regione": "Lombardia",
+  "fonte": "tf-13319"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Suzzara",
+  "regione": "Lombardia",
+  "fonte": "tf-13334"
+ },
+ {
+  "donna": "galeotti-bianchi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Suzzara",
+  "regione": "Lombardia",
+  "fonte": "tf-13334"
+ },
+ {
+  "donna": "galeotti-bianchi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pegognaga",
+  "regione": "Lombardia",
+  "fonte": "tf-13341"
+ },
+ {
+  "donna": "bianchi-livia",
+  "cosa": "Via",
+  "comune": "Borgo Mantovano",
+  "regione": "Lombardia",
+  "fonte": "tf-13363"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Motteggiana",
+  "regione": "Lombardia",
+  "fonte": "tf-13370"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Locate di Triulzi",
+  "regione": "Lombardia",
+  "fonte": "tf-13391"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Pregnana Milanese",
+  "regione": "Lombardia",
+  "fonte": "tf-13414"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cesano Boscone",
+  "regione": "Lombardia",
+  "fonte": "tf-13434"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Pieve Emanuele",
+  "regione": "Lombardia",
+  "fonte": "tf-13446"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Settala",
+  "regione": "Lombardia",
+  "fonte": "tf-13450"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Giardini",
+  "comune": "Melegnano",
+  "regione": "Lombardia",
+  "fonte": "tf-13458"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Chignolo Po",
+  "regione": "Lombardia",
+  "fonte": "tf-13599"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Torrevecchia Pia",
+  "regione": "Lombardia",
+  "fonte": "tf-13643"
+ },
+ {
+  "donna": "floreanini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Garlasco",
+  "regione": "Lombardia",
+  "fonte": "tf-13730"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Landriano",
+  "regione": "Lombardia",
+  "fonte": "tf-13740"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Vedano Olona",
+  "regione": "Lombardia",
+  "fonte": "tf-13919"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via",
+  "comune": "Vedano Olona",
+  "regione": "Lombardia",
+  "fonte": "tf-13919"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Via",
+  "comune": "Vedano Olona",
+  "regione": "Lombardia",
+  "fonte": "tf-13919"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Vedano Olona",
+  "regione": "Lombardia",
+  "fonte": "tf-13919"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Strada",
+  "comune": "Varese",
+  "regione": "Lombardia",
+  "fonte": "tf-13969"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via",
+  "comune": "Santo Stefano di Magra",
+  "regione": "Liguria",
+  "fonte": "tf-14199"
+ },
+ {
+  "donna": "corradini",
+  "cosa": "Via",
+  "comune": "Savona",
+  "regione": "Liguria",
+  "fonte": "tf-14527"
+ },
+ {
+  "donna": "corradini",
+  "cosa": "Piazza",
+  "comune": "Vado Ligure",
+  "regione": "Liguria",
+  "fonte": "tf-14528"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Calitri",
+  "regione": "Campania",
+  "fonte": "tf-14705"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Ozzano dell’Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14806"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Malalbergo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14810"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Sala Bolognese",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14816"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "San Giovanni in Persiceto",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14820"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "San Giovanni in Persiceto",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14820"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Granarolo dell’Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14826"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Anzola dell’Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14832"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Pianoro",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14834"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Giardino",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14847"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Area verde",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14847"
+ },
+ {
+  "donna": "marcellino",
+  "cosa": "Area verde",
+  "comune": "Imola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14847"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Pieve di Cento",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14854"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Crevalcore",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14856"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Valsamoggia",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14859"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Parete",
+  "regione": "Campania",
+  "fonte": "tf-14930"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Lusciano",
+  "regione": "Campania",
+  "fonte": "tf-14964"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Copparo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14974"
+ },
+ {
+  "donna": "gallotti-balboni",
+  "cosa": "Via",
+  "comune": "Ferrara",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14983"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Roncofreddo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14991"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Gambettola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-14992"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Modigliana",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15002"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Parco",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15008"
+ },
+ {
+  "donna": "farneti",
+  "cosa": "Parco",
+  "comune": "Forlì",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15008"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Savignano sul Rubicone",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15024"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pavullo nel Frignano",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15054"
+ },
+ {
+  "donna": "borellini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Formigine",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15058"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Formigine",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15058"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Sestola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15068"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Prospero",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15073"
+ },
+ {
+  "donna": "marchiani",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Savignano sul Panaro",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15083"
+ },
+ {
+  "donna": "degli-esposti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Sassuolo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15084"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Carpi",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15086"
+ },
+ {
+  "donna": "ginzburg",
+  "cosa": "Via",
+  "comune": "Modena",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15100"
+ },
+ {
+  "donna": "borellini",
+  "cosa": "Via",
+  "comune": "Modena",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15100"
+ },
+ {
+  "donna": "conci",
+  "cosa": "Rotatoria",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15233"
+ },
+ {
+  "donna": "montagnana",
+  "cosa": "Rotatoria",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15233"
+ },
+ {
+  "donna": "penna-buscemi",
+  "cosa": "Rotatoria",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15233"
+ },
+ {
+  "donna": "pollastrini",
+  "cosa": "Rotatoria",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15233"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Parma",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15233"
+ },
+ {
+  "donna": "macellari",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Bobbio",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15252"
+ },
+ {
+  "donna": "tonelli",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "San Vito al Tagliamento",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15310"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Conselice",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15342"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Lugo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15344"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Piazza",
+  "comune": "Lugo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15344"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzale",
+  "comune": "Lugo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15344"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Lugo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15344"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Area verde",
+  "comune": "Lugo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15344"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Bagnara di Romagna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15346"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Cotignola",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15348"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Massa Lombarda",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15349"
+ },
+ {
+  "donna": "bartolotti",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "bei",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "bosi-maramotti",
+  "cosa": "Viale",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "conci",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "federici",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "versari",
+  "cosa": "Via",
+  "comune": "Ravenna",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15350"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cattolica",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15371"
+ },
+ {
+  "donna": "galdieri",
+  "cosa": "Via",
+  "comune": "Mercato San Severino",
+  "regione": "Campania",
+  "fonte": "tf-15526"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazzale",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15558"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15558"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Udine",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15558"
+ },
+ {
+  "donna": "tonelli",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Aquileia",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15563"
+ },
+ {
+  "donna": "deganutti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Attimis",
+  "regione": "Friuli-Venezia Giulia",
+  "fonte": "tf-15583"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Quattro Castella",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15688"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Guastalla",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15690"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Baiso",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15692"
+ },
+ {
+  "donna": "guidetti",
+  "cosa": "Via",
+  "comune": "Reggio Emilia",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15695"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cavriago",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15697"
+ },
+ {
+  "donna": "zanti-tondi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cavriago",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15697"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Sant’Ilario d’Enza",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15699"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Casalgrande",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15718"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Bibbiano",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15719"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Scandiano",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15721"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Fabbrico",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15725"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Reggiolo",
+  "regione": "Emilia-Romagna",
+  "fonte": "tf-15729"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Sant’Andrea Apostolo dello Ionio",
+  "regione": "Calabria",
+  "fonte": "tf-15862"
+ },
+ {
+  "donna": "tufarelli-palumbo",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Altomonte",
+  "regione": "Calabria",
+  "fonte": "tf-16032"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Castrolibero",
+  "regione": "Calabria",
+  "fonte": "tf-16136"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Crotone",
+  "regione": "Calabria",
+  "fonte": "tf-16201"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Parco",
+  "comune": "Pescara",
+  "regione": "Abruzzo",
+  "fonte": "tf-16273"
+ },
+ {
+  "donna": "delli-castelli",
+  "cosa": "Largo",
+  "comune": "Pescara",
+  "regione": "Abruzzo",
+  "fonte": "tf-16273"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Reggio Calabria",
+  "regione": "Calabria",
+  "fonte": "tf-16437"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Reggio Calabria",
+  "regione": "Calabria",
+  "fonte": "tf-16437"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via",
+  "comune": "Cessaniti",
+  "regione": "Calabria",
+  "fonte": "tf-16557"
+ },
+ {
+  "donna": "vuillerminaz",
+  "cosa": "Via",
+  "comune": "Saint-Vincent",
+  "regione": "Valle d’Aosta",
+  "fonte": "tf-8738"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pozzonovo",
+  "regione": "Veneto",
+  "fonte": "tf-8871"
+ },
+ {
+  "donna": "bianchi-livia",
+  "cosa": "Via",
+  "comune": "Padova",
+  "regione": "Veneto",
+  "fonte": "tf-8925"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Frassinelle Polesine",
+  "regione": "Veneto",
+  "fonte": "tf-9010"
+ },
+ {
+  "donna": "bianchi-livia",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Melara",
+  "regione": "Veneto",
+  "fonte": "tf-9029"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Vigonovo",
+  "regione": "Veneto",
+  "fonte": "tf-9198"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzetta",
+  "comune": "Mirano",
+  "regione": "Veneto",
+  "fonte": "tf-9205"
+ },
+ {
+  "donna": "fontana",
+  "cosa": "Via",
+  "comune": "Veronella",
+  "regione": "Veneto",
+  "fonte": "tf-9234"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Povegliano Veronese",
+  "regione": "Veneto",
+  "fonte": "tf-9265"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Capolona",
+  "regione": "Toscana",
+  "fonte": "tf-9455"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Via",
+  "comune": "Cortona",
+  "regione": "Toscana",
+  "fonte": "tf-9464"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Fucecchio",
+  "regione": "Toscana",
+  "fonte": "tf-9561"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Viale",
+  "comune": "Scarperia e San Piero",
+  "regione": "Toscana",
+  "fonte": "tf-9567"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Barberino di Mugello",
+  "regione": "Toscana",
+  "fonte": "tf-9582"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pontassieve",
+  "regione": "Toscana",
+  "fonte": "tf-9584"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pontassieve",
+  "regione": "Toscana",
+  "fonte": "tf-9584"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Giardini",
+  "comune": "San Casciano in Val di Pesa",
+  "regione": "Toscana",
+  "fonte": "tf-9599"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Piazzetta",
+  "comune": "San Casciano in Val di Pesa",
+  "regione": "Toscana",
+  "fonte": "tf-9599"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "San Casciano in Val di Pesa",
+  "regione": "Toscana",
+  "fonte": "tf-9599"
+ },
+ {
+  "donna": "mafai-miriam",
+  "cosa": "Via",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "tf-9601"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "tf-9601"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "tf-9601"
+ },
+ {
+  "donna": "merlin",
+  "cosa": "Via",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "tf-9601"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Scandicci",
+  "regione": "Toscana",
+  "fonte": "tf-9601"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Massa Marittima",
+  "regione": "Toscana",
+  "fonte": "tf-9611"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Grosseto",
+  "regione": "Toscana",
+  "fonte": "tf-9625"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Follonica",
+  "regione": "Toscana",
+  "fonte": "tf-9628"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Piombino",
+  "regione": "Toscana",
+  "fonte": "tf-9632"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Rosignano Marittimo",
+  "regione": "Toscana",
+  "fonte": "tf-9637"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Livorno",
+  "regione": "Toscana",
+  "fonte": "tf-9642"
+ },
+ {
+  "donna": "fagni",
+  "cosa": "Via",
+  "comune": "Livorno",
+  "regione": "Toscana",
+  "fonte": "tf-9642"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Livorno",
+  "regione": "Toscana",
+  "fonte": "tf-9642"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Cecina",
+  "regione": "Toscana",
+  "fonte": "tf-9648"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Cecina",
+  "regione": "Toscana",
+  "fonte": "tf-9648"
+ },
+ {
+  "donna": "gotelli",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "de-unterrichter-jervolino",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "martini",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Rotatoria",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "tf-9669"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Camaiore",
+  "regione": "Toscana",
+  "fonte": "tf-9674"
+ },
+ {
+  "donna": "bianchi",
+  "cosa": "Piazza",
+  "comune": "Camaiore",
+  "regione": "Toscana",
+  "fonte": "tf-9674"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Camaiore",
+  "regione": "Toscana",
+  "fonte": "tf-9674"
+ },
+ {
+  "donna": "parenti",
+  "cosa": "Via",
+  "comune": "Pomarance",
+  "regione": "Toscana",
+  "fonte": "tf-9712"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via",
+  "comune": "Capannoli",
+  "regione": "Toscana",
+  "fonte": "tf-9713"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cascina",
+  "regione": "Toscana",
+  "fonte": "tf-9714"
+ },
+ {
+  "donna": "ravera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Cascina",
+  "regione": "Toscana",
+  "fonte": "tf-9714"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pontedera",
+  "regione": "Toscana",
+  "fonte": "tf-9718"
+ },
+ {
+  "donna": "capponi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Pontedera",
+  "regione": "Toscana",
+  "fonte": "tf-9718"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Calcinaia",
+  "regione": "Toscana",
+  "fonte": "tf-9738"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Casciana Terme Lari",
+  "regione": "Toscana",
+  "fonte": "tf-9739"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Serravalle Pistoiese",
+  "regione": "Toscana",
+  "fonte": "tf-9749"
+ },
+ {
+  "donna": "rossi-modesta",
+  "cosa": "Piazza",
+  "comune": "Pistoia",
+  "regione": "Toscana",
+  "fonte": "tf-9761"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via",
+  "comune": "Prato",
+  "regione": "Toscana",
+  "fonte": "tf-9763"
+ },
+ {
+  "donna": "mattei",
+  "cosa": "Pista ciclopedonale",
+  "comune": "Montemurlo",
+  "regione": "Toscana",
+  "fonte": "tf-9764"
+ },
+ {
+  "donna": "enriques-agnoletti",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Carmignano",
+  "regione": "Toscana",
+  "fonte": "tf-9768"
+ },
+ {
+  "donna": "noce",
+  "cosa": "Via",
+  "comune": "Monteroni d’Arbia",
+  "regione": "Toscana",
+  "fonte": "tf-9787"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Piazza",
+  "comune": "Poggibonsi",
+  "regione": "Toscana",
+  "fonte": "tf-9803"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazza",
+  "comune": "Poggibonsi",
+  "regione": "Toscana",
+  "fonte": "tf-9803"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Giardino",
+  "comune": "Trento",
+  "regione": "Trentino-Alto Adige",
+  "fonte": "tf-9806"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Palma di Montechiaro",
+  "regione": "Sicilia",
+  "fonte": "tf-9878"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via, piazza o altro spazio pubblico",
+  "comune": "Ribera",
+  "regione": "Sicilia",
+  "fonte": "tf-9879"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Triggiano",
+  "regione": "Puglia",
+  "fonte": "tf-9907"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Gioia del Colle",
+  "regione": "Puglia",
+  "fonte": "tf-9914"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Polignano a Mare",
+  "regione": "Puglia",
+  "fonte": "tf-9916"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Giardino",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "tf-9917"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Piazzetta",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "tf-9917"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Giardino",
+  "comune": "Bari",
+  "regione": "Puglia",
+  "fonte": "tf-9917"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Turi",
+  "regione": "Puglia",
+  "fonte": "tf-9928"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Trani",
+  "regione": "Puglia",
+  "fonte": "tf-9935"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Andria",
+  "regione": "Puglia",
+  "fonte": "tf-9937"
+ },
+ {
+  "donna": "badaloni",
+  "cosa": "Via",
+  "comune": "Andria",
+  "regione": "Puglia",
+  "fonte": "tf-9937"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Fasano",
+  "regione": "Puglia",
+  "fonte": "tf-9942"
+ },
+ {
+  "donna": "chieco-bianchi",
+  "cosa": "Via",
+  "comune": "Fasano",
+  "regione": "Puglia",
+  "fonte": "tf-9942"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Fasano",
+  "regione": "Puglia",
+  "fonte": "tf-9942"
+ },
+ {
+  "donna": "levi-montalcini",
+  "cosa": "Via",
+  "comune": "Carovigno",
+  "regione": "Puglia",
+  "fonte": "tf-9943"
+ },
+ {
+  "donna": "bandiera",
+  "cosa": "Via",
+  "comune": "Cellino San Marco",
+  "regione": "Puglia",
+  "fonte": "tf-9945"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Via",
+  "comune": "Cellino San Marco",
+  "regione": "Puglia",
+  "fonte": "tf-9945"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Largo nel Parco Virgiliano",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2023",
+  "fonte": "ded-largoanselmi"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Largo Donne della Costituente 1946, nel Parco Virgiliano",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2021",
+  "fonte": "ded-nemorense"
+ },
+ {
+  "donna": "guidi-cingolani",
+  "cosa": "Parco",
+  "comune": "Palestrina",
+  "regione": "Lazio",
+  "fonte": "ded-palestrina"
+ },
+ {
+  "donna": "*costituenti",
+  "cosa": "Parco di via Manenti",
+  "comune": "Verdello",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "ded-verdello"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzale a Sandon",
+  "comune": "Fossò",
+  "regione": "Veneto",
+  "anno": "2018",
+  "fonte": "ded-fosso"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Giardini di via Colombo",
+  "comune": "Pesaro",
+  "regione": "Marche",
+  "anno": "2020",
+  "fonte": "ded-pesaro"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Parco di via XV Martiri, intitolato a entrambe",
+  "comune": "Vimodrone",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "ded-vimodrone"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Parco di via XV Martiri, intitolato a entrambe",
+  "comune": "Vimodrone",
+  "regione": "Lombardia",
+  "anno": "2026",
+  "fonte": "ded-vimodrone"
+ },
+ {
+  "donna": "iotti",
+  "cosa": "Teatro all’aperto del Museo della Linea dei Goti",
+  "comune": "Montegridolfo",
+  "regione": "Emilia-Romagna",
+  "anno": "2024",
+  "fonte": "ded-montegridolfo"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Piazzale sotto le mura",
+  "comune": "Montegridolfo",
+  "regione": "Emilia-Romagna",
+  "fonte": "ded-montegridolfo"
  }
 ]
