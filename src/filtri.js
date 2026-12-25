@@ -18,7 +18,7 @@ const cerca=(q,fra)=>{let w=parole(q).split(' ').filter(Boolean);if(w.some(x=>!v
  const col=trovate.some(t=>t[1]<2);return {trovate:[...trovate.filter(t=>!vicine.some(v=>v[0]===t[0])),...vicine],simili:!col&&vicine.length>0,anche:col&&vicine.length>0}};
 const indirizzo=id=>unica?'#'+id:radice+'donne/'+id+'.html',indiceMancante='La ricerca non si è caricata. Controlla la connessione e riprova.';
 const carta=x=>{const a=document.createElement('article'),h=document.createElement('h3'),l=document.createElement('a'),s=document.createElement('span'),p=document.createElement('p');
- if(x.foto){const i=new Image(76,95);i.className='mini';i.alt='';i.loading='lazy';i.decoding='async';if(x.foto!==1)i.style.objectPosition=x.foto;i.src=unica?fotoDi(x.id):radice+'foto/'+x.id+'.webp';a.append(i)}
+ if(x.foto){const i=new Image(76,95);i.className='mini';i.alt='';i.loading='lazy';i.decoding='async';if(x.foto!==1)i.style.objectPosition=x.foto;i.src=unica?fotoDi(x.id):radice+'foto/'+x.id+'.webp';const f=document.createElement('a');f.className='foto';f.href=indirizzo(x.id);f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.append(i);a.append(f)}
  l.href=indirizzo(x.id);l.textContent=x.nome;h.append(l);s.textContent=x.riga;p.textContent=x.sintesi;a.append(h,s,p);return a};
 if(lista){
  const campi=['q','reg','ruo','tem','ord'],primo=matchMedia('(max-width:700px)').matches?8:24,base=[...lista.children],totale=+$('tot').textContent.split(' ')[0];let quante=primo,viste=[],giro=0;
