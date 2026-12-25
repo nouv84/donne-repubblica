@@ -2447,6 +2447,14 @@
   "l": 400,
   "a": 500
  },
+ "d-angelo-grazia": {
+  "autore": "Marino83, ritagliata",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Grazia-dangelo.jpg",
+  "l": 250,
+  "a": 334
+ },
  "d-antona": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY 4.0",
@@ -2653,6 +2661,14 @@
   "l": 120,
   "a": 167
  },
+ "de-luca-cristina": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Cristina_De_Luca_XVI.jpg",
+  "l": 120,
+  "a": 160
+ },
  "de-micheli": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -2820,6 +2836,14 @@
   "l": 120,
   "a": 152,
   "modifica": "contrasto regolato"
+ },
+ "della-monica": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Silvia_Della_Monica_XVI.jpg",
+  "l": 120,
+  "a": 160
  },
  "delli-castelli": {
   "autore": "Severino Crescente",
