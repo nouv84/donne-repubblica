@@ -192,11 +192,13 @@ const piede=`<footer class="band sole piede"><div class="in"><a href="index.html
 const url=f=>base+'/'+(f==='index.html'?'':f);
 for(const p of P){
  if(p.d.length>160)p.d=p.d.replace(' Biografia e fonti.','');
+ // Google taglia i titoli lunghi: si toglie prima l'anno di nascita, poi la regione
+ if(p.f.startsWith('donne/')){if(p.t.length>65)p.t=p.t.replace(/ \((nata nel \d+|\d{4}–\d{4})\)/,'');if(p.t.length>65)p.t=p.t.replace(/ \([^)]+\)$/,'');if(p.d.length>165)p.d=p.d.replace(/ \([^)]+\)\. /,'. ');}
  const su=p.f.includes('/')?'../':'',rel=h=>h.replace(/(href|src)="(?!https?:|mailto:|#)([^"]+)"/g,`$1="${su}$2"`);
  const ld=JSON.stringify({'@context':'https://schema.org','@graph':(p.ld||[{'@type':'WebPage',name:p.t}]).map(o=>base&&!o.url?{...o,url:url(p.f)}:o)}).replace(/</g,'\\u003c');
  fs.writeFileSync('pubblico/'+p.f,`<!DOCTYPE html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>${e(p.t.includes(cfg.nome)||(p.t+cfg.nome).length>67?p.t:p.t+' | '+cfg.nome)}</title><meta name="description" content="${e(p.d)}"><meta name="author" content="${e(cfg.nome)}">
+<title>${e(p.t.includes(cfg.nome)||(p.t+cfg.nome).length>62?p.t:p.t+' | '+cfg.nome)}</title><meta name="description" content="${e(p.d)}"><meta name="author" content="${e(cfg.nome)}">
 ${base?`<link rel="canonical" href="${url(p.f)}"><meta property="og:url" content="${url(p.f)}">`:''}${aperto&&p.f!=='privacy.html'?'':'<meta name="robots" content="noindex">'}
 <meta property="og:title" content="${e(p.t)}"><meta property="og:description" content="${e(p.d)}"><meta property="og:type" content="${p.tipo||'website'}"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="${e(cfg.nome)}">
 <link rel="icon" href="${su}logo/icona.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${su}logo/icona-180.png">
