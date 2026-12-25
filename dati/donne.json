@@ -83,13 +83,17 @@
   ],
   "sintesi": "Insegnante, in Aula si occupò di scuola e dei figli nati fuori dal matrimonio.",
   "biografia": "Professoressa socialista, nel 1946 prese a Firenze più voti di Sandro Pertini. I giornali parlavano dei suoi capelli; lei parlava di scuola, di pensioni e dei figli senza cognome.",
-  "nota": "Un profilo ristampato nel volume del Senato del 2008 indica come anno di nascita il 1911. Qui seguiamo il portale storico della Camera e il volume del 2026, che riportano il 1914.",
+  "nota": "Un profilo ristampato nel volume del Senato del 2008 indica come anno di nascita il 1911. Qui seguiamo il portale storico della Camera e il volume del 2026, che riportano il 1914. L’Università di Firenze colloca fra il 1967 e il 1974 i suoi anni da consigliera comunale, assessora e vicesindaca. L’episodio del foglio da firmare è raccontato dalla biografa Giulia Vassallo.",
   "fonti": [
    "senato-2026",
    "senato-elette",
    "camera-21",
    "edd-bianchi",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "unifi-bianchi",
+   "naz-bianchi",
+   "naz-bianchi-vicchio",
+   "tn-bianchi"
   ],
   "camera": "https://storia.camera.it/deputato/bianca-bianchi-19140731",
   "stato": "dati-verificati",
@@ -98,14 +102,14 @@
    {
     "titolo": "Il nonno contadino",
     "testo": [
-     "Il padre, fabbro e segretario socialista del paese, morì quando lei aveva sette anni. Crebbe a Rufina in casa del nonno, un contadino antifascista che la faceva discutere di libri e di religione. Contro il parere della madre andò a studiare a Firenze e nel 1939 si laureò.",
+     "Il padre, fabbro e segretario socialista del paese, morì quando lei aveva sette anni. Crebbe a Rufina in casa del nonno, un contadino antifascista che la faceva discutere di libri e di religione. Contro il parere della madre andò a studiare a Firenze e nel 1939 si laureò in Pedagogia, con una tesi sul pensiero religioso di Giovanni Gentile.",
      "A scuola il suo modo di insegnare, fondato sul dialogo, non piaceva ai presidi del regime. Nel 1941 lasciò l’Italia per un posto in Bulgaria. Tornata, prese parte alla Resistenza: salvò soldati alleati e portò armi ai partigiani."
     ]
    },
    {
     "titolo": "La “Biondissima”",
     "testo": [
-     "Nel 1946 il partito mise capolista Pertini. Lei ottenne il doppio delle sue preferenze: 15.384. In Aula, con Teresa Mattei, fece parte dell’Ufficio di presidenza. Un quotidiano descrisse l’abito color vinaccia e i capelli sciolti sulle spalle. A Montecitorio la chiamavano “la Biondissima”.",
+     "Nel 1946 il partito mise capolista Pertini. Prima ancora dei risultati a lei chiesero di firmare un foglio: se eletta, avrebbe lasciato il posto a un uomo. Batté il pugno sulla scrivania e rifiutò. Ottenne il doppio delle sue preferenze: 15.384. In Aula, con Teresa Mattei, fece parte dell’Ufficio di presidenza. Un quotidiano descrisse l’abito color vinaccia e i capelli sciolti sulle spalle. A Montecitorio la chiamavano “la Biondissima”. Lo stesso anno fu eletta anche nel Consiglio comunale di Firenze.",
      "Per parlare dovette impuntarsi: alcuni compagni, e anche Lina Merlin, le rimproveravano di non avere il permesso del partito. Il 22 luglio 1946 parlò lo stesso, sulle pensioni e sulla scuola. Alla fine l’Assemblea si alzò ad applaudire."
     ]
    },
@@ -121,6 +125,12 @@
     "testo": [
      "Dopo il Parlamento curò per “La Nazione” la rubrica “Occhio ai ragazzi” e fondò a Montesenario la Scuola d’Europa, un centro dove si sperimentava un modo diverso di insegnare. Rientrò in politica nel 1970: per cinque anni fu vicesindaca di Firenze."
     ]
+   },
+   {
+    "titolo": "Il ritorno a Vicchio",
+    "testo": [
+     "Passò gli ultimi anni nel paese in cui era nata. È sepolta a Rufina, dove era cresciuta. Nel 2026, per gli ottant’anni del voto alle donne, Vicchio le ha dedicato un libro nato dal lavoro di un comitato che porta il suo nome. Firenze ha annunciato per lei il Fiorino d’oro alla memoria."
+    ]
    }
   ],
   "frase": {
@@ -129,7 +139,8 @@
   },
   "letture": [
    "Bianca Bianchi, “I figli di nessuno”, Edizioni di Comunità, 1951",
-   "Bianca Bianchi, “La storia è memoria. Ti racconto la mia vita”, Giorgi & Gambi, 1998"
+   "Bianca Bianchi, “La storia è memoria. Ti racconto la mia vita”, Giorgi & Gambi, 1998",
+   "Giulia Vassallo, “Bianca Bianchi”, Biblion, 2021"
   ]
  },
  {
