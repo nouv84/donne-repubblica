@@ -144,6 +144,14 @@
   "l": 120,
   "a": 160
  },
+ "alderisi": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Francesca_Alderisi_dati_senato_2018.jpg",
+  "l": 240,
+  "a": 320
+ },
  "alemanno": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY 4.0",
@@ -1151,6 +1159,14 @@
   "l": 120,
   "a": 152
  },
+ "borgonzoni": {
+  "autore": "Senato della Repubblica",
+  "licenza": "CC BY 3.0 IT",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0/it/deed.it",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Borgonzoni_Lucia.jpg",
+  "l": 240,
+  "a": 320
+ },
  "borletti-buitoni": {
   "autore": "Eugeniafr, ritagliata",
   "licenza": "CC BY-SA 4.0",
@@ -1926,6 +1942,15 @@
   "da": "Portale storico della Camera",
   "l": 120,
   "a": 159
+ },
+ "chiassai-martini": {
+  "autore": "Comune di Montevarchi, ritagliata",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://www.comune.montevarchi.ar.it/persone/1895094/chiassai-martini-silvia",
+  "l": 194,
+  "a": 259,
+  "da": "sito del Comune"
  },
  "chiavacci": {
   "autore": "Camera dei deputati",
@@ -3237,6 +3262,14 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Marcella_Monaco.jpg",
   "l": 250,
   "a": 231
+ },
+ "filippin": {
+  "autore": "Spes90, ritagliata",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosanna_Filippin_nel_2024_(cropped).jpg",
+  "l": 240,
+  "a": 320
  },
  "filippini-giovanna": {
   "autore": "Camera dei deputati",
@@ -6003,6 +6036,15 @@
   "l": 120,
   "a": 165
  },
+ "patelli-monica": {
+  "autore": "Comune di Borgonovo Val Tidone, ritagliata",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://www.comune.borgonovo.pc.it/it/persone/patelli-monica",
+  "l": 138,
+  "a": 184,
+  "da": "sito del Comune"
+ },
  "paxia": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY 4.0",
@@ -6095,6 +6137,15 @@
   "da": "Portale storico della Camera",
   "l": 120,
   "a": 165
+ },
+ "pernazza": {
+  "autore": "Provincia di Terni, ritagliata",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://www.provincia.terni.it/portal/web/guest/presidente",
+  "l": 270,
+  "a": 360,
+  "da": "sito della Provincia"
  },
  "perugia": {
   "autore": "Camera dei deputati",
@@ -7079,6 +7130,15 @@
   "l": 120,
   "a": 170
  },
+ "scarpellini": {
+  "autore": "Provincia di Livorno, ritagliata",
+  "licenza": "CC BY 3.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "pagina": "https://www.provincia.livorno.it/il-presidente",
+  "l": 180,
+  "a": 240,
+  "da": "sito della Provincia"
+ },
  "schelotto": {
   "autore": "Camera dei deputati",
   "licenza": "CC BY-SA 4.0",
@@ -7368,6 +7428,14 @@
   "da": "Portale storico della Camera",
   "l": 250,
   "a": 346
+ },
+ "spadoni-urbani": {
+  "autore": "Charlie27it, ritagliata",
+  "licenza": "CC BY-SA 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Premio_Caravella_Tricolore_2025_a_Ada_Spadoni_Urbani.jpg",
+  "l": 325,
+  "a": 433
  },
  "spelgatti": {
   "autore": "Senato della Repubblica",
@@ -8075,49 +8143,5 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Grazia_Zuffa.jpg",
   "l": 120,
   "a": 160
- },
- "spadoni-urbani": {
-  "autore": "Charlie27it, ritagliata",
-  "licenza": "CC BY-SA 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-  "pagina": "https://commons.wikimedia.org/wiki/File:Premio_Caravella_Tricolore_2025_a_Ada_Spadoni_Urbani.jpg",
-  "l": 325,
-  "a": 433
- },
- "patelli-monica": {
-  "autore": "Comune di Borgonovo Val Tidone, ritagliata",
-  "licenza": "CC BY 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
-  "pagina": "https://www.comune.borgonovo.pc.it/it/persone/patelli-monica",
-  "l": 138,
-  "a": 184,
-  "da": "sito del Comune"
- },
- "pernazza": {
-  "autore": "Provincia di Terni, ritagliata",
-  "licenza": "CC BY 3.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
-  "pagina": "https://www.provincia.terni.it/portal/web/guest/presidente",
-  "l": 270,
-  "a": 360,
-  "da": "sito della Provincia"
- },
- "chiassai-martini": {
-  "autore": "Comune di Montevarchi, ritagliata",
-  "licenza": "CC BY 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0",
-  "pagina": "https://www.comune.montevarchi.ar.it/persone/1895094/chiassai-martini-silvia",
-  "l": 194,
-  "a": 259,
-  "da": "sito del Comune"
- },
- "scarpellini": {
-  "autore": "Provincia di Livorno, ritagliata",
-  "licenza": "CC BY 3.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/3.0",
-  "pagina": "https://www.provincia.livorno.it/il-presidente",
-  "l": 180,
-  "a": 240,
-  "da": "sito della Provincia"
  }
 }
