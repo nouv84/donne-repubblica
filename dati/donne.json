@@ -43162,5 +43162,145 @@
   "stato": "dati-verificati",
   "vivente": true,
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "comi",
+  "nome": "Lara",
+  "cognome": "Comi",
+  "nascita": "1983-02-18",
+  "luogo": "Garbagnate Milanese",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2009 al 2019 e dal 2022 al 2024",
+  "gruppo": "Il Popolo della Libertà, poi Forza Italia",
+  "ruoli": [
+   "Parlamento europeo"
+  ],
+  "sintesi": "In Europa seguì il mercato interno e la relazione sulle norme tecniche comuni.",
+  "biografia": "Studiò economia all’Università Cattolica e alla Bocconi di Milano. A 19 anni cominciò a fare politica a Saronno, come portavoce di Forza Italia. Eletta al Parlamento europeo nel 2009, fu vicepresidente della commissione per il mercato interno e la protezione dei consumatori fino al gennaio 2012. Quell’anno la commissione approvò la sua relazione sulla normazione europea, cioè sulle regole tecniche comuni per i prodotti. Rieletta nel 2014, fu vicepresidente del gruppo del Partito popolare europeo fino al 2019. Tornò in Parlamento dal novembre 2022 al luglio 2024.",
+  "fonti": [
+   "ep-96775",
+   "comi-sito",
+   "ecos-comi"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "zambelli",
+  "nome": "Stefania",
+  "cognome": "Zambelli",
+  "nascita": "1971",
+  "luogo": "Salò",
+  "regione": "Lombardia",
+  "mandati": "Parlamento europeo, dal 2019 al 2024",
+  "gruppo": "Lega, poi Forza Italia",
+  "ruoli": [
+   "Parlamento europeo",
+   "Vicesindaca"
+  ],
+  "sintesi": "Fu relatrice della direttiva europea che protegge chi lavora con sostanze cancerogene.",
+  "biografia": "Lavorava nell’amministrazione della sanità. Nel 2009 diventò vicesindaca di Salò, con le deleghe alla sicurezza, al turismo, al commercio e alle pari opportunità. Nel 2019 fu eletta al Parlamento europeo. Nella commissione per l’occupazione fu relatrice, dal 2021, della quarta revisione della direttiva che protegge i lavoratori dalle sostanze cancerogene. Fece parte anche delle commissioni speciali sulla lotta contro il cancro e sulla pandemia. Nel 2023 passò a Forza Italia.",
+  "fonti": [
+   "ep-197586",
+   "ppe-zambelli",
+   "gdb-zambelli"
+  ],
+  "raccolta": "europa",
+  "stato": "dati-verificati",
+  "vivente": true,
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+ },
+ {
+  "id": "adamo-giulia",
+  "nome": "Giulia",
+  "cognome": "Adamo",
+  "nascita": "1949-05-18",
+  "vivente": true,
+  "luogo": "Marsala",
+  "nataIn": "Sicilia",
+  "regione": "Sicilia",
+  "ente": "Comune di Marsala",
+  "mandato": "Sindaca, dal 22 maggio 2012 al luglio 2014",
+  "titolo": "sindaca di Marsala",
+  "gruppo": "Udc; in precedenza Forza Italia e Popolo della Libertà",
+  "ruoli": [
+   "Sindaca",
+   "Presidente di Provincia",
+   "Consigliera regionale",
+   "Assessora"
+  ],
+  "sintesi": "Dirigente scolastica, due volte presidente della Provincia di Trapani e poi sindaca di Marsala.",
+  "biografia": "Insegnante e poi dirigente scolastica, nel 1993 entrò nella Giunta di Marsala come assessora all’istruzione. Fu eletta presidente della Provincia di Trapani nel 1998 e nel 2003, e lasciò l’incarico nel dicembre 2005. L’anno dopo entrò all’Assemblea regionale siciliana, dove presiedette la commissione Ambiente e territorio. Rieletta nel 2008, guidò il gruppo dell’Udc. Nel maggio 2012 vinse il ballottaggio e diventò sindaca di Marsala. Alla società dell’aeroporto di Trapani chiese di aprire lo scalo ad altre compagnie. Nel 2013 propose che il Comune prendesse in gestione il liceo linguistico “Ernesto Del Giudice”, che rischiava la chiusura. Nel 2026 si è ricandidata a sindaca.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2013",
+   "marsala-adamo",
+   "livesicilia-adamo",
+   "livesicilia-adamo-2",
+   "marsala-2026"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "trezzi",
+  "nome": "Siria",
+  "cognome": "Trezzi",
+  "nascita": "1964-05-06",
+  "vivente": true,
+  "luogo": "Milano",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Cinisello Balsamo",
+  "mandato": "Sindaca, dal 13 giugno 2013 al 24 giugno 2018",
+  "titolo": "sindaca di Cinisello Balsamo",
+  "gruppo": "Sinistra Ecologia Libertà, poi Partito Democratico",
+  "ruoli": [
+   "Sindaca",
+   "Assessora",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Da sindaca aprì la Casa della Cittadinanza di viale Abruzzi, a Cinisello Balsamo.",
+  "biografia": "Laureata in lettere, lavorò al Comune di Milano. A Cinisello Balsamo entrò in consiglio comunale nel 1995 e fu assessora alle politiche sociali dal 2004 al 2013. Eletta sindaca nel giugno 2013, l’anno dopo passò da Sinistra Ecologia Libertà al Partito Democratico. Dal 2016 fece parte anche del Consiglio metropolitano di Milano, dove seguì la mobilità. Nel 2017 presentò il programma per i cinque anni del centro culturale Il Pertini, che l’anno prima aveva contato 517.000 ingressi. Nel marzo 2018 inaugurò la Casa della Cittadinanza, dove si può avere aiuto per compilare le domande online.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-2015",
+   "cinisello-trezzi",
+   "cinisello-trezzi-2",
+   "affari-trezzi",
+   "wikimilano-trezzi"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
+ },
+ {
+  "id": "panzeri",
+  "nome": "Rosella",
+  "cognome": "Panzeri",
+  "nascita": "1951-08-27",
+  "vivente": true,
+  "luogo": "Monza",
+  "nataIn": "Lombardia",
+  "regione": "Lombardia",
+  "ente": "Comune di Monza",
+  "mandato": "Sindaca, dal gennaio 1986 al 19 gennaio 1991",
+  "titolo": "sindaca di Monza",
+  "gruppo": "Democrazia Cristiana, poi Popolo della Libertà",
+  "ruoli": [
+   "Sindaca",
+   "Consigliera comunale"
+  ],
+  "sintesi": "Eletta nel 1986, è finora l’unica donna ad aver guidato Monza.",
+  "biografia": "All’anagrafe Rosa. Nel gennaio 1986 il consiglio comunale la elesse sindaca di Monza: era la prima donna in quella carica. Dopo il voto del 1988 fu confermata e rimase fino al gennaio 1991. Autorizzò il rifacimento dei box dell’autodromo, considerati inadeguati per il Gran premio. Nel 1992 si candidò alla Camera, senza essere eletta. Tornò in consiglio comunale nel 2002 e dal 2009 al 2014 fu consigliera della Provincia di Monza e Brianza.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "fonti": [
+   "min-1988",
+   "monza-sindaci",
+   "cittadino-panzeri"
+  ],
+  "raccolta": "locali",
+  "stato": "dati-verificati"
  }
 ]

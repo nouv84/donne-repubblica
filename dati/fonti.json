@@ -22628,5 +22628,85 @@
   "titolo": "Ilaria Salis, mandati al Parlamento europeo",
   "ente": "Parlamento europeo, dati aperti",
   "url": "https://data.europarl.europa.eu/api/v2/meps/257127"
+ },
+ "comi-sito": {
+  "titolo": "Chi sono, biografia",
+  "ente": "Sito ufficiale di Lara Comi",
+  "url": "https://www.laracomi.eu/chi-sono"
+ },
+ "ecos-comi": {
+  "titolo": "La relazione sulla normazione europea, 14 giugno 2012",
+  "ente": "ECOS",
+  "url": "https://ecostandard.org/publications/ecos-welcomes-imco-report-on-the-commissions-proposal-for-a-new-regulation-on-european-standardisation/"
+ },
+ "ppe-zambelli": {
+  "titolo": "Stefania Zambelli, profilo",
+  "ente": "Gruppo del Partito popolare europeo",
+  "url": "https://www.eppgroup.eu/who-we-are/our-members/stefania-zambelli"
+ },
+ "gdb-zambelli": {
+  "titolo": "Zambelli: “Salute, occupazione, imprese e territorio”, 24 maggio 2024",
+  "ente": "Giornale di Brescia",
+  "url": "https://www.giornaledibrescia.it/elezioni/europee-2024/zambelli-salute-occupazione-imprese-e-territorio-voglio-continuare-il-lavoro-uq0i38fb"
+ },
+ "marsala-adamo": {
+  "titolo": "Giulia Adamo è il nuovo sindaco di Marsala, 21 maggio 2012",
+  "ente": "Comune di Marsala",
+  "url": "https://archivio.comune.marsala.tp.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/19180"
+ },
+ "livesicilia-adamo": {
+  "titolo": "La Adamo ad Airgest: “Necessario aprire a Lufthansa”, 22 dicembre 2012",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/?p=159006"
+ },
+ "livesicilia-adamo-2": {
+  "titolo": "Licei a rischio chiusura, Adamo: “Intervenga la Regione”, 21 agosto 2013",
+  "ente": "LiveSicilia",
+  "url": "https://livesicilia.it/trapanese-licei-a-rischio-chiusura-adamo-la-soluzione-e-semplice/"
+ },
+ "marsala-2026": {
+  "titolo": "I risultati delle comunali, 26 maggio 2026",
+  "ente": "Comune di Marsala",
+  "url": "https://comune.marsala.tp.it/it/news/comunali-2026-andreana-patti-eletta-sindaca-di-marsala"
+ },
+ "cinisello-trezzi": {
+  "titolo": "Il sindaco Trezzi inaugura la Casa della Cittadinanza, 11 marzo 2018",
+  "ente": "Comune di Cinisello Balsamo (rassegna stampa)",
+  "url": "https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/18.03.11_apre_la_casa_della_cittadinanza_opa1419.pdf"
+ },
+ "cinisello-trezzi-2": {
+  "titolo": "Programma per i cinque anni del Pertini, settembre 2017",
+  "ente": "Comune di Cinisello Balsamo",
+  "url": "https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/estratto_opuscolo_2017-09_sito.pdf"
+ },
+ "affari-trezzi": {
+  "titolo": "Da Sel al Pd: i sindaci diventano democratici, 27 giugno 2014",
+  "ente": "Affaritaliani",
+  "url": "https://www.affaritaliani.it/milano/da-sel-al-pd-i-sindaci-270614.html"
+ },
+ "wikimilano-trezzi": {
+  "titolo": "Siria Trezzi, profilo",
+  "ente": "Osservatorio Metropolitano di Milano (WikiMilano)",
+  "url": "https://www.wikimilano.it/wiki/Siria_Trezzi"
+ },
+ "cittadino-panzeri": {
+  "titolo": "Rosella Panzeri, intervista, 19 luglio 2026",
+  "ente": "Il Cittadino di Monza e Brianza",
+  "url": "https://www.ilcittadinomb.it/news/politica/rosella-panzeri-intervista-alla-prima-e-unica-finora-donna-sindaco-di-monza/"
+ },
+ "monza-sindaci": {
+  "titolo": "Sindaci precedenti",
+  "ente": "Comune di Monza",
+  "url": "https://www.comune.monza.it/it/page/sindaci-precedenti"
+ },
+ "ep-96775": {
+  "titolo": "Lara Comi, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/96775"
+ },
+ "ep-197586": {
+  "titolo": "Stefania Zambelli, mandati al Parlamento europeo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/meps/197586"
  }
 }
