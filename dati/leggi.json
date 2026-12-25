@@ -2837,21 +2837,6 @@
    ]
   },
   {
-   "id": "c1992-1",
-   "anno": 1992,
-   "numero": 1,
-   "costituzionale": true,
-   "titolo": "Revisione dell’articolo 79 della Costituzione in materia di concessione di amnistia e indulto",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:1992-03-06;1",
-   "proposte": [
-    {
-     "donna": "finocchiaro",
-     "anno": 1989,
-     "url": "https://storia.camera.it/documenti/progetti-legge/19891019-4292-finocchiaro-ed-altri-modifica"
-    }
-   ]
-  },
-  {
    "id": "1992-104",
    "anno": 1992,
    "numero": 104,
@@ -2993,17 +2978,17 @@
    ]
   },
   {
-   "id": "c1993-3",
-   "anno": 1993,
-   "numero": 3,
+   "id": "c1992-1",
+   "anno": 1992,
+   "numero": 1,
    "costituzionale": true,
-   "titolo": "Modifica dell’articolo 68 della Costituzione",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:1993-10-29;3",
+   "titolo": "Revisione dell’articolo 79 della Costituzione in materia di concessione di amnistia e indulto",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:1992-03-06;1",
    "proposte": [
     {
-     "donna": "fumagalli-carulli",
-     "anno": 1993,
-     "url": "https://storia.camera.it/documenti/progetti-legge/19930504-2617-fumagalli-carulli-ed-altri-proposta"
+     "donna": "finocchiaro",
+     "anno": 1989,
+     "url": "https://storia.camera.it/documenti/progetti-legge/19891019-4292-finocchiaro-ed-altri-modifica"
     }
    ]
   },
@@ -3098,6 +3083,21 @@
      "donna": "bolognesi",
      "anno": 1993,
      "url": "https://storia.camera.it/documenti/progetti-legge/19930121-2155-bolognesi-ed-altri-trasferimento"
+    }
+   ]
+  },
+  {
+   "id": "c1993-3",
+   "anno": 1993,
+   "numero": 3,
+   "costituzionale": true,
+   "titolo": "Modifica dell’articolo 68 della Costituzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:1993-10-29;3",
+   "proposte": [
+    {
+     "donna": "fumagalli-carulli",
+     "anno": 1993,
+     "url": "https://storia.camera.it/documenti/progetti-legge/19930504-2617-fumagalli-carulli-ed-altri-proposta"
     }
    ]
   },
@@ -3804,17 +3804,16 @@
    ]
   },
   {
-   "id": "c2001-3",
+   "id": "2001-12",
    "anno": 2001,
-   "numero": 3,
-   "costituzionale": true,
-   "titolo": "Modifiche al titolo V della parte seconda della Costituzione",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2001-10-18;3",
+   "numero": 12,
+   "titolo": "Norme per agevolare l’impiego dei farmaci analgesici oppiacei nella terapia del dolore",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2001;12",
    "proposte": [
     {
-     "donna": "bianchi-clerici",
-     "anno": 1999,
-     "url": "https://storia.camera.it/documenti/progetti-legge/19990923-6376-bianchi-clerici-ed-altri-proposta"
+     "donna": "bolognesi",
+     "anno": 2000,
+     "url": "https://dati.senato.it/ddl/12737"
     }
    ]
   },
@@ -3829,6 +3828,20 @@
      "donna": "buffo",
      "anno": 1999,
      "url": "https://storia.camera.it/documenti/progetti-legge/19990223-5722-buffo-ed-altri-disposizioni-materia"
+    }
+   ]
+  },
+  {
+   "id": "2001-59",
+   "anno": 2001,
+   "numero": 59,
+   "titolo": "Norme per il restauro, la tutela e la conservazione del patrimonio urbanistico, architettonico e artistico barocco della città di Lecce",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2001;59",
+   "proposte": [
+    {
+     "donna": "poli-bortone",
+     "anno": 1996,
+     "url": "https://dati.senato.it/ddl/1023"
     }
    ]
   },
@@ -3893,6 +3906,20 @@
    ]
   },
   {
+   "id": "2001-133",
+   "anno": 2001,
+   "numero": 133,
+   "titolo": "Norme relative all’iscrizione ai corsi universitari",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2001;133",
+   "proposte": [
+    {
+     "donna": "jervolino-russo",
+     "anno": 2000,
+     "url": "https://dati.senato.it/ddl/12068"
+    }
+   ]
+  },
+  {
    "id": "2001-149",
    "anno": 2001,
    "numero": 149,
@@ -3906,17 +3933,22 @@
    ]
   },
   {
-   "id": "c2002-1",
-   "anno": 2002,
-   "numero": 1,
+   "id": "c2001-3",
+   "anno": 2001,
+   "numero": 3,
    "costituzionale": true,
-   "titolo": "Legge costituzionale per la cessazione degli effetti dei commi primo e secondo della XIII disposizione transitoria e finale della Costituzione",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2002-10-23;1",
+   "titolo": "Modifiche al titolo V della parte seconda della Costituzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2001-10-18;3",
    "proposte": [
     {
-     "donna": "prestigiacomo",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-465-proposta-legge-costituzionale"
+     "donna": "bianchi-clerici",
+     "anno": 1999,
+     "url": "https://storia.camera.it/documenti/progetti-legge/19990923-6376-bianchi-clerici-ed-altri-proposta"
+    },
+    {
+     "donna": "poli-bortone",
+     "anno": 1998,
+     "url": "https://dati.senato.it/ddl/4655"
     }
    ]
   },
@@ -4000,62 +4032,17 @@
    ]
   },
   {
-   "id": "c2003-1",
-   "anno": 2003,
+   "id": "c2002-1",
+   "anno": 2002,
    "numero": 1,
    "costituzionale": true,
-   "titolo": "Modifica dell’articolo 51 della Costituzione",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2003-05-30;1",
+   "titolo": "Legge costituzionale per la cessazione degli effetti dei commi primo e secondo della XIII disposizione transitoria e finale della Costituzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2002-10-23;1",
    "proposte": [
-    {
-     "donna": "cordoni",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-61-proposta-legge-costituzionale-cordoni"
-    },
-    {
-     "donna": "de-simone",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-355-proposta-legge-costituzionale-alberta"
-    },
-    {
-     "donna": "mazzuca",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-303-proposta-legge-costituzionale-mazzuca"
-    },
-    {
-     "donna": "cossutta-maura",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010531-367-proposta-legge-costituzionale-maura"
-    },
-    {
-     "donna": "mussolini",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-404-proposta-legge-costituzionale"
-    },
     {
      "donna": "prestigiacomo",
      "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-466-proposta-legge-costituzionale"
-    },
-    {
-     "donna": "bianchi-dorina",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1314-proposta-legge-costituzionale-dorina"
-    },
-    {
-     "donna": "cima",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1313-proposta-legge-costituzionale-cima"
-    },
-    {
-     "donna": "moroni-chiara",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1316-proposta-legge-costituzionale-moroni"
-    },
-    {
-     "donna": "bianchi-clerici",
-     "anno": 2001,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20011022-1799-proposta-legge-costituzionale"
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-465-proposta-legge-costituzionale"
     }
    ]
   },
@@ -4127,6 +4114,66 @@
      "donna": "lucidi",
      "anno": 2001,
      "url": "https://storia.camera.it/documenti/progetti-legge/20010803-1495-lucidi-ed-altri-modifica-all-8217"
+    }
+   ]
+  },
+  {
+   "id": "c2003-1",
+   "anno": 2003,
+   "numero": 1,
+   "costituzionale": true,
+   "titolo": "Modifica dell’articolo 51 della Costituzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2003-05-30;1",
+   "proposte": [
+    {
+     "donna": "cordoni",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-61-proposta-legge-costituzionale-cordoni"
+    },
+    {
+     "donna": "de-simone",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-355-proposta-legge-costituzionale-alberta"
+    },
+    {
+     "donna": "mazzuca",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010530-303-proposta-legge-costituzionale-mazzuca"
+    },
+    {
+     "donna": "cossutta-maura",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010531-367-proposta-legge-costituzionale-maura"
+    },
+    {
+     "donna": "mussolini",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-404-proposta-legge-costituzionale"
+    },
+    {
+     "donna": "prestigiacomo",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010606-466-proposta-legge-costituzionale"
+    },
+    {
+     "donna": "bianchi-dorina",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1314-proposta-legge-costituzionale-dorina"
+    },
+    {
+     "donna": "cima",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1313-proposta-legge-costituzionale-cima"
+    },
+    {
+     "donna": "moroni-chiara",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20010713-1316-proposta-legge-costituzionale-moroni"
+    },
+    {
+     "donna": "bianchi-clerici",
+     "anno": 2001,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20011022-1799-proposta-legge-costituzionale"
     }
    ]
   },
@@ -4673,21 +4720,6 @@
    ]
   },
   {
-   "id": "c2007-1",
-   "anno": 2007,
-   "numero": 1,
-   "costituzionale": true,
-   "titolo": "Modifica all’articolo 27 della Costituzione, concernente l’abolizione della pena di morte",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2007-10-02;1",
-   "proposte": [
-    {
-     "donna": "mascia",
-     "anno": 2006,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20060627-1175-proposta-legge-costituzionale-mascia"
-    }
-   ]
-  },
-  {
    "id": "2007-56",
    "anno": 2007,
    "numero": 56,
@@ -4763,6 +4795,21 @@
    ]
   },
   {
+   "id": "c2007-1",
+   "anno": 2007,
+   "numero": 1,
+   "costituzionale": true,
+   "titolo": "Modifica all’articolo 27 della Costituzione, concernente l’abolizione della pena di morte",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2007-10-02;1",
+   "proposte": [
+    {
+     "donna": "mascia",
+     "anno": 2006,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20060627-1175-proposta-legge-costituzionale-mascia"
+    }
+   ]
+  },
+  {
    "id": "2009-46",
    "anno": 2009,
    "numero": 46,
@@ -4787,6 +4834,11 @@
      "donna": "santolini",
      "anno": 2008,
      "url": "https://storia.camera.it/documenti/progetti-legge/20081118-1914-capitanio-santolini-modifica-della"
+    },
+    {
+     "donna": "mussolini",
+     "anno": 2008,
+     "url": "https://leg16.camera.it/126?pdl=1800"
     }
    ]
   },
@@ -4830,6 +4882,11 @@
      "donna": "saltamartini",
      "anno": 2009,
      "url": "https://storia.camera.it/documenti/progetti-legge/20090217-1968-ter-saltamartini-ed-altri"
+    },
+    {
+     "donna": "binetti",
+     "anno": 2008,
+     "url": "https://leg16.camera.it/126?pdl=624"
     }
    ]
   },
@@ -4980,6 +5037,25 @@
    ]
   },
   {
+   "id": "2010-175",
+   "anno": 2010,
+   "numero": 175,
+   "titolo": "Disposizioni concernenti il divieto di svolgimento di propaganda elettorale per le persone sottoposte a misure di prevenzione",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010;175",
+   "proposte": [
+    {
+     "donna": "napoli",
+     "anno": 2008,
+     "url": "https://leg16.camera.it/126?pdl=825"
+    },
+    {
+     "donna": "rossa-sabina",
+     "anno": 2008,
+     "url": "https://leg16.camera.it/126?pdl=783"
+    }
+   ]
+  },
+  {
    "id": "2010-202",
    "anno": 2010,
    "numero": 202,
@@ -5052,6 +5128,20 @@
    ]
   },
   {
+   "id": "2011-25",
+   "anno": 2011,
+   "numero": 25,
+   "titolo": "Interpretazione autentica del comma 2 dell’articolo 1 della legge 23 novembre 1998, n. 407, in materia di assunzioni obbligatorie e quote di riserva in favore dei disabili",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2011;25",
+   "proposte": [
+    {
+     "donna": "schirru",
+     "anno": 2010,
+     "url": "https://leg16.camera.it/126?pdl=3720"
+    }
+   ]
+  },
+  {
    "id": "2011-62",
    "anno": 2011,
    "numero": 62,
@@ -5085,6 +5175,20 @@
    ]
   },
   {
+   "id": "2011-101",
+   "anno": 2011,
+   "numero": 101,
+   "titolo": "Istituzione della Giornata nazionale in memoria delle vittime dei disastri ambientali e industriali causati dall’incuria dell’uomo",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2011;101",
+   "proposte": [
+    {
+     "donna": "rossa-sabina",
+     "anno": 2010,
+     "url": "https://leg16.camera.it/126?pdl=3351"
+    }
+   ]
+  },
+  {
    "id": "2011-112",
    "anno": 2011,
    "numero": 112,
@@ -5114,6 +5218,11 @@
      "donna": "mosca",
      "anno": 2009,
      "url": "https://storia.camera.it/documenti/progetti-legge/20091118-2956-mosca-ed-altri-modifiche-al-testo"
+    },
+    {
+     "donna": "golfo",
+     "anno": 2009,
+     "url": "https://leg16.camera.it/126?pdl=2426"
     }
    ]
   },
@@ -5156,26 +5265,6 @@
      "donna": "ferranti",
      "anno": 2009,
      "url": "https://storia.camera.it/documenti/progetti-legge/20091215-3046-ferranti-ed-altri-modifiche-al"
-    }
-   ]
-  },
-  {
-   "id": "c2012-1",
-   "anno": 2012,
-   "numero": 1,
-   "costituzionale": true,
-   "titolo": "Introduzione del principio del pareggio di bilancio nella Carta costituzionale",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2012;1",
-   "proposte": [
-    {
-     "donna": "merloni",
-     "anno": 2011,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20110809-4594-proposta-legge-costituzionale"
-    },
-    {
-     "donna": "lanzillotta",
-     "anno": 2011,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20110811-4596-proposta-legge-costituzionale"
     }
    ]
   },
@@ -5244,6 +5333,11 @@
      "donna": "miotto",
      "anno": 2011,
      "url": "https://storia.camera.it/documenti/progetti-legge/20110706-4489-miotto-ed-altri-norme-consentire"
+    },
+    {
+     "donna": "binetti",
+     "anno": 2011,
+     "url": "https://leg16.camera.it/126?pdl=4477"
     }
    ]
   },
@@ -5400,6 +5494,11 @@
      "donna": "frassinetti",
      "anno": 2011,
      "url": "https://storia.camera.it/documenti/progetti-legge/20110224-4117-frassinetti-ed-altri-disposizioni-l"
+    },
+    {
+     "donna": "coscia",
+     "anno": 2009,
+     "url": "https://leg16.camera.it/126?pdl=2135"
     }
    ]
   },
@@ -5419,6 +5518,26 @@
      "donna": "frassinetti",
      "anno": 2009,
      "url": "https://storia.camera.it/documenti/progetti-legge/20090226-2246-frassinetti-ed-altri-modifiche-all"
+    }
+   ]
+  },
+  {
+   "id": "c2012-1",
+   "anno": 2012,
+   "numero": 1,
+   "costituzionale": true,
+   "titolo": "Introduzione del principio del pareggio di bilancio nella Carta costituzionale",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2012;1",
+   "proposte": [
+    {
+     "donna": "merloni",
+     "anno": 2011,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20110809-4594-proposta-legge-costituzionale"
+    },
+    {
+     "donna": "lanzillotta",
+     "anno": 2011,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20110811-4596-proposta-legge-costituzionale"
     }
    ]
   },
@@ -6430,6 +6549,11 @@
      "donna": "giordano-silvia",
      "anno": 2016,
      "url": "https://www.camera.it/deputati/elenco/17-305913?tab=attivita_svolta"
+    },
+    {
+     "donna": "carloni-anna-maria",
+     "anno": 2015,
+     "url": "https://www.camera.it/leg17/126?leg=17&idDocumento=3391"
     }
    ]
   },
@@ -6717,6 +6841,16 @@
      "donna": "floridia",
      "anno": 2018,
      "url": "https://dati.senato.it/ddl/50125"
+    },
+    {
+     "donna": "frassinetti",
+     "anno": 2019,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=1499"
+    },
+    {
+     "donna": "nesci",
+     "anno": 2019,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=1536"
     }
    ]
   },
@@ -6759,6 +6893,11 @@
      "donna": "frassinetti",
      "anno": 2019,
      "url": "https://storia.camera.it/documenti/progetti-legge/20190220-1614-frassinetti-ed-altri-disposizioni-5"
+    },
+    {
+     "donna": "piccoli-nardelli",
+     "anno": 2018,
+     "url": "https://dati.senato.it/ddl/49335"
     }
    ]
   },
@@ -6826,21 +6965,6 @@
    ]
   },
   {
-   "id": "c2021-1",
-   "anno": 2021,
-   "numero": 1,
-   "costituzionale": true,
-   "titolo": "Modifica all’articolo 58 della Costituzione, in materia di elettorato per l’elezione del Senato della Repubblica",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2021;1",
-   "proposte": [
-    {
-     "donna": "bruno-bossio",
-     "anno": 2019,
-     "url": "https://storia.camera.it/documenti/progetti-legge/20190117-1511-proposta-legge-costituzionale-bruno-6"
-    }
-   ]
-  },
-  {
    "id": "2021-4",
    "anno": 2021,
    "numero": 4,
@@ -6865,6 +6989,11 @@
      "donna": "mammi",
      "anno": 2020,
      "url": "https://www.camera.it/deputati/elenco/18-307672?tab=attivita_svolta"
+    },
+    {
+     "donna": "murelli",
+     "anno": 2020,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=2479"
     }
    ]
   },
@@ -6980,6 +7109,11 @@
      "donna": "vizzini",
      "anno": 2019,
      "url": "https://www.camera.it/deputati/elenco/18-307252?tab=attivita_svolta"
+    },
+    {
+     "donna": "benedetti",
+     "anno": 2018,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=1345"
     }
    ]
   },
@@ -7030,16 +7164,22 @@
    ]
   },
   {
-   "id": "c2022-1",
-   "anno": 2022,
+   "id": "c2021-1",
+   "anno": 2021,
    "numero": 1,
    "costituzionale": true,
-   "titolo": "Modifiche agli articoli 9 e 41 della Costituzione in materia di tutela dell’ambiente",
-   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2022-02-11;1",
+   "titolo": "Modifica all’articolo 58 della Costituzione, in materia di elettorato per l’elezione del Senato della Repubblica",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2021;1",
    "proposte": [
     {
-     "donna": "de-petris",
-     "url": "https://dati.senato.it/ddl/48678"
+     "donna": "bruno-bossio",
+     "anno": 2019,
+     "url": "https://storia.camera.it/documenti/progetti-legge/20190117-1511-proposta-legge-costituzionale-bruno-6"
+    },
+    {
+     "donna": "meloni",
+     "anno": 2019,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=1873"
     }
    ]
   },
@@ -7054,6 +7194,11 @@
      "donna": "cenni",
      "anno": 2021,
      "url": "https://storia.camera.it/documenti/progetti-legge/20210524-290-410-1314-1386-b-s-988-gadda-ed-altri-7"
+    },
+    {
+     "donna": "gadda",
+     "anno": 2018,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=290"
     }
    ]
   },
@@ -7068,6 +7213,20 @@
      "donna": "ascani",
      "anno": 2018,
      "url": "https://storia.camera.it/documenti/progetti-legge/20181107-1350-ascani-modifica-all-articolo-142-del-7"
+    }
+   ]
+  },
+  {
+   "id": "2022-46",
+   "anno": 2022,
+   "numero": 46,
+   "titolo": "Norme sull’esercizio della libertà sindacale del personale delle Forze armate e delle Forze di polizia a ordinamento militare",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022;46",
+   "proposte": [
+    {
+     "donna": "corda",
+     "anno": 2018,
+     "url": "https://dati.senato.it/ddl/50104"
     }
    ]
   },
@@ -7109,6 +7268,16 @@
      "donna": "gelmini",
      "anno": 2018,
      "url": "https://storia.camera.it/documenti/progetti-legge/20180419-544-gelmini-e-aprea-disposizioni-6"
+    },
+    {
+     "donna": "bucalo",
+     "anno": 2020,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=2692"
+    },
+    {
+     "donna": "colmellere",
+     "anno": 2021,
+     "url": "https://www.camera.it/leg18/126?leg=18&idDocumento=2946"
     }
    ]
   },
@@ -7123,6 +7292,20 @@
      "donna": "gribaudo",
      "anno": 2020,
      "url": "https://storia.camera.it/documenti/progetti-legge/20200910-2658-gribaudo-disposizioni-materia-tutela-6"
+    }
+   ]
+  },
+  {
+   "id": "c2022-1",
+   "anno": 2022,
+   "numero": 1,
+   "costituzionale": true,
+   "titolo": "Modifiche agli articoli 9 e 41 della Costituzione in materia di tutela dell’ambiente",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2022-02-11;1",
+   "proposte": [
+    {
+     "donna": "de-petris",
+     "url": "https://dati.senato.it/ddl/48678"
     }
    ]
   },
@@ -7145,6 +7328,20 @@
    ]
   },
   {
+   "id": "2023-49",
+   "anno": 2023,
+   "numero": 49,
+   "titolo": "Disposizioni in materia di equo compenso delle prestazioni professionali",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023;49",
+   "proposte": [
+    {
+     "donna": "meloni",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55707"
+    }
+   ]
+  },
+  {
    "id": "2023-53",
    "anno": 2023,
    "numero": 53,
@@ -7160,6 +7357,11 @@
      "donna": "evi",
      "anno": 2022,
      "url": "https://www.camera.it/deputati/elenco/19-308893?tab=attivita_svolta"
+    },
+    {
+     "donna": "braga",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55539"
     }
    ]
   },
@@ -7238,6 +7440,20 @@
     {
      "donna": "segre",
      "url": "https://dati.senato.it/ddl/56629"
+    }
+   ]
+  },
+  {
+   "id": "2023-93",
+   "anno": 2023,
+   "numero": 93,
+   "titolo": "Disposizioni per la prevenzione e la repressione della diffusione illecita di contenuti tutelati dal diritto d’autore mediante le reti di comunicazione elettronica",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023;93",
+   "proposte": [
+    {
+     "donna": "maccanti",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55480"
     }
    ]
   },
@@ -7456,6 +7672,20 @@
    ]
   },
   {
+   "id": "2025-82",
+   "anno": 2025,
+   "numero": 82,
+   "titolo": "Modifiche al codice penale, al codice di procedura penale e altre disposizioni in materia di reati contro gli animali",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025;82",
+   "proposte": [
+    {
+     "donna": "brambilla",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55446"
+    }
+   ]
+  },
+  {
    "id": "2025-87",
    "anno": 2025,
    "numero": 87,
@@ -7485,6 +7715,25 @@
      "donna": "tenerini",
      "anno": 2023,
      "url": "https://www.camera.it/deputati/elenco/19-308879?tab=attivita_svolta"
+    },
+    {
+     "donna": "serracchiani",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55612"
+    }
+   ]
+  },
+  {
+   "id": "2025-137",
+   "anno": 2025,
+   "numero": 137,
+   "titolo": "Ratifica ed esecuzione dell’Accordo di cooperazione culturale, scientifica e tecnologica tra il Governo della Repubblica italiana e il Governo della Repubblica di Costa Rica",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025;137",
+   "proposte": [
+    {
+     "donna": "la-marca",
+     "anno": 2023,
+     "url": "https://dati.senato.it/ddl/57021"
     }
    ]
   },
@@ -7554,6 +7803,34 @@
      "donna": "colosimo",
      "anno": 2025,
      "url": "https://www.camera.it/deputati/elenco/19-308917?tab=attivita_svolta"
+    }
+   ]
+  },
+  {
+   "id": "2026-134",
+   "anno": 2026,
+   "numero": 134,
+   "titolo": "Disposizioni in materia di insequestrabilità delle opere d’arte prestate da Stati esteri o da enti o istituzioni culturali stranieri, durante la permanenza in Italia per l’esposizione al pubblico",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026;134",
+   "proposte": [
+    {
+     "donna": "comaroli",
+     "anno": 2022,
+     "url": "https://dati.senato.it/ddl/55404"
+    }
+   ]
+  },
+  {
+   "id": "2026-135",
+   "anno": 2026,
+   "numero": 135,
+   "titolo": "Delega al Governo per il sostegno delle attività educative e ricreative non formali",
+   "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026;135",
+   "proposte": [
+    {
+     "donna": "bonetti-elena",
+     "anno": 2023,
+     "url": "https://dati.senato.it/ddl/57324"
     }
    ]
   },
