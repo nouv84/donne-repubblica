@@ -6212,14 +6212,42 @@
    "Resistenza"
   ],
   "sintesi": "Decima di undici figli, portò la condizione femminile a Palazzo Chigi.",
-  "biografia": "Maestra, partigiana nelle SAP, fu eletta nel Consiglio comunale di Genova nel 1946 e ne diventò vicesindaca. Per dieci anni insegnò ai bambini ricoverati al Gaslini. Alla Camera firmò, da sola o con altri, 585 proposte di legge: famiglia, scuola, disabilità, lavoro. Fu tra le promotrici della legge sui consultori del 1975 e guidò per prima la confederazione dei consultori cattolici. Dal novembre del 1978 all’agosto del 1979 fu sottosegretaria alla Presidenza del Consiglio con delega alla condizione femminile, la prima donna in quell’incarico secondo “Elette ed eletti”. La stessa fonte racconta che Sandro Pertini la chiamava “la Pasionaria bianca”.",
+  "biografia": "Nacque in una famiglia operaia di Sampierdarena e prese il diploma di maestra. Per dieci anni insegnò ai bambini ricoverati all’ospedale Gaslini.",
   "fonti": [
    "ee-boffardi-ines",
-   "chge-boffardi"
+   "chge-boffardi",
+   "cam-atti-boffardi"
   ],
   "camera": "https://storia.camera.it/deputato/ines-boffardi-19190916",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Partigiana",
+    "testo": [
+     "Durante la guerra entrò nelle Squadre di azione patriottica, che combattevano in città. In quegli anni conobbe Paolo Emilio Taviani, tra i capi della Resistenza ligure."
+    ]
+   },
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Nel 1946 fu eletta nel Consiglio comunale di Genova. Diventò vicesindaca e assessora all’Assistenza, con diverse giunte, fino alla fine degli anni Sessanta."
+    ]
+   },
+   {
+    "titolo": "Cinquecentottantacinque proposte",
+    "testo": [
+     "Restò alla Camera dal 1968 al 1983. Firmò 585 proposte di legge, 233 come prima firmataria: famiglia, scuola, disabilità, lavoro. Fu tra le promotrici della legge sui consultori del 1975 e guidò per prima la confederazione di quelli cattolici."
+    ]
+   },
+   {
+    "titolo": "A Palazzo Chigi",
+    "testo": [
+     "Dal novembre del 1978 all’agosto del 1979 fu sottosegretaria alla Presidenza del Consiglio, con delega alla condizione femminile. Secondo “Elette ed eletti” era la prima donna in quell’incarico. Doveva controllare le leggi sulle donne e coordinare i ministeri.",
+     "Sandro Pertini la chiamava “la Pasionaria bianca”. Fondò l’associazione Cristiani per servire."
+    ]
+   }
+  ]
  },
  {
   "id": "ruhl-bonazzola",
@@ -6717,15 +6745,42 @@
    "Parlamento europeo"
   ],
   "sintesi": "Avvocata, nel 1987 fu la prima donna eletta sindaca di Torino.",
-  "biografia": "A Torino guidò il sindacato degli inquilini della provincia e fece parte dell’Unione Donne Italiane e della federazione per il divorzio. Alla Camera lavorò nella Commissione Giustizia. Nel 1974 propose centri di medicina preventiva e di controllo delle nascite: il testo confluì nella legge che istituì i consultori familiari. Dal 1976 al 1979 fu segretaria dell’Ufficio di presidenza. Fra il 1980 e il 1982 fu sottosegretaria all’Industria e poi alla Sanità. Fu sindaca dal 20 luglio 1987 al 30 luglio 1990. Sedette poi al Parlamento europeo, di cui fu vicepresidente dal 1992 al 1994.",
+  "biografia": "Avvocata nata a Genova, a Torino guidò il sindacato provinciale degli inquilini. Aderì all’Unione Donne Italiane e alla federazione per il divorzio.",
   "fonti": [
    "mt-sindache",
    "cam-atti-magnani-noya",
-   "ep-994"
+   "ep-994",
+   "tf-cittagora-ventidue"
   ],
   "camera": "https://storia.camera.it/deputato/maria-magnani-noya-19311024",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le lavoranti a domicilio",
+    "testo": [
+     "Alla Camera, dal 1972, lavorò nella Commissione Giustizia. Nel gennaio del 1973 propose nuove tutele per chi lavorava in casa per conto delle aziende. La proposta finì nella nuova legge sul lavoro a domicilio."
+    ]
+   },
+   {
+    "titolo": "I consultori",
+    "testo": [
+     "Nel 1974 presentò un testo per aprire centri di medicina preventiva e di controllo delle nascite. Confluì nella legge che istituì i consultori familiari."
+    ]
+   },
+   {
+    "titolo": "Al governo e in Comune",
+    "testo": [
+     "Fra il 1980 e il 1982 fu sottosegretaria all’Industria e poi alla Sanità. Il 20 luglio 1987 diventò sindaca di Torino e lo rimase per tre anni."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Dal 1989 sedette al Parlamento europeo e dal 1992 al 1994 ne fu vicepresidente. Nell’aprile del 2022 la Città di Torino ha deciso di dedicarle il giardino accanto all’Anagrafe centrale."
+    ]
+   }
+  ]
  },
  {
   "id": "pellegatta",
@@ -9511,15 +9566,47 @@
    "Governo"
   ],
   "sintesi": "Nel 1978 chiamò “doppia presenza” la vita delle donne fra lavoro e famiglia.",
-  "biografia": "Si laureò in Scienze politiche a Padova e si perfezionò a Berkeley, negli Stati Uniti. Eletta come indipendente nelle liste del Pci, alla Camera fece parte della Commissione Lavoro. Fu ministra per le Pari opportunità dal 1998 al 2000, con il governo D’Alema. Insegnò a Ferrara, dove fu preside di facoltà, e presiedette l’Associazione italiana di sociologia.",
+  "biografia": "Laureata in Scienze politiche a Padova, si perfezionò a Berkeley, negli Stati Uniti. Diventò una delle sociologhe italiane più note.",
   "nota": "Morì a Milano secondo Domani, a Padova secondo il mattino di Padova.",
   "fonti": [
    "dom-balbo",
-   "mat-balbo"
+   "mat-balbo",
+   "rps-balbo",
+   "cam-atti-balbo"
   ],
   "camera": "https://storia.camera.it/deputato/laura-balbo-19331130",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La doppia presenza",
+    "testo": [
+     "Nel 1978 diede un nome alla vita di molte donne: “doppia presenza”. Voleva dire stare nello stesso momento in due mondi, il lavoro e la famiglia. L’espressione è entrata negli studi sul lavoro e si usa ancora."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Nel 1983 fu eletta come indipendente nelle liste del Pci e quattro anni dopo con la Sinistra indipendente. Lavorò nella Commissione Lavoro."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Dal 1998 al 2000, con il governo D’Alema, fu ministra per le Pari opportunità. Per la prima volta nominò al ministero una persona che seguisse le discriminazioni verso gli omosessuali. Raccontò quegli anni in “Riflessioni in-attuali di una ex ministro”."
+    ]
+   },
+   {
+    "titolo": "Contro il razzismo",
+    "testo": [
+     "All’università di Ferrara fu preside di facoltà. Presiedette l’Associazione italiana di sociologia e l’associazione internazionale per lo studio del razzismo."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Le donne, è chiaro, in maggioranza sono outsider, percepite come “invasori”.",
+   "dove": "Intervista a “la Rivista delle Politiche Sociali”, 2009"
+  }
  },
  {
   "id": "becchi-collida",
@@ -9883,16 +9970,44 @@
    "Governo"
   ],
   "sintesi": "Secondo il Corriere della Sera fu la prima donna docente di Diritto canonico.",
-  "biografia": "Alla Camera sedette nella Commissione Giustizia e nell’Antimafia. La sua proposta di vaccinare tutti i neonati contro l’epatite B confluì nella legge che rese il vaccino obbligatorio. Fu sottosegretaria quattro volte: alle Poste con Ciampi, alla Protezione civile con Berlusconi, all’Interno con D’Alema, alla Sanità con Amato. Nel 1994 fu tra i fondatori del Centro cristiano democratico. Al Senato, dall’ottobre 1997, guidò il gruppo di Rinnovamento italiano. Finita la vita parlamentare tornò a insegnare all’Università Cattolica. Nel 2003 Giovanni Paolo II la nominò nella Pontificia accademia delle scienze sociali.",
+  "biografia": "Si laureò con lode in Giurisprudenza alla Cattolica di Milano nel 1966. Nove anni dopo aveva una cattedra di Diritto canonico, prima a Ferrara e poi nella sua università.",
   "nota": "All’anagrafe della Camera è Battistina.",
   "fonti": [
    "senato-1060",
    "cor-fumagalli",
-   "cam-atti-fumagalli-carulli"
+   "cam-atti-fumagalli-carulli",
+   "gio-fumagalli"
   ],
   "camera": "https://storia.camera.it/deputato/battistina-fumagalli-carulli-19440305",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tra i magistrati",
+    "testo": [
+     "Nel 1981 il Parlamento la elesse nel Consiglio superiore della magistratura. Secondo Il Giorno fu la prima donna scelta dalle Camere per quell’organo. Vi rimase fino al 1986 e fondò il comitato antimafia."
+    ]
+   },
+   {
+    "titolo": "Il vaccino",
+    "testo": [
+     "Deputata dal 1987, lavorò nella Commissione Giustizia e nell’Antimafia. Propose di vaccinare tutti i neonati contro l’epatite B. Il testo confluì nella legge che rese il vaccino obbligatorio."
+    ]
+   },
+   {
+    "titolo": "Quattro governi",
+    "testo": [
+     "Fu sottosegretaria alle Poste con Ciampi, alla Protezione civile con Berlusconi, all’Interno con D’Alema e alla Sanità con Amato. Nessuna donna prima di lei aveva avuto la delega alla Protezione civile.",
+     "Nel 1994 fu tra i fondatori del Centro cristiano democratico. Al Senato, dall’ottobre 1997, guidò il gruppo di Rinnovamento italiano."
+    ]
+   },
+   {
+    "titolo": "Il ritorno in aula",
+    "testo": [
+     "Nel 2001 lasciò il Parlamento e riprese a insegnare. Due anni dopo Giovanni Paolo II la nominò nella Pontificia accademia delle scienze sociali."
+    ]
+   }
+  ]
  },
  {
   "id": "gelli",
@@ -10092,7 +10207,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Ottenne dal suo partito una quota di posti riservata alle donne.",
-  "biografia": "Avvocata, insegnò Diritto all’Aquila dal 1965 al 1987. Cominciò a fare politica nelle manifestazioni per il divorzio. Frequentò il Teatro della Maddalena, fondato da Dacia Maraini, e alla fine degli anni Settanta creò la Lega delle donne per il socialismo. Nel 1984 propose una legge che riconoscesse il valore economico e sociale del lavoro casalingo. Presiedette la commissione per le pari opportunità della presidenza del Consiglio e fu sottosegretaria. Nel luglio del 1987 fu la prima firmataria di una proposta per portare all’università la formazione degli infermieri. Cinque anni dopo chiese che marito e moglie potessero scegliere insieme il cognome da dare alla famiglia e ai figli, e propose di far tornare festa il 2 giugno. Dal 1992 al 1994 fu a capo della commissione Sanità del Senato. Dal 1994 sedette al Parlamento europeo.",
+  "biografia": "Studiò al liceo Cotugno dell’Aquila e si laureò in Giurisprudenza a Roma. Fece l’avvocata e dal 1965 al 1987 insegnò Diritto nella sua città.",
   "fonti": [
    "senato-1475",
    "cap-marinucci",
@@ -10104,7 +10219,38 @@
    "ep-2142"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il divorzio e il teatro",
+    "testo": [
+     "Cominciò a fare politica nelle manifestazioni per il divorzio. Frequentò il Teatro della Maddalena, fondato da Dacia Maraini. Alla fine degli anni Settanta creò la Lega delle donne per il socialismo."
+    ]
+   },
+   {
+    "titolo": "La parità",
+    "testo": [
+     "Responsabile delle donne nel Partito socialista, ottenne una quota di posti riservata a loro. Presiedette la commissione per le pari opportunità della presidenza del Consiglio. In quegli anni la commissione pubblicò il “Codice donna”, una raccolta delle leggi che le riguardavano."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Fu senatrice dal 1983 al 1994 e sottosegretaria. Nel 1984 propose di riconoscere il valore economico del lavoro in casa. Nel 1987 presentò un testo per portare all’università la formazione degli infermieri.",
+     "Cinque anni dopo chiese che marito e moglie potessero scegliere insieme il cognome della famiglia e dei figli. Propose anche di far tornare festa il 2 giugno. Dal 1992 al 1994 guidò la commissione Sanità."
+    ]
+   },
+   {
+    "titolo": "L’Europa",
+    "testo": [
+     "Dal 1994 al 1999 fu deputata europea. Poi lasciò la politica e raccontò le sue battaglie nel libro “Una rivoluzione positiva”, scritto con la storica Anna Maria Isastia."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io non mi stancherò mai di dirlo: denunciate, fatelo sempre e non abbiate paura!",
+   "dove": "Da “Una rivoluzione positiva”, riportata da Il Capoluogo"
+  }
  },
  {
   "id": "moro",
@@ -10148,13 +10294,44 @@
    "Governo"
   ],
   "sintesi": "Dopo Nilde Iotti, fu la deputata più votata d’Italia.",
-  "biografia": "Visse sempre a Cosenza, dove insegnò italiano e storia negli istituti tecnici. Il padre Guglielmo era stato deputato per cinque legislature. Lei si candidò a quarant’anni e ottenne oltre settantamila preferenze; quattro anni dopo furono 75.916. Fu sottosegretaria alla Pubblica istruzione con il governo Goria. Si schierò per alzare la pena minima in alcuni casi di stupro. Poi aderì al Partito popolare.",
+  "biografia": "Visse a Cosenza e si laureò in Filosofia a Napoli nel 1967. Insegnò italiano e storia negli istituti tecnici.",
   "fonti": [
-   "icsaic-nucci"
+   "icsaic-nucci",
+   "cam-atti-nucci"
   ],
   "camera": "https://storia.camera.it/deputato/anna-maria-nucci-19430501",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dalla scuola alla politica",
+    "testo": [
+     "Il padre Guglielmo era stato deputato per cinque legislature. La passione per la politica le venne però da insegnante. Il preside le chiese di spiegare ai colleghi della provincia le nuove regole sulla partecipazione nella scuola."
+    ]
+   },
+   {
+    "titolo": "Le preferenze",
+    "testo": [
+     "Nel 1983, a quarant’anni, si candidò alla Camera ed ebbe oltre settantamila preferenze. Nel 1987 furono 75.916: tra le donne, solo Nilde Iotti ne prese di più."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Rimase deputata fino al 1994. Dal luglio 1987 all’aprile 1988 fu sottosegretaria alla Pubblica istruzione. Firmò 408 proposte di legge. Annunciò che avrebbe votato contro le indicazioni del suo gruppo per alzare la pena minima in alcuni casi di stupro."
+    ]
+   },
+   {
+    "titolo": "A Cosenza",
+    "testo": [
+     "Con la fine della Democrazia cristiana aderì al Partito popolare. Fino al 2009 fu assessora comunale al Bilancio. Cosenza ha intitolato una via a lei e a suo padre."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Le donne devono essere sempre più diligenti, lavorare il doppio, per riuscire.",
+   "dove": "Al “Corriere della Sera”, riportata dal Dizionario biografico della Calabria contemporanea"
+  }
  },
  {
   "id": "ongaro-basaglia",
@@ -11918,16 +12095,46 @@
    "Senatrice"
   ],
   "sintesi": "Per dieci anni guidò le lavoratrici e i lavoratori tessili della Cgil.",
-  "biografia": "Diplomata assistente sociale, passò gran parte della vita nel sindacato. Dal 2000 al 2010 fu segretaria generale dei tessili della Cgil e dal 2001 al 2012 presiedette il sindacato tessile europeo. Fu tra le fondatrici del movimento “Se non ora, quando?”. Entrò al Senato nel 2013 e ne fu vicepresidente vicaria. Si occupò di lavoro, industria e libertà delle donne. Nel 2014 una sua proposta sulla presenza di donne e uomini nelle liste per le europee, unita ad altre, diventò legge. Dal dicembre 2016 al giugno 2018 fu ministra dell’Istruzione. Rimase senatrice fino al 2022. Di sé scriveva: “Riformista, femminista, di sinistra”. Il ricordo pubblico si tenne in Campidoglio.",
+  "biografia": "Cominciò come maestra di scuola materna a Milano. Aveva il diploma triennale per insegnare e quello di assistente sociale.",
   "fonti": [
    "senato-26041",
    "tre-fedeli",
    "gov-gentiloni",
    "dire-fedeli",
-   "ddl-44182"
+   "ddl-44182",
+   "ts-fedeli",
+   "luce-fedeli"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I tessili",
+    "testo": [
+     "Poco più che ventenne entrò alla Cgil milanese, poi si trasferì a Roma. Dal 2000 al 2010 fu segretaria generale dei lavoratori tessili. Dal 2001 al 2012 presiedette anche il sindacato tessile europeo."
+    ]
+   },
+   {
+    "titolo": "“Se non ora, quando?”",
+    "testo": [
+     "Nel febbraio del 2011 fu tra le fondatrici del movimento, nato per difendere la dignità delle donne."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Fu eletta nel 2013 e diventò vicepresidente vicaria. Due anni dopo guidò con Laura Boldrini la seduta che elesse il presidente Sergio Mattarella: due donne insieme alla testa delle Camere.",
+     "Una sua proposta sulla presenza di donne e uomini nelle liste per le europee, unita ad altre, diventò legge nel 2014. Fu la prima firmataria di quella per una commissione d’inchiesta sui femminicidi, che poi presiedette."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Dal dicembre 2016 al giugno 2018 guidò il ministero dell’Istruzione. Presentò un piano nazionale per insegnare il rispetto a scuola, contro gli stereotipi e la violenza.",
+     "Rimase senatrice fino al 2022. Chiedeva un congedo obbligatorio per i padri, alla pari con le madri. Di sé scriveva: “Riformista, femminista, di sinistra”. Il ricordo pubblico si tenne in Campidoglio."
+    ]
+   }
+  ]
  },
  {
   "id": "bongiorno",
@@ -46341,15 +46548,43 @@
    "Assessora"
   ],
   "sintesi": "Dopo l’alluvione del 1966 salvò libri e giornali. Diresse la Biblioteca nazionale di Firenze.",
-  "biografia": "Si laureò in matematica nel 1951 e cominciò subito a lavorare in biblioteca. Quando l’Arno invase la Nazionale di Firenze, nel 1966, ebbe il compito di recuperare i giornali. Dal 1972 diresse il centro di restauro e coordinò gli aiuti arrivati dall’estero. Guidò poi biblioteche a Parma, Bologna e Firenze, e dal 1988 al 1995 la Nazionale. Dopo l’attentato ai Georgofili, nel 1993, organizzò il recupero dei libri dell’Accademia. Nel governo Dini seguì libri, archivi e accademie. Fu infine assessora alla Pubblica istruzione a Firenze, dal 1996 al 1999, e alla Cultura a Signa, dal 2000 al 2009.",
+  "biografia": "Si laureò in Matematica nel 1951 e lo stesso anno cominciò a lavorare alla Biblioteca nazionale di Firenze. Preparava le liste dei soggetti con cui le biblioteche italiane ordinano i libri.",
   "fonti": [
    "aib-guiducci",
    "mic-guiducci",
    "bncf-guiducci",
-   "gov-dini"
+   "gov-dini",
+   "bncf-alluvione"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’alluvione",
+    "testo": [
+     "Il 4 novembre 1966 l’Arno invase la biblioteca. Lei lasciò la scrivania per salvare i libri. Il direttore, Emanuele Casamassima, le affidò i giornali. Dal 1972 diresse il centro di restauro e coordinò gli aiuti arrivati dall’estero."
+    ]
+   },
+   {
+    "titolo": "Direttrice",
+    "testo": [
+     "Tra il 1979 e il 1988 guidò biblioteche storiche a Parma, a Bologna e a Firenze. Poi tornò alla Nazionale, da direttrice. Nel maggio del 1990 riaprì la grande sala di lettura rinnovata."
+    ]
+   },
+   {
+    "titolo": "Via dei Georgofili",
+    "testo": [
+     "Nella notte tra il 26 e il 27 maggio 1993 una bomba colpì l’Accademia dei Georgofili. Carla Guiducci Bonanni organizzò il recupero dei suoi libri."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel marzo del 1995 diventò sottosegretaria ai Beni culturali con il governo Dini. Si occupò di libri, archivi e accademie.",
+     "Fu poi assessora alla Pubblica istruzione a Firenze e alla Cultura a Signa. Presiedette il Conservatorio Cherubini e l’Opera di Santa Croce."
+    ]
+   }
+  ]
  },
  {
   "id": "porzio-serravalle",
