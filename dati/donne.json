@@ -5570,14 +5570,48 @@
    "Governo"
   ],
   "sintesi": "Maestra diplomata al Conservatorio, fu per nove anni sottosegretaria all’Istruzione.",
-  "biografia": "Insegnava musica e aveva una classe elementare. Nel 1944 Pio XII chiese a lei e a Carlo Carretto di organizzare i maestri cattolici: ne nacque un’associazione nazionale, che presiedette dal 1946 al 1971. Fu eletta alla Camera nel 1953 e vi rimase per quattro legislature. Diventarono legge alcune sue proposte degli anni Cinquanta sui posti di ruolo dei maestri elementari. Dal dicembre del 1959 al dicembre del 1968 fu sempre sottosegretaria alla Pubblica istruzione, mentre i governi cambiavano. Il portale della Camera conta 413 suoi interventi.",
+  "biografia": "Diplomata al Conservatorio, insegnò musica. Dal 1927 al 1946 ebbe una classe elementare nel quartiere romano di San Lorenzo.",
   "fonti": [
    "ee-badaloni-maria",
-   "cam-atti-badaloni"
+   "cam-atti-badaloni",
+   "popolo-badaloni",
+   "unicatt-badaloni",
+   "aimc-badaloni",
+   "tecnica-badaloni",
+   "cam-gov-badaloni",
+   "legge-1170-1954"
   ],
   "camera": "https://storia.camera.it/deputato/maria-badaloni-19031216",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I maestri cattolici",
+    "testo": [
+     "Nel 1944 Pio XII chiese a lei e a Carlo Carretto di organizzare i maestri cattolici. Ne nacque un’associazione nazionale, che presiedette dal 1946 al 1971. Per qualche anno fu anche vicesegretaria del sindacato della scuola elementare.",
+     "Voleva una scuola in più per i ragazzi dagli undici ai quattordici anni, affidata ai maestri. Molti, a quell’età, non andavano più in classe."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1953 e restò per quattro legislature. Diventarono legge alcune sue proposte degli anni Cinquanta sui posti dei maestri. Una del 1954 creò nuovi posti di ruolo nelle elementari statali."
+    ]
+   },
+   {
+    "titolo": "Nove anni al ministero",
+    "testo": [
+     "Dal dicembre 1959 al dicembre 1968 fu sempre sottosegretaria alla Pubblica istruzione, in nove governi. Seguiva la scuola elementare e quella materna. In Parlamento disse che il compito di chi insegna è “la più grande cosa nell’ordine della Provvidenza”."
+    ]
+   },
+   {
+    "titolo": "Il posto agli altri",
+    "testo": [
+     "Nel 1972 non si ricandidò, per lasciare spazio a “nuove energie”. Raccontò la sua esperienza in due libri, usciti nel 1980 e nel 1981. Le sue carte sono a Brescia, all’Università Cattolica."
+    ]
+   }
+  ],
+  "nota": "“Il Popolo” la dice anche laureata in Pedagogia; la Camera e “Elette ed eletti” indicano solo il diploma di Conservatorio."
  },
  {
   "id": "gallotti-balboni",
@@ -5678,16 +5712,45 @@
    "Governo"
   ],
   "sintesi": "Avvocata, sedette per vent’anni nella direzione del Partito socialista.",
-  "biografia": "Faceva l’avvocata. Entrò nella direzione del partito nel 1949. Nell’Unione Donne Italiane ebbe incarichi nazionali dal 1947 agli anni Settanta. Con Giuliana Nenni vi sostenne la necessità di nuove leggi sui diritti civili. Eletta alla Camera nel 1953, tornò in Parlamento quindici anni dopo, al Senato. Nel marzo del 1970 fu la prima firmataria della riforma della famiglia voluta dai socialisti: parità fra i coniugi e più tutela per i figli nati fuori dal matrimonio. Lo stesso anno entrò nel governo come sottosegretaria alla Pubblica istruzione.",
-  "nota": "“Elette ed eletti” la dice ministra della Pubblica istruzione dal 1970 al 1972. Il portale della Camera le attribuisce due incarichi di governo, ma la prima ministra italiana fu Tina Anselmi, nel 1976: riportiamo solo l’incarico da sottosegretaria. Per la morte, Camera ed “Elette ed eletti” indicano il 13 settembre 1999, il Senato il 2.",
+  "biografia": "Avvocata, entrò nella direzione del Partito socialista nel 1949 e ne fece parte per vent’anni.",
+  "nota": "“Elette ed eletti” la dice ministra della Pubblica istruzione dal 1970 al 1972. Gli elenchi della Camera e del Governo la indicano come sottosegretaria: il ministro era Riccardo Misasi. Per la morte, Camera ed “Elette ed eletti” indicano il 13 settembre 1999, il Senato il 2.",
   "fonti": [
    "senato-6739",
    "ee-gatti-caporaso-elena",
-   "sen5-1151"
+   "sen5-1151",
+   "gov-colombo",
+   "cam-gov-gatti",
+   "udi-caporaso"
   ],
   "camera": "https://storia.camera.it/deputato/elena-gatti-caporaso-19180302",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Con le donne dell’Udi",
+    "testo": [
+     "Dal 1947 agli anni Settanta ebbe incarichi nazionali nell’Unione Donne Italiane. Con Giuliana Nenni vi sostenne la necessità di nuove leggi sui diritti civili."
+    ]
+   },
+   {
+    "titolo": "La riforma della famiglia",
+    "testo": [
+     "Deputata dal 1953 al 1958, tornò in Parlamento dieci anni dopo, al Senato. Nel marzo del 1970 fu la prima firmataria della riforma voluta dai socialisti: parità fra i coniugi e più tutela per i figli nati fuori dal matrimonio."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dall’aprile del 1970 al febbraio del 1972 fu sottosegretaria alla Pubblica istruzione, prima con Mariano Rumor e poi con Emilio Colombo."
+    ]
+   },
+   {
+    "titolo": "L’invito a Scandicci",
+    "testo": [
+     "La riforma della famiglia non era ancora legge quando, il 15 marzo 1974, il Comune di Scandicci la invitò a parlarne in una conferenza. L’Udi conserva il manifesto."
+    ]
+   }
+  ]
  },
  {
   "id": "alessi-catalano",
@@ -5945,13 +6008,34 @@
    "Governo"
   ],
   "sintesi": "Avvocata modenese, entrò alla Camera a ventisette anni.",
-  "biografia": "Faceva l’avvocata. Nel 1954 propose di sciogliere il commissariato che ancora gestiva i beni della Gioventù italiana del Littorio e di dare quei beni ai Comuni. Rieletta nel 1963, fu sottosegretaria all’Industria e commercio nei governi di centrosinistra, dal dicembre di quell’anno al giugno del 1968. Dal 1970 al 1972 ebbe lo stesso incarico alla Sanità. Fece parte degli organi nazionali dell’Unione Donne Italiane.",
+  "biografia": "Avvocata, aveva ventisette anni quando fu eletta alla Camera con i socialisti.",
   "fonti": [
-   "ee-mezza-maria-vittoria"
+   "ee-mezza-maria-vittoria",
+   "gov-colombo"
   ],
   "camera": "https://storia.camera.it/deputato/maria-vittoria-mezza-19260203",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I beni del regime",
+    "testo": [
+     "Nel 1954 si occupò di quello che restava della Gioventù italiana del Littorio. Un commissariato ne gestiva ancora i beni: propose di scioglierlo e di dare tutto ai Comuni."
+    ]
+   },
+   {
+    "titolo": "Il centrosinistra",
+    "testo": [
+     "Rieletta nel 1963, fu sottosegretaria all’Industria e commercio dal dicembre di quell’anno al giugno del 1968, nei tre governi di Aldo Moro. Dal 1970 al 1972 ebbe lo stesso incarico alla Sanità, con Emilio Colombo."
+    ]
+   },
+   {
+    "titolo": "Nell’Udi",
+    "testo": [
+     "Fece parte del consiglio nazionale dell’Unione Donne Italiane nel 1956 e del comitato nazionale nel 1959. Vi tornò nel 1973, finita l’esperienza in Parlamento. Morì nella sua città."
+    ]
+   }
+  ]
  },
  {
   "id": "miccolis",
@@ -5997,14 +6081,44 @@
    "Resistenza"
   ],
   "sintesi": "Partigiana a Pinerolo, fu deputata per quattro legislature.",
-  "biografia": "Durante la guerra fu infermiera volontaria e partigiana in una formazione autonoma del Pinerolese. Nel 1945 insegnava al liceo di Pinerolo e lavorava a organizzare la Democrazia cristiana in città. Eletta alla Camera nel 1953, presentò 184 proposte di legge, da sola o con altri. Fra quelle approvate ce n’è una del 1955 per le scuole elementari di montagna. Dal giugno del 1968 al marzo del 1970 fu sottosegretaria all’Industria, commercio e artigianato. Lasciato il Parlamento, presiedette la Cassa di Risparmio di Torino.",
+  "biografia": "Durante la guerra fu infermiera volontaria e partigiana in una formazione autonoma del Pinerolese.",
   "fonti": [
    "ee-savio-emanuela",
-   "cam-atti-savio"
+   "cam-atti-savio",
+   "cam-gov-savio",
+   "legge-90-1957",
+   "legge-1083-1959"
   ],
   "camera": "https://storia.camera.it/deputato/emanuela-savio-19161217",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Insegnante a Pinerolo",
+    "testo": [
+     "Nel 1945 insegnava al liceo della città e lavorava a organizzare la Democrazia cristiana. Entrò poi negli organismi nazionali del partito."
+    ]
+   },
+   {
+    "titolo": "Le scuole di montagna",
+    "testo": [
+     "Eletta alla Camera nel 1953, vi rimase per quattro legislature e presentò 184 proposte di legge, da sola o con altri. Una sua, del 1955, aiutava le scuole elementari di montagna: fu approvata due anni dopo.",
+     "Nel 1958 firmò con Maria Pia Dal Canton la proposta di un corpo di polizia femminile, diventata legge l’anno seguente."
+    ]
+   },
+   {
+    "titolo": "L’Industria",
+    "testo": [
+     "Dal giugno del 1968 al marzo del 1970 fu sottosegretaria all’Industria, commercio e artigianato, in tre governi."
+    ]
+   },
+   {
+    "titolo": "Una donna in banca",
+    "testo": [
+     "Dopo il Parlamento presiedette la Cassa di Risparmio di Torino e l’Istituto federale di credito agrario. Morì a Torino."
+    ]
+   }
+  ]
  },
  {
   "id": "abbiati",
@@ -7749,7 +7863,7 @@
   "vivente": true,
   "luogo": "Murello",
   "regione": "Piemonte",
-  "mandati": "Camera, dal 1976 al 1992",
+  "mandati": "Camera, dal 1976 al settembre 1991",
   "gruppo": "Democrazia Cristiana",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -7759,16 +7873,46 @@
    "Deputata",
    "Governo"
   ],
-  "sintesi": "In sedici anni firmò 283 proposte di legge.",
-  "biografia": "Veniva dalla provincia di Cuneo e insegnava. Cominciò nelle commissioni Istruzione e Lavoro e nel 1977 prese parte al dibattito sulla parità fra uomini e donne nel lavoro. Poi seguì soprattutto la sanità. Dall’agosto del 1983 all’aprile del 1987 fu sottosegretaria alla Sanità, nei due governi Craxi. Nei tre mesi del governo Fanfani che seguì passò ai Beni culturali.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e del Governo.",
+  "sintesi": "Lasciò la Camera nel 1991 per presiedere l’Ordine Mauriziano.",
+  "biografia": "Veniva dalla provincia di Cuneo e insegnava. Fu eletta nel collegio di Torino.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-fanfani6",
-   "dib-cavigliasso"
+   "dib-cavigliasso",
+   "cam-atti-cavigliasso",
+   "l-215",
+   "sten10-676",
+   "leg10-cavigliasso"
   ],
   "camera": "https://storia.camera.it/deputato/paola-cavigliasso-19421002",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lavoro e salute",
+    "testo": [
+     "Cominciò nelle commissioni Istruzione e Lavoro. Nel 1977 prese parte al dibattito sulla parità fra uomini e donne nel lavoro. Poi seguì soprattutto la sanità."
+    ]
+   },
+   {
+    "titolo": "Tre governi",
+    "testo": [
+     "Dall’agosto del 1983 all’aprile del 1987 fu sottosegretaria alla Sanità, nei due governi Craxi. Nei tre mesi del governo Fanfani che seguì passò ai Beni culturali."
+    ]
+   },
+   {
+    "titolo": "Le imprese delle donne",
+    "testo": [
+     "Nel novembre del 1989 presentò una proposta in favore dell’imprenditoria femminile. Fu unita ad altre due e diventò legge nel febbraio del 1992."
+    ]
+   },
+   {
+    "titolo": "Il saluto alla Camera",
+    "testo": [
+     "Quando la legge passò, lei non era più deputata. Il 4 settembre 1991 era stata letta in aula la sua lettera di dimissioni: l’avevano nominata presidente dell’Ordine Mauriziano, incarico incompatibile con il seggio. In quindici anni aveva firmato 283 proposte di legge."
+    ]
+   }
+  ]
  },
  {
   "id": "chiovini",
@@ -10771,17 +10915,52 @@
    "Governo"
   ],
   "sintesi": "Si occupò di cultura prima a Montecitorio e poi a Strasburgo.",
-  "biografia": "Fece la giornalista per quotidiani, riviste e Rai. Alla Camera entrò a legislatura iniziata, nel 1985. Lavorò nelle commissioni Affari sociali e Cultura e nella vigilanza sulla Rai. Fu sottosegretaria all’Università nel governo Ciampi. Dal 2009 al 2019 fu parlamentare europea, eletta con il Partito Democratico, e seguì cultura, istruzione e diritti delle donne. Nel 2019 scelse di non ricandidarsi.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Laureata in Lettere, diventò giornalista professionista nel 1981. Lavorava al quotidiano “Il Popolo” e collaborava con la Rai.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "eui-costa",
    "eun-costa",
    "gov-ciampi",
-   "ep-96917"
+   "ep-96917",
+   "cv-costa",
+   "pcm-costa",
+   "golfo-costa"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-costa-19490612",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dal Campidoglio alla Camera",
+    "testo": [
+     "Fu consigliera comunale a Roma dal 1976 al 1985, quando entrò alla Camera a legislatura iniziata. Lavorò nelle commissioni Affari sociali e Cultura e nella vigilanza sulla Rai. Nel 1987 fondò con Ernesto Caffo il Telefono Azzurro."
+    ]
+   },
+   {
+    "titolo": "L’Università",
+    "testo": [
+     "Con il governo Ciampi, fra il 1993 e il 1994, fu sottosegretaria. Si occupava del diritto allo studio."
+    ]
+   },
+   {
+    "titolo": "Fuori dal Parlamento",
+    "testo": [
+     "Presiedette l’Accademia di Belle Arti di Roma e, dal 1996 al 2000, la Commissione nazionale per le pari opportunità. Dal 2005 al 2009 fu assessora all’Istruzione della Regione Lazio."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Dal 2009 al 2019 fu parlamentare europea, eletta con il Partito Democratico. Nel secondo mandato presiedette la commissione Cultura e fu relatrice di “Europa Creativa”, il programma dell’Unione per la cultura e l’audiovisivo. Nel 2019 scelse di non ricandidarsi."
+    ]
+   },
+   {
+    "titolo": "Il carcere di Santo Stefano",
+    "testo": [
+     "Nel gennaio 2020 il governo le affidò il recupero dell’ex carcere borbonico, su un’isola accanto a Ventotene. Pensava a un luogo dove i giovani potessero studiare l’Europa. L’incarico le fu confermato nel 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "fachin",
@@ -11175,16 +11354,45 @@
    "Governo"
   ],
   "sintesi": "Insegnante, seguì in Parlamento la sanità e i conti dello Stato.",
-  "biografia": "Alla Camera cominciò dalla Commissione Sanità. Nel 1984 si discusse la proposta sulla violenza sessuale che aveva presentato con Laura Fincato. L’anno dopo chiese al governo regole uguali in tutta Italia per la salute delle donne. Tornò agli Affari sociali e ne fu vicepresidente. Fu anche segretaria della Commissione Bilancio e lavorò all’inchiesta sulla condizione giovanile. Nel governo Amato del 1992 fu sottosegretaria all’Università e alla ricerca, in quello Ciampi all’Industria.",
+  "biografia": "Insegnante, alla Camera cominciò dalla Commissione Sanità.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-amato1",
    "gov-ciampi",
-   "dib-artioli"
+   "dib-artioli",
+   "legge-84-1993",
+   "l-104",
+   "legge-56-1989"
   ],
   "camera": "https://storia.camera.it/deputato/rossella-artioli-19440126",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne",
+    "testo": [
+     "Nel 1984 si discusse la proposta sulla violenza sessuale che aveva presentato con Laura Fincato. L’anno dopo chiese al governo regole uguali in tutta Italia per la salute delle donne."
+    ]
+   },
+   {
+    "titolo": "I lavori di cura",
+    "testo": [
+     "Fu la prima firmataria della proposta da cui nacque, nel 1993, l’albo degli assistenti sociali. Altre due confluirono nella legge del 1989 sugli psicologi e in quella del 1992 sui diritti delle persone con disabilità, la 104."
+    ]
+   },
+   {
+    "titolo": "Commissioni e conti",
+    "testo": [
+     "Tornò agli Affari sociali e ne fu vicepresidente. Fu anche segretaria della Commissione Bilancio e lavorò all’inchiesta sulla condizione giovanile."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Con Giuliano Amato, nel 1992, fu sottosegretaria all’Università e alla ricerca. Con Carlo Azeglio Ciampi passò all’Industria, fino al maggio del 1994."
+    ]
+   }
+  ]
  },
  {
   "id": "badesi",
@@ -11229,22 +11437,51 @@
    "Tredicesima legislatura (1996–2001)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Sindaca"
   ],
   "sintesi": "Appena arrivata al Senato chiese un’indennità di maternità per chi non ne aveva nessuna.",
-  "biografia": "Alla Camera si occupò di istituzioni. Fra l’ottobre del 1989 e il febbraio del 1990 seguì seduta dopo seduta la riforma dei Comuni e delle Province. Nello stesso 1989 propose di finanziare le celebrazioni per i sei secoli dell’Università di Ferrara, e la legge fu approvata. Fece parte dell’inchiesta sulla ricostruzione dopo il terremoto del 1980. Al Senato rimase per tre legislature. Appena arrivata, nell’aprile del 1992, chiese un’indennità di maternità anche per le donne che non ne ricevevano nessuna. Nel secondo governo D’Alema fu sottosegretaria al Commercio con l’estero, nel governo Amato del 2000 alla Pubblica istruzione.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Fu sindaca di Argenta, nel Ferrarese, dal 1982 al 1987. Quell’anno fu eletta alla Camera.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-160",
    "gov-dalema2",
    "gov-amato2",
    "dib-barbieri",
    "cam-atti-barbieri",
-   "sen11-121"
+   "sen11-121",
+   "carlino-barbieri",
+   "dm-barbieri"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-barbieri-19381113",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Comuni e Province",
+    "testo": [
+     "A Montecitorio si occupò di istituzioni. Fra l’ottobre del 1989 e il febbraio del 1990 seguì seduta dopo seduta la riforma degli enti locali. Fece parte dell’inchiesta sulla ricostruzione dopo il terremoto del 1980."
+    ]
+   },
+   {
+    "titolo": "Sei secoli di università",
+    "testo": [
+     "Nel 1989 propose di finanziare le celebrazioni per i seicento anni dell’Università di Ferrara. La legge fu approvata."
+    ]
+   },
+   {
+    "titolo": "La maternità",
+    "testo": [
+     "Al Senato rimase per tre legislature. Appena arrivata, nell’aprile del 1992, chiese un’indennità anche per le donne che non ne ricevevano nessuna."
+    ]
+   },
+   {
+    "titolo": "Le scuole",
+    "testo": [
+     "Nel secondo governo D’Alema fu sottosegretaria al Commercio con l’estero. Nell’aprile del 2000 passò alla Pubblica istruzione, con Giuliano Amato. Seguiva l’autonomia delle scuole, l’obbligo scolastico, i ragazzi che smettevano di studiare e gli edifici."
+    ]
+   }
+  ]
  },
  {
   "id": "bernasconi",
@@ -11348,18 +11585,54 @@
    "Deputata",
    "Governo"
   ],
-  "sintesi": "Insegnava filosofia. Dal 1989 fu sottosegretaria alla Pubblica istruzione.",
-  "biografia": "Docente di liceo, entrò alla Camera a trentatré anni e fu subito vicepresidente della Commissione Istruzione. Fu sottosegretaria alla Pubblica istruzione con due governi Andreotti. Nel 1990 si discusse la sua proposta di riforma degli Istituti italiani di cultura all’estero. Nel governo Ciampi passò agli Esteri. Tornò alla Camera nel 2006, nella Commissione Finanze.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni 1983–1994.",
+  "sintesi": "Prima socialista nel Consiglio comunale di Vicenza, fu tre volte sottosegretaria.",
+  "biografia": "Finito il liceo pensava di studiare Fisica a Pisa. Scelse invece Filosofia, a Padova, e diventò insegnante.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni 1983–1994.",
   "fonti": [
    "gov-andreotti6",
    "gov-andreotti7",
    "gov-ciampi",
-   "dib-fincato"
+   "dib-fincato",
+   "agenparl-fincato",
+   "domenica-fincato",
+   "corbo-fincato",
+   "legge-401-1990"
   ],
   "camera": "https://storia.camera.it/deputato/laura-fincato-19500712",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vicenza",
+    "testo": [
+     "Cominciò con la campagna per difendere il divorzio. Nel 1975 fu la prima socialista eletta nel Consiglio comunale della sua città, dove rimase fino al 1990."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Entrò alla Camera nel 1983 e fu subito vicepresidente della Commissione Istruzione. Dal 1989 al 1992 fu sottosegretaria alla Pubblica istruzione: la prima volta il ministro era Sergio Mattarella. Girò l’Italia per spiegare la riforma delle elementari. “La partecipazione è faticosa”, ha detto."
+    ]
+   },
+   {
+    "titolo": "Gli Esteri",
+    "testo": [
+     "Aveva proposto di riformare gli Istituti italiani di cultura all’estero, e la riforma arrivò alla fine del 1990. Con il governo Ciampi se ne occupò da sottosegretaria. Portò aiuti in Sri Lanka durante la guerra civile. Nel 1996 tornò al ministero come capo della segreteria di Lamberto Dini."
+    ]
+   },
+   {
+    "titolo": "Venezia e la Cina",
+    "testo": [
+     "Dal 2005 al 2010 fu assessora a Venezia con Massimo Cacciari. Dal 2006 al 2008 fu di nuovo deputata, nella Commissione Finanze. Seguì il padiglione veneziano all’Expo di Shanghai del 2010. Suzhou, la città cinese gemellata con Venezia, le ha dato la cittadinanza onoraria."
+    ]
+   },
+   {
+    "titolo": "L’aeroporto",
+    "testo": [
+     "Nel 2022 presiedeva la società che gestisce lo scalo di Rimini."
+    ]
+   }
+  ]
  },
  {
   "id": "masini",
@@ -11380,18 +11653,55 @@
    "Sindaca"
   ],
   "sintesi": "La scuola fu il suo lavoro, in classe, alla Camera e al ministero.",
-  "biografia": "Insegnava, e in Parlamento continuò a occuparsi di scuola: sedette per tre legislature nella Commissione Cultura e istruzione. Fu poi sottosegretaria alla Pubblica istruzione nel primo governo Prodi e nei due governi D’Alema. Nel giugno 2004 fu eletta sindaca di Forlì. Nel programma prometteva un comitato in ogni quartiere e in ogni frazione, e un bilancio discusso con i cittadini.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Arrivò a Forlì giovanissima. Si laureò in Lettere e insegnò per molti anni.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi1",
    "gov-dalema1",
    "gov-dalema2",
    "ron-masini",
-   "tut-forli"
+   "tut-forli",
+   "istoreco-masini",
+   "pld-masini",
+   "romagna-masini",
+   "legge-23-1996",
+   "legge-239-1991"
   ],
   "camera": "https://storia.camera.it/deputato/nadia-masini-19491113",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Fu eletta consigliera comunale nel 1975, con il Pci. Dal 1979 fu assessora: si occupò di scuole superiori, formazione e infanzia. Fra il 1985 e il 1986 fu vicesindaca."
+    ]
+   },
+   {
+    "titolo": "Le aule",
+    "testo": [
+     "Alla Camera sedette per tre legislature nella Commissione Cultura e istruzione. Due sue proposte diventarono legge: una sui titoli per insegnare nelle scuole materne, nel 1991, e una sugli edifici scolastici, nel 1996."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal maggio 1996 all’aprile 2000 fu sottosegretaria alla Pubblica istruzione, nel primo governo Prodi e nei due governi D’Alema."
+    ]
+   },
+   {
+    "titolo": "Sindaca di Forlì",
+    "testo": [
+     "Fu eletta nel giugno 2004, al primo turno. Nel programma prometteva un comitato in ogni quartiere e in ogni frazione, e un bilancio discusso con i cittadini. Coordinò anche la commissione scuola dell’associazione dei Comuni."
+    ]
+   },
+   {
+    "titolo": "La memoria",
+    "testo": [
+     "Le sue carte di deputata sono all’Istituto storico di Forlì: ventisei buste. Nel 2021 diventò presidente dell’associazione degli ex consiglieri comunali."
+    ]
+   }
+  ]
  },
  {
   "id": "mazzuconi",
