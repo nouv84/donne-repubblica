@@ -25448,5 +25448,80 @@
   "titolo": "Maria Elisabetta Alberti Casellati, curriculum",
   "ente": "Presidenza del Consiglio dei ministri",
   "url": "https://presidenza.governo.it/AmministrazioneTrasparente/Organizzazione/OrganiIndirizzoPolitico/GovernoMeloni/MinCasellati/Casellati_curriculum.pdf"
+ },
+ "cam-atti-lanzillotta": {
+  "titolo": "Linda Lanzillotta, progetti di legge",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/linda-lanzillotta-19480907/atti"
+ },
+ "cam-atti-prestigiacomo": {
+  "titolo": "Stefania Prestigiacomo, progetti di legge",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/stefania-prestigiacomo-19661216/atti"
+ },
+ "cam-pollastrini-organi": {
+  "titolo": "Barbara Pollastrini, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930/organi"
+ },
+ "ddl-violenza-2007": {
+  "titolo": "Disegno di legge n. 2169 del 25 gennaio 2007",
+  "ente": "Testo della Camera, sul sito Uaar",
+  "url": "https://www.uaar.it/laicita/osservatorio-parlamentare/xv-legislatura/proposte-legge/pdl-2007-2169.html/"
+ },
+ "legge-celiachia": {
+  "titolo": "Legge 4 luglio 2005, n. 123, protezione dei malati di celiachia",
+  "ente": "Parlamento italiano",
+  "url": "https://www.parlamento.it/parlam/leggi/05123l.htm"
+ },
+ "tne-toia": {
+  "titolo": "Intervista a Patrizia Toia",
+  "ente": "The New European, 2015",
+  "url": "https://theneweuropean.eu/archives/austerity-cannot-be-the-only-answer-our-interview-with-italian-mep-patrizia-toia"
+ },
+ "fq-boxe": {
+  "titolo": "La boxe? Uno sport anche femminile (per legge)",
+  "ente": "Il Fatto Quotidiano, 2013",
+  "url": "https://www.ilfattoquotidiano.it/2013/03/10/boxe-sport-anche-femminile-per-legge-combattere-come-cantare/525674/"
+ },
+ "maxxi-melandri-cv": {
+  "titolo": "Giovanna Melandri, curriculum",
+  "ente": "Fondazione MAXXI",
+  "url": "https://www.maxxi.art/wp-content/uploads/2011/03/Melandri_CV_eng.pdf"
+ },
+ "gio-prestigiacomo": {
+  "titolo": "Il percorso di Stefania Prestigiacomo",
+  "ente": "Il Giornale, 2024",
+  "url": "https://www.ilgiornale.it/news/interni/stefania-prestigiacomo-carriera-2273405.html"
+ },
+ "fog-pinotti": {
+  "titolo": "Storia del ministro della Difesa Roberta Pinotti",
+  "ente": "Il Foglio, 2014",
+  "url": "https://ilfoglio.it/politica/2014/03/26/news/storia-del-ministro-che-scorta-renzi-nella-caccia-agli-aerei-americani--361911"
+ },
+ "blitz-pinotti": {
+  "titolo": "Chi è Roberta Pinotti, nuovo ministro della Difesa",
+  "ente": "Blitz Quotidiano, 2014",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/chi-e-roberta-pinotti-nuovo-ministro-della-difesa-1799320"
+ },
+ "cam-pinotti-organi": {
+  "titolo": "Roberta Pinotti, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/roberta-pinotti-19610520/organi"
+ },
+ "post-bellanova": {
+  "titolo": "La gran storia di Teresa Bellanova",
+  "ente": "Il Post, 2019",
+  "url": "https://www.ilpost.it/2019/09/06/teresa-bellanova-terza-media-bracciante/"
+ },
+ "fog-bellanova": {
+  "titolo": "La vita è Bellanova",
+  "ente": "Il Foglio, 2019",
+  "url": "https://www.ilfoglio.it/politica/2019/09/13/news/la-vita-e-bellanova--187193"
+ },
+ "ddl-persecutori-2008": {
+  "titolo": "Misure contro gli atti persecutori, dossier",
+  "ente": "Camera dei deputati, 2008",
+  "url": "https://documenti.camera.it/leg16/dossier/testi/GI0009D.htm"
  }
 }

@@ -11623,7 +11623,7 @@
    "Deputata"
   ],
   "sintesi": "Entrò alla Camera a meno di trent’anni e fu ministra in tre governi.",
-  "biografia": "Lavorava nell’impresa di famiglia, che produce manufatti in vetroresina. Nel 1994 fu eletta alla Camera con Forza Italia, e poi altre sei volte: l’ultima nel 2018. Un mese dopo la morte di Emanuele Scieri, il paracadutista siracusano trovato senza vita in una caserma di Pisa, fu la prima firmataria di una proposta d’inchiesta: era il settembre del 1999. La commissione nacque solo nel 2015, e lei ne fu vicepresidente. Dal 2001 al 2006 fu ministra per le Pari opportunità in due governi. Dal 2008 al 2011 guidò il ministero dell’Ambiente e della tutela del territorio e del mare. Fra il 2018 e il 2022 fu vicepresidente della commissione Bilancio.",
+  "biografia": "Lavorava nell’impresa di famiglia, che produce manufatti in vetroresina. Nel 1990 fu scelta come presidente dei giovani imprenditori di Siracusa.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La Treccani colloca il ministero delle Pari opportunità nella quindicesima legislatura; seguiamo gli elenchi del governo, che lo indicano nella quattordicesima, dal 2001 al 2006.",
   "fonti": [
    "tre-prestigiacomo",
@@ -11632,11 +11632,40 @@
    "gov-berl4",
    "cam-scieri-1999",
    "cam-scieri",
-   "cam-prestigiacomo-organi"
+   "cam-prestigiacomo-organi",
+   "gio-prestigiacomo",
+   "l-51",
+   "cam-atti-prestigiacomo"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/stefania-prestigiacomo-19661216"
+  "camera": "https://storia.camera.it/deputato/stefania-prestigiacomo-19661216",
+  "capitoli": [
+   {
+    "titolo": "Deputata a ventisette anni",
+    "testo": [
+     "Nel 1994 fu eletta alla Camera con Forza Italia, e poi altre sei volte: l’ultima nel 2018. Fu tra chi firmò la proposta sulla violenza sessuale. La legge del 1996 ne fece un reato contro la persona e non più contro la morale."
+    ]
+   },
+   {
+    "titolo": "Il caso Scieri",
+    "testo": [
+     "Nel settembre 1999 chiese un’inchiesta parlamentare sulla morte di Emanuele Scieri, il paracadutista siracusano trovato senza vita in una caserma di Pisa. La commissione nacque solo nel 2015, e lei ne fu vicepresidente."
+    ]
+   },
+   {
+    "titolo": "Le pari opportunità nella Costituzione",
+    "testo": [
+     "Fu ministra per le Pari opportunità dal 2001 al 2006. Accanto a quella di Ciampi c’è la sua firma sulla legge del 30 maggio 2003, che cambiò l’articolo 51. Da allora la Repubblica deve promuovere la parità fra donne e uomini nell’accesso alle cariche pubbliche."
+    ]
+   },
+   {
+    "titolo": "L’ambiente",
+    "testo": [
+     "Dal 2008 al 2011 guidò il ministero dell’Ambiente. In quegli anni cominciò il divieto dei sacchetti di plastica non biodegradabile. Fra il 2018 e il 2022 fu vicepresidente della commissione Bilancio."
+    ]
+   }
+  ]
  },
  {
   "id": "moratti",
@@ -12136,17 +12165,40 @@
    "Senatrice"
   ],
   "sintesi": "Si occupò di Difesa per anni in Parlamento, poi guidò il ministero.",
-  "biografia": "Prima del Parlamento ebbe un incarico nazionale nei Democratici di sinistra, dal 1997 al 1999. Deputata dal 2001, presiedette la Commissione Difesa della Camera. Passò al Senato nel 2008 e due anni dopo era vicepresidente della commissione corrispondente. Per il suo partito, allora all’opposizione, fu anche ministra ombra della Difesa. Nel maggio del 2013 entrò nel governo Letta come sottosegretaria. Dal febbraio 2014 al giugno 2018 fu ministra, con Renzi e con Gentiloni. Nel 2018 fu rieletta al Senato.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "biografia": "Laureata in Lettere, insegnava italiano al liceo e guidava gruppi scout.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Per gli anni dal 1997 al 1999 la Treccani la indica come segretaria nazionale dei Democratici di sinistra; altre fonti la danno assessora a Genova.",
   "fonti": [
    "tre-pinotti",
    "gov-letta",
    "gov-renzi",
-   "gov-gentiloni"
+   "gov-gentiloni",
+   "fog-pinotti",
+   "blitz-pinotti",
+   "cam-pinotti-organi"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/roberta-pinotti-19610520"
+  "camera": "https://storia.camera.it/deputato/roberta-pinotti-19610520",
+  "capitoli": [
+   {
+    "titolo": "Genova",
+    "testo": [
+     "Cominciò dal consiglio di quartiere di Sampierdarena. Dal 1993 al 1997 fu assessora della Provincia, con la scuola e i servizi sociali. Ebbe poi la scuola anche in Comune e fu segretaria provinciale dei Democratici di sinistra."
+    ]
+   },
+   {
+    "titolo": "Dalla pace alla Difesa",
+    "testo": [
+     "Fu eletta alla Camera nel 2001. Le associazioni pacifiste cattoliche chiedevano regole sul commercio delle armi, e per questo entrò nella Commissione Difesa. Dal 2006 al 2008 la presiedette: fu la prima donna. Passata al Senato, dal 2010 fu vicepresidente della commissione corrispondente."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Nel maggio 2013 entrò nel governo Letta come sottosegretaria. Il 22 febbraio 2014 diventò ministra, la prima donna alla Difesa. Restò fino al giugno 2018, con Renzi e con Gentiloni. Quell’anno fu rieletta al Senato."
+    ]
+   }
+  ]
  },
  {
   "id": "guidi",
@@ -12572,18 +12624,42 @@
    "Senatrice"
   ],
   "sintesi": "Sindacalista dei braccianti e del tessile, cominciò a lavorare da adolescente.",
-  "biografia": "Coordinò le donne della Federbraccianti in Puglia. A Lecce guidò i sindacati dell’agroindustria e del tessile, poi entrò nella segreteria nazionale dei tessili della Cgil. Fu eletta alla Camera nel 2006, nel 2008 e nel 2013, al Senato nel 2018. Dal 2014 fu sottosegretaria al Lavoro, dal 2016 viceministra allo Sviluppo economico. Appena nominata ministra, nel settembre 2019, passò a Italia viva, di cui fu presidente fino al 2022. Si dimise nel gennaio 2021. Nel governo Draghi fu viceministra alle Infrastrutture.",
+  "biografia": "A quattordici anni, finite le medie, andò a lavorare nei campi intorno a Ceglie Messapica. Le braccianti erano reclutate dai caporali, che le stipavano nei furgoni prima dell’alba.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-bellanova",
    "gov-renzi",
    "gov-gentiloni",
    "gov-conte2",
-   "gov-draghi"
+   "gov-draghi",
+   "post-bellanova",
+   "fog-bellanova"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/teresa-bellanova-19580817"
+  "camera": "https://storia.camera.it/deputato/teresa-bellanova-19580817",
+  "capitoli": [
+   {
+    "titolo": "Nel sindacato",
+    "testo": [
+     "A quindici anni era già capolega dei braccianti della Cgil. Organizzava blocchi stradali per fermare quei furgoni. Un giorno i caporali entrarono armati alla Camera del lavoro per minacciarla.",
+     "A venti coordinava le donne della Federbraccianti in Puglia. A Lecce guidò i sindacati dell’agroindustria e del tessile, poi entrò nella segreteria nazionale dei tessili."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Fu eletta alla Camera nel 2006, nel 2008 e nel 2013, al Senato nel 2018. Nel 2010 fu tra chi condusse un’indagine parlamentare sul caporalato e sul lavoro nero."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal 2014 fu sottosegretaria al Lavoro, dal 2016 viceministra allo Sviluppo economico. Nel settembre 2019 diventò ministra dell’Agricoltura, il settore in cui aveva cominciato. Nello stesso mese passò a Italia viva, di cui fu presidente fino al 2022.",
+     "Si dimise nel gennaio 2021. Nel governo Draghi fu viceministra alle Infrastrutture."
+    ]
+   }
+  ]
  },
  {
   "id": "de-micheli",
@@ -12896,7 +12972,7 @@
    "Deputata"
   ],
   "sintesi": "Nata a New York, guidò i Beni culturali in tre governi di fila.",
-  "biografia": "Dal 1983 al 1987, dopo la laurea in Economia, lavorò all’ufficio studi della Montedison. Entrò poi nella segreteria nazionale di Legambiente, per cui seguì i rapporti internazionali. Nel 1992 era con la delegazione italiana alla conferenza dell’Onu di Rio de Janeiro. Quando fu eletta alla Camera, nel 1994, aveva trentadue anni; vi restò fino al 2013. Da ministra seguì la legge che istituì il MAXXI, il museo romano delle arti contemporanee, e il biglietto dimezzato nei musei per ragazze e ragazzi fra i 18 e i 25 anni. Tornò al governo nel 2006, con la delega ai giovani e allo sport. Più tardi ha presieduto la fondazione del MAXXI.",
+  "biografia": "Laureata in Economia, dal 1983 al 1987 lavorò all’ufficio studi della Montedison.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-dalema1",
@@ -12905,12 +12981,39 @@
    "gov-prodi2",
    "maxxi-melandri",
    "eef-melandri",
-   "cam-melandri-gruppi"
+   "cam-melandri-gruppi",
+   "maxxi-melandri-cv"
   ],
   "camera": "https://storia.camera.it/deputato/giovanna-melandri-19620128",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Progressisti, Democratici di Sinistra, poi Partito Democratico"
+  "gruppo": "Progressisti, Democratici di Sinistra, poi Partito Democratico",
+  "capitoli": [
+   {
+    "titolo": "L’ambiente",
+    "testo": [
+     "Dal 1988 seguì i rapporti internazionali di Legambiente. Nel 1992 era con la delegazione italiana alla conferenza dell’Onu di Rio de Janeiro, dove si discuteva di clima e di biodiversità. Curava anche l’edizione italiana della rivista “World Watch”."
+    ]
+   },
+   {
+    "titolo": "I musei",
+    "testo": [
+     "Fu eletta alla Camera nel 1994, a trentadue anni, e vi restò fino al 2013. Dal 1998 al 2001 fu ministra per i Beni culturali. Dimezzò il biglietto dei musei statali per chi ha fra i 18 e i 25 anni. Seguì la legge che fece nascere a Roma il MAXXI, il museo delle arti contemporanee."
+    ]
+   },
+   {
+    "titolo": "Lo sport",
+    "testo": [
+     "Il suo ministero vigilava anche sullo sport. Nel 2000 fu approvata la legge contro il doping. Fu di nuovo ministra dal 2006 al 2008, con la delega ai giovani e allo sport."
+    ]
+   },
+   {
+    "titolo": "Il ritorno al MAXXI",
+    "testo": [
+     "Dal novembre 2012 ha presieduto la fondazione del museo nato con la sua legge."
+    ]
+   }
+  ]
  },
  {
   "id": "bellillo",
@@ -12928,7 +13031,7 @@
    "Deputata"
   ],
   "sintesi": "Fu ministra prima di essere deputata.",
-  "biografia": "È specializzata in mediazione familiare e ha una laurea in pedagogia. Era vicepresidente della Provincia di Perugia quando, nell’ottobre del 1998, entrò nel governo D’Alema: le ministre erano sei, un numero mai raggiunto prima. Fu eletta alla Camera nel 2001 e vi rimase per due legislature. Fece parte della Commissione Cultura e poi di quella per le Politiche dell’Unione europea, di cui fu segretaria. Fra le sue proposte ci sono quelle sui patti di convivenza, sul cognome e contro le discriminazioni.",
+  "biografia": "Laureata in Pedagogia, è specializzata in mediazione familiare. Era vicepresidente della Provincia di Perugia quando la chiamarono al governo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-dalema1",
@@ -12938,12 +13041,33 @@
    "ddl-14380",
    "ddl-14383",
    "unita-ministre-1998",
-   "cam-bellillo-organi"
+   "cam-bellillo-organi",
+   "fq-boxe"
   ],
   "camera": "https://storia.camera.it/deputato/katia-bellillo-19510217",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Comunisti italiani"
+  "gruppo": "Comunisti italiani",
+  "capitoli": [
+   {
+    "titolo": "Una di sei",
+    "testo": [
+     "Nell’ottobre 1998 entrò nel governo D’Alema con gli Affari regionali. Le ministre erano sei, un numero mai raggiunto prima."
+    ]
+   },
+   {
+    "titolo": "Le donne sul ring",
+    "testo": [
+     "Nell’aprile del 2000 passò alle Pari opportunità. Una legge del 1971 prevedeva i controlli sanitari solo per i pugili maschi, e così le donne non potevano gareggiare. Con Umberto Veronesi, ministro della Sanità, la fece cambiare: dal 2001 la boxe femminile è riconosciuta anche in Italia."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 2001 e rimase per due legislature. Lavorò nella Commissione Cultura, poi in quella per le Politiche dell’Unione europea, di cui fu segretaria. Presentò proposte sui patti di convivenza, sul cognome e contro le discriminazioni."
+    ]
+   }
+  ]
  },
  {
   "id": "toia",
@@ -12964,7 +13088,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Passò dalla Farnesina, da sottosegretaria, a due ministeri.",
-  "biografia": "Alla Regione Lombardia diresse il servizio programmazione. Fu poi consigliera regionale e si occupò di sanità e bilancio. Deputata dal 1994, lavorò all’inchiesta sull’Acna di Cengio, la fabbrica chimica della Val Bormida. Passò al Senato nel 1996. Lì nel 2001 presentò una proposta a tutela dei malati di celiachia, che diventò legge nel luglio del 2005. Da sottosegretaria agli Esteri seguì l’America Latina, l’Asia e i diritti umani. Fu eletta al Parlamento europeo nel 2004 e altre tre volte. Nel 2014 fu la prima donna a guidare la delegazione del suo partito a Bruxelles.",
+  "biografia": "Laureata in Scienze politiche a Milano, diresse il servizio programmazione della Regione Lombardia. Fu poi consigliera regionale e si occupò di sanità e bilancio.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi1",
@@ -12975,12 +13099,40 @@
    "eunews-toia",
    "ddl-22610",
    "ep-28340",
-   "cam-toia-gruppi"
+   "cam-toia-gruppi",
+   "legge-celiachia",
+   "tne-toia"
   ],
   "camera": "https://storia.camera.it/deputato/patrizia-toia-19500317",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Partito Popolare Italiano, Margherita, poi Partito Democratico"
+  "gruppo": "Partito Popolare Italiano, Margherita, poi Partito Democratico",
+  "capitoli": [
+   {
+    "titolo": "A Roma",
+    "testo": [
+     "Deputata dal 1994, lavorò all’inchiesta sull’Acna di Cengio, la fabbrica chimica della Val Bormida. Due anni più tardi passò al Senato."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Da sottosegretaria agli Esteri seguì l’America Latina, l’Asia e i diritti umani. Nel dicembre 1999 diventò ministra per le Politiche comunitarie. Ebbe poi i Rapporti con il Parlamento."
+    ]
+   },
+   {
+    "titolo": "Il pane senza glutine",
+    "testo": [
+     "Nel settembre 2001 presentò una proposta per i malati di celiachia. Diventò legge nel luglio del 2005. Riconosce il diritto ad avere gratis gli alimenti senza glutine e chiede che i foglietti dei farmaci dicano se sono sicuri."
+    ]
+   },
+   {
+    "titolo": "Vent’anni a Bruxelles",
+    "testo": [
+     "Fu eletta al Parlamento europeo nel 2004 e altre tre volte. Nel 2014 fu la prima donna a guidare la delegazione del suo partito. È stata vicepresidente della commissione per l’industria e la ricerca."
+    ]
+   }
+  ]
  },
  {
   "id": "lanzillotta",
@@ -13000,17 +13152,44 @@
    "Senatrice"
   ],
   "sintesi": "Conosceva il Parlamento dall’interno: era una sua funzionaria.",
-  "biografia": "Alla Camera era a capo della segreteria della Commissione Bilancio. Fu poi capo di gabinetto al ministero del Tesoro e segretaria generale della presidenza del Consiglio. Nel 1993 entrò nella giunta di Roma, con l’economia e le aziende comunali. Tornò a Montecitorio da deputata nel 2006 e intanto fu ministra per gli Affari regionali. Fece parte della commissione sul federalismo fiscale. Fu senatrice dal 2013 al 2018 e lavorò nell’inchiesta parlamentare sul rapimento e la morte di Aldo Moro.",
+  "biografia": "Laureata in Lettere, cominciò come funzionaria al ministero delle Finanze. Passò poi alla Camera, dove era a capo della segreteria della Commissione Bilancio.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi2",
    "wpl-lanzillotta",
-   "cam-lanzillotta-gruppi"
+   "cam-lanzillotta-gruppi",
+   "cam-atti-lanzillotta"
   ],
   "camera": "https://storia.camera.it/deputato/linda-lanzillotta-19480907",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Alla Camera: Partito Democratico, poi gruppo misto"
+  "gruppo": "Alla Camera: Partito Democratico, poi gruppo misto",
+  "capitoli": [
+   {
+    "titolo": "Dietro le quinte dello Stato",
+    "testo": [
+     "Fu capo di gabinetto al ministero del Tesoro e segretaria generale della presidenza del Consiglio. Ha insegnato programmazione e controllo della pubblica amministrazione."
+    ]
+   },
+   {
+    "titolo": "La giunta di Roma",
+    "testo": [
+     "Il primo incarico politico arrivò nel 1993: in Campidoglio seguì l’economia e le aziende comunali."
+    ]
+   },
+   {
+    "titolo": "Ministra per le Regioni",
+    "testo": [
+     "Diventò deputata nel 2006 e per due anni fu ministra per gli Affari regionali. In quei giorni propose di dare a ogni nuovo nato una casella di posta certificata, per scrivere agli uffici pubblici."
+    ]
+   },
+   {
+    "titolo": "Il Senato",
+    "testo": [
+     "Rieletta alla Camera nel 2008, lavorò nella commissione sul federalismo fiscale. Fu senatrice dal 2013 al 2018 e partecipò all’inchiesta parlamentare sul rapimento e la morte di Aldo Moro."
+    ]
+   }
+  ]
  },
  {
   "id": "pollastrini-barbara",
@@ -13032,7 +13211,7 @@
    "Deputata"
   ],
   "sintesi": "Insegnava alle medie. Fu deputata in sei legislature.",
-  "biografia": "Entrò alla Camera nel 1992. Tornò a Montecitorio nel 2001 e vi rimase fino al 2022. Dal 2006 al 2008 fu ministra per i Diritti e le pari opportunità nel governo Prodi. Con Rosy Bindi, ministra della Famiglia, presentò nel febbraio del 2007 il disegno di legge sulle coppie conviventi: arrivò in commissione al Senato e lì si fermò. Portò in Parlamento anche un testo contro gli atti persecutori, che non fece in tempo a diventare legge. Lavorò a lungo nella Commissione Affari costituzionali, di cui fu vicepresidente fra il 2012 e il 2013. Fra le sue proposte ce ne sono contro la discriminazione, sul consenso alle cure e sulla parità nella pubblicità.",
+  "biografia": "Laureata in Lingue, insegnava alle medie. Entrò alla Camera una prima volta nel 1992, per due anni. Ci tornò nel 2001 e vi rimase fino al 2022.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi2",
@@ -13041,12 +13220,41 @@
    "ddl-36589",
    "ddl-27699",
    "ddl-29148",
-   "cam-pollastrini-barbara-gruppi"
+   "cam-pollastrini-barbara-gruppi",
+   "cam-pollastrini-organi",
+   "ddl-violenza-2007",
+   "ddl-persecutori-2008"
   ],
   "camera": "https://storia.camera.it/deputato/barbara-maria-simonetta-pollastrini-19470930",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Partito Democratico della Sinistra, Democratici di Sinistra, poi Partito Democratico"
+  "gruppo": "Partito Democratico della Sinistra, Democratici di Sinistra, poi Partito Democratico",
+  "capitoli": [
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Dal 2006 al 2008 guidò il ministero per i Diritti e le pari opportunità nel governo Prodi."
+    ]
+   },
+   {
+    "titolo": "Contro la violenza",
+    "testo": [
+     "Il 25 gennaio 2007 presentò alla Camera un testo contro la violenza in famiglia e le discriminazioni. Partiva dalla prevenzione e introduceva il reato di atti persecutori, che ancora non esisteva. La legislatura finì prima che diventasse legge. L’anno dopo, da deputata, ripropose le misure contro gli atti persecutori."
+    ]
+   },
+   {
+    "titolo": "Le coppie conviventi",
+    "testo": [
+     "Nel febbraio 2007 firmò con Rosy Bindi il disegno di legge sui diritti di chi convive. Arrivò in commissione al Senato e lì si fermò."
+    ]
+   },
+   {
+    "titolo": "In commissione",
+    "testo": [
+     "Lavorò a lungo agli Affari costituzionali e ne fu vicepresidente fra il 2012 e il 2013. Si occupò anche di consenso alle cure e di parità nella pubblicità."
+    ]
+   }
+  ]
  },
  {
   "id": "brambilla",
