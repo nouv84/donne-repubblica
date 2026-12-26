@@ -12081,18 +12081,43 @@
   "gruppo": "Popolo della Libertà, Nuovo Centrodestra, poi Forza Italia",
   "ruoli": [
    "Sedicesima legislatura (2008–2013)",
+   "Diciassettesima legislatura (2013–2018)",
    "Governo",
    "Deputata"
   ],
   "sintesi": "Avvocata del Sannio, passò dall’Agricoltura alla televisione.",
-  "biografia": "Laureata alla Sapienza, si occupava di diritto civile, del lavoro e commerciale e collaborava con le università del Sannio e del Molise. A Benevento coordinò Forza Italia. Deputata dal 2008, fu rieletta cinque anni dopo. Fu ministra delle Politiche agricole per nove mesi e si dimise il 27 gennaio 2014. Guidò poi il gruppo del Nuovo Centrodestra fino all’aprile del 2015, quando tornò in Forza Italia. Dal 2021 conduce programmi sulla Rai: il primo è stato “Ciao maschio”.",
+  "biografia": "Studiò Giurisprudenza alla Sapienza. Da avvocata si occupava di diritto civile, del lavoro e commerciale, e collaborava con le università del Sannio e del Molise.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-de-girolamo",
-   "gov-letta"
+   "gov-letta",
+   "blitz-degirolamo",
+   "dl-terra-fuochi",
+   "meteoweb-degirolamo"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Dal 2007 coordinò Forza Italia a Benevento. L’anno dopo diventò deputata; fu rieletta nel 2013."
+    ]
+   },
+   {
+    "titolo": "All’Agricoltura",
+    "testo": [
+     "Fu ministra delle Politiche agricole per nove mesi, nel governo Letta. In quel periodo un decreto affrontò la Terra dei fuochi, la zona della Campania dove si bruciavano rifiuti.",
+     "Il 20 dicembre 2013 annunciò di avere firmato la direttiva per esaminare i campi. Quelli inquinati non si sarebbero più potuti coltivare per produrre cibo. Si dimise il 27 gennaio 2014."
+    ]
+   },
+   {
+    "titolo": "Dalla Camera alla televisione",
+    "testo": [
+     "Guidò poi il gruppo del Nuovo Centrodestra fino all’aprile del 2015, quando tornò in Forza Italia. Dal 2021 conduce programmi sulla Rai: il primo è stato “Ciao maschio”."
+    ]
+   }
+  ]
  },
  {
   "id": "carrozza",
@@ -12331,7 +12356,7 @@
   "id": "lanzetta",
   "nome": "Maria Carmela",
   "cognome": "Lanzetta",
-  "nascita": "1955",
+  "nascita": "1955-03-01",
   "vivente": true,
   "luogo": "Mammola",
   "regione": "Calabria",
@@ -12341,16 +12366,44 @@
    "Sindaca"
   ],
   "sintesi": "Farmacista e sindaca nella Locride, si impegnò contro la ’ndrangheta.",
-  "biografia": "Laureata a Bologna, gestiva la farmacia di famiglia a Monasterace. Diventò sindaca nel 2006 e fu confermata nel 2011. Quell’anno un incendio doloso distrusse la farmacia, poi spararono contro la sua auto. Nell’aprile del 2012 si dimise, ma ci ripensò: troppe persone le avevano chiesto di restare. Lasciò nel luglio del 2013, quando un assessore votò contro la scelta del Comune di costituirsi parte civile in un processo. Fu ministra dal febbraio 2014 al 30 gennaio 2015. Doveva passare alla giunta regionale calabrese, ma rinunciò a entrambi gli incarichi. Tornò dietro il banco della farmacia.",
+  "biografia": "Figlia di una farmacista e di un medico, frequentò il liceo classico a Locri e si laureò in Farmacia a Bologna. A Monasterace gestiva la farmacia di famiglia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-lanzetta",
    "gov-renzi",
    "avvenire-lanzetta",
-   "fq-lanzetta"
+   "fq-lanzetta",
+   "blitz-lanzetta"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Fu eletta nel maggio 2006 con il 62 per cento dei voti. Cinque anni dopo vinse di nuovo, per 51 voti."
+    ]
+   },
+   {
+    "titolo": "Le intimidazioni",
+    "testo": [
+     "Nel 2011 un incendio doloso distrusse la farmacia. Poi spararono contro la sua auto. Nell’aprile del 2012 si dimise, ma ci ripensò: troppe persone le avevano chiesto di restare.",
+     "Lasciò nel luglio del 2013. Un assessore aveva votato contro la scelta del Comune di costituirsi parte civile in un processo."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu ministra per gli Affari regionali dal febbraio 2014 al 30 gennaio 2015. Si era dimessa per entrare nella giunta regionale calabrese, ma poi rinunciò anche a quell’incarico."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in farmacia",
+    "testo": [
+     "Tornò dietro il banco. Nel 2016 raccontò che viveva ancora sotto scorta."
+    ]
+   }
+  ]
  },
  {
   "id": "mogherini",
@@ -12761,17 +12814,42 @@
    "Senatrice"
   ],
   "sintesi": "Impiegata nel commercio, arrivò al Senato nel 2013.",
-  "biografia": "Si diplomò all’istituto tecnico Deledda di Lecce come perita aziendale e corrispondente in lingue estere. Lavorava per un’azienda commerciale quando, nel 2013, fu eletta al Senato con il Movimento 5 Stelle. In quella legislatura fu vicepresidente della Commissione Bilancio. Fu rieletta nel 2018. Dal primo giugno di quell’anno al 5 settembre 2019 fu ministra per il Sud nel primo governo Conte. Fece parte del gruppo del Movimento fino al febbraio 2021.",
+  "biografia": "Si diplomò all’istituto tecnico Deledda di Lecce come perita aziendale e corrispondente in lingue estere. Dal 1992 lavorò come impiegata in un’azienda commerciale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-lezzi",
    "gov-conte1",
    "agi-draghi-senato",
    "agi-draghi-quaranta",
-   "senato-29117"
+   "senato-29117",
+   "blitz-lezzi",
+   "mattino-lezzi",
+   "immediato-cis",
+   "meteoweb-lezzi"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Fu eletta nel 2013 con il Movimento 5 Stelle. In quella legislatura fu vicepresidente della Commissione Bilancio e fece parte della commissione Politiche europee. Tornò in Senato nel 2018."
+    ]
+   },
+   {
+    "titolo": "Ministra per il Sud",
+    "testo": [
+     "Ebbe l’incarico dal primo giugno 2018 al 5 settembre 2019, nel primo governo Conte. Nel marzo 2019 riunì i responsabili di tre grandi linee ferroviarie del Mezzogiorno, per accelerare i lavori.",
+     "Destinò 280 milioni di euro alla provincia di Foggia e 220 al Molise. Il contratto per Foggia fu firmato nell’agosto 2019."
+    ]
+   },
+   {
+    "titolo": "Dopo il ministero",
+    "testo": [
+     "Fece parte del gruppo del Movimento fino al febbraio 2021."
+    ]
+   }
+  ]
  },
  {
   "id": "locatelli",
@@ -47715,7 +47793,7 @@
    "Governo"
   ],
   "sintesi": "Esperta di politica internazionale, passò dagli studi alla Farnesina con due governi.",
-  "biografia": "Cresciuta a Firenze, vi studiò storia contemporanea. Cominciò a lavorare al Centro studi di politica internazionale, che diresse per dieci anni. Dal 1998 al 2001 fu consigliera per la politica estera di due presidenti del Consiglio, Massimo D’Alema e Giuliano Amato. Più tardi guidò il gruppo di riflessione strategica del ministero degli Esteri. Nel novembre 2011 diventò sottosegretaria agli Esteri nel governo Monti; con il governo Letta fu viceministra. Dirige la rivista “Aspenia”. Ha scritto sulla Cina, sull’Asia e, nel 2009, “Mondo privato e altre storie”.",
+  "biografia": "Cresciuta a Firenze, vi studiò storia contemporanea.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "esteri-dassu",
@@ -47723,10 +47801,43 @@
    "giorno-dassu",
    "bb-dassu",
    "gov-monti",
-   "gov-letta"
+   "gov-letta",
+   "nato-dassu"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli studi",
+    "testo": [
+     "Cominciò a lavorare al Centro studi di politica internazionale, che diresse per dieci anni. Nel 2001 e nel 2002 insegnò Relazioni internazionali alla Sapienza. Ha scritto sulla Cina, sull’Asia e, nel 2009, “Mondo privato e altre storie”."
+    ]
+   },
+   {
+    "titolo": "Consigliera",
+    "testo": [
+     "Dal 1998 al 2001 seguì la politica estera per due presidenti del Consiglio, Massimo D’Alema e Giuliano Amato. Fra il 2006 e il 2007 guidò il gruppo di riflessione strategica del ministero degli Esteri."
+    ]
+   },
+   {
+    "titolo": "Alla Farnesina",
+    "testo": [
+     "Nel novembre 2011 lasciò la direzione delle attività internazionali dell’Aspen Institute Italia per diventare sottosegretaria agli Esteri con Monti. Nel governo Letta, fino al 2014, fu viceministra."
+    ]
+   },
+   {
+    "titolo": "Dopo il governo",
+    "testo": [
+     "Ha continuato a dirigere la rivista “Aspenia”. Nel marzo 2020 il segretario generale della Nato la scelse fra i dieci esperti chiamati a riflettere sul futuro dell’alleanza."
+    ]
+   },
+   {
+    "titolo": "I riconoscimenti",
+    "testo": [
+     "La Francia le diede la Legion d’onore nel 2003, la Germania la Gran croce al merito nel 2013."
+    ]
+   }
+  ]
  },
  {
   "id": "ugolini",
@@ -47739,18 +47850,49 @@
   "titolo": "sottosegretaria",
   "governo": "Istruzione (2011–2013)",
   "ruoli": [
-   "Governo"
+   "Governo",
+   "Consigliera regionale"
   ],
-  "sintesi": "Preside a Bologna dal 1993, portò la sua esperienza al ministero dell’Istruzione.",
-  "biografia": "Studiò filosofia a Bologna e si laureò nel 1984. Dal 1993 dirige le scuole Malpighi, che nel 2024 avevano sette sedi e duemila studenti. Ebbe incarichi all’Invalsi, l’istituto che valuta il sistema scolastico, e lavorò in diverse commissioni ministeriali. Fu sottosegretaria all’Istruzione nel governo Monti. Nel 2018 avviò nella sua scuola un liceo di quattro anni, dentro una sperimentazione nazionale con 28 istituti. Nel 2024 si candidò come civica alla presidenza della Regione Emilia-Romagna, sostenuta dal centrodestra.",
+  "sintesi": "Preside a Bologna per trent’anni, portò la sua esperienza al ministero dell’Istruzione.",
+  "biografia": "Studiò Filosofia a Bologna e si laureò nel 1984.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "rdc-ugolini",
    "rdc-ugolini-2",
-   "gov-monti"
+   "gov-monti",
+   "bo-ugolini",
+   "sussidiario-ugolini",
+   "tecnica-ugolini",
+   "rdc-ugolini-26"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Preside",
+    "testo": [
+     "Dal 1993 diresse il liceo Malpighi. Negli anni le scuole con quel nome sono cresciute, fino ad avere sette sedi e duemila studenti. Avviò con la Ducati un laboratorio di fisica e, nel 2018, un liceo di quattro anni."
+    ]
+   },
+   {
+    "titolo": "La valutazione delle scuole",
+    "testo": [
+     "Lavorò in diverse commissioni ministeriali dal 1998. Dal 2005 fu negli organi dell’Invalsi, l’istituto che prepara le prove nazionali per gli studenti."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu sottosegretaria all’Istruzione con Monti, dal 2011 al 2013. Era preoccupata per i ragazzi che lasciavano gli studi. Secondo lei la scuola doveva tornare a essere un “ascensore sociale”."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Nel 2024 lasciò la guida delle Malpighi e si candidò, da civica, alla presidenza dell’Emilia-Romagna, con il sostegno del centrodestra. Vinse Michele de Pascale. Entrò in Consiglio regionale, dove guida il gruppo Rete civica."
+    ]
+   }
+  ]
  },
  {
   "id": "giordani",
@@ -47790,7 +47932,7 @@
    "Governo"
   ],
   "sintesi": "Ricercatrice di economia agraria, al ministero seguì ricerca, filiere e aree interne.",
-  "biografia": "Ha un dottorato della Sapienza su agricoltura e sviluppo economico. All’Istituto nazionale di economia agraria guidò i servizi di ricerca e fu responsabile di oltre venti progetti. Dal 2014 lavorò nella segreteria tecnica del viceministro dell’Agricoltura e curò iniziative per Expo 2015 e per il G7. Nel primo governo Conte fu sottosegretaria: si occupò di innovazione, ortofrutta, olio, cereali, lavoro nei campi e zone rurali interne. Dal 2022 ha diretto il centro del Crea che studia le politiche agricole.",
+  "biografia": "Ha un dottorato della Sapienza su agricoltura e sviluppo economico.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "ucbm-pesce",
@@ -47798,13 +47940,39 @@
    "gov-conte1"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La ricerca",
+    "testo": [
+     "Lavorò all’Istituto nazionale di economia agraria. Dal 2006 guidò il servizio che studiava le aziende e i territori, dal 2009 quello sull’economia. Fu responsabile di oltre venti progetti."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal 2014 al 2018 fu nella segreteria tecnica del viceministro dell’Agricoltura. Curò le iniziative internazionali per Expo 2015 e per il G7."
+    ]
+   },
+   {
+    "titolo": "Sottosegretaria",
+    "testo": [
+     "Ebbe l’incarico nel primo governo Conte, dal 2018 al 2019. Si occupò di ricerca e innovazione, ortofrutta, olio, cereali, lavoro nei campi e zone rurali interne."
+    ]
+   },
+   {
+    "titolo": "Il ritorno alla ricerca",
+    "testo": [
+     "Dal 2022 ha diretto il centro del Crea che studia le politiche agricole: ventidue sedi e più di trecento persone."
+    ]
+   }
+  ]
  },
  {
   "id": "bergamotto",
   "nome": "Fausta",
   "cognome": "Bergamotto",
-  "nascita": "1968",
+  "nascita": "1968-07-28",
   "vivente": true,
   "luogo": "L’Aquila",
   "regione": "Abruzzo",
@@ -47815,16 +47983,37 @@
    "Assessora"
   ],
   "sintesi": "Avvocata e assessora all’Aquila, dal 2022 è sottosegretaria al ministero delle Imprese.",
-  "biografia": "È avvocata, specializzata in diritto europeo, e giornalista pubblicista. Lavorò per la Regione Abruzzo e poi alla Presidenza del Consiglio, dove diresse gli uffici che seguono le cause e gli appalti pubblici. Fece parte dei gruppi europei sugli appalti. Nell’aprile 2019 entrò da tecnica nella giunta dell’Aquila, con le deleghe al personale, al patrimonio e alle società partecipate, e vi restò fino al giugno 2022. Nel novembre successivo diventò sottosegretaria nel governo Meloni.",
+  "biografia": "Laureata in Giurisprudenza e specializzata in diritto europeo, è avvocata e giornalista pubblicista. Ha insegnato all’università.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "mimit-bergamotto",
    "tre-bergamotto",
    "cap-bergamotto",
-   "gov-meloni"
+   "gov-meloni",
+   "nazione-bergamotto"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Negli uffici pubblici",
+    "testo": [
+     "Lavorò per la Regione Abruzzo. Nel 2001 passò alla Presidenza del Consiglio, dove diresse gli uffici che seguono le cause e gli appalti pubblici. Partecipò ai gruppi della Commissione e del Consiglio dell’Unione europea sugli appalti."
+    ]
+   },
+   {
+    "titolo": "Nella giunta dell’Aquila",
+    "testo": [
+     "Nell’aprile 2019 entrò come tecnica nella giunta della sua città. Seguì il personale, il patrimonio, le cause legali e le società partecipate, fino al giugno 2022."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel novembre 2022 diventò sottosegretaria alle Imprese e al Made in Italy. Si è occupata, fra l’altro, della vertenza sugli stabilimenti ex Whirlpool, oggi Beko."
+    ]
+   }
+  ]
  },
  {
   "id": "guiducci-bonanni",
@@ -47929,7 +48118,7 @@
   "id": "rinaldi-rosa",
   "nome": "Rosa",
   "cognome": "Rinaldi",
-  "nascita": "1955",
+  "nascita": "1955-01-04",
   "vivente": true,
   "luogo": "Monte Sant’Angelo",
   "regione": "Puglia",
@@ -47940,7 +48129,7 @@
    "Governo"
   ],
   "sintesi": "Sindacalista, al ministero del Lavoro si occupò di call center e di lavoro nero nei cantieri.",
-  "biografia": "Seguì la famiglia a Roma e poi vicino a Milano, dove il padre era operaio all’Alfa Romeo. Lavorò in piccole fabbriche mentre studiava alle serali, e nel 1973 entrò alla Provincia di Milano. Negli anni Settanta presiedette il comitato di un consultorio nella zona colpita dalla diossina di Seveso. Passò poi alla Cgil e, nel 2000, alla direzione della Fiom. Dal 2003 fu vicepresidente della Provincia di Roma. Nel governo Prodi seguì la regolarizzazione di chi lavorava nei call center e i controlli nell’edilizia.",
+  "biografia": "Seguì la famiglia a Roma e poi vicino a Milano, dove il padre era operaio all’Alfa Romeo. Fra i diciassette e i diciannove anni lavorò in piccole fabbriche metalmeccaniche e studiò alle serali.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La parte sulla vita prima del 2003 viene dal curriculum che ha presentato da candidata.",
   "fonti": [
    "dait-rinaldi",
@@ -47949,7 +48138,39 @@
    "gov-prodi2"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il consultorio",
+    "testo": [
+     "Nel 1973 entrò alla Provincia di Milano. In quegli anni presiedette il comitato di un consultorio nella zona colpita dalla diossina di Seveso. Organizzava assemblee nelle fabbriche e nei caseggiati sulla salute delle donne."
+    ]
+   },
+   {
+    "titolo": "Il sindacato",
+    "testo": [
+     "Fu eletta rappresentante della Cgil fra il 1980 e il 1981. Dal 1987 al 1990 guidò la Funzione pubblica di Monza, poi passò alla direzione nazionale della categoria. Nel 2000 andò alla Fiom: seguiva il settore dell’informatica."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Roma",
+    "testo": [
+     "Iscritta a Rifondazione comunista dal 1993, fu vicepresidente della Provincia dal 2003. Aveva le deleghe alla formazione, all’ambiente e ai giovani. Lavorò al piano per la raccolta dei rifiuti porta a porta."
+    ]
+   },
+   {
+    "titolo": "Al ministero del Lavoro",
+    "testo": [
+     "Fu sottosegretaria nel secondo governo Prodi, dal 2006 al 2008. Seguì la regolarizzazione di chi lavorava nei call center e i controlli nell’edilizia."
+    ]
+   },
+   {
+    "titolo": "Nel partito",
+    "testo": [
+     "Dal 2010 fece parte della segreteria nazionale di Rifondazione. Nel 2021 ne presiedeva il comitato politico."
+    ]
+   }
+  ]
  },
  {
   "id": "marchetti",
