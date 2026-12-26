@@ -935,7 +935,8 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/17-303028",
   "l": 250,
-  "a": 346
+  "a": 346,
+  "da": "sito della Camera"
  },
  "biricotti": {
   "autore": "Camera dei deputati",
@@ -4810,13 +4811,14 @@
   "a": 163
  },
  "malaguti": {
-  "autore": "Comune di Bologna, schiarita",
+  "autore": "Comune di Bologna",
   "licenza": "CC BY 4.0",
   "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
   "pagina": "https://www.storiaememoriadibologna.it/archivio/persone/malaguti-carolina-dettoa-prima",
   "l": 420,
   "a": 545,
-  "da": "Storia e Memoria di Bologna"
+  "da": "Storia e Memoria di Bologna",
+  "modifica": "schiarita"
  },
  "malavenda": {
   "autore": "Camera dei deputati",
@@ -5839,7 +5841,8 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/16-302766",
   "l": 250,
-  "a": 346
+  "a": 346,
+  "da": "sito della Camera"
  },
  "noce": {
   "autore": "Severino Crescente",
@@ -5999,7 +6002,8 @@
   "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/17-305883",
   "l": 250,
-  "a": 346
+  "a": 346,
+  "da": "sito della Camera"
  },
  "paoletti-tangheroni": {
   "autore": "Camera dei deputati",
