@@ -3046,7 +3046,7 @@
   "battaglia": "Milena",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Quando il fratello fu ferito in combattimento, prese il comando al posto suo.",
-  "biografia": "Rimasta senza padre, andò a lavorare in una fabbrica di ceramiche. Scioperò per il cibo e per il salario, nell’ottobre del 1941, e fu licenziata. Dopo l’armistizio recuperò armi e munizioni abbandonate dai soldati. A novembre seguì in montagna il fratello Giuseppe, prima come staffetta e poi come combattente. Nel 1944, a Cerrè Sologno, Giuseppe fu ferito e lei guidò la formazione finché lui non tornò. Era a Montefiorino nei giorni della repubblica partigiana. Finita la guerra fu assessora a Sassuolo, dal 1946; lavorò poi per il sindacato dei ceramisti, l’ANPI e l’Unione Donne Italiane.",
+  "biografia": "Crebbe a Sassuolo, nel quartiere operaio di Borgo Venezia. Quando morì il padre andò a lavorare in una fabbrica di ceramiche.",
   "nota": "La stele di Sassuolo dice che aveva 24 anni quando prese il comando. Con la data di nascita riportata dall’ANPI ne aveva 21 o 22.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3059,7 +3059,34 @@
    "anpi-barbolini",
    "pietre-barbolini"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lo sciopero del 1941",
+    "testo": [
+     "Nell’ottobre del 1941 scioperò alla Marazzi per avere più cibo e un salario migliore. Fu licenziata. Entrò allora nel gruppo antifascista di Ottavio Tassi. Dopo l’armistizio raccolse armi e munizioni abbandonate dai soldati."
+    ]
+   },
+   {
+    "titolo": "Al posto di Giuseppe",
+    "testo": [
+     "Il 7 novembre 1943 il fratello Giuseppe salì in montagna e lei lo seguì, con il nome di “Milena”. Fu staffetta, poi combattente. Nel 1944, a Cerrè Sologno, Giuseppe fu ferito durante uno scontro. Norma prese il comando e portò a termine la battaglia. Guidò la formazione finché lui non tornò.",
+     "Sui due fratelli pendeva una taglia di 400.000 lire. In giugno erano i giorni della repubblica partigiana di Montefiorino, e lei c’era. In novembre passò il fronte con Giuseppe."
+    ]
+   },
+   {
+    "titolo": "Assessora e sindacalista",
+    "testo": [
+     "Finita la guerra tornò in fabbrica. Nel 1946 diventò assessora a Sassuolo. Si trasferì poi a Modena e lavorò per il sindacato dei ceramisti, l’ANPI e l’Unione Donne Italiane. Ebbe il grado di capitano dell’esercito."
+    ]
+   },
+   {
+    "titolo": "Donne montanare",
+    "testo": [
+     "Raccolse le storie di altre donne nel libro “Donne montanare. Racconti di antifascismo e Resistenza”. Una sua intervista è nel film “La donna nella Resistenza” di Liliana Cavani, del 1965. Sassuolo le ha dedicato un parco."
+    ]
+   }
+  ]
  },
  {
   "id": "bartolotti",
@@ -3123,7 +3150,7 @@
   "battaglia": "Anna",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Chiusa in una cella sotterranea, batté sulla porta con un mestolo finché i partigiani la sentirono.",
-  "biografia": "Cominciò portando borse di indumenti, armi e munizioni in una casa colonica sotto la via Emilia, dove si riuniva uno dei primi nuclei partigiani. Quando i fascisti la individuarono salì in montagna; non trovandola in casa, arrestarono la sorella. Fu staffetta e poi comandante di distaccamento, con il grado di sottotenente. L’11 gennaio 1945 fu fermata. La torturarono in più sedi, senza ottenere nomi. Negli ultimi giorni della guerra i tedeschi la portarono nel carcere di San Francesco, a Parma, con altre cinque donne. I partigiani le liberarono nella notte tra il 24 e il 25 aprile.",
+  "biografia": "In paese la chiamavano Sèida, “seta”. A sedici anni aveva perso un braccio e ne portava uno artificiale. Dopo il 25 luglio 1943 si unì ai giovani antifascisti di Cavriago.",
   "nota": "Dell’anno di morte non abbiamo ancora trovato il giorno.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3133,9 +3160,37 @@
   "fonti": [
    "anpi-decorate",
    "anpire-becchi",
-   "bol-becchi"
+   "bol-becchi",
+   "part-del-rio"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le borse",
+    "testo": [
+     "Con una compagna portò borse di indumenti, armi e munizioni in una casa colonica sotto la via Emilia. Era la sede di uno dei primi nuclei partigiani. I fascisti la individuarono. Fece appena in tempo a salire in montagna: non trovandola in casa, arrestarono la sorella e la tennero due mesi."
+    ]
+   },
+   {
+    "titolo": "Anna",
+    "testo": [
+     "Dall’aprile 1944 fu la staffetta “Anna”, tra Febbio e Villa Minozzo. I partigiani avevano pochi fucili e qualche bomba a mano. Diventò comandante di distaccamento, con il grado di sottotenente."
+    ]
+   },
+   {
+    "titolo": "Un solo nome",
+    "testo": [
+     "L’11 gennaio 1945 la fermarono vicino allo Sparavalle, mentre era in esplorazione per proteggere due partigiani feriti. Passò da un comando all’altro, fino a Villa Cucchi e al carcere dei Servi di Reggio. La torturarono. Le offrirono anche una villa, centomila lire e gioielli in cambio di un nome. Non lo fece."
+    ]
+   },
+   {
+    "titolo": "Il mestolo",
+    "testo": [
+     "Negli ultimi giorni della guerra i tedeschi la portarono a Parma. La chiusero con altre cinque donne in una cella sotterranea del carcere di San Francesco. Nella notte tra il 24 e il 25 aprile i detenuti dei piani superiori furono liberati. Le sei donne erano ancora chiuse là sotto.",
+     "Rosina cominciò a battere sulla porta con il mestolo della minestra e non smise finché i partigiani non la sentirono. A Reggio i compagni la credevano morta."
+    ]
+   }
+  ]
  },
  {
   "id": "boniburini",
@@ -3149,7 +3204,7 @@
   "formazione": "76ª Brigata SAP “Angelo Zanti”",
   "battaglia": "Nicla",
   "sintesi": "Operaia e staffetta. Dopo la guerra testimoniò contro chi l’aveva fatta torturare.",
-  "biografia": "Entrò nella Resistenza nel luglio del 1944. Diventò tenente e viceintendente di battaglione, e organizzò azioni nella zona di Cavriago, Barco, Bibbiano, San Polo e Quattro Castella. Nel gennaio del 1945 fu arrestata durante un rastrellamento e portata a Villa Cucchi, a Reggio Emilia, sede dell’ufficio investigativo fascista. Fu torturata e non parlò. Tornò libera il 22 aprile. Le sue testimonianze servirono nei processi contro i responsabili di quell’ufficio. Lavorò poi come impiegata nel municipio di Cavriago.",
+  "biografia": "Operaia, entrò nella Resistenza nel luglio del 1944 come staffetta. Il mese dopo era già tenente.",
   "nota": "Le fonti locali confermano la decorazione, l’arresto e le torture. Il resto della biografia viene dal catalogo dell’ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3161,7 +3216,33 @@
    "anpire-cavriago",
    "pietre-cavriago"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Duecento uomini",
+    "testo": [
+     "Nella 76ª Brigata SAP fu ispettrice di battaglione e viceintendente di un reparto di duecento uomini. Organizzò azioni tra Cavriago, Barco, Bibbiano, San Polo e Quattro Castella."
+    ]
+   },
+   {
+    "titolo": "Il cinema Italia",
+    "testo": [
+     "Il 22 gennaio 1945 i tedeschi circondarono Cavriago e perquisirono anche casa sua. Una quarantina di abitanti fu chiusa per tutto il giorno nel cinema Italia, lei compresa. Cinque di loro furono fucilati pochi giorni dopo, per rappresaglia."
+    ]
+   },
+   {
+    "titolo": "Villa Cucchi",
+    "testo": [
+     "Fu portata alle carceri dei Servi e poi a Villa Cucchi, a Reggio Emilia, sede dell’ufficio politico investigativo fascista. La torturarono e non diede nessuna informazione. Tornò libera il 22 aprile."
+    ]
+   },
+   {
+    "titolo": "La testimone",
+    "testo": [
+     "Dopo la guerra testimoniò davanti ai giudici. Le sue parole contarono nei processi del 1945 e del 1946 contro i capi di quell’ufficio. Passò il resto della vita a Cavriago, dove lavorava in municipio."
+    ]
+   }
+  ]
  },
  {
   "id": "bozzano",
@@ -3227,7 +3308,7 @@
   "formazione": "59ª Brigata Garibaldi “Caio”, Brigata Mazzini, 38ª Brigata Garibaldi",
   "battaglia": "Tigrona",
   "sintesi": "Nata a New York da emigrati, morì ai Guselli in un’imboscata, il 4 dicembre 1944.",
-  "biografia": "La famiglia tornò in Italia nel 1928 e si stabilì a Compiano, nel Parmense. Luisa studiò da maestra. Dopo l’8 settembre 1943 la sua casa diventò un rifugio per soldati sbandati ed ex prigionieri stranieri. Avvertita che stavano per arrestarla, andò dai nonni in alta Val Trebbia e si unì alla banda dello sloveno Gaspar Çavernik. All’inizio cucinava e aiutava il medico Carlo Tagliani; nella brigata “Caio” passò a combattere. Durante il rastrellamento dell’inverno il mezzo su cui viaggiava cadde in un agguato e lei fu uccisa.",
+  "biografia": "I genitori erano emigrati a New York. Nel 1928 la famiglia tornò a Isola di Compiano, nel Parmense. Il padre, antifascista, morì l’anno dopo. Luisa studiò da maestra.",
   "nota": "La nascita è il 16 ottobre 1919 per il catalogo dell’ANPI e il 19 per l’Enciclopedia della Resistenza Piacentina. I ruolini indicano Compiano; l’Enciclopedia dice New York. Le fonti non concordano sugli ultimi minuti: la motivazione racconta che difese un ferito con la pistola, l’Enciclopedia che fu colpita appena scesa dal mezzo.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3238,7 +3319,33 @@
    "anpi-decorate",
    "erp-calzetta"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La casa aperta",
+    "testo": [
+     "Dopo l’8 settembre 1943 la sua casa accolse soldati sbandati ed ex prigionieri stranieri. Quando seppe che stavano per arrestarla andò dai nonni, in alta Val Trebbia. Lì vicino lo sloveno Gaspar Çavernik aveva formato una banda partigiana. Luisa ci entrò: cucinava e aiutava il medico Carlo Tagliani a curare i feriti."
+    ]
+   },
+   {
+    "titolo": "Tigrona",
+    "testo": [
+     "In luglio la banda fu sciolta. Passò in Val Nure, alla brigata “Caio” e poi alla “Mazzini”, dove le affidarono una squadra. Aveva qualche anno più dei compagni, e la ascoltavano. Il 31 agosto era alla mitragliatrice del torrione di Montesanto, quando fu respinto l’attacco a Bettola. La chiamavano “Tigrona”."
+    ]
+   },
+   {
+    "titolo": "Il passo del Cerro",
+    "testo": [
+     "Alla fine di novembre cominciò un grande rastrellamento. Il 2 dicembre accorsero in pochi a difendere il passo del Cerro: la sua squadra c’era. I tedeschi furono fermati, ma un altro reparto arrivò alle spalle. Molti fuggirono. Luisa si ritirò con gli uomini del distaccamento “Gusano”."
+    ]
+   },
+   {
+    "titolo": "I Guselli",
+    "testo": [
+     "Il giorno 3 i comandanti decisero di sciogliere le brigate. La mattina dopo una cinquantina di partigiani tornò indietro, per difendere ancora la Val d’Arda. Lei era nella cabina di uno dei due autocarri. Ai Guselli di Morfasso trovarono l’agguato. Fu colpita a morte appena scesa, a venticinque anni."
+    ]
+   }
+  ]
  },
  {
   "id": "campion",
@@ -3392,7 +3499,7 @@
   "formazione": "Brigata SAP “Angelo Zanti”",
   "battaglia": "Bruna, Kira",
   "sintesi": "Infermiera e staffetta. La sua casa sulla via Emilia dava riparo a chi scendeva dalla montagna.",
-  "biografia": "La casa di Prati Vecchi, tra la via Emilia e Cavriago, serviva da appoggio ai partigiani in missione. Lei seguì un corso da infermiera, portava messaggi da un paese all’altro e nell’autunno del 1944 guidò un gruppo in alcune azioni. Il 27 febbraio 1945 fu sorpresa a Cavriago dalla Brigata nera. Torturata per giorni da fascisti e tedeschi, non parlò e fu condannata a morte. Si salvò con l’insurrezione, ma rimase invalida. Nel dopoguerra raccontò quello che aveva subito.",
+  "biografia": "La sua casa di Prati Vecchi stava tra la via Emilia e Cavriago. Lei la chiamava una casa di latitanza: ci si fermavano i partigiani scesi dalla montagna per i sabotaggi.",
   "nota": "Il catalogo dell’ANPI dice che i tedeschi in fuga la portarono fino a Parma; la biografia sul sito la dà liberata nel carcere di Reggio. Non abbiamo ancora trovato la data completa della morte.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3405,7 +3512,27 @@
    "anpire-cavriago",
    "bol-davoli"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bruna e Kira",
+    "testo": [
+     "Usava due nomi di battaglia. Portava messaggi tra Cavriago, Bibbiano, Codemondo, Cella e Cadè e seguì un corso da infermiera. Nell’ottobre 1944 era già in distaccamento e guidava un gruppo nella zona di Cella. D’inverno li ospitava una famiglia di contadini."
+    ]
+   },
+   {
+    "titolo": "Il silenzio",
+    "testo": [
+     "Il 27 febbraio 1945 la Brigata nera la sorprese a Cavriago. Fascisti e tedeschi la torturarono per giorni, a Bibbiano, Ciano d’Enza e Reggio Emilia. Non parlò. Fu condannata a morte e chiusa in carcere ad aspettare l’esecuzione. L’insurrezione la salvò, ma rimase invalida."
+    ]
+   },
+   {
+    "titolo": "Il racconto",
+    "testo": [
+     "Nel dopoguerra trovò la forza di testimoniare. “Sperai che il mio corpo cessasse di sentire”, disse di quei giorni."
+    ]
+   }
+  ]
  },
  {
   "id": "de-cillia",
@@ -3519,7 +3646,7 @@
   "formazione": "26ª Brigata Garibaldi, distaccamento “Orlandini”",
   "battaglia": "Nadia",
   "sintesi": "Attraversò le linee per chiedere aiuto e volle tornare indietro dai suoi.",
-  "biografia": "Perse la madre a quattro anni. Da ragazza andò a Genova a servizio, come molte della sua montagna, e tornò a Toano quando cominciarono i bombardamenti. Aiutò i soldati sbandati, fu con i partigiani in Toscana e dal dicembre del 1944 con quelli reggiani. Nella notte prima di Pasqua del 1945 il suo distaccamento fu attaccato a Ca’ Marastoni. Si offrì di raggiungere il comando e ci riuscì. Le consigliarono di non rientrare. Sulla via del ritorno i tedeschi la presero, la interrogarono e la uccisero. Aveva 22 anni. I compagni diedero subito il suo nome al distaccamento.",
+  "biografia": "A quattro anni perse la madre. Il padre emigrò per lavoro e affidò i cinque figli a una famiglia amica. A scuola era brava, e intanto portava le pecore al pascolo.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -3532,7 +3659,28 @@
    "bol-guidetti"
   ],
   "stato": "dati-verificati",
-  "nota": "Il Bollettino della Difesa la dice di Toano; per l’ANPI nacque a Sant’Ilario d’Enza."
+  "nota": "Il Bollettino della Difesa la dice di Toano; per l’ANPI nacque a Sant’Ilario d’Enza.",
+  "capitoli": [
+   {
+    "titolo": "Genova e ritorno",
+    "testo": [
+     "Andò a Genova a servizio, come molte ragazze della sua montagna. Quando cominciarono i bombardamenti tornò a Toano. Aiutò i soldati sbandati e i primi partigiani. Fu con le formazioni della Toscana e dal dicembre 1944 con quelle reggiane, con il nome di “Nadia”."
+    ]
+   },
+   {
+    "titolo": "La notte di Pasqua",
+    "testo": [
+     "Nella notte prima di Pasqua del 1945 i tedeschi attaccarono il suo distaccamento a Ca’ Marastoni. Bisognava chiedere aiuto. Valentina si offrì, attraversò la zona sotto il fuoco e arrivò al comando.",
+     "Le consigliarono di non rientrare. Volle tornare lo stesso, per portare subito le istruzioni ai compagni. I tedeschi la presero, la interrogarono e la uccisero. Non aveva detto nulla. Aveva ventidue anni."
+    ]
+   },
+   {
+    "titolo": "Il nome",
+    "testo": [
+     "Verso sera, dopo duri combattimenti, il nemico si ritirò. I compagni diedero subito il suo nome al distaccamento. Sulla strada tra Quara e Cerrè Marabino, dal 1981, un bassorilievo in bronzo la ritrae."
+    ]
+   }
+  ]
  },
  {
   "id": "lussu",
@@ -3929,7 +4077,7 @@
   "formazione": "35ª Brigata Garibaldi “Walter Tabacchi”",
   "battaglia": "Aurora",
   "sintesi": "Sarta, preparò lo sciopero di Montecavolo del 1º marzo 1944 e dovette fuggire.",
-  "biografia": "Terza di nove figli, a dieci anni imparava il mestiere di sarta, lo stesso della madre. A sedici aiutava il Soccorso Rosso. Nel febbraio del 1944 distribuì i volantini per lo sciopero: più pane, basta con la guerra. La partecipazione fu alta e la repressione dura. Con lei c’erano le sorelle Antinea e Liliana. Lidia si rifugiò nel Modenese, dove lavorò con i Gruppi di difesa della donna e poi con la brigata “Tabacchi”. Era la segretaria del comando e continuava a fare la staffetta: due volte alla settimana andava a Bologna a prendere armi, munizioni e ordini.",
+  "biografia": "Era la terza di nove figli. Il padre, trebbiatore, le spiegò da piccola perché non sarebbe mai stata una piccola italiana. A dieci anni imparava a cucire, come la madre.",
   "nota": "La data di morte viene dal catalogo dell’ANPI: la pagina di ANPI Reggio Emilia è stata scritta quando era ancora in vita.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3942,7 +4090,34 @@
    "istmo-valeriani",
    "anpire-invisibili"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Montecavolo",
+    "testo": [
+     "A sedici anni aiutava il Soccorso Rosso. Dopo l’8 settembre 1943 avvertiva chi rischiava l’arresto e procurava i travestimenti a chi doveva scappare in montagna.",
+     "Nel febbraio 1944 distribuì i volantini per lo sciopero: più pane, più burro, basta con la guerra. Il 1º marzo la partecipazione fu alta, e la repressione dura. Con i compagni fermò una corriera e fece consegnare le armi ai militi. Accanto a lei c’erano le sorelle Antinea e Liliana."
+    ]
+   },
+   {
+    "titolo": "Aurora",
+    "testo": [
+     "Ricercata, passò nel Modenese. Lavorò con i Gruppi di difesa della donna e poi con la brigata “Tabacchi”, tra Limidi, Soliera e Carpi. Imparò a battere a macchina e diventò segretaria del comando. Due volte alla settimana andava a Bologna a prendere armi, munizioni e ordini."
+    ]
+   },
+   {
+    "titolo": "In bicicletta, sparando",
+    "testo": [
+     "I fascisti preparavano un grosso rastrellamento e bisognava avvisare i compagni. Lidia conosceva la zona: si fece dare una rivoltella e partì. Incontrò una pattuglia. Continuò a pedalare e a sparare finché non arrivò ad avvertirli."
+    ]
+   },
+   {
+    "titolo": "Tutti a casa",
+    "testo": [
+     "Il padre e il fratello Avvenire erano stati deportati in Germania. Tornarono entrambi. Lidia si impegnò per tutta la vita per i diritti delle donne e per la pace."
+    ]
+   }
+  ]
  },
  {
   "id": "verrotti",
@@ -7999,7 +8174,7 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "A sedici anni combatté a Porta Lame, a Bologna.",
-  "biografia": "Impiegata, era tornata a Medicina con la famiglia per sfuggire ai bombardamenti. Con i partigiani del paese partecipò all’occupazione simbolica di Medicina, il 10 settembre 1944. In ottobre il gruppo si spostò a Bologna, fra le macerie del macello comunale. Il 7 novembre combatté nella battaglia di Porta Lame. La sera scese con gli altri nel canale Navile, con i feriti a spalle, e fu ferita in uno scontro. Il 13 aprile 1945 preparava il trasferimento delle armi in città quando una bomba aerea la colpì gravemente. Fu riconosciuta partigiana con il grado di capitano.",
+  "biografia": "Lavorava come impiegata. La famiglia abitava a Bologna e nel 1943 tornò a Medicina per sfuggire ai bombardamenti. Aveva quindici anni.",
   "nota": "Nelle fonti consultate non c’è una data di morte. L’ANPI di Medicina chiama la formazione 7ª GAP “Antonio Rossi”.",
   "fonti": [
    "anpi-decorate",
@@ -8007,7 +8182,28 @@
    "anpim-sasdelli"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Medicina",
+    "testo": [
+     "Entrò nel distaccamento locale della 7ª brigata GAP. Portava messaggi e procurava armi. Il 10 settembre 1944 i partigiani fecero un’occupazione simbolica del paese e lei era con loro."
+    ]
+   },
+   {
+    "titolo": "Porta Lame",
+    "testo": [
+     "In ottobre il gruppo si spostò a Bologna, tra le macerie del macello comunale. Si aspettava l’insurrezione. Il 7 novembre arrivarono invece i nazifascisti. Loredana portò munizioni e curò i feriti per tutta la battaglia.",
+     "La sera scese con gli altri nel canale Navile, con i feriti sulle spalle. In piazza Umberto I ci fu un altro scontro e la colpirono a un piede. Si nascosero in un’ala pericolante dell’ospedale vicino, per un giorno e una notte."
+    ]
+   },
+   {
+    "titolo": "Le ultime settimane",
+    "testo": [
+     "Tornò a Medicina e restò con il distaccamento per tutto l’inverno. Il 13 aprile 1945 preparava il trasferimento delle armi in città, quando una bomba aerea la ferì gravemente. Le fu riconosciuto il grado di capitano."
+    ]
+   }
+  ]
  },
  {
   "id": "lalli",
@@ -39712,7 +39908,7 @@
   "formazione": "7ª brigata GAP Garibaldi Gianni",
   "battaglia": "Lina",
   "sintesi": "Nella battaglia di Porta Lame riempì i caricatori dei compagni e portò fuori i feriti.",
-  "biografia": "Lavorava la terra con la famiglia a Corticella, alla periferia di Bologna. Dopo l’8 settembre 1943 la casa colonica diventò una base della 7ª brigata GAP. Con la sorella Rina e altre ragazze formò Gruppi di difesa della donna, che raccoglievano medicinali e viveri. Nell’autunno 1944 le due sorelle furono assegnate alla base nell’ex macello comunale, vicino a Porta Lame. Il 7 novembre i nazifascisti la circondarono e lei restò dentro per tutta la battaglia. Al buio i partigiani uscirono lungo il canale, con l’acqua alla cintola, e Bruna sorresse i feriti. Tornò poi a Corticella e continuò fino alla Liberazione.",
+  "biografia": "Era una dei sette figli di una famiglia di mezzadri. Vivevano a Corticella, alla periferia di Bologna.",
   "nota": "Il catalogo ANPI attribuisce a Bruna anche la stampa di volantini con macchina da scrivere e ciclostile; nella testimonianza della sorella è Rina a raccontarlo di sé, perciò nella biografia non se ne parla.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39724,7 +39920,34 @@
    "part-pezzoli",
    "part-pezzoli-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La casa sui campi",
+    "testo": [
+     "Dopo l’8 settembre 1943 la casa colonica diventò una base della 7ª brigata GAP. Il padre, cattolico praticante, non ebbe dubbi. Con la sorella Rina e altre ragazze Bruna formò Gruppi di difesa della donna, che raccoglievano medicinali e viveri."
+    ]
+   },
+   {
+    "titolo": "Il macello",
+    "testo": [
+     "Nell’autunno 1944 le due sorelle furono assegnate alla base nell’ex macello comunale, vicino a Porta Lame. Il 7 novembre, prima di giorno, un grido le svegliò: “Siamo circondati!”. Rina uscì in perlustrazione e non poté rientrare. Bruna restò dentro. Riempì i caricatori ai compagni per ore, sotto i cannoni."
+    ]
+   },
+   {
+    "titolo": "L’acqua alla cintola",
+    "testo": [
+     "Con il buio i partigiani uscirono lungo il canale Navile. Avevano l’acqua alla cintola e portavano le armi e i feriti. Bruna li sorresse.",
+     "Rina era tornata a casa, ma alla madre non disse che la sorella era nella base assediata. Il padre e Rina vegliarono tutta la notte accanto al fuoco. Verso le dieci del mattino videro una figura venire dai campi: era lei."
+    ]
+   },
+   {
+    "titolo": "Fino alla Liberazione",
+    "testo": [
+     "Riprese il lavoro clandestino a Corticella e continuò fino all’aprile 1945. Fece parte anche del Comando unico militare dell’Emilia-Romagna."
+    ]
+   }
+  ]
  },
  {
   "id": "prada",
@@ -39810,7 +40033,7 @@
   "formazione": "144ª Brigata Garibaldi “Antonio Gramsci”",
   "battaglia": "Mimma",
   "sintesi": "Nel gennaio 1945 scappò dalla caserma tedesca di Ciano d’Enza calandosi lungo una grondaia.",
-  "biografia": "Il padre, antifascista, era stato picchiato dalle squadre fasciste quando lei aveva dieci anni. Entrò nella Resistenza come staffetta della 144ª Brigata Garibaldi: portava volantini e raccoglieva notizie sui movimenti delle truppe tedesche in Val d’Enza. L’11 dicembre 1944, dopo una delazione, fu arrestata e portata nella caserma di Ciano d’Enza. Fu torturata per settimane e non fece i nomi dei compagni. Il 9 gennaio 1945 uscì dal finestrino di una latrina, scalza nella neve, e tornò alla sua formazione. Prese la licenza media alle scuole serali. Il 7 febbraio 2007 raccontò la sua storia ai ragazzi della scuola media di Bibbiano. La medaglia arrivò nel 2021, dopo la sua morte.",
+  "biografia": "Quando aveva dieci anni le squadre fasciste picchiarono il padre, antifascista, che morì nel 1940. A diciotto lei entrò nella Resistenza.",
   "nota": "L’ANPI di Reggio Emilia la dice nata a San Polo d’Enza; il catalogo nazionale e il Memoriale “Noi, partigiani” a Bibbiano. Il catalogo la vuole attiva dall’8 settembre 1943, l’ANPI di Reggio riporta un riconoscimento dall’11 dicembre 1944. La medaglia è del 10 marzo 2021 secondo l’ANPI di Reggio.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39823,7 +40046,34 @@
    "part-del-rio-2",
    "part-del-rio-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Mimma",
+    "testo": [
+     "Fu staffetta della 144ª Brigata Garibaldi in Val d’Enza. Portava volantini e raccoglieva notizie sui movimenti delle truppe tedesche."
+    ]
+   },
+   {
+    "titolo": "Ciano d’Enza",
+    "testo": [
+     "L’11 dicembre 1944 fu arrestata per la denuncia di un conoscente e portata nella caserma di Ciano. La torturarono per settimane. Non fece nessun nome e decisero di mandarla a Mauthausen.",
+     "Il 9 gennaio 1945 passò dal finestrino di una latrina e si calò dalla grondaia. Camminò scalza nella neve fino alla casa di alcuni contadini. Aveva i piedi congelati."
+    ]
+   },
+   {
+    "titolo": "A cavallo",
+    "testo": [
+     "Aspettava un bambino. Tornò lo stesso alla sua formazione. Il piccolo, Atos, nacque in aprile senza assistenza medica e non sopravvisse. Alla Liberazione scese a San Polo con i partigiani, a cavallo, perché non riusciva a camminare."
+    ]
+   },
+   {
+    "titolo": "Sessantadue anni dopo",
+    "testo": [
+     "Si sposò, ebbe tre figli e prese la licenza media alle scuole serali. Di quello che aveva subito non parlava. Il 7 febbraio 2007 due compagne, Teresa Vergalli e Annita Malavasi, la convinsero a raccontarlo ai ragazzi della scuola media di Bibbiano. La medaglia arrivò nel 2021, dopo la sua morte."
+    ]
+   }
+  ]
  },
  {
   "id": "barbiani",
@@ -40175,7 +40425,7 @@
   "attiva": "Bologna",
   "formazione": "7ª Brigata GAP Garibaldi “Gianni”",
   "sintesi": "Curò i feriti di Porta Lame in un ospedale partigiano nascosto in una villetta di Bologna.",
-  "biografia": "Aveva la terza elementare e faceva l’operaia a Bologna. Con il marito, Costante Ricci, raccoglieva viveri e indumenti per i partigiani. Lui fu arrestato nel giugno 1944 e fucilato il 29 luglio. Lei fece la staffetta verso Ravenna e Modena, poi lavorò nel piccolo ospedale clandestino di via Andrea Costa, dove furono ricoverati i feriti delle battaglie di Porta Lame e della Bolognina. In dicembre, dopo una delazione, i fascisti fecero irruzione. Pasi scappò calandosi da una grondaia, ma il 16 fu presa. In carcere subì torture e due finte impiccagioni; si finse demente e non disse nulla. Uscì il 14 marzo 1945. Nel 2023 Bagnacavallo le ha dedicato un’area verde a Villanova.",
+  "biografia": "Aveva la terza elementare e faceva l’operaia a Bologna. Con il marito, Costante Ricci, raccoglieva viveri e indumenti per i partigiani.",
   "nota": "L’irruzione nell’ospedale è del 9 dicembre 1944 secondo il catalogo ANPI, del 13 dicembre secondo i Comuni di Bologna e di Bagnacavallo. Il comunicato di Bagnacavallo parla di medaglia al valor civile: le altre fonti dicono al valor militare.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40187,7 +40437,34 @@
    "part-pasi",
    "part-pasi-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Costante",
+    "testo": [
+     "Il 22 giugno 1944 furono circondati. Lei riuscì a scappare, lui fu preso. Lo fucilarono il 29 luglio. Ada continuò da sola e fece la staffetta verso Ravenna e Modena."
+    ]
+   },
+   {
+    "titolo": "L’ospedale nella villetta",
+    "testo": [
+     "In via Andrea Costa, a Bologna, una villetta nascondeva un piccolo ospedale partigiano. Ada ci lavorava con Stellina Tozzi. In novembre arrivarono i feriti delle battaglie di Porta Lame e della Bolognina.",
+     "In dicembre, dopo una delazione, i fascisti fecero irruzione e portarono via tutti. Lei fuggì sul retro, calandosi da una grondaia con un medico austriaco che aveva disertato."
+    ]
+   },
+   {
+    "titolo": "La finta pazzia",
+    "testo": [
+     "La presero il 16 dicembre. In carcere la torturarono e per due volte le misero il laccio al collo, per finta. Per non dire nulla si finse pazza. Il 14 marzo 1945 la mandarono in manicomio, dove rimase fino alla Liberazione."
+    ]
+   },
+   {
+    "titolo": "Villanova",
+    "testo": [
+     "Era nata a Bagnacavallo. Nel 2023 il Comune le ha dedicato un’area verde a Villanova, accanto alla via che porta il nome di Costante."
+    ]
+   }
+  ]
  },
  {
   "id": "pianella",
@@ -40247,7 +40524,7 @@
   "formazione": "28ª Brigata Garibaldi “Mario Gordini”, distaccamento “Terzo Lori”",
   "battaglia": "Lina, La Bionda",
   "sintesi": "Operaia della Callegari, guidò le proteste in fabbrica e gli scioperi di Ravenna del 1944.",
-  "biografia": "Fu sarta, poi operaia alla Callegari di Ravenna. Nel 1942 si iscrisse al Partito comunista clandestino. L’8 settembre 1943, dopo un comizio di Arrigo Boldrini, il comandante “Bulow”, lo portò via in bicicletta per sottrarlo all’arresto. Contribuì agli scioperi di Ravenna tra marzo e maggio del 1944. Fece la staffetta e diresse il servizio sanitario del distaccamento “Terzo Lori”. In agosto fu arrestata, su denuncia del capo del personale della fabbrica, dopo l’uccisione di un fascista da parte del gappista Umberto Ricci. La condannarono per rappresaglia. Fu impiccata con Ricci al Ponte degli Allocchi, dopo la fucilazione di altri dieci prigionieri. Oggi è il Ponte dei Martiri.",
+  "biografia": "Figlia di braccianti, fu sarta e poi operaia alla Callegari di Ravenna. Crebbe da sola la figlia Lorenza, nata nel 1935, e le diede il proprio cognome.",
   "nota": "L’esecuzione è del 25 agosto 1944 secondo il catalogo ANPI e la motivazione della medaglia; la Regione e la Fondazione Altobelli scrivono 24 agosto. L’arresto è del 24 agosto per il catalogo, del 18 per la Fondazione Altobelli.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40259,7 +40536,28 @@
    "part-vacchi",
    "part-vacchi-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In fabbrica",
+    "testo": [
+     "Nel 1942 si iscrisse al Partito comunista clandestino. Alla Callegari guidò diverse proteste. Tra marzo e maggio del 1944 contribuì agli scioperi di Ravenna."
+    ]
+   },
+   {
+    "titolo": "Bulow in bicicletta",
+    "testo": [
+     "L’8 settembre 1943 Arrigo Boldrini, il futuro comandante “Bulow”, parlò alla folla in città. La polizia voleva arrestarlo. Lina lo caricò sulla bicicletta e lo portò al sicuro. Da allora fece la staffetta e diresse il servizio sanitario del distaccamento “Terzo Lori”."
+    ]
+   },
+   {
+    "titolo": "Il ponte",
+    "testo": [
+     "Il 18 agosto 1944 il gappista Umberto Ricci uccise un fascista della Brigata nera vicino al Ponte degli Allocchi. Lei era con lui. Il capo del personale della fabbrica la denunciò. Fu condannata a morte senza processo, insieme a Ricci e ad altri dieci prigionieri.",
+     "Li costrinsero a guardare la fucilazione dei compagni, poi li impiccarono al ponte. Lina aveva trent’anni. Oggi quel ponte si chiama Ponte dei Martiri."
+    ]
+   }
+  ]
  },
  {
   "id": "guarnieri-calo-carducci",
@@ -40471,7 +40769,7 @@
   "formazione": "CUMER, Comando unico militare Emilia-Romagna",
   "battaglia": "Nicoletta",
   "sintesi": "La sede del comando partigiano dell’Emilia-Romagna era in casa sua, a Bologna.",
-  "biografia": "Laureata in lingua e letteratura inglese, insegnava. Dopo il 25 luglio 1943, sfollata a Funo di Argelato, tentò di organizzare una manifestazione di donne per la fine della guerra. Dopo l’8 settembre entrò nell’ufficio organizzazione del comando militare partigiano, che nel giugno 1944 diventò il CUMER, guidato da Ilio Barontini. Ne fu la responsabile di segreteria e curò la rete delle staffette. Andò anche in missione fuori città per riallacciare i collegamenti interrotti dagli arresti. Fu riconosciuta partigiana con il grado di capitano. Nel 1963 fu tra i fondatori della Deputazione per la storia della Resistenza in Emilia-Romagna. Nel 1972 pubblicò “Note di vita partigiana a Bologna”.",
+  "biografia": "Insegnava inglese al liceo Righi di Bologna. Dopo il 25 luglio 1943, sfollata a Funo di Argelato, provò a organizzare una manifestazione di donne per la fine della guerra.",
   "nota": "Morì nel novembre 1975 secondo il catalogo ANPI, che non dà il giorno. La scheda di Storia e Memoria di Bologna non indica la data di morte.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40483,7 +40781,28 @@
    "part-frazzoni",
    "bol-frazzoni-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il comando in casa",
+    "testo": [
+     "Dopo l’8 settembre diventò “Nicoletta”. Lavorava nell’ufficio organizzazione del comando militare partigiano. Nel giugno 1944 il comando prese il nome di CUMER, sotto la guida di Ilio Barontini. Ena era la responsabile della segreteria, e la sede stava nel suo appartamento."
+    ]
+   },
+   {
+    "titolo": "Le staffette",
+    "testo": [
+     "Coordinava le donne che tenevano i collegamenti tra Bologna, Modena, Ferrara, Ravenna, Imola e il comando di Milano. “Impararono a percorrere chilometri e chilometri in bicicletta, a piedi, in corriera”, scrisse di loro Barontini. Con l’inglese seguiva anche le comunicazioni con gli Alleati.",
+     "Quando gli arresti spezzavano i contatti, partiva lei a riallacciarli."
+    ]
+   },
+   {
+    "titolo": "La storia",
+    "testo": [
+     "Fu riconosciuta partigiana con il grado di capitano. Nel 1963 era l’unica donna tra i fondatori della Deputazione per la storia della Resistenza in Emilia-Romagna, oggi Istituto Parri. Nel 1972 pubblicò “Note di vita partigiana a Bologna”."
+    ]
+   }
+  ]
  },
  {
   "id": "gottardo",
@@ -40642,7 +40961,7 @@
   "attiva": "Castel San Pietro Terme, Sassoleone e Bologna",
   "formazione": "Battaglione Avoni, 66ª Brigata Garibaldi Jacchia",
   "sintesi": "Studentessa, sottrasse il tritolo messo dai tedeschi sotto il ponte del paese.",
-  "biografia": "Era studentessa quando cominciò a lavorare per la Resistenza con il fratello Geremia. Sapeva il tedesco e raccolse notizie dagli ufficiali che si erano installati nella casa del padre. Con una sporta e una bicicletta portò armi in montagna, un po’ per giorno. Tolse il tritolo che i tedeschi avevano messo sotto il ponte di Castel San Pietro. Fermata da una pattuglia mentre portava un messaggio al comando di Bologna, lo inghiottì e proseguì a piedi per venti chilometri. Nell’aprile 1945 raggiunse con Wilma Limacci il comando dell’VIII Armata alleata. Guidò poi le truppe polacche fino a Bologna.",
+  "biografia": "Andava ancora a scuola quando cominciò a lavorare per la Resistenza, a Castel San Pietro, con il fratello Geremia. Il padre li aveva cresciuti antifascisti.",
   "nota": "Storia e Memoria di Bologna attribuisce la medaglia agli Alleati, ma è pubblicata nel Bollettino del Ministero della Difesa. Il riconoscimento da partigiana finisce il 17 aprile 1945 per la scheda bolognese, il 21 aprile per il catalogo ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40655,7 +40974,28 @@
    "bol-ronchi-2",
    "bol-ronchi-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli ufficiali in casa",
+    "testo": [
+     "Un gruppo di ufficiali tedeschi si era installato in casa loro. Teresa capiva la lingua e ascoltava. Nella stessa casa, per un anno, visse anche un partigiano."
+    ]
+   },
+   {
+    "titolo": "La sporta",
+    "testo": [
+     "Prendeva armi ai tedeschi e le portava in montagna “con una sporta e una bicicletta, un po’ per giorno”. Seppe che volevano far saltare il ponte di Castel San Pietro. Andò sul posto e portò via il tritolo.",
+     "Una volta una pattuglia la fermò mentre aveva un messaggio per il comando di Bologna. Lo inghiottì e proseguì a piedi per venti chilometri."
+    ]
+   },
+   {
+    "titolo": "Verso Bologna",
+    "testo": [
+     "Nell’aprile 1945 raggiunse con Wilma Limacci il comando dell’VIII Armata alleata, per preparare l’avanzata. Liberata Castel San Pietro, si offrì di guidare le truppe polacche. Entrò a Bologna davanti a loro. Non aveva ancora diciotto anni."
+    ]
+   }
+  ]
  },
  {
   "id": "valerio",
