@@ -25373,5 +25373,80 @@
   "titolo": "Anna Maria Nucci, progetti di legge",
   "ente": "Camera dei deputati, portale storico",
   "url": "https://storia.camera.it/deputato/anna-maria-nucci-19430501/atti"
+ },
+ "avv-bindi": {
+  "titolo": "Il Servizio sanitario è a rischio ma possiamo ancora permettercelo",
+  "ente": "Avvenire, 2025",
+  "url": "https://www.avvenire.it/attualita/il-servizio-sanitario-e-a-rischio-ma-possiamo-ancora-permettercelo_97687"
+ },
+ "legge-trapianti": {
+  "titolo": "Legge 1º aprile 1999, n. 91, prelievi e trapianti di organi",
+  "ente": "Parlamento italiano",
+  "url": "https://www.parlamento.it/parlam/leggi/99091l.htm"
+ },
+ "dlgs-sanita-bindi": {
+  "titolo": "Decreto legislativo 19 giugno 1999, n. 229, Servizio sanitario nazionale",
+  "ente": "Parlamento italiano",
+  "url": "https://www.parlamento.it/parlam/leggi/deleghe/99229dl.htm"
+ },
+ "legge-scuola-moratti": {
+  "titolo": "Legge 28 marzo 2003, n. 53, norme generali sull’istruzione",
+  "ente": "Parlamento italiano",
+  "url": "https://www.parlamento.it/parlam/leggi/03053l.htm"
+ },
+ "gio-moratti": {
+  "titolo": "Chi è Letizia Moratti",
+  "ente": "Il Giorno, 2023",
+  "url": "https://www.ilgiorno.it/elezioni-lombardia/chi-e-letizia-moratti-elezioni-28d2319f"
+ },
+ "teha-moratti": {
+  "titolo": "Letizia Moratti, profilo",
+  "ente": "The European House Ambrosetti, 2024",
+  "url": "https://eventi.ambrosetti.eu/forumwpp2024/speakers/letizia-moratti"
+ },
+ "luiss-severino": {
+  "titolo": "Paola Severino, curriculum",
+  "ente": "Università Luiss Guido Carli, 2026",
+  "url": "https://www.luiss.it/sites/default/files/media-documents/CV%20lungo%20Paola%20Severino%20agg.%20giu26.pdf"
+ },
+ "sp-severino": {
+  "titolo": "Paola Severino",
+  "ente": "Sistema Penale",
+  "url": "https://sistemapenale.it/it/autori-di-sp/severino-paola"
+ },
+ "legge-anticorruzione": {
+  "titolo": "Legge 6 novembre 2012, n. 190, prevenzione e repressione della corruzione",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-11-06;190"
+ },
+ "ae-fornero": {
+  "titolo": "Elsa Maria Fornero, biografia",
+  "ente": "Academia Europaea",
+  "url": "https://www.ae-info.org/ae/User/Fornero_Elsa_Maria/CV"
+ },
+ "legge-lavoro-fornero": {
+  "titolo": "Legge 28 giugno 2012, n. 92, riforma del mercato del lavoro",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-06-28;92"
+ },
+ "post-cancellieri": {
+  "titolo": "Chi è Annamaria Cancellieri",
+  "ente": "Il Post, 2013",
+  "url": "https://www.ilpost.it/2013/03/29/annamaria-cancellieri/"
+ },
+ "post-lamorgese": {
+  "titolo": "Chi è Luciana Lamorgese, la nuova ministra dell’Interno",
+  "ente": "Il Post, 2019",
+  "url": "https://www.ilpost.it/2019/09/04/luciana-lamorgese-ministro-interno/"
+ },
+ "gio-lamorgese": {
+  "titolo": "Luciana Lamorgese",
+  "ente": "Il Giorno, 2021",
+  "url": "https://www.ilgiorno.it/politica/luciana-lamorgese-chi-ministro-c044af55"
+ },
+ "gov-casellati-cv": {
+  "titolo": "Maria Elisabetta Alberti Casellati, curriculum",
+  "ente": "Presidenza del Consiglio dei ministri",
+  "url": "https://presidenza.governo.it/AmministrazioneTrasparente/Organizzazione/OrganiIndirizzoPolitico/GovernoMeloni/MinCasellati/Casellati_curriculum.pdf"
  }
 }

@@ -11557,7 +11557,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Fu ministra della Sanità per quattro anni e tre governi.",
-  "biografia": "Studiò Scienze politiche con Vittorio Bachelet, di cui fu assistente. Fu vicepresidente dell’Azione cattolica dal 1984 al 1989. Quell’anno fu eletta al Parlamento europeo, dove presiedette la commissione per le petizioni. Dal 1994 al 2018 fu deputata. Dopo gli anni alla Sanità tornò al governo nel 2006, con il ministero per la Famiglia. Presiedette il Partito democratico dal 2009 al 2013, poi la Commissione antimafia. Ha lasciato il partito nel 2021. Alla Pontificia Università Antonianum si occupa di legalità e di organizzazioni mafiose. Nel 2026 ha pubblicato un libro sulla sanità pubblica.",
+  "biografia": "Studiò Scienze politiche con Vittorio Bachelet, di cui fu poi assistente. Dal 1984 al 1989 fu vicepresidente dell’Azione cattolica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’elenco del primo governo Prodi compare come Rosaria Bindi.",
   "fonti": [
    "tre-bindi",
@@ -11565,11 +11565,41 @@
    "gov-dalema1",
    "gov-dalema2",
    "gov-prodi2",
-   "ep-1115"
+   "ep-1115",
+   "avv-bindi",
+   "dlgs-sanita-bindi",
+   "legge-trapianti"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/rosaria-bindi-19510212"
+  "camera": "https://storia.camera.it/deputato/rosaria-bindi-19510212",
+  "capitoli": [
+   {
+    "titolo": "Bruxelles e Roma",
+    "testo": [
+     "Nel 1989 fu eletta al Parlamento europeo, dove presiedette la commissione per le petizioni. Dal 1994 al 2018 fu deputata."
+    ]
+   },
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Guidò il ministero dal maggio 1996 all’aprile 2000, con Prodi e poi con D’Alema. Nel 1999 firmò la riforma del Servizio sanitario. Voleva riportarlo al disegno di Tina Anselmi, la ministra che l’aveva fatto nascere nel 1978.",
+     "Lo stesso anno fu approvata la legge sui trapianti: chiede a ogni cittadino di dire, da vivo, se vuole donare gli organi."
+    ]
+   },
+   {
+    "titolo": "La famiglia e l’antimafia",
+    "testo": [
+     "Tornò al governo dal 2006 al 2008, come ministra per la Famiglia. Presiedette il Partito democratico dal 2009 al 2013, poi per cinque anni la Commissione antimafia."
+    ]
+   },
+   {
+    "titolo": "Dopo il Parlamento",
+    "testo": [
+     "Ha lasciato il partito nel 2021. Alla Pontificia Università Antonianum si occupa di legalità e di organizzazioni mafiose. Nel 2025 ha pubblicato “Una sanità uguale per tutti”."
+    ]
+   }
+  ]
  },
  {
   "id": "prestigiacomo",
@@ -11624,16 +11654,45 @@
    "Parlamento europeo"
   ],
   "sintesi": "La prima donna alla presidenza della Rai fu poi la prima sindaca di Milano.",
-  "biografia": "Nata Brichetto Arnaboldi, cominciò all’università di Milano come assistente di diritto comunitario. Lavorò poi nelle imprese della comunicazione. Guidò la Rai dal 1994 al 1996 e la News Corp Europe fra il 1998 e il 1999. Da ministra varò nel 2003 una riforma della scuola. Fu sindaca di Milano dal 2006 al 2011: si ricandidò e vinse Giuliano Pisapia. L’anno dopo lasciò il Consiglio comunale per la comunità di San Patrignano. Fra il 2021 e il 2022 fu vicepresidente della Lombardia e assessora al Welfare. Si candidò a guidare la Regione nel 2023, senza essere eletta. Nel 2024 è entrata al Parlamento europeo.",
+  "biografia": "Nata Brichetto Arnaboldi, nel 1972 era assistente di diritto comunitario all’università di Milano. Passò poi alle imprese della comunicazione.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I due primati sono indicati dalla Treccani.",
   "fonti": [
    "tre-moratti",
    "gov-berl2",
    "gov-berl3",
-   "ep-257151"
+   "ep-257151",
+   "gio-moratti",
+   "teha-moratti",
+   "legge-scuola-moratti"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Rai",
+    "testo": [
+     "Dal 1994 al 1996 presiedette la televisione pubblica, prima donna in quel posto. Fra il 1998 e il 1999 guidò la News Corp Europe."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Fu ministra dell’Istruzione dal 2001 al 2006. La legge del 28 marzo 2003 ridisegnò i cicli scolastici. Introdusse anche l’alternanza fra scuola e lavoro, dai quindici anni in su."
+    ]
+   },
+   {
+    "titolo": "Milano",
+    "testo": [
+     "Nel 2006 diventò sindaca. Durante il suo mandato la città ottenne l’Expo del 2015. Cinque anni dopo si ricandidò e vinse Giuliano Pisapia. Nel 2012 lasciò il Consiglio comunale per la comunità di San Patrignano."
+    ]
+   },
+   {
+    "titolo": "In Regione e in Europa",
+    "testo": [
+     "Fra il 2021 e il 2022 fu vicepresidente della Lombardia e assessora al Welfare. Seguì la campagna di vaccinazione contro il Covid. Nel 2023 si candidò a guidare la Regione, senza essere eletta. L’anno dopo è entrata al Parlamento europeo."
+    ]
+   }
+  ]
  },
  {
   "id": "carfagna",
@@ -11745,14 +11804,45 @@
    "Governo"
   ],
   "sintesi": "Penalista, fu la prima donna ministra della Giustizia.",
-  "biografia": "Avvocata dal 1975, insegnava all’Università Luiss di Roma dal 1987 e vi guidò la facoltà di Giurisprudenza. Lavorò in diverse commissioni ministeriali per la riforma del diritto e del processo penale. Nel novembre del 2011 entrò nel governo Monti: per farlo si cancellò dall’albo e chiese l’aspettativa. Tre anni dopo la fine dell’incarico diventò rettrice della Luiss, poi vicepresidente. Dal 2021 ha presieduto la Scuola nazionale dell’amministrazione, dove si formano i dirigenti pubblici, e il comitato scientifico del Piano di ripresa istituito al ministero dell’Università.",
+  "biografia": "Laureata alla Sapienza nel 1971, è avvocata dal 1975. Ha insegnato Diritto penale a Perugia e alla Luiss di Roma, dove ha guidato la facoltà di Giurisprudenza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-severino",
-   "gov-monti"
+   "gov-monti",
+   "luiss-severino",
+   "sp-severino",
+   "legge-anticorruzione",
+   "post-cancellieri"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I magistrati militari",
+    "testo": [
+     "Dal 1997 al 2001 fu vicepresidente del Consiglio superiore della magistratura militare. Lavorò anche in diverse commissioni ministeriali per la riforma del processo penale."
+    ]
+   },
+   {
+    "titolo": "Ministra della Giustizia",
+    "testo": [
+     "Nel novembre del 2011 entrò nel governo Monti. Per farlo si cancellò dall’albo degli avvocati e chiese l’aspettativa. Rimase fino all’aprile del 2013.",
+     "Un anno dopo la nomina fu approvata la legge contro la corruzione negli uffici pubblici. Con Annamaria Cancellieri scrisse il decreto che esclude dalle elezioni chi ha condanne definitive per certi reati."
+    ]
+   },
+   {
+    "titolo": "Rettrice",
+    "testo": [
+     "Dal 2016 al 2018 fu rettrice della Luiss, poi vicepresidente fino al 2023. Tra il 2018 e il 2020 seguì la lotta alla corruzione per l’Osce, l’organizzazione per la sicurezza in Europa."
+    ]
+   },
+   {
+    "titolo": "La scuola dei dirigenti",
+    "testo": [
+     "Dal 2021 ha presieduto la Scuola nazionale dell’amministrazione, dove si formano i dirigenti pubblici. Nello stesso anno ha preso la guida del comitato scientifico del Piano di ripresa al ministero dell’Università."
+    ]
+   }
+  ]
  },
  {
   "id": "fornero",
@@ -11767,14 +11857,43 @@
    "Governo"
   ],
   "sintesi": "Economista delle pensioni, passò dall’università al ministero del Lavoro.",
-  "biografia": "Nata nel Canavese, studiò Economia e insegnò Economia politica all’Università di Torino. Coordinava il Cerp, un centro di ricerca su pensioni e welfare, e aveva fatto parte del nucleo che valuta la spesa previdenziale per il ministero. Scriveva sul “Sole 24 Ore”. Dal novembre 2011 all’aprile 2013 fu ministra nel governo Monti, con la delega alle Pari opportunità. Nel 2021 è entrata nel consiglio che orienta la politica economica di Palazzo Chigi.",
+  "biografia": "Nata nel Canavese, studiò Economia e diventò professoressa all’Università di Torino.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-fornero",
-   "gov-monti"
+   "gov-monti",
+   "ae-fornero",
+   "legge-lavoro-fornero"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le pensioni",
+    "testo": [
+     "Ha fondato il Cerp, un centro di ricerca su pensioni e welfare, e ne ha coordinato gli studi. È stata consulente della Banca mondiale. Ha fatto parte del nucleo che valuta la spesa previdenziale per il ministero e ha scritto sul “Sole 24 Ore”."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal novembre 2011 all’aprile 2013 fu ministra del Lavoro nel governo Monti, con la delega alle Pari opportunità. Preparò la riforma delle pensioni e quella del lavoro."
+    ]
+   },
+   {
+    "titolo": "Madri e padri",
+    "testo": [
+     "La legge del 28 giugno 2012 obbligò i padri dipendenti a un giorno di congedo per la nascita di un figlio. Era una prova di tre anni.",
+     "La stessa legge rafforzò la protezione dalle dimissioni imposte alle madri. Se una donna incinta o con un figlio sotto i tre anni si dimette, un ufficio pubblico deve confermarlo."
+    ]
+   },
+   {
+    "titolo": "Capire i conti",
+    "testo": [
+     "Negli anni successivi si è dedicata all’educazione finanziaria. Nel 2021 è entrata nel consiglio che orienta la politica economica di Palazzo Chigi."
+    ]
+   }
+  ]
  },
  {
   "id": "idem",
@@ -12392,7 +12511,7 @@
   "id": "lamorgese",
   "nome": "Luciana",
   "cognome": "Lamorgese",
-  "nascita": "1953",
+  "nascita": "1953-09-11",
   "vivente": true,
   "luogo": "Potenza",
   "regione": "Basilicata",
@@ -12401,15 +12520,37 @@
    "Governo"
   ],
   "sintesi": "Entrò al Viminale come funzionaria nel 1979. Quarant’anni dopo lo guidò.",
-  "biografia": "Salì un gradino alla volta: viceprefetta ispettrice nel 1989, viceprefetta nel 1994, prefetta nel 2003. Al ministero si occupò del personale. Fu prefetta di Venezia dal 2010 al 2012, poi capo di gabinetto di due ministri dell’Interno, Alfano e Minniti. Passò a Milano nel 2017 e l’anno dopo fu nominata consigliera di Stato. Dal 5 settembre 2019 al 22 ottobre 2022 fu ministra con Conte e con Draghi.",
+  "biografia": "Nata a Potenza, si laureò con lode in Giurisprudenza a Napoli e prese il titolo di avvocata. Nel 1979 entrò al ministero dell’Interno.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-lamorgese",
    "gov-conte2",
-   "gov-draghi"
+   "gov-draghi",
+   "post-lamorgese",
+   "gio-lamorgese"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un gradino alla volta",
+    "testo": [
+     "Diventò viceprefetta ispettrice nel 1989, viceprefetta nel 1994 e prefetta nel 2003. La prima sede fu Varese. Al ministero si occupò del personale."
+    ]
+   },
+   {
+    "titolo": "Venezia e Milano",
+    "testo": [
+     "Nel 2010 andò a Venezia. Dal 2013 fu capo di gabinetto di due ministri dell’Interno, Alfano e Minniti. Nel 2017 ebbe la prefettura di Milano. L’anno dopo andò in pensione e fu nominata consigliera di Stato."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Il 5 settembre 2019 tornò al Viminale da ministra, senza essere iscritta a un partito. Prima di lei c’erano state solo Rosa Russo Iervolino e Annamaria Cancellieri. Guidò l’Interno con Conte e con Draghi, fino al 22 ottobre 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "bellanova",
@@ -12982,15 +13123,42 @@
    "Governo"
   ],
   "sintesi": "Prefetta in cinque città, guidò prima l’Interno e poi la Giustizia.",
-  "biografia": "Entrò al ministero dell’Interno all’inizio degli anni Settanta. Fu prefetta a Vicenza, Bergamo, Brescia, Catania e Genova. Dopo la carriera amministrò due città rimaste senza sindaco: Bologna nel 2010 e Parma dall’ottobre 2011. Un mese dopo Monti la chiamò a guidare l’Interno. Nell’aprile del 2013 passò alla Giustizia con il governo Letta e vi restò fino al 22 febbraio 2014. L’anno dopo raccontò la sua storia nel libro “Una vita bellissima”.",
+  "biografia": "Laureata in Scienze politiche alla Sapienza, a ventinove anni entrò al ministero dell’Interno. Lavorò a lungo alla prefettura di Milano.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-cancellieri",
    "gov-monti",
-   "gov-letta"
+   "gov-letta",
+   "post-cancellieri"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Prefetta",
+    "testo": [
+     "Rappresentò lo Stato a Vicenza, Bergamo, Brescia, Catania e Genova."
+    ]
+   },
+   {
+    "titolo": "Due città senza sindaco",
+    "testo": [
+     "Dal febbraio 2010 al maggio 2011 amministrò Bologna. Alla fine le chiesero di candidarsi a sindaca e rispose di no: non voleva rappresentare uno schieramento. In ottobre fu mandata a Parma, dove restò un mese."
+    ]
+   },
+   {
+    "titolo": "Al Viminale",
+    "testo": [
+     "Nel novembre del 2011 Mario Monti la chiamò a guidare l’Interno. Era la seconda donna, dopo Rosa Russo Iervolino. Con Paola Severino scrisse il decreto che tiene fuori dalle liste chi ha condanne definitive per certi reati."
+    ]
+   },
+   {
+    "titolo": "Alla Giustizia",
+    "testo": [
+     "Nell’aprile del 2013 passò a un altro ministero, con il governo Letta, e vi restò fino al 22 febbraio 2014. L’anno dopo raccontò la sua storia nel libro “Una vita bellissima”."
+    ]
+   }
+  ]
  },
  {
   "id": "kyenge",
@@ -13066,7 +13234,7 @@
    "Senatrice"
   ],
   "sintesi": "Prima donna presidente del Senato, eletta il 24 marzo 2018.",
-  "biografia": "Avvocata a Padova, laureata in Giurisprudenza a Ferrara e in Diritto canonico alla Lateranense. Entrò in Senato con Forza Italia nel 1994 e guidò subito la commissione Sanità. Fu sottosegretaria alla Salute dal 2004 al 2006 e alla Giustizia dal 2008 al 2011. Nel 2014 il Parlamento la elesse al Consiglio superiore della magistratura. Il 24 marzo 2018 ebbe 240 voti su 319 per la presidenza del Senato, che tenne fino all’ottobre 2022. In aprile il Quirinale le affidò un mandato esplorativo per formare un governo: durò due giorni e non trovò una maggioranza. Dal 2022 è ministra per le Riforme istituzionali.",
+  "biografia": "Laureata in Giurisprudenza a Ferrara e in Diritto canonico alla Lateranense, fece l’avvocata a Padova. Insegnò Diritto canonico ed ecclesiastico all’università.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-casellati",
@@ -13074,11 +13242,38 @@
    "gov-berl3",
    "gov-berl4",
    "gov-meloni",
-   "senato-32"
+   "senato-32",
+   "gov-casellati-cv"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Forza Italia, Popolo della Libertà, poi di nuovo Forza Italia"
+  "gruppo": "Forza Italia, Popolo della Libertà, poi di nuovo Forza Italia",
+  "capitoli": [
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Fu eletta con Forza Italia nel 1994 e guidò subito la commissione Sanità. L’anno dopo andò a Pechino con la delegazione del Parlamento alla conferenza mondiale delle donne."
+    ]
+   },
+   {
+    "titolo": "Due ministeri e i magistrati",
+    "testo": [
+     "Fu sottosegretaria alla Salute dal 2004 al 2006 e alla Giustizia dal 2008 al 2011. Nel settembre 2014 il Parlamento la elesse al Consiglio superiore della magistratura."
+    ]
+   },
+   {
+    "titolo": "La presidenza",
+    "testo": [
+     "Il 24 marzo 2018 ebbe 240 voti su 319 e diventò presidente del Senato. In aprile il Quirinale le affidò un mandato esplorativo per formare un governo: durò due giorni e non trovò una maggioranza. Rimase in carica fino all’ottobre 2022."
+    ]
+   },
+   {
+    "titolo": "Le riforme",
+    "testo": [
+     "Dal 22 ottobre 2022 è ministra per le Riforme istituzionali."
+    ]
+   }
+  ]
  },
  {
   "id": "calderone",
@@ -46600,7 +46795,7 @@
    "Governo"
   ],
   "sintesi": "Insegnante, volle libri di scuola capaci di raccontare donne e uomini alla pari.",
-  "biografia": "Insegnò italiano, latino e storia nei licei di Torino fino al 1994. Fu vicepresidente del Cidi, un’associazione di insegnanti, e responsabile della scuola per il Partito repubblicano. Dal 1989 al 1993 fu segretaria nazionale della Uil scuola. Fu sottosegretaria nel governo Dini. Nel settembre 1995 andò a Pechino per la conferenza mondiale delle donne: secondo un suo profilo guidava la delegazione italiana. Dal 1997 al 2016 lavorò con gli editori. Coordinò “Polite”, un progetto europeo sulle pari opportunità nei libri di testo.",
+  "biografia": "Laureata in Lettere, insegnò italiano, latino e storia nei licei di Torino fino al 1994.",
   "nota": "Negli elenchi ufficiali compare come Eteldreda. Il “Giornale della Libreria” l’ha ricordata il 5 settembre 2025: la data di morte non è indicata.",
   "fonti": [
    "gdl-porzio",
@@ -46609,7 +46804,28 @@
    "gov-dini"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dalla cattedra al sindacato",
+    "testo": [
+     "Fu vicepresidente del Cidi, un’associazione di insegnanti, e responsabile della scuola per il Partito repubblicano. Dal 1989 al 1993 fu segretaria nazionale della Uil scuola. Diresse la rivista “Rassegna dell’istruzione”."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu sottosegretaria alla Pubblica istruzione con il governo Dini. Nel settembre 1995 andò a Pechino per la conferenza mondiale delle donne: secondo un suo profilo guidava la delegazione italiana."
+    ]
+   },
+   {
+    "titolo": "I libri di scuola",
+    "testo": [
+     "Dal 1997 al 2016 lavorò con l’associazione degli editori. Tra il 1999 e il 2000 coordinò “Polite”, un progetto europeo sulle pari opportunità nei libri di testo.",
+     "Notava nella cultura e nella lingua la voglia di nascondere le differenze tra donne e uomini dietro una finta neutralità. Il progetto produsse una guida per chi scrive i manuali, tradotta in quattro lingue."
+    ]
+   }
+  ]
  },
  {
   "id": "rinaldi-rosa",
