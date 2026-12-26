@@ -3696,7 +3696,7 @@
   "battaglia": "Simonetta",
   "gruppo": "Partito d’Azione, poi Partito Socialista Italiano",
   "sintesi": "Falsificava documenti a Marsiglia, attraversava le linee del fronte. Fu scrittrice e tradusse Hikmet.",
-  "biografia": "Si chiamava Gioconda Salvadori. Gli squadristi picchiarono il padre, nel 1924, e la famiglia si rifugiò in Svizzera. Studiò filosofia a Heidelberg finché il nazismo non la fece andare via. Con Emilio Lussu aiutò gli antifascisti a lasciare la Francia occupata. Rientrò in Italia nel 1943 e per il Comitato di liberazione attraversò le linee e raggiunse il Sud. Nel 1946 fu capolista a Porto San Giorgio; nel 1948 entrò nella direzione del Partito Socialista, responsabile delle donne. Contribuì a fondare l’Unione Donne Italiane, da cui si allontanò nel 1953. Raccontò la clandestinità in “Fronti e frontiere”.",
+  "biografia": "Si chiamava Gioconda Salvadori. Nel 1924 gli squadristi picchiarono il padre e la famiglia si rifugiò in Svizzera. Aveva dodici anni.",
   "nota": "Il catalogo dell’ANPI stampa per la morte il 1948: è un refuso, le altre due fonti indicano il 1998. La medaglia è del 1961 per il catalogo e del 1966 per l’Enciclopedia delle donne. Anche l’anno di «Fronti e frontiere» cambia: 1944 o 1946.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3708,7 +3708,35 @@
    "anpi-lussu",
    "edd-lussu"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’esilio",
+    "testo": [
+     "Studiò filosofia a Heidelberg, finché l’arrivo del nazismo la spinse ad andarsene. Entrò in contatto con Giustizia e Libertà e conobbe Emilio Lussu. Nel 1940, quando i tedeschi occuparono Parigi, scesero a Marsiglia. Aiutavano gli antifascisti a imbarcarsi e Joyce imparò a falsificare i documenti.",
+     "Passarono i Pirenei a piedi e arrivarono a Lisbona, poi in Inghilterra. Nel marzo del 1943, dopo aver portato due persone oltre il confine svizzero, fu fermata dalla Gestapo. Parlava tedesco e riuscì a farsi lasciare andare."
+    ]
+   },
+   {
+    "titolo": "Simonetta",
+    "testo": [
+     "Rientrò in Italia dopo il 25 luglio 1943. Con Roma occupata, il Comitato di liberazione le affidò una missione: attraversare le linee e raggiungere il Sud. Il suo nome di battaglia era “Simonetta”.",
+     "Per la medaglia pretese una cerimonia come quella riservata agli uomini. Ci andò con un vestito rosso."
+    ]
+   },
+   {
+    "titolo": "La politica",
+    "testo": [
+     "Nel 1946 fu capolista del Partito d’Azione a Porto San Giorgio. Due anni dopo entrò nella direzione del Partito Socialista, responsabile delle donne. Contribuì a fondare l’Unione Donne Italiane, da cui si allontanò nel 1953."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Raccontò la clandestinità in “Fronti e frontiere”. Fece conoscere in Italia poeti come Nazim Hikmet e Agostinho Neto. Per anni andò nelle scuole a parlare con i ragazzi."
+    ]
+   }
+  ]
  },
  {
   "id": "macellari",
@@ -3771,7 +3799,7 @@
   "battaglia": "Rosa",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Entrò nei GAP a 18 anni. Arrestata, si finse malata e scappò dall’ospedale.",
-  "biografia": "La madre, Bastianina Martini, fu designata alla Consulta nazionale. Marisa cominciò da liceale a portare biglietti per la rete antifascista. Dopo l’armistizio fece la staffetta per il comando militare della Resistenza, poi chiese di combattere. Il 23 marzo 1944, durante l’azione di via Rasella, era di copertura, armata, nei dintorni. Fu arrestata poco dopo con Pasquale Balsamo ed Ernesto Borghesi. Due commissari in contatto con la Resistenza li fecero passare per rapinatori. Dal San Camillo evase con l’aiuto di alcuni medici. Fu poi giornalista a “Paese Sera” e a “l’Unità”, inviata in Asia, a Praga e in Africa, e dal 1977 diresse il “Giornale dei genitori”.",
+  "biografia": "Crebbe a Roma, in una famiglia di origine sarda. Nel 1938 non trovò più a scuola la professoressa di inglese: era ebrea e l’avevano mandata via.",
   "nota": "Il catalogo dell’ANPI data per errore al 1943 l’azione di via Rasella.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3783,7 +3811,28 @@
    "anpi-musu",
    "vv-musu"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I calzini",
+    "testo": [
+     "Al liceo Mamiani cominciò a portare biglietti per la rete antifascista. Dopo l’armistizio fece la staffetta per il comando militare della Resistenza, poi chiese di combattere. Giorgio Amendola le disse che avrebbe fatto meglio a rammendare i calzini al fidanzato. Entrò nei GAP lo stesso, con il nome di “Rosa”."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "Il 23 marzo 1944, durante l’azione di via Rasella, era di copertura, armata, nei dintorni. Fu arrestata poco dopo con Pasquale Balsamo ed Ernesto Borghesi. Due commissari in contatto con la Resistenza li fecero passare per rapinatori. Marisa si finse malata, fu portata al San Camillo e scappò con l’aiuto di alcuni medici."
+    ]
+   },
+   {
+    "titolo": "La giornalista",
+    "testo": [
+     "Per mesi, dopo la Liberazione, continuò a tenere la rivoltella nella borsetta. Lavorò per il Partito Comunista e poi per “Paese Sera” e “l’Unità”. Fu inviata in Cina, in Vietnam, a Praga, in Mozambico e in Palestina.",
+     "Dal 1977 diresse il “Giornale dei genitori”, fondato da Ada Gobetti. Raccontò la sua vita nel libro “La ragazza di via Orazio”."
+    ]
+   }
+  ]
  },
  {
   "id": "ottobrini",
@@ -3797,7 +3846,7 @@
   "formazione": "GAP “Antonio Gramsci”",
   "battaglia": "Maria, Leda",
   "sintesi": "Il ministro le chiese di quale decorato fosse la vedova. La decorata era lei.",
-  "biografia": "Crebbe a Mulhouse, in Alsazia, tra minatori e operai, parlando francese e tedesco. Parenti di origine ebraica furono deportati e uccisi. Nel 1940 la famiglia rientrò a Roma, nella borgata di Primavalle, e lei trovò lavoro al Ministero del Tesoro. Tre anni dopo conobbe Mario Fiorentini, che poi sposò, e con lui formò il GAP “Antonio Gramsci”. Il tedesco le serviva per raccogliere informazioni nei locali e per strada. Nel maggio del 1944 fu mandata nella zona di Tivoli a tenere i contatti con il comando. Dopo la guerra tornò al suo impiego. Ricevette la medaglia nel 1953.",
+  "biografia": "Nacque a Roma, ma a cinque mesi era già in Alsazia. Crebbe a Mulhouse tra minatori e operai, parlando francese e tedesco. Il padre era carpentiere.",
   "nota": "La biografia sul sito dell’ANPI include via Rasella fra le sue azioni. Il catalogo precisa che fu tra chi la preparò, senza parteciparvi direttamente.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3810,7 +3859,34 @@
    "anpiroma-ottobrini",
    "bol-ottobrini"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Da Mulhouse a Primavalle",
+    "testo": [
+     "Frequentò anche un doposcuola ebraico. Alcuni parenti di origine ebraica furono deportati e uccisi. Nel 1940 la famiglia, con nove figli, rientrò a Roma, nella borgata di Primavalle. Lucia trovò lavoro al Ministero del Tesoro."
+    ]
+   },
+   {
+    "titolo": "Maria",
+    "testo": [
+     "Nel gennaio del 1943 conobbe Mario Fiorentini, studente. In ottobre formarono insieme il GAP “Antonio Gramsci”. Capiva il tedesco e lo usava per raccogliere informazioni nei locali e per strada. Partecipò a diverse azioni armate.",
+     "Molti anni dopo ne parlò così: “Ma ero io quella che sparava a sangue freddo?”."
+    ]
+   },
+   {
+    "titolo": "A piedi fino a Roma",
+    "testo": [
+     "Nel maggio del 1944 fu mandata con Mario nella zona di Tivoli. Teneva i contatti con il comando: camminava da sola fino a Roma, sotto i bombardamenti, a volte con un carico di armi. Una volta arrivò con i piedi sanguinanti. Antonello Trombadori prese un catino d’acqua, glieli lavò e la medicò."
+    ]
+   },
+   {
+    "titolo": "La vedova",
+    "testo": [
+     "Finita la guerra sposò Mario e tornò al suo impiego. Nel 1953 andò a ritirare la medaglia. Il ministro Taviani le chiese di quale decorato fosse la vedova. Rispose che la decorata era lei."
+    ]
+   }
+  ]
  },
  {
   "id": "picech",
@@ -3935,7 +4011,7 @@
   "battaglia": "Piera",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Gappista a 19 anni, poi giornalista a Londra, in Cina, in Vietnam e in Tibet.",
-  "biografia": "Alla morte del padre, nel 1940, anticipò la maturità e andò a lavorare. Nell’estate del 1943 era davanti a Regina Coeli a chiedere la liberazione dei detenuti politici. L’8 novembre entrò nei GAP centrali e partecipò a diverse azioni contro gli occupanti. Arrestata il 30 gennaio 1944, fu tenuta una settimana in via Tasso e rilasciata. Sposò il suo comandante, Franco Calamandrei, pochi giorni dopo la liberazione di Roma. Dal 1953 visse in Cina. Fu in Vietnam durante la guerra contro i francesi e fu tra i primi a scrivere del Tibet per i lettori italiani. Nel 1996 fu chiamata a testimoniare al processo contro Erich Priebke.",
+  "biografia": "Era figlia di un medico militare. Quando il padre morì, nel 1940, anticipò la maturità e andò a lavorare alla Cassa malattia.",
   "nota": "Il Dizionario Biografico data la morte al 20 febbraio 2000, il catalogo dell’ANPI al 21.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3946,7 +4022,34 @@
    "anpi-decorate",
    "dbi-regard"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Piera",
+    "testo": [
+     "Nell’estate del 1943 era davanti a Regina Coeli, con altre ragazze, a chiedere la liberazione dei detenuti politici. L’8 novembre entrò nei GAP centrali con il nome di “Piera”. Tra dicembre e gennaio partecipò a diverse azioni armate, anche contro il tribunale di guerra tedesco in via Veneto."
+    ]
+   },
+   {
+    "titolo": "Via Tasso",
+    "testo": [
+     "Il 30 gennaio 1944 andò con una compagna a ritirare una partita di chiodi a tre punte, quelli che bucavano le gomme dei camion. La arrestarono. In via Tasso la interrogarono e vide torturare altri prigionieri. Dopo una settimana la rilasciarono, per mancanza di prove.",
+     "Il 13 giugno, appena liberata Roma, sposò in Campidoglio il suo comandante, Franco Calamandrei."
+    ]
+   },
+   {
+    "titolo": "La Cina e il Tibet",
+    "testo": [
+     "Fece la giornalista a Milano e a Londra. Nel 1953 si trasferì in Cina. L’anno dopo era in Vietnam, durante la guerra contro i francesi, e conobbe Ho Chi Minh. Nel 1955 visitò il Tibet e ne scrisse con il marito uno dei primi reportage pubblicati in Italia."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Dal 1957 lavorò di nuovo all’INAM. Negli anni Ottanta riprese a scrivere e collaborò con il museo di via Tasso. Nel 1996 fu chiamata a testimoniare al processo contro Erich Priebke."
+    ]
+   }
+  ]
  },
  {
   "id": "sabbi",
@@ -8292,7 +8395,7 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "Abitava dentro Regina Coeli e da lì fece evadere Pertini e Saragat.",
-  "biografia": "Il marito, Alfredo Monaco, era il medico del carcere e avevano casa in via della Lungara. Quell’appartamento diventò un rifugio per partigiani feriti e un luogo di riunione delle Matteotti. Il 24 gennaio 1944 servivano ordini di scarcerazione per sette detenuti politici: lei imitò sui moduli la firma del generale. Mancava la conferma della Questura. Con l’avvocato Filippo Lupis entrò in una caserma di polizia, si fecero passare per funzionari e telefonarono al carcere. I sette uscirono prima del coprifuoco. Pertini e Saragat, futuri presidenti della Repubblica, passarono qualche giorno a casa sua. Il 16 ottobre 1943 aveva portato via dal rastrellamento del Ghetto una bambina ebrea, Gertrude, e la tenne con sé fino alla Liberazione.",
+  "biografia": "Il marito, Alfredo Monaco, era il medico di Regina Coeli. Abitavano dentro il carcere, in via della Lungara 28.",
   "nota": "Sulla telefonata le fonti differiscono: l’ANPI nazionale la attribuisce a lei, che si finse impiegata della Questura; quella di Roma a Lupis, accompagnato da lei.",
   "fonti": [
    "anpi-decorate",
@@ -8300,7 +8403,33 @@
    "care-evasione"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Una casa nel carcere",
+    "testo": [
+     "Dopo l’8 settembre 1943 Marcella trasportò armi e materiali di propaganda. L’appartamento diventò un rifugio per partigiani feriti e un luogo di riunione delle Brigate Matteotti. Il 16 ottobre, durante il rastrellamento del Ghetto, un padre le affidò la figlia dal camion su cui lo portavano via. La bambina si chiamava Gertrude. La tenne con sé fino alla Liberazione."
+    ]
+   },
+   {
+    "titolo": "La firma del generale",
+    "testo": [
+     "Tra i detenuti c’erano Sandro Pertini e Giuseppe Saragat. Alcuni compagni procurarono timbri e moduli del Tribunale militare. Marcella imitò sugli ordini di scarcerazione la firma del generale. I detenuti da far uscire erano sette."
+    ]
+   },
+   {
+    "titolo": "La telefonata",
+    "testo": [
+     "Il 24 gennaio 1944 mancava solo la conferma della Questura. Con l’avvocato Filippo Lupis cercò un telefono per tutto il centro. Entrarono in una caserma di polizia, si fecero passare per funzionari e chiamarono il carcere. I sette uscirono prima del coprifuoco. Pertini e Saragat, futuri presidenti della Repubblica, passarono dalla casa dei Monaco."
+    ]
+   },
+   {
+    "titolo": "In clandestinità",
+    "testo": [
+     "Più tardi nascose Giuseppe Gracceva, comandante delle Matteotti, ferito gravemente. Le SS circondarono la casa e lei riuscì a salvarlo. Dovette nascondersi a sua volta. Ritrovò il marito e i due figli quando Roma fu libera. La madre di Gertrude tornò a prendere la bambina, e Marcella non ne seppe più nulla."
+    ]
+   }
+  ]
  },
  {
   "id": "meneghin",
@@ -39725,7 +39854,7 @@
   "attiva": "Roma",
   "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
   "sintesi": "Ospitò in casa le riunioni dei carabinieri clandestini e fece da collegamento tra loro.",
-  "biografia": "Era moglie di Romeo Rodriguez Pereira, tenente dei carabinieri. Dopo il 7 ottobre 1943 il marito riorganizzò a Roma i militari sbandati e lei tenne i contatti con i sottufficiali. In casa sua il gruppo trovava viveri, denaro e vestiti. Lui fu arrestato il 10 dicembre. Con Rina Innocenti, moglie del tenente Fontana, lei raccolse denaro e gioielli per corrompere un sottufficiale tedesco di guardia. Era un inganno: il 24 febbraio 1944 le due donne furono arrestate e chiuse a Regina Coeli. Interrogata, non fece nomi. Il marito fu ucciso alle Fosse Ardeatine il 24 marzo. Libera dal 4 aprile, riprese ad aiutare i carabinieri clandestini.",
+  "biografia": "Nel 1940 aveva sposato Romeo Rodriguez Pereira, tenente dei carabinieri.",
   "nota": "La motivazione riportata dal catalogo ANPI è diversa da quella stampata nel Bollettino ufficiale del 1955, uguale a quella di Rina Innocenti.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39738,7 +39867,28 @@
    "part-duce-2",
    "bol-duce-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La casa aperta",
+    "testo": [
+     "Il 7 ottobre 1943 i tedeschi deportarono i carabinieri di Roma. Romeo si buttò giù dal treno durante una sosta e tornò in città, dove cominciò a riorganizzare i militari sbandati. Marcella teneva i contatti con i sottufficiali. In casa sua trovavano viveri, denaro e vestiti."
+    ]
+   },
+   {
+    "titolo": "L’inganno",
+    "testo": [
+     "Lui fu arrestato il 10 dicembre, insieme al tenente Genserico Fontana. Marcella e Rina Innocenti, la moglie di Fontana, misero insieme centomila lire e i gioielli per corrompere un sottufficiale tedesco di guardia. Era una trappola. Il 24 febbraio 1944, al momento dello scambio, le due donne furono arrestate."
+    ]
+   },
+   {
+    "titolo": "Il 24 marzo",
+    "testo": [
+     "Rimase in isolamento a Regina Coeli. Interrogata e minacciata, non fece nomi. Il 24 marzo vide Romeo passare davanti alla sua cella: lo portavano alle Fosse Ardeatine.",
+     "Tornò libera il 4 aprile. Riprese ad aiutare i carabinieri clandestini, fino alla liberazione della città."
+    ]
+   }
+  ]
  },
  {
   "id": "ghini",
@@ -39776,7 +39926,7 @@
   "attiva": "Roma",
   "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
   "sintesi": "Staffetta dei carabinieri clandestini a Roma, trovava per loro cibo, soldi e abiti civili.",
-  "biografia": "Suo marito, il tenente dei carabinieri Genserico Fontana, sfuggì alla deportazione del 7 ottobre 1943 e passò alla clandestinità. Lei fece la staffetta tra lui e i sottufficiali del gruppo, che si riuniva in casa loro. Dopo l’arresto del marito, il 10 dicembre, cercò con Marcella Duce di comprare la fuga dei due ufficiali da un sottufficiale tedesco. Il 24 febbraio 1944, al momento della consegna, le due donne furono arrestate e messe in isolamento a Regina Coeli. Minacciata negli interrogatori, non parlò. Fontana fu ucciso alle Fosse Ardeatine il 24 marzo. Lei uscì il 4 aprile e continuò a lavorare per il Fronte.",
+  "biografia": "Era la moglie di Genserico Fontana, tenente dei carabinieri a Roma. Il 7 ottobre 1943 lui sfuggì alla deportazione saltando da una finestra della caserma.",
   "nota": "Il catalogo ANPI la dice nata a Vicchio, il Bollettino ufficiale del 1956 la indica “da Roma”, classe 1920. Le fonti non danno la data di morte.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39789,7 +39939,28 @@
    "part-duce",
    "part-duce-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le riunioni",
+    "testo": [
+     "Fontana passò alla clandestinità e Rina fece la staffetta tra lui e i sottufficiali. Il gruppo si riuniva in casa loro. Lei procurava cibo, soldi e abiti civili."
+    ]
+   },
+   {
+    "titolo": "Regina Coeli",
+    "testo": [
+     "Il 10 dicembre il marito fu arrestato. Rina cercò Marcella Duce, moglie di un altro ufficiale prigioniero, e insieme tentarono di comprare la fuga dei due uomini. Il 24 febbraio 1944 furono scoperte e messe in isolamento. Minacciata negli interrogatori, Rina non parlò.",
+     "Rivide Genserico un’ultima volta il 24 marzo, dalla cella, mentre lo portavano alle Fosse Ardeatine."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "La liberarono il 4 aprile. Continuò a lavorare per il Fronte clandestino fino all’arrivo degli Alleati."
+    ]
+   }
+  ]
  },
  {
   "id": "marx",
@@ -39802,7 +39973,7 @@
   "attiva": "Roma",
   "formazione": "Fronte militare clandestino, Centro X",
   "sintesi": "Berlinese, a Roma raccolse notizie per il “Bollettino Giallo”, foglio clandestino della Resistenza.",
-  "biografia": "Nata a Berlino in una famiglia ebraica, laureata in scienze sociali, viveva e lavorava a Roma. Le leggi razziali del 1938 la misero tra gli ebrei stranieri obbligati a lasciare l’Italia. Nel giugno 1940 le fu vietato di lavorare e un mese dopo la Questura ne perse le tracce. Dal settembre 1943 fu informatrice del Centro X e redattrice del “Bollettino Giallo”, che diffondeva notizie militari e politiche. Ricercata, sfuggì alla cattura e continuò fino al 4 giugno 1944. Nel dopoguerra fu giornalista e segretaria di redazione dell’“Espresso” fin dagli inizi.",
+  "biografia": "Era nata a Berlino in una famiglia ebraica. Laureata in scienze sociali, parlava quattro lingue e lavorava a Roma.",
   "nota": "Il Bollettino ufficiale conferma nascita, attività a Roma e medaglia; le notizie sul lavoro e sul “Bollettino Giallo” vengono dal solo catalogo ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39813,7 +39984,27 @@
    "anpi-decorate",
    "bol-marx"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un visto per l’America",
+    "testo": [
+     "Le leggi razziali del 1938 la misero tra gli ebrei stranieri obbligati a lasciare l’Italia. Chiese una proroga, in attesa del visto per gli Stati Uniti. Nel giugno 1940 le vietarono di lavorare. Un mese dopo la Questura perse le sue tracce."
+    ]
+   },
+   {
+    "titolo": "Il “Bollettino Giallo”",
+    "testo": [
+     "Dal settembre 1943 fu informatrice del Centro X, l’agenzia di notizie del Fronte clandestino. Scriveva per il “Bollettino Giallo”. Le informazioni arrivavano dalla radio, dai fronti di guerra e da chi riusciva ad ascoltare i tedeschi. La cercavano, ma non la presero."
+    ]
+   },
+   {
+    "titolo": "L’“Espresso”",
+    "testo": [
+     "Nel dopoguerra fece la giornalista. Fu segretaria di redazione dell’“Espresso” fin dagli inizi."
+    ]
+   }
+  ]
  },
  {
   "id": "noli",
@@ -39881,7 +40072,7 @@
   "attiva": "Roma",
   "formazione": "Collaborò con il Fronte militare clandestino",
   "sintesi": "Mise il suo palazzo sul Quirinale a disposizione della Resistenza monarchica romana.",
-  "biografia": "Nata Medici del Vascello, dal 1940 era proprietaria di Palazzo Rospigliosi Pallavicini, sul colle del Quirinale. Durante l’occupazione tedesca di Roma il palazzo diventò un centro della Resistenza monarchica. Lei collaborò con il colonnello Giuseppe Cordero Lanza di Montezemolo, capo del Fronte militare clandestino, e fece da tramite tra i partigiani monarchici e gli Alleati. I tedeschi cercarono di catturarla: riuscì a sottrarsi e continuò le missioni fino alla liberazione della città, il 4 giugno 1944. La medaglia di bronzo fu pubblicata nel 1956.",
+  "biografia": "Nacque a Genova, nella famiglia dei Medici del Vascello. Nel 1939 sposò Guglielmo Pallavicini, pilota dell’Aeronautica.",
   "nota": "Il catalogo ANPI scrive “alla memoria”, ma nel Bollettino ufficiale del 1956 la dicitura non compare e lei morì nel 2004. Nel Bollettino è indicata come Pallavicino Evelina nata Medici del Vascello.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39894,7 +40085,28 @@
    "part-pallavicini-2",
    "bol-pallavicini-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il palazzo",
+    "testo": [
+     "Il 1º agosto 1940 l’aereo del marito fu abbattuto nel Mediterraneo. Elvina aspettava una bambina. Ereditò Palazzo Rospigliosi Pallavicini, sul colle del Quirinale."
+    ]
+   },
+   {
+    "titolo": "La Resistenza monarchica",
+    "testo": [
+     "Con Roma occupata, il palazzo diventò uno dei centri della Resistenza monarchica. Lei collaborò con il colonnello Giuseppe Cordero Lanza di Montezemolo, capo del Fronte militare clandestino, poi ucciso alle Fosse Ardeatine. Faceva da tramite tra i partigiani monarchici e gli Alleati.",
+     "I tedeschi cercarono di catturarla. Riuscì a sottrarsi e continuò le missioni fino al 4 giugno 1944."
+    ]
+   },
+   {
+    "titolo": "Dopo la guerra",
+    "testo": [
+     "La medaglia di bronzo fu pubblicata nel 1956. Una malattia la costrinse per molti anni su una sedia a rotelle. Morì nel 2004."
+    ]
+   }
+  ]
  },
  {
   "id": "pezzoli",
@@ -40006,7 +40218,7 @@
   "attiva": "Roma",
   "formazione": "Fronte clandestino di resistenza, Brigata Matteotti, Gruppo Vassalli",
   "sintesi": "Fece parte di un gruppo che segnalava via radio al governo del Sud i movimenti delle truppe tedesche.",
-  "biografia": "Dal settembre 1943 lavorò a Roma nel gruppo clandestino guidato dal marito, il capitano Fabrizio Vassalli. Il gruppo raccoglieva dati sul traffico di truppe e mezzi tedeschi, che via radio arrivavano al governo del Sud. Il marito fu arrestato il 13 marzo 1944; anche lei fu presa e interrogata, e non rivelò nulla. Il tribunale tedesco li processò il 27 aprile e condannò a morte tutto il gruppo per spionaggio. Il 24 maggio Vassalli e gli altri uomini furono fucilati a Forte Bravetta. Lei, Bice Bertini e Iolanda Gatti furono risparmiate.",
+  "biografia": "Con il marito, il capitano Fabrizio Vassalli, lavorò a Roma in un gruppo clandestino del Fronte militare.",
   "nota": "Il catalogo ANPI chiama il marito Bruno Vassalli, l’ANFIM Fabrizio. Per il catalogo furono arrestati tutti insieme il 13 marzo in via Margutta; per l’ANFIM lui fu preso in via del Babuino e lei più tardi; il Museo storico della Liberazione data l’arresto del gruppo al 13 gennaio. Il Bollettino ufficiale la dice graziata, il catalogo salvata dall’arrivo degli Alleati. Le fonti che abbiamo letto non dicono quando morì.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40019,7 +40231,27 @@
    "bol-vittucci-2",
    "part-vittucci-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le informazioni",
+    "testo": [
+     "Il gruppo raccoglieva dati sui movimenti di truppe e mezzi tedeschi. Le informazioni passavano di mano in mano e arrivavano via radio al governo del Sud."
+    ]
+   },
+   {
+    "titolo": "Il processo",
+    "testo": [
+     "Vassalli fu arrestato il 13 marzo 1944. Anche Amelia fu presa e interrogata, e non rivelò nulla. Il 27 aprile il tribunale tedesco processò sette persone per spionaggio. Tre erano donne: lei, Bice Bertini e Iolanda Gatti. Furono tutti condannati a morte."
+    ]
+   },
+   {
+    "titolo": "Forte Bravetta",
+    "testo": [
+     "Il 24 maggio Vassalli e gli altri uomini del gruppo furono fucilati a Forte Bravetta. Le tre donne si salvarono. Undici giorni dopo gli Alleati entrarono a Roma."
+    ]
+   }
+  ]
  },
  {
   "id": "del-rio",
@@ -40110,7 +40342,7 @@
   "attiva": "Roma, rione Salario",
   "formazione": "GAP di Roma",
   "sintesi": "Studentessa di medicina, fu detenuta in via Tasso e poi alle Mantellate, fino alla liberazione di Roma.",
-  "biografia": "Era al secondo anno di medicina alla Sapienza quando Roma fu occupata. Fece la staffetta nel rione Salario, dove trasportava armi e stampa clandestina, e lavorò per il servizio informazioni del Partito comunista, diretto da Luciano Lusana. Il 28 gennaio 1944 un uomo che si diceva collaboratore di Lusana le chiese notizie di Pietro Amendola. Lei capì la trappola e avvertì i genitori, che nascondevano alcuni giovani ricercati. Fu arrestata e chiusa per un mese in via Tasso. Minacciata di fucilazione, non parlò. Il 25 febbraio passò alle Mantellate, il reparto femminile di Regina Coeli, e ne uscì il 4 giugno. Dopo la guerra si laureò in medicina e si specializzò in neuropsichiatria.",
+  "biografia": "I genitori erano antifascisti. Quando Roma fu occupata, Carla era al secondo anno di medicina alla Sapienza.",
   "nota": "Gli studi, la specializzazione e l’anno di morte si leggono solo nel catalogo ANPI, che la dice anche prima donna specializzata in neuropsichiatria: non c’è una seconda conferma.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40122,7 +40354,33 @@
    "bol-angelini",
    "part-cannarsa"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il servizio informazioni",
+    "testo": [
+     "Fece la staffetta nel rione Salario e trasportò armi e stampa clandestina. Lavorò per il servizio informazioni del Partito comunista, diretto da Luciano Lusana. Il gruppo segnalava agli Alleati dove si trovavano i comandi tedeschi."
+    ]
+   },
+   {
+    "titolo": "La trappola",
+    "testo": [
+     "Il 28 gennaio 1944 un uomo le chiese notizie di Pietro Amendola. Diceva di lavorare con Lusana. Carla capì che mentiva. Fece appena in tempo ad avvertire i genitori, che nascondevano alcuni giovani ricercati, poi la arrestarono."
+    ]
+   },
+   {
+    "titolo": "La cella",
+    "testo": [
+     "Rimase un mese in via Tasso. Con lei c’era Maria Teresa Regard. La minacciarono di fucilazione e non parlò. Il 25 febbraio passò alle Mantellate, il reparto femminile di Regina Coeli. Ne uscì il 4 giugno, con Roma libera."
+    ]
+   },
+   {
+    "titolo": "Medico",
+    "testo": [
+     "Riprese gli studi, si laureò in medicina e si specializzò in neuropsichiatria."
+    ]
+   }
+  ]
  },
  {
   "id": "boetto-testori",
@@ -40377,7 +40635,7 @@
   "attiva": "Roma",
   "formazione": "Fronte clandestino di resistenza dei carabinieri, Banda Caruso",
   "sintesi": "Di notte stampava documenti falsi nella tipografia del padre, in via Capo d’Africa 54.",
-  "biografia": "Dopo la deportazione dei carabinieri romani, il 7 ottobre 1943, aiutò quelli sfuggiti alla cattura: trovava rifugi, vestiti e armi. Il marito, il capitano Carmelo Blundo, era nella Banda Caruso, l’organizzazione clandestina dei carabinieri. Lei stampava documenti falsi. Il 27 ottobre le SS entrarono in casa sua, trovarono armi e due carabinieri nascosti e rimasero due giorni. Subì interrogatori, minacce e maltrattamenti, ma riuscì ad avvertire il marito di non tornare. Le ordinarono di presentarsi in via Tasso: fuggì, si nascose in un convento e poi da amici, e riprese il lavoro. Nella notte del 1º giugno 1944 stampò con il padre duemila tesserini di riconoscimento.",
+  "biografia": "Il padre aveva una tipografia in via Capo d’Africa, a Roma. Il marito, Carmelo Blundo, era capitano dei carabinieri.",
   "nota": "Il catalogo ANPI scrive che la medaglia è alla memoria; il Bollettino del 1952 non lo dice. Il racconto della tipografia e della perquisizione viene dal catalogo ANPI, il Bollettino conferma la cellula clandestina, gli interrogatori e la fuga. Le fonti che abbiamo letto non dicono quando morì.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40388,7 +40646,28 @@
    "anpi-decorate",
    "bol-massucci-blundo"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La tipografia di notte",
+    "testo": [
+     "Dopo la deportazione dei carabinieri romani, il 7 ottobre 1943, aiutò quelli sfuggiti alla cattura. Trovava rifugi, vestiti e armi. Di notte si chiudeva nella tipografia e stampava documenti falsi."
+    ]
+   },
+   {
+    "titolo": "Due giorni con le SS",
+    "testo": [
+     "Il 27 ottobre le SS entrarono in casa. Cercavano il marito. Valeria disse di non sapere nulla, ma trovarono le armi e due carabinieri nascosti. Rimasero due giorni e due notti. A ogni squillo di campanello la portavano ad aprire, e chi arrivava era arrestato. Riuscì lo stesso ad avvertire il marito di non tornare.",
+     "Prima di andarsene le ordinarono di presentarsi in via Tasso. Fuggì con la figlia di pochi mesi, in un convento e poi da amici."
+    ]
+   },
+   {
+    "titolo": "Duemila tesserini",
+    "testo": [
+     "Continuò a lavorare per la Banda Caruso, l’organizzazione clandestina dei carabinieri. La notte del 1º giugno 1944 gli Alleati erano alle porte. Servivano duemila tesserini di riconoscimento, a tre colori. Li stampò con il padre e li consegnò al mattino."
+    ]
+   }
+  ]
  },
  {
   "id": "novaro",
@@ -40569,7 +40848,7 @@
   "nataIn": "Toscana",
   "attiva": "Roma",
   "sintesi": "Fermò sulla porta di casa, a Roma, gli uomini che cercavano suo figlio.",
-  "biografia": "Nata Tiberi, si trasferì a Roma dopo il matrimonio. Era casalinga e abitava in viale delle Milizie 72. La mattina del 7 ottobre 1943 militi fascisti e uomini della Polizia dell’Africa italiana perquisirono le case della zona, in cerca di chi si sottraeva al lavoro obbligatorio. Rosa Guarnieri si oppose all’ingresso nel suo appartamento. Il figlio, nascosto in un armadio, ebbe così il tempo di scappare con altri giovani che aveva con sé. Lei fu uccisa con un colpo d’arma da fuoco. Nel dopoguerra Roma le intitolò la via che portava il nome di Rosa Maltoni Mussolini. Anche Castel del Piano le dedicò una piazza.",
+  "biografia": "Nata Tiberi a Castel del Piano, in Toscana, si trasferì a Roma dopo il matrimonio. Era casalinga e abitava in viale delle Milizie 72.",
   "nota": "La data di nascita non è indicata dalle fonti lette. Il catalogo ANPI parla di medaglia d’oro al merito civile, l’Atlante delle stragi di medaglia d’oro al valor civile, attribuita il 3 gennaio 1947. La motivazione parla di più colpi di pistola e di moschetto, le due ricostruzioni di un solo colpo di moschetto.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40581,7 +40860,27 @@
    "part-guarnieri-calo-carducci",
    "part-guarnieri-calo-carducci-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il figlio nell’armadio",
+    "testo": [
+     "Nell’ottobre del 1943 molti giovani si nascondevano per non essere mandati a lavorare per i tedeschi. Rosa ne aveva alcuni in casa: il figlio e i suoi amici."
+    ]
+   },
+   {
+    "titolo": "Sulla porta",
+    "testo": [
+     "La mattina del 7 ottobre militi fascisti e uomini della Polizia dell’Africa italiana bussarono alla sua porta. Qualcuno aveva fatto la spia. Rosa si mise davanti all’ingresso e non li lasciò passare. Il figlio, nascosto in un armadio, ebbe il tempo di scappare con gli altri. Lei fu uccisa con un colpo d’arma da fuoco."
+    ]
+   },
+   {
+    "titolo": "Il nome della via",
+    "testo": [
+     "Nel dopoguerra Roma le intitolò la strada che portava il nome di Rosa Maltoni, la madre di Mussolini. Le fu dedicato anche un francobollo da due lire. A Castel del Piano una piazza la ricorda."
+    ]
+   }
+  ]
  },
  {
   "id": "bertini",
@@ -40935,7 +41234,7 @@
   "attiva": "Montecelio (oggi Guidonia Montecelio) e Roma",
   "formazione": "Banda Ferraris",
   "sintesi": "Ostetrica di Montecelio, nascose una quarantina di prigionieri alleati in fuga.",
-  "biografia": "Lasciò la Sicilia per studiare a Roma e diventò ostetrica a Montecelio. Dall’ottobre 1943 trovò nascondigli e assistenza per una quarantina di prigionieri alleati, fuggiti dai campi e dispersi nelle campagne del paese. Era in contatto con la banda di Pierino Ferraris. Nella notte del 28 gennaio 1944 le SS la arrestarono dopo una delazione e la portarono in via Tasso. Subì percosse e torture e non rivelò nulla. Mentre era in carcere la Confederazione fascista dei professionisti la sostituì, perché mancava dal servizio da oltre quindici giorni. Fu liberata con l’arrivo degli Alleati. La sezione ANPI di Guidonia Montecelio porta il suo nome.",
+  "biografia": "Lasciò la Sicilia per studiare a Roma e diventò l’ostetrica di Montecelio.",
   "nota": "Oltre il Ponte la dice detenuta in via Tasso fino al giugno 1944 e riconosciuta partigiana “isolata”. Per il catalogo ANPI passò il 27 febbraio a Regina Coeli, poi all’infermeria delle Mantellate, e apparteneva alla Banda Ferraris. I prigionieri aiutati sono 40 nella motivazione, 41 nel catalogo. Le fonti che abbiamo letto non dicono quando morì.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40948,7 +41247,28 @@
    "part-piazza-2",
    "bol-piazza-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I prigionieri nelle campagne",
+    "testo": [
+     "Durante la guerra assistette i soldati chiusi nel campo di prigionia di Montemaggiore. Dopo l’armistizio molti prigionieri alleati, fuggiti dai campi, vagavano nelle campagne. Dall’ottobre 1943 Concetta trovò nascondigli e assistenza per una quarantina di loro. Era in contatto con la banda di Pierino Ferraris."
+    ]
+   },
+   {
+    "titolo": "Assente dal servizio",
+    "testo": [
+     "Nella notte del 28 gennaio 1944, dopo una delazione, le SS la arrestarono. In via Tasso la torturarono e non rivelò nulla.",
+     "Mentre era in cella la Confederazione fascista dei professionisti la sostituì. Il motivo scritto era che mancava dal lavoro da più di quindici giorni."
+    ]
+   },
+   {
+    "titolo": "Dopo gli Alleati",
+    "testo": [
+     "Fu liberata nel giugno 1944. La sezione ANPI di Guidonia Montecelio porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "ronchi",
@@ -41273,8 +41593,8 @@
   "attiva": "Roma",
   "formazione": "Gruppo Vassalli, Fronte clandestino di resistenza – Brigata Matteotti",
   "sintesi": "Condannata a morte da un tribunale tedesco, uscì da Regina Coeli il giorno della liberazione di Roma.",
-  "biografia": "Con il marito Corrado Vinci, sergente maggiore, faceva parte del gruppo di Fabrizio Vassalli, che raccoglieva dati sul traffico di truppe e mezzi tedeschi e li inviava via radio al governo del Sud. Il 13 marzo 1944 fu arrestata con il gruppo nello studio del pittore Giordano Bruno Ferrari, in via Margutta. Interrogata a lungo, non diede notizie. Il 27 aprile il tribunale militare tedesco condannò a morte tutti gli imputati. La sua pena fu commutata in cinque anni di carcere duro in Germania. Il 24 maggio il marito fu fucilato a Forte Bravetta. Lei restò a Regina Coeli fino al 4 giugno, quando arrivarono gli Alleati.",
-  "nota": "La motivazione colloca la sua attività dal dicembre 1943, il catalogo ANPI dal 20 settembre 1943. La data di morte non è indicata.",
+  "biografia": "Era sposata con Corrado Vinci, sergente maggiore. Tutti e due facevano parte del gruppo di Fabrizio Vassalli, a Roma.",
+  "nota": "La motivazione colloca la sua attività dal dicembre 1943, il catalogo ANPI dal 20 settembre 1943. Il Museo storico della Liberazione data l’arresto del gruppo al 13 gennaio. La data di morte non è indicata.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -41284,9 +41604,31 @@
    "anpi-decorate",
    "part-vittucci",
    "bol-gatti-jolanda-2",
-   "bol-gatti-jolanda-3"
+   "bol-gatti-jolanda-3",
+   "part-vittucci-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lo studio di via Margutta",
+    "testo": [
+     "Il gruppo raccoglieva dati sul traffico di truppe e mezzi tedeschi e li mandava via radio al governo del Sud. Teneva una ricetrasmittente nello studio del pittore Giordano Bruno Ferrari, in via Margutta."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "Il 13 marzo 1944 li sorpresero lì durante una riunione. Jolanda era incinta di sette mesi. La interrogarono a lungo e non diede notizie. Il 27 aprile il tribunale tedesco condannò tutti a morte. La sua pena fu cambiata in cinque anni di carcere duro in Germania."
+    ]
+   },
+   {
+    "titolo": "Il 4 giugno",
+    "testo": [
+     "Il 24 maggio Corrado fu fucilato a Forte Bravetta. Lei era ancora a Regina Coeli quando arrivarono gli Alleati.",
+     "Il figlio ha scritto un promemoria su quello che i genitori fecero nella Resistenza."
+    ]
+   }
+  ]
  },
  {
   "id": "grassi-giovannina",
@@ -41618,7 +41960,7 @@
   "attiva": "Roma, Brigata Vespri",
   "formazione": "Brigata Vespri",
   "sintesi": "A Roma fece parte della Brigata Vespri, organizzata dal padre; fu poi attrice e scrittrice.",
-  "biografia": "Nel 1941 lasciò Catania per Roma, dove studiò all’Accademia nazionale d’arte drammatica con una borsa di studio. Nel 1943 il padre Giuseppe organizzò a Roma la Brigata Vespri e lei ne fece parte. In settembre la polizia fascista la cercava: si rifugiò in un convento e per alcuni mesi non frequentò le lezioni. Dopo la guerra fondò la compagnia teatrale T45 e recitò anche per il cinema, con registi come Blasetti e Visconti. Dagli anni Sessanta si dedicò alla scrittura. Pubblicò “Lettera aperta” nel 1967 e “L’università di Rebibbia” nel 1983. “L’arte della gioia”, scritto tra il 1969 e il 1976, uscì intero solo dopo la sua morte.",
+  "biografia": "Nacque a Catania. La madre era la sindacalista Maria Giudice, il padre l’avvocato socialista Giuseppe Sapienza. La chiamarono Goliarda in ricordo di un fratello, Goliardo, morto prima che lei nascesse.",
   "nota": "Fu registrata all’anagrafe il 19 giugno 1924.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41629,7 +41971,28 @@
    "part-sapienza",
    "part-sapienza-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Brigata Vespri",
+    "testo": [
+     "Nel 1941 andò a Roma con una borsa di studio per l’Accademia d’arte drammatica. Due anni dopo il padre, appena uscito dal carcere, organizzò la Brigata Vespri e lei ne fece parte. In settembre la polizia fascista la cercava. Si nascose in un convento e per alcuni mesi non andò a lezione."
+    ]
+   },
+   {
+    "titolo": "Il palcoscenico",
+    "testo": [
+     "Nel 1945 fondò con Silverio Blasi e Mario Landi la compagnia T45. Recitò Pirandello e lavorò anche per il cinema, con registi come Blasetti e Visconti. Alla fine degli anni Cinquanta decise di dedicarsi alla scrittura."
+    ]
+   },
+   {
+    "titolo": "L’arte della gioia",
+    "testo": [
+     "“Lettera aperta” uscì nel 1967 e “L’università di Rebibbia” nel 1983. Per sette anni, dal 1969 al 1976, lavorò a una lunga saga familiare, con al centro una donna, Modesta. Chi lesse il romanzo ne parlò bene, ma per anni nessun editore lo pubblicò.",
+     "Uscì per intero solo dopo la sua morte. Ebbe successo in Germania e in Francia, poi tornò in Italia con Einaudi, nel 2008."
+    ]
+   }
+  ]
  },
  {
   "id": "di-falco",

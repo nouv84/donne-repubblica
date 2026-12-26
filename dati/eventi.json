@@ -379,6 +379,17 @@
  },
  {
   "anno": 1958,
+  "quando": "13 marzo",
+  "titolo": "Lavorare in casa per una fabbrica",
+  "testo": "Una legge tutela chi produce a domicilio per conto di un’impresa. Sono soprattutto donne.",
+  "donne": [],
+  "fonti": [
+   "l-264-58",
+   "ansa-mostra"
+  ]
+ },
+ {
+  "anno": 1958,
   "quando": "",
   "titolo": "L’Europa e il divorzio",
   "testo": "Erisia Gennai Tonietti entra nell’Assemblea parlamentare europea. Al Senato Giuliana Nenni presenta una proposta di legge sul divorzio.",
@@ -400,6 +411,17 @@
   ],
   "fonti": [
    "sen3-398"
+  ]
+ },
+ {
+  "anno": 1960,
+  "quando": "13 maggio",
+  "titolo": "Il ricorso di Rosa Oliva",
+  "testo": "Era stata esclusa dal concorso per la carriera in prefettura perché donna. La Corte costituzionale le dà ragione e cancella la norma del 1919.",
+  "donne": [],
+  "fonti": [
+   "cc-33-60",
+   "ansa-mostra"
   ]
  },
  {
@@ -842,6 +864,19 @@
   ],
   "fonti": [
    "l-184"
+  ]
+ },
+ {
+  "anno": 1984,
+  "quando": "giugno",
+  "titolo": "Una commissione per la parità",
+  "testo": "Il governo la istituisce alla presidenza del Consiglio. La guida la senatrice Elena Marinucci.",
+  "donne": [
+   "marinucci"
+  ],
+  "fonti": [
+   "sen10-267",
+   "ansa-mostra"
   ]
  },
  {
@@ -1916,6 +1951,16 @@
  },
  {
   "anno": 2022,
+  "quando": "27 aprile",
+  "titolo": "Il cognome di tutti e due i genitori",
+  "testo": "Per la Corte costituzionale non può più essere automatico quello del padre. I genitori decidono l’ordine, o ne scelgono uno solo d’accordo.",
+  "donne": [],
+  "fonti": [
+   "cc-131-22"
+  ]
+ },
+ {
+  "anno": 2022,
   "quando": "22 ottobre",
   "titolo": "Una donna a Palazzo Chigi",
   "testo": "Giorgia Meloni riceve la guida del governo: è la prima volta per una donna nella storia della Repubblica.",
@@ -1955,6 +2000,16 @@
    "min-2024",
    "min-2023",
    "avv-sindache"
+  ]
+ },
+ {
+  "anno": 2025,
+  "quando": "2 dicembre",
+  "titolo": "Il femminicidio diventa reato",
+  "testo": "La legge 181 inserisce nel codice penale un articolo apposito, il 577-bis. La pena è l’ergastolo.",
+  "donne": [],
+  "fonti": [
+   "l-181-25"
   ]
  },
  {
