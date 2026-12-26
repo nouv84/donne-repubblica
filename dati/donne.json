@@ -12196,16 +12196,46 @@
    "Deputata"
   ],
   "sintesi": "Avvocata, da ministra seguì le riforme costituzionali.",
-  "biografia": "Si occupava di diritto societario e collaborava con la cattedra di Diritto commerciale a Firenze. Nel 2012 sostenne Matteo Renzi alle primarie del centrosinistra. L’anno dopo fu eletta alla Camera e seguì le riforme per la segreteria del partito. Entrò al governo nel febbraio 2014; nel 2016 ebbe anche le Pari opportunità e le adozioni internazionali. Con Gentiloni fu sottosegretaria alla presidenza del Consiglio. Nel 2019 passò a Italia viva, di cui guidò il gruppo alla Camera. È stata rieletta nel 2022.",
+  "biografia": "Avvocata a Firenze, si occupava di diritto societario e collaborava con la cattedra di Diritto commerciale. Nel 2012 coordinò con altre due donne il viaggio in camper di Matteo Renzi per le primarie del centrosinistra.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-boschi",
    "gov-renzi",
-   "gov-gentiloni"
+   "gov-gentiloni",
+   "blitz-boschi",
+   "cam-riforme-2016",
+   "internaz-riforma-2016",
+   "agi-unioni-civili"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/maria-elena-boschi-19810124"
+  "camera": "https://storia.camera.it/deputato/maria-elena-boschi-19810124",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 2013. Alla fine di quell’anno entrò nella segreteria del Partito democratico, dove seguiva le riforme."
+    ]
+   },
+   {
+    "titolo": "La riforma della Costituzione",
+    "testo": [
+     "Diventò ministra nel febbraio 2014, a trentatré anni. Firmò con Renzi la riforma che cambiava il ruolo del Senato, riduceva i parlamentari e aboliva il Cnel. Il Parlamento l’approvò nell’aprile 2016. Al referendum del 4 dicembre vinse il no, con il 59 per cento dei voti."
+    ]
+   },
+   {
+    "titolo": "Le pari opportunità",
+    "testo": [
+     "Dal 2016 seguì anche le pari opportunità e le adozioni internazionali. Con Gentiloni fu sottosegretaria alla presidenza del Consiglio. Nel gennaio 2017 annunciò gli ultimi decreti per applicare la legge sulle unioni civili."
+    ]
+   },
+   {
+    "titolo": "Italia viva",
+    "testo": [
+     "Nel 2019 passò a Italia viva, di cui guidò il gruppo alla Camera. È stata rieletta nel 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "madia",
@@ -12226,17 +12256,46 @@
    "Deputata"
   ],
   "sintesi": "Studiosa di economia del lavoro, fu deputata prima dei trent’anni.",
-  "biografia": "Studiò Scienze politiche alla Sapienza e prese il dottorato in economia del lavoro a Lucca. Dal 2004 collaborava con l’Arel, l’agenzia di ricerca fondata da Nino Andreatta, e più tardi entrò nel suo direttivo. Nel 2008 diventò deputata. Cinque anni dopo seguiva il lavoro per la segreteria del Partito democratico. Dal febbraio 2014 al giugno 2018 guidò la Pubblica amministrazione, prima con Renzi e poi con Gentiloni. È ancora deputata: a dicembre 2026 l’elenco della Camera la indica nel gruppo di Italia viva.",
+  "biografia": "Studiò Scienze politiche alla Sapienza e prese il dottorato in economia del lavoro a Lucca. Dal 2004 collaborava con l’Arel, il centro di ricerca fondato da Nino Andreatta. Più tardi entrò nel suo direttivo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’elenco del governo Renzi la indica come Maria Anna Madia.",
   "fonti": [
    "tre-madia",
    "gov-renzi",
    "gov-gentiloni",
-   "cam-elenco-19"
+   "cam-elenco-19",
+   "agi-madia-riforma",
+   "cam-riforma-pa",
+   "direttiva-lavoro-agile"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/maria-anna-madia-19800905"
+  "camera": "https://storia.camera.it/deputato/maria-anna-madia-19800905",
+  "capitoli": [
+   {
+    "titolo": "Deputata a ventisette anni",
+    "testo": [
+     "Fu eletta alla Camera nel 2008. Cinque anni dopo seguiva il lavoro per la segreteria del Partito democratico."
+    ]
+   },
+   {
+    "titolo": "La riforma degli uffici pubblici",
+    "testo": [
+     "Dal febbraio 2014 al giugno 2018 guidò la Pubblica amministrazione, prima con Renzi e poi con Gentiloni. La legge del 2015 porta il suo nome. Da lì viene il diritto di chiunque di chiedere dati e documenti agli uffici pubblici, anche quando non sono pubblicati."
+    ]
+   },
+   {
+    "titolo": "Lavorare da casa",
+    "testo": [
+     "Nel giugno 2017 firmò la direttiva sul lavoro agile. Chiedeva alle amministrazioni di aprirlo, entro tre anni, ad almeno un dipendente su dieci fra quelli che lo volevano. Chi lo sceglieva non doveva perderci nella carriera."
+    ]
+   },
+   {
+    "titolo": "Ancora alla Camera",
+    "testo": [
+     "È stata rieletta nel 2013, nel 2018 e nel 2022. A dicembre 2026 l’elenco della Camera la indica nel gruppo di Italia viva."
+    ]
+   }
+  ]
  },
  {
   "id": "lanzetta",
@@ -12501,16 +12560,47 @@
    "Senatrice"
   ],
   "sintesi": "Penalista, entrò giovane nel collegio che difese Giulio Andreotti.",
-  "biografia": "Si occupa di diritto penale, d’impresa e sportivo. Nel 1995 entrò nel collegio che difendeva Andreotti nei processi di Palermo e di Perugia, e dieci anni dopo raccontò quell’esperienza in un libro. Fu eletta alla Camera nel 2006 e nel 2008 e ne presiedette la Commissione Giustizia. Nel 2007 fondò con Michelle Hunziker Doppia difesa, che aiuta le donne vittime di violenza. Fu portavoce di Futuro e libertà fino al 2013. È senatrice dal 2018, rieletta nel 2022. Una sua proposta, diventata legge nel marzo del 2026, cambia le regole su chi può disporre della sepoltura delle vittime di omicidio. Da ministra guidò la Pubblica amministrazione dal giugno 2018 al settembre 2019.",
+  "biografia": "Si occupa di diritto penale, d’impresa e sportivo. Nel 1995 entrò nel collegio che difendeva Giulio Andreotti nei processi di Palermo e di Perugia. Dieci anni dopo raccontò quell’esperienza in un libro.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-bongiorno",
    "gov-conte1",
-   "ddl-58982"
+   "ddl-58982",
+   "qn-codice-rosso",
+   "legge-concretezza",
+   "cataldi-concretezza",
+   "avvenire-bongiorno"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/giulia-bongiorno-19660322"
+  "camera": "https://storia.camera.it/deputato/giulia-bongiorno-19660322",
+  "capitoli": [
+   {
+    "titolo": "Doppia difesa",
+    "testo": [
+     "Nel 2007 fondò con Michelle Hunziker una fondazione che aiuta le donne vittime di violenza."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 2006 e nel 2008 e presiedette la Commissione Giustizia. Fu portavoce di Futuro e libertà fino al 2013."
+    ]
+   },
+   {
+    "titolo": "Il Codice rosso",
+    "testo": [
+     "Senatrice dal 2018, guidò la Pubblica amministrazione dal giugno di quell’anno al settembre 2019. Volle con il ministro Alfonso Bonafede la legge detta “Codice rosso”. Quando una donna denuncia una violenza, il pubblico ministero deve ascoltarla entro tre giorni.",
+     "Promosse anche la legge del giugno 2019 sugli uffici pubblici, con nuove regole per le assunzioni e controlli contro l’assenteismo."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Rieletta nel 2022, presiede la Commissione Giustizia. Una sua proposta, diventata legge nel marzo del 2026, cambia le regole su chi può disporre della sepoltura delle vittime di omicidio."
+    ]
+   }
+  ]
  },
  {
   "id": "stefani",
@@ -12616,14 +12706,38 @@
    "Governo"
   ],
   "sintesi": "Prima di guidare la Difesa lavorò in Iraq e in Libano.",
-  "biografia": "Dopo la laurea in Scienze politiche prese due master: uno in cooperazione internazionale, l’altro in intelligence e sicurezza. È capitana della riserva selezionata dell’Esercito. Fra il 2005 e il 2006 lavorò in Iraq come consigliera politica per il ministero degli Esteri. Nel 2009 era in Libano per la Difesa, con la missione Unifil. Insegnava all’Università Link Campus e aveva fatto ricerca al Centro militare di studi strategici. Guidò la Difesa dal primo giugno 2018 al 5 settembre 2019.",
+  "biografia": "Dopo la laurea in Scienze politiche prese due master: uno in cooperazione internazionale, l’altro in intelligence e sicurezza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-trenta",
-   "gov-conte1"
+   "gov-conte1",
+   "blitz-trenta",
+   "stampa-trenta",
+   "cam-sindacati-militari",
+   "fq-trenta-sindacati"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Iraq, Libano, Libia",
+    "testo": [
+     "Fra il 2005 e il 2006 lavorò a Nassiriya, in Iraq, come consigliera politica per il ministero degli Esteri. Nel 2009 era in Libano con la missione Unifil, da capitana della riserva selezionata dell’Esercito. Tre anni dopo coordinò un progetto in Libia per ridurre le armi illegali."
+    ]
+   },
+   {
+    "titolo": "Gli studi",
+    "testo": [
+     "Insegnava all’Università Link Campus. Per il Centro militare di studi strategici curò una ricerca sulle “guerre per procura”."
+    ]
+   },
+   {
+    "titolo": "Alla Difesa",
+    "testo": [
+     "Fu ministra dal primo giugno 2018 al 5 settembre 2019. In quell’anno la Corte costituzionale riconobbe ai militari il diritto di avere propri sindacati. Con una circolare la ministra stabilì come chiederne il riconoscimento, in attesa di una legge. Il Parlamento l’approvò nel 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "grillo",
@@ -12722,16 +12836,40 @@
    "Deputata"
   ],
   "sintesi": "Insegna analisi matematica. Al governo si occupò di famiglia e pari opportunità.",
-  "biografia": "Insegna Matematica a Milano, dove ha preso il dottorato dopo la laurea a Pavia. Studia modelli analitici per le scienze applicate. Fu a lungo attiva negli scout dell’Agesci. Diventò ministra nel settembre 2019 e nello stesso mese passò dal Partito democratico a Italia viva. Si dimise nel gennaio 2021 e un mese dopo tornò allo stesso incarico, con il governo Draghi. È deputata dal 2022. Nel 2024 ha aderito ad Azione, di cui è presidente dal marzo 2025. Nel luglio 2026 è stata approvata la sua proposta di legge sulle attività educative fuori dalla scuola.",
+  "biografia": "Insegna Matematica a Milano, dove ha preso il dottorato dopo la laurea a Pavia. Studia modelli analitici per le scienze applicate. Fu a lungo attiva negli scout dell’Agesci.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-bonetti-elena",
    "gov-conte2",
    "gov-draghi",
-   "pl-bonetti-elena-2026-135"
+   "pl-bonetti-elena-2026-135",
+   "agi-family-act",
+   "giorno-assegno-unico",
+   "legge-famiglia-2022"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ministra due volte",
+    "testo": [
+     "Entrò al governo nel settembre 2019 e nello stesso mese passò dal Partito democratico a Italia viva. Si dimise nel gennaio 2021. Un mese dopo tornò allo stesso incarico, con Draghi."
+    ]
+   },
+   {
+    "titolo": "L’assegno per i figli",
+    "testo": [
+     "Nel giugno 2020 il Consiglio dei ministri approvò il suo progetto per le famiglie, il Family Act. L’assegno unico passò per primo, nel 2021, senza voti contrari al Senato. Prese il posto dei vecchi assegni familiari e valeva anche per chi lavora in proprio.",
+     "Il resto diventò legge nell’aprile 2022. Chiedeva al governo di sostenere il lavoro delle donne e di dividere meglio la cura dei figli fra i genitori."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "È deputata dal 2022. Nel 2024 ha aderito ad Azione, di cui è presidente dal marzo 2025. Nel luglio 2026 è stata approvata la sua proposta di legge sulle attività educative fuori dalla scuola."
+    ]
+   }
+  ]
  },
  {
   "id": "lamorgese",
@@ -12855,17 +12993,48 @@
    "Assessora"
   ],
   "sintesi": "Fu commissaria alla ricostruzione dopo il terremoto del 2016.",
-  "biografia": "Lavorava nel settore agroalimentare. Cominciò a fare politica negli anni Novanta, con la nascita dell’Ulivo. Fu consigliera a Pontenure e assessora al Bilancio di Piacenza. È alla Camera dal 2008. Dal 2014 fu sottosegretaria all’Economia. Fra il 2017 e il 2018 seguì la ricostruzione nel Centro Italia. Diventò ministra nel settembre 2019, dopo essere stata vicesegretaria del Partito democratico. Nel 2022 si candidò a guidarlo: vinse Elly Schlein.",
+  "biografia": "Laureata in Scienze politiche alla Cattolica di Milano, lavorava nelle cooperative agroalimentari, fra pomodori e conserve.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-de-micheli",
    "gov-renzi",
    "gov-gentiloni",
-   "gov-conte2"
+   "gov-conte2",
+   "moto-de-micheli",
+   "blitz-de-micheli",
+   "legavolley-de-micheli",
+   "mit-ponte-genova"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/paola-de-micheli-19730901"
+  "camera": "https://storia.camera.it/deputato/paola-de-micheli-19730901",
+  "capitoli": [
+   {
+    "titolo": "Piacenza",
+    "testo": [
+     "Cominciò a fare politica negli anni Novanta, con la nascita dell’Ulivo. Fu consigliera a Pontenure e assessora al Bilancio di Piacenza. È alla Camera dal 2008."
+    ]
+   },
+   {
+    "titolo": "Il terremoto",
+    "testo": [
+     "Dal 2014 fu sottosegretaria all’Economia. Nel settembre 2017 prese il posto di Vasco Errani come commissaria alla ricostruzione nel Centro Italia, colpito dal terremoto dell’anno prima. Lasciò l’incarico nel 2018."
+    ]
+   },
+   {
+    "titolo": "La pallavolo",
+    "testo": [
+     "Nel luglio 2016 le squadre maschili di Serie A la scelsero come presidente della loro Lega. Era la prima donna a guidarla. Lasciò nel 2019, quando entrò al governo."
+    ]
+   },
+   {
+    "titolo": "Le Infrastrutture",
+    "testo": [
+     "Nel settembre 2019 diventò la prima ministra delle Infrastrutture e dei trasporti. Il primo ottobre era a Genova, quando fu sollevata la prima parte del ponte nuovo. Restò in carica fino al febbraio 2021.",
+     "Era stata vicesegretaria del Partito democratico. Nel 2022 si candidò a guidarlo: vinse Elly Schlein."
+    ]
+   }
+  ]
  },
  {
   "id": "catalfo",
@@ -12884,16 +13053,33 @@
    "Senatrice"
   ],
   "sintesi": "Fu la prima firmataria della proposta sul reddito di cittadinanza.",
-  "biografia": "Per quasi trent’anni si occupò di formazione, dispersione scolastica e ricerca del lavoro, insieme ai centri per l’impiego. È nel Movimento 5 Stelle dal 2008. Entrò al Senato nel 2013 e a giugno depositò la proposta sul reddito di cittadinanza. Fu rieletta nel 2018. Firmò anche una proposta sul salario minimo. Quando il reddito fu approvato, ricordò di essersi battuta per quasi sei anni. Dal settembre 2019 al febbraio 2021 fu ministra del Lavoro.",
+  "biografia": "Per quasi trent’anni si occupò di formazione, dispersione scolastica e ricerca del lavoro, insieme ai centri per l’impiego. È nel Movimento 5 Stelle dal 2008.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-catalfo",
    "gov-conte2",
    "f36-catalfo",
-   "senato-29066"
+   "senato-29066",
+   "agi-protocollo-2020",
+   "fq-catalfo",
+   "qn-protocollo-2020"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il reddito di cittadinanza",
+    "testo": [
+     "Entrò al Senato nel 2013 e a giugno depositò la proposta sul reddito di cittadinanza. Fu rieletta nel 2018. Quando il reddito fu approvato, ricordò di essersi battuta per quasi sei anni. Firmò anche una proposta sul salario minimo."
+    ]
+   },
+   {
+    "titolo": "La pandemia",
+    "testo": [
+     "Era ministra del Lavoro dal settembre 2019. Il 14 marzo 2020, dopo diciotto ore di trattativa, sindacati, imprese e governo trovarono l’accordo sulle regole per lavorare in sicurezza. In quei mesi i licenziamenti furono bloccati e la cassa integrazione fu estesa. Lasciò il ministero nel febbraio 2021."
+    ]
+   }
+  ]
  },
  {
   "id": "azzolina",
@@ -12911,17 +13097,47 @@
    "Deputata"
   ],
   "sintesi": "Insegnante, guidò la scuola nell’anno della pandemia.",
-  "biografia": "Insegnava alle superiori ed era abilitata al sostegno. Lavorò per il sindacato Anief in Piemonte e in Lombardia. Prese poi una seconda laurea, in Giurisprudenza, a Pavia, e nella pratica da avvocata si occupò di scuola. Nel 2018 fu eletta deputata. L’anno dopo superò il concorso per dirigenti scolastici e diventò sottosegretaria. Fu ministra dal 10 gennaio 2020 al 13 febbraio 2021. Nell’agosto di quell’anno firmò il contratto da preside, per un istituto di Siracusa. Nel giugno del 2022 passò dal Movimento 5 Stelle al gruppo Insieme per il futuro.",
+  "biografia": "Insegnò storia e filosofia alle superiori dal 2008. Era abilitata anche al sostegno.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-azzolina",
    "gov-conte2",
    "cam-azzolina-gruppi",
-   "tds-azzolina"
+   "tds-azzolina",
+   "interno-azzolina",
+   "agi-azzolina",
+   "miur-civica-2020",
+   "agi-azzolina-scuola"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/lucia-azzolina-19820825"
+  "camera": "https://storia.camera.it/deputato/lucia-azzolina-19820825",
+  "capitoli": [
+   {
+    "titolo": "A Biella",
+    "testo": [
+     "Nel 2014 ebbe la cattedra all’istituto Quintino Sella. Lavorò per il sindacato Anief in Piemonte e in Lombardia. Prese una seconda laurea, in Giurisprudenza, a Pavia, e nella pratica da avvocata si occupò di scuola."
+    ]
+   },
+   {
+    "titolo": "Dalla Camera al ministero",
+    "testo": [
+     "Fu eletta deputata nel 2018. L’anno dopo superò il concorso per dirigenti scolastici e diventò sottosegretaria. Fu ministra dal 10 gennaio 2020 al 13 febbraio 2021."
+    ]
+   },
+   {
+    "titolo": "L’anno della pandemia",
+    "testo": [
+     "Nell’estate del 2020 preparò la riapertura delle scuole, chiuse per il Covid. Il ritorno in classe fu il 14 settembre. A giugno aveva inviato agli istituti le linee guida per l’educazione civica: almeno trentatré ore l’anno, con un voto proprio, su Costituzione, sviluppo sostenibile e cittadinanza digitale."
+    ]
+   },
+   {
+    "titolo": "Preside",
+    "testo": [
+     "Nell’agosto 2021 firmò il contratto da preside, per un istituto di Siracusa. Restò in aspettativa per il mandato alla Camera. Nel giugno 2022 passò dal Movimento 5 Stelle al gruppo Insieme per il futuro."
+    ]
+   }
+  ]
  },
  {
   "id": "cartabia",
