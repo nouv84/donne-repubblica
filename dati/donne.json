@@ -4112,7 +4112,7 @@
   "attiva": "Monti del Burano, tra Umbria e Marche",
   "formazione": "V Brigata Garibaldi Pesaro, battaglione “Panichi”",
   "sintesi": "Comandava una squadra di soli uomini, la “Settebello”, e faceva saltare i ponti.",
-  "biografia": "Studiava legge a Perugia. La notte del 13 gennaio 1944 la polizia politica entrò in casa a Gubbio per arrestare il padre, avvocato antifascista. Lei si ricordò di un vano nel sottotetto dove nascondersi. Poi salirono insieme in montagna. Imparò a minare i ponti da Valentino Guerra, ex geniere. Una volta, con un solo compagno, attaccò a bombe a mano un reparto appena arrivato e lo mise in fuga. I nazifascisti emisero otto mandati di cattura e giravano con la sua fotografia, senza trovarla. Dopo la guerra visse per poco negli Stati Uniti. Tornata in Italia, lavorò con l’ANPI fino alla fine.",
+  "biografia": "Studiava legge a Perugia. Già al liceo i suoi commenti sul regime le erano costati diversi interrogatori in questura.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -4125,7 +4125,38 @@
    "part-pascolini",
    "pg-partigiane"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il sottotetto",
+    "testo": [
+     "La notte del 13 gennaio 1944 la polizia politica entrò in casa, a Gubbio, per arrestare il padre Gustavo, avvocato antifascista. Walkiria si ricordò di un vano nel sottotetto e vi si nascose con lui. La perquisizione durò ore. Al mattino presero insieme la strada dei monti."
+    ]
+   },
+   {
+    "titolo": "La Settebello",
+    "testo": [
+     "Si unirono al gruppo di Samuele Panichi, sul Burano, tra Umbria e Marche. Sei uomini scelsero Walkiria come comandante e le regalarono una pistola, al posto dei fiori. La squadra si chiamò “Settebello”.",
+     "Valentino Guerra, ex geniere, le insegnò a minare i ponti. Un giorno, con un solo compagno, attaccò a bombe a mano un reparto appena arrivato e lo mise in fuga."
+    ]
+   },
+   {
+    "titolo": "Otto mandati di cattura",
+    "testo": [
+     "I nazifascisti giravano nei paesi con la sua fotografia. Non la presero mai. Combatteva anche la sorella Lionella, detta “Furia”, in un altro gruppo. Quando si incrociavano sui monti si salutavano in silenzio, alzando il mitra."
+    ]
+   },
+   {
+    "titolo": "Uno Sten in tre minuti",
+    "testo": [
+     "Dopo la guerra visse per poco negli Stati Uniti. Tornata in Italia, scrisse i suoi ricordi e lavorò con l’ANPI fino alla fine. La medaglia d’argento arrivò nel 1970. Una volta la chiamarono sul set di un film per smontare e rimontare uno Sten: ci mise tre minuti."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non volevo che mi considerassero per prima cosa una donna, quel che volevo era che mi vedessero come una partigiana, come una combattente, proprio come loro, al pari di loro in tutto.",
+   "dove": "Da un’intervista riportata nel catalogo ANPI delle decorate"
+  }
  },
  {
   "id": "trombini",
@@ -8520,14 +8551,34 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "La presero in ostaggio per far arrendere il figlio. Rimase in silenzio.",
-  "biografia": "Il marito, Guido Melis, dirigeva il carcere nella Rocca di Spoleto. Dopo l’8 settembre il figlio Ernesto, ufficiale, formò una banda partigiana di circa cento uomini e lei faceva passare le informazioni. Il 13 ottobre 1943 il marito e il figlio organizzarono la fuga dei detenuti politici. Alcuni riuscirono a scappare, la famiglia fu arrestata. A ogni azione dei partigiani le minacce si facevano più dure: doveva convincere Ernesto a consegnarsi o pagare lei. Furono rilasciati tutti.",
+  "biografia": "Era di Procida. Si trasferì a Spoleto quando il marito, Guido Melis, ebbe la direzione del carcere, nella Rocca della città.",
   "nota": "Nelle fonti consultate non c’è una data di morte.",
   "fonti": [
    "anpi-decorate",
    "gu-bova"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La banda del figlio",
+    "testo": [
+     "Dopo l’8 settembre 1943 il figlio Ernesto, ufficiale, formò una banda partigiana di circa cento uomini. Livia faceva passare le informazioni e copriva i loro movimenti. Nei paesi di montagna comparvero i bandi: se Ernesto continuava, avrebbe pagato la famiglia."
+    ]
+   },
+   {
+    "titolo": "La fuga dalla Rocca",
+    "testo": [
+     "Il 13 ottobre il marito e il figlio organizzarono l’evasione dei detenuti politici. I tedeschi se ne accorsero e ci furono scontri a fuoco. Alcuni prigionieri riuscirono a scappare. La famiglia fu arrestata."
+    ]
+   },
+   {
+    "titolo": "Il silenzio",
+    "testo": [
+     "Volevano che Livia convincesse il figlio a consegnarsi. La interrogarono a lungo e minacciarono di ucciderla con i suoi. Non disse nulla. Tempo dopo furono rilasciati tutti."
+    ]
+   }
+  ]
  },
  {
   "id": "pistolesi",
@@ -39767,7 +39818,7 @@
   "formazione": "Gruppo combattente del rione Materdei",
   "battaglia": "Lenuccia; per i britannici “Maria Esposito”, sigla C22",
   "sintesi": "Operaia in una fabbrica di scarpe, avvisò i compagni che i tedeschi puntavano al ponte della Sanità.",
-  "biografia": "Viveva a Materdei e lavorava in una fabbrica di scarpe. Nelle Quattro Giornate di Napoli, a fine settembre 1943, procurò armi agli insorti e si oppose con loro ai tedeschi che volevano saccheggiare e distruggere una fabbrica. Portò agli ufficiali tedeschi una richiesta di resa, che fu respinta. Combatté poi con il padre Carlo per salvare il ponte della Sanità, che era stato minato. Dall’ottobre 1943 lavorò per i servizi segreti britannici: tentò più volte di passare le linee e raccolse informazioni a Roma. Dopo la guerra raccontò quei fatti. Il ponte porta oggi il suo nome.",
+  "biografia": "La chiamavano Lenuccia. Viveva a Materdei, un quartiere popolare di Napoli, con sette tra fratelli e sorelle, e lavorava in una fabbrica di scarpe.",
   "nota": "Il catalogo ANPI e il figlio Gennaro Morgese raccontano in modo diverso le missioni per i britannici: per il primo i viaggi verso la Liguria fallirono, per il secondo sbarcò a Genova. Cambia anche il nome dell’artista che la coprì a Roma: Anna d’Andria o Anna D’Auria.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39779,7 +39830,34 @@
    "part-cerasuolo",
    "part-cerasuolo-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le armi",
+    "testo": [
+     "Il padre Carlo, decorato in guerra, era stato incarcerato più volte come antifascista. Alla fine di settembre del 1943 Napoli insorse e Maddalena volle combattere con lui. Si unì ai “cercatori d’armi”, che rifornivano gli insorti."
+    ]
+   },
+   {
+    "titolo": "Il ponte della Sanità",
+    "testo": [
+     "I tedeschi volevano far saltare una fabbrica di scarpe. Maddalena andò a portare agli ufficiali una richiesta di resa, che fu respinta. Sulla via del ritorno alcuni soldati in sidecar le chiesero la strada per il ponte della Sanità.",
+     "Capì che volevano distruggerlo e corse ad avvertire i compagni. Combatté per difenderlo, con il padre e i fratelli. Il ponte oggi porta il suo nome."
+    ]
+   },
+   {
+    "titolo": "C22",
+    "testo": [
+     "In ottobre i servizi segreti britannici andarono a cercarla a casa. Diventò un’agente, con la sigla “C22” e il nome falso di Maria Esposito. Tentò più volte di passare le linee, per terra e per mare. A Roma raccolse informazioni nella casa di un’artista che dava feste, fingendosi la cameriera."
+    ]
+   },
+   {
+    "titolo": "Il racconto",
+    "testo": [
+     "Tornò a Napoli e per anni raccontò le Quattro Giornate. La figlia Gaetana ha raccolto i suoi ricordi nel libro “La guerra di mamma”."
+    ]
+   }
+  ]
  },
  {
   "id": "dal-cero",
@@ -40918,7 +40996,7 @@
   "formazione": "1ª Divisione Giustizia e Libertà",
   "battaglia": "Anita",
   "sintesi": "Sarta, portò esplosivo e informazioni tra Cuneo e i partigiani in montagna.",
-  "biografia": "Faceva la sarta e abitava a Cuneo. Dopo l’8 settembre 1943 seguì in montagna il fratello Carlo e aderì alle formazioni di Giustizia e Libertà. Come staffetta collegò la pianura, la città e la montagna: portava informazioni, indumenti, cibo e anche esplosivo, prima verso Boves, poi in Valle Stura e in Valle Grana. Catturata dall’Ufficio politico investigativo di Cuneo, fu torturata e non parlò. Condannata a morte, si salvò grazie a uno scambio di prigionieri. Il 28 aprile 1945 era nei combattimenti per liberare Cuneo, in cui il fratello morì. Nel dopoguerra testimoniò nel processo per l’uccisione di Duccio Galimberti. Nel 2024 la CGIL di Cuneo ha deciso di intitolare a lei e a Margherita Barale la nuova sezione dell’ANPI ospitata nella sua sede.",
+  "biografia": "Faceva la sarta a Cuneo. Dopo l’8 settembre 1943 il fratello Carlo salì in montagna e lei lo seguì, con le formazioni di Giustizia e Libertà.",
   "nota": "Il catalogo ANPI dice la medaglia “alla memoria”, ma il Bollettino del 1971 non lo scrive e lei morì nel 2008.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40931,7 +41009,28 @@
    "bol-barbero-2",
    "part-barbero-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tra città e montagna",
+    "testo": [
+     "La chiamavano Anita. Portava ai partigiani informazioni, vestiti, cibo e anche esplosivo. All’inizio andava verso Boves, poi in Valle Stura e in Valle Grana."
+    ]
+   },
+   {
+    "titolo": "Lo scambio",
+    "testo": [
+     "Fu presa durante una delle ultime missioni. Nelle mani dell’Ufficio politico investigativo di Cuneo fu torturata e non parlò. Era già condannata a morte quando la liberarono in uno scambio di prigionieri."
+    ]
+   },
+   {
+    "titolo": "Il 28 aprile",
+    "testo": [
+     "Tornò con i compagni per gli ultimi combattimenti. Il 28 aprile 1945, nella battaglia per liberare Cuneo, il fratello fu ucciso.",
+     "Nel dopoguerra testimoniò al processo per l’uccisione di Duccio Galimberti. Nel 2024 la CGIL di Cuneo ha deciso di intitolare a lei e a Margherita Barale la nuova sezione dell’ANPI."
+    ]
+   }
+  ]
  },
  {
   "id": "borghigiani",
@@ -42401,7 +42500,7 @@
   "regione": "Marche",
   "attiva": "Fano e valle del Metauro",
   "sintesi": "Dal carcere chiese ai compagni di non tentare di liberarla, per evitare rappresaglie.",
-  "biografia": "Imparava il mestiere in una sartoria. Sfollata a Sant’Andrea in Villis, cuciva indumenti per i partigiani e faceva la staffetta: portava ordini, viveri e armi. Il 20 luglio 1944 i tedeschi la fermarono durante un trasporto di armi, mentre i compagni riuscirono a scappare. Fu interrogata a Carignano, Novilara e Mondolfo e non fece nomi. Passò poi nelle carceri di Forlì e di Bologna, da dove fuggì durante un bombardamento. Secondo l’ANPI riprese a fare la staffetta a Faenza. Rientrò a Fano malata e morì in ospedale. Fu riconosciuta partigiana combattente, con il grado di sottotenente.",
+  "biografia": "Nata a Fano, imparava il mestiere in una sartoria. La famiglia era antifascista e lei entrò nella Resistenza prima dei diciassette anni.",
   "nota": "Il giorno di nascita cambia: 27 febbraio 1927 nel Quaderno del Consiglio regionale, 17 febbraio 1927 per l’ANPI. La formazione partigiana non è indicata.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -42413,7 +42512,34 @@
    "part-antinori",
    "part-antinori-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lungo il Metauro",
+    "testo": [
+     "Sfollata a Sant’Andrea in Villis, cuciva indumenti per i partigiani. Come staffetta portava messaggi, armi e stampa clandestina lungo la valle del Metauro, fino alla gola del Furlo."
+    ]
+   },
+   {
+    "titolo": "Il 20 luglio",
+    "testo": [
+     "I tedeschi la fermarono nel luglio del 1944, durante un trasporto di armi. Si lasciò prendere per far scappare i compagni. Negli interrogatori non fece nomi. I partigiani volevano liberarla e lei li fermò: temeva una rappresaglia sulla gente di Novilara."
+    ]
+   },
+   {
+    "titolo": "La fuga",
+    "testo": [
+     "Passò nelle carceri di Forlì e di Bologna, condannata a morte. Un bombardamento le aprì la strada, il 12 ottobre. Attraversò le campagne senza vestiti adatti. A Faenza riprese a fare la staffetta. Più tardi le truppe polacche la arrestarono e la lasciarono andare quando un partigiano slavo la riconobbe."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Arrivò a Fano, già libera, poco prima di Natale. Era molto malata. Chiese alla famiglia di non vendicarsi di chi l’aveva denunciata. Morì in ospedale il 3 aprile 1945, a diciotto anni.",
+     "Riuscì solo ad abbozzare il diario in cui voleva raccontarsi. La sua storia è stata ricostruita nel 2015."
+    ]
+   }
+  ]
  },
  {
   "id": "scandali",
@@ -42426,7 +42552,7 @@
   "attiva": "Agugliano, Cingoli, Montemarciano; poi Ancona",
   "formazione": "GAP di Jesi",
   "sintesi": "Comunicava ai partigiani gli orari di treni e camion con parole in codice come “mela cotta”.",
-  "biografia": "Operaia in un’azienda di abbigliamento, sfollò ad Agugliano per sfuggire ai bombardamenti. Qui entrò in un distaccamento del GAP di Jesi e nel gennaio 1944 divenne segretaria della cellula comunista. In bicicletta portava messaggi verso Cingoli, dove li lasciava in una bottega di alimentari, e accompagnava i renitenti in montagna. Aiutava anche a ricoverare i feriti. Dal 1945 al 1955 diresse la Commissione femminile della Camera del lavoro di Ancona, con una parentesi a Macerata. Dal 1970 al 1978 fece parte della direzione nazionale del Sindacato pensionati.",
+  "biografia": "Finita la scuola elementare entrò come operaia in un’azienda di abbigliamento. Era di Ancona e sfollò ad Agugliano per sfuggire ai bombardamenti.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -42437,7 +42563,33 @@
    "part-scandali",
    "part-scandali-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Mela cotta",
+    "testo": [
+     "Ad Agugliano entrò in un distaccamento del GAP di Jesi. In bicicletta portava messaggi verso Cingoli e li lasciava in una bottega di alimentari. Gli orari di treni e camion viaggiavano in codice, con parole come “mela cotta”. Accompagnava in montagna i giovani che rifiutavano la leva."
+    ]
+   },
+   {
+    "titolo": "Le fabbriche",
+    "testo": [
+     "Dal 1945 al 1955 diresse la Commissione femminile della Camera del lavoro di Ancona. Visitò decine di fabbriche. Nelle filande ottenne contratti regolari e l’iscrizione delle operaie alla previdenza. Si occupò anche di chi lavorava in casa per l’industria degli strumenti musicali."
+    ]
+   },
+   {
+    "titolo": "La Carta del 1953",
+    "testo": [
+     "Organizzò la conferenza provinciale delle lavoratrici. Ne uscì una carta di richieste: ridurre la distanza tra le paghe di uomini e donne, applicare la legge sulla maternità, non perdere il posto con il matrimonio."
+    ]
+   },
+   {
+    "titolo": "Gli anziani",
+    "testo": [
+     "Dal 1970 al 1978 fu nella direzione nazionale del Sindacato pensionati. Contribuì a far nascere la casa di riposo Benincasa di Ancona. Lì morì, a 98 anni."
+    ]
+   }
+  ]
  },
  {
   "id": "cisero-dati",
@@ -42557,7 +42709,7 @@
   "formazione": "Comitato clandestino di Bolzano",
   "battaglia": "Anita",
   "sintesi": "Annotava in registri clandestini i pacchi e le lettere per i prigionieri del lager di Bolzano.",
-  "biografia": "Il cognome di nascita era Sosi. Era impiegata all’Ufficio del Lavoro di Bolzano. Dopo l’8 settembre 1943 raccoglieva i biglietti lanciati dai treni dei soldati prigionieri e avvisava le famiglie. Entrò nel comitato clandestino di Manlio Longon e Ferdinando Visco Gilardi, che assisteva i detenuti del lager. Nel dicembre 1944, dopo il loro arresto, ne prese il coordinamento. Raccoglieva denaro, spediva pacchi, smistava la posta e preparava evasioni. Teneva i contatti tra la resistenza interna al campo, il CLN di Bolzano e quello dell’Alta Italia a Milano.",
+  "biografia": "Si chiamava Francesca Sosi, ma per tutti era Franca. Nata ad Avio, in Trentino, arrivò a Bolzano nel 1936 con la famiglia. Lavorava all’Ufficio del lavoro e aveva una bambina piccola.",
   "nota": "Giorno di morte non indicato: il libro di Venegoni dice solo inverno del 2003. La testimonianza pubblicata dal Comune di Cinisello Balsamo la nomina in breve, come “Anita” del CLN di Bolzano.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -42569,7 +42721,33 @@
    "part-desandre-4",
    "part-turra-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I biglietti dai treni",
+    "testo": [
+     "Dopo l’8 settembre 1943 da Bolzano passavano i treni dei soldati italiani catturati. I prigionieri lanciavano biglietti e lei avvisava le famiglie. Una madre di Stradella la ringraziò per lettera e le chiese di cercare il figlio."
+    ]
+   },
+   {
+    "titolo": "Anita",
+    "testo": [
+     "Nel 1944 a Bolzano fu aperto un lager. Franca entrò nel comitato clandestino che aiutava i prigionieri, con il nome di “Anita”. In dicembre furono arrestati i due responsabili, Manlio Longon e Ferdinando Visco Gilardi. Lei prese il loro posto, con un gruppo formato soprattutto da donne."
+    ]
+   },
+   {
+    "titolo": "I registri",
+    "testo": [
+     "Raccoglievano denaro, spedivano pacchi, smistavano la posta e preparavano evasioni. Franca annotava tutto in alcuni registri che nascondeva in casa. Dal lager Armando Sacchetta le scrisse: “Non vi si potrà mai ringraziare abbastanza”. Oggi quelle carte sono una fonte preziosa sulla storia del campo."
+    ]
+   },
+   {
+    "titolo": "Il segreto",
+    "testo": [
+     "Il marito era prigioniero degli inglesi in India. Si scrissero per tutta la guerra. Lei non gli disse nulla della sua attività fino alla Liberazione."
+    ]
+   }
+  ]
  },
  {
   "id": "lilli-mascagni",
@@ -42583,7 +42761,7 @@
   "attiva": "Val di Fiemme, Trento e Bolzano",
   "formazione": "Comitato di liberazione",
   "sintesi": "Addetta alle pulizie delle celle nel lager di Bolzano, passava messaggi ai compagni.",
-  "biografia": "Il padre, ferroviere antifascista, era stato trasferito da Genova a Bolzano. Nella insegnava a Cavalese e faceva la staffetta per il CLN: teneva i collegamenti della val di Fiemme con Bolzano e Trento. Il 29 novembre 1944 la Gestapo la arrestò a scuola. Fu interrogata nel carcere di via Pilati a Trento e poi rilasciata. Ripresa nel febbraio 1945, finì nel lager di Bolzano con la matricola 10599. Era addetta alle pulizie del blocco celle e ne approfittava per portare messaggi al comitato clandestino. Dopo la guerra insegnò nelle scuole della provincia di Bolzano.",
+  "biografia": "Nacque a Villalvernia, vicino ad Alessandria. Il padre, ferroviere antifascista, fu trasferito da Genova a Bolzano. La guerra le fece interrompere l’università.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -42595,7 +42773,28 @@
    "part-lilli-mascagni-2",
    "part-lilli-mascagni-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La maestra di Cavalese",
+    "testo": [
+     "Insegnava a Cavalese e faceva la staffetta: teneva i collegamenti della val di Fiemme con Bolzano e Trento. Il 29 novembre 1944 un uomo in borghese la cercò a scuola. Disse solo “Gestapo”. Lei rispose “Lilli”, come in una presentazione."
+    ]
+   },
+   {
+    "titolo": "Numero 10599",
+    "testo": [
+     "La interrogarono nel carcere di Trento e la rilasciarono. In febbraio la presero di nuovo e finì nel lager di Bolzano. La misero a pulire il blocco delle celle. Così poteva passare i messaggi della Resistenza al comitato clandestino, sotto gli occhi delle guardie."
+    ]
+   },
+   {
+    "titolo": "Ricordare",
+    "testo": [
+     "Dopo la guerra insegnò nelle scuole della provincia di Bolzano. La salute risentì sempre della prigionia. Dedicò molto tempo alla testimonianza, con l’associazione dei partigiani."
+    ]
+   }
+  ],
+  "nota": "L’Adige colloca la risposta “Lilli” al primo arresto, l’ANPI al secondo."
  },
  {
   "id": "brambilla-pesce",
