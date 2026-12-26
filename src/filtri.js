@@ -20,6 +20,20 @@ const indirizzo=id=>unica?'#'+id:radice+'donne/'+id+'.html',indiceMancante='La r
 const carta=x=>{const a=document.createElement('article'),h=document.createElement('h3'),l=document.createElement('a'),s=document.createElement('span'),p=document.createElement('p');
  if(x.foto){const i=new Image(76,95);i.className='mini';i.alt='';i.loading='lazy';i.decoding='async';if(x.foto!==1)i.style.objectPosition=x.foto;i.src=unica?fotoDi(x.id):radice+'foto/'+x.id+'.webp';const f=document.createElement('a');f.className='foto';f.href=indirizzo(x.id);f.tabIndex=-1;f.setAttribute('aria-hidden','true');f.append(i);a.append(f)}
  l.href=indirizzo(x.id);l.textContent=x.nome;h.append(l);s.textContent=x.riga;p.textContent=x.sintesi;a.append(h,s,p);return a};
+// Anniversari in homepage: il giorno lo dice l’orologio di chi legge. Se oggi non c’è niente, il prossimo
+if($('ricorre')&&!unica)prendi('anniversari.js').then(()=>{
+ const ora=new Date(),MESI='gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre'.split(' ');let g,fra=0,v=[];
+ for(;fra<366&&!v.length;fra++){g=new Date(ora.getFullYear(),ora.getMonth(),ora.getDate()+fra);const k=String(g.getMonth()+1).padStart(2,'0')+'-'+String(g.getDate()).padStart(2,'0');v=ANNIV.filter(x=>x[0]===k&&x[1]<g.getFullYear())}
+ if(!v.length)return;fra--;
+ const tondo=x=>{const n=g.getFullYear()-x[1];return n%50===0?0:n%10===0?1:2};
+ v=v.sort((a,b)=>(a[2]!=='e')-(b[2]!=='e')||tondo(a)-tondo(b)||!a[5]-!b[5]).slice(0,3);
+ const nomeG=(g.getDate()===1?'1º':g.getDate())+' '+MESI[g.getMonth()];
+ $('ricorre-t').textContent=(fra?fra===1?'Domani, ':'Il prossimo anniversario: ':'Oggi, ')+nomeG;
+ const u=document.createElement('ul');
+ for(const [,anno,c,t,url,foto,testo] of v){const n=g.getFullYear()-anno,li=document.createElement('li'),d=document.createElement('div'),h=document.createElement('h3'),a=document.createElement('a'),q=document.createElement('span'),p=document.createElement('p');
+  if(foto){const i=new Image(76,95);i.alt='';i.className='mini';i.src='foto/'+foto[0]+'.webp';if(foto[1])i.style.objectPosition=foto[1];li.append(i)}
+  a.href=url;a.textContent=t;h.append(a);q.textContent=(n===1?'Un anno fa':n+' anni fa')+(c==='n'?' nasceva':c==='m'?' moriva':'')+(c==='e'?', nel '+anno:'');p.textContent=testo;d.append(q,h,p);li.append(d);u.append(li)}
+ $('ricorre-l').replaceChildren(u)}).catch(()=>{});
 if(lista){
  const campi=['q','reg','ruo','tem','ord'],primo=matchMedia('(max-width:700px)').matches?8:24,base=[...lista.children],totale=+$('tot').textContent.split(' ')[0];let quante=primo,viste=[],giro=0;
  const bottone=n=>{$('altre').parentElement.hidden=n<=quante;$('altre').textContent=`Mostra altre ${Math.min(24,n-quante)} schede`};
