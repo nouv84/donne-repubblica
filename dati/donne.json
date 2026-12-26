@@ -26,7 +26,8 @@
    "senato-elette",
    "camera-21",
    "dbi-bei",
-   "edd-bei"
+   "edd-bei",
+   "sole-bei"
   ],
   "camera": "https://storia.camera.it/deputato/adele-bei-19040504",
   "stato": "dati-verificati",
@@ -41,7 +42,7 @@
    {
     "titolo": "Diciotto anni di condanna",
     "testo": [
-     "La arrestarono a Roma il 18 novembre 1933. Il Tribunale speciale le diede diciotto anni e lei non fece un nome. Ne scontò otto, quasi tutti nel carcere di Perugia, e poi due di confino a Ventotene, dove fece amicizia con Giuseppe Di Vittorio. I figli crescevano in Unione Sovietica, in un istituto per i bambini dei perseguitati politici. Li riabbracciò soltanto nel 1945.",
+     "La arrestarono a Roma il 18 novembre 1933, tradita da una spia. Passò cinque mesi in isolamento e non fece un nome. Al Tribunale speciale le rinfacciarono di essere madre. “Non preoccupatevi dei miei figli, essi sono in buone mani”, rispose, e parlò dei milioni che soffrivano per colpa loro. Le diedero diciotto anni. Ne scontò otto, quasi tutti nel carcere di Perugia, e poi due di confino a Ventotene, dove fece amicizia con Giuseppe Di Vittorio. I figli crescevano in Unione Sovietica, in un istituto per i bambini dei perseguitati politici. Li riabbracciò soltanto nel 1945.",
      "Tornata libera nell’agosto 1943, organizzò a Roma i Gruppi di difesa della donna. Le riconobbero il grado di capitano e la Croce di guerra."
     ]
    },
@@ -63,7 +64,10 @@
    "testo": "Non pensate alla mia famiglia, qualcuno provvederà; pensate invece ai milioni di bambini che, per colpa vostra, stanno soffrendo la fame in Italia.",
    "dove": "Ai giudici del Tribunale speciale, che le ricordavano i figli lontani. Riportata dall’Enciclopedia delle donne"
   },
-  "nota": "Per l’anno della morte seguiamo il volume del Senato e la Provincia di Perugia (1976); il volume della Camera sulle 21 costituenti indica il 1974."
+  "nota": "Per l’anno della morte seguiamo il volume del Senato e la Provincia di Perugia (1976); il volume della Camera sulle 21 costituenti indica il 1974.",
+  "letture": [
+   "Mirko Sebastiani, “Adele Bei. Madre Costituente”, Istituto Gramsci delle Marche, 2025"
+  ]
  },
  {
   "id": "bianchi",
@@ -168,7 +172,8 @@
    "camera-21",
    "bs-bianchini",
    "topo-bianchini",
-   "bresso-bianchini"
+   "bresso-bianchini",
+   "lab-consultrici"
   ],
   "camera": "https://storia.camera.it/deputato/laura-bianchini-19030823",
   "stato": "dati-verificati",
@@ -213,7 +218,8 @@
   },
   "letture": [
    "Daria Gabusi (a cura di), “Bianchini. L’educazione nella Resistenza e nella Costituzione”, Scholé, 2023"
-  ]
+  ],
+  "nota": "Non è chiaro perché nel 1953 non si ricandidò. Due studiose citate da Rosanna Marsala sostengono che le fu chiesto di lasciare il posto ad altri."
  },
  {
   "id": "conci",
@@ -241,7 +247,8 @@
    "camera-21",
    "ac-055",
    "edd-conci",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "rse-conci"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-conci-18950323",
   "stato": "dati-verificati",
@@ -269,7 +276,7 @@
    {
     "titolo": "L’Europa",
     "testo": [
-     "Fu deputata per quattro legislature e dal 1954 al 1964 guidò il Movimento femminile della Democrazia cristiana. Nel 1955 fu tra le fondatrici dell’Unione femminile europea, che poi presiedette. Entrò in Aula per l’ultima volta il 4 maggio 1965. A ricordarla alla Camera fu anche Aldo Moro, allora presidente del Consiglio."
+     "Fu deputata per quattro legislature e dal 1954 al 1964 guidò il Movimento femminile della Democrazia cristiana. Dal 1954 al 1958 rappresentò la Camera nell’assemblea del Consiglio d’Europa. Nel 1955 fu tra le fondatrici dell’Unione femminile europea; a Berlino, nel 1959, la elessero presidente e lo rimase fino al 1963. Viaggiava molto, anche a Berlino Est, e raccontava quello che vedeva alle lettrici di “Donne d’Italia”. Entrò in Aula per l’ultima volta il 4 maggio 1965. A ricordarla alla Camera fu anche Aldo Moro, allora presidente del Consiglio."
     ]
    }
   ],
@@ -304,7 +311,10 @@
    "camera-21",
    "ac-109",
    "perugia-costituenti",
-   "bresso-de-unterrichter"
+   "bresso-de-unterrichter",
+   "we-deunterrichter",
+   "avv-jervolino",
+   "tn-deunterrichter"
   ],
   "camera": "https://storia.camera.it/deputato/maria-jervolino-19020820",
   "stato": "dati-verificati",
@@ -313,8 +323,9 @@
    {
     "titolo": "Il cognome cambiato",
     "testo": [
-     "Nacque in val di Sole, allora sotto l’Austria. Il cognome della famiglia era von Rechtenthal, prima che il fascismo ne imponesse un altro. Studiò Lettere a Roma e nel 1925 diventò presidente nazionale delle universitarie cattoliche. Frequentava don Giovanni Battista Montini, il futuro Paolo VI, ma anche giovani antifascisti di altre idee, come Guido Calogero e Maria Comandini.",
-     "Nel 1930 sposò l’avvocato napoletano Angelo Raffaele Jervolino. Nel 1946 furono eletti tutti e due alla Costituente. La figlia Rosa sarebbe diventata ministra e sindaca di Napoli."
+     "Nacque in val di Sole, allora sotto l’Austria. Il cognome della famiglia era von Rechtenthal, prima che il fascismo ne imponesse un altro. Durante la prima guerra mondiale andò a scuola a Innsbruck. Studiò Lettere a Roma e nel 1925 diventò presidente nazionale delle universitarie cattoliche. Da allora nel consiglio della federazione sedettero quattro donne e quattro uomini. Frequentava don Giovanni Battista Montini, il futuro Paolo VI, ma anche giovani antifascisti di altre idee, come Guido Calogero e Maria Comandini.",
+     "Nel 1930 sposò l’avvocato napoletano Angelo Raffaele Jervolino. Nel 1946 furono eletti tutti e due alla Costituente. La figlia Rosa sarebbe diventata ministra e sindaca di Napoli.",
+     "A Napoli guidò le donne cattoliche della diocesi e nell’aprile 1945 fondò la sezione cittadina del Centro italiano femminile. Quell’anno andò a Parigi, al congresso delle donne dell’Europa liberata: l’unica cattolica, racconta la nipote Francesca Russo, era lei."
     ]
    },
    {
@@ -326,13 +337,14 @@
    {
     "titolo": "Le scuole dei più piccoli",
     "testo": [
-     "Dal 1947 al 1954 fu la delegata nazionale delle donne democristiane. Lasciò l’incarico per diventare sottosegretaria alla Pubblica istruzione, con la delega alle scuole materne ed elementari, alle accademie e alle biblioteche. Nel 1958, e di nuovo nel 1968, presiedette la commissione che scrisse gli orientamenti per le scuole materne statali."
+     "Dal 1947 al 1954 fu la delegata nazionale delle donne democristiane. Lasciò l’incarico per diventare sottosegretaria alla Pubblica istruzione, con la delega alle scuole materne ed elementari, alle accademie e alle biblioteche. Era la seconda donna al governo, dopo Angela Guidi Cingolani. Nel 1958, e di nuovo nel 1968, presiedette la commissione che scrisse gli orientamenti per le scuole materne statali.",
+     "Già nel 1948 aveva spiegato la sua idea. Nessun obbligo per le famiglie, perché la scuola materna doveva essere una scelta. L’obbligo toccava allo Stato: aprirne una in ogni paese con un minimo di abitanti."
     ]
    },
    {
     "titolo": "Un no al partito",
     "testo": [
-     "Nel 1963 il partito insisteva perché si ricandidasse. Rifiutò e tornò a studiare. Fu vicepresidente mondiale dell’organizzazione per l’educazione prescolastica, eletta a Washington nel 1968 e confermata altre due volte. Restò presidente dell’Opera nazionale Montessori fino alla morte."
+     "Nel 1963 il partito insisteva perché si ricandidasse. Rifiutò e tornò a studiare. Fu vicepresidente mondiale dell’organizzazione per l’educazione prescolastica, eletta a Washington nel 1968 e confermata altre due volte. Restò presidente dell’Opera nazionale Montessori fino alla morte. Nel settembre 2026 Ossana, il suo paese, le ha dedicato il primo convegno di studi."
     ]
    }
   ],
@@ -366,7 +378,8 @@
    "senato-elette",
    "camera-21",
    "edd-delli-castelli",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "mic-delli-castelli"
   ],
   "camera": "https://storia.camera.it/deputato/filomena-delli-castelli-19160928",
   "stato": "dati-verificati",
@@ -395,7 +408,7 @@
    {
     "titolo": "Il cinema e la tv dei ragazzi",
     "testo": [
-     "Deputata nella prima legislatura, chiese di portare la storia dell’arte in tutte le scuole superiori e di usare il cinema per insegnare. Rientrò alla Camera nel dicembre 1955 e ci rimase fino al 1958. Poi lavorò alla Rai, dove si occupò della tv dei ragazzi fino al 1975. Tornata a Pescara, riceveva ogni giorno chi voleva parlare di politica."
+     "Deputata nella prima legislatura, chiese di portare la storia dell’arte in tutte le scuole superiori e di usare il cinema per insegnare. Rientrò alla Camera nel dicembre 1955 e ci rimase fino al 1958. Poi lavorò alla Rai, dove si occupò della tv dei ragazzi fino al 1975. Tornata a Pescara, riceveva ogni giorno chi voleva parlare di politica. Nel 2021 l’Archivio di Stato della città l’ha ricordata con una mostra, insieme all’olimpionica Ondina Valla."
     ]
    }
   ],
@@ -471,7 +484,8 @@
    "dove": "Assemblea Costituente, 22 maggio 1947"
   },
   "letture": [
-   "Maria Federici, “Il cesto di lana”, Sales, 1957"
+   "Maria Federici, “Il cesto di lana”, Sales, 1957",
+   "Maria Grazia Rodomonte, “La parità di genere nel dibattito all’Assemblea Costituente. Il contributo di Maria Agamben Federici”, 2025"
   ]
  },
  {
@@ -498,7 +512,9 @@
    "camera-21",
    "ac-055",
    "edd-gallico-spano",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "avv-figlie",
+   "orru-spano"
   ],
   "camera": "https://storia.camera.it/deputato/nadia-gallico-19160602",
   "stato": "dati-verificati",
@@ -507,7 +523,7 @@
    {
     "titolo": "Tunisi",
     "testo": [
-     "La madre Ketty, farmacista, è ricordata come la prima laureata del Nord Africa. Il padre Renato, avvocato, scriveva sui giornali antifascisti di lingua italiana. Nel 1939 Nadia sposò Velio Spano, dirigente comunista. Nel 1941 il tribunale militare francese la condannò; lei continuò in clandestinità, con la casa aperta alla Resistenza."
+     "La madre Ketty, farmacista, è ricordata come la prima laureata del Nord Africa. Il padre Renato, avvocato, scriveva sui giornali antifascisti di lingua italiana. Nel 1939 Nadia sposò Velio Spano, dirigente comunista. Niente pranzo di nozze: dal municipio corsero tutti in redazione, perché il giornale uscisse alla solita ora. Nel 1941 il tribunale militare francese la condannò; lei continuò in clandestinità, con la casa aperta alla Resistenza."
     ]
    },
    {
@@ -519,21 +535,24 @@
    {
     "titolo": "L’8 marzo in Aula",
     "testo": [
-     "Alla Costituente entrò a trent’anni, insieme al marito. L’8 marzo 1947 si scusò di non essere in piazza con le altre e fece i nomi delle donne uccise nella Resistenza, da Irma Bandiera a Norma Pratelli Parenti. Chiese pace, lavoro, pensioni adeguate e la stessa indennità di contingenza degli uomini.",
+     "Alla Costituente entrò a trent’anni, insieme al marito. Al comizio di chiusura della campagna Togliatti l’aveva chiamata sul palco senza avvisarla, e lei aveva parlato. L’8 marzo 1947 si scusò di non essere in piazza con le altre e fece i nomi delle donne uccise nella Resistenza, da Irma Bandiera a Norma Pratelli Parenti. Chiese pace, lavoro, pensioni adeguate e la stessa indennità di contingenza degli uomini.",
      "Un mese dopo, nel dibattito sulla famiglia, difese l’uguaglianza fra marito e moglie e la fine del marchio “N. N.” per i figli nati fuori dal matrimonio."
     ]
    },
    {
     "titolo": "La Sardegna",
     "testo": [
-     "Fu eletta deputata a Cagliari nel 1948 e nel 1953. Andò a vivere sull’isola e, l’8 marzo 1952, organizzò il primo congresso delle donne sarde. Tornata a Roma nel 1958, lavorò alla sezione esteri del partito, soprattutto sull’Africa. Nel 2004, con Teresa Mattei, chiese al presidente Ciampi di ripristinare i fondi all’Anpi."
+     "Fu eletta deputata a Cagliari nel 1948 e nel 1953. Andò a vivere sull’isola e, l’8 marzo 1952, organizzò il primo congresso delle donne sarde. Parlava in piazze piene di uomini. Alcune donne la ascoltavano nascoste dietro le finestre, perché i mariti non le facevano uscire. Tornata a Roma nel 1958, lavorò alla sezione esteri del partito, soprattutto sull’Africa. Nel 2004, con Teresa Mattei, chiese al presidente Ciampi di ripristinare i fondi all’Anpi."
     ]
    }
   ],
   "frase": {
    "testo": "Nella cabina elettorale le donne per la prima volta hanno scelto a chi dare la fiducia o magari anche da chi farsi influenzare, ma hanno scelto. Sono state libere.",
    "dove": "Sul voto del 1946, intervista a “Noi Donne”, riportata dalla Provincia di Perugia"
-  }
+  },
+  "letture": [
+   "Maurizio Orrù e C. Dore (a cura di), “Velio e Nadia Spano. Due vite per la democrazia”, Anppia Sardegna"
+  ]
  },
  {
   "id": "gotelli",
@@ -565,7 +584,8 @@
    "camera-21",
    "dbi-gotelli",
    "edd-gotelli",
-   "gazzetta-gotelli"
+   "gazzetta-gotelli",
+   "isrsp-gotelli"
   ],
   "camera": "https://storia.camera.it/deputato/angela-gotelli-19050228",
   "stato": "dati-verificati",
@@ -594,7 +614,7 @@
    {
     "titolo": "Roma e Albareto",
     "testo": [
-     "Fu deputata fino al 1963 e sottosegretaria alla Sanità e al Lavoro. Negli stessi anni, dal 1951 al 1958, faceva la sindaca di Albareto: si occupò delle strade, dei trasporti e delle scuole. Per dieci anni presiedette l’Opera nazionale maternità e infanzia. Si ritirò nei primi anni Settanta e tornò a vivere al paese."
+     "Fu deputata fino al 1963 e sottosegretaria alla Sanità e al Lavoro. Fu autrice della legge sul patronato scolastico, l’ente che assisteva gli alunni poveri. Nel 1957 appoggiò alla Spezia la giunta di centrosinistra, che la Chiesa locale vedeva con riserva. Negli stessi anni, dal 1951 al 1958, faceva la sindaca di Albareto: si occupò delle strade, dei trasporti e delle scuole. Per dieci anni presiedette l’Opera nazionale maternità e infanzia. Si ritirò nei primi anni Settanta e tornò a vivere al paese."
     ]
    }
   ],
@@ -633,7 +653,8 @@
    "ee-guidi",
    "dbi-guidi",
    "ac-109",
-   "avvenire-guidi"
+   "avvenire-guidi",
+   "lab-consultrici"
   ],
   "stato": "dati-verificati",
   "raccolta": "costituenti",
@@ -654,7 +675,7 @@
    {
     "titolo": "La prima voce",
     "testo": [
-     "Il 1º ottobre 1945, alla Consulta, si alzò a parlare. Una donna in quell’aula non l’aveva mai fatto. Alla Costituente lavorò alla legge elettorale del Senato e fece parte della commissione che esaminava i bozzetti per l’emblema della Repubblica. Il 3 maggio 1947 legò gli articoli sul lavoro agli accordi internazionali appena discussi a Montréal."
+     "Il 1º ottobre 1945, alla Consulta, si alzò a parlare. Una donna in quell’aula non l’aveva mai fatto. Nel marzo 1946 ottenne, con la comunista Rina Picolato, che al vertice dell’Inps sedessero anche una voce per chi lavorava a domicilio e una per il servizio domestico. Alla Costituente lavorò alla legge elettorale del Senato e fece parte della commissione che esaminava i bozzetti per l’emblema della Repubblica. Il 3 maggio 1947 legò gli articoli sul lavoro agli accordi internazionali appena discussi a Montréal."
     ]
    },
    {
@@ -755,7 +776,8 @@
   },
   "letture": [
    "“Nilde Iotti. Rassegna bibliografica”, a cura della Biblioteca della Camera dei deputati, 2021",
-   "Maria Serena Palieri, “La regina rossa”, in “Donne della Repubblica”, il Mulino, 2017"
+   "Maria Serena Palieri, “La regina rossa”, in “Donne della Repubblica”, il Mulino, 2017",
+   "Leonardo Brancaccio, “Costituzione e democrazia. La lezione di tre madri della Repubblica: Tina Anselmi, Nilde Iotti, Lina Merlin”, Ecra, 2026"
   ]
  },
  {
@@ -779,7 +801,9 @@
    "senato-elette",
    "camera-21",
    "anpi-mattei",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "sole-mattei",
+   "unifi-mattei"
   ],
   "camera": "https://storia.camera.it/deputato/teresa-mattei-19210201",
   "stato": "dati-verificati",
@@ -788,7 +812,7 @@
    {
     "titolo": "Fuori dall’aula",
     "testo": [
-     "Nel 1938 un professore venne a parlare di razza al liceo Michelangelo di Firenze. Teresa si alzò: “Io esco perché non posso assistere a queste vergogne”. Fu radiata da tutte le scuole del Regno. Studiò da sola, diede l’esame di maturità da privatista e nel giugno 1944 si laureò in filosofia."
+     "A sedici anni il padre la mandò a Nizza con il denaro per Carlo e Nello Rosselli. Nel 1938 un professore venne a parlare di razza al liceo Michelangelo di Firenze. Teresa si alzò: “Io esco perché non posso assistere a queste vergogne”. Fu radiata da tutte le scuole del Regno. Studiò da sola, diede l’esame di maturità da privatista e nel giugno 1944 si laureò in filosofia."
     ]
    },
    {
@@ -801,7 +825,7 @@
    {
     "titolo": "La più giovane dell’Assemblea",
     "testo": [
-     "Il 2 giugno 1946 fu eletta con 5.299 preferenze. A venticinque anni sedeva nell’Ufficio di presidenza, come segretaria, e ci restò fino alla fine dei lavori. La chiamavano “la ragazza di Montecitorio”.",
+     "Il 2 giugno 1946 fu eletta con 5.299 preferenze. A venticinque anni sedeva nell’Ufficio di presidenza, come segretaria, e ci restò fino alla fine dei lavori. La chiamavano “la ragazza di Montecitorio”. Il primo giorno, raccontava, un monsignore in tonaca si disse contento di vedere finalmente “le gonnelle” e le offrì un caffè. “Le uniche gonnelle ammesse qui dentro sono le mie, non le sue!”",
      "Il 18 marzo 1947 chiese che le donne potessero diventare magistrate e parlò del “diritto” e del “dovere” di lavorare. Il 10 maggio tornò sul lavoro dei minori e sui diritti delle lavoratrici. In magistratura le donne sarebbero entrate solo dopo una legge del 1963."
     ]
    },
@@ -815,7 +839,7 @@
     "titolo": "La cinepresa ai bambini",
     "testo": [
      "Nel 1955 il suo dissenso dalla linea di Palmiro Togliatti la portò fuori dal partito. Negli anni Sessanta, con Marcello Piccardo e Bruno Munari, si dedicò al cinema fatto dai più piccoli: la Cooperativa di Monte Olimpino, che presiedeva, faceva girare documentari agli alunni delle elementari e ai ragazzi con disabilità.",
-     "Nel 1987 fondò a Ponsacco la Lega per il diritto dei bambini alla comunicazione, e a Pisa, con il figlio Rocco, “Radio Bambina”. Quando morì, a novantadue anni, era l’ultima delle ventuno costituenti."
+     "Nel 1987 fondò a Ponsacco la Lega per il diritto dei bambini alla comunicazione, e a Pisa, con il figlio Rocco, “Radio Bambina”. Propose anche di aggiungere all’articolo 3 della Costituzione la “pari dignità di tutti, bimbi compresi”. Quando morì, a novantadue anni, era l’ultima delle ventuno costituenti."
     ]
    }
   ],
@@ -825,7 +849,8 @@
   },
   "nota": "Le fonti non concordano sulla mimosa: per la Camera la proposta è dell’8 marzo 1945, per la Provincia di Perugia del 1946.",
   "letture": [
-   "Chiara Valentini, “Il coraggio di dire di no”, in “Donne della Repubblica”, il Mulino, 2017"
+   "Chiara Valentini, “Il coraggio di dire di no”, in “Donne della Repubblica”, il Mulino, 2017",
+   "Alice Ginella, “Chicchi la resistente”, Erga, 2025"
   ]
  },
  {
@@ -906,7 +931,9 @@
   "letture": [
    "Lina Merlin e C. Barberis (a cura di), “Lettere dalle case chiuse”, 1955",
    "Lina Merlin, “La mia vita”, a cura di Elena Marinucci, 1989",
-   "Claudia Galimberti, “Un cuore pensante”, in “Donne della Repubblica”, il Mulino, 2017"
+   "Claudia Galimberti, “Un cuore pensante”, in “Donne della Repubblica”, il Mulino, 2017",
+   "Leonardo Brancaccio, “Costituzione e democrazia. La lezione di tre madri della Repubblica: Tina Anselmi, Nilde Iotti, Lina Merlin”, Ecra, 2026",
+   "Monica Fioravanzo, “Lina Merlin. Una donna, due guerre, tre regimi”, FrancoAngeli, 2023"
   ],
   "nota": "Le fonti non concordano sugli studi e sul ritorno dal confino. Per Treccani ebbe a Padova l’abilitazione in francese, per la Camera una laurea in lingue; il ritorno è del novembre 1929 per la prima, del 1930 per la seconda."
  },
@@ -937,7 +964,9 @@
    "senato-elette",
    "camera-21",
    "edd-minella",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "avv-figlie",
+   "piemonte-donne"
   ],
   "camera": "https://storia.camera.it/deputato/angiola-minella-19200203",
   "stato": "dati-verificati",
@@ -953,7 +982,7 @@
    {
     "titolo": "I bambini in viaggio",
     "testo": [
-     "Nel marzo 1946 fu eletta in Consiglio comunale a Savona, alle prime elezioni con le donne, e diventò assessora alla Beneficenza. Con Nadia Spano promosse la campagna per l’infanzia: famiglie di mezza Italia ospitarono bambini poveri o malati, li vestirono e li mandarono a scuola. Molti anni dopo quella storia diventò un libro."
+     "Nel marzo 1946 fu eletta in Consiglio comunale a Savona, alle prime elezioni con le donne, e diventò assessora alla Beneficenza. Con Nadia Spano promosse la campagna per l’infanzia: famiglie di mezza Italia ospitarono bambini poveri o malati, li vestirono e li mandarono a scuola. Molti anni dopo quella storia diventò un libro. La figlia Laura ricorda la solidarietà fra le ventuno elette: “un’unità d’intenti che durò anche dopo quell’esperienza”."
     ]
    },
    {
@@ -974,7 +1003,8 @@
    "dove": "Sul diritto di voto, riportata dalla Provincia di Perugia"
   },
   "letture": [
-   "Angiola Minella, Nadia Spano, Ferdinando Terranova, “Cari bambini, vi aspettiamo con gioia…”, Teti, 1980"
+   "Angiola Minella, Nadia Spano, Ferdinando Terranova, “Cari bambini, vi aspettiamo con gioia…”, Teti, 1980",
+   "Cristina Ricci, “Quando le donne firmarono il futuro”, Graphot"
   ],
   "nota": "Le fonti non concordano sulla segreteria della Federazione democratica internazionale delle donne: dal 1953 per il volume della Camera, dal 1955 per il Senato e per l’Enciclopedia delle donne."
  },
@@ -1001,7 +1031,9 @@
    "camera-21",
    "dbi-montagnana",
    "edd-montagnana",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "sole-montagnana",
+   "piemonte-donne"
   ],
   "camera": "https://storia.camera.it/deputato/rita-montagnana-18950106",
   "stato": "dati-verificati",
@@ -1023,7 +1055,7 @@
    {
     "titolo": "L’Udi e il voto",
     "testo": [
-     "Rientrata nel 1944, fu tra le fondatrici dell’Unione donne italiane e ne fu presidente fino al 1947. Aveva preparato una settimana di mobilitazione per il voto alle donne. Il decreto arrivò prima, alla fine di gennaio del 1945. Con Teresa Mattei è ricordata per la scelta della mimosa come fiore dell’8 marzo.",
+     "Rientrata nel 1944, fu tra le fondatrici dell’Unione donne italiane e ne fu presidente fino al 1947. Una volta vendette duecento copie di “Noi Donne” in quaranta minuti, e le diedero un premio. Aveva preparato una settimana di mobilitazione per il voto alle donne. Il decreto arrivò prima, alla fine di gennaio del 1945. Con Teresa Mattei è ricordata per la scelta della mimosa come fiore dell’8 marzo.",
      "Alla Costituente entrò con 68.722 preferenze, prima della lista comunista a Bologna. In Aula non parlò. Presentò un’interrogazione per le mogli dei militari dispersi che chiedevano un posto da maestra."
     ]
    },
@@ -1038,7 +1070,10 @@
    "testo": "Largo dunque fin da oggi alle donne nei posti di Governo, largo alle donne nell’Assemblea costituente, largo alle donne nelle Amministrazioni Comunali.",
    "dove": "“L’Unità”, 9 maggio 1945. Riportata dal Dizionario biografico degli italiani"
   },
-  "nota": "Per il giorno della morte seguiamo la Camera (18 luglio); Treccani indica il 17. Il viaggio a Mosca è del 1921 per la Camera e per Treccani; altre biografie scrivono 1920."
+  "nota": "Per il giorno della morte seguiamo la Camera (18 luglio); Treccani indica il 17. Il viaggio a Mosca è del 1921 per la Camera e per Treccani; altre biografie scrivono 1920.",
+  "letture": [
+   "Aldo Agosti e Marina Cassi, “La moglie del Partito. Vita di Rita Montagnana Togliatti”, Laterza, 2026"
+  ]
  },
  {
   "id": "nicotra",
@@ -1063,7 +1098,8 @@
    "senato-elette",
    "camera-21",
    "dbi-nicotra",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "ars-siciliane"
   ],
   "camera": "https://storia.camera.it/deputato/maria-nicotra-19130706",
   "stato": "dati-verificati",
@@ -1084,7 +1120,7 @@
    {
     "titolo": "Le carceri e la miseria",
     "testo": [
-     "Rieletta nel 1948 con quasi il doppio dei voti, sedette nella commissione che controllava le condizioni dei detenuti: era l’unica donna. Nel 1952 partecipò all’inchiesta sulla miseria. Con la delegazione visitò il Delta del Po, da Comacchio a Mesola, e molte province siciliane. I risultati riempirono quattordici volumi."
+     "Fu rieletta nel 1948 con quasi il doppio dei voti. Dal gennaio 1949 sedette nella commissione che controllava le condizioni dei detenuti: era l’unica donna. Nel 1952 partecipò all’inchiesta sulla miseria. Con la delegazione visitò il Delta del Po, da Comacchio a Mesola, e molte province siciliane. I risultati riempirono quattordici volumi."
     ]
    },
    {
@@ -1191,7 +1227,9 @@
    "senato-elette",
    "camera-21",
    "dbi-penna",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "balarm-penna",
+   "ars-siciliane"
   ],
   "camera": "https://storia.camera.it/deputato/ottavia-penna-19070412",
   "stato": "dati-verificati",
@@ -1207,13 +1245,13 @@
    {
     "titolo": "Una scelta controcorrente",
     "testo": [
-     "Nella città di don Sturzo e di Mario Scelba si candidò con il Fronte dell’Uomo Qualunque. Aveva contro il vescovo e buona parte dei notabili, e fu eletta con 11.765 preferenze. In Aula portava appuntato il nodo dei Savoia e si alzava malvolentieri quando si applaudiva il capo provvisorio dello Stato."
+     "Nella città di don Sturzo e di Mario Scelba si candidò con il Fronte dell’Uomo Qualunque. Aveva contro il vescovo e buona parte dei notabili, e fu eletta con 11.765 preferenze. In Aula portava appuntato il nodo dei Savoia e si alzava malvolentieri quando si applaudiva il capo provvisorio dello Stato. Sulle lettere incollava il francobollo a testa in giù."
     ]
    },
    {
     "titolo": "Il voto e la Commissione",
     "testo": [
-     "Il 28 giugno 1946 il suo gruppo la candidò a capo provvisorio dello Stato. In luglio fu nominata nella Commissione dei 75 e dopo cinque giorni si dimise. Non tenne discorsi, ma firmò emendamenti sull’istruzione professionale e sulle regioni.",
+     "Il 28 giugno 1946 il suo gruppo la candidò a capo provvisorio dello Stato. Ebbe 32 voti, contro i 396 di Enrico De Nicola e i 42 di Cipriano Facchinetti. In luglio fu nominata nella Commissione dei 75 e dopo cinque giorni si dimise. Non tenne discorsi, ma firmò emendamenti sull’istruzione professionale e sulle regioni.",
      "Le colleghe la frequentavano poco. Angela Gotelli la ricordava come “una distinta signora con cui c’erano rapporti cortesi ma che non fece mai gruppo con noi”. Nel novembre 1947 ruppe con il fondatore del partito, Guglielmo Giannini, e cambiò gruppo."
     ]
    },
@@ -1316,7 +1354,9 @@
    "camera-21",
    "ac-306",
    "edd-rossi",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "cass-rossi",
+   "isral-rossi"
   ],
   "camera": "https://storia.camera.it/deputato/maria-maddalena-rossi-19060929",
   "stato": "dati-verificati",
@@ -1330,6 +1370,13 @@
     ]
    },
    {
+    "titolo": "I bambini di Cassino",
+    "testo": [
+     "Nel 1946 Cassino era una città di macerie, con la fame e la malaria. Con le donne dell’Udi organizzò il viaggio di circa tremila bambini verso le famiglie del Nord. I primi partirono in treno a febbraio. Alcune famiglie finirono per adottarli.",
+     "Sette anni dopo, a un convegno a Pescara, raccontò la storia di uno di loro, conteso fra la professoressa che voleva adottarlo e il padre che chiedeva denaro. Un magistrato le suggerì di cambiare la legge sulle adozioni. Cassino l’ha fatta cittadina onoraria."
+    ]
+   },
+   {
     "titolo": "Porzia in tribunale",
     "testo": [
      "Alla Costituente difese l’uguaglianza fra marito e moglie. Il 26 novembre 1947, mentre un collega parlava, lo interruppe: “La donna deve partecipare a tutti gli ordini e gradi della Magistratura”. Per sostenerlo citò “Il mercante di Venezia”: quando serve un giudice intelligente e umano, Shakespeare sceglie una donna, Porzia. Sul Trattato di pace disse che la pace dura solo se i popoli collaborano."
@@ -1338,7 +1385,7 @@
    {
     "titolo": "Le donne del Lazio meridionale",
     "testo": [
-     "Presiedette l’Udi dal 1947. Il 7 aprile 1952 parlò alla Camera delle donne stuprate nel Lazio meridionale durante la guerra: sessantamila pratiche di pensione e di indennizzo aspettavano ancora una risposta. Lo chiamò “uno dei drammi più angosciosi” del dopoguerra. Si occupò anche di adozioni, per renderle più semplici."
+     "Presiedette l’Udi dal 1947. Il 7 aprile 1952 parlò alla Camera delle donne stuprate nel Lazio meridionale durante la guerra: sessantamila pratiche di pensione e di indennizzo aspettavano ancora una risposta. Lo chiamò “uno dei drammi più angosciosi” del dopoguerra. Il sottosegretario paragonò quelle violenze agli incidenti stradali. “Si vede che lei non è una donna”, ribatté. Si occupò anche di adozioni, per renderle più semplici."
     ]
    },
    {
@@ -1382,7 +1429,8 @@
    "camera-21",
    "ac-138",
    "edd-titomanlio",
-   "perugia-costituenti"
+   "perugia-costituenti",
+   "spiov-guidi"
   ],
   "camera": "https://storia.camera.it/deputato/vittoria-titomanlio-18990422",
   "stato": "dati-verificati",
@@ -1397,7 +1445,7 @@
    {
     "titolo": "Le Regioni",
     "testo": [
-     "Fu eletta alla Costituente con 20.861 preferenze. Il 4 giugno 1947 intervenne a favore delle Regioni: ogni territorio ha esigenze e tradizioni proprie, e riconoscerle voleva dire libertà e democrazia. Nel gennaio 1948, nella discussione sulla legge sulla stampa, chiese che i giornali pubblicassero le rettifiche di chi era stato offeso nella dignità."
+     "Fu eletta alla Costituente con 20.861 preferenze. Il 4 giugno 1947 intervenne a favore delle Regioni: ogni territorio ha esigenze e tradizioni proprie, e riconoscerle voleva dire libertà e democrazia. Il 22 maggio aveva firmato, con altre undici elette, la richiesta di aprire a donne e uomini gli uffici pubblici alle stesse condizioni. Nel gennaio 1948, nella discussione sulla legge sulla stampa, chiese che i giornali pubblicassero le rettifiche di chi era stato offeso nella dignità."
     ]
    },
    {
@@ -4664,7 +4712,8 @@
    "anpi-anselmi",
    "avvenire-anselmi",
    "unione-anselmi",
-   "patria-anselmi"
+   "patria-anselmi",
+   "cfv-esserci"
   ],
   "camera": "https://storia.camera.it/deputato/tina-anselmi-19270325",
   "raccolta": "parlamento",
@@ -4673,13 +4722,14 @@
    {
     "titolo": "Bassano, 26 settembre 1944",
     "testo": [
-     "Il padre lavorava in farmacia e aveva idee socialiste, la madre gestiva un’osteria con la nonna. Lei studiava da maestra a Bassano del Grappa. Un giorno fecero uscire le classi per vedere trentuno prigionieri impiccati. Diventò staffetta, con il nome di Gabriella, e non lo disse in famiglia. Pedalava fra Castelfranco, Treviso e Cittadella: “Non era una gita”, spiegò, “ma è stato un lavoro necessario”."
+     "Il padre lavorava in farmacia e aveva idee socialiste, la madre gestiva un’osteria con la nonna. Lei studiava da maestra a Bassano del Grappa. Un giorno fecero uscire le classi per vedere trentuno prigionieri impiccati. Diventò staffetta, con il nome di Gabriella, e non lo disse in famiglia. Il professore di latino aveva capito, e le faceva trovare una fetta di pane o di polenta nella tasca del cappotto. Pedalava fra Castelfranco, Treviso e Cittadella: “Non era una gita”, spiegò, “ma è stato un lavoro necessario”."
     ]
    },
    {
     "titolo": "Le filande",
     "testo": [
-     "Dopo la guerra si laureò in Lettere alla Cattolica e insegnò alle elementari. Intanto seguiva le operaie delle filande trevigiane: fu delegata del loro sindacato dal 1946 al 1948, poi lavorò in quello dei maestri. Nella Democrazia cristiana si occupò delle ragazze e del Movimento femminile. Nel 1968 fu eletta alla Camera."
+     "Dopo la guerra si laureò in Lettere alla Cattolica e per sette anni insegnò alle elementari, ai figli dei mezzadri. Vedeva le bambine lasciare presto la scuola per i campi. Intanto seguiva le operaie delle filande trevigiane: fu delegata del loro sindacato dal 1946 al 1948, poi lavorò in quello dei maestri. Nella Democrazia cristiana si occupò delle ragazze e del Movimento femminile. Nel 1962 passò due mesi negli Stati Uniti per studiare le scuole e l’integrazione razziale. La ricevette il presidente Kennedy. Nel 1968 fu eletta alla Camera.",
+     "Fu relatrice della legge del 1971 sulle lavoratrici madri."
     ]
    },
    {
@@ -4704,7 +4754,8 @@
   "letture": [
    "Tina Anselmi con Anna Vinci, “Storia di una passione politica”, 2006",
    "Marcella Filippa, “Tina Anselmi. La donna della democrazia”",
-   "Eliana Di Caro ed Elena Doni, “Una donna da primato”, in “Donne della Repubblica”, il Mulino, 2017"
+   "Eliana Di Caro ed Elena Doni, “Una donna da primato”, in “Donne della Repubblica”, il Mulino, 2017",
+   "Leonardo Brancaccio, “Costituzione e democrazia. La lezione di tre madri della Repubblica: Tina Anselmi, Nilde Iotti, Lina Merlin”, Ecra, 2026"
   ],
   "nota": "“Patria indipendente” data al 1978 la nomina a prima ministra: tutte le altre fonti indicano il 1976, e le seguiamo."
  },
