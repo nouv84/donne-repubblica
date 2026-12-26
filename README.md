@@ -2,7 +2,7 @@
 
 Archivio aperto sulle donne nella politica italiana, dalla Resistenza a oggi.
 
-Contiene circa 1400 schede: donne decorate della Resistenza, le 21 elette all'Assemblea Costituente, sindache, parlamentari, ministre e presidenti di Regione. Ogni scheda ha almeno due fonti. La copertura non è completa: che cosa c'è e che cosa manca è scritto nella pagina «Metodo e fonti».
+Contiene oltre 1500 schede: donne decorate della Resistenza, le 21 elette all'Assemblea Costituente, sindache, parlamentari, ministre e presidenti di Regione. Ogni scheda ha almeno due fonti. La copertura non è completa: che cosa c'è e che cosa manca è scritto nella pagina «Metodo e fonti».
 
 Il sito è su https://www.donnerepubblica.it
 
