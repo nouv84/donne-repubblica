@@ -1538,15 +1538,43 @@
    "Sindaca"
   ],
   "sintesi": "Guidò Fanano quando il paese era mezzo distrutto e l’archivio comunale bruciato.",
-  "biografia": "Aveva la licenza elementare e nessuna esperienza politica. Trovò il bilancio in dissesto e moltissimi disoccupati. Nel 1948 ottenne un mutuo di oltre 5 milioni di lire per macello, scuole, acquedotto e fognature. Il Comune costruì case popolari, organizzò colonie al mare e introdusse un prestito d’onore, restituito sulla parola.",
+  "biografia": "Aveva la licenza elementare, tre figli e nessuna esperienza politica. Si trovò a guidare un paese mezzo distrutto.",
   "nota": "L’anagrafe di Fanano andò perduta nel bombardamento del maggio 1944. Il luogo di nascita non è documentato nelle fonti consultate.",
   "fonti": [
    "modena-tosetti",
    "ppd-tosetti",
-   "vv-tosetti"
+   "vv-tosetti",
+   "serri-tosetti"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un paese senza carte",
+    "testo": [
+     "Nel maggio 1944 un bombardamento aveva incendiato l’anagrafe e l’archivio del Comune. Per questo della sua infanzia non sappiamo quasi niente. La madre era maestra. Nel 1930 aveva sposato il calzolaio Domenico Foli. Il Partito comunista la candidò, con l’appoggio dei socialisti."
+    ]
+   },
+   {
+    "titolo": "Cinque milioni e una parola data",
+    "testo": [
+     "Trovò il bilancio in dissesto e moltissimi disoccupati. Nel 1948 ottenne dalla Cassa depositi e prestiti un mutuo di oltre cinque milioni di lire per il macello, le scuole, l’acquedotto e le fognature. I cantieri davano anche lavoro.",
+     "Il Comune costruì case popolari, riattivò il telefono pubblico e mandò al mare i bambini poveri. Introdusse un prestito d’onore: chi riceveva il denaro prometteva, sulla parola, di restituirlo."
+    ]
+   },
+   {
+    "titolo": "La neve e la strada",
+    "testo": [
+     "Nel marzo 1947 la “Domenica del Corriere” la ritrasse in copertina mentre spalava la neve. Chiedeva una strada lungo il Panaro, per avvicinare l’Appennino alla pianura. I lavori cominciarono negli anni Cinquanta."
+    ]
+   },
+   {
+    "titolo": "L’assoluzione",
+    "testo": [
+     "Nel settembre 1950 una denuncia anonima la accusò di aver preso contributi non dovuti per riparare la sua casa bombardata. Si sospese dalla carica e lasciò la politica. Il tribunale la assolse del tutto il 13 giugno 1957, a pochi giorni dalla morte. Nel 2017 i ragazzi delle medie di Fanano hanno raccontato la sua storia in un video."
+    ]
+   }
+  ]
  },
  {
   "id": "carloni",
@@ -1701,15 +1729,41 @@
    "Sindaca"
   ],
   "sintesi": "A 24 anni guidava San Sosti. Alla fine lasciò ai cittadini il conto di ciò che aveva fatto.",
-  "biografia": "Studiò in collegio a Roma, a Trinità dei Monti, e si laureò in Giurisprudenza a Napoli. Si stabilì a San Sosti nel 1943, dopo il matrimonio con l’avvocato Baldo Pisani. Il Consiglio la elesse sindaca all’unanimità. Ottenne i fondi per il municipio, con un cinema annesso, e poi per scuole, strade, acquedotto e mercato coperto. Creò anche un servizio per le famiglie bisognose. Nel 1952 presentò un bilancio delle opere, scusandosi per quelle non realizzate. In seguito scrisse per diversi giornali e presiedette a lungo le Dame di Carità.",
+  "biografia": "“La prima donna in Italia eletta a sindaco”, annunciò “La Stampa” in prima pagina. Aveva ventiquattro anni e un bambino piccolo.",
   "nota": "Il dizionario dell’istituto calabrese indica la nascita il 25 febbraio 1922, ma cita un atto di nascita del 26 gennaio dello stesso anno. Una delle due date è sbagliata: va controllato il registro di Nocara. Per l’elezione, le fonti lette riportano il 24 marzo 1946.",
   "fonti": [
    "icsaic-tufarelli",
    "unione-date",
-   "avvenire-13"
+   "avvenire-13",
+   "cdc-tufarelli",
+   "cdc-nervi"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Trinità dei Monti",
+    "testo": [
+     "Rimase orfana a pochi mesi. Crebbe in collegio a Roma, a Trinità dei Monti, e si laureò in Giurisprudenza a Napoli. Nel 1943 sposò l’avvocato Baldo Pisani e si stabilì a San Sosti."
+    ]
+   },
+   {
+    "titolo": "Le amiche di collegio",
+    "testo": [
+     "Il Consiglio la elesse all’unanimità. In collegio era diventata amica delle figlie di Alcide De Gasperi, e quel legame aiutò a trovare i fondi. Arrivarono il municipio con un cinema annesso, le scuole, le strade, l’acquedotto e il mercato coperto. Creò un servizio per le famiglie bisognose."
+    ]
+   },
+   {
+    "titolo": "Il buio e l’orologio",
+    "testo": [
+     "Nel 1952 lasciò una relazione su tutto quello che aveva fatto. Allora nessuna legge la chiedeva. C’era anche l’orologio pubblico, utile soprattutto a chi lavorava. A tre anni dalla fine della guerra, scrisse, in paese continuava l’oscuramento, “dando in ciò esempio di disciplina… a rovescio”. Si scusò per le opere non realizzate.",
+     "In seguito scrisse per diversi giornali e presiedette a lungo le Dame di Carità."
+    ]
+   }
+  ],
+  "letture": [
+   "“Lydia Toraldo Serra. E altre sindache democristiane nell’Italia della Ricostruzione”"
+  ]
  },
  {
   "id": "nervi-carratelli",
@@ -1727,13 +1781,38 @@
    "Sindaca"
   ],
   "sintesi": "Maestra e sindaca insieme: gli avversari le chiesero di scegliere, lei finì il mandato.",
-  "biografia": "Insegnava nella scuola elementare del paese. Il marito, Vincenzo Carratelli, ne era stato commissario prefettizio durante il fascismo. Capolista alle elezioni del 24 marzo 1946, una settimana dopo fu nominata sindaca con 14 voti, due in più della sua maggioranza. In novembre “La Voce del Popolo”, giornale comunista di Catanzaro, sostenne che non potesse fare la maestra e la sindaca. Sotto la sua amministrazione si costruirono la fognatura e la pavimentazione della strada principale, con lavoro per i disoccupati. Nel 1952 non si ricandidò e tornò a scuola fino alla pensione.",
+  "biografia": "Per i bambini di San Pietro in Amantea era la maestra. Nel 1946 diventò anche la sindaca.",
   "fonti": [
    "icsaic-nervi",
-   "avvenire-13"
+   "avvenire-13",
+   "cdc-nervi"
   ],
   "raccolta": "sindache-1946",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La maestra",
+    "testo": [
+     "Veniva da una famiglia agiata del paese. Si diplomò a Cosenza e tornò a insegnare a casa. Nel 1938 sposò Vincenzo Carratelli, che sotto il fascismo fu commissario prefettizio del Comune. Ebbero due figli."
+    ]
+   },
+   {
+    "titolo": "Contro “La Stella”",
+    "testo": [
+     "Alle elezioni del 24 marzo 1946 era la capolista della Democrazia cristiana. Di fronte aveva “La Stella”, la lista monarchica e liberale guidata da un ricco proprietario terriero. Vinse, contro le previsioni. Una settimana dopo il Consiglio la nominò sindaca con 14 voti, due in più della sua maggioranza. In Consiglio entrò anche un’altra donna, Vincenzina Licarelli."
+    ]
+   },
+   {
+    "titolo": "La scuola o il municipio",
+    "testo": [
+     "“La Voce del Popolo”, giornale comunista di Catanzaro, chiese le dimissioni: con due incarichi, sosteneva, gli alunni rischiavano di aspettarla per strada. Lei finì il mandato. Si costruirono la fognatura e la pavimentazione della strada principale, con lavoro per i disoccupati.",
+     "Nel 1952 non si ricandidò e tornò a scuola fino alla pensione. Dal 2017 il suo ritratto è a Montecitorio, nella Sala delle donne."
+    ]
+   }
+  ],
+  "letture": [
+   "“Lydia Toraldo Serra. E altre sindache democristiane nell’Italia della Ricostruzione”"
+  ]
  },
  {
   "id": "montiroli-coccia",
@@ -1744,22 +1823,45 @@
   "luogo": "Poggio Mirteto",
   "regione": "Lazio",
   "comune": "Roccantica",
-  "mandato": "Dall’8 aprile 1946",
+  "mandato": "8 aprile 1946 – 1951",
   "gruppo": "Partito socialista",
   "ruoli": [
    "Eletta sindaca nel 1946",
    "Sindaca"
   ],
   "sintesi": "Esule in Francia, tornò in Italia vedova. Roccantica la elesse a 48 anni.",
-  "biografia": "Seguì in Francia il marito Ugo Coccia, dirigente socialista riparato all’estero dopo l’omicidio Matteotti. Lì frequentarono Pietro Nenni e Filippo Turati. Coccia morì a Hyères nel 1932 e lei tornò in Italia con il figlio Franco, stabilendosi a Roccantica. Non volle mai essere chiamata “vedova Coccia”. Eletta in Consiglio il 31 marzo 1946, fu nominata sindaca nel pomeriggio dell’8 aprile. La nipote Fiorella ricorda che la votarono donne di partiti diversi e che da sindaca aprì un asilo e introdusse aiuti per le madri.",
-  "nota": "Le date di nascita e morte non compaiono nelle fonti consultate.",
+  "biografia": "Prima del municipio c’erano state Roma, l’esilio in Francia e il ritorno da sola con i figli.",
+  "nota": "Le date di nascita e morte non compaiono nelle fonti consultate. Secondo il Comune rientrò in Italia incinta della seconda figlia; secondo “Avvenire” la bambina aveva già pochi mesi.",
   "fonti": [
    "roccantica-montiroli",
    "avvenire-montiroli",
-   "avvenire-13"
+   "avvenire-13",
+   "punto-montiroli",
+   "soc-coccia"
   ],
   "raccolta": "sindache-1946",
-  "stato": "date-mancanti"
+  "stato": "date-mancanti",
+  "capitoli": [
+   {
+    "titolo": "L’esilio",
+    "testo": [
+     "Fra le giovani della Sabina, racconta la nipote Fiorella, era quella che aveva studiato di più. Sposò Ugo Coccia, avvocato e dirigente socialista. Dopo l’omicidio Matteotti lui riparò in Francia e lei lo seguì. Frequentavano Pietro Nenni e Filippo Turati."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Coccia morì a Hyères nel 1932. Lei riportò in Italia la salma, con il piccolo Franco e una bambina in arrivo. Si stabilì a Roccantica, il paese del marito. Non volle mai essere chiamata “vedova Coccia”."
+    ]
+   },
+   {
+    "titolo": "Le donne del paese",
+    "testo": [
+     "Aveva quarantotto anni quando andarono a chiederle di candidarsi. “La votarono tantissime donne: comuniste, democristiane, socialiste”, dice la nipote. Fu eletta in Consiglio il 31 marzo 1946 e nominata sindaca nel pomeriggio dell’8 aprile.",
+     "Le contadine dovevano poter lavorare: aprì un asilo e introdusse aiuti per le madri. Guidò il Comune fino al 1951. Oggi una piazzetta di Roccantica porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "sanna",
@@ -1884,27 +1986,52 @@
   "id": "fontana",
   "nome": "Ottavia",
   "cognome": "Fontana",
-  "nascita": "",
-  "morte": "",
-  "luogo": "",
+  "nascita": "1894-06-18",
+  "morte": "1949-06-22",
+  "luogo": "Veronella",
   "regione": "Veneto",
   "comune": "Veronella",
-  "mandato": "Dall’agosto 1946 alla morte, tre anni dopo",
+  "mandato": "Agosto 1946 – 22 giugno 1949",
   "gruppo": "Non indicato nelle fonti consultate",
   "ruoli": [
    "Eletta sindaca nel 1946",
    "Sindaca"
   ],
   "sintesi": "Maestra, prima sindaca del Veneto. Morì durante il mandato.",
-  "biografia": "Il Consiglio comunale la scelse nell’agosto del 1946. Restò in carica finché una malattia la uccise, tre anni dopo. In paese si racconta che si fosse ammalata andando nelle risaie piemontesi, dove trattava le condizioni per le mondine di Veronella. Nel 2016 la Presidenza del Consiglio ha consegnato al Comune una targa in suo ricordo. Fino ad allora, il paese non aveva più avuto una sindaca.",
-  "nota": "La scheda è ancora breve: mancano le date di nascita e morte e il gruppo politico. Il viaggio nelle risaie è riferito dal sindaco Michele Garzon come notizia non certa.",
+  "biografia": "Era l’ottava di nove figli, e per questo la chiamarono Ottavia. Fu l’unica a studiare oltre la seconda elementare.",
+  "nota": "Che si sia ammalata in Piemonte è un’ipotesi del suo biografo. Il gruppo politico non è indicato nelle fonti consultate.",
   "fonti": [
    "governo-1946",
    "arena-fontana",
-   "avvenire-13"
+   "avvenire-13",
+   "arena-fontana-ottanta",
+   "heraldo-fontana"
   ],
   "raccolta": "sindache-1946",
-  "stato": "date-mancanti"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’ottava",
+    "testo": [
+     "Il padre lavorava i campi, la madre era casalinga. Il parroco, don Antonio Malesani, si accorse di quanto fosse sveglia. Nel 1916 si diplomò maestra a Verona. Insegnò a Grezzana, poi per quasi vent’anni a Spessa di Cologna e dal 1938 nel suo paese. In famiglia il suo era l’unico stipendio."
+    ]
+   },
+   {
+    "titolo": "Un voto compatto",
+    "testo": [
+     "Il 24 marzo 1946 era stato nominato sindaco un ingegnere, Francesco Bovolin. Cinque mesi dopo si dimise e il Consiglio votò compatto per lei. Si occupò delle case popolari e delle mondine. Ancora nel 2016, dopo di lei, il paese non aveva più avuto una sindaca."
+    ]
+   },
+   {
+    "titolo": "Le risaie",
+    "testo": [
+     "Cercava un accordo per mandare alcune mondine di Veronella a lavorare nelle risaie del Vercellese. Il suo biografo, Guerrino Maccagnan, pensava che si fosse ammalata in quel viaggio in Piemonte. Fece la maestra fino alla fine. Morì a cinquantacinque anni, ancora sindaca."
+    ]
+   }
+  ],
+  "letture": [
+   "Guerrino Maccagnan, “Ottavia Fontana, maestra e sindaco di Veronella”"
+  ]
  },
  {
   "id": "bandiera",

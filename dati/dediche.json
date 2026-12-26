@@ -1743,7 +1743,7 @@
   "comune": "Bologna",
   "regione": "Emilia-Romagna",
   "fonte": "od-bologna",
-  "anno": 2012
+  "anno": "2012"
  },
  {
   "donna": "iotti",
@@ -1800,7 +1800,7 @@
   "comune": "Pescara",
   "regione": "Abruzzo",
   "fonte": "ded-pescara",
-  "anno": 2022
+  "anno": "2022"
  },
  {
   "donna": "iotti",
@@ -6353,7 +6353,7 @@
   "comune": "Torino",
   "regione": "Piemonte",
   "fonte": "malan-via",
-  "anno": 2022
+  "anno": "2022"
  },
  {
   "donna": "borgato-delfina",
@@ -6368,7 +6368,7 @@
   "comune": "Padova",
   "regione": "Veneto",
   "fonte": "zonta-mattino",
-  "anno": 2022
+  "anno": "2022"
  },
  {
   "donna": "maretici",
@@ -6376,7 +6376,7 @@
   "comune": "Perugia",
   "regione": "Umbria",
   "fonte": "maretici-unesco",
-  "anno": 2024
+  "anno": "2024"
  },
  {
   "donna": "turziani",
@@ -6384,5 +6384,43 @@
   "comune": "Scandicci",
   "regione": "Toscana",
   "fonte": "pg-partigiane"
+ },
+ {
+  "donna": "nervi-carratelli",
+  "cosa": "Sala consiliare",
+  "comune": "San Pietro in Amantea",
+  "regione": "Calabria",
+  "anno": "2017",
+  "fonte": "icsaic-nervi"
+ },
+ {
+  "donna": "nervi-carratelli",
+  "cosa": "Premio di poesia per le scuole superiori",
+  "comune": "San Pietro in Amantea",
+  "regione": "Calabria",
+  "anno": "2018",
+  "fonte": "icsaic-nervi"
+ },
+ {
+  "donna": "tufarelli-palumbo",
+  "cosa": "Sala consiliare",
+  "comune": "San Sosti",
+  "regione": "Calabria",
+  "fonte": "icsaic-tufarelli"
+ },
+ {
+  "donna": "tosetti",
+  "cosa": "Via",
+  "comune": "Fanano",
+  "regione": "Emilia-Romagna",
+  "fonte": "vv-tosetti"
+ },
+ {
+  "donna": "tosetti",
+  "cosa": "Murale sulle scuole",
+  "comune": "Fanano",
+  "regione": "Emilia-Romagna",
+  "anno": "2026",
+  "fonte": "visit-tosetti"
  }
 ]
