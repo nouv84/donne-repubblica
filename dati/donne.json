@@ -11719,21 +11719,52 @@
    "Sedicesima legislatura (2008–2013)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Sindaca"
   ],
   "sintesi": "Tornò in Parlamento quattordici anni dopo averlo lasciato.",
-  "biografia": "Veniva dall’insegnamento. Da deputata passò dagli Affari costituzionali al Bilancio. Una sua proposta del 1988 confluì nella legge sulla Commissione nazionale per le pari opportunità. Nel 1989 intervenne sull’idea di una commissione che studiasse gli effetti delle leggi sulla vita delle persone. Fece parte dell’inchiesta sulla condizione giovanile. Fu sottosegretaria alla Giustizia nei governi Amato e Ciampi, fra il 1992 e il 1994. Al Senato si occupò dell’inchiesta sul ciclo dei rifiuti. Dal 2010 al 2013 fu vicepresidente della commissione Ambiente.",
+  "biografia": "Veniva dall’insegnamento. È stata sindaca di Usmate, in Brianza.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il gruppo indicato è quello degli anni alla Camera.",
   "fonti": [
    "senato-1538",
    "gov-amato1",
    "gov-ciampi",
    "dib-mazzuconi",
-   "cam-atti-mazzuconi"
+   "cam-atti-mazzuconi",
+   "cittadino-mazzuconi",
+   "giorno-mazzuconi"
   ],
   "camera": "https://storia.camera.it/deputato/daniela-mazzuconi-19530516",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le pari opportunità",
+    "testo": [
+     "Da deputata passò dagli Affari costituzionali al Bilancio. Una sua proposta del 1988 confluì nella legge sulla Commissione nazionale per le pari opportunità.",
+     "Nel 1989 intervenne sull’idea di una commissione che studiasse gli effetti delle leggi sulla vita delle persone. Fece parte anche dell’inchiesta sulla condizione giovanile."
+    ]
+   },
+   {
+    "titolo": "Via Arenula",
+    "testo": [
+     "Fra il 1992 e il 1994 fu sottosegretaria alla Giustizia, nei governi di Giuliano Amato e Carlo Azeglio Ciampi."
+    ]
+   },
+   {
+    "titolo": "I rifiuti",
+    "testo": [
+     "Rientrò in Parlamento nel 2008, al Senato. Lavorò all’inchiesta sul ciclo dei rifiuti e per questo visitò la discarica di via Molinara, a Desio. Dal 2010 al 2013 fu vicepresidente della commissione Ambiente."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in Brianza",
+    "testo": [
+     "Aveva già presieduto Cem, l’azienda che raccoglie i rifiuti nella zona orientale. Nel 2015 i sindaci la scelsero, tutti d’accordo, per guidare la società dell’inceneritore di Desio.",
+     "Nel 2024 andò a capo del consiglio di amministrazione di Offerta Sociale. È l’azienda pubblica con cui ventinove Comuni assistono minori, anziani e persone con disabilità."
+    ]
+   }
+  ]
  },
  {
   "id": "montecchi",
@@ -11753,10 +11784,11 @@
    "Tredicesima legislatura (1996–2001)",
    "Quattordicesima legislatura (2001–2006)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Assessora"
   ],
   "sintesi": "Fu sottosegretaria in cinque governi.",
-  "biografia": "Impiegata, con il diploma magistrale, alla Camera si occupò a lungo di agricoltura. Nel 1988 si discusse la sua proposta sul latte: come trattarlo e come venderlo. Diventò legge, come quella sull’indennità di maternità per le lavoratrici autonome. Lo stesso anno parlò anche dei prosciutti di Parma e di Modena. Dal 1992 al 1994 fu questora, cioè una dei deputati che curano l’amministrazione di Montecitorio. Con Prodi fu sottosegretaria al Lavoro e poi ai Rapporti con il Parlamento, incarico che mantenne con D’Alema e Amato; nel 2006 passò ai Beni culturali.",
+  "biografia": "Studiava alle magistrali quando arrivò il Sessantotto. L’anno prima era andata con il padre a una manifestazione contro la guerra in Vietnam, che finì con un concerto dei Nomadi.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-prodi1",
@@ -11765,11 +11797,47 @@
    "gov-amato2",
    "gov-prodi2",
    "dib-montecchi",
-   "cam-atti-montecchi"
+   "cam-atti-montecchi",
+   "cv-montecchi",
+   "emilia-montecchi"
   ],
   "camera": "https://storia.camera.it/deputato/elena-montecchi-19540930",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Reggio Emilia",
+    "testo": [
+     "Cominciò a lavorare giovanissima alla federazione del Pci, dove diresse la commissione femminile. Fra il 1980 e il 1986 fu consigliera e assessora in Comune."
+    ]
+   },
+   {
+    "titolo": "Il latte e la maternità",
+    "testo": [
+     "Alla Camera si occupò a lungo di agricoltura. Nel 1988 si discusse la sua proposta sul latte: come trattarlo e come venderlo. Diventò legge, come quella sull’indennità di maternità per le lavoratrici autonome.",
+     "Dal 1992 al 1994 presiedette il collegio dei questori, i deputati che curano l’amministrazione di Montecitorio."
+    ]
+   },
+   {
+    "titolo": "In cinque governi",
+    "testo": [
+     "Con Romano Prodi, nel 1996, fu sottosegretaria al Lavoro e seguì le politiche per l’occupazione. Nel febbraio del 1998 passò ai Rapporti con il Parlamento, incarico che mantenne con Massimo D’Alema e Giuliano Amato.",
+     "Dal 2006 al 2008 si occupò di cinema e spettacolo dal vivo, ai Beni culturali."
+    ]
+   },
+   {
+    "titolo": "Il rock",
+    "testo": [
+     "Per dieci anni scrisse di musica americana su “l’Unità”. Fu tra le persone che vollero il concerto degli U2 a Reggio Emilia, nel 1997."
+    ]
+   },
+   {
+    "titolo": "Gli scioperi e Kabul",
+    "testo": [
+     "Nel 2005 pubblicò “Le bimbe di Kabul”. Dal 2009 al 2016 fece parte dell’autorità che vigila sugli scioperi nei servizi pubblici."
+    ]
+   }
+  ]
  },
  {
   "id": "orlandi",
@@ -15510,16 +15578,42 @@
    "Deputata"
   ],
   "sintesi": "Informatica e dirigente d’azienda, prima donna a guidare la Sardegna.",
-  "biografia": "Ha una laurea in informatica e per anni ha lavorato all’estero, su energia e tecnologie digitali. Rientrò in Italia nel 2018 e guidò Olidata, un’azienda di informatica. Lasciò l’azienda nel 2019 per candidarsi al Parlamento europeo, senza essere eletta. Entrò poi al ministero dello Sviluppo economico, prima da sottosegretaria e dal 2021 da viceministra: sul suo tavolo arrivarono molte vertenze di fabbriche sarde. Fu deputata dal 2022. Il 25 febbraio 2024 vinse le regionali per poche migliaia di voti. Parla quattro lingue, compreso il sardo.",
+  "biografia": "Ha studiato informatica a Pisa. Per anni ha lavorato all’estero, su energia e tecnologie digitali. Parla quattro lingue, compreso il sardo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-todde",
    "post-todde",
-   "avv-todde"
+   "avv-todde",
+   "cv-todde",
+   "ansa-todde-1",
+   "ansa-todde-2",
+   "delibera-todde"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-todde-19690206",
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’azienda",
+    "testo": [
+     "Fondò Energeya, che faceva programmi per il commercio dell’energia. Un gruppo internazionale la comprò nel 2015. L’anno prima l’associazione delle imprenditrici sarde l’aveva premiata.",
+     "Rientrò in Italia nel 2018 e guidò Olidata, un’azienda di informatica. La lasciò nel 2019 per candidarsi al Parlamento europeo, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "Le fabbriche",
+    "testo": [
+     "Entrò nel settembre del 2019 al ministero dello Sviluppo economico, da sottosegretaria. Dal 2021 fu viceministra, con Mario Draghi. Sul suo tavolo arrivarono molte vertenze di fabbriche sarde."
+    ]
+   },
+   {
+    "titolo": "La Sardegna",
+    "testo": [
+     "Fu deputata dal 2022. Il 25 febbraio 2024 vinse le regionali con 3.061 voti di distacco e il 20 marzo fu proclamata presidente.",
+     "A settembre portò in Giunta il disegno di legge sulle aree adatte agli impianti di energia rinnovabile. Alla fine del 2026 teneva anche la delega alla Sanità, presa l’anno prima."
+    ]
+   }
+  ]
  },
  {
   "id": "pucci-elda",
@@ -15940,15 +16034,42 @@
    "Governo"
   ],
   "sintesi": "Prima della politica insegnò nelle classi serali di Carpi.",
-  "biografia": "I suoi studenti erano adulti che avevano dovuto lasciare la scuola. Cominciò a fare politica nel comitato di gestione della scuola d’infanzia del figlio. Guidò Modena per otto mesi. Da assessora regionale propose la legge sull’istruzione che chiamava “non uno di meno”. Fu viceministra della Pubblica istruzione dal 2006 al 2008, poi senatrice. A Palazzo Madama propose una riforma delle funzioni degli enti locali.",
+  "biografia": "Si laureò in Scienze politiche a Bologna. Per dieci anni insegnò diritto ed economia. Nelle classi serali aveva davanti adulti che da ragazzi avevano dovuto lasciare la scuola.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il percorso è quello che ha raccontato lei stessa nell’intervista del 2010.",
   "fonti": [
    "eri-bastico",
    "min-1994",
-   "ddl-32740"
+   "ddl-32740",
+   "educatore-bastico",
+   "noidonne-bastico",
+   "lr-12-2003",
+   "ddl-dislessia",
+   "legge-dsa"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dalla scuola materna al Comune",
+    "testo": [
+     "Cominciò a fare politica nel comitato di gestione della scuola d’infanzia del figlio. Nel 1980 entrò nel consiglio di circoscrizione, poi in quello comunale.",
+     "Per nove anni fu assessora a Modena: prima alla sanità e alle politiche sociali, dal 1992 all’urbanistica e all’ambiente. Nel 1994 diventò sindaca, per otto mesi."
+    ]
+   },
+   {
+    "titolo": "“Non uno di meno”",
+    "testo": [
+     "Così chiamava la legge regionale sull’istruzione che propose da assessora dell’Emilia-Romagna. Fu approvata nel giugno del 2003. Prima di scriverla girò la regione per discuterne.",
+     "Per le elezioni del 2005 aprì il suo primo sito. Raccontò di aver consumato anche “la suola delle scarpe più comode”."
+    ]
+   },
+   {
+    "titolo": "A Roma",
+    "testo": [
+     "Fu viceministra della Pubblica istruzione dal 2006 al 2008, poi senatrice. Firmò con altri la proposta da cui nacque, nel 2010, la legge sulla dislessia a scuola. Presentò anche una riforma delle funzioni degli enti locali."
+    ]
+   }
+  ]
  },
  {
   "id": "mistrello-destro",
@@ -17718,18 +17839,50 @@
    "Undicesima legislatura (1992–1994)",
    "Dodicesima legislatura (1994–1996)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Insegnante, dopo Roma tornò in Consiglio comunale e ci rimase per anni.",
-  "biografia": "Dal maggio del 1994 al gennaio del 1995 fu sottosegretaria alla Pubblica istruzione. Nel 1992, insieme alla Camera, era stata eletta anche nel Consiglio comunale di Montagnana. Nel 1996 si candidò al Senato, senza essere eletta. Lasciata la Camera sedette nei Consigli comunali di Abano, dal 1997, e di Padova, dal 2004: qui fu capogruppo e per due volte vicepresidente dell’assemblea. Dal 2014 al 2017 fu consigliera provinciale.",
+  "biografia": "Si laureò in Pedagogia e insegnò italiano alle superiori. Nel 1992 fu eletta nello stesso anno alla Camera e nel Consiglio comunale di Montagnana.",
   "fonti": [
    "gaz-mazzetto",
    "rv-mazzetto",
-   "mp-mazzetto"
+   "mp-mazzetto",
+   "camera-mazzetto",
+   "corveneto-mazzetto",
+   "padovaoggi-mazzetto",
+   "unita-mazzetto"
   ],
   "camera": "https://storia.camera.it/deputato/mariella-mazzetto-19430331",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli esami di riparazione",
+    "testo": [
+     "Da deputata firmò il progetto della Lega per abolirli. Dal maggio del 1994 al gennaio del 1995 fu sottosegretaria alla Pubblica istruzione. In quei mesi annunciò anche una bozza di legge su orari e calendario delle superiori."
+    ]
+   },
+   {
+    "titolo": "L’infanzia",
+    "testo": [
+     "Dal giugno del 1995 lavorò nella commissione speciale per l’infanzia. Nel 1996 si candidò al Senato, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "In Consiglio comunale",
+    "testo": [
+     "Fu consigliera ad Abano dal 1997 al 2001 e a Padova dal 2004. Qui fece la capogruppo e per due volte la vicepresidente dell’assemblea. Dal 2014 al 2017 sedette anche in Provincia.",
+     "Fece parte dell’Istituto regionale ville venete."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Alla sua morte la salutò anche chi in aula le stava di fronte. “La sua presenza in aula non passava inosservata”, disse il capogruppo del Partito Democratico: finita la seduta, con lei si poteva scherzare."
+    ]
+   }
+  ]
  },
  {
   "id": "maiolo",
@@ -17924,16 +18077,49 @@
    "Governo"
   ],
   "sintesi": "Giurista, fu sottosegretaria per quattro anni, con tre governi.",
-  "biografia": "Avvocata e docente universitaria, dal maggio del 1996 al dicembre del 1999 lavorò al ministero dell’Interno. Seguì i rapporti con gli enti locali: nel gennaio del 1998 portò a un convegno la posizione del governo sui piccoli Comuni. Passò per pochi giorni ai Beni culturali, poi alla Presidenza del Consiglio, fino all’aprile del 2000. Da deputata propose un difensore civico nazionale e il riconoscimento di alcuni diritti politici agli stranieri residenti in Italia.",
+  "biografia": "Avvocata e docente universitaria, fu eletta a Treviso.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "unita-piccoli-1998",
    "ddl-677",
-   "ddl-676"
+   "ddl-676",
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "camera-vigneri",
+   "legge-265-1999",
+   "ibs-vigneri"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-vigneri-19390109",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I Comuni",
+    "testo": [
+     "Dal maggio del 1996 al dicembre del 1999 lavorò al ministero dell’Interno e seguì i rapporti con gli enti locali. Nel gennaio del 1998 portò a un convegno la posizione del governo sui piccoli Comuni.",
+     "In quegli anni il governo preparò una riforma di Comuni e Province. Il Parlamento la approvò nell’estate del 1999."
+    ]
+   },
+   {
+    "titolo": "Acqua, autobus, rifiuti",
+    "testo": [
+     "Il disegno di legge del 1998 sui servizi pubblici locali è ricordato con due nomi: il suo e quello del ministro, Giorgio Napolitano. Nel 2011 tornò sul tema in un libro, scritto con Claudio De Vincenti."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Voleva un difensore civico nazionale. Chiese di cambiare la Costituzione su due punti: i decreti d’urgenza dei governi e il voto locale per gli stranieri residenti in Italia."
+    ]
+   },
+   {
+    "titolo": "Gli ultimi incarichi",
+    "testo": [
+     "Alla fine del 1999 passò per pochi giorni ai Beni culturali, poi alla Presidenza del Consiglio, dove si occupò di funzione pubblica fino all’aprile del 2000."
+    ]
+   }
+  ]
  },
  {
   "id": "mussolini",
@@ -18192,17 +18378,53 @@
    "Governo"
   ],
   "sintesi": "Nell’aprile del 2020, da pensionata, tornò in corsia in un ospedale Covid.",
-  "biografia": "Medica ospedaliera, rimase al Senato per quattro legislature e fu sottosegretaria. È stata anche direttrice dell’Istituto superiore di sanità. Quando la Protezione civile cercò medici partì da Arezzo per Fidenza. “Sono un medico chiamato a fare la sua parte”, disse. Da senatrice presentò nel 1993 un testo per risanare la spesa sanitaria, e più tardi propose l’assistenza a casa per i malati terminali e un’agenzia nazionale per i farmaci.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il periodo da sottosegretaria è da verificare.",
+  "biografia": "Lavorava in medicina interna all’ospedale di Arezzo. Rimase al Senato per quattro legislature.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-249",
    "naz-bettoni",
    "ddl-6946",
    "ddl-6945",
-   "sen11-1749"
+   "sen11-1749",
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "naz-bettoni-2",
+   "naz-bettoni-3",
+   "qs-bettoni",
+   "ddl-251",
+   "legge-251-2000",
+   "legge-43-2006"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La spesa e le cure",
+    "testo": [
+     "Nel 1993 presentò un testo per risanare la spesa sanitaria. Tre anni dopo propose l’assistenza a casa per i malati terminali e un’agenzia nazionale per i farmaci."
+    ]
+   },
+   {
+    "titolo": "Infermiere e ostetriche",
+    "testo": [
+     "Nel 1996 firmò con altri senatori la proposta da cui nacque, nel 2000, la legge sulle professioni infermieristiche e tecniche. Una sua proposta confluì nella legge del 2006 sugli ordini e sulla formazione di chi le esercita."
+    ]
+   },
+   {
+    "titolo": "Al ministero e all’Istituto",
+    "testo": [
+     "Fu sottosegretaria alla Sanità con Rosy Bindi, nel primo governo Prodi e nei due governi D’Alema. Nel 2004 si candidò a sindaca di Arezzo e perse. Dal 2007 alla fine del 2013 fu direttrice generale dell’Istituto superiore di sanità."
+    ]
+   },
+   {
+    "titolo": "Fidenza, aprile 2020",
+    "testo": [
+     "Quando la Protezione civile cercò medici aveva quasi settant’anni. Partì il 1º aprile con il primo gruppo e lavorò tre settimane all’ospedale di Fidenza. “Se si è medici, si rimane medici per tutta la vita”, disse dopo.",
+     "A giugno il presidente Sergio Mattarella le diede un’onorificenza."
+    ]
+   }
+  ]
  },
  {
   "id": "bucciarelli",
@@ -18258,7 +18480,7 @@
    "Governo"
   ],
   "sintesi": "Antropologa, nel 2007 diventò la seconda donna alla guida dell’Enpa, l’ente protezione animali.",
-  "biografia": "La prima, Anna Winter, l’aveva fondata con Garibaldi nel 1871. Rocchi insegnava alla Sapienza. Al Senato, dal novembre 1992, presiedette il gruppo dei Verdi. Un mese dopo propose nuove regole sul cognome dei coniugi e dei figli. Dal 1996 al 2000 fu sottosegretaria alla Pubblica istruzione, poi alla Sanità fino al 2001. Tornata ai banchi del Parlamento, propose un garante per i diritti degli animali e il divieto di usarli nei circhi. Finito il lavoro in Parlamento si dedicò all’Enpa, di cui aveva già diretto la sezione romana.",
+  "biografia": "Insegnava alla Sapienza. Al Senato, dal novembre 1992, presiedette il gruppo dei Verdi.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2054",
@@ -18266,11 +18488,42 @@
    "ap-rocchi",
    "ddl-14122",
    "ddl-14115",
-   "sen11-828"
+   "sen11-828",
+   "gov-prodi1",
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2",
+   "dm-barbieri"
   ],
   "camera": "https://storia.camera.it/deputato/carla-rocchi-19420311",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I cognomi",
+    "testo": [
+     "Un mese dopo propose nuove regole sul cognome dei coniugi e dei figli."
+    ]
+   },
+   {
+    "titolo": "Scuola e sanità",
+    "testo": [
+     "Dal 1996 al 2000 fu sottosegretaria alla Pubblica istruzione, con tre presidenti del Consiglio: Romano Prodi, Massimo D’Alema e Giuliano Amato. Il 4 agosto 2000 passò alla Sanità e vi rimase fino al 2001."
+    ]
+   },
+   {
+    "titolo": "I circhi",
+    "testo": [
+     "Eletta alla Camera, nel giugno del 2001 propose un garante per i diritti degli animali e il divieto di usarli nei circhi."
+    ]
+   },
+   {
+    "titolo": "L’Enpa",
+    "testo": [
+     "Aveva già diretto la sezione romana dell’ente. Il 30 marzo 2007 fu annunciata la sua elezione a presidente nazionale. Prima di lei c’era stata una sola donna: Anna Winter, che l’aveva fondato con Garibaldi nel 1871. Nel 2019 l’assemblea dei soci la rielesse."
+    ]
+   }
+  ]
  },
  {
   "id": "fabj",
@@ -18865,16 +19118,47 @@
    "Governo"
   ],
   "sintesi": "Magistrata, fu sottosegretaria con Berlusconi, D’Alema e Amato.",
-  "biografia": "Aveva lavorato nei tribunali di Canicattì e Caltanissetta. Al governo andò appena eletta, nel maggio del 1994, al ministero dell’Interno. Dal 1998 al 2001 fu invece alla Giustizia. Nel 2009 sedeva nel consiglio di amministrazione di Unicredit. Fra il 1996 e il 1997 propose di valutare la professionalità dei magistrati e di punire chi sostiene la mafia dall’esterno.",
+  "biografia": "Lavorò come magistrata a Canicattì e Caltanissetta.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cw-licalzi",
    "ddl-3072",
-   "ddl-3806"
+   "ddl-3806",
+   "gov-dalema1",
+   "gov-dalema2",
+   "gov-amato2",
+   "camera-licalzi"
   ],
   "camera": "https://storia.camera.it/deputato/marianna-li-calzi-19490321",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Subito al governo",
+    "testo": [
+     "Fu eletta alla Camera nel 1994. A maggio era già sottosegretaria all’Interno, nel primo governo Berlusconi."
+    ]
+   },
+   {
+    "titolo": "I magistrati",
+    "testo": [
+     "Nella legislatura seguente scrisse diverse proposte sul suo vecchio mestiere. Voleva valutare la professionalità dei magistrati e mettere un limite di tempo agli incarichi di chi dirige gli uffici.",
+     "Altre riguardavano chi collabora con la giustizia e chi sostiene la mafia dall’esterno."
+    ]
+   },
+   {
+    "titolo": "Alla Giustizia",
+    "testo": [
+     "Dal 1998 al 2001 fu sottosegretaria con Massimo D’Alema e Giuliano Amato."
+    ]
+   },
+   {
+    "titolo": "In banca",
+    "testo": [
+     "Nel 2009 fu confermata nel consiglio di amministrazione di Unicredit, per la Fondazione Banco di Sicilia e la Regione Siciliana."
+    ]
+   }
+  ]
  },
  {
   "id": "viale",
@@ -18890,17 +19174,50 @@
    "Dodicesima legislatura (1994–1996)",
    "Deputata",
    "Governo",
-   "Assessora"
+   "Assessora",
+   "Consigliera regionale"
   ],
   "sintesi": "Fu eletta alla Camera a ventisette anni.",
-  "biografia": "Avvocata, aveva cominciato nel 1992 dal Consiglio comunale di Ventimiglia. Da deputata fu segretaria della Commissione antimafia. Lavorò poi al ministero della Giustizia: si occupò di minori e diresse l’ufficio dei diritti umani. Nel 2010 diventò sottosegretaria: un anno all’Economia, poi all’Interno fino al novembre del 2011. Nel 2015 diventò vicepresidente della Liguria, con la delega alla sanità.",
+  "biografia": "Avvocata, aveva cominciato nel 1992 dal Consiglio comunale di Ventimiglia. Da deputata fu segretaria della Commissione antimafia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "qs-viale"
+   "qs-viale",
+   "gov-berl4",
+   "camera-viale",
+   "primo-viale",
+   "lr-17-2016",
+   "qs-viale-2"
   ],
   "camera": "https://storia.camera.it/deputato/sonia-viale-19661211",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Minori e diritti umani",
+    "testo": [
+     "Dal 2002 al 2006 lavorò al ministero della Giustizia, come vice capo del dipartimento che si occupa dei minori. Nel 2006 diresse l’ufficio del contenzioso e dei diritti umani."
+    ]
+   },
+   {
+    "titolo": "Due ministeri",
+    "testo": [
+     "Dal 2008 fu capo della segreteria tecnica di Roberto Maroni, ministro dell’Interno. Nel maggio del 2010 diventò sottosegretaria all’Economia. Un anno dopo passò all’Interno, fino al novembre del 2011."
+    ]
+   },
+   {
+    "titolo": "La sanità ligure",
+    "testo": [
+     "Nel 2015 diventò vicepresidente della Liguria, con la delega alla sanità. L’anno seguente la Regione creò A.Li.Sa., l’Azienda ligure sanitaria.",
+     "A novembre il Consiglio regionale approvò il riordino che lei seguiva. Nelle Asl arrivò un direttore sociosanitario, per collegare gli ospedali e l’assistenza sul territorio."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Nel gennaio del 2024 entrò in Consiglio regionale, al posto di un collega nominato assessore."
+    ]
+   }
+  ]
  },
  {
   "id": "bartolich",
