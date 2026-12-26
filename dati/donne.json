@@ -41356,7 +41356,7 @@
   "attiva": "Ponte Chiasso (Como), sul confine svizzero",
   "formazione": "Gruppo Fra.Ma",
   "sintesi": "Dal giardino di casa, a Ponte Chiasso, fece passare i fuggiaschi attraverso la rete del confine svizzero.",
-  "biografia": "Abitava con il marito, ex finanziere e calzolaio, in via Vela 1 a Ponte Chiasso. Il giardino dava sulla rete di confine, e dall’8 settembre 1943 da lì passarono in Svizzera ebrei e disertori. Quando il marito partì per la Germania, lei continuò. Con il finanziere Gavino Tolis faceva arrivare oltre la rete lettere, denaro e documenti del gruppo Fra.Ma, che riforniva le brigate partigiane. Nell’aprile del 1944 Tolis fu preso mentre le passava due involucri di banconote. Lei fu arrestata e portata nel carcere di San Donnino a Como, poi a San Vittore, a Bolzano e a Ravensbrück. Tornò a casa nell’ottobre del 1945.",
+  "biografia": "Veniva da Caltanissetta. Con il marito Salvatore Luca, ex finanziere e calzolaio, abitava a Ponte Chiasso. In fondo al giardino c’era la rete del confine svizzero.",
   "nota": "Il catalogo ANPI mette il ritorno “dopo l’estate del ’45”; Patria indipendente e Avvenire indicano ottobre 1945, la figlia “alla fine del 1945”. La medaglia fu conferita alla memoria nel 2018.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41369,7 +41369,34 @@
    "part-panzica-2",
    "part-panzica-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il buco nella rete",
+    "testo": [
+     "Dopo l’8 settembre 1943 la rete fu tagliata alla base. Per tre giorni la casa si riempì di ebrei e di soldati in fuga, che da lì passarono in Svizzera. Nel gennaio 1944 il marito, sospettato, partì per la Germania con i due figli maggiori."
+    ]
+   },
+   {
+    "titolo": "La postina",
+    "testo": [
+     "Giuseppina rimase con i due più piccoli e continuò. Il finanziere Gavino Tolis le portava lettere, denaro e documenti del gruppo Fra.Ma, che riforniva i partigiani. Lei li faceva arrivare dall’altra parte."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "Il 24 aprile 1944 Tolis fu sorpreso vicino all’orto mentre le passava due involucri con 234.000 lire. Presero anche lei. I bambini, di dodici e nove anni, finirono in due collegi. Tolis morì nel lager di Gusen, in dicembre."
+    ]
+   },
+   {
+    "titolo": "Ravensbrück",
+    "testo": [
+     "Passò dal carcere di Como a San Vittore, poi la portarono a Bolzano e poi a Ravensbrück. Una prigioniera slovena la protesse negli ultimi giorni del campo. Tornò a Ponte Chiasso nell’ottobre del 1945, dopo una lunga degenza in ospedale.",
+     "Raccontò pochissimo. La sua storia è emersa grazie alla figlia Rosaria e alle ricerche del Museo storico della Guardia di Finanza. La medaglia d’oro al merito civile è del 2018."
+    ]
+   }
+  ]
  },
  {
   "id": "dalla-ca",
@@ -42193,7 +42220,7 @@
   "attiva": "Monti tra Gualdo Tadino e Nocera Umbra, poi Alfonsine",
   "formazione": "4ª Brigata Garibaldi di Foligno, poi 28ª Brigata Garibaldi “Mario Gordini”",
   "sintesi": "Nel gennaio 1945 partì volontaria da Foligno per continuare la guerra in Romagna.",
-  "biografia": "Viveva a Colle di Nocera Umbra. Dal 25 novembre 1943 fece parte della IV brigata Garibaldi di Foligno, comandata da Domenico Tittarelli, con il grado di sergente. Assisteva i compagni e dava sepoltura ai caduti. Dopo la liberazione di Foligno chiese di entrare nel gruppo di combattimento “Cremona”, che non accettava donne. Si unì allora alla 28ª brigata Garibaldi “Mario Gordini”, guidata da Arrigo Boldrini. Per la liberazione di Alfonsine, il 10 aprile 1945, ebbe la Croce al merito di guerra. Dopo la guerra fu impiegata comunale.",
+  "biografia": "Era nata a Gualdo Tadino e viveva a Colle di Nocera Umbra. Il fratello Ugo era tornato menomato dalla Russia. Anche per questo scelse la Resistenza.",
   "nota": "Il dizionario dell’ISUC la dice impiegata del Comune di Nocera Umbra fino al 1977, TRG Media del Comune di Foligno. TRG Media la colloca nella divisione “Cremona”, il dizionario nella 28ª brigata Garibaldi.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -42205,7 +42232,27 @@
    "part-pascolini-2",
    "part-pascolini-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sergente",
+    "testo": [
+     "Dal 25 novembre 1943 combatté nella IV brigata Garibaldi di Foligno, comandata da Domenico Tittarelli. Le fu riconosciuto il grado di sergente. Assisteva i compagni e dava sepoltura ai morti."
+    ]
+   },
+   {
+    "titolo": "Volontaria per il Nord",
+    "testo": [
+     "Quando Foligno fu libera avrebbe potuto fermarsi. Il 15 gennaio 1945 partì con altri volontari per il gruppo di combattimento “Cremona”, che però non accettava donne. Entrò allora nella 28ª brigata Garibaldi di Arrigo Boldrini. Per la liberazione di Alfonsine, il 10 aprile, ebbe la Croce al merito di guerra."
+    ]
+   },
+   {
+    "titolo": "Il 25 aprile",
+    "testo": [
+     "Dopo la guerra fu impiegata comunale. Lasciò la sua casa per i danni del terremoto del 1997. Nel 2008 Foligno la applaudì in piazza. L’anno dopo era in ospedale: il 25 aprile il sindaco andò a portarle una medaglia. Morì undici giorni più tardi."
+    ]
+   }
+  ]
  },
  {
   "id": "lupidi",
@@ -42218,7 +42265,7 @@
   "attiva": "Foligno e montagna folignate",
   "formazione": "Brigata Garibaldi di Foligno",
   "sintesi": "Riportò in città su un asino il fratello partigiano, ferito in montagna.",
-  "biografia": "Lavorava all’ufficio anagrafe del Comune di Foligno. Quando il fratello Franco, comandante del battaglione “Angelo Morlupo”, fu ferito, lo raggiunse in montagna e lo portò in città sul dorso di un asino. Contro di lei fu emesso un mandato di cattura e dovette tornare sui monti. Nella brigata Garibaldi di Foligno curava feriti e malati, seppelliva i caduti, trasportava e nascondeva armi, cercava viveri. Non prese parte ad azioni militari. Il CLN provinciale la riconobbe viceintendente sanitario, con il grado di sottotenente. Nel dopoguerra militò nel Partito repubblicano.",
+  "biografia": "Il padre era ferroviere e comunista, altri in famiglia erano repubblicani. In casa se ne discuteva spesso. Britania lavorava all’ufficio anagrafe del Comune di Foligno.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -42228,7 +42275,27 @@
    "part-pascolini",
    "part-pascolini-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’asino",
+    "testo": [
+     "Il fratello Franco comandava il battaglione “Angelo Morlupo” e fu ferito. Lei lo raggiunse in montagna e lo riportò in città sul dorso di un asino. Per questo la cercavano. Dovette tornare sui monti e restarci."
+    ]
+   },
+   {
+    "titolo": "In brigata",
+    "testo": [
+     "Nella brigata Garibaldi di Foligno curava feriti e malati e seppelliva i caduti. Trasportava e nascondeva armi, ma non ne usò mai. Partecipava alle riunioni e cercava da mangiare per tutti."
+    ]
+   },
+   {
+    "titolo": "Sottotenente",
+    "testo": [
+     "Finita la guerra, il Comitato di liberazione provinciale la riconobbe viceintendente sanitario, con il grado di sottotenente. Ebbe la Croce al merito di guerra. Militò nel Partito repubblicano, seguendo Ugo La Malfa."
+    ]
+   }
+  ]
  },
  {
   "id": "formica",
@@ -42240,8 +42307,8 @@
   "attiva": "Foligno, Monte Subasio, Perugia",
   "formazione": "Brigata Garibaldi di Foligno",
   "sintesi": "Teneva i collegamenti tra la brigata Garibaldi di Foligno e il Comitato di liberazione.",
-  "biografia": "Entrò nella Resistenza con i fratelli Luciano e Marcello, dopo l’arresto del padre Settimio, repubblicano. Con loro aiutò due slavi, Paul e Milan, a fuggire dall’ospedale di Foligno, poi li seguì sul Monte Subasio. Era informatrice e addetta ai collegamenti tra la brigata Garibaldi di Foligno e il CLN. Fu arrestata due volte e subì violenze. Nel carcere di Perugia si rifiutò di rammendare le tende dei tedeschi e convinse le altre detenute a fare lo stesso. Fuggì quando un bombardamento colpì l’infermeria. Nel 2010 il Comune di Foligno le consegnò il Baiocco d’Argento.",
-  "nota": "Il giorno di nascita non è indicato. Nessuna fonte letta indica la morte.",
+  "biografia": "Era molto giovane quando il padre Settimio, repubblicano, finì in carcere a Perugia. Con i fratelli Luciano e Marcello entrò nella Resistenza.",
+  "nota": "Il giorno di nascita non è indicato. Nessuna fonte letta indica la morte. Il testo della Provincia le attribuisce diciassette anni all’inizio della Resistenza.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -42251,7 +42318,28 @@
    "part-pascolini-2",
    "part-formica-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Subasio",
+    "testo": [
+     "I tre fratelli aiutarono due slavi, Paul e Milan, a fuggire dall’ospedale di Foligno. Poi li seguirono sul monte Subasio. Giorgina raccoglieva informazioni e teneva i collegamenti tra la brigata Garibaldi e il Comitato di liberazione. Cercava anche da mangiare per una decina di persone."
+    ]
+   },
+   {
+    "titolo": "Le tende dei tedeschi",
+    "testo": [
+     "Fu arrestata due volte, prima dai fascisti e poi dai tedeschi. La interrogarono sotto la minaccia della fucilazione e la torturarono. Nel carcere di Perugia si rifiutò di rammendare le tende dei tedeschi. Convinse le altre detenute a fare lo stesso.",
+     "Una bomba colpì l’infermeria del carcere e un gruppo di prigionieri scappò. C’erano anche lei e il padre. Tornarono a casa insieme, attraverso i campi."
+    ]
+   },
+   {
+    "titolo": "Una delle tante",
+    "testo": [
+     "Si sposò nel 1948 e andò in Puglia, dove più tardi imparò a gestire un’azienda agricola. Si considerava “una delle tante donne che sentirono il bisogno di adoperarsi per la libertà”. Nel 2010 Foligno le consegnò il Baiocco d’Argento."
+    ]
+   }
+  ]
  },
  {
   "id": "frosone-tiriduzzi",
@@ -42263,7 +42351,7 @@
   "attiva": "Abeto di Preci e Norcia",
   "formazione": "Banda Melis",
   "sintesi": "Faceva ventiquattro chilometri al giorno a piedi per portare viveri al comandante Melis.",
-  "biografia": "Aveva sedici anni nel 1943 e abitava ad Abeto di Preci. Collaborava con la banda di Ernesto Melis. In casa sua trovavano riparo i partigiani, e le armi venivano nascoste nell’orto. Quando Melis, malato e con una taglia sulla testa, fu spostato a Norcia dalle sorelle Marucci, Luigina gli portava ogni giorno carne, biscotti o ricotta in uno zaino: dodici chilometri all’andata e altrettanti al ritorno. Superò due posti di blocco con l’oro raccolto per riscattare il partigiano Sergio Forti, ma arrivò quando era già stato ucciso. Dopo la guerra fece volontariato nei paesi distrutti e partecipò al Centro italiano femminile.",
+  "biografia": "Nel 1943 aveva sedici anni e viveva ad Abeto di Preci, sui monti vicino a Norcia. Collaborava con la banda partigiana di Ernesto Melis.",
   "nota": "L’anno di nascita è ricavato dall’età: sedici anni nel 1943. Le fonti la dicono di Abeto di Preci, senza un atto di nascita. La data di morte non è indicata. Il profilo della Provincia riprende in parte l’intervista pubblicata dall’ISUC.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -42275,7 +42363,33 @@
    "part-frosone-tiriduzzi",
    "part-pascolini-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le porte aperte",
+    "testo": [
+     "In paese molti avevano paura. La casa di Luigina restò aperta. I ragazzi arrivavano sfiniti, nella neve. La famiglia preparava letti di fortuna e al mattino cancellava ogni traccia. Le armi erano nascoste nell’orto. Per mesi ospitarono anche due sposi ebrei austriaci e un professore di Lione."
+    ]
+   },
+   {
+    "titolo": "Lo zaino",
+    "testo": [
+     "Sul comandante Melis c’era una taglia. Aveva la febbre a quaranta e di notte fu portato a Norcia, dalle sorelle Marucci. Ogni giorno Luigina gli portava carne, biscotti o ricotta: dodici chilometri all’andata e dodici al ritorno, a piedi. La madre piangeva quando la vedeva partire."
+    ]
+   },
+   {
+    "titolo": "L’oro",
+    "testo": [
+     "Sergio Forti, un partigiano triestino, fu arrestato con la dinamite in mano. I suoi familiari misero insieme dell’oro per riscattarlo. Luigina partì con una ragazza e un partigiano ferito, fingendo una visita all’ospedale. Superarono due posti di blocco. A Norcia seppero che Forti era già stato ucciso."
+    ]
+   },
+   {
+    "titolo": "Gli scarponi",
+    "testo": [
+     "Molti anni dopo ricordò che da ragazze sognavano un paio di scarpe femminili e avevano ai piedi solo scarponi. Con il marito, maestro elementare, si dedicò al volontariato. Partecipò al Centro italiano femminile."
+    ]
+   }
+  ]
  },
  {
   "id": "antinori",
@@ -42495,7 +42609,7 @@
   "formazione": "3° GAP “Egisto Rubini”",
   "battaglia": "Sandra",
   "sintesi": "Per l’azione alla stazione di Greco portò gli ordigni destinati alle locomotive.",
-  "biografia": "Impiegata, dopo l’8 settembre 1943 distribuì stampa clandestina per i Gruppi di difesa della donna. Nel marzo 1944 lasciò il lavoro e divenne ufficiale di collegamento del III GAP “Egisto Rubini”. In bicicletta trasportava armi, munizioni ed esplosivo. Il 24 giugno 1944 portò con la compagna Narva quattordici ordigni per l’azione contro le locomotive alla stazione di Greco. Arrestata il 12 settembre, fu tenuta in isolamento a Monza e subì violenze. L’11 novembre partì per il lager di Bolzano, dove rimase fino alla liberazione. In seguito fu sindacalista e presiedette a Milano l’associazione dei perseguitati politici antifascisti.",
+  "biografia": "Crebbe a Lambrate, quartiere operaio di Milano, in una casa di ringhiera. Il padre aveva rifiutato la tessera fascista e restò a lungo senza lavoro. Lei cominciò a lavorare a quattordici anni.",
   "nota": "Per la liberazione dal lager si trovano il 29 e il 30 aprile 1945.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -42508,7 +42622,35 @@
    "part-brambilla-pesce-3",
    "part-brambilla-pesce-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un tavolo nel rifugio",
+    "testo": [
+     "Nell’agosto del 1943 Milano era sotto le bombe. Una sera, nel rifugio affollato, salì su un tavolo e gridò che era ora di finirla con la guerra. Dopo l’8 settembre distribuì stampa clandestina per i Gruppi di difesa della donna."
+    ]
+   },
+   {
+    "titolo": "Sandra",
+    "testo": [
+     "Nel marzo 1944 lasciò l’impiego e diventò ufficiale di collegamento del III GAP “Egisto Rubini”. Si faceva chiamare “Sandra”. Su una bicicletta azzurra portava armi ed esplosivo, passando spesso in mezzo ai rastrellamenti.",
+     "Il 24 giugno consegnò, con la compagna Narva, quattordici ordigni per l’azione contro le locomotive alla stazione di Greco."
+    ]
+   },
+   {
+    "titolo": "Monza e Bolzano",
+    "testo": [
+     "Fu arrestata il 12 settembre, tradita da un compagno passato al nemico. A Monza subì violenze e rimase due mesi in isolamento. Non fece nomi. L’11 novembre la caricarono su un pullman per il lager di Bolzano.",
+     "Era il numero 6087. Alla liberazione del campo non aspettò gli americani: attraversò le montagne con alcuni compagni. Arrivò a Milano il 7 maggio 1945 e tornò a casa in tram."
+    ]
+   },
+   {
+    "titolo": "La sindacalista",
+    "testo": [
+     "In luglio sposò Giovanni Pesce, il suo comandante. Lavorò alla Camera del lavoro di Milano e nella Fiom, il sindacato dei metalmeccanici. Presiedette l’associazione milanese dei perseguitati politici antifascisti. Nel 2006 ricevette l’Ambrogino d’oro."
+    ]
+   }
+  ]
  },
  {
   "id": "galeotti-bianchi",
@@ -45651,7 +45793,7 @@
   "formazione": "Giustizia e Libertà",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Fra le prime due elette al Consiglio comunale di Perugia, portò latte e scarpe nelle scuole di campagna.",
-  "biografia": "Studiava filosofia a Padova, con Norberto Bobbio, quando cominciò a portare informazioni ai gruppi clandestini. Ricercata dalla polizia politica, riparò a Perugia e lì tenne i collegamenti con Firenze. Il 7 aprile 1946 entrò in Consiglio comunale insieme a Elena Benvenuti Binni. Il 2 giugno fu candidata alla Costituente. Dal 1952 al 1960 fu assessora all’istruzione e visitò le scuole una per una. “Abbiamo fatto molto con poco”, raccontava. Insegnò storia e filosofia nei licei. Nel 1986 fu tra le promotrici di un centro di documentazione sui libri di scuola di tutto il mondo. Nel 2016 il Comune le consegnò il Baiocco d’oro.",
+  "biografia": "Nata a Parma, studiò filosofia a Padova con Norberto Bobbio. Aderì al movimento liberalsocialista e a Giustizia e Libertà.",
   "nota": "Il Comune e la Provincia di Perugia indicano la morte il 28 febbraio 2018, il dizionario dell’ISUC il 27.",
   "ruoli": [
    "Resistenza",
@@ -45667,7 +45809,33 @@
    "perugia-ottanta"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La fuga a Perugia",
+    "testo": [
+     "A Padova portava informazioni ai gruppi clandestini. La polizia politica la cercava e dovette andarsene. A Perugia la aiutarono Aldo Capitini e altri antifascisti. Lì tenne i collegamenti con Firenze."
+    ]
+   },
+   {
+    "titolo": "Due donne in Consiglio",
+    "testo": [
+     "Il 7 aprile 1946 Perugia elesse il suo primo Consiglio comunale del dopoguerra. Le donne erano due: lei, con il Partito Comunista, ed Elena Benvenuti Binni, socialista. Il 2 giugno fu candidata anche alla Costituente."
+    ]
+   },
+   {
+    "titolo": "Latte e scarpe",
+    "testo": [
+     "Dal 1952 al 1960 fu assessora all’istruzione. Visitò le scuole una per una e in quelle di campagna fece arrivare latte e scarpe. “Abbiamo fatto molto con poco”, raccontava."
+    ]
+   },
+   {
+    "titolo": "I libri di scuola",
+    "testo": [
+     "Insegnò storia e filosofia nei licei. Nel 1986 fu tra le promotrici di un centro che raccolse circa quattromila libri scolastici da tutto il mondo. Una lapide la ricorda alla Biblioteca degli Arconi di Perugia."
+    ]
+   }
+  ]
  },
  {
   "id": "benvenuti",
@@ -45710,7 +45878,7 @@
   "formazione": "Comitato di liberazione di Perugia",
   "gruppo": "Partito Repubblicano Italiano",
   "sintesi": "Nascose due soldati alleati, fece la staffetta e raccontò tutto in “Lo scialle arancione”.",
-  "biografia": "Maestra, era figlia di un avvocato repubblicano perseguitato dal regime. Dopo l’armistizio la famiglia si nascose, prima in un convento e poi a Migliano, in campagna. Con la sorella Lia protesse il padre, rimasto in clandestinità. Portava messaggi per il Comitato di liberazione di Perugia. Vide cadere un aereo e diede rifugio ai due soldati alleati sopravvissuti. Finita la guerra rifiutò la nomina a patriota. Aderì all’Unione donne italiane, organizzò i gruppi femminili repubblicani e seguì i comizi del padre, candidato alla Costituente. La sua autobiografia è all’Archivio diaristico nazionale.",
+  "biografia": "Era nata a Roma e cresciuta a Perugia. Il padre Alfredo, avvocato repubblicano, era perseguitato dal regime, e lei lavorò per qualche anno nel suo studio.",
   "nota": "Morì a Padova, dove viveva dagli anni Sessanta.",
   "ruoli": [
    "Resistenza",
@@ -45722,7 +45890,28 @@
    "pg-partigiane"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Migliano",
+    "testo": [
+     "Dopo l’armistizio la famiglia si rifugiò in un convento di cappuccini. Poi il padre si nascose in città. La madre e le figlie andarono da una zia a Migliano, in campagna. Marcella faceva la staffetta per il Comitato di liberazione, avanti e indietro da Perugia.",
+     "A Migliano vide uno scontro aereo. Due soldati alleati sopravvissero e lei li nascose. Dopo la guerra le proposero la nomina a patriota e la rifiutò."
+    ]
+   },
+   {
+    "titolo": "I comizi del padre",
+    "testo": [
+     "Nel 1946 il padre era candidato alla Costituente e lei lo seguiva nei comizi. Aderì all’Unione donne italiane e organizzò i gruppi femminili repubblicani. Dopo pochi mesi lasciò la politica: non la sentiva come la sua strada."
+    ]
+   },
+   {
+    "titolo": "Lo scialle arancione",
+    "testo": [
+     "Si sposò nel 1947 e cambiò più volte città. Tra il 1980 e il 1984 scrisse la sua autobiografia, “Lo scialle arancione”. È conservata all’Archivio diaristico nazionale."
+    ]
+   }
+  ]
  },
  {
   "id": "grilli",
@@ -45737,7 +45926,7 @@
   "battaglia": "Stella",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Le vicine le dicevano che non erano cose da donne. Lei portava armi e messaggi fra Gubbio e Umbertide.",
-  "biografia": "Figlia di un calzolaio e di una sarta, si formò alla politica con le amiche Walkiria e Lionella Terradura. Fra Gubbio e Umbertide trasportava viveri, medicinali, munizioni e ordini per la brigata San Faustino. Fu arrestata due volte. Nel febbraio 1944 la chiusero nel carcere di Perugia e la interrogarono, poi la rilasciarono per mancanza di prove. Dopo la guerra fu tra le fondatrici dell’Unione donne italiane di Perugia ed entrò nel comitato federale del Pci. Presiedette l’Ente comunale di assistenza. Da adulta prese la licenza elementare e quella media, alle scuole serali.",
+  "biografia": "Il padre era calzolaio e la madre sarta. A Gubbio leggeva libri di storia con le amiche Walkiria e Lionella Terradura, che sarebbero diventate partigiane.",
   "nota": "Il dizionario dell’ISUC ricorda anche il soprannome “Ganga”. Morì a Perugia.",
   "ruoli": [
    "Resistenza",
@@ -45749,7 +45938,28 @@
    "pg-partigiane"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Stella",
+    "testo": [
+     "Il suo nome di battaglia era “Stella”. Per la brigata San Faustino faceva la staffetta tra Gubbio e Umbertide, con viveri, medicinali, munizioni e ordini. Le vicine le dicevano che non erano cose da donne.",
+     "Fu arrestata due volte. Nel febbraio 1944 la chiusero nel carcere di Perugia e la interrogarono a lungo. La rilasciarono per mancanza di prove."
+    ]
+   },
+   {
+    "titolo": "Perugia",
+    "testo": [
+     "Sposò Bruno Simonucci, poi senatore. Il loro fu il primo matrimonio civile celebrato al Comune di Perugia. Fu tra le fondatrici dell’Unione donne italiane in città ed entrò nel comitato federale del Partito Comunista."
+    ]
+   },
+   {
+    "titolo": "Le scuole serali",
+    "testo": [
+     "Presiedette l’Ente comunale di assistenza. Da adulta tornò sui banchi, alle scuole serali: prese la licenza elementare e poi la media."
+    ]
+   }
+  ]
  },
  {
   "id": "alloisio",
@@ -45859,5 +46069,68 @@
   "letture": [
    "Eleonora Benveduti Turziani, “I giorni della mia vita”, Cerboni, 1993"
   ]
+ },
+ {
+  "id": "wittgens",
+  "nome": "Fernanda",
+  "cognome": "Wittgens",
+  "nascita": "1903-04-03",
+  "morte": "1957-07-11",
+  "luogo": "Milano",
+  "regione": "Lombardia",
+  "attiva": "Milano",
+  "formazione": "Rete milanese di aiuto a ebrei e antifascisti",
+  "sintesi": "Prima direttrice di Brera, mise in salvo le opere dalla guerra e aiutò ebrei e antifascisti a fuggire.",
+  "biografia": "Nel 1940 diventò direttrice della Pinacoteca di Brera, a Milano. Nessuna donna lo era stata prima di lei. Vi era entrata nel 1928, con un contratto da operaia temporanea.",
+  "nota": "Focus Storia indica l’arresto il 14 luglio 1944. Seguiamo il saggio del 2025, basato sulle carte della Questura di Como, che lo data al 15.",
+  "raccolta": "resistenza",
+  "ruoli": [
+   "Resistenza"
+  ],
+  "fonti": [
+   "wittgens-saggio",
+   "wittgens-lettera",
+   "wittgens-conquiste",
+   "wittgens-focus"
+  ],
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La prima direttrice",
+    "testo": [
+     "Il suo maestro era Ettore Modigliani, che dirigeva Brera. Fu allontanato perché antifascista ed ebreo, e lei restò in contatto con lui di nascosto. Vinse il concorso e ne prese il posto. James Bradburne, che ha diretto Brera molti anni dopo, l’ha definita la prima donna a guidare un museo statale italiano."
+    ]
+   },
+   {
+    "titolo": "Le opere in salvo",
+    "testo": [
+     "Con la guerra i quadri di Brera furono divisi in 23 rifugi. Fernanda controllava i depositi, trovava i mezzi e viaggiava accanto agli autisti dei camion. Tra i capolavori spostati c’era lo “Sposalizio della Vergine” di Raffaello.",
+     "Il 21 aprile 1943 arrivò a Carpegna, nel Montefeltro, con 87 casse e centinaia di opere d’arte milanesi. In agosto le bombe distrussero gran parte delle sale di Brera. Le opere maggiori erano già lontane. “Abbiamo fatto la guerra da civili”, scrisse."
+    ]
+   },
+   {
+    "titolo": "La rete e l’arresto",
+    "testo": [
+     "Intanto aiutava ebrei, antifascisti e soldati sbandati a nascondersi o a passare in Svizzera. Tra loro c’era Paolo D’Ancona, il professore con cui si era laureata. Un infiltrato la denunciò. La polizia bussò alle otto del mattino del 15 luglio 1944.",
+     "Il Tribunale speciale la condannò a quattro anni, poi ridotti. Ne scontò sette mesi, tra Como e San Vittore. Poi la famiglia, con alcuni medici e radiografie false, riuscì a farla trasferire in una clinica."
+    ]
+   },
+   {
+    "titolo": "Brera riaperta",
+    "testo": [
+     "Dopo la Liberazione lavorò alla ricostruzione della Pinacoteca, che riaprì il 9 giugno 1950. La voleva aperta a tutti: portò nelle sale bambini, operai e pensionati, anche di sera. Nel 1953 fece arrivare a Milano “Guernica” di Picasso."
+    ]
+   },
+   {
+    "titolo": "Il no a Parri",
+    "testo": [
+     "Era amica di Ferruccio Parri e aderì a Unità popolare, il movimento che lui aveva fondato con altri nel 1953. Nel 1956 lui le propose di candidarsi alle elezioni comunali di Milano. Rispose di no con una lunga lettera: la libertà, scrisse, era la condizione della sua vita."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Sarebbe troppo bello essere intellettuale nei tempi pacifici, e diventare codardi, o anche semplicemente neutri, quando c’è un pericolo.",
+   "dove": "Lettera alla madre dal carcere di San Vittore, 13 settembre 1944"
+  }
  }
 ]
