@@ -3278,7 +3278,7 @@
   "battaglia": "Clara",
   "gruppo": "Partito Comunista Italiano",
   "sintesi": "Operaia a undici anni, teneva i collegamenti della Resistenza a Genova. Fuggì dal lager di Bolzano.",
-  "biografia": "Lasciò la scuola per lavorare in vetreria. Nell’aprile del 1943 sposò Remo Scappini, che aveva scontato nove anni di carcere per antifascismo. Con lui entrò in clandestinità, prima a Milano e poi a Genova. Il 6 luglio 1944 fu arrestata mentre consegnava materiale da stampare. Era incinta; per le torture perse il bambino. Non rivelò nulla. Condannata a ventiquattro anni e deportata a Bolzano, riuscì a scappare con una compagna di prigionia. Raggiunse il marito a Genova quando i tedeschi si erano già arresi al Comitato di liberazione, che lui presiedeva. Empoli ha intitolato ai due il centro di documentazione sull’antifascismo.",
+  "biografia": "Lasciò presto la scuola per la vetreria. La politica la imparò in cortile, ascoltando operai e calzolai davanti alla rimessa delle fiascaie.",
   "nota": "Il catalogo dell’ANPI indica come luogo degli interrogatori la Casa dello studente, Il Vinciarese la questura e il carcere di Marassi.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3289,7 +3289,30 @@
    "anpi-decorate",
    "vinciarese-chiarini"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vent’anni di attesa",
+    "testo": [
+     "Conobbe Remo Scappini nel 1923, quando non aveva ancora quattordici anni. Lui fu condannato dal Tribunale speciale e scontò nove anni di carcere. Si sposarono a Empoli il 14 aprile 1943. In ottobre lo raggiunse a Milano e insieme andarono a Genova, in clandestinità. Prese il nome di Clara."
+    ]
+   },
+   {
+    "titolo": "Marassi",
+    "testo": [
+     "Il 6 luglio 1944 la arrestarono mentre consegnava materiale da stampare. Era incinta. Per le torture perse il bambino. Non fece nomi. Fu condannata a ventiquattro anni e mandata nel campo di Bolzano."
+    ]
+   },
+   {
+    "titolo": "Aprile",
+    "testo": [
+     "Con Maria Angela Molteni riuscì a fuggire e nella primavera del 1945 raggiunse Milano. Negli stessi giorni, a Genova, il generale tedesco Meinhold firmava la resa al Comitato di liberazione. A riceverla era il presidente del Comitato: Remo Scappini."
+    ]
+   }
+  ],
+  "letture": [
+   "Valerio Chiarini, “Rina (Clara) e Remo (Giovanni). Non solo i generali fanno la storia”"
+  ]
  },
  {
   "id": "corradini",
@@ -3303,7 +3326,7 @@
   "formazione": "Divisione Garibaldi SAP “Gramsci”",
   "battaglia": "Jvanka",
   "sintesi": "Vedova con tre figli, coordinava i Gruppi di difesa della donna. Tre volte i soldati rifiutarono di spararle.",
-  "biografia": "Dopo la morte del marito trovò lavoro in una raffineria, dove difendeva i diritti degli operai. Fu segnalata per propaganda sovversiva e spostata in un altro stabilimento. Dopo l’8 settembre 1943 guidò i Gruppi di difesa della donna a Vado: raccoglieva fondi e viveri, diffondeva la stampa clandestina e cercava di convincere i soldati di Salò a disertare. Il figlio Sergio era in montagna con i partigiani. Una donna di cui altri si erano fidati la denunciò. Fu torturata e condannata a morte. La mattina del 24 agosto 1944 il plotone non volle sparare. Lo fece l’ufficiale.",
+  "biografia": "Rimase vedova con tre figli: Sergio aveva undici anni, Lucio sette, Elda cinque.",
   "nota": "Le date vengono dal catalogo dell’ANPI. Il catalogo la assegna alla 5ª Brigata “Corradini”, che porta il suo cognome: resta da chiarire quando la formazione prese quel nome.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3314,7 +3337,27 @@
    "anpi-decorate",
    "robadadonne-corradini"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le sbarre del municipio",
+    "testo": [
+     "Un giorno andò a protestare in municipio e si aggrappò alle sbarre di una finestra. Il maresciallo la colpiva sulle mani. Trovò posto in una raffineria e difese i diritti degli operai. Fu segnalata per propaganda sovversiva e spostata in un altro stabilimento."
+    ]
+   },
+   {
+    "titolo": "I Gruppi di difesa",
+    "testo": [
+     "Dopo l’8 settembre 1943 guidò i Gruppi di difesa della donna a Vado. Raccoglieva fondi e viveri e diffondeva la stampa clandestina. Cercava di convincere i soldati di Salò a disertare. Sergio era in montagna con i partigiani. “Sono certa che verrà presto il giorno che ti rivedrò”, gli scrisse. La lettera gli arrivò quando lei era già morta."
+    ]
+   },
+   {
+    "titolo": "Quattro volte",
+    "testo": [
+     "Un’anziana affidò i soldi per lei a una vicina, che la denunciò. Fu torturata e non fece nomi. La mattina del 24 agosto 1944 il plotone puntò i fucili tre volte e per tre volte non sparò. Alla quarta sparò l’ufficiale."
+    ]
+   }
+  ]
  },
  {
   "id": "davoli",
@@ -3569,7 +3612,7 @@
   "battaglia": "Ulisse, Enrico",
   "gruppo": "Partito d’Azione",
   "sintesi": "Organizzò le bande in Val di Susa. Alla Liberazione fu vicesindaca di Torino.",
-  "biografia": "A sedici anni collaborava alle riviste di Piero Gobetti, che sposò nel 1923. Lui morì a Parigi nel 1926, dopo un’aggressione squadrista, lasciandola con un bambino di poche settimane. Lei insegnò inglese, tradusse e tenne aperta la casa agli antifascisti. Nel settembre del 1943, con il figlio Paolo e il secondo marito Ettore Marchesini, costituì un primo gruppo partigiano a Meana di Susa. Contribuì a fondare i Gruppi di difesa della donna. Da vicesindaca, fino al 1946, seguì scuola e assistenza; fece parte anche della Consulta nazionale. Teneva un diario in un inglese cifrato: nel 1956 diventò “Diario partigiano”. Nel 1959 fondò il “Giornale dei genitori”.",
+  "biografia": "I suoi vendevano frutta a Torino. Lei e Piero Gobetti abitavano nello stesso palazzo. A sedici anni scriveva già per la rivista di lui.",
   "nota": "Per la nascita seguiamo il Dizionario Biografico e il catalogo dell’ANPI, 23 luglio; la biografia sul sito dell’ANPI dice 14. Il partito all’epoca della vicesindacatura è il Partito d’Azione per il Dizionario Biografico; l’ANPI la definisce comunista, ma l’adesione al PCI è del 1956 per l’Enciclopedia delle donne.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3587,6 +3630,39 @@
   "stato": "dati-verificati",
   "letture": [
    "Eliana Di Caro, “La partigiana educatrice”, in “Donne della Repubblica”, il Mulino, 2017"
+  ],
+  "capitoli": [
+   {
+    "titolo": "Piero",
+    "testo": [
+     "Si sposarono nel 1923. L’anno dopo Piero fu picchiato dagli squadristi sulle scale di casa. Paolo nacque alla fine del 1925. Nel febbraio seguente Piero morì a Parigi. “Tu ritornerai”, scrisse Ada nel diario. Aveva ventitré anni."
+    ]
+   },
+   {
+    "titolo": "L’inglese",
+    "testo": [
+     "Voleva insegnare filosofia nei licei, ma alle donne era vietato. Vinse un concorso per l’inglese. Benedetto Croce la spinse a tradurre: lavorò su Dickens, O’Neill e Zora Neale Hurston. La sua casa di via Fabro restò aperta agli antifascisti. Nel 1937 sposò Ettore Marchesini, tecnico della radio."
+    ]
+   },
+   {
+    "titolo": "Meana di Susa",
+    "testo": [
+     "Nel settembre 1943, con Ettore e Paolo, formò un primo gruppo di partigiani a Meana di Susa. Tenne i collegamenti tra Torino e la valle. Fu tra le fondatrici dei Gruppi di difesa della donna. Prendeva appunti in un inglese cifrato. Nel 1956 diventarono il “Diario partigiano”."
+    ]
+   },
+   {
+    "titolo": "In municipio",
+    "testo": [
+     "Alla Liberazione il Comitato di liberazione la nominò vicesindaca di Torino. Fino al 1946 si occupò di scuola e assistenza. Fece parte della Consulta nazionale e guidò l’Unione donne italiane della città."
+    ]
+   },
+   {
+    "titolo": "Lettere ai genitori",
+    "testo": [
+     "Per il resto della vita si occupò di educazione. Fondò il “Giornale dei genitori” e scrisse un manuale di educazione civica per le medie. Tradusse ventisette lettere sui primi cinque anni dei bambini, che molti Comuni regalarono alle famiglie dei neonati.",
+     "Nel 1961, con il figlio Paolo e la nuora Carla, fece della casa di via Fabro il Centro studi Piero Gobetti."
+    ]
+   }
   ]
  },
  {
@@ -8036,7 +8112,7 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "Ballerina e poi bigliettaia sul treno, guidava i partigiani attraverso le montagne.",
-  "biografia": "Emigrò in Francia con la famiglia e tornò con la madre a Châtillon. Ballava in una compagnia quando conobbe Adolfo Giulio Ourlaz, operaio della Cogne, che sposò nel 1941. Dal luglio del 1944 fu staffetta: passava il confine a piedi e riportava in valle notizie e uomini. Nell’ottobre accompagnava un gruppo di antifascisti usciti dai campi d’internamento svizzeri. Li presero vicino a Villeneuve. Interrogata, non fece nomi. La fucilarono all’alba con i compagni al cimitero di Villeneuve. Uno solo, Raimondo Lazzari, si salvò e raccontò quella notte. Ad Aosta, nel quartiere Cogne, una via porta il suo nome.",
+  "biografia": "Era bella e portava la pistola, ma il partigiano Saverio Tutino ricordava soprattutto il suo carattere: di lei bisognava “diventarne degni”.",
   "nota": "La medaglia non compare nell’elenco dell’ANPI che usiamo per le altre decorate. La motivazione è riportata da due fonti, che datano il conferimento al 1982 e al 1983. Anche il numero dei compagni catturati con lei cambia: quattro secondo alcune fonti, cinque secondo altre.",
   "fonti": [
    "vv-vuillerminaz",
@@ -8044,7 +8120,34 @@
    "vallee-vuillerminaz"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il treno per Torino",
+    "testo": [
+     "Emigrò in Francia con la famiglia e tornò con la madre a Châtillon. Ballava in una compagnia e voleva studiare: cominciò le magistrali ad Aosta. Nel 1941 sposò Adolfo Giulio Ourlaz, operaio della Cogne e guida alpina. Amavano entrambi la montagna. Per qualche mese fece la bigliettaia sul treno Aosta-Torino."
+    ]
+   },
+   {
+    "titolo": "La Svizzera a piedi",
+    "testo": [
+     "Giulio comandava un gruppo partigiano e lei lo seguì. A Cogne si alternava al telefono con Fleurette Actis, detta Lele. Nell’autunno del 1944 le due passarono di notte il Gran San Bernardo, sotto gli spari delle guardie. Arrestate in Svizzera, riebbero la libertà in cambio degli orologi e delle catenine."
+    ]
+   },
+   {
+    "titolo": "L’ultimo viaggio",
+    "testo": [
+     "Il 10 ottobre tornò a prendere un gruppo di italiani fuggiti dai campi d’internamento svizzeri. Uno di loro, Gino Donati, morì di sfinimento nella neve. Li catturarono vicino a Villeneuve, quando mancava poco a Cogne."
+    ]
+   },
+   {
+    "titolo": "Villeneuve",
+    "testo": [
+     "All’alba del 16 ottobre pioveva piano. Per farla parlare un sergente le girò il viso verso le montagne e le promise la libertà. Lei rifiutò. Salutò i compagni e si scusò di non averli portati in salvo.",
+     "Raimondo Lazzari fu creduto morto e lasciato nel cimitero. Lo soccorsero gli abitanti del paese. È lui che ha raccontato quella notte."
+    ]
+   }
+  ]
  },
  {
   "id": "viglino",
@@ -40562,8 +40665,8 @@
   "attiva": "Milano, ospedale di Niguarda; Val Grande e Ossola",
   "formazione": "Brigata Valgrande Martire",
   "sintesi": "In una baita della Val Grande operò un ferito all’addome a lume di candela e senza guanti.",
-  "biografia": "Infermiera diplomata nel 1942, lavorava in sala operatoria a Niguarda. Dopo l’8 settembre 1943 aiutò a far fuggire dall’ospedale ebrei e antifascisti. Scoperta nel maggio del 1944, scappò da una finestra e raggiunse i partigiani in Val Grande. Le affidarono una cassetta con pochi medicinali e qualche benda: ne ricavò infermerie nelle baite e un pronto soccorso. Seguì i feriti nel rastrellamento di giugno e ottenne il grado di medico di brigata. Nel marzo del 1945, all’alpe dell’Alpino, fece suonare un grammofono ad alto volume per coprire la fuga dei malati. Curò anche valligiani e prigionieri. Non volle mai portare armi. Dopo la guerra restò nel Verbano a fare l’infermiera.",
-  "nota": "VareseNews mette la fuga da Milano nell’aprile 1944, il catalogo ANPI, Zona Nove e Pressenza a maggio. Per l’attacco dell’11 giugno 1944 il Bollettino ufficiale scrive 13 giorni, il catalogo 3.",
+  "biografia": "Il padre era morto nella prima guerra mondiale. Lei si diplomò infermiera a Milano nel 1942 e lavorò in sala operatoria all’ospedale di Niguarda.",
+  "nota": "VareseNews mette la fuga da Milano nell’aprile 1944, il catalogo ANPI, Zona Nove e Pressenza a maggio. Per l’attacco dell’11 giugno 1944 il Bollettino ufficiale scrive 13 giorni, il catalogo 3. VareseNews la dice nata il 18 marzo 1915.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -40576,7 +40679,40 @@
    "part-peron-3",
    "bol-peron-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I finti malati",
+    "testo": [
+     "Dopo l’8 settembre 1943 entrò in una rete di medici, infermiere e suore. Ricoveravano come malati gli ebrei, poi li facevano arrivare in Svizzera. Ai detenuti di San Vittore facevano salire la febbre, per portarli in ospedale e da lì farli fuggire. Il 5 maggio 1944 fu scoperta e si calò da una finestra."
+    ]
+   },
+   {
+    "titolo": "Una cassetta",
+    "testo": [
+     "In Val Grande il comandante Dionigi Superti le consegnò una cassetta con pochi medicinali e qualche benda. In poco tempo organizzò un pronto soccorso, con l’aiuto dei medici di Intra. Andava di baita in baita, con la borsa dei ferri e una croce rossa cucita sulla divisa. Aveva una taglia sulla testa."
+    ]
+   },
+   {
+    "titolo": "A lume di candela",
+    "testo": [
+     "Nel rastrellamento di giugno portò via i feriti di notte. Si tenevano per mano, per non cadere nei burroni. Subito dopo la chiamarono per Cesare Scampini, colpito all’addome. Lo operò su un letto di fieno, senza anestesia e senza guanti. Scampini passò ventisette giorni in una grotta e si salvò."
+    ]
+   },
+   {
+    "titolo": "Il grammofono",
+    "testo": [
+     "La sera del 1º marzo 1945 l’infermeria dell’alpe dell’Alpino fu circondata. Lei fece suonare un grammofono ad alto volume. I nemici si avvicinarono con calma e non trovarono più nessuno.",
+     "Curò anche i valligiani e i prigionieri. Fu riconosciuta medico di brigata e non volle mai portare armi."
+    ]
+   },
+   {
+    "titolo": "Laurenti",
+    "testo": [
+     "Tra i feriti c’era un georgiano, Laurenti Giapparizze, che aveva disertato dall’esercito tedesco. Parlava poche parole d’italiano. Si sposarono alla fine della guerra. Maria restò nel Verbano a fare l’infermiera."
+    ]
+   }
+  ]
  },
  {
   "id": "pollet",
@@ -41206,7 +41342,7 @@
   "attiva": "Padova, con viaggi verso Milano e il lago di Como",
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Accompagnava in treno gli ex prigionieri alleati da Padova verso la Svizzera.",
-  "biografia": "Studiava chimica all’Università di Padova. Dopo l’8 settembre 1943 portò cibo e vestiti ai prigionieri alleati nascosti nelle campagne. Entrò nella rete di padre Placido Cortese e Armando Romani. La casa di via Galilei 18 diventò il punto di raccolta: lì si preparavano abiti e documenti falsi. I gruppi viaggiavano in treno fino a Milano e al lago di Como, poi passavano in Svizzera. Il 14 marzo 1944 fu arrestata dalle SS con la sorella Liliana. Dopo il carcere a Venezia fu deportata a Mauthausen, poi lavorò alla fresatrice a Linz e a Grein. Tornò a Padova il 5 giugno 1945 e divenne insegnante.",
+  "biografia": "Era una di dodici figli e studiava chimica all’Università di Padova. La casa di famiglia, in via Galilei 18, diventò un punto di partenza per la Svizzera.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -41218,7 +41354,34 @@
    "part-martini-teresa-3",
    "part-martini-teresa-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In bicicletta ai vivai",
+    "testo": [
+     "Un’amica le disse che nelle campagne c’erano prigionieri alleati fuggiti da un campo: servivano vestiti e cibo. Teresa cominciò a portarli in bicicletta. Erano sudafricani, neozelandesi e inglesi, “grandi e grossi”. Entrò così nella rete di padre Placido Cortese e di Armando Romani."
+    ]
+   },
+   {
+    "titolo": "Sul treno con il giornale",
+    "testo": [
+     "A casa Martini ricevevano scarpe, cappotto, sciarpa e documenti falsi. In treno fingevano di leggere il giornale, per non dover parlare. Una guida stava in testa e una in coda, pronte ad avvertirli dei controlli. Da Milano arrivavano al lago di Como, poi una barca e la montagna.",
+     "Con le sorelle accompagnò verso la Svizzera più di duecento prigionieri. Viaggiavano con loro anche famiglie ebree di Padova."
+    ]
+   },
+   {
+    "titolo": "Il termometro",
+    "testo": [
+     "Il 14 marzo 1944 le SS la arrestarono con la sorella Liliana. Dopo il carcere a Venezia fu deportata a Mauthausen. A Linz e a Grein lavorò alla fresatrice: con le compagne cercava di sabotare il lavoro. Un termometro, in piazza, segnava venticinque gradi sotto zero. Una donna slava le cucì un cappotto con una coperta."
+    ]
+   },
+   {
+    "titolo": "Ventisette italiani e un camion",
+    "testo": [
+     "Finita la guerra non c’erano treni. Scrisse lei il biglietto per gli inglesi: “Siamo 27 italiani in possesso di un camion, vogliamo tornare in patria”. Arrivò a Padova in giugno. Finì gli studi e insegnò. Nel campo aveva conosciuto Andrea Redetti, che diventò suo marito."
+    ]
+   }
+  ]
  },
  {
   "id": "martini-carla",
@@ -43977,7 +44140,7 @@
   "attiva": "Torino e Val Pellice",
   "formazione": "Gruppi di difesa della donna, poi Giustizia e Libertà",
   "sintesi": "Partigiana in Val Pellice, poi assessora alla sanità di Torino e voce delle pari opportunità in Piemonte.",
-  "biografia": "Figlia di un pastore valdese, studiò lettere a Torino e insegnò. Dal settembre 1943 fu nella Resistenza con il Partito d’Azione, come i fratelli Roberto e Gustavo. Lavorò nei Gruppi di difesa della donna, fece la staffetta e combatté in Val Pellice con Giustizia e Libertà. Il 10 settembre 1944 fu arrestata a Pinerolo e interrogata a Torino, in via Asti. Tornò libera con uno scambio di prigionieri. Nel 1960 entrò in Consiglio comunale a Torino con il Partito socialista. Fu assessora all’igiene e sanità dal 1966 al 1972, poi si occupò di cultura e di lavori pubblici fino al 1975. Promosse la Consulta femminile regionale e presiedette la Commissione pari opportunità del Piemonte nel 1988 e nel 1989.",
+  "biografia": "Diceva di essere nata nel giorno in cui era morto Mazzini, il 10 marzo. Il padre era pastore valdese. Lei divorava un libro al giorno.",
   "nota": "Le fonti non concordano sulla durata della prigionia: due giorni per alcune, un mese per altre.",
   "ruoli": [
    "Resistenza",
@@ -43993,7 +44156,31 @@
    "malan-beidana"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il regalo al professore",
+    "testo": [
+     "Studiava Lettere a Torino quando le leggi razziali tolsero la cattedra al professor Momigliano, storico di Roma. Con altri studenti gli portò in dono una copia preziosa dell’Eneide. Il gesto finì in un telegramma alla polizia politica. Si laureò il 10 giugno 1940, il giorno in cui l’Italia entrò in guerra."
+    ]
+   },
+   {
+    "titolo": "Il biglietto",
+    "testo": [
+     "Dopo l’8 settembre 1943 entrò nella Resistenza con il Partito d’Azione, come i fratelli Roberto e Gustavo. Lavorò nei Gruppi di difesa della donna e nelle fabbriche. Nel marzo 1944 andò al campo di Fossoli ad aiutare gli internati. Fece la staffetta e combatté in Val Pellice.",
+     "Il 10 settembre 1944 la arrestarono a Pinerolo. Aveva con sé le istruzioni per raggiungere un rifugio. Le strappò a pezzetti davanti ai militi, come se fosse un tic nervoso. Fu interrogata a Torino, in via Asti, e liberata con uno scambio. Si tagliò i lunghi capelli biondi, troppo facili da riconoscere."
+    ]
+   },
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Entrò in Consiglio comunale a Torino nel 1960, con il Partito socialista. Fu assessora all’igiene e alla sanità dal 1966 al 1972, poi si occupò di cultura e di lavori pubblici fino al 1975. Promosse la Consulta femminile regionale. Nel 1988 e nel 1989 presiedette la Commissione pari opportunità del Piemonte."
+    ]
+   }
+  ],
+  "letture": [
+   "Piera Egidi, “Frida e i suoi fratelli. Il romanzo della famiglia Malan nella Resistenza”, Claudiana, 2003"
+  ]
  },
  {
   "id": "borgato-delfina",
@@ -44006,7 +44193,7 @@
   "attiva": "Saonara e campagne di Padova",
   "formazione": "Brigata Garibaldi di Padova, 7º battaglione",
   "sintesi": "A sedici anni, con la zia Maria, aiutava a fuggire i prigionieri alleati nascosti nelle campagne.",
-  "biografia": "Lasciò la scuola dopo la quinta elementare e faceva l’apprendista sarta. Con la zia Maria Borgato soccorse almeno trenta prigionieri alleati, che andavano nascosti, sfamati e accompagnati. La notte del 13 marzo 1944 fu arrestata con lei e con il padre. Passò dal carcere di Venezia e dal campo di Bolzano, poi fu deportata a Mauthausen e a Linz. La zia finì a Ravensbrück e non tornò. Delfina riuscì a fuggire nell’aprile del 1945 e arrivò a casa il 29 giugno. Fu riconosciuta partigiana combattente. Da anziana portò la sua testimonianza e nel 2002 la raccolse nel libro “Non si poteva dire di no”.",
+  "biografia": "Era la maggiore di undici fratelli, figlia di un contadino di Saonara. Lasciò la scuola dopo la quinta elementare e faceva l’apprendista sarta.",
   "nota": "Un volume del Centro studi Luccini la chiama anche Adelina. Morì a San Bonifacio, in provincia di Verona.",
   "ruoli": [
    "Resistenza",
@@ -44018,7 +44205,27 @@
    "negrello"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Non si poteva dire di no",
+    "testo": [
+     "Aveva sedici anni. Nei vivai dei padroni della terra c’era un campo di lavoro per prigionieri alleati. Molti erano fuggiti e si nascondevano nei campi. Con la zia Maria ne aiutò almeno trenta. Li sfamavano, li vestivano e li accompagnavano al treno, fingendosi amiche o fidanzate."
+    ]
+   },
+   {
+    "titolo": "Il diario",
+    "testo": [
+     "La notte del 13 marzo 1944 fu arrestata con la zia e con il padre. A Venezia la minacciarono e la picchiarono, ma non fece nomi. In agosto fu deportata a Mauthausen, poi ai lavori forzati a Linz. Lì teneva un breve diario. La zia finì a Ravensbrück e non tornò."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Nell’aprile del 1945 riuscì a fuggire. Viaggiò con mezzi di fortuna e arrivò a casa il 29 giugno. Tre mesi dopo ricopiò il diario e aggiunse quello che non aveva potuto scrivere. Fu riconosciuta partigiana combattente. Da anziana raccontò tutto nel libro “Non si poteva dire di no”, del 2002."
+    ]
+   }
+  ]
  },
  {
   "id": "zonta",
