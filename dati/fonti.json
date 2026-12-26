@@ -25908,5 +25908,130 @@
   "titolo": "Chi è Fabiana Dadone",
   "ente": "Blitz quotidiano, 2019",
   "url": "https://archivio.blitzquotidiano.it/politica-italiana/fabiana-dadone-chi-e-ministro-3088155"
+ },
+ "gov-meloni-cv": {
+  "titolo": "Giorgia Meloni, curriculum",
+  "ente": "Presidenza del Consiglio",
+  "url": "https://presidenza.governo.it/AmministrazioneTrasparente/Organizzazione/OrganiIndirizzoPolitico/GovernoMeloni/PresMeloni/PresMeloni_curriculum.pdf"
+ },
+ "cam-fiducia-2022": {
+  "titolo": "Seduta del 25 ottobre 2022, resoconto stenografico",
+  "ente": "Camera dei deputati",
+  "url": "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0004/stenografico.htm"
+ },
+ "agi-fiducia-2022": {
+  "titolo": "Il discorso di Giorgia Meloni alle Camere",
+  "ente": "Agi, 2022",
+  "url": "https://www.agi.it/politica/news/2022-10-25/discorso-integrale-giorgia-meloni-camere-18584313/"
+ },
+ "cam-violenza-2023": {
+  "titolo": "La legge contro la violenza sulle donne del 2023",
+  "ente": "Camera dei deputati",
+  "url": "https://temi.camera.it/leg19/provvedimento/violenza-contro-le-donne-1.html"
+ },
+ "cataldi-violenza-2023": {
+  "titolo": "La legge sulla violenza contro le donne",
+  "ente": "Studio Cataldi, 2023",
+  "url": "https://www.studiocataldi.it/articoli/46249-legge-violenza-donne-2023.asp"
+ },
+ "rubbettino-roccella": {
+  "titolo": "Recensione di “Una famiglia radicale”",
+  "ente": "La nuova Scintilla, 2023",
+  "url": "https://www.store.rubbettinoeditore.it/wp-content/uploads/2023/10/roccella-nuova-scintilla.pdf"
+ },
+ "mur-medicina-2025": {
+  "titolo": "La riforma dell’accesso a Medicina",
+  "ente": "Ministero dell’Università, 2025",
+  "url": "https://www.mur.gov.it/it/news/martedi-11032025/medicina-la-riforma-e-legge-stop-ai-test-daccesso"
+ },
+ "agi-medicina-2025": {
+  "titolo": "Al via il semestre di Medicina",
+  "ente": "Agi, 2025",
+  "url": "https://www.agi.it/cronaca/news/2025-09-01/al-via-il-semestre-bianco-di-medicina-32959963/"
+ },
+ "qn-calderone": {
+  "titolo": "Chi è Marina Calderone",
+  "ente": "Quotidiano Nazionale, 2022",
+  "url": "https://www.quotidiano.net/elezioni/marina-calderone-ministro-lavoro-69ec932c"
+ },
+ "dl-lavoro-2023": {
+  "titolo": "Decreto-legge 4 maggio 2023, n. 48, lavoro e inclusione",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2023-05-04;48"
+ },
+ "giornale-lavoro-2023": {
+  "titolo": "Il decreto Lavoro del 2023",
+  "ente": "Il Giornale, 2023",
+  "url": "https://www.ilgiornale.it/news/politica/lavoro-che-riparte-2144712.html"
+ },
+ "gov-locatelli": {
+  "titolo": "Alessandra Locatelli, biografia",
+  "ente": "Ministero per le Disabilità",
+  "url": "https://disabilita.governo.it/en/the-minister/"
+ },
+ "gov-riforma-disab": {
+  "titolo": "La riforma sulla disabilità",
+  "ente": "Ministero per le Disabilità",
+  "url": "https://www.disabilita.governo.it/media/nmtbqhhz/prima-le-persone_accessibile.pdf"
+ },
+ "dlgs-disab-2024": {
+  "titolo": "Decreto legislativo 3 maggio 2024, n. 62, disabilità",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-05-03;62"
+ },
+ "avvenire-solfagnano": {
+  "titolo": "La Carta di Solfagnano in otto punti",
+  "ente": "Avvenire, 2024",
+  "url": "https://www.avvenire.it/attualita/g7-disabilita-la-carta-di-solfagnano-in-8-punti_81794"
+ },
+ "vat-solfagnano": {
+  "titolo": "Discorso ai partecipanti al G7 sulla disabilità",
+  "ente": "Santa Sede, 2024",
+  "url": "https://www.vatican.va/content/francesco/it/speeches/2024/october/documents/20241017-g7-inclusione.html"
+ },
+ "cam-guide": {
+  "titolo": "La legge sulle guide turistiche",
+  "ente": "Camera dei deputati, 2023",
+  "url": "https://temi.camera.it/leg19/provvedimento/disciplina-della-professione-di-guida-turistica.html"
+ },
+ "qn-santanche": {
+  "titolo": "Chi è Daniela Santanchè",
+  "ente": "Quotidiano Nazionale, 2022",
+  "url": "https://www.quotidiano.net/elezioni/daniela-santanche-ministro-turismo-6c86f343"
+ },
+ "giorno-brambilla": {
+  "titolo": "Michela Brambilla, il percorso politico",
+  "ente": "Il Giorno, 2026",
+  "url": "https://www.ilgiorno.it/politica/la-passione-per-la-politica-berlusconi-e-forza-italia-la-causa-animalista-e-i-primi-guai-con-la-giustizia-nel-2019-le-sette-vite-di-michela-brambilla-sx2591q1"
+ },
+ "libero-brambilla": {
+  "titolo": "Michela Vittoria Brambilla, biografia",
+  "ente": "Libero Magazine",
+  "url": "https://www.libero.it/magazine/personaggi/michela-vittoria-brambilla-63727"
+ },
+ "qs-brambilla": {
+  "titolo": "La commissione per l’infanzia elegge la presidente",
+  "ente": "Quotidiano Sanità, 2023",
+  "url": "https://www.quotidianosanita.it/?p=127527"
+ },
+ "cam-animali": {
+  "titolo": "La legge sui reati contro gli animali",
+  "ente": "Camera dei deputati, 2025",
+  "url": "https://temi.camera.it/leg19/provvedimento/reati-contro-gli-animali.html"
+ },
+ "blitz-guidi": {
+  "titolo": "Chi è Federica Guidi",
+  "ente": "Blitz quotidiano, 2014",
+  "url": "https://archivio.blitzquotidiano.it/politica-italiana/chi-e-federica-guidi-nuovo-ministro-sviluppo-economico-1799241"
+ },
+ "qe-guidi": {
+  "titolo": "Federica Guidi presidente di Anie Energia",
+  "ente": "QualEnergia, 2019",
+  "url": "https://www.qualenergia.it/pro/articoli-pro/federica-guidi-e-la-nuova-presidente-di-anie-energia/"
+ },
+ "leonardo-2020": {
+  "titolo": "I comitati del consiglio di amministrazione",
+  "ente": "Leonardo, 2020",
+  "url": "https://www.leonardo.com/en/press-release-detail/-/detail/25-06-2020-leonardo-new-internal-board-committees-appointment-of-lead-independent-director-and-surveillance-body"
  }
 }

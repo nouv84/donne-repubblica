@@ -11805,17 +11805,47 @@
    "Deputata"
   ],
   "sintesi": "È la prima donna a guidare un governo della Repubblica.",
-  "biografia": "Cominciò nel 1996 nel movimento studentesco di Alleanza nazionale. Fu consigliera provinciale di Roma a ventun anni e poi presidente di Azione giovani. Eletta alla Camera nel 2006, ne fu subito vicepresidente. Dal 2008 al 2011 fu ministra della Gioventù. Nel 2012 fu tra i fondatori di Fratelli d’Italia, di cui è presidente dal 2014. Si candidò a sindaca di Roma nel 2016. Dal 2020 ha guidato anche il Partito dei conservatori e riformisti europei. Il 21 ottobre 2022 ricevette l’incarico di formare il governo ed entrò in carica il giorno dopo.",
+  "biografia": "Cominciò a fare politica a quindici anni, nei movimenti giovanili della destra romana. È giornalista professionista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-meloni",
    "gov-berl4",
    "gov-meloni",
-   "gov-presidente"
+   "gov-presidente",
+   "gov-meloni-cv",
+   "cam-fiducia-2022",
+   "agi-fiducia-2022"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/giorgia-meloni-19770115"
+  "camera": "https://storia.camera.it/deputato/giorgia-meloni-19770115",
+  "capitoli": [
+   {
+    "titolo": "A Roma",
+    "testo": [
+     "Dal 1996 guidò il movimento studentesco di Alleanza nazionale. A ventun anni entrò nel Consiglio provinciale. Diventò poi presidente di Azione giovani, l’organizzazione dei ragazzi del partito."
+    ]
+   },
+   {
+    "titolo": "Alla Camera e al governo",
+    "testo": [
+     "Eletta deputata nel 2006, fu subito vicepresidente della Camera. Nel 2008 ebbe il ministero della Gioventù: aveva trentun anni, e nessuno era mai stato ministro così giovane. Lo tenne fino al 2011."
+    ]
+   },
+   {
+    "titolo": "Fratelli d’Italia",
+    "testo": [
+     "Fondò il partito nel dicembre 2012 con Ignazio La Russa e Guido Crosetto. Ne è presidente dal 2014. Si candidò a sindaca di Roma nel 2016. Dal 2020 ha guidato anche il Partito dei conservatori e riformisti europei."
+    ]
+   },
+   {
+    "titolo": "Presidente del Consiglio",
+    "testo": [
+     "Ricevette l’incarico il 21 ottobre 2022 ed entrò in carica il giorno dopo. Prima di lei nessuna donna aveva guidato un governo italiano.",
+     "Il 25 ottobre, alla Camera, ringraziò le donne “che hanno osato”. Le chiamò per nome: fra loro Tina Anselmi, Nilde Iotti, Marta Cartabia. “Grazie per aver dimostrato il valore delle donne italiane”, disse."
+    ]
+   }
+  ]
  },
  {
   "id": "gelmini",
@@ -12437,7 +12467,7 @@
   "id": "guidi",
   "nome": "Federica",
   "cognome": "Guidi",
-  "nascita": "1969",
+  "nascita": "1969-05-19",
   "vivente": true,
   "luogo": "Modena",
   "regione": "Emilia-Romagna",
@@ -12446,15 +12476,44 @@
    "Governo"
   ],
   "sintesi": "Dall’azienda metalmeccanica di famiglia al ministero dello Sviluppo economico.",
-  "biografia": "Dal 1996 lavorò alla Ducati Energia, l’azienda del padre Guidalberto, e ne diventò amministratrice delegata. Guidò i giovani imprenditori dell’Emilia-Romagna dal 2002 al 2005. Fu poi vicepresidente nazionale e, dal 2008 al 2011, presidente. Entrò nel governo Renzi il 22 febbraio 2014. L’anno dopo firmò, con il ministro dell’Economia Padoan, il decreto sul “Patent box”: meno tasse sui redditi che le imprese ricavano da marchi e brevetti. Si dimise il 5 aprile 2016.",
+  "biografia": "Laureata in Giurisprudenza a Modena, lavorò due anni come analista finanziaria.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-guidi",
    "gov-renzi",
-   "eup-guidi"
+   "eup-guidi",
+   "blitz-guidi",
+   "qe-guidi",
+   "leonardo-2020"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In azienda",
+    "testo": [
+     "Nel 1996 entrò alla Ducati Energia, l’impresa del padre Guidalberto, e cominciò dai compiti più semplici. Ne diventò amministratrice delegata."
+    ]
+   },
+   {
+    "titolo": "I giovani imprenditori",
+    "testo": [
+     "Li guidò in Emilia-Romagna dal 2002 al 2005. Fu poi vicepresidente nazionale e, dal 2008 al 2011, presidente."
+    ]
+   },
+   {
+    "titolo": "Allo Sviluppo economico",
+    "testo": [
+     "Entrò nel governo Renzi il 22 febbraio 2014, senza essere parlamentare. L’anno dopo firmò, con il ministro dell’Economia Padoan, il decreto sul “Patent box”: meno tasse sui redditi che le imprese ricavano da marchi e brevetti. Si dimise il 5 aprile 2016."
+    ]
+   },
+   {
+    "titolo": "Il ritorno all’impresa",
+    "testo": [
+     "Nel 2019 fu nominata presidente di Anie Energia, che riunisce le aziende del settore. Dal 2020 fu anche nel consiglio di amministrazione di Leonardo."
+    ]
+   }
+  ]
  },
  {
   "id": "giannini-stefania",
@@ -12732,16 +12791,48 @@
    "Assessora"
   ],
   "sintesi": "Educatrice, ha lavorato per anni in una comunità per persone con disabilità.",
-  "biografia": "Ha studiato Sociologia alla Bicocca. Era responsabile di una comunità alloggio dell’Anffas a Como. In politica entrò molto giovane: dal 1998 al 2006 fu consigliera della circoscrizione Como centro. Nel 2017 diventò consigliera comunale, assessora e vicesindaca, l’anno dopo deputata. Il primo incarico da ministra, nel 2019, durò meno di due mesi. Dal 2021 fu assessora in Lombardia, con le deleghe alla famiglia, alle pari opportunità e alle disabilità. È tornata al governo nell’ottobre 2022.",
+  "biografia": "Ha studiato Sociologia alla Bicocca. Fece volontariato in Italia e in Africa, nei centri per bambini.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
   "fonti": [
    "tre-locatelli",
    "gov-conte1",
-   "gov-meloni"
+   "gov-meloni",
+   "gov-locatelli",
+   "gov-riforma-disab",
+   "dlgs-disab-2024",
+   "avvenire-solfagnano",
+   "vat-solfagnano"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/alessandra-locatelli-19760924"
+  "camera": "https://storia.camera.it/deputato/alessandra-locatelli-19760924",
+  "capitoli": [
+   {
+    "titolo": "Educatrice",
+    "testo": [
+     "Per anni lavorò con adulti con disabilità intellettiva. Era responsabile di una comunità alloggio dell’Anffas a Como."
+    ]
+   },
+   {
+    "titolo": "Dalla circoscrizione alla Camera",
+    "testo": [
+     "Fu consigliera della circoscrizione Como centro dal 1998 al 2006. Nel 2017 entrò in Consiglio comunale e diventò assessora e vicesindaca. L’anno dopo fu eletta deputata."
+    ]
+   },
+   {
+    "titolo": "I primi incarichi",
+    "testo": [
+     "Nel 2019 fu ministra per la Famiglia e le disabilità per meno di due mesi. Dal 2021 seguì gli stessi temi in Lombardia, come assessora regionale."
+    ]
+   },
+   {
+    "titolo": "Le disabilità",
+    "testo": [
+     "È ministra dal 22 ottobre 2022. La riforma del maggio 2024 toglie dalle leggi la parola “handicappato” e parla di “persona con disabilità”. Ognuno può chiedere un progetto di vita, costruito sui propri desideri. Dal gennaio 2025 le nuove regole si provano in alcune province.",
+     "Nell’ottobre 2024 riunì in Umbria il primo G7 dedicato alla disabilità. I Paesi firmarono la Carta di Solfagnano, con otto impegni comuni."
+    ]
+   }
+  ]
  },
  {
   "id": "trenta",
@@ -13336,17 +13427,45 @@
    "Senatrice"
   ],
   "sintesi": "Giurista, tornò al governo undici anni dopo il primo incarico.",
-  "biografia": "Insegna Diritto pubblico comparato all’Università di Bologna ed è avvocata dal 1995. Fu eletta alla Camera nel 2008 e al Senato nel 2013, nel 2018 e nel 2022. Il primo incarico di governo, alle Politiche europee, durò dal luglio al novembre del 2011. Dal 2018 al 2022 guidò il gruppo di Forza Italia in Senato. Nel maggio del 2020 propose una “Giornata dei camici bianchi”: a novembre diventò legge come Giornata nazionale di chi lavora nella sanità e nell’assistenza. Fu anche vicecoordinatrice nazionale del partito, dal 2021 al 2023. Dal 22 ottobre 2022 guida l’Università e la ricerca.",
+  "biografia": "Avvocata dal 1995, insegna Diritto pubblico comparato all’Università di Bologna.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. L’elenco del 2011 la indica come Annamaria Bernini Bovicelli.",
   "fonti": [
    "tre-bernini",
    "gov-berl4",
    "gov-meloni",
-   "ddl-53391"
+   "ddl-53391",
+   "mur-medicina-2025",
+   "agi-medicina-2025"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/anna-maria-bernini-19650817"
+  "camera": "https://storia.camera.it/deputato/anna-maria-bernini-19650817",
+  "capitoli": [
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Entrò alla Camera nel 2008. Passò al Senato nel 2013 e fu rieletta nel 2018 e nel 2022. Dal 2018 al 2022 guidò il gruppo di Forza Italia. Fu anche vicecoordinatrice nazionale del partito, dal 2021 al 2023."
+    ]
+   },
+   {
+    "titolo": "La giornata dei camici bianchi",
+    "testo": [
+     "Nel maggio 2020, durante la pandemia, propose una giornata dedicata a chi cura. A novembre diventò legge, come Giornata nazionale di chi lavora nella sanità e nell’assistenza."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Il primo incarico, alle Politiche europee, durò dal luglio al novembre del 2011. Dal 22 ottobre 2022 è ministra dell’Università e della ricerca."
+    ]
+   },
+   {
+    "titolo": "L’accesso a Medicina",
+    "testo": [
+     "Nel marzo 2025 il Parlamento approvò la riforma dell’ingresso a Medicina, Odontoiatria e Veterinaria. Il test iniziale non c’è più: il primo semestre è aperto a tutti. Per gli anni successivi i posti restano limitati. Le lezioni con il nuovo sistema cominciarono a settembre."
+    ]
+   }
+  ]
  },
  {
   "id": "santanche",
@@ -13369,16 +13488,45 @@
    "Senatrice"
   ],
   "sintesi": "Imprenditrice delle pubbliche relazioni, entrò alla Camera nel 2001.",
-  "biografia": "Aprì la sua società nel 1990, dopo una laurea in Scienze politiche. Cinque anni dopo entrò in Alleanza nazionale. Fu consigliera a Milano, in Comune e in Provincia, e deputata dal 2001. Nel 2006 pubblicò “La donna negata”, sull’infibulazione. Due anni dopo si candidò a guidare il governo con La Destra e la Fiamma tricolore. Dal 2010 al 2011 fu sottosegretaria alla presidenza del Consiglio. Tornò alla Camera nel 2013 e passò al Senato nel 2018. Fu ministra dall’ottobre 2022 al 26 marzo 2026, quando si dimise.",
+  "biografia": "Studiò Scienze politiche a Torino. Nel 1990 aprì una società di pubbliche relazioni.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il governo la registra come Daniela Garnero Santanché.",
   "fonti": [
    "tre-santanche",
    "gov-berl4",
-   "gov-meloni"
+   "gov-meloni",
+   "cam-guide",
+   "qn-santanche"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/daniela-garnero-santanche-19610407"
+  "camera": "https://storia.camera.it/deputato/daniela-garnero-santanche-19610407",
+  "capitoli": [
+   {
+    "titolo": "Gli inizi",
+    "testo": [
+     "Entrò in Alleanza nazionale nel 1995. Fu consigliera a Milano, in Comune e in Provincia, e deputata dal 2001."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Nel 2006 pubblicò “La donna negata”, sull’infibulazione. Seguì “Le donne violate”, nel 2008."
+    ]
+   },
+   {
+    "titolo": "La candidatura del 2008",
+    "testo": [
+     "Portavoce nazionale de La Destra, si candidò a guidare il governo con quel partito e la Fiamma tricolore. Fondò poi il Movimento per l’Italia. Dal 2010 al 2011 fu sottosegretaria: seguiva l’attuazione del programma di governo."
+    ]
+   },
+   {
+    "titolo": "Il Turismo",
+    "testo": [
+     "Tornò alla Camera nel 2013 e passò al Senato nel 2018. Fu ministra dall’ottobre 2022 al 26 marzo 2026, quando si dimise.",
+     "In quel periodo, nel dicembre 2023, fu approvata la legge sulle guide turistiche. Prevede un esame nazionale e un elenco unico: chi è iscritto può lavorare in tutta Italia."
+    ]
+   }
+  ]
  },
  {
   "id": "pivetti",
@@ -13880,19 +14028,50 @@
    "Deputata"
   ],
   "sintesi": "Dal ministero del Turismo alla commissione per l’infanzia.",
-  "biografia": "Entrò alla Camera nel 2008. Diventò ministra l’8 maggio 2009. L’anno dopo chiese l’abolizione della caccia. Nel 2011 propose di vietare l’allevamento di animali per le pellicce. Dal 2013 al 2018 presiedette la Commissione parlamentare per l’infanzia e l’adolescenza. Fu la prima firmataria e la relatrice della legge che nel giugno 2025 ha cambiato il codice penale sui reati contro gli animali.",
+  "biografia": "Studiò Filosofia e diventò giornalista professionista nel 1990. L’anno dopo seguì la guerra del Golfo per il Tg4.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-berl4",
    "f36-brambilla",
    "ddl-37709",
    "cam-elenco-19-b",
-   "iter-c30"
+   "iter-c30",
+   "giorno-brambilla",
+   "libero-brambilla",
+   "qs-brambilla",
+   "cam-animali"
   ],
   "camera": "https://storia.camera.it/deputato/michela-vittoria-brambilla-19671026",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Popolo della libertà, Forza Italia, poi Noi moderati"
+  "gruppo": "Popolo della libertà, Forza Italia, poi Noi moderati",
+  "capitoli": [
+   {
+    "titolo": "L’azienda e la politica",
+    "testo": [
+     "Lavorò poi nell’impresa di famiglia, che produce fili di metallo, ed ebbe incarichi in Confcommercio. Nel 2006 fondò i Circoli della libertà, vicini a Forza Italia."
+    ]
+   },
+   {
+    "titolo": "Il Turismo",
+    "testo": [
+     "Eletta deputata nel 2008, fu sottosegretaria con la delega al Turismo. Diventò ministra l’8 maggio 2009 e lo restò fino al 2011."
+    ]
+   },
+   {
+    "titolo": "Gli animali",
+    "testo": [
+     "Da ministra chiese l’abolizione della caccia. Nel 2011 propose di vietare l’allevamento di animali per le pellicce. Ha fondato la Lega italiana difesa animali e ambiente.",
+     "Fu la prima firmataria e la relatrice della legge del giugno 2025 sui reati contro gli animali. Le pene sono più alte: per chi uccide un animale si può arrivare a quattro anni, se c’è crudeltà."
+    ]
+   },
+   {
+    "titolo": "L’infanzia",
+    "testo": [
+     "Presiedette la commissione parlamentare per l’infanzia e l’adolescenza dal 2013 al 2018. Nel luglio 2023 fu scelta di nuovo per quel ruolo."
+    ]
+   }
+  ]
  },
  {
   "id": "roccella",
@@ -13911,18 +14090,48 @@
    "Deputata"
   ],
   "sintesi": "Giornalista, tornò al governo undici anni dopo il primo incarico.",
-  "biografia": "A diciotto anni entrò nel Movimento di liberazione della donna e ne diventò una delle guide. Nel 1979 si candidò alla Camera con il Partito radicale, che suo padre Franco aveva contribuito a fondare, ma non fu eletta. Lasciò poi la politica per circa vent’anni e si dedicò ai libri. È giornalista professionista dal 2000. Nel 2007 fu portavoce del Family Day. Deputata dal 2008 al 2018, fu sottosegretaria al Lavoro e poi alla Salute. Dal 2013 al 2015 fu vicepresidente della commissione Affari sociali. È tornata alla Camera nel 2022.",
+  "biografia": "Laureata in Lettere, ha un dottorato della Sapienza. È giornalista professionista dal 2000.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
   "fonti": [
    "gov-berl4",
    "gov-meloni",
    "agi-roccella",
-   "cam-elenco-19-r"
+   "cam-elenco-19-r",
+   "cam-violenza-2023",
+   "cataldi-violenza-2023",
+   "rubbettino-roccella"
   ],
   "camera": "https://storia.camera.it/deputato/eugenia-maria-roccella-19531115",
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "gruppo": "Popolo della libertà, Nuovo Centrodestra, gruppo misto, Noi con l’Italia, poi Fratelli d’Italia"
+  "gruppo": "Popolo della libertà, Nuovo Centrodestra, gruppo misto, Noi con l’Italia, poi Fratelli d’Italia",
+  "capitoli": [
+   {
+    "titolo": "Il femminismo",
+    "testo": [
+     "A diciotto anni entrò nel Movimento di liberazione della donna e ne diventò una delle guide. Nel 1979 si candidò alla Camera con il Partito radicale, che suo padre Franco aveva contribuito a fondare. Non fu eletta."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Lasciò la politica per circa vent’anni e si dedicò alla scrittura. Nel 2023 ha pubblicato il romanzo “Una famiglia radicale”, sui suoi genitori e su quel mondo."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Tornò in pubblico nel 2007, come portavoce del Family Day. Deputata dal 2008 al 2018, fu sottosegretaria al Lavoro e poi alla Salute. Dal 2013 al 2015 fu vicepresidente della commissione Affari sociali. È di nuovo alla Camera dal 2022."
+    ]
+   },
+   {
+    "titolo": "La legge contro la violenza",
+    "testo": [
+     "È ministra per la Famiglia, la natalità e le pari opportunità dall’ottobre 2022. Partì da un suo testo la legge del novembre 2023 contro la violenza sulle donne. Il Senato la approvò con 157 voti a favore e nessuno contrario.",
+     "La legge rafforza l’ammonimento del questore. Dà anche tempi certi: trenta giorni al pubblico ministero per valutare le misure di protezione, venti al giudice per decidere."
+    ]
+   }
+  ]
  },
  {
   "id": "cancellieri",
@@ -14153,14 +14362,38 @@
    "Governo"
   ],
   "sintesi": "Consulente del lavoro, guidò il suo ordine professionale per diciassette anni.",
-  "biografia": "Fa la consulente dal 1994. Presiedette l’ordine nazionale dal 2005 al 2022. Dal 2009 guidò anche il comitato che riunisce gli ordini e i collegi professionali. Fu nel consiglio di amministrazione di Finmeccanica, oggi Leonardo, dal 2014 al 2020, e nel Comitato economico e sociale europeo dal 2015. Lasciò gli incarichi nelle professioni nell’ottobre del 2022, quando diventò ministra.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026. Entrambe le fonti sono governative.",
+  "biografia": "Viene da Bonorva, in provincia di Sassari. Fa la consulente del lavoro dal 1994.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
   "fonti": [
    "lav-calderone",
-   "gov-meloni"
+   "gov-meloni",
+   "qn-calderone",
+   "dl-lavoro-2023",
+   "giornale-lavoro-2023"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla guida della professione",
+    "testo": [
+     "Presiedette l’ordine nazionale dei consulenti del lavoro dal 2005 al 2022. Dal 2009 guidò anche il comitato che riunisce gli ordini e i collegi professionali."
+    ]
+   },
+   {
+    "titolo": "In Europa e nelle aziende",
+    "testo": [
+     "Dal 2015 rappresentò le professioni nel Comitato economico e sociale europeo. Fu nel consiglio di amministrazione di Finmeccanica, oggi Leonardo, dal 2014 al 2020."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Lasciò gli incarichi nelle professioni nell’ottobre 2022, quando ebbe il ministero del Lavoro e delle politiche sociali. Non era parlamentare.",
+     "Portano la sua firma le norme del maggio 2023 sull’Assegno di inclusione. Dal gennaio 2024 è l’aiuto contro la povertà per le famiglie con minorenni, anziani o persone con disabilità."
+    ]
+   }
+  ]
  },
  {
   "id": "ghilardotti",
