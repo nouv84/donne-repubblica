@@ -4420,7 +4420,7 @@
    "Consulta nazionale"
   ],
   "sintesi": "Insegnante di pianoforte, nel 1944 entrò nel governo partigiano dell’Ossola.",
-  "biografia": "Diplomata al Conservatorio, dava lezioni di pianoforte per aiutare la famiglia dopo la crisi del 1929. Antifascista, nel 1938 riparò in Svizzera. Nell’autunno del 1944 la Repubblica partigiana dell’Ossola le affidò l’assistenza: aveva un incarico di governo quando le italiane non potevano ancora votare. Prima che la zona fosse rioccupata organizzò il trasferimento dei bambini in Svizzera, poi riattraversò il confine. Presiedeva il Comitato di liberazione di Novara e partecipò alle trattative per la resa tedesca. Lavorò ai Treni della felicità, che portavano i bambini del Sud presso famiglie del Centro e del Nord. Fu infine consigliera comunale a Milano.",
+  "biografia": "Diplomata in pianoforte al Conservatorio, nel 1929 cominciò a dare lezioni per aiutare il padre, colpito dalla crisi. Diventò un’insegnante stimata e una concertista.",
   "nota": "“Elette ed eletti” le attribuisce la Medaglia d’oro al valor militare. Il suo nome non è fra le 19 decorate del catalogo dell’ANPI, e la biografia della stessa associazione non ne parla: per questo non la indichiamo.",
   "fonti": [
    "ee-floreanini-gisella",
@@ -4429,7 +4429,44 @@
   ],
   "camera": "https://storia.camera.it/deputato/gisella-floreanini-19060403",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’esilio",
+    "testo": [
+     "A Milano entrò nei gruppi antifascisti clandestini. Nel 1938, per non farsi arrestare, passò in Svizzera. A Ginevra guidò la sezione dei socialisti italiani e poi aderì al Partito comunista. Dopo l’8 settembre 1943 portava documenti e denaro alla Resistenza, avanti e indietro dal confine. La polizia svizzera la tenne in carcere tre mesi."
+    ]
+   },
+   {
+    "titolo": "Il governo dell’Ossola",
+    "testo": [
+     "Nel settembre del 1944 i partigiani liberarono l’Ossola e formarono un governo. Le affidarono l’assistenza. Le italiane non votavano ancora e lei era già in una giunta. Accettò a una condizione: il “Commissariato alla beneficenza” doveva chiamarsi “all’Assistenza”, perché aiutare chi aveva bisogno era un dovere pubblico.",
+     "La Repubblica durò circa quaranta giorni. Prima che i nazifascisti tornassero, organizzò la partenza di centinaia di bambini per la Svizzera."
+    ]
+   },
+   {
+    "titolo": "Novara",
+    "testo": [
+     "Gli altri membri della giunta si rifugiarono oltre confine. Lei raggiunse a piedi le brigate della Valsesia, durante un rastrellamento. Nel febbraio del 1945 diventò presidente del Comitato di liberazione di Novara. Trattò la resa dei tedeschi e liberò gli ultimi prigionieri politici dal carcere."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Sedette alla Consulta nazionale, dove tredici donne ottennero che le italiane potessero anche essere elette. Partecipò all’organizzazione dei Treni della felicità, che portavano i bambini del Sud presso famiglie del Centro e del Nord. Deputata per due legislature, lavorò poi a Berlino per la Federazione internazionale delle donne. Fu consigliera comunale a Milano."
+    ]
+   },
+   {
+    "titolo": "Domodossola",
+    "testo": [
+     "Volle essere sepolta a Domodossola. Ricordava i giorni dell’Ossola come i più esaltanti della sua vita. Dal 2019 la scuola media della città ha il suo nome."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io sono diventata “ministro” dell’Ossola quando ancora le donne non avevano il diritto di voto.",
+   "dove": "Testimonianza a Domodossola, 16 aprile 1984, riportata dall’Enciclopedia delle donne"
+  }
  },
  {
   "id": "nenni",
@@ -4451,7 +4488,7 @@
    "Resistenza"
   ],
   "sintesi": "Nel 1958 portò al Senato una proposta di legge sul divorzio.",
-  "biografia": "Aveva quindici anni quando passò di nascosto la frontiera con la madre e le sorelle per raggiungere a Parigi il padre Pietro. In Francia studiò alla Sorbona e lavorò ai giornali socialisti. Tornata a Roma dopo il 25 luglio 1943, tenne i contatti fra il partito e il Comitato di liberazione e aiutò i prigionieri in fuga. Fu tra le promotrici dell’Unione Donne Italiane. In Parlamento lavorò anche alla riforma del diritto di famiglia. Nel 1959 firmò la proposta di Giuseppina Palumbo per fare dell’8 marzo una giornata riconosciuta dalla Repubblica. Cinque anni dopo chiese, con Tullia Carettoni, che nelle scuole elementari i posti non fossero più divisi fra maestri e maestre. Dopo la morte del padre, nel 1980, riordinò le sue carte e ne curò i “Diari”.",
+  "biografia": "Prima figlia di Pietro Nenni, nacque mentre il padre era in carcere. Aveva quindici anni quando passò di nascosto la frontiera con la madre e le sorelle, per raggiungerlo a Parigi.",
   "fonti": [
    "ee-nenni-giuliana",
    "anpi-giuliana-nenni",
@@ -4460,7 +4497,35 @@
   ],
   "camera": "https://storia.camera.it/deputato/giuliana-nenni-19111226",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Francia",
+    "testo": [
+     "Seguì i corsi della Sorbona e lavorò al giornale socialista “Le Populaire”. Nel 1936 era segretaria del Comitato di lotta antifascista. Con l’occupazione tedesca la famiglia si spostò sui Pirenei e poi fu confinata a Saint-Flour. Giuliana riuscì a restare in contatto con la Resistenza francese."
+    ]
+   },
+   {
+    "titolo": "Roma",
+    "testo": [
+     "Rientrò dopo il 25 luglio 1943. Teneva i rapporti tra i socialisti e il Comitato di liberazione. Con Adele Bei e altre donne formò un “Piccolo comitato”, che aiutava i prigionieri in fuga e distribuiva stampa clandestina. Nel settembre del 1944 era tra le promotrici dell’Unione Donne Italiane."
+    ]
+   },
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Sedette in Parlamento per vent’anni. Nel 1958 ripresentò al Senato la proposta sul “piccolo divorzio”, scritta alla Camera da Luigi Renato Sansone. Lavorò alla riforma del diritto di famiglia.",
+     "Nel 1959 firmò la proposta di Giuseppina Palumbo per fare dell’8 marzo una giornata riconosciuta dalla Repubblica. Cinque anni dopo chiese, con Tullia Carettoni, che nelle scuole elementari i posti non fossero più divisi fra maestri e maestre."
+    ]
+   },
+   {
+    "titolo": "Le carte del padre",
+    "testo": [
+     "Nel 1968 lasciò il Senato e aiutò il padre, ormai anziano. Pietro Nenni morì il 1º gennaio 1980. Lei riordinò le sue carte e ne curò i “Diari”."
+    ]
+   }
+  ],
+  "nota": "“Elette ed eletti” la dice nata a Forlì, l’ANPI a Faenza."
  },
  {
   "id": "re",
@@ -4481,14 +4546,40 @@
    "Resistenza"
   ],
   "sintesi": "Commessa a Milano, fu prima firmataria della legge contro i licenziamenti per matrimonio.",
-  "biografia": "Suo padre collaborava con i socialisti del Pavese e nel 1921 la famiglia dovette trasferirsi in provincia di Teramo. A Milano fece la commessa, prima ai Magazzini Duomo e poi in una drogheria di piazzale Lagosta. Lì entrò nei Gruppi di difesa della donna: raccoglieva viveri e distribuiva volantini. Nel dopoguerra lavorò con le mondine. Tornata alla Camera nel 1958, si occupò di giustizia minorile, diritto di famiglia, casa e servizi per l’infanzia. La legge che vietò di licenziare le donne perché si sposavano fu approvata nel 1963. Lasciato il Parlamento, fu tra chi fondò il sindacato degli inquilini Sunia.",
+  "biografia": "In casa sua il Primo Maggio era festa grande anche per i bambini. Il padre Luigi, detto Bigio, lavorava con i socialisti pavesi. Nel 1921 la famiglia dovette lasciare l’Oltrepò e si trasferì in provincia di Teramo.",
   "nota": "Secondo l’Enciclopedia delle donne si dimise pochi mesi dopo l’elezione del 1948, per motivi di salute e di equilibrio fra i partiti della lista. La pagina della Camera riporta soltanto le date dell’intera legislatura.",
   "fonti": [
    "edd-giuseppina-re"
   ],
   "camera": "https://storia.camera.it/deputato/giuseppina-re-19130314",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La drogheria",
+    "testo": [
+     "Arrivò a Milano nel 1931. Fece la commessa ai Magazzini Duomo e poi in una drogheria di piazzale Lagosta. Lì entrò nei Gruppi di difesa della donna: raccoglieva viveri e distribuiva volantini."
+    ]
+   },
+   {
+    "titolo": "Le mondine",
+    "testo": [
+     "Nel dopoguerra seguì il lavoro delle mondine per il partito e per il sindacato della terra. Eletta alla Camera nel 1948, si dimise dopo pochi mesi. Diresse poi la scuola di partito per donne “Anita Garibaldi”."
+    ]
+   },
+   {
+    "titolo": "Licenziate perché sposate",
+    "testo": [
+     "Tornò alla Camera nel 1958 e vi restò fino al 1972. Molte lavoratrici perdevano il posto quando si sposavano. Pina Re fu prima firmataria della legge che lo vietò, approvata nel 1963. Si occupò anche di giustizia minorile, diritto di famiglia, casa e servizi per l’infanzia."
+    ]
+   },
+   {
+    "titolo": "La casa e il parco",
+    "testo": [
+     "Lasciato il Parlamento, fu tra chi fondò il sindacato degli inquilini, il Sunia. Si batté anche per il Parco Nord, alla periferia di Milano."
+    ]
+   }
+  ]
  },
  {
   "id": "giuntoli",
@@ -4532,7 +4623,7 @@
    "Resistenza"
   ],
   "sintesi": "Staffetta e deportata a Bolzano, lavorò alla legge per il museo di via Tasso.",
-  "biografia": "Insegnava francese a Venezia. Con il nome di battaglia “Giovanna d’Arco” teneva i collegamenti fra i comitati di liberazione delle città venete. Il 7 gennaio 1945 fu arrestata a Padova, torturata dalla banda Carità e poi mandata nel campo di Bolzano, dove rimase fino alla Liberazione. Raccontò quei mesi in “La Croce sulla schiena”, del 1953. Affiancò Lina Merlin nella battaglia contro la prostituzione regolata dallo Stato. Nel 1957 la Camera le affidò il testo di legge per il Museo storico della Liberazione di Roma. Lasciata la politica, fondò le Missionarie della carità e tornò a insegnare.",
+  "biografia": "Insegnava francese a Venezia, dove si era laureata nel 1941. Dopo l’8 settembre 1943 aprì un centro per aiutare i soldati italiani a sfuggire alla deportazione.",
   "nota": "“Elette ed eletti” la dice deputata dal 1948; il portale della Camera la registra nel gruppo democristiano dal 5 febbraio 1953. Per la morte, Camera ed “Elette ed eletti” indicano l’8 agosto 1976, l’ANPI il 9.",
   "fonti": [
    "ee-deste-ida",
@@ -4540,7 +4631,33 @@
   ],
   "camera": "https://storia.camera.it/deputato/ida-d-este-19170210",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Giovanna d’Arco",
+    "testo": [
+     "Giovanni Ponti, professore di latino e greco, dirigeva il Comitato di liberazione di Venezia. Fu lui a portarla nella Resistenza. Con il nome “Giovanna d’Arco” teneva i collegamenti tra Venezia, Padova, Vicenza e Rovigo. Organizzò i primi gruppi di donne cattoliche."
+    ]
+   },
+   {
+    "titolo": "Palazzo Giusti",
+    "testo": [
+     "Il 7 gennaio 1945 la arrestarono a Padova, con Ponti e altri del Comitato. Fino al 24 febbraio fu nelle mani della banda Carità, a Palazzo Giusti, dove la torturarono. Poi la mandarono a Campo Tures, in provincia di Bolzano, dove rimase fino alla Liberazione. Nel 1953 raccontò quell’esperienza nel libro “La Croce sulla schiena”."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Consigliera comunale nel 1946, con Tina Anselmi organizzò le donne della Democrazia Cristiana in Veneto. Arrivò alla Camera nel 1953 e lavorò con Lina Merlin per chiudere le case di prostituzione regolate dallo Stato. Nel 1957 la Camera le affidò il testo di legge per il Museo storico della Liberazione, in via Tasso a Roma."
+    ]
+   },
+   {
+    "titolo": "Dopo la politica",
+    "testo": [
+     "Nel 1958 lasciò il Parlamento e tornò alle lezioni di francese. Cinque anni dopo fondò le Missionarie della carità, un istituto laico che aiutava le donne uscite dalla prostituzione e le madri sole."
+    ]
+   }
+  ]
  },
  {
   "id": "coppi",
@@ -4690,13 +4807,40 @@
    "Resistenza"
   ],
   "sintesi": "Figlia del commediografo Raffaele, organizzò a Napoli i treni per i bambini.",
-  "biografia": "I genitori erano sempre in teatro e la crebbe una zia. Si laureò in Lingue all’Orientale e lavorò come insegnante. A Roma, durante l’occupazione, assisteva le famiglie dei prigionieri e dei caduti e fu tra le organizzatrici degli assalti ai forni contro il razionamento del pane. Dopo la guerra, con il Comitato per la salvezza dei bambini di Napoli, ne fece partire migliaia verso famiglie del Centro e del Nord. In Parlamento seguì l’assistenza, le donne e l’infanzia. Dedicò gli ultimi anni di lavoro all’archivio dell’Unione Donne Italiane e alle memorie di “Rosso antico”.",
+  "biografia": "Figlia del commediografo Raffaele Viviani, crebbe con una zia perché i genitori erano sempre in teatro. A casa respirava una grande libertà. Il collegio, le Regina Coeli di Napoli, era tutt’altra cosa.",
   "fonti": [
    "ee-viviani-luciana"
   ],
   "camera": "https://storia.camera.it/deputato/luciana-viviani-19170902",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli assalti ai forni",
+    "testo": [
+     "Si laureò in Lingue all’Orientale nel 1940 e fece l’insegnante. Dopo l’8 settembre 1943 era a Roma con le Brigate Garibaldi. Assisteva le famiglie dei prigionieri e dei caduti, tra il Flaminio e il Salario. Organizzò con altre gli assalti ai forni contro il razionamento del pane. Ebbe il grado di sottotenente e una Croce al merito di guerra."
+    ]
+   },
+   {
+    "titolo": "I bambini di Napoli",
+    "testo": [
+     "Dopo la guerra lavorò nei quartieri popolari di Napoli. Con il Comitato per la salvezza dei bambini ne fece partire migliaia, sui Treni della felicità, verso famiglie del Centro e del Nord."
+    ]
+   },
+   {
+    "titolo": "Vent’anni alla Camera",
+    "testo": [
+     "Consigliera comunale a Napoli dal 1947, entrò alla Camera l’anno dopo e vi restò fino al 1968. Si occupò di assistenza, di donne e di infanzia."
+    ]
+   },
+   {
+    "titolo": "L’archivio",
+    "testo": [
+     "Dal 1949 era tra le dirigenti dell’Unione Donne Italiane e ne difese sempre l’autonomia. Negli anni Ottanta mise in ordine l’archivio dell’associazione con Maria Michetti e Marisa Ombra. Ne nacque un libro, “UDI, laboratorio politico delle donne”.",
+     "Raccontò la propria vita in “Rosso antico”, del 1994. Il sottotitolo parla di lotta politica e di umorismo."
+    ]
+   }
+  ]
  },
  {
   "id": "bontade",
@@ -4747,7 +4891,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1963 fu la prima donna vicepresidente della Camera.",
-  "biografia": "Studentessa di Lettere, fu arrestata nel maggio del 1943 per attività antifascista. Nei mesi dell’occupazione di Roma militò nel Movimento dei cattolici comunisti e nei Gruppi di difesa della donna: una “resistenza senza armi”, la chiamò lei. Fu tra le fondatrici dell’Unione Donne Italiane e la presiedette dal 1956 al 1960. Per dieci anni sedette nel Consiglio comunale di Roma. Al Senato, nel 1969, firmò due proposte per i più piccoli: una sugli asili nido, l’altra sulla scuola pubblica per l’infanzia. Dopo la Camera e il Senato fu eletta alla Provincia e poi al Parlamento europeo, che rappresentò alla conferenza dell’Onu di Nairobi nel 1985. Le sue “Memorie di una che c’era” sono del 2010.",
+  "biografia": "Studiava Lettere a Roma. Cominciò a cospirare contro il fascismo già al liceo Visconti. Nel maggio del 1943 la arrestarono e finì nel carcere delle Mantellate.",
   "fonti": [
    "senato-6654",
    "ee-cinciari-rodano-marisa",
@@ -4758,7 +4902,43 @@
   ],
   "camera": "https://storia.camera.it/deputato/maria-lisa-cinciari-19210121",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Senza armi",
+    "testo": [
+     "Nei mesi dell’occupazione tedesca militò nel Movimento dei cattolici comunisti e nei Gruppi di difesa della donna. La chiamò “resistenza senza armi”: un’arma, scrisse, l’aveva presa in mano solo per trasportarla."
+    ]
+   },
+   {
+    "titolo": "La fila all’Esquilino",
+    "testo": [
+     "Nel settembre del 1944 era tra le fondatrici dell’Unione Donne Italiane, che poi presiedette dal 1956 al 1960. L’associazione spiegò alle donne perché andare a votare. Il 2 giugno 1946 Marisa si mise in coda in una scuola dell’Esquilino, in una fila lunghissima."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente",
+    "testo": [
+     "Entrò nel Consiglio comunale di Roma nel 1946 e alla Camera nel 1948. Nel 1963 ne diventò vicepresidente: nessuna donna lo era mai stata. Al Senato, nel 1969, firmò due proposte per i più piccoli, una sugli asili nido e l’altra sulla scuola pubblica per l’infanzia."
+    ]
+   },
+   {
+    "titolo": "L’Europa e il mondo",
+    "testo": [
+     "Eletta al Parlamento europeo nel 1979, guidò la commissione d’inchiesta sulla situazione delle donne in Europa. Lo rappresentò alla conferenza dell’Onu di Nairobi, nel 1985. Dieci anni dopo era a Pechino con la delegazione italiana."
+    ]
+   },
+   {
+    "titolo": "Una che c’era",
+    "testo": [
+     "Nel 2010 uscirono le sue “Memorie di una che c’era”. Continuò a parlare di parità in pubblico, anche dopo i novant’anni. Ricordava alle più giovani che i diritti acquisiti erano costati decenni di battaglie."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non ho mai preso un’arma in mano se non per trasportarla e ho fatto soltanto quello che centinaia di donne hanno fatto in quei mesi.",
+   "dove": "“Memorie di una che c’era”, 2010, citata dall’Enciclopedia delle donne"
+  }
  },
  {
   "id": "dal-canton",
@@ -4782,7 +4962,7 @@
    "Governo"
   ],
   "sintesi": "Insegnante trevigiana, propose l’istituzione della polizia femminile.",
-  "biografia": "Nel 1944 guidava le giovani dell’Azione cattolica di Treviso con Tina Anselmi. Dopo la guerra fu responsabile delle donne democristiane della provincia. Restò in Parlamento per ventotto anni. Tra le sue proposte di legge ci sono quelle sul corpo di polizia femminile, sull’adozione e sulla tutela dei figli nati fuori dal matrimonio. Quella sulla polizia femminile, del 1958, fu approvata. Nel 1968 pensò ai figli adottivi: chiese di cambiare i documenti per le nozze, perché qualcuno scopriva la propria storia da un certificato. Fu sottosegretaria alla Sanità nel 1970 e di nuovo nel 1972. Quell’anno, da senatrice, chiese che le ostetriche potessero contare gli anni di scuola ai fini della pensione, come già facevano le infermiere. Nel marzo del 1973 propose di vaccinare contro la rosolia tutte le bambine di nove anni.",
+  "biografia": "Laureata in Lettere, faceva l’insegnante. Nel 1944 guidava le giovani dell’Azione cattolica di Treviso insieme a Tina Anselmi.",
   "fonti": [
    "ee-dal-canton-maria-pia",
    "cam-atti-dal-canton",
@@ -4792,7 +4972,33 @@
   ],
   "camera": "https://storia.camera.it/deputato/maria-pia-dal-canton-19120918",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ventotto anni in Parlamento",
+    "testo": [
+     "Dopo la guerra fu responsabile delle donne democristiane della provincia. Entrò alla Camera nel 1948, passò al Senato nel 1968 e vi rimase fino al 1976."
+    ]
+   },
+   {
+    "titolo": "La polizia femminile",
+    "testo": [
+     "Propose un corpo di polizia formato da donne. La legge fu approvata. Altre sue proposte riguardavano l’adozione e la tutela dei figli nati fuori dal matrimonio."
+    ]
+   },
+   {
+    "titolo": "I certificati",
+    "testo": [
+     "Nel 1968 pensò ai figli adottivi: chiese di cambiare i documenti per le nozze, perché qualcuno scopriva la propria storia da un certificato."
+    ]
+   },
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Fu due volte sottosegretaria alla Sanità, nel 1970 e nel 1972. Quell’anno chiese che le ostetriche potessero contare gli anni di scuola ai fini della pensione, come già facevano le infermiere. Nel marzo del 1973 propose di vaccinare contro la rosolia tutte le bambine di nove anni."
+    ]
+   }
+  ]
  },
  {
   "id": "pucci",
@@ -4858,7 +5064,7 @@
    "Resistenza"
   ],
   "sintesi": "A quindici anni portò a termine la sua prima missione clandestina, da Bruxelles a Parigi.",
-  "biografia": "Figlia di due militanti comunisti torinesi, crebbe in esilio tra la Francia e il Belgio. Tornò in Italia nel 1941 e preparò gli scioperi nelle fabbriche di Torino del 1942 e 1943. Nella Resistenza sostenne le azioni dei Gap e lavorò con i Gruppi di difesa della donna. Dopo il mandato alla Camera scelse il sindacato: dal 1961 fu segretaria nazionale degli alimentaristi della Cgil e dal 1969 segretaria generale dei tessili. Dal 1986 al 1992 diresse il patronato Inca.",
+  "biografia": "Il padre e la madre erano operai di Torino, antifascisti. A sei anni passò di nascosto in Francia per raggiungere il padre. Crebbe tra Parigi e Bruxelles.",
   "fonti": [
    "ee-marcellino-nella",
    "anpi-nella-marcellino",
@@ -4866,7 +5072,39 @@
   ],
   "camera": "https://storia.camera.it/deputato/nella-marcellino-colombi-19230221",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A quindici anni",
+    "testo": [
+     "Fece allora la prima missione clandestina, un viaggio da Bruxelles a Parigi, per conto del padre. A Parigi, durante la guerra, aiutava i partigiani francesi e conobbe molti dirigenti comunisti in esilio."
+    ]
+   },
+   {
+    "titolo": "Gli scioperi di Torino",
+    "testo": [
+     "Tornò in Italia nel 1941. Lavorò alla preparazione degli scioperi del 1942 e del 1943 nelle fabbriche torinesi. Nella Resistenza sostenne i GAP, tenne i contatti con le formazioni e organizzò i Gruppi di difesa della donna."
+    ]
+   },
+   {
+    "titolo": "La più giovane",
+    "testo": [
+     "Eletta alla Camera nel 1948, a venticinque anni, l’ANPI la ricorda come la più giovane deputata di quel Parlamento. Vi rimase una legislatura."
+    ]
+   },
+   {
+    "titolo": "Le mimose",
+    "testo": [
+     "Nel 1961 scelse il sindacato. Fu segretaria nazionale degli alimentaristi e, dal 1969, guidò i tessili della CGIL, un settore pieno di donne. Nel 1982 portò a Roma quasi centomila persone contro la crisi e i licenziamenti, con bande, fiori e palloncini. La chiamava la manifestazione delle mimose."
+    ]
+   },
+   {
+    "titolo": "Le tre vite",
+    "testo": [
+     "Dal 1986 al 1992 diresse il patronato INCA. Il libro in cui si racconta ha per titolo “Le tre vite di Nella”: la partigiana, la dirigente di partito, la sindacalista."
+    ]
+   }
+  ]
  },
  {
   "id": "giannini",
@@ -4956,7 +5194,7 @@
    "Resistenza"
   ],
   "sintesi": "Partigiana “Lalla”, il 24 aprile 1945 portò a Niguarda l’ordine dell’insurrezione.",
-  "biografia": "Aveva meno di quattro anni quando i fascisti le portarono via il padre da casa. Diventò maestra. Come staffetta delle Brigate Garibaldi andava in bicicletta da Milano alla Valsesia, anche trenta o quaranta chilometri per volta. Il 24 aprile 1945, mentre pedalava con lei, fu uccisa Gina Galeotti Bianchi, la partigiana “Lia”, incinta. Stella Vecchio entrò alla Camera nell’anno in cui nacque il suo primo figlio, che allattava fra una seduta e l’altra, ospite di Teresa Noce. Nel 1958 entrò nella segreteria della Camera del lavoro di Milano, prima donna a farne parte.",
+  "biografia": "Non aveva ancora quattro anni quando i fascisti entrarono in casa all’alba e portarono via il padre, postino. Lei scalciava e gridava in milanese di lasciarlo stare.",
   "nota": "Per la morte, la Camera indica il 24 settembre 2011, “Elette ed eletti” il 25.",
   "fonti": [
    "edd-stella-vecchio",
@@ -4964,7 +5202,41 @@
   ],
   "camera": "https://storia.camera.it/deputato/stella-vecchio-19210617",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "“Dove ci si arruola?”",
+    "testo": [
+     "Diventò maestra. All’università Cattolica rinunciò, per non giurare contro le sue idee. L’8 settembre 1943 a Milano si formava una guardia di cittadini contro i tedeschi. Stellina si presentò per arruolarsi. Le risposero che le donne dovevano stare a casa."
+    ]
+   },
+   {
+    "titolo": "Lalla",
+    "testo": [
+     "Mesi dopo era nelle Brigate Garibaldi, staffetta con il nome di “Lalla”. Andava in bicicletta da Milano alla Valsesia, anche trenta o quaranta chilometri per volta. Nel dicembre del 1944 fece da guida al generale Raffaele Cadorna.",
+     "Il 18 aprile 1945 salì su una sedia dietro il Duomo e parlò a circa mille donne. Chiedevano pane, carbone, la pace e il ritorno degli uomini dai lager."
+    ]
+   },
+   {
+    "titolo": "Il 24 aprile",
+    "testo": [
+     "Portava a Niguarda l’ordine dell’insurrezione. Accanto a lei pedalava Gina Galeotti Bianchi, la partigiana “Lia”, incinta. Una raffica partita da un camion tedesco uccise Lia. Per tutta la vita Stellina si chiese perché non fosse toccato a lei."
+    ]
+   },
+   {
+    "titolo": "Alla Camera con un neonato",
+    "testo": [
+     "Nel 1948 nacque il suo primo figlio e lei fu eletta deputata. Teresa Noce la ospitò a Roma, perché potesse allattare e non mancare alle sedute."
+    ]
+   },
+   {
+    "titolo": "Il sindacato",
+    "testo": [
+     "Nel 1958 entrò nella segreteria della Camera del lavoro di Milano, prima donna a farne parte. Poi guidò per un decennio il sindacato dei tessili. Organizzò aiuti per le famiglie dei perseguitati nella Spagna di Franco e per il Vietnam.",
+     "Incontrò gli studenti fino agli ultimi anni. Dal 2012 il suo nome è tra i Grandi di Milano, al Cimitero Monumentale."
+    ]
+   }
+  ]
  },
  {
   "id": "ravera",
@@ -4986,17 +5258,51 @@
    "Senatrice"
   ],
   "sintesi": "Maestra e dirigente clandestina, nel 1982 fu la prima senatrice a vita.",
-  "biografia": "Seconda di sette figli, insegnava a Torino quando si avvicinò al gruppo dell’“Ordine nuovo” di Antonio Gramsci. Sul giornale curava la rubrica “Tribuna delle donne”. Con il fascismo le tolsero la scuola e passò alla clandestinità, con il nome di “Silvia”. Arrestata nel 1930, fu condannata a quindici anni e sei mesi, in parte trasformati in confino, a Ponza e a Ventotene. Nel 1943 il partito la espulse per contrasti politici; la riammise nel 1945. Alla Camera firmò leggi sulla maternità e sulla parità di salario. A novantadue anni la nominò senatrice a vita Sandro Pertini, che era stato al confino con lei. Nel luglio del 1983 presiedette la seduta che elesse Francesco Cossiga alla guida del Senato.",
+  "biografia": "A otto anni, a Valenza, vide passare un corteo di donne scalze e magre. Erano le pulitrici dell’oro, che protestavano. La madre le spiegò che lavoravano dodici ore al giorno e la paga non bastava per il pane.",
   "fonti": [
    "dbi-ravera",
    "ee-ravera-camilla",
-   "anpi-camilla-ravera"
+   "anpi-camilla-ravera",
+   "edd-ravera-camilla"
   ],
   "camera": "https://storia.camera.it/deputato/camilla-ravera-18890618",
   "raccolta": "parlamento",
   "stato": "dati-verificati",
   "letture": [
    "Cristiana di San Marzano, “Irriducibile rivoluzionaria”, in “Donne della Repubblica”, il Mulino, 2017"
+  ],
+  "capitoli": [
+   {
+    "titolo": "La maestra",
+    "testo": [
+     "Seconda di sette figli, perse il padre nel 1912 e con la sorella Rina mantenne la famiglia. Insegnava a Torino quando entrò nel gruppo dell’“Ordine nuovo”, il giornale di Antonio Gramsci. Vi curava la “Tribuna delle donne”. Chiedeva l’indipendenza economica e il riconoscimento del valore sociale della maternità."
+    ]
+   },
+   {
+    "titolo": "Silvia e Micheli",
+    "testo": [
+     "Il regime la cacciò da tutte le scuole. In clandestinità si chiamò “Silvia”. Dopo l’arresto di Gramsci, nel 1926, toccò a lei riorganizzare il partito, da una casa alla periferia di Genova. Scelse un altro nome, “Micheli”, che faceva pensare a un uomo. Pochi sapevano che Micheli era lei."
+    ]
+   },
+   {
+    "titolo": "Il carcere e le isole",
+    "testo": [
+     "Fu arrestata sul lago Maggiore nel luglio del 1930. La condanna era di quindici anni e sei mesi. Ne passò cinque in cella, tra Trani e Perugia. Al confino in Lucania insegnò a leggere ai pastori e per questo la trasferirono. Seguirono Ponza e Ventotene.",
+     "A Ventotene criticò la linea del suo partito sulla guerra, con Umberto Terracini. Nel 1943 furono espulsi tutti e due. Tornò libera alla caduta del fascismo, molto malata. La riammisero nel 1945."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Eletta al Consiglio comunale di Torino nel 1946 e alla Camera nel 1948, firmò leggi sulla tutela delle madri e sulla parità di salario. Nel 1958 non si ripresentò. Scrisse una storia del movimento delle donne in Italia e le memorie, “Diario di trent’anni”."
+    ]
+   },
+   {
+    "titolo": "Senatrice a vita",
+    "testo": [
+     "L’8 gennaio 1982 Sandro Pertini, suo compagno di confino, la nominò senatrice a vita. Prima di lei nessuna donna lo era stata. Aveva novantadue anni. Nel luglio del 1983 presiedette la seduta che elesse Francesco Cossiga alla guida del Senato."
+    ]
+   }
   ]
  },
  {

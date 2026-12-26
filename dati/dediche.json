@@ -5051,6 +5051,14 @@
   "fonte": "tf-13730"
  },
  {
+  "donna": "floreanini",
+  "cosa": "Scuola media",
+  "comune": "Domodossola",
+  "regione": "Piemonte",
+  "anno": "2019",
+  "fonte": "edd-gisella-floreanini"
+ },
+ {
   "donna": "iotti",
   "cosa": "Via, piazza o altro spazio pubblico",
   "comune": "Landriano",
@@ -6477,5 +6485,13 @@
   "regione": "Lombardia",
   "anno": "2018",
   "fonte": "brera-caffe"
+ },
+ {
+  "donna": "vecchio",
+  "cosa": "Nome tra i Grandi di Milano, al Cimitero Monumentale",
+  "comune": "Milano",
+  "regione": "Lombardia",
+  "anno": "2012",
+  "fonte": "edd-stella-vecchio"
  }
 ]
