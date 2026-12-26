@@ -7489,17 +7489,46 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1991 ebbe un ministero nuovo, per gli italiani all’estero e l’immigrazione.",
-  "biografia": "Esperta di relazioni internazionali, entrò in Senato con i socialisti e dal 1981 al 1983 fu vicepresidente della commissione Esteri. Una sua proposta del 1990 confluì nella legge sulla professione di maestro di sci. Nel governo Andreotti si occupò degli italiani all’estero e dell’immigrazione, dal 1991 al 1992; poi fu ministra del Turismo e dello spettacolo fino all’aprile del 1993. Dal 2001 al 2006 fu sottosegretaria agli Esteri. Alla Camera fu più volte ai vertici della Commissione Esteri, che presiedette dal giugno del 2008.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Nelle legislature dal 2006 la Camera la registra nei gruppi di Forza Italia e del Popolo della Libertà.",
+  "biografia": "Figlia di diplomatici, fino al 1962 visse fra Washington, Bucarest e Londra. Nel 1973 fondò la sezione italiana di Amnesty International.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nelle legislature dal 2006 la Camera la registra nei gruppi di Forza Italia e del Popolo della Libertà.",
   "fonti": [
    "senato-323",
    "gov-andreotti7",
    "cam-atti-boniver",
-   "ep-1816"
+   "ep-1816",
+   "cm-boniver",
+   "cm-boniver-2",
+   "legge-344-1991"
   ],
   "camera": "https://storia.camera.it/deputato/margherita-boniver-19380311",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Con i socialisti",
+    "testo": [
+     "Entrò in Senato nel 1980 e dal 1981 al 1983 fu vicepresidente della commissione Esteri. Dal 1987 al 1989 fu parlamentare europea. Una sua proposta del 1990 confluì nella legge sulla professione di maestro di sci."
+    ]
+   },
+   {
+    "titolo": "Un ministero nuovo",
+    "testo": [
+     "Nel governo Andreotti si occupò degli italiani all’estero e dell’immigrazione, dal 1991 al 1992. Porta la sua firma la legge del 1991 in favore dei profughi italiani. Fu poi ministra del Turismo e dello spettacolo fino all’aprile del 1993."
+    ]
+   },
+   {
+    "titolo": "Gli Esteri",
+    "testo": [
+     "Nel 1999 aderì a Forza Italia. Dal 2001 al 2006 fu sottosegretaria agli Esteri. Alla Camera fu più volte ai vertici della Commissione Esteri, che presiedette dal giugno del 2008. Fino al 2012 fu inviata del ministero per le emergenze umanitarie."
+    ]
+   },
+   {
+    "titolo": "Oggi",
+    "testo": [
+     "Nel 2025 presiedeva la Fondazione Craxi."
+    ]
+   }
+  ]
  },
  {
   "id": "bosi-maramotti",
@@ -8093,16 +8122,53 @@
    "Governo"
   ],
   "sintesi": "Seguì la sanità per tutta la carriera, fino a guidarne il ministero.",
-  "biografia": "Insegnava. Entrò alla Camera nel 1979. Fu sottosegretaria alla Sanità dall’aprile del 1988 al giugno del 1992, in tre governi, e ministra dall’aprile del 1993 al maggio del 1994, con Carlo Azeglio Ciampi. Propose leggi sulle adozioni, sui dentisti, sulla pubblicità del fumo e contro la violenza sessuale. Nel 1985 chiese che le madri in carcere potessero educare i figli. Tornò in Parlamento nel 2008, al Senato.",
+  "biografia": "Laureata in Lettere e in Scienze politiche alla Cattolica di Milano, insegnò per dieci anni nei licei.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-1091",
    "gov-andreotti7",
-   "dib-garavaglia"
+   "dib-garavaglia",
+   "cm-garavaglia",
+   "cv-garavaglia",
+   "dlgs-517-1993",
+   "qs-garavaglia",
+   "ibs-garavaglia"
   ],
   "camera": "https://storia.camera.it/deputato/mariapia-garavaglia-19470810",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi entrò nel 1979 e vi restò fino al 1994. Propose leggi sulle adozioni, sui dentisti, sulla pubblicità del fumo e contro la violenza sessuale. Nel 1985 chiese che le madri in carcere potessero educare i figli."
+    ]
+   },
+   {
+    "titolo": "La Sanità",
+    "testo": [
+     "Fu sottosegretaria dall’aprile del 1988 al giugno del 1992, in tre governi, e ministra dall’aprile del 1993 al maggio del 1994, con Carlo Azeglio Ciampi. Firmò il decreto del dicembre 1993 che corresse la riforma delle aziende sanitarie."
+    ]
+   },
+   {
+    "titolo": "La Croce Rossa",
+    "testo": [
+     "Ne fu commissaria dal 1995. Nel 1998 fu eletta presidente generale: in più di centotrent’anni nessuno era arrivato a quell’incarico con un voto."
+    ]
+   },
+   {
+    "titolo": "Roma e il Senato",
+    "testo": [
+     "Dal 2003 al 2008 fu vicesindaca della capitale. Tornò in Parlamento nel 2008, al Senato, per una legislatura. Nel 2020 ha pubblicato “Perché io no? Una storia politica”."
+    ]
+   },
+   {
+    "titolo": "Il Sud",
+    "testo": [
+     "Dopo quarant’anni di Servizio sanitario riceveva ancora richieste di pazienti meridionali che cercavano cure al Nord. Scrisse che era “inaccettabile” vivere in media tre anni di meno."
+    ]
+   }
+  ]
  },
  {
   "id": "gherbez",
@@ -8287,17 +8353,48 @@
    "Sindaca"
   ],
   "sintesi": "Figlia di una costituente, fu la prima ministra dell’Interno.",
-  "biografia": "Sua madre è Maria De Unterrichter Jervolino, una delle ventuno donne dell’Assemblea Costituente; il padre Angelo Raffaele, eletto con lei, fu più volte ministro. Avvocata, entrò in Senato nel 1979. Dal 1985 al 1987 presiedette la Commissione parlamentare di vigilanza sulla Rai. Dal 1987 al 1992 fu ministra per gli Affari sociali in quattro governi, poi della Pubblica istruzione fino al 1994. Sciolta la Democrazia cristiana, aderì al Partito popolare. Alla Camera guidò la commissione speciale per l’infanzia, poi, dal 1996, la commissione Affari costituzionali. Nell’ottobre del 1998 andò al ministero dell’Interno, dove rimase fino al dicembre dell’anno dopo. L’incarico più duro, disse anni dopo, era stato però quello alla scuola. Dal 2001 al 2011 fu sindaca di Napoli per due mandati, la prima della città.",
+  "biografia": "Sua madre è Maria De Unterrichter Jervolino, una delle ventuno donne dell’Assemblea Costituente; il padre Angelo Raffaele, eletto con lei, fu più volte ministro. In casa si parlava spesso del Parlamento.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’agosto del 2022 circolò la notizia falsa della sua morte, smentita da lei e dalla famiglia. Il cognome si trova scritto anche Iervolino. La Camera la registra come Rosa Jervolino Russo.",
   "fonti": [
    "senato-1263",
    "avv-jervolino",
    "domani-iervolino",
-   "tecnica-iervolino"
+   "tecnica-iervolino",
+   "etica-iervolino",
+   "mattino-iervolino",
+   "legge-162-1990",
+   "legge-216-1991"
   ],
   "camera": "https://storia.camera.it/deputato/rosa-jervolino-russo-19360917",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Prima del Senato",
+    "testo": [
+     "Avvocata, lavorò all’ufficio studi del Cnel e poi all’ufficio legislativo del ministero del Bilancio. Entrò in Senato nel 1979. Quel giorno era così commossa che le venne il mal di testa. Dal 1985 al 1987 presiedette la commissione di vigilanza sulla Rai."
+    ]
+   },
+   {
+    "titolo": "Gli Affari sociali",
+    "testo": [
+     "Fu ministra dal 1987 al 1992, in quattro governi. Era un incarico nuovo, “da costruire”, ha detto. Portano la sua firma la legge del 1990 sulla droga e sulla cura delle dipendenze, e quella del 1991 per i ragazzi che rischiavano di finire nella criminalità."
+    ]
+   },
+   {
+    "titolo": "La scuola e l’Interno",
+    "testo": [
+     "Guidò la Pubblica istruzione fino al 1994: disse anni dopo che era stato l’incarico più duro. Sciolta la Democrazia cristiana, aderì al Partito popolare. Alla Camera presiedette la commissione speciale per l’infanzia e, dal 1996, gli Affari costituzionali.",
+     "Nell’ottobre del 1998 andò al ministero dell’Interno, dove rimase fino al dicembre dell’anno dopo. Durante la guerra in Kosovo organizzò l’assistenza ai profughi, fra l’Albania e il Kosovo."
+    ]
+   },
+   {
+    "titolo": "Napoli",
+    "testo": [
+     "Fu sindaca per due mandati, dal 2001 al 2011, la prima della città. Un parlamentare che approva una legge sugli asili, ha spiegato, quasi mai li vede funzionare. Il sindaco sì."
+    ]
+   }
+  ]
  },
  {
   "id": "lanfranchi",
@@ -9437,14 +9534,43 @@
    "Resistenza"
   ],
   "sintesi": "Il 10 gennaio 1946 era l’unica donna fra i 25 componenti del primo Consiglio della Valle.",
-  "biografia": "Insegnava matematica e poi fu preside. Partecipò alla Resistenza e nel maggio del 1945 andò a Torino e a Milano con la delegazione che chiedeva l’autonomia per la Valle. Il Comitato di Liberazione la nominò nel primo Consiglio regionale, ma lasciò l’incarico per tornare a scuola. Fu chiamata come assessora tecnica all’istruzione negli ultimi mesi della prima legislatura. Rientrò in Consiglio da eletta e resse l’istruzione per due legislature, fino al 1983. I valdostani la chiamavano Mademoiselle Viglino. Le è dedicato il salone del palazzo regionale di Aosta.",
-  "nota": "Non abbiamo ancora letto una fonte affidabile sulla data di morte. Per il ritorno in Consiglio il giornale indica il 1972, la pubblicazione del Consiglio regionale il 1973: seguiamo la seconda.",
+  "biografia": "Studiò a Parigi e tornò in Valle nel 1939. Insegnava matematica e poi fu preside.",
+  "nota": "Per il ritorno in Consiglio il giornale indica il 1972, la pubblicazione del Consiglio regionale il 1973: seguiamo la seconda.",
   "fonti": [
    "vda-brochure",
-   "gm-viglino"
+   "gm-viglino",
+   "vda-viglino",
+   "flint-viglino"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Resistenza e l’autonomia",
+    "testo": [
+     "Partecipò alla lotta partigiana. Nel maggio del 1945 andò a Torino e a Milano con la delegazione che chiedeva l’autonomia per la Valle. Fu tra i fondatori dell’Union Valdôtaine."
+    ]
+   },
+   {
+    "titolo": "Il primo Consiglio",
+    "testo": [
+     "Il Comitato di Liberazione la nominò nel primo Consiglio regionale, ma lasciò l’incarico per tornare a scuola. Nel 1951 si laureò in matematica con il massimo dei voti."
+    ]
+   },
+   {
+    "titolo": "L’istruzione",
+    "testo": [
+     "Fu chiamata come assessora tecnica negli ultimi mesi della prima legislatura. Rientrò in Consiglio da eletta e resse l’istruzione per due legislature, fino al 1983. I valdostani la chiamavano Mademoiselle Viglino."
+    ]
+   },
+   {
+    "titolo": "A Bionaz",
+    "testo": [
+     "Morì nel giugno 1985. Riposa nel cimitero di Bionaz, come aveva chiesto. Le è dedicato il salone del palazzo regionale di Aosta."
+    ]
+   }
+  ],
+  "morte": "1985-06-24"
  },
  {
   "id": "ronc-desaymonet",
@@ -10553,7 +10679,7 @@
    "Governo"
   ],
   "sintesi": "Passò dalla guida di un liceo classico al ministero dei Beni culturali.",
-  "biografia": "Era preside quando fu eletta al Senato, nel 1987. In dicembre fu una delle dieci senatrici, di gruppi diversi, che proposero insieme una legge contro la violenza sessuale. L’anno dopo entrò nel governo De Mita come ministra per i Beni culturali e ambientali. Dal luglio 1989 all’aprile 1992 presiedette in Senato il gruppo socialdemocratico. Nel 1991 propose regole per i sondaggi prima del voto e una legge sulla prevenzione dei tumori. Fu eletta per una seconda legislatura e sedette nel gruppo misto. Nel settembre del 1992 propose che i cittadini eleggessero direttamente il sindaco e il presidente della Provincia. Fino al 1994 presiedette la commissione Difesa. Ha raccontato la sua esperienza nel libro “Una donna, una storia”.",
+  "biografia": "Era preside di un liceo classico quando fu eletta al Senato, nel 1987.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-325",
@@ -10562,10 +10688,40 @@
    "sen10-2868",
    "sen10-3028",
    "sen10-730",
-   "sen11-596"
+   "sen11-596",
+   "cam-atti-bono",
+   "legge-13-1989",
+   "legge-101-1989"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dieci senatrici",
+    "testo": [
+     "In dicembre firmò, con altre nove senatrici di gruppi diversi, una proposta di legge contro la violenza sessuale."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Fu ministra per i Beni culturali e ambientali dall’aprile 1988 al luglio 1989, nel governo De Mita. Con altri ministri presentò due testi diventati legge. Il primo aiutava a togliere le barriere architettoniche dagli edifici privati, il secondo regolava i rapporti con le Comunità ebraiche."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Dal luglio 1989 all’aprile 1992 presiedette il gruppo socialdemocratico. Nel 1991 propose regole per i sondaggi prima del voto e una legge sulla prevenzione dei tumori.",
+     "Fu eletta per una seconda legislatura e sedette nel gruppo misto. Nel settembre del 1992 propose che i cittadini eleggessero direttamente il sindaco e il presidente della Provincia. Fino al 1994 presiedette la commissione Difesa."
+    ]
+   },
+   {
+    "titolo": "Il libro",
+    "testo": [
+     "Ha raccontato la sua esperienza in “Una donna, una storia”."
+    ]
+   }
+  ]
  },
  {
   "id": "cima",
@@ -10676,15 +10832,46 @@
    "Governo"
   ],
   "sintesi": "Magistrata a ventisette anni, deputata a trentadue.",
-  "biografia": "Fu pretora a Leonforte dal 1982 e poi sostituta procuratrice a Catania. Alla Camera presiedette la Commissione Giustizia. Dal 1996 al 1998 fu ministra per le Pari opportunità, con il governo Prodi. Al Senato guidò il gruppo dell’Ulivo e del Partito Democratico dal 2006 al 2013, poi la Commissione Affari costituzionali. Tornò al governo come ministra per i Rapporti con il Parlamento.",
+  "biografia": "Cresciuta a Catania, si laureò in Giurisprudenza con una tesi sulla riforma delle carceri. Lavorò per poco alla Banca d’Italia, a Savona, finché arrivò la nomina a magistrata.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "pan-finocchiaro",
-   "live-finocchiaro"
+   "live-finocchiaro",
+   "pd-finocchiaro",
+   "ddl-finocchiaro",
+   "legge-154-2001",
+   "legge-40-2001",
+   "italiadecide-finocchiaro"
   ],
   "camera": "https://storia.camera.it/deputato/anna-finocchiaro-19550331",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In tribunale",
+    "testo": [
+     "Fu pretora a Leonforte dal 1982 e sostituta procuratrice a Catania dal 1985. Due anni dopo lasciò la toga: era stata eletta alla Camera, da indipendente nelle liste del Pci."
+    ]
+   },
+   {
+    "titolo": "Le Pari opportunità",
+    "testo": [
+     "Fu ministra dal 1996 al 1998, con il governo Prodi. L’ha definita la sua esperienza più significativa. Presentò un testo contro la violenza in famiglia e uno per le detenute con figli piccoli. Diventarono legge nel 2001, quando non era più al governo."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Dal 1998 al 2001 presiedette la Commissione Giustizia della Camera. Al Senato guidò il gruppo dell’Ulivo e del Partito Democratico dal 2006 al 2013, poi la Commissione Affari costituzionali. Nel 2008 si candidò alla presidenza della Sicilia, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "Il secondo ministero e dopo",
+    "testo": [
+     "Nel dicembre 2016 tornò al governo come ministra per i Rapporti con il Parlamento, fino al 2018. Dal 2020 presiede italiadecide, un’associazione che studia le politiche pubbliche."
+    ]
+   }
+  ]
  },
  {
   "id": "fronza-crepaz",
@@ -10832,7 +11019,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1994 fu ministra delle Risorse agricole.",
-  "biografia": "Docente universitaria, alla Camera lavorò per più di dieci anni nella Commissione Cultura. Nella primavera del 1994 fu per poche settimane vicepresidente dell’assemblea, poi entrò nel primo governo Berlusconi. Nel 1998 fu eletta sindaca di Lecce e l’anno dopo parlamentare europea. Una sua proposta del 1996 per il restauro del barocco leccese diventò legge nel 2001. Guidò la città fino al 2007. Nel giugno 2024, a ottant’anni, è stata eletta di nuovo sindaca.",
+  "biografia": "Laureata in Lettere, era docente universitaria.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
   "fonti": [
    "gov-berlusconi1",
@@ -10841,11 +11028,39 @@
    "qn-poli",
    "min-2026",
    "ep-4467",
-   "pl-poli-bortone-2001-59"
+   "pl-poli-bortone-2001-59",
+   "cam-atti-poli",
+   "puglia-poli"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-poli-bortone-19430825",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Lavorò per più di dieci anni nella Commissione Cultura. Una sua proposta del 1996 per il restauro del barocco leccese diventò legge nel 2001."
+    ]
+   },
+   {
+    "titolo": "L’agricoltura",
+    "testo": [
+     "Nella primavera del 1994 fu per poche settimane vicepresidente dell’assemblea, poi entrò nel primo governo Berlusconi come ministra delle Risorse agricole. I primi provvedimenti riguardarono il latte, il credito ai pescatori e le zone alluvionate. In quei mesi, ha ricordato, aveva “grande libertà di azione”."
+    ]
+   },
+   {
+    "titolo": "Sindaca di Lecce",
+    "testo": [
+     "Fu eletta nel 1998 e l’anno dopo diventò anche parlamentare europea. Guidò la città fino al 2007. Dal 2008 al 2013 fu senatrice."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Nel giugno 2024, a ottant’anni, è stata eletta di nuovo sindaca."
+    ]
+   }
+  ]
  },
  {
   "id": "schelotto",
@@ -10899,16 +11114,48 @@
    "Governo"
   ],
   "sintesi": "“Il Pci ha perso, ma le donne hanno vinto”, disse dopo il voto del 1987.",
-  "biografia": "Cominciò a Torino con i giovani comunisti, di cui diventò segretaria provinciale nel 1978. Fu consigliera regionale e comunale. Nel 1986 entrò nella segreteria nazionale del Pci. L’anno dopo arrivò alla Camera insieme a molte altre comuniste: avevano lottato per ottenere il 30 per cento dei posti. Nella prima riunione della direzione dopo il voto c’erano quaranta uomini e tre donne. Dal 1996 al 2001 fu ministra per la Solidarietà sociale in quattro governi, dal 2006 al 2008 della Salute. Nel 1999 preparò un testo sulla cittadinanza ai figli degli stranieri, che non andò avanti. Dopo venticinque anni in Parlamento scelse di non ricandidarsi.",
+  "biografia": "Diplomata al liceo classico, cominciò a Torino con i giovani comunisti, di cui diventò segretaria provinciale nel 1978.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2435",
    "pan-turco",
-   "tre-turco"
+   "tre-turco",
+   "ddl-turco",
+   "legge-285-1997",
+   "legge-40-1998",
+   "vita-turco",
+   "confronti-turco",
+   "ibs-turco"
   ],
   "camera": "https://storia.camera.it/deputato/livia-turco-19550213",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il partito e le donne",
+    "testo": [
+     "Fu consigliera regionale e comunale. Nel 1986 entrò nella segreteria nazionale del Pci. L’anno dopo arrivò alla Camera insieme a molte altre comuniste: avevano lottato per ottenere il 30 per cento dei posti. Nella prima riunione della direzione dopo il voto c’erano quaranta uomini e tre donne."
+    ]
+   },
+   {
+    "titolo": "La Solidarietà sociale",
+    "testo": [
+     "Fu ministra dal 1996 al 2001, in quattro governi. Presentò con altri ministri le leggi sull’infanzia, del 1997, e sull’immigrazione, del 1998. Nel 1999 preparò un testo sulla cittadinanza ai figli degli stranieri, che non andò avanti."
+    ]
+   },
+   {
+    "titolo": "Trenta stesure",
+    "testo": [
+     "La legge 328 del 2000 mise insieme i servizi sociali di Stato, Regioni e Comuni. Il testo, ha raccontato, fu riscritto trenta volte. Il suo rammarico è di avere avuto soltanto tre mesi per cominciare ad applicarlo."
+    ]
+   },
+   {
+    "titolo": "La Salute e dopo",
+    "testo": [
+     "Tornò al governo dal 2006 al 2008, come ministra della Salute. Dopo venticinque anni in Parlamento scelse di non ricandidarsi. Ha presieduto la Fondazione Nilde Iotti e ha scritto “Compagne”, una storia delle donne del Pci."
+    ]
+   }
+  ]
  },
  {
   "id": "artioli",
@@ -17979,12 +18226,14 @@
   ],
   "sintesi": "Avvocata in Cassazione, dopo il Parlamento fece la giudice in televisione.",
   "biografia": "Laureata in Giurisprudenza, era avvocata e poteva difendere in Cassazione.",
-  "nota": "Le date dell’incarico di governo e i gruppi della seconda legislatura sono da verificare.",
+  "nota": "I gruppi della seconda legislatura sono da verificare.",
   "fonti": [
    "leg12-scoca",
    "mp-scoca",
    "ddl-447",
-   "blitz-scoca"
+   "blitz-scoca",
+   "gov-dalema1",
+   "gov-dalema2"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
@@ -17996,9 +18245,10 @@
     ]
    },
    {
-    "titolo": "Alla Giustizia",
+    "titolo": "Al governo",
     "testo": [
-     "Fu sottosegretaria quando era ministro Oliviero Diliberto. Alla sua morte lui la ricordò come una collaboratrice “preziosissima”."
+     "Dall’ottobre 1998 al dicembre 1999 fu sottosegretaria alla Giustizia, con il ministro Oliviero Diliberto. Alla sua morte lui la ricordò come una collaboratrice “preziosissima”.",
+     "Passò poi ai Beni culturali, fino all’aprile del 2000."
     ]
    },
    {
@@ -45552,7 +45802,7 @@
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Guidava a piedi, di notte, gruppi di soldati alleati da Saonara fino alle porte di Padova.",
   "biografia": "Veniva da una famiglia di contadini e zoppicava dalla nascita. Avrebbe voluto partire per le missioni, ma con quella gamba non poté. Nel 1920 entrò nella Compagnia di Sant’Orsola e restò a vivere in casa.",
-  "nota": "All’anagrafe Luigia Maria Pulcheria. Morì in deportazione, ma le pagine lette non dicono quando. Per l’arresto si trovano il 13 e il 14 marzo 1944: seguiamo il libro di Cristina Sartori, che indica il 13. Per il voto nella Compagnia lo stesso libro riporta sia il 1941 sia il 1942.",
+  "nota": "All’anagrafe Luigia Maria Pulcheria. Il giorno della morte non si conosce: una fonte indica la fine di aprile del 1945. Per l’arresto si trovano il 13 e il 14 marzo 1944: seguiamo il libro di Cristina Sartori, che indica il 13. Per il voto nella Compagnia lo stesso libro riporta sia il 1941 sia il 1942.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -45563,7 +45813,8 @@
    "part-borgato",
    "part-martini-teresa",
    "part-martini-teresa-3",
-   "merici-borgato"
+   "merici-borgato",
+   "santi-borgato"
   ],
   "stato": "dati-verificati",
   "capitoli": [
@@ -45583,7 +45834,7 @@
     "titolo": "“Se passa questa volta, smettiamo”",
     "testo": [
      "La sera del 13 marzo 1944 Delfina era inquieta: gli ultimi uomini da accompagnare erano troppo ben vestiti. “Se passa questa volta, smettiamo”, le disse la zia. Poco dopo la Gestapo bussò alla porta. Le due donne si guardarono e non parlarono.",
-     "Maria fu detenuta a Venezia e poi a Bolzano. Da lì fu deportata a Ravensbrück e non tornò."
+     "Maria fu detenuta a Venezia e poi a Bolzano. Da lì fu deportata a Ravensbrück, dove morì nella primavera del 1945."
     ]
    },
    {
@@ -45596,7 +45847,8 @@
   "letture": [
    "Cristina Sartori, “Maria Borgato: Ravensbrück, solo andata”, Edizioni Messaggero Padova, 2020",
    "Enzo Zatta, “Maria Borgato. Una vita firmata dono”, Cleup, 2002"
-  ]
+  ],
+  "morte": "1945"
  },
  {
   "id": "baracchi-bavagnoli",
@@ -46073,16 +46325,44 @@
    "Sindaca"
   ],
   "sintesi": "Guidò prima il Comune di Scandicci e poi la Provincia di Firenze.",
-  "biografia": "Negli anni Ottanta guidò il Comune di Scandicci: l’ultimo mandato da sindaca durò dal giugno 1985 al luglio 1990. Eletta in Consiglio provinciale nel maggio 1990, ad agosto diventò presidente della Provincia di Firenze e lo rimase fino al 1995. Nel 2012 fu tra le donne intervistate nel libro “Cittadine a Scandicci”, curato da Alessandra Zanzi. Il Teatro Studio della città, di proprietà comunale, porta il suo nome.",
-  "nota": "Il teatro porta il suo nome, ma nelle fonti lette non abbiamo trovato né la notizia né la data della sua morte.",
+  "biografia": "S’iscrisse al Pci da ragazza. Dal 1950 lavorò con i giovani comunisti e poi con le donne del partito, per la parità dei salari e per le regole sul lavoro a domicilio.",
   "fonti": [
    "min-1992",
    "universi-pieralli",
    "la-nazio-pieralli",
-   "feel-flo-pieralli"
+   "feel-flo-pieralli",
+   "nazione-pieralli-morte",
+   "gonews-pieralli"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le scuole",
+    "testo": [
+     "Fu consigliera comunale a Firenze dal 1966 al 1970. Nei dieci anni seguenti fu assessora provinciale all’Istruzione e fece costruire molte scuole."
+    ]
+   },
+   {
+    "titolo": "Sindaca di Scandicci",
+    "testo": [
+     "Guidò il Comune dal 1980 al 1990. La città usciva da anni in cui gli abitanti erano cresciuti in fretta."
+    ]
+   },
+   {
+    "titolo": "La Provincia",
+    "testo": [
+     "Nell’agosto 1990 diventò presidente della Provincia di Firenze. Rimase in carica fino al 1995. Guidò poi l’Anpi provinciale, finché la salute glielo permise."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Nel 2012 fu tra le donne intervistate nel libro “Cittadine a Scandicci”, curato da Alessandra Zanzi. Morì l’anno dopo, nella sua casa di Scandicci. Il Teatro Studio della città, di proprietà comunale, porta il suo nome."
+    ]
+   }
+  ],
+  "morte": "2013-12-08"
  },
  {
   "id": "dal-santo",
@@ -48333,7 +48613,7 @@
   "id": "porzio-serravalle",
   "nome": "Ethel",
   "cognome": "Porzio Serravalle",
-  "nascita": "1936",
+  "nascita": "1936-01-05",
   "luogo": "Torino",
   "regione": "Piemonte",
   "titolo": "sottosegretaria",
@@ -48344,12 +48624,14 @@
   ],
   "sintesi": "Insegnante, volle libri di scuola capaci di raccontare donne e uomini alla pari.",
   "biografia": "Laureata in Lettere, insegnò italiano, latino e storia nei licei di Torino fino al 1994.",
-  "nota": "Negli elenchi ufficiali compare come Eteldreda. Il “Giornale della Libreria” l’ha ricordata il 5 settembre 2025: la data di morte non è indicata.",
+  "nota": "Negli elenchi ufficiali compare come Eteldreda. Il necrologio degli editori è del 2 settembre 2025; il giorno della morte non è indicato.",
   "fonti": [
    "gdl-porzio",
    "cam-dini-istruzione",
    "stm-porzio",
-   "gov-dini"
+   "gov-dini",
+   "cam-porzio",
+   "necro-porzio"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
@@ -48373,7 +48655,8 @@
      "Notava nella cultura e nella lingua la voglia di nascondere le differenze tra donne e uomini dietro una finta neutralità. Il progetto produsse una guida per chi scrive i manuali, tradotta in quattro lingue."
     ]
    }
-  ]
+  ],
+  "morte": "2025"
  },
  {
   "id": "rinaldi-rosa",
