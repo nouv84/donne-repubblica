@@ -11743,16 +11743,45 @@
    "Deputata"
   ],
   "sintesi": "Da ministra si occupò di violenza sulle donne e stalking.",
-  "biografia": "Dopo la laurea in Giurisprudenza a Salerno e il lavoro in televisione cominciò a fare politica nel 2004: coordinava le donne di Forza Italia in Campania, poi in tutto il Paese. Entrò alla Camera nel 2006 e fu ministra per le Pari opportunità dal 2008 al 2011. Vicepresidente di Montecitorio dal 2018 al 2021, tornò al governo con Draghi, come ministra per il Sud. Nel 2022 fu rieletta con la lista di Azione e Italia viva e diventò presidente di Azione. Ha lasciato quel partito nel 2024 per Noi moderati, di cui è segretaria.",
+  "biografia": "Dopo la laurea in Giurisprudenza a Salerno lavorò in televisione. Cominciò a fare politica nel 2004: coordinava le donne di Forza Italia in Campania, poi in tutto il Paese.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nell’elenco del governo Draghi compare come Maria Rosaria Carfagna.",
   "fonti": [
    "tre-carfagna",
    "gov-berl4",
-   "gov-draghi"
+   "gov-draghi",
+   "gio-carfagna",
+   "agi-carfagna",
+   "legge-stalking"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/maria-rosaria-carfagna-19751218"
+  "camera": "https://storia.camera.it/deputato/maria-rosaria-carfagna-19751218",
+  "capitoli": [
+   {
+    "titolo": "Lo stalking diventa reato",
+    "testo": [
+     "Entrò alla Camera nel 2006 e fu ministra per le Pari opportunità dal 2008 al 2011. Promosse la norma sullo stalking, approvata nell’aprile 2009. Da allora chi perseguita una persona con minacce o molestie ripetute commette un reato preciso."
+    ]
+   },
+   {
+    "titolo": "Una campagna del governo",
+    "testo": [
+     "Nel 2009 lanciò “Nessuna differenza”, contro l’omofobia. Secondo l’Agi era la prima campagna di un governo italiano su questo tema."
+    ]
+   },
+   {
+    "titolo": "Le spose forzate",
+    "testo": [
+     "Fu vicepresidente di Montecitorio dal 2018 al 2021. Nel 2019 la Camera approvò la sua proposta contro i matrimoni forzati, dentro la legge detta “Codice rosso”. Prevedeva anche un aiuto alle famiglie che accolgono gli orfani di femminicidio."
+    ]
+   },
+   {
+    "titolo": "Il Sud",
+    "testo": [
+     "Tornò al governo con Draghi, come ministra per il Sud. Nel 2022 fu rieletta con la lista di Azione e Italia viva e diventò presidente di Azione. Ha lasciato quel partito nel 2024 per Noi moderati, di cui è segretaria."
+    ]
+   }
+  ]
  },
  {
   "id": "meloni",
@@ -11809,16 +11838,47 @@
    "Senatrice"
   ],
   "sintesi": "Porta il suo nome la riforma della scuola e dell’università.",
-  "biografia": "Cominciò nella politica locale e regionale lombarda. Fu eletta alla Camera nel 2006 e due anni dopo era ministra dell’Istruzione. Propose riforme per le elementari, le superiori e l’università. Lasciò il ministero nel novembre 2011. Guidò il gruppo di Forza Italia alla Camera dal 2018 al 2021, poi fu ministra per gli Affari regionali nel governo Draghi. Nel 2022 passò al Senato con la lista di Azione e Italia viva. Due anni dopo ha aderito a Noi moderati.",
+  "biografia": "Avvocata, nel 1998 fu la più votata al Comune di Desenzano del Garda. Aveva venticinque anni e presiedette il Consiglio comunale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-gelmini",
    "gov-berl4",
-   "gov-draghi"
+   "gov-draghi",
+   "gior-gelmini",
+   "legge-scuola-2008",
+   "legge-universita-2010",
+   "legge-dsa"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/mariastella-gelmini-19730701"
+  "camera": "https://storia.camera.it/deputato/mariastella-gelmini-19730701",
+  "capitoli": [
+   {
+    "titolo": "Dalla Provincia al Parlamento",
+    "testo": [
+     "Dal 2002 fu assessora della Provincia di Brescia, prima al Territorio e poi all’Agricoltura. Entrò nel Consiglio regionale della Lombardia nel 2005 e alla Camera l’anno dopo."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Fu ministra dell’Istruzione dal maggio 2008 al novembre 2011. La legge del 2008 riportò i voti in decimi e il maestro unico alle elementari. Fece entrare in classe “Cittadinanza e Costituzione”.",
+     "Nell’ottobre 2010 fu approvata la legge sulla dislessia e sugli altri disturbi dell’apprendimento."
+    ]
+   },
+   {
+    "titolo": "L’università",
+    "testo": [
+     "La riforma del dicembre 2010 cambiò il governo degli atenei e il modo di scegliere i professori. I rettori possono restare in carica per un solo mandato di sei anni."
+    ]
+   },
+   {
+    "titolo": "Di nuovo al governo",
+    "testo": [
+     "Guidò il gruppo di Forza Italia alla Camera dal 2018 al 2021, poi fu ministra per gli Affari regionali nel governo Draghi. Nel 2022 passò al Senato con la lista di Azione e Italia viva. Due anni dopo ha aderito a Noi moderati."
+    ]
+   }
+  ]
  },
  {
   "id": "severino",
@@ -11939,16 +11999,45 @@
    "Governo",
    "Senatrice"
   ],
-  "sintesi": "Quattro medaglie olimpiche in canoa, un oro a Sydney, poi il Senato.",
-  "biografia": "Nata in Germania, dal 1990 gareggiò per l’Italia nel kayak e in quell’anno vinse subito un titolo mondiale. Ne conquistò altri nel 1997, nel 1998 e nel 2001. Alle Olimpiadi prese il bronzo ad Atlanta, l’oro a Sydney e l’argento ad Atene e a Pechino. Dal 2007 fece parte della commissione del ministero della Salute contro il doping. Nel 2012, a Londra, arrivò quinta, a tre decimi di secondo dal bronzo, e annunciò il ritiro. Nel 2013 fu eletta al Senato e diventò ministra. Si dimise il 24 giugno, dopo due mesi. Lo stesso anno uscì la sua autobiografia, “Partiamo dalla fine”.",
+  "sintesi": "Cinque medaglie olimpiche in canoa, una d’oro a Sydney, poi il Senato.",
+  "biografia": "Nata in Germania, cominciò ad andare in canoa a undici anni. A Los Angeles, nel 1984, vinse il bronzo in coppia per la Germania Ovest.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-idem",
    "gov-letta",
-   "senato-29112"
+   "senato-29112",
+   "olympedia-idem",
+   "oa-idem"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’Italia",
+    "testo": [
+     "Si trasferì alla fine del 1988 e dal 1990 gareggiò nel kayak per l’Italia. In quell’anno vinse subito un titolo mondiale. Ne conquistò altri nel 1997, nel 1998 e nel 2001."
+    ]
+   },
+   {
+    "titolo": "Otto Olimpiadi",
+    "testo": [
+     "Prese il bronzo ad Atlanta, l’oro a Sydney e l’argento ad Atene. A Pechino, nel 2008, fu ancora seconda, per quattro millesimi di secondo.",
+     "Nel 2012, a Londra, diventò la prima donna ad aver gareggiato in otto Olimpiadi. Aveva quasi quarantotto anni. Arrivò quinta, a tre decimi dal bronzo, e annunciò il ritiro."
+    ]
+   },
+   {
+    "titolo": "Contro il doping",
+    "testo": [
+     "Dal 2007 fece parte della commissione del ministero della Salute che vigila sul doping."
+    ]
+   },
+   {
+    "titolo": "Il Senato e il governo",
+    "testo": [
+     "Nel 2013 fu eletta al Senato e diventò ministra per le Pari opportunità, lo sport e le politiche giovanili. Si dimise il 24 giugno, dopo due mesi. Lo stesso anno uscì la sua autobiografia, “Partiamo dalla fine”."
+    ]
+   }
+  ]
  },
  {
   "id": "de-girolamo",
@@ -11991,14 +12080,43 @@
    "Deputata"
   ],
   "sintesi": "Ingegnera, fa ricerca sulla biorobotica.",
-  "biografia": "Insegna Bioingegneria industriale alla Scuola superiore Sant’Anna di Pisa, che guidò come rettrice dal 2007 al 2013. Studia come mettere in comunicazione robot, corpo umano e sistema nervoso. Nel 2013 fu capolista del Partito democratico in Toscana e fu eletta alla Camera. Dall’aprile di quell’anno al febbraio successivo fu ministra nel governo Letta. Nel 2021 è diventata la prima donna presidente del Consiglio nazionale delle ricerche.",
+  "biografia": "Laureata in Fisica a Pisa nel 1990, prese il dottorato in Ingegneria alla Scuola superiore Sant’Anna.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-carrozza",
-   "gov-letta"
+   "gov-letta",
+   "bicocca-carrozza",
+   "santanna-carrozza",
+   "miur-istruzione-2013"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I robot e il corpo",
+    "testo": [
+     "Studia come mettere in comunicazione robot, corpo umano e sistema nervoso. Ha lavorato alla riabilitazione delle persone colpite da ictus o dal Parkinson. È fra i soci fondatori di un’impresa che progetta robot da indossare."
+    ]
+   },
+   {
+    "titolo": "Rettrice",
+    "testo": [
+     "Guidò la Scuola Sant’Anna dal 2007 al 2013. Fu poi eletta alla Camera, capolista del Partito democratico in Toscana, e vi rimase fino al 2018."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Dall’aprile 2013 al febbraio 2014 fu ministra dell’Istruzione nel governo Letta. Il suo decreto sulla scuola aumentò i fondi per le borse di studio e per i libri in prestito. Prevedeva anche un posto stabile per oltre 26 mila insegnanti di sostegno."
+    ]
+   },
+   {
+    "titolo": "Il Cnr",
+    "testo": [
+     "Fino al 2021 fu direttrice scientifica della Fondazione Don Gnocchi. In quell’anno diventò la prima donna presidente del Consiglio nazionale delle ricerche, che guidò fino al 2025. Insegna Bioingegneria a Milano-Bicocca."
+    ]
+   }
+  ]
  },
  {
   "id": "lorenzin",
@@ -12020,17 +12138,45 @@
    "Senatrice"
   ],
   "sintesi": "Restò alla Salute per cinque anni, con tre presidenti del Consiglio.",
-  "biografia": "Entrò nel movimento giovanile di Forza Italia nel 1996 e lo guidò prima nel Lazio, poi in tutto il Paese. Fu consigliera comunale di Roma dal 2001. Lavorò a Palazzo Chigi come capo della segreteria tecnica del sottosegretario Paolo Bonaiuti. Eletta alla Camera nel 2008, fu ministra della Salute con Letta, Renzi e Gentiloni. Nel 2018 presentò la lista Civica popolare, che non superò la soglia: lei fu rieletta nella coalizione di centrosinistra. È passata al Senato nel 2022, con il Partito democratico.",
+  "biografia": "Entrò nel movimento giovanile di Forza Italia nel 1996 e lo guidò prima nel Lazio, poi in tutto il Paese.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-lorenzin",
    "gov-letta",
    "gov-renzi",
-   "gov-gentiloni"
+   "gov-gentiloni",
+   "legge-vaccini",
+   "qs-lorenzin"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/beatrice-lorenzin-19711014"
+  "camera": "https://storia.camera.it/deputato/beatrice-lorenzin-19711014",
+  "capitoli": [
+   {
+    "titolo": "Dal Campidoglio alla Camera",
+    "testo": [
+     "Fu consigliera comunale di Roma dal 2001. Lavorò a Palazzo Chigi come capo della segreteria tecnica del sottosegretario Paolo Bonaiuti. Fu eletta alla Camera nel 2008."
+    ]
+   },
+   {
+    "titolo": "I vaccini",
+    "testo": [
+     "Diventò ministra della Salute nell’aprile 2013 e lo rimase con Letta, Renzi e Gentiloni. La legge del 31 luglio 2017 porta la sua firma: rese obbligatorie e gratuite dieci vaccinazioni, fino ai sedici anni."
+    ]
+   },
+   {
+    "titolo": "Le professioni della salute",
+    "testo": [
+     "La legge dell’11 gennaio 2018 è conosciuta con il suo nome. Riordinò le professioni sanitarie, con nuovi Ordini anche per infermieri e ostetriche. Per le sperimentazioni dei farmaci chiese di tenere conto delle differenze fra donne e uomini."
+    ]
+   },
+   {
+    "titolo": "Dopo il ministero",
+    "testo": [
+     "Nel 2018 presentò la lista Civica popolare, che non superò la soglia: lei fu rieletta nella coalizione di centrosinistra. È passata al Senato nel 2022, con il Partito democratico."
+    ]
+   }
+  ]
  },
  {
   "id": "boschi",
@@ -12134,15 +12280,43 @@
    "Deputata"
   ],
   "sintesi": "Lasciò la Farnesina dopo otto mesi per guidare la politica estera europea.",
-  "biografia": "Diventò deputata nel 2008. Aveva studiato Scienze politiche alla Sapienza. Per il Partito democratico seguì prima le pari opportunità, poi l’Europa e gli affari internazionali. Presiedette la delegazione italiana all’Assemblea parlamentare della Nato. Fu ministra degli Esteri dal 22 febbraio al 31 ottobre 2014. A novembre cominciò il mandato a Bruxelles: per cinque anni fu Alta rappresentante dell’Unione europea per gli affari esteri e la sicurezza. Le successe Josep Borrell.",
+  "biografia": "Studiò Scienze politiche alla Sapienza. Per il Partito democratico seguì prima le pari opportunità, poi l’Europa e gli affari internazionali.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-mogherini",
-   "gov-renzi"
+   "gov-renzi",
+   "wilson-mogherini",
+   "eeas-iran-2015"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/federica-mogherini-19730616"
+  "camera": "https://storia.camera.it/deputato/federica-mogherini-19730616",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu deputata dal 2008 al 2014 e segretaria della Commissione Difesa. Presiedette la delegazione italiana all’Assemblea parlamentare della Nato."
+    ]
+   },
+   {
+    "titolo": "Gli Esteri",
+    "testo": [
+     "Fu ministra degli Esteri dal 22 febbraio al 31 ottobre 2014. A novembre cominciò il mandato a Bruxelles: per cinque anni fu Alta rappresentante dell’Unione europea per gli affari esteri e la sicurezza."
+    ]
+   },
+   {
+    "titolo": "Vienna, 14 luglio 2015",
+    "testo": [
+     "Con il ministro iraniano Javad Zarif annunciò l’accordo sul programma nucleare dell’Iran. Avevano trattato anche Stati Uniti, Russia, Cina, Francia, Germania e Regno Unito."
+    ]
+   },
+   {
+    "titolo": "Dopo Bruxelles",
+    "testo": [
+     "Dal gennaio 2020 fu copresidente del gruppo delle Nazioni Unite su chi deve lasciare la propria casa senza uscire dal proprio Paese. In settembre diventò rettrice del Collegio d’Europa."
+    ]
+   }
+  ]
  },
  {
   "id": "pinotti",
@@ -12753,7 +12927,7 @@
   "id": "cartabia",
   "nome": "Marta",
   "cognome": "Cartabia",
-  "nascita": "1963",
+  "nascita": "1963-05-14",
   "vivente": true,
   "luogo": "San Giorgio su Legnano",
   "regione": "Lombardia",
@@ -12763,14 +12937,45 @@
    "Governo"
   ],
   "sintesi": "Fu la prima donna eletta presidente della Corte costituzionale.",
-  "biografia": "Studiò con Valerio Onida, seguì corsi in Francia e negli Stati Uniti e fu assistente di studio alla Corte costituzionale. Insegnò Diritto costituzionale. Nel 2011 Giorgio Napolitano la nominò giudice della stessa Corte. Ne fu vicepresidente dal 2014 e presidente fra il 2019 e il 2020. Dal febbraio 2021 all’ottobre 2022 fu ministra della Giustizia nel governo Draghi. Sulla giustizia ha scritto un libro con Luciano Violante, che parte da Edipo e Antigone, e uno con Adolfo Ceretti.",
+  "biografia": "Si laureò a Milano con Valerio Onida e fece il dottorato a Firenze, all’Istituto universitario europeo. Ha insegnato Diritto costituzionale a Milano-Bicocca e poi alla Bocconi.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-cartabia",
-   "gov-draghi"
+   "gov-draghi",
+   "giurcost-cartabia",
+   "bocconi-cartabia",
+   "cc-san-vittore",
+   "fqc-san-vittore",
+   "legge-processo-penale"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Corte",
+    "testo": [
+     "Dal 1993 al 1996 fu assistente di studio alla Corte costituzionale. Vi tornò nel settembre 2011 da giudice, nominata da Giorgio Napolitano. Fu vicepresidente dal 2014."
+    ]
+   },
+   {
+    "titolo": "A San Vittore",
+    "testo": [
+     "Nel 2018 la Corte decise di andare nelle carceri. Il 15 ottobre incontrò le detenute e i detenuti di San Vittore, a Milano. Parlò del “pieno sviluppo della persona umana”, parole dell’articolo 3 della Costituzione, e rispose alle loro domande."
+    ]
+   },
+   {
+    "titolo": "Presidente",
+    "testo": [
+     "L’11 dicembre 2019 i colleghi la elessero presidente con quattordici voti su quindici: si era astenuta solo lei. Nessuna donna aveva mai guidato la Corte. Il mandato finì il 13 settembre 2020."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal febbraio 2021 all’ottobre 2022 fu ministra della Giustizia nel governo Draghi. La legge del 27 settembre 2021 avviò la riforma del processo penale e aprì alla giustizia riparativa. Su questi temi ha scritto un libro con Luciano Violante, che parte da Edipo e Antigone, e uno con Adolfo Ceretti."
+    ]
+   }
+  ]
  },
  {
   "id": "bernini",
@@ -13384,18 +13589,40 @@
    "Parlamento europeo"
   ],
   "sintesi": "Medica oculista, fu la prima ministra italiana di origine africana.",
-  "biografia": "Nata nella Repubblica Democratica del Congo, arrivò in Italia nel 1983. Studiò Medicina alla Cattolica di Roma lavorando come domestica, poi fece l’oculista a Modena. Nel 2002 fondò l’associazione interculturale Dawa: in swahili vuol dire “medicina”. Fu consigliera provinciale dal 2009 e deputata dal 2013. Da ministra propose di cambiare la legge sulla cittadinanza, per chi nasce in Italia da genitori stranieri. In quei mesi ricevette insulti razzisti. Dal 2014 al 2019 fu al Parlamento europeo.",
+  "biografia": "Nata nella Repubblica Democratica del Congo, arrivò in Italia nel 1983, da sola e senza conoscere una parola d’italiano.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da BlackPast.",
   "fonti": [
    "bp-kyenge",
    "gov-letta",
    "ep-124801",
-   "cam-kyenge-gruppi"
+   "cam-kyenge-gruppi",
+   "coe-kyenge",
+   "tpm-kyenge"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
   "camera": "https://storia.camera.it/deputato/kashetu-kyenge-19640828",
-  "gruppo": "Partito Democratico"
+  "gruppo": "Partito Democratico",
+  "capitoli": [
+   {
+    "titolo": "Medica a Modena",
+    "testo": [
+     "Studiò Medicina alla Cattolica di Roma lavorando come domestica, poi fece l’oculista a Modena. Nel 2002 fondò l’associazione interculturale Dawa: in swahili vuol dire “medicina”."
+    ]
+   },
+   {
+    "titolo": "Ministra",
+    "testo": [
+     "Fu consigliera provinciale dal 2009 e deputata dal 2013. Il 28 aprile di quell’anno diventò ministra per l’Integrazione. Propose di cambiare la legge sulla cittadinanza, per chi nasce in Italia da genitori stranieri. In quei mesi ricevette insulti razzisti."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Dal 2014 al 2019 fu al Parlamento europeo. Fu correlatrice del testo sul Mediterraneo e le migrazioni. Guidò gli osservatori dell’Unione alle elezioni in Burkina Faso, nel 2015, e in Zambia, l’anno dopo."
+    ]
+   }
+  ]
  },
  {
   "id": "messa",
