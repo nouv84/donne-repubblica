@@ -2388,7 +2388,8 @@
    {
     "titolo": "Il paracadute",
     "testo": [
-     "Portò documenti importanti fino a Firenze, già liberata. Per tornare chiese di seguire il corso da paracadutista e fu addestrata a San Vito dei Normanni. Fece undici voli di guerra. Alla vigilia della Liberazione si lanciò sul Friuli, si ruppe una caviglia nell’atterraggio e consegnò ugualmente i documenti."
+     "Le affidarono documenti per gli Alleati. Passò a piedi le linee di combattimento e li portò fino a Firenze, già liberata. Per tornare chiese di seguire il corso da paracadutista e fu addestrata a San Vito dei Normanni. Fece undici voli di guerra.",
+     "Alla vigilia della Liberazione si lanciò sul Friuli: secondo la motivazione della medaglia fu l’unica donna in Italia a farlo. Si ruppe una caviglia nell’atterraggio e consegnò ugualmente i documenti. Negli ultimi giorni di guerra, ancora zoppicante, attraversò più volte il fronte con messaggi per gli Alleati."
     ]
    },
    {
@@ -3398,7 +3399,7 @@
   "formazione": "Divisione Garibaldi Sud Arzino",
   "battaglia": "Paola, Luciana",
   "sintesi": "Infermiera a Udine, organizzò ospedali clandestini e portò la voce delle donne nel governo della Carnia.",
-  "biografia": "Crebbe in Francia, dove i suoi erano emigrati, e tornò nel 1940. All’ospedale di Udine conobbe Fidalma Garosi e un gruppo che mandava medicinali ai partigiani sloveni. Il 10 ottobre 1943 le due amiche salirono in montagna. Jole curava i feriti e lavorava alla stampa clandestina: con Regina Franceschino e Rosa Cantoni diresse “La Donna friulana”. Allestì infermerie nascoste e una sartoria dove un centinaio di donne cuciva divise a turno. Nell’estate del 1944 rappresentò i Gruppi di difesa della donna nella Giunta della zona libera della Carnia. A dicembre rimase a Palcoda accanto al compagno Giannino Bosi, che non riusciva a camminare. Morirono entrambi nell’assalto della Decima Mas.",
+  "biografia": "Il padre era falegname. Nel 1924 la famiglia emigrò in Francia: Jole vi andò a scuola e studiò da infermiera. Tornò in Friuli nel 1940.",
   "nota": "Le fonti raccontano la morte in modi diversi. Per il catalogo dell’ANPI Jole e Giannino furono uccisi a Palcoda; la biografia sul sito della stessa associazione dice che si tolsero la vita per non essere catturati. Il Bollettino della Difesa parla di un combattimento sul Monte Rosa, in Friuli, il 5 dicembre 1944.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3411,7 +3412,33 @@
    "bol-de-cillia",
    "dea-carnia-donne"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le medicine del Forlanini",
+    "testo": [
+     "All’ospedale di Udine lavorava nel reparto dei malati di tubercolosi. Lì conobbe Fidalma Garosi e un gruppo che dal 1942 mandava medicinali ai partigiani sloveni. Il 10 ottobre 1943 le due amiche salirono insieme in montagna, a Canebola."
+    ]
+   },
+   {
+    "titolo": "Due nomi in un ufficio",
+    "testo": [
+     "Dopo un rastrellamento scesero in pianura e fecero le staffette. Un partigiano entrò come elettricista nel comando delle SS di Udine e trovò un documento con i loro nomi. Tornarono sui monti."
+    ]
+   },
+   {
+    "titolo": "La sartoria",
+    "testo": [
+     "Jole curava i feriti e allestiva infermerie nascoste. Organizzò una sartoria dove un centinaio di donne, a turno, cuciva divise. Con Regina Franceschino e Rosa Cantoni diresse “La Donna friulana”. Nell’estate del 1944 portò la voce dei Gruppi di difesa della donna nella Giunta della zona libera della Carnia."
+    ]
+   },
+   {
+    "titolo": "Palcoda",
+    "testo": [
+     "Raggiunse il compagno, Giannino Bosi, in un villaggio abbandonato sopra Tramonti. Lui aveva un ginocchio ferito e non riusciva a camminare. Lei restò. Morirono entrambi nell’assalto notturno della Decima Mas."
+    ]
+   }
+  ]
  },
  {
   "id": "de-noni",
@@ -40946,7 +40973,7 @@
   "attiva": "Val Sangone, brigata “Frico”",
   "formazione": "Brigata “Frico”",
   "sintesi": "Medico in Val Sangone, curò i partigiani feriti e anche i tedeschi e i fascisti prigionieri.",
-  "biografia": "Si laureò in medicina a Torino nelle settimane dopo l’armistizio del settembre 1943. Scelse poi di seguire nella Resistenza i fratelli Antonio e Federico. Federico comandava in Val Sangone la brigata “Frico”. Lei fece il medico per i partigiani feriti e per i tedeschi e i fascisti catturati. All’inizio del 1945 raggiunse Giaveno con i due fratelli, che furono arrestati dai tedeschi. Federico fu condannato a morte, ma la sentenza non venne eseguita. Il 25 aprile 1945 Nina si presentò al carcere di Torino con un ordine di scarcerazione del Comitato di liberazione nazionale, e il fratello uscì nel pomeriggio.",
+  "biografia": "Veniva da un paese della provincia di Catanzaro e studiava medicina a Torino. Si laureò nelle settimane dopo l’armistizio del settembre 1943.",
   "nota": "L’ICSAIC la dice laureata poco dopo l’armistizio; Novecento.org la chiama “giovane universitaria in medicina”. Data completa di nascita e data di morte non sono indicate.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40957,7 +40984,27 @@
    "part-tallarico",
    "part-tallarico-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Medico in montagna",
+    "testo": [
+     "Il fratello Federico, in servizio a Collegno al momento dell’armistizio, comandava in Val Sangone una brigata che portava il suo nome di battaglia, “Frico”. Con lui c’era l’altro fratello, Antonio. Nina li raggiunse. Curava i partigiani feriti, ma anche i tedeschi e i fascisti presi prigionieri."
+    ]
+   },
+   {
+    "titolo": "Giaveno",
+    "testo": [
+     "Nel gennaio 1945 un vasto rastrellamento costrinse la brigata a sciogliersi per qualche tempo. I tre fratelli scesero a Giaveno. Federico e Antonio furono arrestati per aver violato il coprifuoco. Solo il giorno dopo i tedeschi capirono di avere preso il comandante. Federico fu condannato a morte, ma la sentenza non venne eseguita."
+    ]
+   },
+   {
+    "titolo": "Il foglio del 25 aprile",
+    "testo": [
+     "Il 25 aprile 1945, mentre i tedeschi si ritiravano, Nina si presentò al carcere di Torino. Aveva in mano un ordine di scarcerazione del Comitato di liberazione nazionale. Il fratello uscì quel pomeriggio."
+    ]
+   }
+  ]
  },
  {
   "id": "russo",
@@ -41211,7 +41258,7 @@
   "attiva": "Aosta",
   "formazione": "Banda “Chanoux”",
   "sintesi": "Nella sua stanza di Aosta si rifugiarono due partigiani in fuga: fu arrestata e deportata.",
-  "biografia": "Nel 1942 era operaia tessile nel Biellese. Tornata ad Aosta, con il marito aiutò i partigiani della banda “Chanoux”. Nel luglio 1944 due di loro, fallita la cattura di funzionari della Prefettura, si nascosero nella sua stanza. Fu arrestata e passò per le carceri di Aosta, Torino e Milano e per il campo di Bolzano. In ottobre fu deportata a Ravensbrück, poi a Salzgitter, dove lavorò in una fabbrica di bombe. Gli inglesi la liberarono a Bergen-Belsen il 15 aprile 1945. Rientrò ad Aosta in settembre. Molti anni dopo cominciò a raccontare la deportazione in pubblico e scrisse “Vita da donne” (1992).",
+  "biografia": "Perse la madre a due anni e crebbe con i nonni a Saint-Christophe. A nove anni passò agli zii di Aosta, che la fecero lavorare per loro e non le lasciarono continuare gli studi.",
   "nota": "L’Istituto storico e l’ANED indicano Saint-Christophe come luogo di nascita, la Regione Aosta. Per l’arresto si trovano il 15 e il 17 luglio 1944; per la partenza da Bolzano il 5, il 7 e il 10 ottobre. Nessuna fonte letta indica la morte: nel 2013 la Regione la dava vivente.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41224,7 +41271,34 @@
    "part-desandre-3",
    "part-desandre-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La fabbrica",
+    "testo": [
+     "Nel 1942 sposò un alpino, Giovanni Contardo, e andò a vivere nel Biellese. Entrò in una fabbrica tessile. Si lavorava anche di domenica, ma tra quelle operaie scoprì la solidarietà. “Sì, stavo bene in quell’ambiente operaio tra quelle donne così coraggiose”, scrisse poi."
+    ]
+   },
+   {
+    "titolo": "Una stanza ad Aosta",
+    "testo": [
+     "Tornata ad Aosta, con il marito aiutò i partigiani della banda “Chanoux”. Nel luglio 1944 due di loro non riuscirono a catturare due funzionari della Prefettura e si nascosero nella sua stanza. Qualcuno li vide. Ida fu arrestata con il marito e passò per le carceri di Aosta, Torino e Milano."
+    ]
+   },
+   {
+    "titolo": "Un pezzo di pane",
+    "testo": [
+     "Dal campo di Bolzano partì in ottobre per Ravensbrück, chiusa in un vagone merci. Compì ventidue anni in quei giorni. A Salzgitter lavorò in una fabbrica di bombe. Nella marcia verso Bergen-Belsen leccò a lungo un pezzo di pane per farlo durare. All’arrivo lo diede in cambio di un sorso d’acqua.",
+     "Il campo fu liberato dagli inglesi il 15 aprile 1945. Rientrò in settembre. A Bolzano la Croce Rossa le diede un panino bianco: lo baciava e non riusciva a mangiarlo."
+    ]
+   },
+   {
+    "titolo": "Il silenzio",
+    "testo": [
+     "A casa stentavano a crederle e smise di parlarne. Ricominciò molti anni dopo, perché glielo chiesero i figli. Portò la sua testimonianza in pubblico e scrisse “Vita da donne”, uscito nel 1992. “Ho perdonato ma non dimentico”, diceva."
+    ]
+   }
+  ]
  },
  {
   "id": "turra",
@@ -41394,7 +41468,7 @@
   "attiva": "Padova e Saonara",
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Andava in bicicletta a Saonara a concordare le partenze dei prigionieri in fuga.",
-  "biografia": "Con le sorelle Teresa e Lidia aiutava i prigionieri alleati a lasciare Padova. Il 13 marzo 1944 andò in bicicletta a Saonara, da Maria e Delfina Borgato, per fissare la data di un viaggio e procurare documenti e abiti. I cinque uomini da accompagnare erano spie. Il giorno dopo fu arrestata con Teresa. Dopo quattro mesi di carcere a Venezia fu deportata a Mauthausen, matricola 18974. Lavorò al tornio a Linz e a Grein, in turni di dodici ore. Nel maggio 1945 fuggì dal campo con la sorella. Si laureò in Lettere nel 1955 e insegnò. Raccontò questi fatti nel libro “Catena di salvezza”.",
+  "biografia": "In famiglia la chiamavano Liliana. Aveva diciassette anni e aiutava le sorelle Teresa e Lidia a far partire da Padova i prigionieri alleati.",
   "nota": "Nacque a Boara Polesine, oggi frazione di Rovigo. Il profilo di Resistenze Veneto indica come anno di nascita il 1927.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41407,7 +41481,34 @@
    "part-martini-teresa-3",
    "part-martini-teresa-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Cinque uomini a Saonara",
+    "testo": [
+     "Portava nelle campagne sacchetti di pane biscotto. Il 13 marzo 1944 andò in bicicletta a Saonara, da Maria e Delfina Borgato, per preparare un viaggio. I cinque uomini da accompagnare erano spie. Il giorno dopo le SS entrarono in casa sua. Riuscì a gettare dalla finestra del bagno i vestiti pronti per i fuggiaschi."
+    ]
+   },
+   {
+    "titolo": "Diciotto anni",
+    "testo": [
+     "Dopo quattro mesi di carcere a Venezia fu deportata a Mauthausen, matricola 18974. Lì compì diciotto anni. Teresa, per regalo, le tolse i pidocchi.",
+     "A Linz lavorò al tornio, in piedi, in turni di dodici ore. A Grein un ufficiale tedesco impedì a un militare di spararle e poi regalò alle due sorelle la “Vita nova” di Dante."
+    ]
+   },
+   {
+    "titolo": "La recinzione",
+    "testo": [
+     "A Grein studiarono a lungo come scavalcare la recinzione al buio. Fuggirono nei primi giorni di maggio del 1945 e raggiunsero a piedi Mauthausen, appena liberata. Arrivarono a Padova il 5 giugno. Andarono subito alla basilica a chiedere di padre Cortese: era stato ucciso."
+    ]
+   },
+   {
+    "titolo": "La notte di San Valentino",
+    "testo": [
+     "Una lunga malattia le interruppe gli studi. Si laureò in Lettere nel 1955 e insegnò. Per quasi mezzo secolo non parlò della deportazione. Cominciò a scriverne la notte di San Valentino del 2004: ne nacque il libro “Catena di salvezza”."
+    ]
+   }
+  ]
  },
  {
   "id": "martini-lidia",
@@ -41420,7 +41521,7 @@
   "attiva": "Padova, Milano e Oggiono",
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Sfuggita al primo arresto, continuò ad assistere i prigionieri e a raccogliere notizie militari.",
-  "biografia": "Era studentessa di Scienze naturali a Padova. Con le sorelle Teresa e Liliana accompagnava in treno verso la Svizzera ex prigionieri alleati ed ebrei. Il 14 marzo 1944, quando le SS arrestarono le sorelle, era in viaggio tra Milano e Oggiono. Si nascose per un periodo ad Annone Brianza. Poi riprese l’assistenza ai prigionieri con Armando Romani e raccolse informazioni militari. Arrestata a sua volta a Padova, passò per le carceri di Venezia e di Verona. Nel lager di Bolzano lavò i panni dei prigionieri fino alla liberazione. Si laureò nel novembre 1946 e divenne insegnante.",
+  "biografia": "Studiava Scienze naturali a Padova. Fu lei a conoscere Armando Romani, l’ufficiale che organizzava le fughe verso la Svizzera.",
   "nota": "La data del secondo arresto cambia: autunno 1944 per la tesi, fine 1944 per Resistenze Veneto, 17 gennaio 1945 per Il Bo Live.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41431,9 +41532,36 @@
    "part-martini-teresa",
    "part-martini-teresa-2",
    "part-martini-teresa-3",
-   "part-desandre-4"
+   "part-desandre-4",
+   "part-martini-teresa-4"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Quattordici scope",
+    "testo": [
+     "Con le sorelle andava da padre Placido Cortese, nella basilica del Santo. Il confessionale serviva per gli appuntamenti. “Ci sono quattordici scope”, dicevano, e voleva dire quattordici prigionieri da far partire. Lui dava i soldi per il viaggio e per i documenti falsi."
+    ]
+   },
+   {
+    "titolo": "In viaggio",
+    "testo": [
+     "Il 14 marzo 1944 le SS arrestarono Teresa e Liliana. Lidia non era in casa: aveva appena accompagnato due conoscenti ebrei a Oggiono. Seppe dell’arresto e si nascose ad Annone Brianza. Poi riprese ad assistere i prigionieri con Romani e raccolse informazioni militari."
+    ]
+   },
+   {
+    "titolo": "La lavanderia",
+    "testo": [
+     "Tornò a Padova quando credeva che il pericolo fosse passato, ma la arrestarono. Fu in carcere a Venezia e in isolamento a Verona. Nel campo di Bolzano lavò i panni dei prigionieri fino alla liberazione. Lì ritrovò Egidio Meneghetti, uno dei capi della Resistenza veneta."
+    ]
+   },
+   {
+    "titolo": "“Era giusto”",
+    "testo": [
+     "Si laureò nel novembre 1946 e insegnò. Per cinquant’anni le sorelle non raccontarono quasi nulla. A chi le chiese il motivo rispose che quello che avevano fatto sembrava loro giusto, e bastava così."
+    ]
+   }
+  ]
  },
  {
   "id": "zambon",
@@ -41446,8 +41574,8 @@
   "attiva": "Padova, con viaggi verso Como",
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Impiegata della Banca d’Italia, scortava in treno verso Como ex prigionieri ed ebrei.",
-  "biografia": "Lavorava alla Banca d’Italia di Padova. Le amiche Martini le chiesero aiuto per la rete di padre Placido Cortese e lei accettò. Accompagnava in treno, verso il confine di Como, ex prigionieri alleati, ebrei e perseguitati politici. Fu arrestata e detenuta a Venezia, dove subì violenze e non fece i nomi della rete. Nel luglio 1944 fu portata a Bolzano, poi a Ravensbrück e a Wittenberg. Fuggì all’arrivo dei soldati sovietici e tornò in Italia. Nel 1948 scelse la vita religiosa: fu suor Rosaria, benedettina nel monastero di Sant’Antonio in Polesine a Ferrara. Il suo nome è sulla stele del Giardino dei Giusti di Padova.",
-  "nota": "Il giorno della morte non è indicato. La tesi e il profilo di Resistenze Veneto confermano la rete, Bolzano e Ravensbrück; il resto viene da Avvenire.",
+  "biografia": "Lavorava alla Banca d’Italia di Padova e non lasciò l’ufficio neppure sotto i bombardamenti.",
+  "nota": "Il giorno della morte non è indicato. La tesi e il profilo di Resistenze Veneto confermano la rete, Bolzano e Ravensbrück; il resto viene da Avvenire. Il suo nome è sulla stele del Giardino dei Giusti di Padova.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -41458,7 +41586,37 @@
    "part-martini-teresa",
    "part-martini-teresa-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il treno per Como",
+    "testo": [
+     "Le amiche Martini le chiesero aiuto per la rete di padre Placido Cortese. “La proposta mi entusiasmò oltre ogni dire”, scrisse. Accompagnava in treno, verso il confine di Como, ex prigionieri alleati, ebrei e perseguitati politici."
+    ]
+   },
+   {
+    "titolo": "Il rosario",
+    "testo": [
+     "Fu arrestata e detenuta a Venezia. Subì violenze e non fece i nomi della rete. La condanna a morte fu cambiata in deportazione. Nel luglio 1944 passò da Bolzano, poi fu mandata a Ravensbrück e a Wittenberg. Nascose un rosario a ogni perquisizione, finché non glielo strapparono.",
+     "Il 13 dicembre compì ventidue anni. Una compagna le regalò delle bucce di patata, messe da parte con giorni di digiuno."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Fuggì all’arrivo dei soldati sovietici. Attraversò Berlino, Dresda, Praga e Vienna su carri, camion e treni. Era malata di tisi e impiegò mesi a riprendersi."
+    ]
+   },
+   {
+    "titolo": "La suora portinaia",
+    "testo": [
+     "Nel 1948 scelse la clausura e diventò suor Rosaria, benedettina a Ferrara. Per anni accompagnò i visitatori a vedere gli affreschi del monastero. I turisti non immaginavano la sua storia. Le sue memorie, scritte per obbedienza, uscirono nel 2008, tre anni dopo la morte."
+    ]
+   }
+  ],
+  "letture": [
+   "Milena Zambon, “Memorie”, Edizioni Messaggero Padova, 2008"
+  ]
  },
  {
   "id": "borgato",
@@ -41470,8 +41628,8 @@
   "attiva": "Saonara e campagne di Padova",
   "formazione": "Rete di padre Placido Cortese",
   "sintesi": "Guidava a piedi, di notte, gruppi di soldati alleati da Saonara fino alle porte di Padova.",
-  "biografia": "Veniva da una famiglia di contadini. Zoppicava dalla nascita per una lussazione all’anca. Andò a scuola solo per pochi anni e nel 1920 entrò nella Compagnia di Sant’Orsola. Dopo l’8 settembre 1943 entrò con la nipote Delfina nella rete di padre Placido Cortese. Riceveva da Liliana Martini notizie sui soldati alleati nascosti e portava loro cibo e abiti borghesi. Di notte li accompagnava attraverso i campi da Saonara a Padova, dove altre staffette li scortavano al treno. La sera del 13 marzo 1944 la Gestapo perquisì la casa e la arrestò con la nipote e il fratello Giovanni. Fu detenuta a Venezia e in luglio trasferita a Bolzano. Da lì venne deportata a Ravensbrück, da dove non tornò. Nel 2018 a Padova si è chiusa la fase diocesana della causa di beatificazione. Il suo nome è sulla stele del Giardino dei Giusti di Padova.",
-  "nota": "All’anagrafe Luigia Maria Pulcheria. Morì in deportazione, ma le pagine lette non dicono quando. Per l’arresto si trovano il 13 e il 14 marzo 1944: seguiamo il libro di Cristina Sartori, che indica il 13.",
+  "biografia": "Veniva da una famiglia di contadini e zoppicava dalla nascita. Avrebbe voluto partire per le missioni, ma con quella gamba non poté. Nel 1920 entrò nella Compagnia di Sant’Orsola e restò a vivere in casa.",
+  "nota": "All’anagrafe Luigia Maria Pulcheria. Morì in deportazione, ma le pagine lette non dicono quando. Per l’arresto si trovano il 13 e il 14 marzo 1944: seguiamo il libro di Cristina Sartori, che indica il 13. Per il voto nella Compagnia lo stesso libro riporta sia il 1941 sia il 1942.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -41484,7 +41642,38 @@
    "part-martini-teresa-3",
    "merici-borgato"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ago e latte",
+    "testo": [
+     "Lavorava nella scuola di ricamo di Saonara, che faceva corredi per le chiese e per le famiglie nobili. Al mattino presto portava il latte ai più poveri. A una vicina che cresceva da sola un figlio lo dava di nascosto, perché in casa erano in tanti."
+    ]
+   },
+   {
+    "titolo": "Davanti al gruppo",
+    "testo": [
+     "Dopo l’8 settembre 1943 entrò con la nipote Delfina nella rete di padre Placido Cortese. Liliana Martini le avvisava dove si nascondevano i soldati alleati. Loro portavano cibo e abiti borghesi. Di notte Maria camminava davanti e gli altri la seguivano in silenzio, attraverso i campi, fino alle porte di Padova."
+    ]
+   },
+   {
+    "titolo": "“Se passa questa volta, smettiamo”",
+    "testo": [
+     "La sera del 13 marzo 1944 Delfina era inquieta: gli ultimi uomini da accompagnare erano troppo ben vestiti. “Se passa questa volta, smettiamo”, le disse la zia. Poco dopo la Gestapo bussò alla porta. Le due donne si guardarono e non parlarono.",
+     "Maria fu detenuta a Venezia e poi a Bolzano. Da lì fu deportata a Ravensbrück e non tornò."
+    ]
+   },
+   {
+    "titolo": "La memoria",
+    "testo": [
+     "Delfina conservò le sue carte e raccontò la sua storia per tutta la vita. A Padova il nome di Maria è sulla stele del Giardino dei Giusti. Nel 2018 si è chiusa la fase diocesana della causa di beatificazione."
+    ]
+   }
+  ],
+  "letture": [
+   "Cristina Sartori, “Maria Borgato: Ravensbrück, solo andata”, Edizioni Messaggero Padova, 2020",
+   "Enzo Zatta, “Maria Borgato. Una vita firmata dono”, Cleup, 2002"
+  ]
  },
  {
   "id": "baracchi-bavagnoli",
