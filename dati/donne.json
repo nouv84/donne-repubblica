@@ -4291,9 +4291,10 @@
    "Deputata"
   ],
   "sintesi": "Nel 1951 andò in Corea con una commissione internazionale di donne.",
-  "biografia": "Si era diplomata e la scheda della Camera la registra come casalinga. Lavorò nella Commissione Agricoltura e foreste. Nel 1951, da dirigente dell’Unione Donne Italiane, fece parte della commissione mandata in Corea, durante la guerra, dalla Federazione democratica internazionale delle donne. L’Udi lanciò allora l’appello “Una scatola di latte” e lei girò l’Italia per raccogliere alimenti per i bambini coreani. Più tardi collaborò all’archivio della Fondazione Istituto Gramsci, a Roma.",
+  "biografia": "Si era diplomata e la scheda della Camera la registra come casalinga. Lavorò nella Commissione Agricoltura e foreste. Alla Camera firmò la proposta di Teresa Noce per la tutela delle madri. Nel 1951, da dirigente dell’Unione Donne Italiane, fece parte della commissione mandata in Corea, durante la guerra, dalla Federazione democratica internazionale delle donne. L’Udi lanciò allora l’appello “Una scatola di latte” e lei girò l’Italia per raccogliere alimenti per i bambini coreani. Più tardi collaborò all’archivio della Fondazione Istituto Gramsci, a Roma.",
   "fonti": [
-   "ee-gallo-elisabetta"
+   "ee-gallo-elisabetta",
+   "cam-atti-gallo"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-gallo-19210501",
   "raccolta": "parlamento",
@@ -4343,14 +4344,40 @@
    "Parlamento europeo"
   ],
   "sintesi": "Figlia di un fabbro dell’Elba, fu la prima italiana all’Assemblea parlamentare europea.",
-  "biografia": "A vent’anni organizzava i gruppi femminili dell’Azione cattolica all’Isola d’Elba e lavorava al Banco di Roma di Portoferraio. Il padre presiedeva il circolo anticlericale del paese. Eletta nel collegio di Milano e Pavia, nel 1951 firmò per prima la proposta di ammettere le donne nelle giurie popolari delle Corti d’Assise. Furono approvate anche sue proposte per l’Isola d’Elba e per il titolo di studio richiesto alle scuole per infermiere. Partecipò all’inchiesta parlamentare sulle condizioni dei lavoratori. Nel 1958 entrò nell’Assemblea che sarebbe diventata il Parlamento europeo. Fu sindaca di Rio Marina dal 1956 al 1964 e dal 1967 al 1972.",
+  "biografia": "Il padre era fabbro e presiedeva il circolo anticlericale di Rio Marina. Lei a vent’anni organizzava i gruppi femminili dell’Azione cattolica all’Isola d’Elba e lavorava in banca a Portoferraio.",
   "fonti": [
    "ee-gennai-tonietti-erisia",
    "cam-atti-gennai-tonietti"
   ],
   "camera": "https://storia.camera.it/deputato/erisia-gennai-tonietti-19000705",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In giuria",
+    "testo": [
+     "Eletta alla Camera nel 1948, tre anni dopo firmò per prima la proposta di ammettere le donne nelle giurie popolari delle Corti d’Assise. Partecipò anche all’inchiesta parlamentare sulle condizioni dei lavoratori."
+    ]
+   },
+   {
+    "titolo": "I bambini abbandonati",
+    "testo": [
+     "Nel 1950 presentò con Migliori nuove regole per l’assistenza ai bambini abbandonati e alle gestanti in difficoltà. Un’altra proposta fissava il titolo di studio per entrare nelle scuole per infermiere."
+    ]
+   },
+   {
+    "titolo": "L’Elba",
+    "testo": [
+     "Chiese più volte fondi per lo sviluppo dell’isola e una tassa sui minerali a favore dei suoi Comuni. Fu sindaca di Rio Marina dal 1956 al 1964 e di nuovo dal 1967 al 1972."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Nel 1958 entrò nell’Assemblea che sarebbe diventata il Parlamento europeo: secondo “Elette ed eletti” fu la prima italiana. Nel 1961 firmò, con altri deputati, l’impegno per una Costituente europea. Fino alla morte presiedette gli Istituti clinici di perfezionamento di Milano."
+    ]
+   }
+  ]
  },
  {
   "id": "valandro",
@@ -4370,7 +4397,7 @@
    "Resistenza"
   ],
   "sintesi": "Deputata e sindaca di Montagnana, vi fondò un centro di studi sui castelli.",
-  "biografia": "Insegnava e traduceva libri di filosofia. Dopo l’8 settembre 1943 fu staffetta partigiana e con altre cattoliche antifasciste gestì un centro di assistenza per ex internati e partigiani torturati. Scuola e diritti delle donne furono i suoi temi alla Camera. Per otto anni, dal 1950 al 1958, fu anche sindaca della sua città. Nel 1954 vi creò un centro di studi sulle fortificazioni.",
+  "biografia": "Insegnava e traduceva libri di filosofia. Dopo l’8 settembre 1943 fu staffetta partigiana e con altre cattoliche antifasciste gestì un centro di assistenza per ex internati e partigiani torturati. Dopo la Liberazione guidò le donne democristiane della provincia di Padova. Scuola e diritti delle donne furono i suoi temi alla Camera. Per otto anni, dal 1950 al 1958, fu anche sindaca della sua città. Nel 1954 vi creò un centro di studi sulle fortificazioni.",
   "fonti": [
    "ee-valandro-gigliola"
   ],
@@ -4394,9 +4421,10 @@
    "Resistenza"
   ],
   "sintesi": "Curò con altre due donne il primo numero clandestino di “Noi Donne”.",
-  "biografia": "Durante la Resistenza militò nel Partito d’Azione; aveva studiato Filosofia. Nel giugno del 1944 fu responsabile del primo numero clandestino di “Noi Donne”, il giornale dei Gruppi di difesa della donna, insieme alla comunista Giovanna Barcellona e alla socialista Claudia Maffioli. Dopo la guerra passò al Partito comunista e diresse il sindacato dei tessili di Milano. Morì a quarantasei anni.",
+  "biografia": "Durante la Resistenza militò nel Partito d’Azione; aveva studiato Filosofia. Nel giugno del 1944 fu responsabile del primo numero clandestino di “Noi Donne”, il giornale dei Gruppi di difesa della donna, insieme alla comunista Giovanna Barcellona e alla socialista Claudia Maffioli. Dopo la guerra passò al Partito comunista e diresse il sindacato dei tessili di Milano. Da deputata firmò con Teresa Noce le proposte sulla tutela delle madri e sulla parità di salario. Morì a quarantasei anni.",
   "fonti": [
-   "ee-martini-fanoli-gina"
+   "ee-martini-fanoli-gina",
+   "cam-atti-martini-fanoli"
   ],
   "camera": "https://storia.camera.it/deputato/gina-martini-fanoli-19190206",
   "raccolta": "parlamento",
@@ -4598,7 +4626,7 @@
    "Senatrice"
   ],
   "sintesi": "Preside a Troia, laureata in Lettere e in Teologia, sedette alla Camera e al Senato.",
-  "biografia": "Insegnò e poi diresse la scuola media della sua città, in provincia di Foggia. Alla Camera lavorò per tutta la legislatura nella Commissione Agricoltura e foreste. Tornò in Parlamento dieci anni dopo, al Senato, nella Commissione Industria, commercio e turismo. Fu commissaria dell’Opera nazionale maternità e infanzia e presiedette il consiglio di amministrazione dell’istituto agrario di Cerignola.",
+  "biografia": "Laureata in Lettere e in Teologia, insegnò e poi diresse la scuola media della sua città, in provincia di Foggia. Alla Camera lavorò per tutta la legislatura nella Commissione Agricoltura e foreste. Tornò in Parlamento dieci anni dopo, al Senato, nella Commissione Industria, commercio e turismo. Fu commissaria dell’Opera nazionale maternità e infanzia e presiedette il consiglio di amministrazione dell’istituto agrario di Cerignola.",
   "fonti": [
    "ee-giuntoli-grazia"
   ],
@@ -4675,11 +4703,12 @@
    "Resistenza"
   ],
   "sintesi": "Figlia di mezzadri, passò dalla staffetta alla Camera e poi alla Regione Toscana.",
-  "biografia": "Fu staffetta partigiana dopo l’8 settembre 1943. Nel 1946 entrò nel Consiglio comunale di Siena e ci rimase fino al 1959. Alla Camera arrivò a venticinque anni: come professione risulta “agricoltore”, al maschile. Diresse l’Unione Donne Italiane della provincia. Fece parte del primo Consiglio regionale della Toscana, eletto nel 1970. Nel 2005 raccontò sulla rivista dell’Anpi un incontro sulle donne di Siena nella Resistenza: duecento persone in sala, centottanta erano donne.",
+  "biografia": "I suoi erano mezzadri. Fu staffetta partigiana dopo l’8 settembre 1943. Nel 1946 entrò nel Consiglio comunale di Siena e ci rimase fino al 1959. Alla Camera arrivò a venticinque anni: come professione risulta “agricoltore”, al maschile. Nel 1952 firmò una proposta per dare la pensione anche ai mezzadri. Diresse l’Unione Donne Italiane della provincia. Fece parte del primo Consiglio regionale della Toscana, eletto nel 1970. Nel 2005 raccontò sulla rivista dell’Anpi un incontro sulle donne di Siena nella Resistenza: duecento persone in sala, centottanta erano donne.",
   "nota": "La data di morte viene da “Elette ed eletti”: la pagina della Camera non la riporta.",
   "fonti": [
    "ee-coppi-ilia",
-   "anpi-coppi"
+   "anpi-coppi",
+   "cam-atti-coppi"
   ],
   "camera": "https://storia.camera.it/deputato/ilia-coppi-19220906",
   "raccolta": "parlamento",
@@ -4701,13 +4730,41 @@
    "Resistenza"
   ],
   "sintesi": "Insegnante di Lettere, fu arrestata a Brescia e deportata a Bolzano.",
-  "biografia": "Veniva da una famiglia cattolica agiata. Con il marito Costantino Coccoli, tra i promotori delle prime bande partigiane in Val Camonica, prese parte alla Resistenza; lavorò soprattutto nel gruppo di assistenza di don Giacomo Vender. Il 30 settembre 1944 la arrestarono in casa e la portarono nel campo di Bolzano, da cui uscì con la Liberazione. Eletta fra Brescia e Bergamo, alla Camera si occupò di scuola. Poi insegnò a Padova, dove fu attiva nell’Unione Donne Italiane.",
+  "biografia": "Veniva da una famiglia cattolica agiata di Bassano del Grappa. Si laureò in Lettere e fece l’insegnante.",
   "fonti": [
-   "ee-chini-coccoli-irene"
+   "ee-chini-coccoli-irene",
+   "anpi-chini-coccoli",
+   "cam-atti-chini-coccoli"
   ],
   "camera": "https://storia.camera.it/deputato/irene-chini-coccoli-18930513",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Brescia",
+    "testo": [
+     "Il marito, Costantino Coccoli, fu tra i promotori delle prime bande partigiane in Val Camonica. Irene prese parte alla Resistenza con lui. Lavorò soprattutto nel gruppo di assistenza creato da don Giacomo Vender."
+    ]
+   },
+   {
+    "titolo": "Matricola 6422",
+    "testo": [
+     "Il 30 settembre 1944 la arrestarono in casa, insieme a Luigi Ercoli. Dopo pesanti interrogatori la portarono nel lager di Bolzano. Fu chiusa nel Blocco F e poi alla Galleria del Virgolo. Ne uscì con la Liberazione, a quasi cinquantadue anni."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Eletta alla Camera nel 1948 fra Brescia e Bergamo, si occupò di istruzione. Firmò una proposta per proteggere gli scolari dalla tubercolosi e due sui concorsi per chi era stato perseguitato dal fascismo."
+    ]
+   },
+   {
+    "titolo": "Padova",
+    "testo": [
+     "Insegnò poi a Padova, dove dal 1952 al 1962 fu tra le dirigenti dell’Unione Donne Italiane."
+    ]
+   }
+  ]
  },
  {
   "id": "diaz",
@@ -4728,15 +4785,42 @@
    "Resistenza"
   ],
   "sintesi": "Livornese, sedette alla Camera per vent’anni.",
-  "biografia": "Suo padre Augusto, avvocato, fu perseguitato perché antifascista; il fratello Furio diventò il primo sindaco di Livorno dopo la Liberazione. Lei entrò nella Resistenza e nel 1944 si iscrisse al Partito comunista. Nel 1949 diresse in via provvisoria la Federazione giovanile comunista, per prepararne il congresso. Per un comizio tenuto a Ortona nel 1948 fu denunciata per offese al papa e nel 1951 il Tribunale di Chieti la condannò. Alla Camera presentò 125 proposte di legge, da sola o con altri.",
+  "biografia": "Suo padre Augusto, avvocato, fu perseguitato perché antifascista. Il fratello Furio diventò il primo sindaco di Livorno dopo la Liberazione. Lei entrò nella Resistenza e nel 1944 si iscrisse al Partito comunista.",
   "nota": "Per la morte, ANPI ed “Elette ed eletti” indicano il 4 agosto 2008, la Camera il 5. “Elette ed eletti” ferma i mandati al 1963, ma la Camera la registra anche nella quarta legislatura, fino al 1968.",
   "fonti": [
    "ee-diaz-laura",
-   "anpi-laura-diaz"
+   "anpi-laura-diaz",
+   "cam-atti-diaz"
   ],
   "camera": "https://storia.camera.it/deputato/laura-diaz-19200425",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sul palco",
+    "testo": [
+     "Attirava le folle ai comizi. La storica Tiziana Noce l’ha descritta come una delle poche donne senza alcun complesso di fronte ai colleghi. Per un discorso tenuto a Ortona nel 1948 fu denunciata per offese al papa e nel 1951 il Tribunale di Chieti la condannò."
+    ]
+   },
+   {
+    "titolo": "Alla Camera a ventotto anni",
+    "testo": [
+     "Eletta nel 1948, dopo pochi mesi propose un prestito per le coppie che si sposavano. L’anno dopo diresse in via provvisoria i giovani comunisti, per prepararne il congresso."
+    ]
+   },
+   {
+    "titolo": "Livorno",
+    "testo": [
+     "Nel 1953 chiese di sospendere gli sfratti nella sua città e di finanziare il risanamento delle case. Restò in Parlamento per quattro legislature e presentò 125 proposte di legge, da sola o con altri."
+    ]
+   },
+   {
+    "titolo": "Gli anni dopo",
+    "testo": [
+     "Da anziana disse che il comunismo era fallito e che in suo nome erano stati compiuti crimini. Continuava però a credere negli ideali della sua giovinezza. Alla sua morte Giorgio Napolitano la ricordò come una donna politica “sempre aperta al nuovo”."
+    ]
+   }
+  ]
  },
  {
   "id": "cecchini",
@@ -4754,14 +4838,41 @@
    "Resistenza"
   ],
   "sintesi": "Professoressa di Filosofia, nel 1938 accompagnò alla stazione il preside cacciato perché ebreo.",
-  "biografia": "Insegnava all’Istituto magistrale di Reggio Emilia. Quando le leggi razziali allontanarono il preside, andò a salutarlo con alcune colleghe, davanti a tutti. Durante la guerra organizzò incontri clandestini a cui invitava gli studenti, tra i quali Nilde Iotti, e poi partecipò alla Resistenza con le Fiamme Verdi. Nel 1946 fu eletta in Consiglio comunale. Entrò alla Camera al posto di Giuseppe Dossetti, a pochi mesi dalla fine della legislatura.",
+  "biografia": "Laureata in Filosofia, dal 1937 al 1973 insegnò all’Istituto magistrale di Reggio Emilia. Generazioni di studenti passarono dalla sua classe.",
   "nota": "La Camera la registra nel gruppo democristiano dal 3 ottobre 1952, “Elette ed eletti” data l’ingresso al 30 ottobre. La data di morte viene da quest’ultima fonte: la pagina della Camera non la riporta.",
   "fonti": [
-   "ee-cecchini-lina"
+   "ee-cecchini-lina",
+   "rer-madri"
   ],
   "camera": "https://storia.camera.it/deputato/lina-cecchini-19060503",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla stazione",
+    "testo": [
+     "Nel 1938 le leggi razziali cacciarono il preside, che era ebreo. Lina Cecchini lo accompagnò alla stazione con alcune colleghe, davanti a tutti."
+    ]
+   },
+   {
+    "titolo": "Le conferenze segrete",
+    "testo": [
+     "Durante la guerra organizzò incontri clandestini a cui invitava gli studenti. Nel 1943 c’era anche una sua ex allieva, Nilde Iotti. Poi partecipò alla Resistenza con le Fiamme Verdi."
+    ]
+   },
+   {
+    "titolo": "Le prime in Consiglio",
+    "testo": [
+     "Nel settembre del 1945 fu una delle cinque donne nominate nel Consiglio comunale provvisorio. Gli elettori la confermarono nel marzo del 1946."
+    ]
+   },
+   {
+    "titolo": "Il posto di Dossetti",
+    "testo": [
+     "Nell’ottobre del 1952 prese alla Camera il seggio dell’amico Giuseppe Dossetti. La legislatura finì pochi mesi dopo e nel 1953 non fu rieletta. Continuò a insegnare per altri vent’anni."
+    ]
+   }
+  ]
  },
  {
   "id": "fittaioli",
@@ -5039,14 +5150,42 @@
    "Deputata"
   ],
   "sintesi": "Scrittrice e traduttrice di fiabe, entrò alla Camera dopo un nuovo conteggio dei voti.",
-  "biografia": "Aveva due anni quando il padre, il repubblicano Eugenio Chiesa, andò in esilio con la famiglia. Diplomata in pianoforte e laureata in Lettere, scrisse biografie di musicisti e tradusse molti libri per ragazzi. Nel 1948 il seggio era andato a Ferruccio Parri, del suo stesso partito; un anno dopo le schede furono ricontate e lo ebbe lei. Alla Camera presentò proposte ispirate alla pace e al federalismo. Le raccontò, insieme al resto, in “La mia vita politica”, del 1955.",
+  "biografia": "Aveva due anni quando il padre, il repubblicano Eugenio Chiesa, andò in esilio con la famiglia. A undici scriveva già. Si diplomò in pianoforte e nel 1919 si laureò in Lettere.",
   "nota": "La Camera la registra come Mary Chiesa Tibaldi. Usiamo l’ordine dei cognomi più comune nelle altre fonti.",
   "fonti": [
-   "ee-tibaldi-chiesa-mary"
+   "ee-tibaldi-chiesa-mary",
+   "cam-atti-tibaldi-chiesa"
   ],
   "camera": "https://storia.camera.it/deputato/mary-chiesa-tibaldi-18960428",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le fiabe del Nord",
+    "testo": [
+     "La madre, Lucia Cantù, aveva antenati islandesi. Da lei Mary prese il gusto per le fiabe e le leggende. Tradusse molti libri per ragazzi, scrisse romanzi e biografie di musicisti."
+    ]
+   },
+   {
+    "titolo": "Sorvegliata",
+    "testo": [
+     "Dopo il delitto Matteotti il padre si rifugiò in Francia. Il regime ritirò il passaporto anche a lei e la fece sorvegliare."
+    ]
+   },
+   {
+    "titolo": "Le schede ricontate",
+    "testo": [
+     "Nel 1948 il seggio era andato a Ferruccio Parri, del suo stesso partito. Un anno dopo le schede furono ricontate e lo ebbe lei. Entrò alla Camera il 6 luglio 1949."
+    ]
+   },
+   {
+    "titolo": "I giocattoli di guerra",
+    "testo": [
+     "In famiglia c’era un’azienda di giocattoli e la madre ci lavorava. Nel dicembre del 1952 Mary propose di vietare quelli di guerra: niente fabbricazione, importazione o vendita. Altre sue proposte riguardavano il cinema per ragazzi e i consultori prematrimoniali.",
+     "Voleva una federazione fra tutti i popoli e il disarmo. Raccontò quegli anni in “La mia vita politica”, del 1955."
+    ]
+   }
+  ]
  },
  {
   "id": "marcellino",
@@ -5121,9 +5260,10 @@
    "Deputata"
   ],
   "sintesi": "Figlia di una scozzese, fu eletta con il Blocco nazionale.",
-  "biografia": "La madre, Mary Jackson, era nata a Glasgow; il padre Federico era giornalista. Il fratello Guglielmo fondò il giornale “L’Uomo Qualunque” e il movimento con lo stesso nome. Lei fu eletta nel 1948 nella lista del Blocco nazionale. Alla Camera sedette nel gruppo misto e dal luglio del 1951 in quello monarchico. Negli ultimi mesi della legislatura fu segretaria dell’ufficio di presidenza. Si ricandidò nel 1953, ma non fu rieletta.",
+  "biografia": "La madre, Mary Jackson, era nata a Glasgow; il padre Federico era giornalista. Il fratello Guglielmo fondò il giornale “L’Uomo Qualunque” e il movimento con lo stesso nome. Lei fu eletta nel 1948 nella lista del Blocco nazionale. Alla Camera sedette nel gruppo misto e dal luglio del 1951 in quello monarchico. Nel 1949 firmò, con la repubblicana Mary Tibaldi Chiesa, la proposta per i consultori prematrimoniali. Negli ultimi mesi della legislatura fu segretaria dell’ufficio di presidenza. Si ricandidò nel 1953, ma non fu rieletta.",
   "fonti": [
-   "ee-giannini-olga"
+   "ee-giannini-olga",
+   "cam-atti-giannini"
   ],
   "camera": "https://storia.camera.it/deputato/olga-giannini-18960313",
   "raccolta": "parlamento",
@@ -5144,14 +5284,35 @@
    "Deputata"
   ],
   "sintesi": "Nel 1953 fondò un comitato per il cinema dei ragazzi.",
-  "biografia": "La madre, Emma Vallauri, guidò le donne dell’Azione cattolica; dei fratelli, Riccardo era il gesuita chiamato “il microfono di Dio” e Gabrio un giurista. Fu vicepresidente del Movimento femminile democristiano. Alla Camera lavorò per tutta la legislatura nella Commissione Affari interni, che si occupava anche di stampa e spettacoli. Nel 1950 fu tra le fondatrici del comitato che voleva aiutare le donne uscite dalla prostituzione. Scrisse saggi di storia e letteratura e, nel 1975, il romanzo “Giovanna e la vita”.",
+  "biografia": "La madre, Emma Vallauri, guidò le donne dell’Azione cattolica. Dei fratelli, Riccardo era il gesuita chiamato “il microfono di Dio” e Gabrio un giurista. Nel 1924 la famiglia si trasferì da Napoli a Roma.",
   "nota": "La Camera la registra come Pia Lombardi Colini.",
   "fonti": [
-   "ee-colini-lombardi-pia"
+   "ee-colini-lombardi-pia",
+   "cam-atti-colini-lombardi"
   ],
   "camera": "https://storia.camera.it/deputato/pia-lombardi-19030418",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne della Democrazia cristiana",
+    "testo": [
+     "Seguì la madre nell’Azione cattolica. Dopo la guerra fu vicepresidente del Movimento femminile del partito e rappresentò l’Italia nell’unione internazionale delle leghe femminili cattoliche."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Lavorò per tutta la legislatura nella Commissione Affari interni, che si occupava anche di stampa e spettacoli. Nel 1952 propose un aiuto per le mogli dei grandi invalidi di guerra. Due anni prima era stata tra le fondatrici del comitato che voleva aiutare le donne uscite dalla prostituzione."
+    ]
+   },
+   {
+    "titolo": "Film per ragazzi",
+    "testo": [
+     "Nel 1953 fondò un comitato per il cinema dei ragazzi e lo presiedette. Scrisse saggi di storia e letteratura e, nel 1975, il romanzo “Giovanna e la vita”."
+    ]
+   }
+  ]
  },
  {
   "id": "fazio-longo",
@@ -5169,14 +5330,46 @@
    "Resistenza"
   ],
   "sintesi": "Insegnante molisana, guidò per dodici anni la segreteria dell’Unione Donne Italiane.",
-  "biografia": "Perse il padre, ufficiale, nella Grande guerra. La madre insegnò alle elementari per far studiare le figlie. A Roma prese due lauree, in Lettere e in Legge. Durante l’occupazione, con il marito prigioniero in India, entrò in un’associazione clandestina di insegnanti che aiutava deportati, carcerati e soldati sbandati. Fu tra le prime iscritte all’Unione Donne Italiane e scrisse per “Noi Donne”, spesso di scuola. Alla Camera seguì istruzione, maternità e lavoro. Lasciò la segreteria generale dell’Udi nel 1959. Termoli le ha intitolato un largo nel 2019.",
+  "biografia": "Il padre morì al fronte nel 1915, quando lei aveva due anni. La madre lasciò il Molise e si mise a insegnare alle elementari, per far studiare le due figlie.",
   "fonti": [
    "bertolini-fazio",
-   "ee-longo-rosetta"
+   "ee-longo-rosetta",
+   "cam-atti-fazio-longo"
   ],
   "camera": "https://storia.camera.it/deputato/rosa-fazio-19130706",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Roma occupata",
+    "testo": [
+     "A Roma si laureò in Lettere e in Legge ed entrò nella scuola. Durante l’occupazione il marito era prigioniero in India. Lei aderì a un’associazione clandestina di insegnanti. Raccoglievano fondi per i deportati, visitavano i carcerati, aiutavano i soldati sbandati."
+    ]
+   },
+   {
+    "titolo": "Riaprire le scuole",
+    "testo": [
+     "Fu tra le prime iscritte all’Unione Donne Italiane. A Natale del 1944 chiese su “Noi Donne” di riaprire le scuole di Roma, occupate dagli sfollati e dagli Alleati. Invitava i lettori a segnalare i palazzi vuoti dove trasferirli."
+    ]
+   },
+   {
+    "titolo": "Dal ministro",
+    "testo": [
+     "Nel 1945 andò con una delegazione dal ministro della Giustizia, Umberto Tupini. Chiedevano che madre e padre avessero gli stessi poteri sui figli e che le donne potessero diventare magistrate. Ci vollero diciotto anni per la magistratura e trenta per il diritto di famiglia."
+    ]
+   },
+   {
+    "titolo": "L’Udi e la Camera",
+    "testo": [
+     "Nel 1947 diventò segretaria generale dell’Udi e lo rimase fino al 1959. La voleva autonoma dai partiti, compreso il suo. Alla Camera, dal 1948 al 1953, seguì scuola, maternità e lavoro. Nel 1949 presentò una proposta per prevenire la delinquenza tra i minorenni.",
+     "Lasciata l’associazione, tornò a insegnare fino alla pensione. Nel 2019 Termoli le ha intitolato un largo."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La guerra è il collaudo dei popoli e degli individui e la donna ha dato una prova sicura, inoppugnabile della sua capacità, della sua maturità.",
+   "dove": "Citata da Barbara Bertolini nella biografia di Rosa Fazio Longo"
+  }
  },
  {
   "id": "vecchio",
@@ -5322,14 +5515,41 @@
    "Resistenza"
   ],
   "sintesi": "Capo infermiera con le Brigate Garibaldi, fu tra le prime quattro senatrici.",
-  "biografia": "Crocerossina, nel 1942 dirigeva un gruppo all’ospedale militare di Baveno, sul lago Maggiore. Dopo l’8 settembre 1943 passò con i partigiani. Nell’autunno fu tra le donne che crearono i Gruppi di difesa della donna, con la comunista Lina Fibbi e l’azionista Ada Gobetti. Seguì l’assistenza per il Comitato di liberazione della Lombardia e nel 1947 lavorò ai Treni della felicità. Negli anni Cinquanta fu segretaria del sindacato dell’abbigliamento. Nel gennaio del 1959 propose, con Luisa Gallotti Balboni e Giuliana Nenni, di riconoscere per legge l’8 marzo: le lavoratrici avrebbero avuto mezza giornata di riposo pagato.",
+  "biografia": "Crocerossina, nel 1942 dirigeva un gruppo all’ospedale militare di Baveno, sul lago Maggiore. L’anno dopo si iscrisse al Partito socialista.",
   "fonti": [
    "senato-6863",
    "ee-palumbo-giuseppina",
-   "sen3-398"
+   "sen3-398",
+   "ars-siciliane"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I Gruppi di difesa",
+    "testo": [
+     "Dopo l’8 settembre 1943 fu capo infermiera nelle Brigate Garibaldi. In autunno era tra le donne che crearono i Gruppi di difesa della donna, con la comunista Lina Fibbi e l’azionista Ada Gobetti. Seguì l’assistenza per il Comitato di liberazione della Lombardia."
+    ]
+   },
+   {
+    "titolo": "Tra Milano e la Sicilia",
+    "testo": [
+     "Il ministero dell’Assistenza la mandò in Sicilia come vice ispettrice. Nel 1947 lavorò ai Treni della felicità, che portavano i bambini poveri presso altre famiglie. I siciliani la elessero al Senato nel 1948 e di nuovo nel 1958."
+    ]
+   },
+   {
+    "titolo": "L’8 marzo",
+    "testo": [
+     "Nel gennaio del 1959 propose, con Luisa Gallotti Balboni e Giuliana Nenni, di riconoscere per legge l’8 marzo. Le lavoratrici avrebbero avuto mezza giornata di riposo pagato."
+    ]
+   },
+   {
+    "titolo": "Le lavoratrici",
+    "testo": [
+     "Negli anni Cinquanta fu segretaria del sindacato dell’abbigliamento. Al Senato si occupò di lavoro ed emigrazione. Restò tra le dirigenti dell’Unione Donne Italiane fino al 1978. Quattro anni dopo pubblicò le sue memorie."
+    ]
+   }
+  ]
  },
  {
   "id": "badaloni",
@@ -5377,7 +5597,7 @@
    "Resistenza"
   ],
   "sintesi": "Professoressa d’inglese, governò Ferrara dal 1950 al 1958.",
-  "biografia": "Si laureò a Ca’ Foscari e a Venezia conobbe il marito, il ferrarese Piero Balboni. Durante la Resistenza la loro casa di Ferrara ospitava le riunioni clandestine. Eletta in Consiglio comunale nel 1946, fu assessora all’Istruzione e il 25 marzo 1950 diventò sindaca. Ricostruì le scuole per l’infanzia distrutte dalla guerra, curò la refezione e le visite mediche per gli scolari, fece ampliare l’acquedotto e aprì la prima farmacia comunale. La Regione Emilia-Romagna la indica come la prima donna alla guida di un capoluogo di provincia. Lasciò il Comune quando fu eletta al Senato. A Palazzo Madama fu una delle tre senatrici che nel 1959 proposero di riconoscere l’8 marzo come Giornata della donna.",
+  "biografia": "Si laureò in Lingue a Ca’ Foscari e insegnò inglese. A Venezia conobbe il marito, il ferrarese Piero Balboni. Durante la Resistenza la loro casa di Ferrara ospitava riunioni clandestine.",
   "nota": "Per la morte, Senato e Regione Emilia-Romagna indicano il 26 novembre 1979, “Elette ed eletti” il 31 dicembre.",
   "fonti": [
    "senato-9596",
@@ -5386,7 +5606,33 @@
    "sen3-398"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Consigliera comunale nel 1946, due anni dopo era assessora all’Istruzione. Il 25 marzo 1950 diventò sindaca. La Regione Emilia-Romagna la indica come la prima donna alla guida di un capoluogo di provincia. Una parte della stampa nazionale la attaccò duramente. Fu riconfermata nel 1952 e nel 1956."
+    ]
+   },
+   {
+    "titolo": "Una città da rifare",
+    "testo": [
+     "Ricostruì le scuole per l’infanzia distrutte dalla guerra e ne aprì di nuove. Curò la refezione, le visite dal medico e dal dentista per gli scolari, le colonie al mare e in montagna. Fece riparare strade e fognature, ampliare l’acquedotto e aprire la prima farmacia comunale."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Lasciò il Comune nel 1958, quando fu eletta al Senato. Entrò nella Commissione Finanze e tesoro. L’anno dopo fu una delle tre senatrici che proposero di riconoscere l’8 marzo come Giornata della donna."
+    ]
+   },
+   {
+    "titolo": "Il ritorno a Ferrara",
+    "testo": [
+     "Nel 1963 non si ricandidò, per stare accanto alla famiglia. Dal 1972 visse a Rapallo. Dal 2016 è sepolta nel cimitero monumentale di Ferrara, per volontà del Comune e delle associazioni femminili."
+    ]
+   }
+  ]
  },
  {
   "id": "chieco-bianchi",
@@ -5404,7 +5650,7 @@
    "Sindaca"
   ],
   "sintesi": "Crocerossina, da sindaca portò la luce elettrica nelle frazioni di Fasano.",
-  "biografia": "Veniva da una famiglia aristocratica e aveva sposato Francesco Chieco, avvocato e sindaco di Bari. Guidò Fasano dal 1949 al 1954: fece arrivare l’elettricità in tutte le frazioni, ampliò la rete idrica e motorizzò la nettezza urbana. Istituì anche una mostra dell’artigianato e una gara automobilistica. Alla Camera propose di sospendere gli sfratti e di cambiare le regole delle case popolari. Una sua proposta, per aumentare l’assegno a Clelia Garibaldi, figlia del generale, diventò legge. Appoggiò la proposta di Maria Pia Dal Canton per un corpo di polizia femminile.",
+  "biografia": "Veniva da una famiglia aristocratica e aveva sposato Francesco Chieco, avvocato e sindaco di Bari. Guidò Fasano dal 1949 al 1954: fece arrivare l’elettricità in tutte le frazioni, ampliò la rete idrica e motorizzò la nettezza urbana. Istituì anche una mostra dell’artigianato e una gara automobilistica. Alla Camera propose di sospendere gli sfratti e di cambiare le regole delle case popolari. Nel 1955 chiese che Fasano tornasse in provincia di Bari. Una sua proposta, per aumentare l’assegno a Clelia Garibaldi, figlia del generale, diventò legge. Appoggiò la proposta di Maria Pia Dal Canton per un corpo di polizia femminile.",
   "nota": "La Camera la registra come Maria Bianchi Chiechi, nata il 7 giugno 1904; “Elette ed eletti” indica il 5 marzo dello stesso anno. In attesa di un atto riportiamo solo l’anno.",
   "fonti": [
    "ee-chieco-bianchi-maria",
@@ -5432,7 +5678,7 @@
    "Governo"
   ],
   "sintesi": "Avvocata, sedette per vent’anni nella direzione del Partito socialista.",
-  "biografia": "Aveva studiato Giurisprudenza. Entrò nella direzione del partito nel 1949. Nell’Unione Donne Italiane ebbe incarichi nazionali dal 1947 agli anni Settanta. Con Giuliana Nenni vi sostenne la necessità di nuove leggi sui diritti civili. Eletta alla Camera nel 1953, tornò in Parlamento quindici anni dopo, al Senato. Nel marzo del 1970 fu la prima firmataria della riforma della famiglia voluta dai socialisti: parità fra i coniugi e più tutela per i figli nati fuori dal matrimonio. Lo stesso anno entrò nel governo come sottosegretaria alla Pubblica istruzione.",
+  "biografia": "Faceva l’avvocata. Entrò nella direzione del partito nel 1949. Nell’Unione Donne Italiane ebbe incarichi nazionali dal 1947 agli anni Settanta. Con Giuliana Nenni vi sostenne la necessità di nuove leggi sui diritti civili. Eletta alla Camera nel 1953, tornò in Parlamento quindici anni dopo, al Senato. Nel marzo del 1970 fu la prima firmataria della riforma della famiglia voluta dai socialisti: parità fra i coniugi e più tutela per i figli nati fuori dal matrimonio. Lo stesso anno entrò nel governo come sottosegretaria alla Pubblica istruzione.",
   "nota": "“Elette ed eletti” la dice ministra della Pubblica istruzione dal 1970 al 1972. Il portale della Camera le attribuisce due incarichi di governo, ma la prima ministra italiana fu Tina Anselmi, nel 1976: riportiamo solo l’incarico da sottosegretaria. Per la morte, Camera ed “Elette ed eletti” indicano il 13 settembre 1999, il Senato il 2.",
   "fonti": [
    "senato-6739",
@@ -5487,13 +5733,41 @@
    "Governo"
   ],
   "sintesi": "Propose la legge che nel 1963 aprì alle donne la magistratura.",
-  "biografia": "Prima di cinque figli, a diciannove anni si iscrisse a Lettere a Cagliari. A Roma conobbe Maria Federici e tornò in Sardegna per organizzare il Centro italiano femminile, con corsi di economia domestica rurale, pedagogia ed educazione civica. Il 5 agosto 1960 presentò la proposta per cancellare i limiti rimasti nella legge del 1919. Diventò legge il 9 febbraio 1963: da allora le donne possono accedere a tutte le cariche, le professioni e gli impieghi pubblici, compresa la magistratura. Nel 1968 fu sottosegretaria alla Sanità.",
+  "biografia": "Prima di cinque figli, a diciannove anni si iscrisse a Lettere a Cagliari. La madre aveva la licenza elementare. Nel 1941 andò a Roma per lavorare alla tesi.",
   "fonti": [
-   "ee-cocco-maria-giulia"
+   "ee-cocco-maria-giulia",
+   "cam-sed-1959-06-04"
   ],
   "camera": "https://storia.camera.it/deputato/maria-giulia-cocco-19160902",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I corsi in Sardegna",
+    "testo": [
+     "Nel 1944 conobbe a Roma Maria Federici e tornò in Sardegna per organizzare il Centro italiano femminile. Fece partire corsi di economia domestica rurale, pedagogia ed educazione civica."
+    ]
+   },
+   {
+    "titolo": "Una bambina in tribunale",
+    "testo": [
+     "Il 4 giugno 1959 parlò alla Camera dei minori in tribunale. Ricordò una bambina di sei anni, chiamata a testimoniare sui maltrattamenti del padre. L’avevano interrogata in piedi su una sedia, con le mani in quelle del giudice.",
+     "Raccontò anche di un sedicenne che, perdonato, era rimasto fermo in aula senza capire. Fu la donna presente nel collegio a dirgli che poteva andare. Per la deputata servivano magistrate."
+    ]
+   },
+   {
+    "titolo": "La legge del 1963",
+    "testo": [
+     "Il 5 agosto 1960 presentò la proposta per cancellare i limiti rimasti nella legge del 1919. Diventò legge il 9 febbraio 1963. Da allora le donne possono accedere a tutte le cariche, le professioni e gli impieghi pubblici, compresa la magistratura."
+    ]
+   },
+   {
+    "titolo": "Diciotto anni",
+    "testo": [
+     "Rimase alla Camera fino al 1976. Nel 1968 fu sottosegretaria alla Sanità. Lavorò soprattutto per le donne e i bambini della sua regione."
+    ]
+   }
+  ]
  },
  {
   "id": "nicolosi-grasso",
@@ -5511,15 +5785,44 @@
    "Deputata"
   ],
   "sintesi": "Insegnante, fu vicepresidente dell’Assemblea regionale siciliana.",
-  "biografia": "All’università di Palermo entrò in un gruppo antifascista clandestino. Dopo la guerra presiedette l’Associazione donne siciliane e si batté contro le paghe più basse delle lavoratrici. Alla Camera propose la scuola materna statale e una graduatoria unica nei concorsi per insegnanti, senza distinzione fra uomini e donne: per sostenerla organizzò una mobilitazione delle insegnanti. Nel 1967 fu eletta all’Assemblea regionale e ne diventò vicepresidente. Negli anni Settanta criticò il suo partito sulla legge per l’aborto, dalla parte del movimento femminista.",
-  "nota": "L’Assemblea Regionale Siciliana la registra come Anna Grasso Nicolosi.",
+  "biografia": "Veniva da una famiglia benestante di Lercara Friddi. All’università di Palermo entrò in un gruppo antifascista clandestino. Poi insegnò Lettere alle medie.",
+  "nota": "L’Assemblea Regionale Siciliana la registra come Anna Grasso Nicolosi. Per la morte, “Elette ed eletti” indica il 2 giugno 1986, l’Enciclopedia delle donne il 1989.",
   "fonti": [
    "ars-siciliane",
-   "ee-nicolosi-grasso-anna"
+   "ee-nicolosi-grasso-anna",
+   "edd-nicolosi-grasso",
+   "cam-atti-nicolosi-grasso"
   ],
   "camera": "https://storia.camera.it/deputato/anna-nicolosi-grasso-19131101",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tra le macerie",
+    "testo": [
+     "Nel 1944 Palermo era piena di case bombardate. Anna Grasso andava nei quartieri ad ascoltare le donne e le accompagnava negli uffici a chiedere cibo, assistenza e alloggi. Presiedette l’Associazione donne siciliane."
+    ]
+   },
+   {
+    "titolo": "Le paghe",
+    "testo": [
+     "In Sicilia una regola abbassava in automatico i salari di donne e giovani. Nei campi, poi, il lavoro di una donna veniva contato meno della metà di quello di un uomo. Si batté contro tutte e due."
+    ]
+   },
+   {
+    "titolo": "Una sola graduatoria",
+    "testo": [
+     "Alla Camera, nel 1956, propose che maestri e maestre fossero in un’unica graduatoria nei concorsi. Ripresentò il testo nel 1958. Migliaia di diplomate e laureate si mobilitarono con lei e ci vollero anni per ottenerla. Sua è anche una proposta per la scuola materna statale."
+    ]
+   },
+   {
+    "titolo": "In Sicilia",
+    "testo": [
+     "Nel 1967 fu eletta all’Assemblea regionale e ne diventò vicepresidente, prima donna in quella carica. Fu consigliera comunale a Palermo, a Lercara Friddi e a Palma di Montechiaro.",
+     "Negli anni Settanta criticò il suo partito sulla legge per l’aborto, dalla parte del movimento femminista. Portano il suo nome la biblioteca e l’archivio dell’Udi di Palermo."
+    ]
+   }
+  ]
  },
  {
   "id": "del-vecchio-guelfi",
@@ -5587,13 +5890,42 @@
    "Assessora"
   ],
   "sintesi": "Professoressa d’inglese a Foggia, vi fu consigliera comunale per venticinque anni.",
-  "biografia": "Figlia di un capostazione, vinse la cattedra a vent’anni e insegnò al liceo Lanza. Nel 1946 fu eletta nel Consiglio comunale di Foggia e diventò assessora all’Istruzione. Alla Camera entrò nel 1953 e si occupò di scuola. Quattro anni dopo era l’unica donna nella direzione del Partito socialista. Più tardi fu vicepresidente del Formez e lavorò ad aprire nel Sud centri di servizi culturali.",
+  "biografia": "Figlia di un capostazione, vinse la cattedra a vent’anni. Nel 1933 seguì la famiglia a Foggia e dal 1936 insegnò inglese al liceo Lanza.",
   "fonti": [
-   "ee-de-lauro-matera-anna"
+   "ee-de-lauro-matera-anna",
+   "lm-matera",
+   "cam-atti-de-lauro-matera"
   ],
   "camera": "https://storia.camera.it/deputato/anna-de-lauro-19090709",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Si avvicinò ai socialisti alla fine del 1943. Tre anni dopo entrò in Consiglio comunale e diventò assessora all’Istruzione. Rimase consigliera per venticinque anni."
+    ]
+   },
+   {
+    "titolo": "“La scala della morte”",
+    "testo": [
+     "Eletta alla Camera nel 1953, chiese subito di sospendere gli sfratti nella provincia di Foggia. Tredici anni dopo i bombardamenti raccontò in aula come viveva la sua città: ventimila persone tra grotte, tuguri e baracche. In un palazzo occupato dagli sfollati, cinque bambini erano morti cadendo dalle scale senza ringhiera.",
+     "Il governo rispose che Foggia avrebbe avuto i fondi per un nuovo quartiere. Il quartiere fu costruito."
+    ]
+   },
+   {
+    "titolo": "L’unica",
+    "testo": [
+     "Nel 1957 era la sola donna nella direzione del Partito socialista, dove guidava la commissione femminile. In Parlamento restò fino al 1963 e lavorò soprattutto sulla scuola."
+    ]
+   },
+   {
+    "titolo": "I libri al Sud",
+    "testo": [
+     "Dal 1965 fu vicepresidente del Formez. Lavorò ad aprire nel Mezzogiorno i centri di servizi culturali. Negli anni Settanta si trasferì a Roma."
+    ]
+   }
+  ]
  },
  {
   "id": "mezza",
@@ -5613,7 +5945,7 @@
    "Governo"
   ],
   "sintesi": "Avvocata modenese, entrò alla Camera a ventisette anni.",
-  "biografia": "Nel 1954 propose di sciogliere il commissariato che ancora gestiva i beni della Gioventù italiana del Littorio e di dare quei beni ai Comuni. Rieletta nel 1963, fu sottosegretaria all’Industria e commercio nei governi di centrosinistra, dal dicembre di quell’anno al giugno del 1968. Dal 1970 al 1972 ebbe lo stesso incarico alla Sanità. Fece parte degli organi nazionali dell’Unione Donne Italiane.",
+  "biografia": "Faceva l’avvocata. Nel 1954 propose di sciogliere il commissariato che ancora gestiva i beni della Gioventù italiana del Littorio e di dare quei beni ai Comuni. Rieletta nel 1963, fu sottosegretaria all’Industria e commercio nei governi di centrosinistra, dal dicembre di quell’anno al giugno del 1968. Dal 1970 al 1972 ebbe lo stesso incarico alla Sanità. Fece parte degli organi nazionali dell’Unione Donne Italiane.",
   "fonti": [
    "ee-mezza-maria-vittoria"
   ],
@@ -5637,7 +5969,7 @@
    "Sindaca"
   ],
   "sintesi": "Laureata in Matematica e in Fisica, fu sindaca e presidente della Provincia di Bari.",
-  "biografia": "Insegnava. Candidata alla Camera nel 1958, vi entrò tre anni dopo al posto di un altro deputato e lavorò nella Commissione Finanze e tesoro. Poi scelse gli enti locali: fu sindaca di Castellana Grotte dal 1964 al 1970 e di nuovo dal 1975. Nel 1980 passò alla Provincia di Bari, prima come assessora ai Lavori pubblici e poi, dal 1982 al 1984, come presidente.",
+  "biografia": "Laureata in Matematica e in Fisica, insegnava. Candidata alla Camera nel 1958, vi entrò tre anni dopo al posto di un altro deputato e lavorò nella Commissione Finanze e tesoro. Poi scelse gli enti locali: fu sindaca di Castellana Grotte dal 1964 al 1970 e di nuovo dal 1975. Nel 1980 passò alla Provincia di Bari, prima come assessora ai Lavori pubblici e poi, dal 1982 al 1984, come presidente.",
   "fonti": [
    "ee-miccolis-maria"
   ],
