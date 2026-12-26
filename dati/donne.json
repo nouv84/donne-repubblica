@@ -3252,7 +3252,7 @@
   "formazione": "Distaccamento “Felisati”, Divisione “Nannetti”",
   "battaglia": "Lisetta",
   "sintesi": "È la ragazza sorridente con il fucile a tracolla nella foto di Venezia liberata.",
-  "biografia": "Dopo l’8 settembre 1943 organizzò un gruppo di donne che nascondeva i soldati e trovava loro abiti civili. Tenne i collegamenti tra il Piave e Treviso, poi salì sul Cansiglio. Il 25 dicembre 1944 aiutò a liberare un compagno condannato a morte, distraendo la guardia e puntandole contro la pistola. Fu arrestata il 14 aprile 1945. Il 5 maggio sfilava in piazza San Marco con il fucile a tracolla. Per molto tempo la sua foto circolò senza il suo nome. Nel 1956 si trasferì a Bollate, dove raccontò la sua storia nelle scuole.",
+  "biografia": "La sua fotografia ha fatto il giro del mondo: una ragazza che sorride, il pugno alzato, il fucile a tracolla. Per molto tempo circolò senza il suo nome.",
   "nota": "Di nascita e morte conosciamo per ora solo l’anno.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3263,7 +3263,27 @@
    "anpi-decorate",
    "primamilano-campion"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vestiti per i soldati",
+    "testo": [
+     "Dopo l’8 settembre 1943 organizzò un gruppo di donne che nascondeva i soldati e trovava loro abiti civili. Tenne i collegamenti tra il Piave e Treviso, poi salì sul Cansiglio."
+    ]
+   },
+   {
+    "titolo": "Natale 1944",
+    "testo": [
+     "Il 25 dicembre aiutò a liberare un compagno condannato a morte: distrasse la guardia, poi le puntò contro la pistola. Fu arrestata il 14 aprile 1945. Il 5 maggio sfilava in piazza San Marco, a Venezia."
+    ]
+   },
+   {
+    "titolo": "Bollate",
+    "testo": [
+     "Nel 1956 si trasferì a Bollate, vicino a Milano. Andava nelle scuole a raccontare la Resistenza, ma in casa era riservata: il figlio capì chi fosse solo verso i dieci anni. Il Comune le ha dato una benemerenza alla memoria."
+    ]
+   }
+  ]
  },
  {
   "id": "chiarini",
@@ -3453,7 +3473,7 @@
   "formazione": "Servizio X",
   "battaglia": "Suor Carla",
   "sintesi": "Suora e agente segreta: nascondeva i messaggi per i partigiani sotto la mantella.",
-  "biografia": "Entrò in convento a 17 anni e prese il nome di suor Carla. Con madre Margherita Lazzari fondò le Missionarie della Passione. Dal settembre del 1943 il santuario di Santa Lucia, a Villanova Mondovì, diventò la base dell’aiuto ai partigiani, che le suore nascondevano nel sottotetto. Lei portava viveri, medicine e informazioni, controllava i documenti falsi e lavorava per una rete collegata ai servizi inglesi. Il 20 aprile 1945 il treno per Mondovì fu mitragliato da un aereo alleato. Ferita gravemente al volto, fu rimandata in convento a morire. Guarì, e dal 1961 fu superiora.",
+  "biografia": "Entrò in convento a 17 anni e prese il nome di suor Carla. Con madre Margherita Lazzari fondò le Missionarie della Passione.",
   "nota": "“Suor Carla” è il nome religioso. Il santuario e La Fedeltà attribuiscono la guarigione all’intercessione di don Filippo Rinaldi: lo riportiamo come testimonianza della comunità. Il cognome si trova scritto anche “de’ Noni”.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3465,7 +3485,27 @@
    "santalucia-denoni",
    "fedelta-denoni"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il sottotetto",
+    "testo": [
+     "Dal settembre 1943 il santuario di Santa Lucia, a Villanova Mondovì, diventò una base per i partigiani. Le suore li nascondevano nel sottotetto, a cui si accedeva da una finestrella. Trovò rifugio lì anche don Giuseppe Bruno, detto il prete dei partigiani. Il santuario ricorda che furono aiutati molti ebrei."
+    ]
+   },
+   {
+    "titolo": "Messaggi",
+    "testo": [
+     "Suor Carla portava viveri, medicine e informazioni. Nascondeva biglietti che nessuno avrebbe cercato addosso a una suora. Controllava i documenti falsi e lavorava per una rete collegata ai servizi inglesi."
+    ]
+   },
+   {
+    "titolo": "Il treno",
+    "testo": [
+     "Il 20 aprile 1945 andava a Mondovì quando un aereo alleato mitragliò il treno. Fu ferita gravemente al volto. I medici la diedero per persa e la rimandarono in convento a morire. Dopo due mesi di cure tornò a parlare e a mangiare. Dal 1961 fu superiora."
+    ]
+   }
+  ]
  },
  {
   "id": "guidetti",
@@ -3535,7 +3575,7 @@
   "formazione": "59ª Brigata Garibaldi “Caio”",
   "battaglia": "Carma",
   "sintesi": "Bracciante, domestica e mondina. In brigata curava i feriti e camminava per ore nella neve con i messaggi.",
-  "biografia": "Figlia di un manovale, lavorò fin da ragazzina. Nell’estate del 1944 era con la brigata “Caio” in Val d’Aveto. A Santo Stefano aiutava il medico Carlo Tagliani nell’infermeria, cucinava e faceva la staffetta. In dicembre portò un messaggio urgente al comando ligure e si congelò le ginocchia. Dopo il rastrellamento di fine anno partì verso valle, forse in cerca di medicinali. Fu catturata e uccisa. Il corpo non è mai stato ritrovato. I compagni avevano chiesto per lei la Medaglia d’oro.",
+  "biografia": "Figlia di un manovale, da ragazzina fece la bracciante, la domestica e la mondina. I compagni la ricordavano bruna, allegra, con gli occhi neri.",
   "nota": "La motivazione parla di una condanna e di un plotone d’esecuzione. Per l’Enciclopedia della Resistenza Piacentina luogo, circostanze e autori dell’uccisione restano sconosciuti. Usiamo il 10 marzo 1945, data della pergamena e della motivazione; altrove il catalogo dell’ANPI scrive 11 marzo.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3546,7 +3586,29 @@
    "anpi-decorate",
    "erp-macellari"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre giorni di pioggia",
+    "testo": [
+     "Alla fine dell’agosto 1944 era con la brigata “Caio” in Val d’Aveto. Un rastrellamento costrinse tutti a una marcia di tre giorni sotto la pioggia. Lei scese a controllare la strada, portò lo zaino di un ferito e lo sostenne nel cammino. All’arrivo gli altri si buttarono a terra. Lei accese il fuoco.",
+     "Si erano rifugiati sotto il monte Carmo. Da lì venne il suo nome di battaglia, Carma."
+    ]
+   },
+   {
+    "titolo": "Santo Stefano d’Aveto",
+    "testo": [
+     "Aiutava il medico Carlo Tagliani nell’infermeria, cucinava e faceva la staffetta. In autunno ci furono settimane tranquille e si ballava: tirava in pista anche i contadini più timidi. In dicembre portò un messaggio urgente camminando per ore nella neve alta e si congelò le ginocchia."
+    ]
+   },
+   {
+    "titolo": "La strada verso valle",
+    "testo": [
+     "Alla fine di dicembre un grande rastrellamento disperse la brigata. Lei partì verso valle, forse in cerca di medicine, forse per tornare dai suoi a Bobbio. Non ci arrivò. Fu catturata e uccisa. Il corpo non è mai stato ritrovato.",
+     "I compagni chiesero per lei la Medaglia d’oro. Dieci anni dopo arrivò quella d’argento."
+    ]
+   }
+  ]
  },
  {
   "id": "musu",
@@ -3612,7 +3674,7 @@
   "attiva": "Tarvisio",
   "formazione": "Centralino telefonico di Tarvisio",
   "sintesi": "Sostituiva la sorella al centralino la sera dell’8 settembre 1943. Restò al suo posto sotto l’attacco.",
-  "biografia": "A Tarvisio la caserma della Guardia alla frontiera non aveva una linea propria: per chiedere rinforzi dipendeva dal centralino pubblico, in municipio. Quando le SS attaccarono, Luigia Picech continuò a passare le chiamate. Fu ferita, impugnò la pistola di un caduto e sparò. I soldati si arresero il mattino del 9 settembre, finite le munizioni. Lei fu catturata; un amico di famiglia riuscì a farla fuggire. Ricevette la medaglia nel 1947, prima donna decorata della Resistenza secondo l’Associazione Partigiani Osoppo.",
+  "biografia": "La sera dell’8 settembre 1943 era al centralino pubblico di Tarvisio. Sostituiva la sorella Rosa.",
   "nota": "Non abbiamo trovato il giorno di nascita né la data di morte. La motivazione parla di una ferita al braccio, Vitamine vaganti di ferite alla testa e a un piede.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3624,7 +3686,27 @@
    "osoppo-tarvisio",
    "vv-picech"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il centralino",
+    "testo": [
+     "La caserma della Guardia alla frontiera non aveva una linea propria. Per chiedere rinforzi dipendeva da quel telefono, in municipio. Circa trecento soldati rifiutarono di arrendersi alle SS e nella notte cominciò l’attacco."
+    ]
+   },
+   {
+    "titolo": "Sei ore",
+    "testo": [
+     "Luigia Picech continuò a passare le chiamate tra i calcinacci dei muri colpiti. Fu ferita, impugnò la pistola di un caduto e sparò. I soldati si arresero il mattino del 9 settembre, finite le munizioni. I morti italiani furono ventinove."
+    ]
+   },
+   {
+    "titolo": "La fuga",
+    "testo": [
+     "Fu catturata. Un amico di famiglia riuscì a farla fuggire e lei evitò la deportazione. Ricevette la medaglia nel 1947. Secondo l’Associazione Partigiani Osoppo fu la prima donna decorata della Resistenza."
+    ]
+   }
+  ]
  },
  {
   "id": "gobetti",
@@ -7943,7 +8025,7 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "Studiava Ingegneria a Pisa; cadde sul fiume Magra tre giorni prima della Liberazione.",
-  "biografia": "Il padre Oscar era un geometra socialista. Nel settembre del 1944 lasciò gli studi, tornò dalla famiglia a Sarzana ed entrò in una brigata partigiana. Prima curò i feriti, poi chiese di andare in azione. La notte del 22 aprile 1945 quattordici partigiani partirono per avvisare il comando di Zeri dell’avanzata alleata: lì la radio non funzionava più. Al passaggio del Magra, vicino ad Aulla, una pattuglia tedesca in ritirata li sorprese. Lei fu colpita e il fiume la portò via. Nel maggio del 1947 l’Università di Pisa le diede la laurea in Ingegneria alla memoria.",
+  "biografia": "Il padre Oscar era un geometra socialista. La famiglia si era spostata dal Friuli alla Lunigiana. Lei studiava Ingegneria a Pisa.",
   "nota": "Il nome si trova anche come Lidia, il nome di battaglia anche come “Kyra”. Un giornale locale indica il 2 aprile 1945 come giorno della morte; ANPI e altre fonti il 22.",
   "fonti": [
    "anpi-decorate",
@@ -7951,7 +8033,28 @@
    "vi-lalli"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Kira",
+    "testo": [
+     "Nel settembre 1944 lasciò gli studi, raggiunse i suoi a Sarzana ed entrò nella brigata “Ugo Muccini”. Prima curò i feriti, poi chiese di andare in azione."
+    ]
+   },
+   {
+    "titolo": "Il fiume",
+    "testo": [
+     "La notte del 22 aprile 1945 quattordici partigiani partirono per avvisare il comando di Zeri dell’avanzata alleata: lì la radio non funzionava più. Lei si era offerta volontaria. Dovevano attraversare il Magra. Vicino ad Aulla li sorprese una pattuglia tedesca in ritirata. Fu colpita e la corrente la portò via.",
+     "Mancavano tre giorni alla Liberazione. È sepolta a Sarzana."
+    ]
+   },
+   {
+    "titolo": "La laurea",
+    "testo": [
+     "Il 9 maggio 1947 l’Università di Pisa le diede la laurea in Ingegneria alla memoria."
+    ]
+   }
+  ]
  },
  {
   "id": "galdieri",
@@ -8018,7 +8121,7 @@
    "Medaglia d’argento al valor militare"
   ],
   "sintesi": "Operaia, guidò le staffette di Marostica e fu catturata due volte.",
-  "biografia": "Veniva da una famiglia socialista. Nell’aprile del 1944 era a capo delle staffette della zona, poi fu ispettrice e vicecomandante della brigata. Arrestata alla fine di febbraio del 1945, fu torturata nel carcere di Thiene; dopo un mese scappò con l’aiuto di una guardia. Il 27 aprile i tedeschi la ripresero a Sandrigo e uccisero i tre compagni che erano con lei. La portarono con la ritirata verso il Brennero, come ostaggio, minacciando di fucilarla a ogni attacco. Fu liberata a Trento il 2 maggio. Nel 1989 raccontò tutto in un libro, “Tra cronaca e storia”.",
+  "biografia": "Veniva da una famiglia socialista di Marostica. Nell’aprile del 1944 era a capo delle staffette della zona, poi fu ispettrice e vicecomandante della brigata.",
   "nota": "Nelle fonti consultate non c’è una data di morte.",
   "fonti": [
    "anpi-decorate",
@@ -8026,7 +8129,33 @@
    "marostica-meneghin"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La via dei boschi",
+    "testo": [
+     "Teneva i collegamenti tra i gruppi dell’Alto Vicentino. Per evitare le pattuglie prendeva sentieri e mulattiere. Una volta passò la notte nascosta in un cespuglio di rovi."
+    ]
+   },
+   {
+    "titolo": "Thiene",
+    "testo": [
+     "Arrestata alla fine di febbraio del 1945, fu torturata in carcere insieme al parroco di Nove, don Luigi Panarotto. Dopo un mese scappò con l’aiuto di una guardia e ricominciò quasi subito."
+    ]
+   },
+   {
+    "titolo": "In ostaggio",
+    "testo": [
+     "Il 27 aprile i tedeschi la ripresero a Sandrigo e uccisero i tre compagni che erano con lei. La portarono con la ritirata verso il Brennero. A ogni attacco minacciavano di fucilarla. Lei lo chiamò “il mio balletto con la morte”. Fu liberata a Trento il 2 maggio."
+    ]
+   },
+   {
+    "titolo": "Milano",
+    "testo": [
+     "Ebbe il grado di capitano. Si trasferì a Milano, dove lavorò per il sindacato e per l’ANPI, e parlò molto nelle scuole. Nel 1989 raccontò tutto in un libro, “Tra cronaca e storia”."
+    ]
+   }
+  ]
  },
  {
   "id": "mazzeri",
@@ -39447,7 +39576,7 @@
   "formazione": "III Brigata Liguria",
   "battaglia": "Alice",
   "sintesi": "Fermò un camion tedesco e chiese al capitano di non fare del male ai soldati italiani che portava via.",
-  "biografia": "A sedici anni cominciò a cucire borse in una ditta di Pontedecimo e ne diresse poi il reparto pelletteria. Nel 1943 fermò in strada un camion che portava via soldati italiani prigionieri. Fu arrestata una prima volta per aver gridato “Vigliacchi!” a un posto di blocco. Collaborò con i Gruppi di difesa della donna e nel gennaio 1944 entrò nella III Brigata Liguria: raccoglieva viveri, fondi, vestiti e medicine. Dopo la strage della Benedicta aiutò a seppellire gli uccisi. Nell’agosto 1944 fu presa, picchiata e interrogata; non parlò. Fu fucilata a Campomorone con altri cinque arrestati. Una brigata di donne prese il suo nome.",
+  "biografia": "Tutti la chiamavano Alice. Scriveva poesie scherzose, cantava, fotografava e collezionava cartoline di artisti famosi. Li aspettava all’uscita dei teatri per farsele firmare.",
   "nota": "Il catalogo ANPI scrive in due punti 8 agosto 1945: è un errore, il Bollettino ufficiale dice 8 agosto 1944. L’opuscolo del Comune di Genova data la medaglia al 1989, ma fu concessa con decreto del 31 ottobre 1955.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39460,7 +39589,34 @@
    "part-noli-2",
    "bol-noli-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le borse",
+    "testo": [
+     "A sedici anni cominciò a cucire borse in una ditta di Pontedecimo. Era brava e diventò direttrice del reparto pelletteria."
+    ]
+   },
+   {
+    "titolo": "In mezzo alla strada",
+    "testo": [
+     "Nel 1943 fermò un camion tedesco che portava via dei soldati italiani. Si mise in mezzo alla strada, con i mitra puntati addosso, e parlò al capitano: “Mi prometta che non si farà del male ai nostri soldati”. L’ufficiale, stupito, promise.",
+     "Un’altra volta gridò “Vigliacchi!” a un posto di blocco e finì in caserma. Agli interrogatori rispose che la violenza era inutile, perché la guerra era quasi finita."
+    ]
+   },
+   {
+    "titolo": "Viveri e medicine",
+    "testo": [
+     "Lavorò con i Gruppi di difesa della donna. Nel gennaio 1944 entrò nella III Brigata Liguria: raccoglieva viveri, denaro, vestiti e medicine, con l’aiuto del farmacista Antonio Gavino. Dopo la strage della Benedicta aiutò a seppellire gli uccisi."
+    ]
+   },
+   {
+    "titolo": "Campomorone",
+    "testo": [
+     "Nell’agosto 1944 fu presa e picchiata. Non disse dove fossero i partigiani. L’8 agosto fu fucilata a Campomorone con altri cinque arrestati, tra cui Gavino. Una brigata di donne prese il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "pallavicini",
@@ -40447,7 +40603,7 @@
   "formazione": "Gruppo Tonetti",
   "battaglia": "Grazia Bini",
   "sintesi": "Crocerossina di guerra, lavorò per la Resistenza veneta con documenti falsi intestati a Grazia Bini.",
-  "biografia": "Di famiglia antifascista e iscritta al Partito socialista, fu crocerossina sulle navi ospedale e in Africa, dove gli inglesi la fecero prigioniera. Tornata a Venezia, entrò nel gruppo di Giovanni Tonetti. Fu arrestata e interrogata in Questura per ventiquattr’ore. Ricercata, lasciò la città con la sorella Biancaspina. Le due si spostarono tra Noale, Castelfranco, Vicenza, Recoaro e il Grappa, sulla traccia dei lanci alleati di armi e denaro. Raccontò di essere stata l’unica donna nel Comitato di liberazione veneto in Prefettura. Dopo la guerra fu delegata regionale dell’UDI, che a Venezia pubblicava il quindicinale “La donna italiana”, e consigliera dell’ospedale Giustinian.",
+  "biografia": "Crebbe a Ferrara. Il padre, liberale e antifascista, disse alle figlie di studiare bene i partiti prima di sceglierne uno. Lei si iscrisse al Partito socialista.",
   "nota": "L’Iveser e il catalogo ANPI la dicono nata nel 1906; il Bollettino ufficiale del 1951 la registra della classe 1914. Il catalogo parla di medaglia “alla memoria”, ma nel Bollettino la formula non c’è e lei morì nel 2004.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40459,7 +40615,29 @@
    "part-bellini",
    "bol-bellini-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La crocerossina",
+    "testo": [
+     "Allo scoppio della guerra fu imbarcata sulle navi ospedale, poi lavorò negli ospedali militari in Africa. Gli inglesi la fecero prigioniera con tutto l’ospedale. Tornò a Venezia malata. Intanto il padre aveva messo su una piccola stamperia clandestina."
+    ]
+   },
+   {
+    "titolo": "Ventiquattr’ore in Questura",
+    "testo": [
+     "Entrò nel gruppo di Giovanni Tonetti, che teneva le riunioni in casa sua. Fu arrestata e interrogata per ventiquattr’ore sotto una lampada. Ricercata, lasciò Venezia con la sorella Biancaspina e documenti falsi. Il padre decise di separarsi da loro: in tre, disse, erano un’esca.",
+     "Le due sorelle si spostarono tra Noale, Castelfranco, Vicenza, Recoaro e il Grappa. Seguivano i lanci alleati di armi e denaro. Biancaspina comandava un gruppo di ventinove uomini."
+    ]
+   },
+   {
+    "titolo": "Le donne in piazza",
+    "testo": [
+     "Nel 1946 il Partito socialista la mandò in Sicilia per la campagna elettorale. Ai comizi trovava soltanto uomini. Chiese dove fossero le donne e continuò a protestare finché non vennero anche loro.",
+     "Fu delegata regionale dell’Unione donne italiane e consigliera dell’ospedale Giustinian. Nel 1993 raccontò tutto in un’intervista insieme alla sorella."
+    ]
+   }
+  ]
  },
  {
   "id": "bracci-devoti",
@@ -40497,7 +40675,7 @@
   "formazione": "Battaglione Vittoria, 5ª Brigata, I Divisione Osoppo Friuli",
   "battaglia": "Zarasa",
   "sintesi": "Dattilografa e staffetta della Osoppo, fu catturata mentre assisteva un comandante ferito.",
-  "biografia": "Entrò nella Osoppo nell’estate del 1944 e fu caposquadra nel battaglione Vittoria, a Cimolais. Passò poi al comando di divisione in Val Tramontina, dove era dattilografa, staffetta e infermiera e organizzava i rifornimenti di viveri. Il 13 dicembre 1944 i cosacchi la presero sul Col di Luna mentre assisteva l’intendente Gino Mittoni, ferito. Negli interrogatori non rivelò nulla. L’11 gennaio 1945 partì da Udine su un carro bestiame per Ravensbrück; fu poi ad Abteroda e a Penig. Durante la marcia di evacuazione fuggì con altre prigioniere e si nascose in un cimitero. Il 27 ottobre 1945 era di nuovo a Udine.",
+  "biografia": "Era figlia di Emilio, partigiano della Osoppo. Nell’estate del 1944, a diciannove anni, entrò anche lei nella formazione.",
   "nota": "La fuga con il nascondiglio nel cimitero è nel catalogo ANPI; l’Associazione Partigiani Osoppo parla solo di fuga durante la marcia e di liberazione all’arrivo dei sovietici.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40509,7 +40687,27 @@
    "part-casati",
    "bol-casati-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Caposquadra",
+    "testo": [
+     "A Cimolais fu caposquadra nel battaglione Vittoria, un ruolo raro per una donna in quelle formazioni. Passò poi al comando di divisione in Val Tramontina: dattilografa, staffetta, infermiera, addetta ai viveri. Un compagno la ricordò come “quella brava ragazza che lavorava per noi ed era per noi una sorella”."
+    ]
+   },
+   {
+    "titolo": "Col di Luna",
+    "testo": [
+     "Il 13 dicembre 1944 i cosacchi la presero mentre assisteva l’intendente Gino Mittoni, ferito. Negli interrogatori non rivelò nulla."
+    ]
+   },
+   {
+    "titolo": "Con Rosa Cantoni",
+    "testo": [
+     "L’11 gennaio 1945 partì da Udine su un carro bestiame per Ravensbrück. Con lei c’era la partigiana garibaldina Rosa Cantoni. Restarono insieme fino alla fine e Rosa la sostenne nei momenti peggiori. Passarono per Abteroda e Penig. Fuggirono durante la marcia di evacuazione. Il 27 ottobre erano di nuovo a Udine."
+    ]
+   }
+  ]
  },
  {
   "id": "cristianelli",
@@ -44424,7 +44622,7 @@
   "attiva": "Padova",
   "formazione": "Brigata garibaldina “Sabatucci”",
   "sintesi": "Il 10 aprile 1944 chiamò allo sciopero le operaie della Viscosa di Padova, sotto l’occupazione tedesca.",
-  "biografia": "Era di famiglia antifascista e a quindici anni entrò alla Snia Viscosa di Padova. Si avvicinò al sindacato, organizzò scioperi e distribuì stampa clandestina. Il 10 aprile 1944 gridò “Fuori tutte!” e le operaie lasciarono il lavoro. Dieci giorni dopo fu arrestata. Negli interrogatori non tradì i compagni. Passò dal carcere di Venezia al campo di Bolzano, e in ottobre arrivò a Ravensbrück. Tornò a Padova alla fine di agosto del 1945 e trovò lavoro all’ospedale Busonera. Le furono riconosciuti il grado di sergente e la croce al merito di guerra.",
+  "biografia": "Era di famiglia antifascista. A quindici anni entrò alla Snia Viscosa di Padova.",
   "nota": "Le fonti lette non danno il luogo e le date di nascita e di morte.",
   "ruoli": [
    "Resistenza",
@@ -44437,7 +44635,27 @@
    "zonta-mattino"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "“Fuori tutte!”",
+    "testo": [
+     "Si avvicinò al sindacato, organizzò scioperi e distribuì stampa clandestina. Il 10 aprile 1944 gridò “Fuori tutte!” e le operaie lasciarono il lavoro. Scioperare voleva dire sfidare anche gli occupanti tedeschi. Dieci giorni dopo fu arrestata."
+    ]
+   },
+   {
+    "titolo": "Non avevo paura",
+    "testo": [
+     "Negli interrogatori non tradì i compagni. “Non avevo paura di rispondere”, disse poi. Passò dal carcere di Venezia al campo di Bolzano, e in ottobre arrivò a Ravensbrück. Del ritorno ricordava soprattutto l’affetto tra i sopravvissuti."
+    ]
+   },
+   {
+    "titolo": "Al lavoro",
+    "testo": [
+     "Era di nuovo a Padova alla fine di agosto del 1945 e trovò posto all’ospedale Busonera. Le furono riconosciuti il grado di sergente e la croce al merito di guerra."
+    ]
+   }
+  ]
  },
  {
   "id": "bietolini",
@@ -44590,7 +44808,7 @@
   "formazione": "Segreteria del Comitato di liberazione della Liguria",
   "battaglia": "Olga, Marika, Rossella",
   "sintesi": "Cambiò tre nomi di battaglia e portò ai partigiani le mappe delle mine nel porto di Genova.",
-  "biografia": "Nata a Sestri Ponente in una famiglia operaia, era studentessa quando entrò nella Resistenza. Cominciò dalla propaganda e dai Gruppi di difesa della donna. Passò poi alla segreteria clandestina del Comitato di liberazione ligure e tenne i contatti con gli altri comitati. Riuscì a consegnare ai partigiani le mappe delle mine tedesche nel porto. Dopo la guerra fu segretaria provinciale dell’Unione donne italiane. Nel 1952 andò a Perugia per il voto amministrativo. Quattro anni dopo fu eletta in Provincia, con l’assessorato all’istruzione. Insegnò per trent’anni. Con Giuliana Beltrami Gadola ha scritto “Volontarie della libertà”. Perugia le ha dato la cittadinanza onoraria nel giorno dei cento anni.",
+  "biografia": "È nata a Sestri Ponente in una famiglia operaia. Era studentessa quando entrò nella Resistenza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "ruoli": [
    "Resistenza",
@@ -44603,7 +44821,28 @@
    "alloisio-pt"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre nomi",
+    "testo": [
+     "La introdusse nella lotta clandestina Germano Jori. Il 13 luglio 1944 lei andò a incontrarlo a Sampierdarena e lo vide uccidere mentre scendeva dal tram. Le dissero di scegliersi un nome di battaglia, che neppure la famiglia doveva conoscere. Fu Olga, poi Marika, poi Rossella."
+    ]
+   },
+   {
+    "titolo": "Le mappe del porto",
+    "testo": [
+     "Dopo la propaganda e i Gruppi di difesa della donna passò alla segreteria clandestina del Comitato di liberazione ligure. Teneva i contatti con gli altri comitati, con magistrati, medici e professori. Riuscì a consegnare ai partigiani le mappe delle mine tedesche nel porto di Genova."
+    ]
+   },
+   {
+    "titolo": "Perugia",
+    "testo": [
+     "Nel dopoguerra fu segretaria provinciale dell’Unione donne italiane. Nel 1952 andò a Perugia per il voto amministrativo. Quattro anni dopo fu eletta in Provincia, con l’assessorato all’istruzione. Insegnò per trent’anni.",
+     "Con Giuliana Beltrami Gadola ha scritto “Volontarie della libertà”. È presidente onoraria dell’ANPI di Perugia. La città le ha dato la cittadinanza onoraria nel giorno dei cento anni."
+    ]
+   }
+  ]
  },
  {
   "id": "turziani",
