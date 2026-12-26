@@ -39303,7 +39303,7 @@
   "regione": "Piemonte",
   "attiva": "Verbano e Ossola",
   "sintesi": "Maestra di telaio a Pallanza, raggiunse in montagna il figlio partigiano e poi non rivelò nulla di lui.",
-  "biografia": "Lavorava come maestra di telaio alla Rhodiaceta di Pallanza. Quando il figlio Gianni salì in montagna con i partigiani di Superti, lo raggiunse e visse con loro. Sfinita, tornò a Suna, nella casa di via Gioberti. Lì i fascisti la presero per avere notizie sui partigiani. In carcere fu torturata e non diede informazioni. Il 27 giugno 1944 un autocarro portò lei e altri otto prigionieri in un prato presso Beura, dove furono fucilati. La medaglia, assegnata nel 2008, fu consegnata al figlio dal presidente Giorgio Napolitano.",
+  "biografia": "Rimase vedova giovane, con un figlio solo, Gianni. Era maestra di telaio alla Rhodiaceta di Pallanza. Il campione di ciclismo Alfredo Binda era suo cugino.",
   "nota": "Il catalogo ANPI la dice nata a Suna nel 1904; l’Atlante delle stragi a Trobaso il 24 ottobre 1900 (entrambi i luoghi sono oggi nel comune di Verbania). Il catalogo parla del carcere di Domodossola, l’Atlante di quello di Verbania. Il cognome del figlio è scritto Saffaglio o Soffaglio.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39314,7 +39314,27 @@
    "anpi-decorate",
    "part-binda"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In montagna con il figlio",
+    "testo": [
+     "Gianni, nato nel 1928, decise di unirsi ai partigiani di Dionigi Superti. Lei lo raggiunse e visse con loro. Seguì la colonna partigiana verso Finero. Sfinita, tornò a Suna, nella casa di via Gioberti."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "A Suna la conoscevano tutti. I fascisti si presentarono a casa sua per avere notizie sui partigiani. Fu portata a Villa Caramora, a Intra, e poi in carcere. La torturarono e non disse nulla."
+    ]
+   },
+   {
+    "titolo": "Beura",
+    "testo": [
+     "Il 27 giugno 1944 un autocarro la portò con altri otto prigionieri in un prato vicino a Beura. Furono fucilati. Gianni sopravvisse alla guerra. La medaglia, assegnata nel 2008, la ricevette lui dal presidente Giorgio Napolitano."
+    ]
+   }
+  ]
  },
  {
   "id": "salvadori",
@@ -39448,7 +39468,7 @@
   "formazione": "Brigata L. Manara",
   "battaglia": "Lisetta",
   "sintesi": "Laureata in fisica, tenne i collegamenti tra Verona e Roma e poi ebbe il comando di una brigata.",
-  "biografia": "Si laureò in fisica a Padova nel 1941. Dopo l’armistizio lavorò con il fratello Luciano ai primi gruppi partigiani veronesi: fu staffetta tra Verona e Roma e portò armi e munizioni. Arrestata nel novembre 1943, subì interrogatori e violenze per due mesi. Il 29 aprile 1945 il fratello, comandante della brigata Manara, fu ucciso e il comando passò a lei per alcune settimane. Fu l’unica donna nel Comitato di liberazione provinciale. Con la Democrazia Cristiana entrò nel Consiglio comunale di Verona nel 1951 e fu assessora dal 1956 al 1964. Insegnò matematica e dal 1969 fu preside.",
+  "biografia": "Tutti la chiamavano Lisetta. Veniva da una famiglia modesta, dove si respirava antifascismo. Nel dicembre 1941 prese la laurea in fisica a Padova.",
   "nota": "Per la motivazione della medaglia uscì dal carcere aiutata a fuggire, per le note del catalogo ANPI fu rilasciata il 23 dicembre 1943. Una ricerca citata dal blog Movimentando Cia Verona dice che portò le armi solo alla sfilata del 4 maggio 1945 e la indica insegnante di chimica.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39459,9 +39479,44 @@
    "anpi-decorate",
    "part-dal-cero",
    "bol-dal-cero-2",
-   "part-dal-cero-3"
+   "part-dal-cero-3",
+   "negrello",
+   "dal-cero-verona"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Con Luciano",
+    "testo": [
+     "Dopo l’8 settembre 1943 il fratello Luciano tornò da Roma per formare i primi gruppi partigiani nel Veronese. Lei teneva i collegamenti tra Verona e Roma. Portava vitto, vestiti e medicine ai prigionieri alleati e raccoglieva fondi. Fece arrivare armi e munizioni ai gruppi in montagna."
+    ]
+   },
+   {
+    "titolo": "Due mesi in carcere",
+    "testo": [
+     "Nel novembre 1943 i due fratelli furono arrestati. Lisetta passò due mesi tra interrogatori e violenze. Uscì il 23 dicembre e dovette lasciare Verona."
+    ]
+   },
+   {
+    "titolo": "Il comando",
+    "testo": [
+     "Luciano, con il nome di “Paolo”, guidava la brigata Manara. Fu ucciso il 29 aprile 1945. I partigiani scelsero lei per sostituirlo, e tenne il comando per alcune settimane. Il 7 maggio il Comitato di liberazione provinciale si riunì per decidere le nuove amministrazioni: su dodici componenti era l’unica donna."
+    ]
+   },
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Era iscritta alla Democrazia Cristiana dal 1944. Due anni dopo guidava il movimento femminile del partito a Verona e lo rappresentava nella commissione comunale per gli aiuti americani. Nel 1951 entrò in Consiglio comunale.",
+     "Fu assessora dal 1956 al 1964. Nel 1960 aveva l’anagrafe, lo stato civile, l’ufficio elettorale e le colonie per i bambini. Interveniva nelle riunioni di soli uomini, anche in contraddittorio."
+    ]
+   },
+   {
+    "titolo": "A scuola",
+    "testo": [
+     "Insegnò matematica e dal 1969 fu preside in diversi istituti. Nel 1978 fu nominata Grande Ufficiale della Repubblica. La prima biografia dedicata a lei, scritta da Giovanni Tosi, è uscita nel 2024."
+    ]
+   }
+  ]
  },
  {
   "id": "duce",
@@ -39831,7 +39886,7 @@
   "formazione": "1° Gruppo Divisioni Alpine, formazioni autonome del maggiore Mauri",
   "battaglia": "Bala, Bianca",
   "sintesi": "In bicicletta portò, sotto il cappotto, la bandiera destinata ai partigiani del Nord.",
-  "biografia": "Figlia di un mugnaio, abitava a Cuneo. Dopo l’8 settembre 1943 partecipò all’organizzazione della Resistenza nel Cuneese con Renato Testori, sottotenente degli alpini. Diventò ufficiale di collegamento tra il Comitato di liberazione piemontese e le formazioni autonome del maggiore Mauri: faceva la spola con Torino per consegnare armi e documenti segreti. Dall’estate del 1944 tenne i contatti con la missione alleata del maggiore Temple, poi con quella del colonnello Stevens. Nel dopoguerra fece parte del consiglio dell’Associazione volontari della libertà e del comitato direttivo dell’Istituto storico della Resistenza di Torino, al quale donò carte sulle formazioni Mauri.",
+  "biografia": "Figlia di un mugnaio di Castelletto Stura, crebbe in una famiglia liberale e antifascista. Durante la guerra abitava a Cuneo.",
   "nota": "Morì a Torino il 23 ottobre 2015 secondo l’Istoreto, il 26 secondo il catalogo ANPI. La Stampa annunciò i funerali il 26. L’episodio della bandiera è nel catalogo ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39844,7 +39899,36 @@
    "part-boetto-testori-2",
    "part-boetto-testori-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Avanti e indietro da Torino",
+    "testo": [
+     "Dopo l’8 settembre 1943 aiutò a organizzare la Resistenza nel Cuneese, con il fidanzato Renato Testori, sottotenente degli alpini. Diventò ufficiale di collegamento tra il Comitato di liberazione piemontese e le formazioni autonome del maggiore Mauri. Usava i nomi di “Bianca” e “Bala” e portava armi e documenti segreti."
+    ]
+   },
+   {
+    "titolo": "La bandiera",
+    "testo": [
+     "Il governo italiano mandò una bandiera ai partigiani del Nord. La portò lei, in bicicletta, nascosta sotto il cappotto. Le SS la cercavano, ma non smise."
+    ]
+   },
+   {
+    "titolo": "Le missioni alleate",
+    "testo": [
+     "Dall’estate del 1944 tenne i contatti con la missione del maggiore Temple. In novembre ripiegò con i partigiani verso la Valle Belbo. Lo stesso mese Temple morì e lei passò a lavorare con il colonnello Stevens. Dal luglio 1944 era ispettore superiore. “Non sono una signora, sono un ufficiale superiore!”, disse una volta."
+    ]
+   },
+   {
+    "titolo": "Le carte",
+    "testo": [
+     "Sposò Renato un mese dopo la fine della guerra ed ebbero due figlie. Fece parte del consiglio dell’Associazione volontari della libertà e del comitato direttivo dell’Istituto storico della Resistenza di Torino. All’Istituto i due donarono le loro carte sulle formazioni di Mauri."
+    ]
+   }
+  ],
+  "letture": [
+   "Bruna Bertolo e Ornella Testori, “L’ufficiale in bicicletta. Storia partigiana di Lucia Boetto Testori”, Neos, 2023."
+  ]
  },
  {
   "id": "cardon",
@@ -39857,7 +39941,7 @@
   "attiva": "Val Pellice",
   "formazione": "Brigata Val Pellice, V Divisione alpina Giustizia e Libertà",
   "sintesi": "Portava un ordine ai partigiani dell’alta valle quando la colonna nemica in ritirata la fermò.",
-  "biografia": "Fu staffetta e portaordini in Val Pellice dal dicembre 1944, con la V Divisione alpina di Giustizia e Libertà. Il 26 aprile 1945 si offrì di portare un messaggio ai partigiani dell’alta valle al posto di un compagno: pensava che una donna avrebbe destato meno sospetti. La intercettò una colonna di tedeschi e fascisti che scendeva da Bobbio Pellice. La costrinsero a camminare in mezzo a loro come scudo umano. A Rio Cros i partigiani attaccarono la colonna e Jenny Cardon fu uccisa nello scontro. Aveva ventotto anni. Nello stesso giorno a Torre Pellice morirono tre civili. Il paese le ha dedicato una via.",
+  "biografia": "Era di famiglia valdese e antifascista. Nel 1943 sposò Luigi Peyronel, sergente maggiore degli alpini. Dal dicembre 1944 fu staffetta e portaordini in Val Pellice.",
   "nota": "Nella scheda anagrafica del catalogo ANPI la morte è al 23 aprile 1945 e la motivazione porta l’anno 1944; la biografia dello stesso catalogo, il Bollettino e l’Atlante delle stragi danno il 26 aprile 1945. Dol’s Magazine cita una proposta di medaglia che racconta i fatti in modo diverso: sarebbe stata lei a frapporsi ai nemici in fuga. Nel Bollettino figura con il cognome da sposata, Peyronel.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39870,7 +39954,22 @@
    "bol-cardon-2",
    "part-cardon-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al posto di un compagno",
+    "testo": [
+     "Il 26 aprile 1945 bisognava portare un messaggio ai partigiani dell’alta valle. Si offrì lei: una donna, pensava, avrebbe destato meno sospetti."
+    ]
+   },
+   {
+    "titolo": "La maglia a righe",
+    "testo": [
+     "Una colonna di tedeschi e fascisti in ritirata scendeva da Bobbio Pellice e la fermò. La fecero camminare in mezzo a loro, come scudo umano. La obbligarono a togliersi il soprabito, perché si vedesse bene la sua maglia a righe. A Rio Cros i partigiani attaccarono la colonna e Jenny Cardon morì nello scontro. Aveva ventotto anni.",
+     "Nello stesso giorno a Torre Pellice furono uccisi tre civili. Il paese le ha dedicato una via."
+    ]
+   }
+  ]
  },
  {
   "id": "cipparoli",
@@ -39909,7 +40008,7 @@
   "formazione": "11ª Divisione Garibaldi, 104ª Brigata “Carlo Fissore”",
   "battaglia": "Maria",
   "sintesi": "Dall’ufficio postale di Stroppo intercettava le comunicazioni tedesche e avvertiva i partigiani.",
-  "biografia": "Era la ricevitrice postale di Stroppo, in Val Maira. Dall’aprile del 1944, quando i partigiani occuparono la valle, usò il suo posto per segnalare i movimenti dei nemici. Aiutava i giovani telefonisti partigiani e trasmetteva di persona le notizie ai comandi. Il 25 agosto 1944, giorno in cui compiva 68 anni, i tedeschi attaccarono la valle in forze. Per quattro giorni e quattro notti restò all’ufficio a comunicare la loro avanzata, e le formazioni poterono ripiegare. Le consigliarono di andarsene e rifiutò. Fu sorpresa al lavoro e uccisa il 28 agosto, dopo un giudizio sommario. Il 25 aprile 2025 il paese l’ha ricordata a Paschero di Stroppo.",
+  "biografia": "Aveva quasi settant’anni ed era la ricevitrice postale di Stroppo, in Val Maira. In paese era “la Tota d’la Posta”, la signorina della posta.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -39921,7 +40020,28 @@
    "part-dao-2",
    "bol-dao-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le linee della valle",
+    "testo": [
+     "Nell’aprile del 1944 i partigiani occuparono la valle. Lei si mise a segnalare i movimenti dei nemici. Aiutava i giovani telefonisti e passava di persona le notizie ai comandanti. Le comunicazioni, prima malsicure, diventarono stabili. A chi la avvertiva del pericolo rispose: “per me voi ragazzi siete tutti miei figli”. Due nipoti erano partigiani."
+    ]
+   },
+   {
+    "titolo": "Quattro giorni e quattro notti",
+    "testo": [
+     "Il 25 agosto 1944, giorno del suo compleanno, i tedeschi attaccarono la valle per raggiungere il confine. Lei intercettava le loro comunicazioni e avvisava i partigiani. Andò avanti per quattro giorni e quattro notti, e le formazioni poterono ripiegare.",
+     "Le dissero di mettersi in salvo. “Io qui rimango”, rispose. I tedeschi la trovarono al lavoro. Fu condannata a morte dopo un giudizio sommario e uccisa il 28 agosto, nella zona delle Fornaci."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Le sue parole sono nella relazione del comandante della brigata, Stefano Revelli. Il 25 aprile 2025 il paese l’ha ricordata a Paschero di Stroppo con canti popolari e azioni sceniche."
+    ]
+   }
+  ]
  },
  {
   "id": "ferrato-bellero",
@@ -40201,7 +40321,7 @@
   "formazione": "1ª Divisione Giustizia e Libertà",
   "battaglia": "Anita",
   "sintesi": "Sarta, portò esplosivo e informazioni tra Cuneo e i partigiani in montagna.",
-  "biografia": "Faceva la sarta e abitava a Cuneo. Dopo l’8 settembre 1943 seguì in montagna il fratello Carlo e aderì alle formazioni di Giustizia e Libertà. Come staffetta collegò la pianura, la città e la montagna: portava informazioni, indumenti, cibo e anche esplosivo, prima verso Boves, poi in Valle Stura e in Valle Grana. Catturata dall’Ufficio politico investigativo di Cuneo, fu torturata e non parlò. Condannata a morte, si salvò grazie a uno scambio di prigionieri. Il 28 aprile 1945 era nei combattimenti per liberare Cuneo, in cui il fratello morì. Nel dopoguerra testimoniò nel processo per l’uccisione di Duccio Galimberti.",
+  "biografia": "Faceva la sarta e abitava a Cuneo. Dopo l’8 settembre 1943 seguì in montagna il fratello Carlo e aderì alle formazioni di Giustizia e Libertà. Come staffetta collegò la pianura, la città e la montagna: portava informazioni, indumenti, cibo e anche esplosivo, prima verso Boves, poi in Valle Stura e in Valle Grana. Catturata dall’Ufficio politico investigativo di Cuneo, fu torturata e non parlò. Condannata a morte, si salvò grazie a uno scambio di prigionieri. Il 28 aprile 1945 era nei combattimenti per liberare Cuneo, in cui il fratello morì. Nel dopoguerra testimoniò nel processo per l’uccisione di Duccio Galimberti. Nel 2024 la CGIL di Cuneo ha deciso di intitolare a lei e a Margherita Barale la nuova sezione dell’ANPI ospitata nella sua sede.",
   "nota": "Il catalogo ANPI dice la medaglia “alla memoria”, ma il Bollettino del 1971 non lo scrive e lei morì nel 2008.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40299,7 +40419,7 @@
   "formazione": "79ª Brigata Garibaldi, poi 10ª Divisione Garibaldi",
   "battaglia": "Porta Pia Vanda",
   "sintesi": "Dopo la fucilazione del marito tornò nel Monferrato e continuò a combattere.",
-  "biografia": "Casalinga, dopo l’8 settembre 1943 fornì armi ai partigiani insieme al marito Pietro Pagliolico, falegname e comandante di una formazione. Tra novembre e dicembre fu incarcerata per una settimana. Nel gennaio 1944 Pagliolico passò nell’alto Varesotto. Fu preso in casa a Cugliate e fucilato l’8 marzo. Lei cambiò zona e fece la staffetta. Tornata nel Monferrato, combatté nella 79ª Brigata Garibaldi. Nel settembre 1944 fu ferita a una gamba, ma rimase sul posto con i compagni. L’8 gennaio 1946 prese la parola davanti alla Corte d’assise nel processo per l’uccisione del marito.",
+  "biografia": "Casalinga di Casale Popolo, nel Monferrato. Con il marito Pietro Pagliolico, falegname, fornì armi ai partigiani fin dal settembre 1943.",
   "nota": "Nacque a Casale Popolo, frazione di Casale Monferrato. La motivazione della medaglia dice il marito ucciso dai tedeschi. L’Atlante delle stragi e il catalogo ANPI attribuiscono la fucilazione alla Guardia nazionale repubblicana. Le fonti che abbiamo letto non dicono quando morì.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40311,7 +40431,33 @@
    "bol-coppa",
    "part-coppa-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Porta Pia Vanda",
+    "testo": [
+     "Era il suo nome di battaglia. Il 28 novembre 1943 fu incarcerata e restò dentro una settimana. Pietro comandava un gruppo in Valle d’Aosta, decimato a dicembre da un rastrellamento. In gennaio il Comitato di liberazione di Casale lo mandò nell’alto Varesotto."
+    ]
+   },
+   {
+    "titolo": "Cugliate",
+    "testo": [
+     "La sera del 7 marzo 1944 la Guardia nazionale repubblicana lo cercò in casa, a Cugliate. Pietro salì sul tetto e fu preso. Lo fucilarono il giorno dopo, vicino al cimitero. Maddalena cambiò zona e continuò a fare la staffetta."
+    ]
+   },
+   {
+    "titolo": "Di nuovo a casa",
+    "testo": [
+     "Tornata nel Monferrato, combatté con la 79ª Brigata Garibaldi. Nel settembre 1944 fu ferita alla gamba destra. Rimase sul posto a incoraggiare i compagni."
+    ]
+   },
+   {
+    "titolo": "In aula",
+    "testo": [
+     "L’8 gennaio 1946 prese la parola davanti alla Corte d’assise di Varese, al processo per la morte del marito. Piangeva. “Mio marito è morto con il nome dell’Italia sulle labbra”, disse. Ogni 8 marzo Cugliate Fabiasco ricorda Pietro, e gli ha dedicato una via."
+    ]
+   }
+  ]
  },
  {
   "id": "frazzoni",
@@ -40576,7 +40722,7 @@
   "formazione": "Brigata Martiri di Val Leogra, Divisione Garemi",
   "battaglia": "Mimì",
   "sintesi": "Dopo cinque giorni senza cibo uscì dal nascondiglio a cercare viveri per i partigiani braccati.",
-  "biografia": "Dal 1º gennaio 1944 fu portaordini e infermiera nella brigata Martiri di Val Leogra. Nell’agosto di quell’anno, durante un rastrellamento tedesco nella zona di Posina, restò nascosta con un gruppo di compagni in un luogo disabitato. Al quinto giorno di digiuno si offrì di andare in cerca di cibo nella zona occupata, e lo trovò nonostante le raffiche di mitra. In quel periodo curò anche “Fracassa”, l’unico partigiano scampato alla fucilazione di Malga Zonta. Lo assisteva di notte. Di giorno scendeva in paese per i viveri, con i vestiti da donna infilati sopra quelli da partigiana, come raccontò il compagno Antonio Orfeo Vangelista.",
+  "biografia": "A ventun anni entrò nella brigata Martiri di Val Leogra. Era il 1º gennaio 1944. Portava ordini e curava i feriti, con il nome di “Mimì”.",
   "nota": "Nessuna delle fonti lette dà la data di morte. L’assistenza a “Fracassa” è riportata solo dal catalogo ANPI, che cita la testimonianza di Vangelista.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40588,7 +40734,28 @@
    "part-dalla-ca",
    "bol-dalla-ca-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Cinque giorni senza cibo",
+    "testo": [
+     "Nell’agosto del 1944 i tedeschi rastrellarono la zona di Posina. Mimì restò nascosta con un gruppo di compagni in un luogo disabitato. Dopo cinque giorni di digiuno si offrì di andare a cercare da mangiare tra i nemici. Trovò il cibo e tornò, sotto le raffiche di mitra."
+    ]
+   },
+   {
+    "titolo": "Fracassa",
+    "testo": [
+     "All’alba del 12 agosto i tedeschi avevano circondato Malga Zonta, dove si era sistemato un gruppo di partigiani. Dopo ore di combattimento fucilarono chi si era arreso. Bruno Zambon, “Fracassa”, fu creduto morto e si salvò, con una grave ferita al volto. Mimì lo assisteva di notte.",
+     "Di giorno scendeva in paese a chiedere viveri e andava in perlustrazione da sola. Teneva gli abiti da donna infilati sopra quelli da partigiana. Lo raccontò il compagno Antonio Orfeo Vangelista: “Credo che in quel periodo la coraggiosa partigiana non abbia chiuso occhio un istante”."
+    ]
+   },
+   {
+    "titolo": "Guglielmo",
+    "testo": [
+     "Finita la guerra sposò Elio Busetto, detto “Guglielmo”, che era stato capo di stato maggiore della divisione Garemi."
+    ]
+   }
+  ]
  },
  {
   "id": "bellini",
@@ -40817,7 +40984,7 @@
   "attiva": "Zona di Genova e Val Trebbia",
   "battaglia": "Maruscenka",
   "sintesi": "Toscana, assistette i feriti nei combattimenti della Val Trebbia.",
-  "biografia": "Nata nel Valdarno, operò lontano da casa, nella zona di Genova. Aderì al movimento partigiano fin dal settembre del 1943 e vi rimase fino all’aprile del 1945. Il suo territorio era quello della VI Zona operativa, tra la valle dell’Orba e la valle dell’Aveto. Nei combattimenti della Val Trebbia portò assistenza ai feriti. Ebbe anche compiti informativi e concluse missioni difficili. Il Bollettino della Difesa, che nel 1951 pubblicò la motivazione della medaglia, la qualifica come partigiana combattente.",
+  "biografia": "Nata nel Valdarno, operò lontano da casa, nella zona di Genova. Aderì al movimento partigiano fin dal settembre del 1943 e vi rimase fino all’aprile del 1945. Il suo territorio era quello della VI Zona operativa, tra la valle dell’Orba e la valle dell’Aveto. Nei combattimenti della Val Trebbia portò assistenza ai feriti. Ebbe anche compiti informativi e concluse missioni difficili. Il Bollettino della Difesa, che nel 1951 pubblicò la motivazione della medaglia, la qualifica come partigiana combattente. In montagna conobbe Emilio Roncaglio, “Lesta”, vicecomandante della brigata “Berto”. Si sposarono con rito civile davanti ai compagni, che li salutarono con le armi.",
   "nota": "Nessuna fonte letta indica la formazione, il mestiere o la data di morte. Una scheda della Provincia di Arezzo esiste, ma il sito ha rifiutato l’accesso.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40842,7 +41009,7 @@
   "formazione": "2ª Osoppo Friuli, poi Brigata Miglioranza",
   "battaglia": "Giustina",
   "sintesi": "Nascose una radio trasmittente sotto le assi del pavimento di casa, a Udine.",
-  "biografia": "Nel settembre del 1943 assisteva alla stazione di Udine i soldati deportati in Germania. Con i pacchi di viveri passava anche lime per segare i sigilli dei vagoni. Grazie al tedesco riuscì a far scendere quattro prigionieri. Nella Osoppo si occupò di controspionaggio e di carte d’identità false. Il 15 giugno 1944 accolse in casa “Nando”, radiotelegrafista di una missione italo-alleata, e nascose l’apparecchio. In seguito cifrò e decifrò messaggi. All’inizio del 1945 fu arrestata a Trieste e tenuta dieci giorni sotto sorveglianza. Nell’insurrezione presidiò il Forno municipale di Udine. Nel 1946 fece propaganda per la monarchia; nel 1957 pubblicò un libro su Maria Adelaide di Savoia.",
+  "biografia": "Era una marchesa. Il padre, patriota triestino, aveva partecipato alle campagne garibaldine. Lei sposò il generale Massone.",
   "nota": "Il catalogo ANPI parla di dieci giorni nel carcere del Coroneo, nel febbraio 1945. Nel diario citato da Picotti lei racconta invece di essere stata chiusa in casa dei parenti, sorvegliata da tre poliziotti. La scansione del Bollettino indicata dal catalogo riguarda un’altra decorata.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -40854,7 +41021,42 @@
    "part-muratti",
    "part-muratti-2"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le lime nei pacchi",
+    "testo": [
+     "Nel settembre 1943, volontaria della Croce Rossa, andava alla stazione di Udine. Sui carri bestiame c’erano i soldati italiani diretti in Germania. Nei pacchi di viveri nascondeva lime per segare i sigilli dei vagoni. Parlava tedesco e riuscì a far scendere quattro prigionieri."
+    ]
+   },
+   {
+    "titolo": "Giustina",
+    "testo": [
+     "Entrò nella Osoppo con il nome di “Giustina”. Si occupò di controspionaggio e di carte d’identità false. Con Cecilia Deganutti ebbe l’incarico di allestire piccoli ospedali per i partigiani."
+    ]
+   },
+   {
+    "titolo": "La radio sotto il pavimento",
+    "testo": [
+     "Il 15 giugno 1944 accolse in casa Alvaro Fabbrucci, detto “Nando”, radiotelegrafista di una missione segreta italo-alleata. Tolsero alcune assi del pavimento e nascosero lì l’apparecchio. In seguito fu lei a cifrare e decifrare i messaggi."
+    ]
+   },
+   {
+    "titolo": "Trieste e Udine",
+    "testo": [
+     "All’inizio del 1945 fu arrestata a Trieste, dove cercava contatti con la Resistenza. Rilasciata dopo dieci giorni, tornò a Udine ed entrò nella brigata Miglioranza. Nell’insurrezione presidiò il Forno municipale, a cinquantasei anni."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Nel 1946 fece propaganda per la monarchia al referendum. Studiò poi la storia dei Savoia e nel 1957 pubblicò un volume su Maria Adelaide, regina di Sardegna. Due anni più tardi uscirono i frammenti del suo diario partigiano."
+    ]
+   }
+  ],
+  "letture": [
+   "Lucilla Massone Muratti, “Giustina. Frammenti del diario di una partigiana”, Pellegrini, Udine 1959."
+  ]
  },
  {
   "id": "paganelli",
@@ -41431,7 +41633,7 @@
   "attiva": "Aosta e Trois-Villes di Quart",
   "formazione": "13° gruppo “Émile Chanoux”, poi SAP “Giorgio Elter”",
   "sintesi": "Impiegata nella caserma Testafochi di Aosta, passava notizie e munizioni ai partigiani.",
-  "biografia": "Aderì al 13° gruppo “Émile Chanoux”, che operava a Trois-Villes, sopra Quart. Dalla caserma Testafochi, dove lavorava come impiegata civile, faceva arrivare al comando informazioni, medicinali, armi e munizioni. Fu arrestata il 29 agosto 1944 e portata nelle carceri di Aosta, poi alle Nuove di Torino. Liberata, riparò nell’Astigiano. Nel gennaio 1945 tornò ad Aosta e lavorò con la SAP “Giorgio Elter” fino al 28 aprile. Fu impiegata all’assistenza post-bellica fino al 1954. Dal 1955 tenne la segreteria regionale dell’ANPI, seguendo le pratiche dei partigiani e la posa di cippi e lapidi.",
+  "biografia": "Era nata nell’Astigiano. A vent’anni entrò nel 13° gruppo “Émile Chanoux”, che operava a Trois-Villes, sulla collina sopra Quart.",
   "nota": "La Regione scrive “Mortafia (AT)”: si tratta con ogni probabilità di Montafia. Le fonti dell’Istituto storico confermano solo la detenzione ad Aosta e la presenza nel consiglio direttivo. Il volume del 2024 la ricorda come scomparsa, ma la data di morte non è stata trovata.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -41442,9 +41644,37 @@
   "fonti": [
    "part-cisero-dati",
    "part-cisero-dati-2",
-   "part-cisero-dati-3"
+   "part-cisero-dati-3",
+   "cisero-sezione"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dentro la caserma",
+    "testo": [
+     "Lavorava come impiegata civile alla caserma Testafochi di Aosta. Da lì faceva arrivare ai partigiani informazioni, medicinali, armi e munizioni. Curava di persona i collegamenti con Trois-Villes."
+    ]
+   },
+   {
+    "titolo": "Davanti al plotone",
+    "testo": [
+     "Il 29 agosto 1944 la polizia nazista la arrestò. La sospettavano anche di aiutare i soldati che volevano disertare e salire in montagna. Fu rinchiusa ad Aosta, nella Torre dei Balivi, dove in quei giorni c’era anche Ida Désandré. Per alcune ore la tennero davanti a un plotone di esecuzione. Non parlò.",
+     "In settembre la trasferirono alle Nuove di Torino. Era destinata alla deportazione in Germania, ma fu liberata e si rifugiò dalla famiglia."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Nel gennaio 1945 tornò ad Aosta. Uomini della Resistenza infiltrati nella Questura avevano fatto sparire il suo fascicolo. Erano pronti a farla entrare negli uffici della Repubblica sociale, come informatrice. Accettò e lavorò in città con la SAP “Giorgio Elter”, fino al 28 aprile."
+    ]
+   },
+   {
+    "titolo": "La segreteria",
+    "testo": [
+     "Aiutò a ricostruire i villaggi di Trois-Villes, saccheggiati e incendiati nell’agosto 1944. Fino al 1954 lavorò all’assistenza post-bellica. L’anno dopo prese in mano la segreteria valdostana dell’ANPI e la tenne per oltre cinquant’anni. Seguiva le pratiche dei partigiani e la posa di cippi e lapidi. Una sezione dell’associazione porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "desandre",
@@ -44670,7 +44900,7 @@
   "formazione": "Brigate Garibaldi del Veneto",
   "battaglia": "Rosa",
   "sintesi": "Tre arresti, sette anni fra confino e internamento. Tornata libera, ricominciò nel Veneto occupato.",
-  "biografia": "Ragioniera, comunista, si trasferì a Roma nei primi anni Venti. La polizia l’arrestò nel 1929, nel 1933 e nel 1935, per i contatti con la rete clandestina del partito. Nel gennaio 1936 fu mandata al confino a Ponza, e due anni dopo a Ventotene. Finita la pena la trattennero come internata: uscì solo il 28 agosto 1943. Raggiunse nel Nord il fratello Antonio, ispettore delle brigate Garibaldi. Da Cadoneghe e da Vicenza indirizzava i partigiani ai comandi, in pianura e in montagna. Antonio fu ucciso a Malga Campetto il 3 luglio 1944.",
+  "biografia": "Ragioniera, si trasferì da Perugia a Roma nei primi anni Venti. Aveva una figlia, Luigia, nata nel 1922. Militava nel Partito comunista, come il fratello Antonio.",
   "nota": "Per la morte seguiamo il dizionario dell’ISUC, che indica Roma, 19 febbraio 1977. Il volume del Centro studi Luccini riporta il 1999.",
   "ruoli": [
    "Resistenza",
@@ -44681,7 +44911,29 @@
    "negrello"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre arresti",
+    "testo": [
+     "La arrestarono una prima volta il 24 settembre 1929. Con il fratello era accusata di aver aiutato Zaira Bellachioma, moglie del dirigente comunista Armando Fedeli, che voleva passare in Francia. Il Tribunale speciale li prosciolse per mancanza di prove, ma lei restò in carcere fino a gennaio.",
+     "Nel novembre 1933 finì a Regina Coeli insieme ad Antonio, per i contatti con il gruppo di Adele Bei. Uscì a marzo, di nuovo senza condanna. Il terzo arresto fu nel dicembre 1935."
+    ]
+   },
+   {
+    "titolo": "Le isole",
+    "testo": [
+     "Nel gennaio 1936 la mandarono al confino a Ponza per cinque anni, poi a Ventotene. L’economista Pietro Grifone la ricordava mentre copiava a mano il giornale clandestino dei confinati. Alla fine della pena la polizia la giudicò ancora pericolosa e la trattenne. Tornò libera il 28 agosto 1943."
+    ]
+   },
+   {
+    "titolo": "Con Antonio nel Veneto",
+    "testo": [
+     "Antonio era ispettore delle brigate Garibaldi. Anna lo seguì tra il Friuli e il Veneto, con il nome di “Rosa”. Visse a Vicenza e a Cadoneghe, dove alcune famiglie aprivano la casa ai partigiani. Da lì li indirizzava ai comandi, in pianura e in montagna.",
+     "Il 3 luglio 1944 Antonio fu ucciso a Malga Campetto con altri sei compagni. Dopo la guerra lei visse a Roma e per un periodo a Terni."
+    ]
+   }
+  ]
  },
  {
   "id": "maretici",
