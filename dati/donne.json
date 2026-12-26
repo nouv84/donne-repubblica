@@ -3072,7 +3072,7 @@
   "formazione": "SAP Ravenna, poi 28ª Brigata Garibaldi “Mario Gordini”",
   "battaglia": "Piera",
   "sintesi": "Figlia di un mezzadro, organizzò gli scioperi delle mondine e poi una rete di staffette.",
-  "biografia": "Era una di otto figli. Entrò nelle Squadre di azione patriottica dopo l’8 settembre 1943, con il fidanzato Terzo Lori. Insieme ad altre donne mise in piedi i collegamenti per i partigiani di Arrigo Boldrini, “Bulow”, e istruì un gruppo di giovani staffette. Lori fu ucciso nell’aprile del 1944. Lei continuò. All’inizio del 1945 passò alla 28ª Brigata Garibaldi, aggregata al Gruppo di combattimento “Cremona”, e vi rimase fino alla Liberazione. A Savarna, frazione di Ravenna, la scuola primaria porta il suo nome.",
+  "biografia": "Era una di otto figli di un mezzadro. In casa, raccontava il fratello Lino, comandavano la madre e lei.",
   "nota": "La data esatta della morte compare soltanto nel catalogo dell’ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3082,9 +3082,32 @@
   "fonti": [
    "anpi-decorate",
    "anpi-bartolotti",
-   "carlino-bartolotti"
+   "carlino-bartolotti",
+   "ravenna-bedeschi",
+   "istoricora-lino"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Una settimana di sciopero",
+    "testo": [
+     "Lavorava il tabacco sulle terre del conte Rasponi. Nel 1942 fu tra le donne che si fermarono per avere una paga migliore. Lo sciopero durò una settimana. Organizzò anche le mondine. Aveva letto poco, diceva Lino, ma aveva un istinto di giustizia."
+    ]
+   },
+   {
+    "titolo": "Piera",
+    "testo": [
+     "Dopo l’8 settembre 1943 entrò nelle Squadre di azione patriottica, come il fidanzato Terzo Lori. Lui fu ucciso nell’aprile del 1944. Lei continuò con il nome di “Piera”: portava armi e organizzava i viveri per il distaccamento degli Spinaroni, che si chiamava come lui.",
+     "Istruì un gruppo di giovani staffette. All’inizio del 1945 passò alla 28ª Brigata Garibaldi e vi rimase fino alla Liberazione. Anche le cinque sorelle e i fratelli Lino e Lorenzo furono nella Resistenza."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Si sposò ed ebbe una bottega e un ristorante a Marina di Ravenna. A Savarna, frazione di Ravenna, la scuola primaria porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "becchi",
@@ -3151,8 +3174,8 @@
   "formazione": "GAP, poi Brigata SAP “Rizzolio”",
   "battaglia": "Sonia",
   "sintesi": "Arrestata mentre raccoglieva soldi per le medicine dei partigiani, non fece nomi.",
-  "biografia": "Dopo l’8 settembre 1943 entrò nei Gruppi di azione patriottica di Genova, poi nel distaccamento femminile “Alice Noli”. Si occupava di propaganda e sabotaggio: una volta, in piazza Manin, manomise un cavo ad alta tensione. Nel giugno del 1944 le Brigate nere la presero con Angela Michelini e Maria Paleari. Le interrogarono per giorni e poi dovettero lasciarle andare, perché non c’erano prove. Savina si trasferì nel Ponente e nell’aprile del 1945 partecipò alla liberazione di Imperia.",
-  "nota": "Gli interrogatori durarono cinque giorni secondo l’articolo di Fivedabliu, scritto dalla nipote; il catalogo dell’ANPI parla di otto giorni di reclusione. Le date di nascita e di morte vengono solo dal catalogo.",
+  "biografia": "Aveva quasi diciannove anni quando arrivò l’armistizio. A Cornigliano entrò subito nella Resistenza e scelse il nome “Sonia”.",
+  "nota": "Gli interrogatori durarono cinque giorni secondo l’articolo di Fivedabliu, scritto dalla nipote; il catalogo dell’ANPI parla di otto giorni di reclusione. Nell’aprile del 1945 era a Imperia secondo le altre fonti; l’opuscolo del Comune di Genova parla della liberazione di Genova.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -3160,9 +3183,36 @@
   ],
   "fonti": [
    "anpi-decorate",
-   "fivedabliu-bozzano"
+   "fivedabliu-bozzano",
+   "part-noli"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il cavo di piazza Manin",
+    "testo": [
+     "Prima fu nei Gruppi di azione patriottica di Genova, poi nel distaccamento femminile “Alice Noli”. Si occupava di propaganda e sabotaggio. In piazza Manin manomise un cavo dell’alta tensione."
+    ]
+   },
+   {
+    "titolo": "Giacinto",
+    "testo": [
+     "I fascisti portarono il suo compagno Giacinto Rizzolio in giro per Cornigliano: volevano arrestare chi lo salutava. Il quartiere era stato avvertito e lui camminava a testa bassa. Savina e altri giovani volevano liberarlo, ma i più anziani temevano le rappresaglie. Rizzolio fu ucciso. La brigata prese il suo nome."
+    ]
+   },
+   {
+    "titolo": "L’arresto",
+    "testo": [
+     "Nel giugno del 1944 le Brigate nere la presero con Angela Michelini e Maria Paleari, mentre raccoglievano soldi per le medicine dei partigiani. Le interrogarono per giorni. Senza prove dovettero lasciarle andare. Savina si trasferì nel Ponente e riprese a combattere."
+    ]
+   },
+   {
+    "titolo": "A novant’anni",
+    "testo": [
+     "Nell’aprile del 2015 andò a Roma per la festa della Liberazione, poi seguì tutto il corteo di Genova. Una bambina, Colette, le regalò due disegni. Morì in agosto. L’anno dopo una sezione dell’ANPI in Calabria, a Cropani, decise di prendere il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "calzetta",
@@ -3576,18 +3626,43 @@
   "attiva": "Valle dell’Idice e Bologna",
   "formazione": "62ª Brigata Garibaldi, poi 7ª Brigata GAP",
   "sintesi": "Sarta, cucì 150 camicie rosse per la sua brigata con lenzuola tinte a mano.",
-  "biografia": "A diciott’anni aveva già un laboratorio di sartoria. Nell’ottobre del 1943 entrò nella Resistenza con il padre, la sorella e gli zii. Con la 62ª Brigata Garibaldi portava informazioni, medicinali e armi, e cercava rifugi sicuri. Nell’autunno del 1944 scese a Bologna. Il 7 novembre 1944, durante la battaglia di Porta Lame, fu catturata in perlustrazione e riuscì a fuggire. Fece l’infermiera in una base clandestina, poi la staffetta tra la brigata e il comando regionale, fino alla liberazione della città. Dopo la guerra si impegnò nell’ANPI.",
+  "biografia": "A diciott’anni aveva già un laboratorio di sartoria. Nella Resistenza entrò con tutta la famiglia.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
-   "Medaglia d’argento al valor militare"
+   "Medaglia d’argento al valor militare",
+   "Assessora",
+   "Consigliera comunale"
   ],
   "fonti": [
    "anpi-decorate",
    "bologna-sabbi",
-   "anpi-sabbi"
+   "anpi-sabbi",
+   "rer-madri"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le lenzuola",
+    "testo": [
+     "Era l’ottobre del 1943. Con lei c’erano il padre, la sorella e gli zii. Per la 62ª Brigata Garibaldi cucì 150 camicie rosse, con lenzuola tinte a mano. Portava informazioni, medicinali e armi e cercava rifugi sicuri nella valle dell’Idice."
+    ]
+   },
+   {
+    "titolo": "Porta Lame",
+    "testo": [
+     "Nell’autunno del 1944 scese a Bologna. Il 7 novembre, durante la battaglia di Porta Lame, fu catturata mentre era in perlustrazione e riuscì a fuggire. Fece l’infermiera in una base clandestina, poi la staffetta tra la brigata e il comando regionale. Fu riconosciuta partigiana con il grado di capitano."
+    ]
+   },
+   {
+    "titolo": "La prima assessora",
+    "testo": [
+     "Nel 1946 entrò in Consiglio comunale a Pianoro e fu la prima donna assessora del paese. Dieci anni dopo, eletta alla Provincia di Bologna, si occupò di maternità e infanzia. Nel 1969 lasciò il Consiglio comunale per dirigere la Camera del lavoro. Fu presidente dell’ANPI di Pianoro fino alla morte."
+    ]
+   }
+  ],
+  "gruppo": "Partito Comunista Italiano",
+  "nota": "Morì il 2 febbraio 2005 secondo le altre fonti, il 18 febbraio secondo il catalogo della Regione Emilia-Romagna."
  },
  {
   "id": "terradura",
@@ -3628,7 +3703,7 @@
   "formazione": "28ª Brigata Garibaldi “Mario Gordini”, distaccamento “Terzo Lori”",
   "battaglia": "Ortensia",
   "sintesi": "Faceva chilometri in bicicletta con gli ordini nascosti nella biancheria. “Non ero la sola”, diceva.",
-  "biografia": "Entrò nella Resistenza subito dopo l’armistizio e contribuì a creare la rete delle staffette ravennati, con Maria Bartolotti e altre. Dall’estate del 1944 lavorò per il distaccamento “Terzo Lori”, nascosto all’isola degli Spinaroni. Si occupava di propaganda, rifornimenti e collegamenti. Raccoglieva informazioni in territorio occupato e le faceva arrivare agli Alleati. Quando la perquisivano si mostrava spavalda. Nel 1982 le fu consegnata una medaglia.",
+  "biografia": "Portava armi e ordini in bicicletta fino all’isola degli Spinaroni, nella valle a nord di Ravenna.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -3637,9 +3712,25 @@
   "fonti": [
    "anpi-decorate",
    "anpi-trombini",
-   "bol-trombini"
+   "bol-trombini",
+   "patria-spinaroni"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le staffette",
+    "testo": [
+     "Entrò nella Resistenza subito dopo l’armistizio. Con Maria Bartolotti e altre creò la rete delle staffette ravennati. Dall’estate del 1944 lavorò per il distaccamento “Terzo Lori”, nascosto sull’isola. Si occupava di propaganda e rifornimenti e raccoglieva notizie per gli Alleati."
+    ]
+   },
+   {
+    "titolo": "Paglia nelle ruote",
+    "testo": [
+     "Le camere d’aria non si trovavano più e i copertoni si riempivano di paglia. Pedalare era una fatica. Gli ordini li nascondeva nella biancheria. Ai posti di blocco rideva e passava. La cugina Pina, partigiana anche lei, la raccontava alla nipote: “Non aveva paura di niente”.",
+     "Nel 1982 le fu consegnata una medaglia. “Non ero la sola”, diceva Norina."
+    ]
+   }
+  ]
  },
  {
   "id": "valeriani",
@@ -3653,7 +3744,7 @@
   "formazione": "35ª Brigata Garibaldi “Walter Tabacchi”",
   "battaglia": "Aurora",
   "sintesi": "Sarta, preparò lo sciopero di Montecavolo del 1º marzo 1944 e dovette fuggire.",
-  "biografia": "Terza di nove figli, a dieci anni imparava il mestiere di sarta, lo stesso della madre. A sedici aiutava il Soccorso Rosso. Nel febbraio del 1944 distribuì i volantini per lo sciopero: più pane, basta con la guerra. La partecipazione fu alta e la repressione dura. Lidia si rifugiò nel Modenese, dove lavorò con i Gruppi di difesa della donna e poi con la brigata “Tabacchi”. Era la segretaria del comando e continuava a fare la staffetta: due volte alla settimana andava a Bologna a prendere armi, munizioni e ordini.",
+  "biografia": "Terza di nove figli, a dieci anni imparava il mestiere di sarta, lo stesso della madre. A sedici aiutava il Soccorso Rosso. Nel febbraio del 1944 distribuì i volantini per lo sciopero: più pane, basta con la guerra. La partecipazione fu alta e la repressione dura. Con lei c’erano le sorelle Antinea e Liliana. Lidia si rifugiò nel Modenese, dove lavorò con i Gruppi di difesa della donna e poi con la brigata “Tabacchi”. Era la segretaria del comando e continuava a fare la staffetta: due volte alla settimana andava a Bologna a prendere armi, munizioni e ordini.",
   "nota": "La data di morte viene dal catalogo dell’ANPI: la pagina di ANPI Reggio Emilia è stata scritta quando era ancora in vita.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -3663,7 +3754,8 @@
   "fonti": [
    "anpi-decorate",
    "anpire-valeriani",
-   "istmo-valeriani"
+   "istmo-valeriani",
+   "anpire-invisibili"
   ],
   "stato": "dati-verificati"
  },
@@ -39849,7 +39941,7 @@
   "attiva": "Niccioleta e Massa Marittima",
   "formazione": "“Camicia rossa”",
   "sintesi": "Attraversò il bosco e il fronte per avvisare le famiglie di 26 ostaggi.",
-  "biografia": "Figlia di un minatore, lavorò in un emporio, poi alla foresteria della miniera di Niccioleta. Il 22 giugno 1944, pochi giorni dopo la strage di 83 minatori, 26 uomini rastrellati a Massa Marittima furono chiusi nella caserma del villaggio, senza cibo. Con la vicina Reanda Basarri preparò loro un pasto. Partì poi da sola attraverso il bosco e raggiunse Massa Marittima, dove chiese aiuto per farli liberare. Al ritorno una scheggia di granata la ferì gravemente a una gamba. Restò sei mesi in ospedale. Nel dopoguerra fu riconosciuta partigiana combattente. La medaglia arrivò nel 1967.",
+  "biografia": "Dopo la seconda elementare andò a stare presso una famiglia. Fu lì che imparò davvero a leggere e a scrivere.",
   "nota": "Il catalogo ANPI ipotizza che fu ferita nella notte tra il 12 e il 13 giugno 1944. Lei stessa, in una dichiarazione del 1978, indicò il 24 giugno; la motivazione porta la data del 26 giugno. La Nazione scrive in un punto medaglia d’argento: fu proposta per l’argento e ricevette il bronzo.",
   "raccolta": "resistenza",
   "ruoli": [
@@ -39862,7 +39954,28 @@
    "part-borghigiani-2",
    "bol-borghigiani-3"
   ],
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Niccioleta",
+    "testo": [
+     "Il padre, minatore, morì di silicosi. La madre e le due figlie trovarono lavoro alla miniera di Niccioleta e Aida si occupava della foresteria. Il marito, marinaio, era prigioniero di guerra a Massaua. Lei cercava notizie ascoltando di nascosto Radio Londra."
+    ]
+   },
+   {
+    "titolo": "Le voci dalla caserma",
+    "testo": [
+     "Il 13 e 14 giugno 1944 furono uccisi 83 minatori. Pochi giorni dopo, 26 uomini rastrellati a Massa Marittima furono chiusi nella caserma del villaggio, senza cibo. Una sera Aida e la vicina Reanda Basarri li sentirono chiamare dalle finestre. Prepararono un pasto con il poco che avevano."
+    ]
+   },
+   {
+    "titolo": "Sette chilometri",
+    "testo": [
+     "Reanda era rimasta orfana nella strage e il fratello non la lasciò partire. Aida andò da sola, attraverso il bosco, e a Massa Marittima chiese che gli ostaggi fossero liberati. Al ritorno una scheggia di granata le ferì gravemente una gamba. La soccorsero gli stessi uomini che aveva aiutato.",
+     "Gli Alleati arrivarono il giorno dopo. Restò sei mesi in ospedale, poi ritrovò il marito e si trasferì a Livorno. Gli ex ostaggi testimoniarono per lei. La medaglia arrivò nel 1967."
+    ]
+   }
+  ]
  },
  {
   "id": "carletti-jolanda",
@@ -44101,7 +44214,7 @@
   "nome": "Eleonora",
   "cognome": "Benveduti Turziani",
   "nascita": "1908-03-30",
-  "morte": "1993",
+  "morte": "1993-06-17",
   "luogo": "Roma",
   "nataIn": "Lazio",
   "regione": "Toscana",
@@ -44109,8 +44222,8 @@
   "formazione": "Partito d’Azione, Divisione Giustizia e Libertà",
   "gruppo": "Partito d’Azione, poi Partito Comunista Italiano",
   "sintesi": "Arrestata dalla banda Carità, divenne sindaca di Scandicci nel 1951 e guidò il Comune per due mandati.",
-  "biografia": "Maestra nelle campagne umbre, dal 1934 fece parte di Giustizia e Libertà. A Firenze insegnò filosofia e lavorò all’università. Nella rete del Partito d’Azione procurava nascondigli, documenti falsi e rifornimenti ai partigiani dell’Appennino. Fu arrestata dalla banda Carità e interrogata per giorni. Nel 1946 entrò in Consiglio comunale a Firenze e nel 1949 divenne assessora all’infanzia. Da sindaca di Scandicci fece approvare lo statuto della biblioteca e i lavori nelle scuole. Nel 1955 fu tra i fondatori dell’Istituto storico della Resistenza in Toscana. Lasciò la politica nel 1965 e tornò a Gubbio, dove morì.",
-  "nota": "Le fonti lette danno solo l’anno della morte. Il secondo mandato finì nel 1960 per la Biblioteca di Scandicci, nel 1961 per la Provincia di Perugia. Entrambe la dicono prima sindaca della Toscana, ma Elisa Carloni lo era stata a Castiglion Fibocchi nel 1946.",
+  "biografia": "La chiamavano Noretta. Era cresciuta a Gubbio e aveva cominciato come maestra nelle campagne umbre.",
+  "nota": "L’arresto è del novembre 1943 secondo il profilo degli Istituti toscani della Resistenza, del 23 dicembre secondo una testimonianza riportata nello stesso volume. Il secondo mandato finì nel 1960 per la Biblioteca di Scandicci, nel 1961 per le altre fonti. Spesso è detta prima sindaca della Toscana, ma Elisa Carloni lo era stata a Castiglion Fibocchi nel 1946.",
   "ruoli": [
    "Resistenza",
    "Partigiana",
@@ -44121,9 +44234,40 @@
   "fonti": [
    "turziani-scan",
    "turziani-edd",
-   "pg-partigiane"
+   "pg-partigiane",
+   "toscana-plurale"
   ],
   "raccolta": "resistenza",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’insegnante",
+    "testo": [
+     "Si laureò in Pedagogia a Roma nel 1938. Insegnò a Firenze, poi per alcuni mesi a Derna, in Libia, e fu assistente all’università di Firenze. Dal 1934 faceva parte di Giustizia e Libertà."
+    ]
+   },
+   {
+    "titolo": "Coperte e tessere del pane",
+    "testo": [
+     "Nel settembre 1943 il Partito d’Azione le affidò i rifornimenti. Servivano viveri, medicine, vestiti, documenti falsi e nascondigli per partigiani e perseguitati. In dicembre il comando le chiese 350 tessere annonarie in una volta sola.",
+     "La banda Carità la arrestò e la interrogò per giorni. Poco prima era stato fatto sparire da casa sua un deposito con 150 bracciali tricolori. Una volta libera, perse il posto a scuola ed entrò in clandestinità."
+    ]
+   },
+   {
+    "titolo": "Sindaca di Scandicci",
+    "testo": [
+     "Si candidò alla Costituente e non fu eletta. Nel novembre 1946 entrò in Consiglio comunale a Firenze e nel 1949 divenne assessora all’infanzia. Guidò l’Unione donne italiane della provincia. Dal 1951 fu sindaca di Scandicci: fece approvare lo statuto della biblioteca e i lavori nelle scuole."
+    ]
+   },
+   {
+    "titolo": "Il ritorno a Gubbio",
+    "testo": [
+     "Nel 1955 fu tra i fondatori dell’Istituto storico della Resistenza in Toscana. Lasciò la politica nel 1965 e organizzò corsi liberi su temi politici, filosofici e sociali, seguiti da molti studenti. Nel 1989 tornò a Gubbio, dove morì quattro anni dopo."
+    ]
+   }
+  ],
+  "letture": [
+   "Eleonora Benveduti Turziani, “I giorni della mia vita”, Cerboni, 1993"
+  ]
  }
 ]
