@@ -6268,7 +6268,7 @@
    "Resistenza"
   ],
   "sintesi": "Al Senato seguì per quindici anni scuola, teatri e musica.",
-  "biografia": "Studiava Filosofia quando entrò nella Resistenza. In quegli anni conobbe Quinto Bonazzola, del Fronte della Gioventù. Nel dopoguerra fu consigliera comunale a Milano e sedette nel consiglio di amministrazione del Piccolo Teatro. Senatrice dal 1968, rimase sempre nella Commissione Istruzione. Nel 1976 firmò la proposta di Jelka Gherbez per finanziare il Teatro stabile sloveno di Trieste. Pochi mesi dopo sostenne quella di Anna Maria Conterno per accogliere i ragazzi con disabilità nelle scuole ordinarie. Presentò proposte sul riordino degli enti lirici e sinfonici e per un’inchiesta sugli stabilimenti chimici di Seveso e Manfredonia.",
+  "biografia": "Studiava Filosofia quando entrò nella Resistenza. In quegli anni conobbe Quinto Bonazzola, del Fronte della Gioventù.",
   "fonti": [
    "senato-6936",
    "ee-ruhl-bonazzola-ada-valeria",
@@ -6276,7 +6276,28 @@
    "sen7-510"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Milano",
+    "testo": [
+     "Nel dopoguerra fu consigliera comunale con il Partito comunista. Sedette nel consiglio di amministrazione del Piccolo Teatro."
+    ]
+   },
+   {
+    "titolo": "Quindici anni in commissione",
+    "testo": [
+     "Senatrice dal 1968, rimase sempre nella Commissione Istruzione. Fece parte anche di quella che vigilava sulla radio e sulla televisione."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Nel 1976 firmò la proposta di Jelka Gherbez per finanziare il Teatro stabile sloveno di Trieste. Pochi mesi dopo sostenne quella di Anna Maria Conterno per accogliere i ragazzi con disabilità nelle scuole ordinarie.",
+     "Voleva riordinare gli enti lirici e sinfonici. Chiese anche un’inchiesta sugli stabilimenti chimici di Seveso e Manfredonia."
+    ]
+   }
+  ]
  },
  {
   "id": "casapieri",
@@ -8641,14 +8662,40 @@
    "Governo"
   ],
   "sintesi": "Insegnò in ogni ordine di scuola, dalle elementari alle superiori.",
-  "biografia": "Nata a Prezzate di Mapello, si laureò in Pedagogia e si diplomò in giornalismo. Nel 1965 presiedeva la Gioventù femminile dell’Azione cattolica di Bergamo. Alla Camera si occupò della riforma delle superiori e di educazione sessuale a scuola. Dall’agosto del 1979 all’aprile del 1980 fu sottosegretaria alla Sanità, nei primi anni di applicazione della legge 194. Nel 1980 fondò a Bergamo una sezione del Movimento per la vita, di cui fu segretaria nazionale. Morì a quarantanove anni, durante il terzo mandato.",
+  "biografia": "Nacque a Prezzate, una frazione di Mapello. Con il diploma magistrale e la laurea in Pedagogia insegnò alle elementari, alle medie e alle superiori.",
   "fonti": [
    "bib-quarenghi",
    "salex-quarenghi"
   ],
   "camera": "https://storia.camera.it/deputato/vittoria-quarenghi-19340701",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bergamo",
+    "testo": [
+     "Vi si trasferì nel 1963 e si diplomò alla scuola di giornalismo. Due anni dopo presiedeva la Gioventù femminile dell’Azione cattolica. Era attiva anche nelle Acli, nel Centro italiano femminile e in un’associazione per le famiglie degli emigranti."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta tre volte. Si occupò della riforma delle superiori e di educazione sessuale a scuola. Dall’agosto 1979 all’aprile 1980 fu sottosegretaria alla Sanità, nei primi anni della legge 194 sull’interruzione di gravidanza."
+    ]
+   },
+   {
+    "titolo": "Il Movimento per la vita",
+    "testo": [
+     "Contraria a quella legge, sostenne il referendum per abrogarla. Nel 1980 fondò la sezione di Bergamo del Movimento per la vita, di cui fu poi segretaria nazionale."
+    ]
+   },
+   {
+    "titolo": "Le sue carte",
+    "testo": [
+     "Morì a quarantanove anni, durante il terzo mandato. Il suo archivio è a Bergamo, nella biblioteca del Seminario: cinquantotto buste di documenti."
+    ]
+   }
+  ]
  },
  {
   "id": "ravaioli",
@@ -9625,7 +9672,7 @@
    "Assessora"
   ],
   "sintesi": "Studiò il Mezzogiorno per lavoro, poi andò ad amministrare Napoli.",
-  "biografia": "Crebbe a Genova, dove si laureò in Economia. Assunta all’Italsider, seguì gli interventi sociali legati alla costruzione dell’acciaieria di Taranto. Lavorò poi nel sindacato. Alla Camera fece parte della Commissione Bilancio, dell’Antimafia e della commissione d’inchiesta sulla ricostruzione dopo il terremoto del 1980. Dal 31 marzo 1991 presiedette il gruppo della Sinistra indipendente. Nel 1993 Antonio Bassolino la volle vicesindaca e assessora alla Mobilità di Napoli: restò in carica un anno.",
+  "biografia": "Crebbe a Genova, dove si laureò in Economia.",
   "nota": "La notizia della morte è del 29 settembre 2025: il giorno esatto è da verificare. Collidà era il cognome del marito.",
   "fonti": [
    "rep-becchi",
@@ -9633,7 +9680,27 @@
   ],
   "camera": "https://storia.camera.it/deputato/ada-becchi-19370530",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Taranto e il sindacato",
+    "testo": [
+     "Assunta all’Italsider, seguì gli interventi sociali legati alla costruzione dell’acciaieria di Taranto. Fece ricerche sui redditi e sul Mezzogiorno. Lavorò poi nella Cgil."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fece parte della Commissione Bilancio, dell’Antimafia e della commissione d’inchiesta sulla ricostruzione dopo il terremoto del 1980. Dal 31 marzo 1991 presiedette il gruppo della Sinistra indipendente."
+    ]
+   },
+   {
+    "titolo": "Napoli",
+    "testo": [
+     "Nel 1993 Antonio Bassolino la volle vicesindaca e assessora alla Mobilità, nella sua prima giunta. Restò in carica un anno. Quando morì, Bassolino disse che “era davvero stimata da tutti”."
+    ]
+   }
+  ]
  },
  {
   "id": "breda",
@@ -9711,7 +9778,7 @@
    "Governo"
   ],
   "sintesi": "Riceveva i cittadini del suo collegio dalle sette del mattino.",
-  "biografia": "Era giornalista e guidò il Movimento femminile della Democrazia Cristiana. Al Senato restò due legislature. Nel 1984 firmò le proposte di Alessandra Codazzi per i centralinisti non vedenti e per chi rifiutava il servizio militare per motivi di coscienza. Dal 1983 al 1987 fu anche nella commissione che vigilava sull’anagrafe tributaria. Fu sottosegretaria all’Ambiente con i governi Goria e De Mita. Morì a Roma.",
+  "biografia": "Era giornalista. Fu segretaria nazionale del Movimento femminile della Democrazia Cristiana.",
   "nota": "L’incarico all’Ambiente è confermato dall’elenco ufficiale del governo De Mita. Il resto viene dal ricordo di un compagno di partito.",
   "fonti": [
    "senato-550",
@@ -9721,7 +9788,27 @@
    "sen9-623"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Restò due legislature. Nel 1984 firmò le proposte di Alessandra Codazzi per i centralinisti non vedenti e per chi rifiutava il servizio militare per motivi di coscienza. Dal 1983 al 1987 fu anche nella commissione che vigilava sull’anagrafe tributaria."
+    ]
+   },
+   {
+    "titolo": "All’Ambiente",
+    "testo": [
+     "Fu sottosegretaria con i governi Goria e De Mita, fra il 1987 e il 1989."
+    ]
+   },
+   {
+    "titolo": "Il sabato e la domenica",
+    "testo": [
+     "Un compagno di partito che lavorò con lei ha raccontato che passava i fine settimana nel collegio. Cominciava a ricevere le persone alle sette del mattino. Morì a Roma."
+    ]
+   }
+  ]
  },
  {
   "id": "colombini",
@@ -14778,16 +14865,45 @@
    "Governo"
   ],
   "sintesi": "Prima donna presidente della Calabria. Morì nell’anno dell’elezione.",
-  "biografia": "Laureata alla Sapienza, fece pratica da avvocata anche nello studio di Tina Lagostena Bassi. Era in Forza Italia dal 1994. Deputata dal 2001, fu rieletta altre quattro volte. Fu sottosegretaria alla Giustizia dal 2001 al 2006 e al Lavoro nel 2013, poi vicepresidente della Commissione antimafia. Dal 2016 fu anche vicesindaca di Cosenza, la sua città. Vinse le regionali del 26 gennaio 2020; la candidatura era arrivata negli ultimi giorni utili. Morì a ottobre, a cinquantun anni.",
+  "biografia": "Laureata alla Sapienza, fece pratica da avvocata anche nello studio di Tina Lagostena Bassi. Si era iscritta a Forza Italia nel 1994.",
   "nota": "Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-santelli",
    "agi-santelli",
-   "avv-santelli"
+   "avv-santelli",
+   "italpress-santelli",
+   "open-santelli"
   ],
   "camera": "https://storia.camera.it/deputato/jole-santelli-19681228",
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dagli uffici all’aula",
+    "testo": [
+     "Dal 1996 lavorò all’ufficio legislativo del partito, prima al Senato e poi alla Camera. Nel 2001 fu eletta deputata. Gli elettori la confermarono altre quattro volte."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu sottosegretaria alla Giustizia dal 2001 al 2006 e al Lavoro nel 2013. In Parlamento fu anche vicepresidente della Commissione Affari costituzionali e poi dell’Antimafia."
+    ]
+   },
+   {
+    "titolo": "Cosenza",
+    "testo": [
+     "Dal giugno 2016 al dicembre 2019 fu vicesindaca della sua città."
+    ]
+   },
+   {
+    "titolo": "Alla guida della Calabria",
+    "testo": [
+     "La candidatura arrivò negli ultimi giorni utili. Vinse le regionali del 26 gennaio 2020 con circa il 55 per cento dei voti e fu proclamata il 15 febbraio. Poche settimane dopo cominciò l’emergenza del Covid.",
+     "Morì nella sua casa di Cosenza il 15 ottobre, a cinquantun anni."
+    ]
+   }
+  ]
  },
  {
   "id": "proietti",
@@ -17862,15 +17978,36 @@
    "Governo"
   ],
   "sintesi": "Avvocata in Cassazione, dopo il Parlamento fece la giudice in televisione.",
-  "biografia": "Fu eletta due volte alla Camera, dove seguì gli affari sociali e i diritti dei bambini, e fu sottosegretaria alla Giustizia. Nel 2007 cominciò a decidere le cause dello Sportello di Forum, su Rete 4. Dal 2012 il pubblico la vide anche su Canale 5. Da una sua proposta è nata la legge del 1998 sull’uso della bandiera italiana e di quella europea.",
+  "biografia": "Laureata in Giurisprudenza, era avvocata e poteva difendere in Cassazione.",
   "nota": "Le date dell’incarico di governo e i gruppi della seconda legislatura sono da verificare.",
   "fonti": [
    "leg12-scoca",
    "mp-scoca",
-   "ddl-447"
+   "ddl-447",
+   "blitz-scoca"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Deputata",
+    "testo": [
+     "Fu eletta due volte, la prima nel 1994 in Campania. Seguì gli affari sociali e, dal 1995, la commissione speciale sull’infanzia. Da una sua proposta è nata la legge del 1998 sull’uso della bandiera italiana e di quella europea."
+    ]
+   },
+   {
+    "titolo": "Alla Giustizia",
+    "testo": [
+     "Fu sottosegretaria quando era ministro Oliviero Diliberto. Alla sua morte lui la ricordò come una collaboratrice “preziosissima”."
+    ]
+   },
+   {
+    "titolo": "In televisione",
+    "testo": [
+     "Nel 2007 cominciò a decidere le cause dello Sportello di Forum, su Rete 4. Dal 2012 il pubblico la vide anche su Canale 5."
+    ]
+   }
+  ]
  },
  {
   "id": "nardini",
@@ -19422,15 +19559,38 @@
    "Governo"
   ],
   "sintesi": "Economista, studiò i conti della sanità anche all’Università di York.",
-  "biografia": "I servizi sanitari e la prevenzione furono i suoi temi alla Camera. Dal 2000 al 2001 fu sottosegretaria alla Sanità, con Umberto Veronesi ministro. Lasciato il Parlamento continuò a scrivere di fondi per la sanità, disuguaglianze e cure per chi invecchia. Da una sua proposta è nata la legge che ha cambiato il mercato dell’oro. È morta a Roma nel novembre 2026.",
+  "biografia": "Era laureata in Economia e commercio e studiava i conti della sanità.",
   "fonti": [
    "leg14-labate",
    "qs-labate",
    "ar-labate",
-   "ddl-11409"
+   "ddl-11409",
+   "qs-labate-2",
+   "legge-7-2000"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1996 e nel 2001. Nella Commissione Affari sociali seguì i servizi sanitari e la prevenzione. In quegli anni era anche responsabile della sanità per i Democratici di Sinistra.",
+     "Da una sua proposta è nata la legge che nel 2000 ha cambiato il mercato dell’oro."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Fu sottosegretaria alla Sanità dal 2000 al 2001, con Umberto Veronesi ministro."
+    ]
+   },
+   {
+    "titolo": "York e gli articoli",
+    "testo": [
+     "Lasciato il Parlamento, insegnò economia all’Università di York, in Inghilterra. Continuò a scrivere di fondi per la sanità, disuguaglianze e cure per chi invecchia. È morta a Roma nel novembre 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "malavenda",
@@ -19988,7 +20148,7 @@
    "Governo"
   ],
   "sintesi": "Dirigente delle Ferrovie, a Mestre aveva guidato una sezione del Pci.",
-  "biografia": "Fu consigliera comunale a Venezia con i sindaci Ugo Bergamo e Massimo Cacciari. Eletta al Senato, dall’ottobre 1998 al dicembre 1999 fu sottosegretaria al Lavoro. In Senato pensò alle casalinghe, con un fondo e un’assicurazione per gli infortuni domestici. Propose anche un certificato per i prodotti fatti senza lavoro minorile. Altri suoi testi riguardavano le indagini che coinvolgono bambini sotto i quattordici anni e lo psicologo per le situazioni di crisi.",
+  "biografia": "Nata a Venezia, visse a lungo a Mestre, nel quartiere Altobello. Era dirigente delle Ferrovie dello Stato.",
   "fonti": [
    "senato-3870",
    "vt-fiorillo",
@@ -19997,10 +20157,37 @@
    "ddl-9468",
    "ddl-10384",
    "ddl-9429",
-   "ddl-11582"
+   "ddl-11582",
+   "legge-493-1999"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Mestre e Venezia",
+    "testo": [
+     "Guidò la sezione del Pci di piazza Barche. Fu poi consigliera comunale con i sindaci Ugo Bergamo e Massimo Cacciari."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Eletta al Senato nel 1996, dall’ottobre 1998 al dicembre 1999 fu sottosegretaria al Lavoro."
+    ]
+   },
+   {
+    "titolo": "Il lavoro in casa",
+    "testo": [
+     "Propose un fondo e un’assicurazione per le casalinghe. Nel dicembre 1999 il Parlamento approvò la legge che assicura chi si fa male lavorando in casa."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Voleva un certificato per i prodotti fatti senza lavoro minorile. Altri suoi testi riguardavano le indagini che coinvolgono bambini sotto i quattordici anni e lo psicologo per le situazioni di crisi."
+    ]
+   }
+  ]
  },
  {
   "id": "pasquali",
@@ -25324,16 +25511,48 @@
    "Governo"
   ],
   "sintesi": "Sindacalista della Cgil, al Senato indagò sulle morti sul lavoro.",
-  "biografia": "Tutti la chiamavano Franca. Dopo gli anni nel sindacato, nel 2006 entrò nel secondo governo Prodi come sottosegretaria. Al Senato fu segretaria della commissione d’inchiesta sugli infortuni sul lavoro. Propose una commissione sulla condizione degli anziani e la ratifica della convenzione dell’Onu sui diritti delle persone con disabilità. Nel 2012 presentò una riforma delle leggi speciali per Venezia e la sua laguna. Morì nella sua casa di Mira pochi mesi prima della fine del mandato.",
+  "biografia": "Si presentava come “Franca di nome e di fatto”. Nel 1965 cominciò a lavorare all’Enel; intanto studiava, e nel 1974 si laureò in Scienze politiche a Padova.",
   "fonti": [
    "senato-23267",
    "nuova-donaggio",
    "ddl-37929",
    "ddl-32070",
-   "ddl-32033"
+   "ddl-32033",
+   "nuova-donaggio-2",
+   "nuova-donaggio-3",
+   "nuova-donaggio-4",
+   "gramsci-donaggio"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il sindacato",
+    "testo": [
+     "Cominciò per difendere una collega punita ingiustamente. Guidò il sindacato dell’energia della Cgil, prima a Venezia e poi in Veneto.",
+     "Dal 1989 al 1996 coordinò le donne della Cgil in tutta Italia. Passò poi ai trasporti, per sette anni nella segreteria nazionale. Nel 1999 presentò un volume che raccoglie le voci delle sindacaliste del dopoguerra."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel 2006 entrò nel secondo governo Prodi come sottosegretaria alla Solidarietà sociale. Anche in quegli anni, alle feste di partito di Mira, puliva i tavoli e lavava i piatti."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Fu segretaria della commissione d’inchiesta sugli infortuni sul lavoro. Propose una commissione sulla condizione degli anziani e la ratifica della convenzione dell’Onu sui diritti delle persone con disabilità. Nel 2012 presentò una riforma delle leggi speciali per Venezia e la sua laguna."
+    ]
+   },
+   {
+    "titolo": "L’addio",
+    "testo": [
+     "Morì il primo gennaio 2013, pochi mesi prima della fine del mandato. A Mira, dove viveva, più di millecinquecento persone andarono al funerale."
+    ]
+   }
+  ],
+  "nota": "Sul luogo della morte i giornali di quei giorni non concordano: uno scrive Roma, un altro la casa di Mira."
  },
  {
   "id": "della-monica",
@@ -26169,15 +26388,31 @@
    "Governo"
   ],
   "sintesi": "Consigliera comunale a Milano, poi senatrice e sottosegretaria al Lavoro.",
-  "biografia": "Fu eletta in Consiglio comunale nel 1990 con il Pci. In Senato si occupò di lavoro e previdenza per due legislature: dal 2001 al 2006 fu vicepresidente della commissione. Fra il 1996 e il 2000 fu segretaria della commissione che vigila sulla Rai. Nel governo Amato, fra il 2000 e il 2001, fu sottosegretaria al Lavoro. Firmò un testo sulla diagnosi precoce della sordità nei bambini.",
+  "biografia": "Nel 1990 fu eletta in Consiglio comunale a Milano, la sua città, con il Pci.",
   "fonti": [
    "senato-3849",
    "gov-amato2",
    "exc-milano",
-   "ddl-10395"
+   "ddl-10395",
+   "leg13-piloni"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Vi restò due legislature, dal 1996. Fino al 2000 fu segretaria della commissione che vigila sulla Rai. Si occupò soprattutto di lavoro e previdenza: dal 2001 al 2006 fu vicepresidente della commissione.",
+     "Firmò un testo sulla diagnosi precoce della sordità nei bambini."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fra il 2000 e il 2001 fu sottosegretaria al Lavoro con Giuliano Amato. Andava alla Camera a rispondere ai deputati. Il 23 gennaio 2001 parlò di trattenute sulle pensioni e degli operai di uno stabilimento del Biellese che chiudeva."
+    ]
+   }
+  ]
  },
  {
   "id": "perugia",
@@ -47907,7 +48142,7 @@
    "Governo"
   ],
   "sintesi": "Al ministero dei Beni culturali ebbe la delega al turismo e lavorò al piano nazionale.",
-  "biografia": "Dopo gli studi di filosofia alla Sapienza diresse l’Associazione Civita, dal 1992 al 1996. Guidò poi la segreteria del ministro delle Poste Antonio Maccanico e lavorò nelle relazioni istituzionali di Wind e di Autostrade per l’Italia. Dal maggio 2013 al febbraio 2014 fu sottosegretaria nel governo Letta. Doveva preparare il piano strategico del turismo e presiedere il tavolo di confronto con le Regioni. In seguito entrò nei consigli di amministrazione delle Ferrovie dello Stato e di Ita, e tornò a Civita come segretaria generale.",
+  "biografia": "Dopo gli studi di filosofia alla Sapienza lavorò per la cultura e per le aziende. È giornalista pubblicista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Non abbiamo trovato la data di nascita.",
   "fonti": [
    "net-giordani",
@@ -47916,7 +48151,33 @@
    "gov-letta"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Civita e il ministero delle Poste",
+    "testo": [
+     "Diresse l’Associazione Civita dal 1992 al 1996. Per i due anni seguenti guidò la segreteria del ministro delle Poste, Antonio Maccanico."
+    ]
+   },
+   {
+    "titolo": "Nelle aziende",
+    "testo": [
+     "Curò i rapporti con le istituzioni per Wind, dal 1999 al 2006, e poi per Autostrade per l’Italia. Dal 2008 seguì anche i progetti sulla responsabilità sociale dell’azienda."
+    ]
+   },
+   {
+    "titolo": "Il turismo",
+    "testo": [
+     "Fu sottosegretaria ai Beni culturali dal maggio 2013 al febbraio 2014, nel governo Letta. Doveva preparare il piano strategico del turismo e presiedere il tavolo di confronto con le Regioni."
+    ]
+   },
+   {
+    "titolo": "Treni, aerei e cultura",
+    "testo": [
+     "Dal 2014 al 2018 sedette nel consiglio di amministrazione delle Ferrovie dello Stato, dal 2020 in quello di Ita. Tornò a Civita come segretaria generale."
+    ]
+   }
+  ]
  },
  {
   "id": "pesce",
@@ -48186,16 +48447,38 @@
    "Assessora"
   ],
   "sintesi": "Antropologa, dall’assessorato all’Ambiente della Provincia di Bari passò al governo.",
-  "biografia": "Ha insegnato all’Università di Foggia e poi alla Mediterranea di Reggio Calabria. Partecipò ai movimenti contro il nucleare e per la pace. Fu delegata del Forum ambientalista al vertice mondiale sullo sviluppo sostenibile di Johannesburg e assessora all’Ambiente della Provincia di Bari. Nel secondo governo Prodi fu sottosegretaria all’Ambiente. Dal 2015 ha fatto parte del collegio di esperti della Regione Puglia, dove ha lavorato alle linee guida della legge sulla bellezza. Ha scritto libri sulle fiabe e sul rapporto con la natura.",
+  "biografia": "Antropologa, ha insegnato all’Università di Foggia e poi alla Mediterranea di Reggio Calabria.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Data e luogo di nascita non compaiono nelle fonti che abbiamo potuto verificare.",
   "fonti": [
    "noci-marchetti",
    "imm-marchetti",
    "mani-rinaldi",
-   "gov-prodi2"
+   "gov-prodi2",
+   "alfabeti-marchetti"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’ambiente e la pace",
+    "testo": [
+     "Partecipò ai movimenti contro il nucleare e per la pace. Andò a Johannesburg, al vertice mondiale sullo sviluppo sostenibile, come delegata del Forum ambientalista. Fu assessora all’Ambiente della Provincia di Bari."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Fu sottosegretaria all’Ambiente nel secondo governo Prodi, con la delega all’educazione ambientale. Riunì un gruppo di studiosi per portare la materia nelle scuole.",
+     "Nel 2007 il gruppo pubblicò “Alfabeti ecologici”. Era una bozza aperta: i cittadini potevano mandare critiche e proposte."
+    ]
+   },
+   {
+    "titolo": "I libri e la Puglia",
+    "testo": [
+     "Ha scritto sulle fiabe dei Grimm e sul rapporto con la natura. Dal 2015 ha fatto parte del collegio di esperti della Regione Puglia, dove ha lavorato alle linee guida della legge sulla bellezza."
+    ]
+   }
+  ]
  },
  {
   "id": "malan",
