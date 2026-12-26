@@ -12472,15 +12472,44 @@
    "Senatrice"
   ],
   "sintesi": "Linguista, guidò per nove anni l’Università per stranieri di Perugia.",
-  "biografia": "Insegna Glottologia dal 1999. Fu rettrice a Perugia dal 2004 al 2013. Rappresentò l’Italia nel comitato che sceglieva i corsi del programma Erasmus Mundus e nel 2010 diventò presidente della Società italiana di glottologia. Entrò al Senato nel 2013 con la lista di Mario Monti e fu segretaria di Scelta civica. Dal febbraio 2014 al dicembre 2016 fu ministra nel governo Renzi. Nel frattempo, nel 2015, aderì al Partito democratico.",
+  "biografia": "Studiosa di linguistica, insegna Glottologia dal 1999. Nel 2010 diventò presidente della Società italiana di glottologia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-giannini-stefania",
    "gov-renzi",
-   "senato-29211"
+   "senato-29211",
+   "onu-giannini",
+   "oag-giannini",
+   "legge-scuola-2015"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Rettrice a Perugia",
+    "testo": [
+     "Guidò l’Università per stranieri dal 2004 al 2013. Fu tra le prime rettrici italiane. Rappresentò l’Italia nel comitato che sceglieva i corsi del programma europeo Erasmus Mundus."
+    ]
+   },
+   {
+    "titolo": "Dal Senato al ministero",
+    "testo": [
+     "Entrò al Senato nel 2013 con la lista di Mario Monti e fu segretaria di Scelta civica. Nel 2015 aderì al Partito democratico. Dal febbraio 2014 al dicembre 2016 fu ministra dell’Istruzione nel governo Renzi."
+    ]
+   },
+   {
+    "titolo": "La legge del 2015",
+    "testo": [
+     "È la riforma conosciuta come “Buona scuola”. Chiese a ogni istituto un piano di tre anni e portò l’alternanza fra scuola e lavoro anche nei licei, con almeno duecento ore."
+    ]
+   },
+   {
+    "titolo": "All’Unesco",
+    "testo": [
+     "Dal maggio 2018 al 2026 guidò il settore dell’istruzione dell’Unesco. Seguiva l’impegno preso dai Paesi dell’Onu per una scuola aperta a tutti entro il 2030."
+    ]
+   }
+  ]
  },
  {
   "id": "fedeli",
@@ -12621,7 +12650,7 @@
    "Vicesindaca"
   ],
   "sintesi": "Avvocata, cominciò nel Consiglio comunale di Trissino.",
-  "biografia": "Entrò nel Consiglio comunale di Trissino, nel Vicentino, nel 1999 e poi ancora nel 2009. Fu vicesindaca, con la delega all’urbanistica. È stata eletta al Senato nel 2013, nel 2018 e nel 2022. Fu ministra due volte: agli Affari regionali con Conte e alle Disabilità con Draghi. Raccontò che, nel darle il secondo incarico, il presidente le disse: “Ricordi che ci sono le disabilità, non la disabilità”. Il suo primo impegno fu ascoltare le associazioni, che chiedevano di vaccinare presto le persone con disabilità.",
+  "biografia": "Avvocata, entrò nel Consiglio comunale di Trissino, nel Vicentino, nel 1999 e poi ancora nel 2009. Fu vicesindaca, con la delega all’urbanistica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-stefani",
@@ -12629,10 +12658,32 @@
    "gov-draghi",
    "f36-stefani",
    "f36-stefani2",
-   "senato-29185"
+   "senato-29185",
+   "avvenire-stefani-legge",
+   "legge-disabilita-2021"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "È stata eletta nel 2013, nel 2018 e nel 2022."
+    ]
+   },
+   {
+    "titolo": "Ministra due volte",
+    "testo": [
+     "Con Conte si occupò degli Affari regionali, dal giugno 2018 al settembre 2019. Draghi le affidò le Disabilità, dal febbraio 2021 all’ottobre 2022. Raccontò che il presidente le disse: “Ricordi che ci sono le disabilità, non la disabilità”. Il suo primo impegno fu ascoltare le associazioni, che chiedevano di vaccinare presto le persone con disabilità."
+    ]
+   },
+   {
+    "titolo": "La legge sulla disabilità",
+    "testo": [
+     "La legge del dicembre 2021 incaricò il governo di riscrivere le regole. Al centro mise il progetto di vita. “Ogni persona” deve “decidere della propria vita”, spiegò. Prevedeva un accertamento più semplice e un garante."
+    ]
+   }
+  ]
  },
  {
   "id": "lezzi",
@@ -12756,17 +12807,40 @@
    "Deputata"
   ],
   "sintesi": "Medica legale, si occupò di sanità prima alla Camera e poi al ministero.",
-  "biografia": "Si laureò in Medicina nel 1999 e si specializzò in Medicina legale quattro anni dopo. Nel 2006 si iscrisse al gruppo catanese degli Amici di Beppe Grillo, di cui non è parente. Si candidò alla Regione nel 2008, senza essere eletta. Diventata deputata nel 2013, lavorò nella Commissione Affari sociali. Fece approvare tre mozioni: sui farmaci, sulle assunzioni negli ospedali, sulle liste d’attesa. Guidò il gruppo del suo movimento nel 2016 e di nuovo nel 2018, poco prima di diventare ministra.",
+  "biografia": "Si laureò in Medicina nel 1999 e si specializzò in Medicina legale quattro anni dopo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-grillo",
    "gov-conte1",
    "f36-grillo",
-   "f36-grillo3"
+   "f36-grillo3",
+   "qs-oms-farmaci",
+   "internaz-farmaci"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/giulia-grillo-19750530"
+  "camera": "https://storia.camera.it/deputato/giulia-grillo-19750530",
+  "capitoli": [
+   {
+    "titolo": "Gli inizi a Catania",
+    "testo": [
+     "Nel 2006 si iscrisse al gruppo cittadino degli Amici di Beppe Grillo, di cui non è parente. Si candidò alla Regione nel 2008, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Diventata deputata nel 2013, lavorò nella Commissione Affari sociali. Fece approvare tre mozioni: sui farmaci, sulle assunzioni negli ospedali, sulle liste d’attesa. Guidò il gruppo del Movimento 5 Stelle nel 2016 e di nuovo nel 2018."
+    ]
+   },
+   {
+    "titolo": "Il prezzo dei farmaci",
+    "testo": [
+     "Fu ministra della Salute dal giugno 2018 al settembre 2019. Nel febbraio 2019 propose all’Organizzazione mondiale della sanità un testo per rendere pubblici i prezzi delle medicine. Fu approvato a maggio, un po’ alleggerito.",
+     "Chiede agli Stati di scambiarsi informazioni su quanto pagano davvero le cure. “Senza un sogno, senza una visione, nessun cambiamento è possibile”, disse quel giorno."
+    ]
+   }
+  ]
  },
  {
   "id": "pisano",
@@ -12782,14 +12856,39 @@
    "Assessora"
   ],
   "sintesi": "Studiosa di innovazione, portò il tema prima in Comune e poi al governo.",
-  "biografia": "Insegna Gestione dell’innovazione all’Università di Torino. Vi ha diretto il Centro di innovazione tecnologica multidisciplinare. Studia come le nuove tecnologie cambiano il modo di lavorare delle imprese, e su questo ha pubblicato in diversi Paesi. Nel 2016 Chiara Appendino la chiamò nella giunta di Torino, come assessora all’Innovazione. Dal settembre 2019 al febbraio 2021 portò lo stesso tema nel secondo governo Conte.",
+  "biografia": "Cominciò come consulente: aiutava banche, case di moda e aziende farmaceutiche a cambiare tecnologie. Dal 2005 insegna Gestione dell’innovazione all’Università di Torino.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-pisano",
-   "gov-conte2"
+   "gov-conte2",
+   "esteri-pisano",
+   "mid-pisano-2020",
+   "pi-pisano-2020",
+   "open-pisano"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’università",
+    "testo": [
+     "Studia come le nuove tecnologie cambiano il modo di lavorare delle imprese. Dal 2014 al 2016 diresse il Centro di innovazione dell’ateneo, nato per portare la ricerca nelle piccole aziende. Insegnò anche a Londra."
+    ]
+   },
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Nel 2016 Chiara Appendino la chiamò nella giunta di Torino, come assessora all’Innovazione."
+    ]
+   },
+   {
+    "titolo": "Un ministero nuovo",
+    "testo": [
+     "Dal settembre 2019 al febbraio 2021 fu ministra nel secondo governo Conte. Il ministero per l’Innovazione tecnologica e la digitalizzazione nacque con lei.",
+     "Nell’aprile 2020 arrivò l’app IO, per usare dal telefono i servizi pubblici. A giugno fu la volta di Immuni, che avvisava chi era stato vicino a una persona con il Covid. In poco più di un anno le identità digitali passarono da quattro a sedici milioni."
+    ]
+   }
+  ]
  },
  {
   "id": "dadone",
@@ -12808,17 +12907,41 @@
    "Deputata"
   ],
   "sintesi": "Entrò alla Camera prima dei trent’anni.",
-  "biografia": "È nel Movimento 5 Stelle dagli inizi. Ha studiato Giurisprudenza a Torino. Fu eletta alla Camera nel 2013 e nel 2018. Lavorò nella Commissione Affari costituzionali e nel 2015 guidò il gruppo. Dal settembre 2019 al febbraio 2021 fu ministra per la Pubblica amministrazione con Conte. Fu tra i pochi confermati da Draghi, che le affidò le Politiche giovanili fino all’ottobre 2022. In quegli anni aprì un canale su Twitch, dove intervistava chi crea contenuti in rete.",
+  "biografia": "Ha studiato Giurisprudenza a Torino. È nel Movimento 5 Stelle dagli inizi.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-dadone",
    "gov-conte2",
    "gov-draghi",
-   "f36-dadone2"
+   "f36-dadone2",
+   "corcom-dadone",
+   "pi-carta-giovani",
+   "qn-carta-giovani",
+   "blitz-dadone"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/fabiana-dadone-19840212"
+  "camera": "https://storia.camera.it/deputato/fabiana-dadone-19840212",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 2013 e nel 2018. Lavorò nella Commissione Affari costituzionali e nella commissione d’inchiesta sulle mafie. Nel 2015 guidò il gruppo."
+    ]
+   },
+   {
+    "titolo": "Gli uffici pubblici nella pandemia",
+    "testo": [
+     "Dal settembre 2019 al febbraio 2021 fu ministra per la Pubblica amministrazione con Conte. Il 12 marzo 2020 firmò la direttiva che fece del lavoro da casa la regola negli uffici pubblici. In sede restava solo chi serviva sul posto."
+    ]
+   },
+   {
+    "titolo": "Le politiche giovanili",
+    "testo": [
+     "Fu tra i pochi confermati da Draghi, che le affidò i giovani fino all’ottobre 2022. Nel febbraio di quell’anno arrivò sul telefono la Carta giovani nazionale, con sconti fra i diciotto e i trentacinque anni. Aprì anche un canale su Twitch, dove intervistava chi crea contenuti in rete."
+    ]
+   }
+  ]
  },
  {
   "id": "bonetti-elena",
@@ -13276,17 +13399,45 @@
    "Deputata"
   ],
   "sintesi": "Fu presidente della Camera a trentun anni.",
-  "biografia": "Giornalista e consulente editoriale, veniva dall’associazionismo cattolico. Nel 1990 guidò la Consulta cattolica della Lega lombarda, poi quella della Lega Nord. Fu eletta alla Camera nel 1992 e la presiedette dal 1994 al 1996, seconda donna dopo Nilde Iotti. “Come cittadino, e come Presidente della Camera, mi inchino alla Carta costituzionale”, disse nel discorso di insediamento; promise di essere “assolutamente super partes” e chiuse con un saluto alla sua città, Milano. Nel settembre del 1996 passò dal gruppo della Lega a quello misto, poi a Rinnovamento italiano e all’Unione democratica per l’Europa. Lasciata Montecitorio, nel 2001 insegnò alla Link Campus University di Roma e lavorò come giornalista e conduttrice televisiva.",
+  "biografia": "Laureata in Lettere alla Cattolica di Milano, lavorò come consulente editoriale e giornalista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-pivetti",
    "camera-presidenti",
    "cam-seduta-1994",
-   "cam-pivetti-gruppi"
+   "cam-pivetti-gruppi",
+   "quifinanza-pivetti"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/irene-pivetti-19630404"
+  "camera": "https://storia.camera.it/deputato/irene-pivetti-19630404",
+  "capitoli": [
+   {
+    "titolo": "Gli inizi",
+    "testo": [
+     "Veniva dall’associazionismo cattolico. Nel 1990 guidò la Consulta cattolica della Lega lombarda, poi quella della Lega Nord. Fu eletta alla Camera nel 1992."
+    ]
+   },
+   {
+    "titolo": "Presidente a trentun anni",
+    "testo": [
+     "Nell’aprile 1994 l’Aula la scelse alla quarta votazione, con 347 voti su 617. Era la seconda donna dopo Nilde Iotti e la persona più giovane mai arrivata a quella carica.",
+     "“Come cittadino, e come Presidente della Camera, mi inchino alla Carta costituzionale”, disse nel discorso di insediamento. Promise di essere “assolutamente super partes” e chiuse con un saluto alla sua città, Milano. Restò in carica fino al 1996."
+    ]
+   },
+   {
+    "titolo": "Gli ultimi anni alla Camera",
+    "testo": [
+     "Nel settembre del 1996 passò dal gruppo della Lega a quello misto. Aderì poi a Rinnovamento italiano e all’Unione democratica per l’Europa."
+    ]
+   },
+   {
+    "titolo": "Dopo Montecitorio",
+    "testo": [
+     "Lasciò la Camera nel 2001. In quell’anno insegnò alla Link Campus University di Roma. Lavorò poi come giornalista e conduttrice televisiva."
+    ]
+   }
+  ]
  },
  {
   "id": "boldrini",
@@ -13307,15 +13458,49 @@
    "Deputata"
   ],
   "sintesi": "Per quattordici anni parlò in Italia a nome dei rifugiati.",
-  "biografia": "Lavorò in Rai dopo la laurea in Giurisprudenza, presa a Roma nel 1985. Nel 1989 entrò nelle agenzie dell’Onu: quattro anni alla Fao, poi le missioni nell’ex Jugoslavia, in Afghanistan, in Iraq, in Sudan, in Angola e in Ruanda. Dal 1998 al 2012 fu portavoce dell’Alto commissariato per i rifugiati. Eletta alla Camera nel 2013, la presiedette dal 16 marzo di quell’anno al 22 marzo 2018: terza donna in quel ruolo. È stata rieletta deputata nel 2018 e nel 2022.",
+  "biografia": "Dopo la laurea in Giurisprudenza, presa a Roma nel 1985, lavorò alcuni anni in Rai.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-boldrini",
-   "camera-presidenti"
+   "camera-presidenti",
+   "cam-boldrini-pres",
+   "leggioggi-boldrini",
+   "cox-relazione",
+   "lavoce-sala-donne",
+   "giornale-sala-donne",
+   "post-boldrini"
   ],
   "raccolta": "governo",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/laura-boldrini-19610428"
+  "camera": "https://storia.camera.it/deputato/laura-boldrini-19610428",
+  "capitoli": [
+   {
+    "titolo": "Con le Nazioni Unite",
+    "testo": [
+     "Nel 1989 entrò nelle agenzie dell’Onu: quattro anni alla Fao, poi il Programma alimentare mondiale. Andò in missione nell’ex Jugoslavia, in Afghanistan, in Iraq, in Sudan, in Angola e in Ruanda.",
+     "Dal 1998 al 2012 fu portavoce dell’Alto commissariato per i rifugiati. In quegli anni lavorò a lungo a Lampedusa, che le diede la cittadinanza onoraria."
+    ]
+   },
+   {
+    "titolo": "Presidente della Camera",
+    "testo": [
+     "Eletta deputata nel 2013, il 16 marzo diventò presidente: terza donna in quel ruolo. Nel primo discorso ricordò le persone morte nel Mediterraneo. Lasciò la presidenza il 22 marzo 2018.",
+     "Nel 2016 istituì una commissione sull’odio e il razzismo, intitolata alla deputata britannica Jo Cox, uccisa in quell’anno."
+    ]
+   },
+   {
+    "titolo": "La Sala delle Donne",
+    "testo": [
+     "Il 14 luglio 2016 inaugurò a Montecitorio la sala con i ritratti delle prime: le ventuno Costituenti, dieci sindache del 1946, Nilde Iotti, Tina Anselmi. Per la presidenza della Repubblica e quella del Consiglio, che nessuna aveva ancora avuto, c’erano gli specchi: ogni visitatrice poteva guardarsi e immaginarsi lì."
+    ]
+   },
+   {
+    "titolo": "Ancora deputata",
+    "testo": [
+     "È stata rieletta nel 2018 e nel 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "contri",
@@ -13853,14 +14038,43 @@
    "Governo"
   ],
   "sintesi": "Prima di lei nessuna donna aveva guidato un’università milanese.",
-  "biografia": "Medica, specializzata in Medicina nucleare a Milano, fece ricerca al San Raffaele. Insegna Diagnostica per immagini alla Bicocca, di cui fu rettrice dal 2013 al 2019. Dal 2011 al 2015 fu vicepresidente del Consiglio nazionale delle ricerche. Per il ministero seguì Horizon 2020, il programma europeo per la ricerca, e dal 2016 lavorò alla nascita di Human Technopole. Fu ministra per tutta la durata del governo Draghi, dal febbraio 2021 all’ottobre 2022.",
+  "biografia": "Medica, si specializzò in Medicina nucleare a Milano nel 1989.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato dalla Treccani.",
   "fonti": [
    "tre-messa",
-   "gov-draghi"
+   "gov-draghi",
+   "nazione-messa",
+   "legge-doppia-laurea",
+   "mur-doppia-laurea"
   ],
   "raccolta": "governo",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In ospedale",
+    "testo": [
+     "Per quasi vent’anni unì la ricerca e la cura dei pazienti al San Raffaele. Dal 2005 lavorò all’ospedale San Gerardo di Monza, dove diresse la Medicina nucleare."
+    ]
+   },
+   {
+    "titolo": "Rettrice",
+    "testo": [
+     "Insegna Diagnostica per immagini a Milano-Bicocca, di cui fu rettrice dal 2013 al 2019. Dal 2011 al 2015 fu anche vicepresidente del Consiglio nazionale delle ricerche. Per il ministero seguì Horizon 2020, il programma europeo per la ricerca, e dal 2016 lavorò alla nascita di Human Technopole."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu ministra dell’Università per tutta la durata del governo Draghi, dal febbraio 2021 all’ottobre 2022. In quel periodo diventò possibile frequentare due corsi di laurea insieme: era vietato dal 1933."
+    ]
+   },
+   {
+    "titolo": "Al Don Gnocchi",
+    "testo": [
+     "Nell’ottobre 2023 è diventata direttrice scientifica della Fondazione Don Gnocchi, che si occupa di riabilitazione."
+    ]
+   }
+  ]
  },
  {
   "id": "casellati",
