@@ -19296,18 +19296,50 @@
    "Assessora"
   ],
   "sintesi": "Si è occupata di scuola in Parlamento, al governo e in Regione.",
-  "biografia": "Dal 2001 al 2006 fu sottosegretaria all’Istruzione. Ha una laurea in pedagogia. Presiedette la Commissione Cultura della Camera dal 2008 all’aprile del 2012, quando la lasciò per fare l’assessora all’Istruzione in Lombardia. È tornata a Montecitorio per un’altra legislatura nel 2018. Le prime proposte sulla scuola sono del 1996: gli organi di governo degli istituti, gli scambi con l’estero, la mensa per chi ci lavora.",
+  "biografia": "Faceva la maestra. A ventisette anni diventò direttrice didattica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tt-aprea",
    "aff-aprea",
    "ddl-2411",
    "ddl-2432",
-   "ddl-2433"
+   "ddl-2433",
+   "gov-berl2",
+   "gov-berl3",
+   "meeting-aprea",
+   "egea-aprea",
+   "tutto-aprea",
+   "legge-53-2003"
   ],
   "camera": "https://storia.camera.it/deputato/valentina-aprea-19560717",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le prime proposte",
+    "testo": [
+     "Entrò alla Camera nel 1994. Due anni dopo presentò testi sugli organi di governo degli istituti, sugli scambi con l’estero e sulla mensa per chi lavora a scuola."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal 2001 al 2006 fu sottosegretaria all’Istruzione con Letizia Moratti. Collaborò a scrivere la riforma della scuola del 2003."
+    ]
+   },
+   {
+    "titolo": "In Lombardia",
+    "testo": [
+     "Dal 2008 presiedeva la Commissione Cultura della Camera. Nel 2012 la lasciò per fare l’assessora regionale all’Istruzione, incarico che tenne fino al 2018. Per un periodo seguì anche il lavoro."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Nel 2001 aveva pubblicato “La scuola che non c’è”. Nel 2019, tornata deputata, scrisse “La scuola dei Centennials”: parla dei ragazzi nati dopo il Duemila, che non hanno conosciuto il mondo senza internet."
+    ]
+   }
+  ]
  },
  {
   "id": "parenti-tiziana",
@@ -19419,15 +19451,46 @@
    "Governo"
   ],
   "sintesi": "Economista, lavorò al Tesoro con Ciampi negli anni dell’ingresso nell’euro.",
-  "biografia": "Fu sottosegretaria dal maggio del 1996 al luglio del 1999, con i governi Prodi e D’Alema. Nel 2001, da deputata, propose di dare ai giovani una somma iniziale per ridurre le disuguaglianze. Alla Fondazione Basso dirige una scuola che si chiama “Vivere la democrazia, costruire la sfera pubblica” e per la Cgil coordina il forum sull’economia. Scrive soprattutto di lavoro.",
+  "biografia": "Ha studiato Filosofia alla Sapienza e poi ricerca sociale. Nel 1984 fu invitata a insegnare alla Georgetown University, negli Stati Uniti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "do-pennacchi",
-   "ddl-14725"
+   "ddl-14725",
+   "gov-prodi1",
+   "gov-dalema1",
+   "socialmente-pennacchi",
+   "futura-pennacchi",
+   "ibs-pennacchi"
   ],
   "camera": "https://storia.camera.it/deputato/laura-maria-pennacchi-19480709",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Tesoro",
+    "testo": [
+     "Fu sottosegretaria dal maggio del 1996 al luglio del 1999, con i governi di Romano Prodi e Massimo D’Alema. Con Prodi il ministro era Carlo Azeglio Ciampi."
+    ]
+   },
+   {
+    "titolo": "Una somma per cominciare",
+    "testo": [
+     "Nel 2001, da deputata, propose di dare ai giovani un capitale iniziale per ridurre le disuguaglianze."
+    ]
+   },
+   {
+    "titolo": "Gli studi",
+    "testo": [
+     "I suoi libri parlano di pensioni, tasse e beni comuni. “Filosofia dei beni comuni” è del 2012, “Democrazia economica” del 2021, “Nonostante Hobbes” del 2025."
+    ]
+   },
+   {
+    "titolo": "Una scuola di politica",
+    "testo": [
+     "La dirige alla Fondazione Basso: si chiama “Vivere la democrazia, costruire la sfera pubblica”. Per la Cgil coordina il forum sull’economia."
+    ]
+   }
+  ]
  },
  {
   "id": "valpiana",
@@ -19666,16 +19729,43 @@
    "Governo"
   ],
   "sintesi": "Avvocata penalista, rimase in Parlamento diciannove anni.",
-  "biografia": "Entrò al Senato nel 1994 e fu segretaria della commissione Giustizia, poi vicepresidente della Giunta delle elezioni. Dal 2001 al 2006 fu sottosegretaria all’Istruzione, all’università e alla ricerca. Al ministero presiedette il tavolo che doveva riscrivere gli esami di Stato per l’accesso alle professioni, insieme agli ordini. Passò poi alla Camera. Nel 2011 rinunciò a un incarico in Poste Italiane e rimase deputata.",
+  "biografia": "In famiglia erano quasi tutti medici. Lei scelse l’avvocatura.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2272",
    "post-siliquini",
-   "tds-siliquini"
+   "tds-siliquini",
+   "gov-berl2",
+   "gov-berl3",
+   "aifi-siliquini",
+   "legge-234-1997",
+   "giornale-siliquini"
   ],
   "camera": "https://storia.camera.it/deputato/maria-grazia-siliquini-19480415",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Giustizia",
+    "testo": [
+     "Entrò al Senato nel 1994. Fu segretaria della commissione Giustizia, poi vicepresidente della Giunta delle elezioni.",
+     "Nel 1996 presentò una proposta sull’abuso d’ufficio. Il Senato la unì ad altre e l’anno dopo diventarono legge."
+    ]
+   },
+   {
+    "titolo": "Le professioni",
+    "testo": [
+     "Dal 2001 al 2006 fu sottosegretaria all’Istruzione, all’università e alla ricerca. Aveva la delega sull’accesso alle professioni: presiedette il tavolo che doveva riscrivere gli esami di Stato, insieme agli ordini.",
+     "Nell’ottobre del 2005 scrisse ai fisioterapisti. Voleva che il Parlamento approvasse gli ordini per le professioni sanitarie prima della fine della legislatura."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi rimase dal 2006 al 2013. Nel 2011 rinunciò a un incarico in Poste Italiane per restare deputata."
+    ]
+   }
+  ]
  },
  {
   "id": "bedoni",
@@ -19924,20 +20014,58 @@
    "Sedicesima legislatura (2008–2013)",
    "Diciassettesima legislatura (2013–2018)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Ha lavorato perché le donne fossero di più nei Comuni e nelle Regioni.",
-  "biografia": "Fu tra le firmatarie della proposta di legge sulla rappresentanza di genere negli enti locali. Propose anche di istituire un difensore civico nazionale. Dal maggio del 2013 fu sottosegretaria alla Presidenza del Consiglio con Letta, poi con Renzi e Gentiloni. “Se tutte le riunioni si fanno alle 20 di sera”, ha osservato, le donne partecipano meno, perché su di loro resta il peso della famiglia.",
+  "biografia": "Si laureò in Filosofia. A Sezze, dov’è nata, fu consigliera comunale con il Pci dal 1985 al 1990.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. All’anagrafe è Maria Teresa.",
   "fonti": [
    "lq-amici",
    "mg-amici",
    "ic-amici",
-   "ddl-33358"
+   "ddl-33358",
+   "gov-renzi",
+   "gov-gentiloni",
+   "corriere-amici",
+   "tre-amici",
+   "l-215-12"
   ],
   "camera": "https://storia.camera.it/deputato/maria-teresa-amici-19580511",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Nel partito",
+    "testo": [
+     "Fu responsabile delle donne per il Lazio e si occupò dell’organizzazione a Roma. Guidò poi la federazione di Latina. Alla Camera arrivò nel 1994."
+    ]
+   },
+   {
+    "titolo": "Più donne nei Comuni",
+    "testo": [
+     "Firmò con altre deputate una proposta per aumentare la presenza delle donne nei consigli e nelle giunte. La legge fu approvata nel novembre del 2012."
+    ]
+   },
+   {
+    "titolo": "A Palazzo Chigi",
+    "testo": [
+     "Dal maggio del 2013 al 2018 fu sottosegretaria alla Presidenza del Consiglio, con Enrico Letta, Matteo Renzi e Paolo Gentiloni. Curava i rapporti con il Parlamento e, dal 2014, anche le riforme."
+    ]
+   },
+   {
+    "titolo": "Le riunioni della sera",
+    "testo": [
+     "“Se tutte le riunioni si fanno alle 20 di sera”, ha osservato, le donne partecipano meno, perché su di loro resta il peso della famiglia."
+    ]
+   },
+   {
+    "titolo": "Il difensore civico",
+    "testo": [
+     "Fra le sue proposte c’era anche un difensore civico nazionale."
+    ]
+   }
+  ]
  },
  {
   "id": "signorino",
@@ -20594,18 +20722,51 @@
    "Quattordicesima legislatura (2001–2006)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Insegnante, fu sottosegretaria al Lavoro e poi garante per l’infanzia in Toscana.",
-  "biografia": "Diventò deputata nel 1999, a legislatura avviata. Dal giugno 2001 al maggio 2006 fu al governo, con delega al Lavoro e alle politiche sociali. Nel 2011 si candidò a sindaca di Arezzo, la sua città. Alla fine di quell’anno fu eletta garante per l’infanzia della Toscana, un incarico appena istituito. Nel maggio del 2012 portò in Parlamento i dati della regione sugli affidi e parlò della chiusura degli istituti per minori: una “scelta coraggiosa”, disse.",
+  "biografia": "Insegnava. Diventò deputata nel 1999, a legislatura avviata, e due anni dopo senatrice.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’ingresso alla Camera è ricavato dall’iscrizione al gruppo, il 6 luglio 1999.",
   "fonti": [
    "na-sestini",
-   "cam-sestini"
+   "cam-sestini",
+   "gov-berl2",
+   "gov-berl3",
+   "to-sestini",
+   "naz-sestini-2",
+   "artigiani-sestini"
   ],
   "camera": "https://storia.camera.it/deputato/grazia-sestini-19580501",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal giugno del 2001 al maggio del 2006 fu sottosegretaria al Lavoro e alle politiche sociali."
+    ]
+   },
+   {
+    "titolo": "Arezzo",
+    "testo": [
+     "Dopo alcuni anni lontana dalla politica, nel 2011 si candidò a sindaca della sua città. Non fu eletta e guidò in Consiglio comunale il gruppo del Popolo della libertà."
+    ]
+   },
+   {
+    "titolo": "La garante",
+    "testo": [
+     "A dicembre il Consiglio regionale la scelse, con quaranta voti, come garante per l’infanzia della Toscana. L’incarico era appena nato. Per assumerlo lasciò il Comune.",
+     "Nel maggio del 2012 portò in Parlamento i dati della regione sugli affidi. Parlò della chiusura degli istituti per minori: una “scelta coraggiosa”, disse."
+    ]
+   },
+   {
+    "titolo": "Con i genitori",
+    "testo": [
+     "Andò anche a parlare ai genitori, in un incontro degli artigiani aretini. “È una comunità quella che educa”, spiegò: i ragazzi imparano dalla passione che vedono negli adulti."
+    ]
+   }
+  ]
  },
  {
   "id": "debiasio-calimani",
@@ -20653,17 +20814,47 @@
    "Governo"
   ],
   "sintesi": "Avvocata, arrivò alla politica dall’Azione cattolica.",
-  "biografia": "Fece parte dei Cristiano sociali e fu eletta alla Camera per due legislature; nella seconda fu segretaria della commissione Giustizia. Dal 2006 al 2008 fu sottosegretaria all’Interno con la delega all’immigrazione. Ha diretto l’ufficio legislativo del gruppo del Partito Democratico al Senato. Da deputata propose centri comunali per le persone senza casa e misure per le vittime delle stragi e del terrorismo.",
+  "biografia": "Avvocata, veniva dall’Azione cattolica e poi dai Cristiano sociali.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tr-lucidi",
    "ma-lucidi",
    "ddl-6501",
-   "ddl-12681"
+   "ddl-12681",
+   "gov-prodi2",
+   "imm-lucidi",
+   "stranieri-lucidi"
   ],
   "camera": "https://storia.camera.it/deputato/marcella-lucidi-19631217",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Fu eletta alla Camera nel 1996 e nel 2001. Nella seconda legislatura fu segretaria della commissione Giustizia.",
+     "Chiese centri comunali per le persone senza casa e misure per le vittime delle stragi e del terrorismo."
+    ]
+   },
+   {
+    "titolo": "Al Viminale",
+    "testo": [
+     "Dal 2006 al 2008 fu sottosegretaria all’Interno, con Giuliano Amato ministro. Aveva la delega all’immigrazione. Nella primavera del 2007 riunì i prefetti delle città con i centri per stranieri. I primi a chiudere dovevano essere quelli di Ragusa, Crotone e Brindisi."
+    ]
+   },
+   {
+    "titolo": "Le parole dei giornali",
+    "testo": [
+     "Quell’anno la Federazione della stampa preparava un codice per le notizie su immigrati e rifugiati. Lucidi la definì “un’iniziativa giusta e necessaria” e offrì l’aiuto del ministero."
+    ]
+   },
+   {
+    "titolo": "Dopo il governo",
+    "testo": [
+     "Coordinò il gruppo sull’immigrazione della Fondazione Italianieuropei. Ha diretto l’ufficio legislativo del gruppo del Partito Democratico al Senato."
+    ]
+   }
+  ]
  },
  {
   "id": "acciarini",
@@ -20680,21 +20871,54 @@
    "Quattordicesima legislatura (2001–2006)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Preside, della scuola ha fatto il suo tema per trent’anni.",
-  "biografia": "Fu consigliera comunale a Torino e lavorò nella Cgil Scuola. Alla Camera fece la segretaria della commissione Cultura per tutta la legislatura. Dal 2006 al 2008 fu sottosegretaria alle Politiche per la famiglia. Con Alba Sasso ha scritto “Prima di tutto la scuola”. Propose una legge sugli organi collegiali della scuola e una contro i combattimenti fra animali.",
+  "biografia": "Insegnò alle superiori e poi fece la preside. A Torino fu nella segreteria della Cgil Scuola e in Consiglio comunale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-4321",
    "vl-acciarini",
    "ga-acciarini",
    "ddl-2891",
-   "ddl-13384"
+   "ddl-13384",
+   "gov-prodi2",
+   "delega-acciarini",
+   "gilda-acciarini",
+   "cn-acciarini",
+   "legge-189-2004"
   ],
   "camera": "https://storia.camera.it/deputato/maria-chiara-acciarini-19431001",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli organi collegiali",
+    "testo": [
+     "Alla Camera fu segretaria della commissione Cultura per tutta la legislatura. Propose nuove regole per gli organi in cui docenti, genitori e studenti decidono insieme."
+    ]
+   },
+   {
+    "titolo": "Gli animali",
+    "testo": [
+     "Passata al Senato, presentò due testi contro i maltrattamenti e i combattimenti. Confluirono nella legge del luglio 2004."
+    ]
+   },
+   {
+    "titolo": "Le sezioni primavera",
+    "testo": [
+     "Dal 2006 al 2008 fu sottosegretaria alle Politiche per la famiglia, con Rosy Bindi. Nel 2007 partirono le sezioni per i bambini fra i due e i tre anni. “Siamo riusciti a dare una risposta concreta alle donne che lavorano”, disse."
+    ]
+   },
+   {
+    "titolo": "Torino",
+    "testo": [
+     "È fra le fondatrici di “Emily in Italia”, nata per portare più donne nella vita pubblica. È stata nel consiglio di amministrazione dell’Università e nella segreteria del Coordinamento antifascista.",
+     "Con Alba Sasso ha scritto “Prima di tutto la scuola”. Nel settembre del 2026 pubblicava ancora articoli sull’argomento."
+    ]
+   }
+  ]
  },
  {
   "id": "armosino",
@@ -20716,15 +20940,42 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Prima donna presidente della Provincia di Asti.",
-  "biografia": "Avvocata cassazionista, esperta di diritto delle società, fu deputata per quattro legislature e lavorò nelle commissioni Finanze e Bilancio. Dal 2001 al 2006 fu sottosegretaria all’Economia. Dal 2008 al 2012 guidò la Provincia; ha presieduto anche l’azienda turistica di Asti. Nella primavera del 2026 entrò nel consiglio di amministrazione della Banca di Asti e in autunno ne è diventata presidente.",
+  "biografia": "Avvocata cassazionista, esperta di diritto delle società, entrò alla Camera nel 1996.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-armosino",
    "ga-armosino",
-   "np-armosino"
+   "np-armosino",
+   "gov-berl2",
+   "gov-berl3",
+   "astigiani-armosino",
+   "ga-armosino-2",
+   "monf-armosino",
+   "ga-armosino-3"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I conti",
+    "testo": [
+     "Fu deputata per quattro legislature e lavorò nelle commissioni Finanze e Bilancio. Dal 2001 al 2006 fu sottosegretaria all’Economia."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Asti",
+    "testo": [
+     "Vinse il ballottaggio nell’aprile del 2008, due settimane dopo essere stata rieletta alla Camera. Nessuna donna aveva mai guidato l’ente.",
+     "Si dimise l’8 ottobre 2012. Ai consiglieri scrisse che i tagli dello Stato avrebbero portato la Provincia in squilibrio, nonostante i risparmi già fatti."
+    ]
+   },
+   {
+    "titolo": "In città",
+    "testo": [
+     "Ha presieduto l’azienda turistica di Asti. Nella primavera del 2026 entrò nel consiglio di amministrazione della Banca di Asti. In autunno ne è diventata presidente, anche qui prima donna."
+    ]
+   }
+  ]
  },
  {
   "id": "abbondanzieri",
@@ -21166,18 +21417,51 @@
    "Assessora"
   ],
   "sintesi": "Portò i servizi in rete al Comune di Prato, poi se ne occupò al governo.",
-  "biografia": "Insegnava lettere al liceo Copernico di Prato. Fu assessora alla Provincia di Firenze dal 1987 al 1994 e poi al Comune di Prato, dove seguì i servizi on line e la semplificazione degli uffici. Alla Camera propose incentivi per la banda larga e la firma digitale per i referendum. Nel 2006 diventò sottosegretaria alle Riforme e all’Innovazione nella pubblica amministrazione. Dal 2020 presiede il Teatro Politeama Pratese.",
+  "biografia": "Si laureò in Lettere e fu assistente di Italianistica all’Università di Firenze. Insegnò poi al liceo Copernico di Prato.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-17692",
    "k4b-magnolfi",
    "na-magnolfi",
    "ddl-20798",
-   "ddl-21893"
+   "ddl-21893",
+   "gov-prodi2",
+   "naz-magnolfi-2",
+   "nove-magnolfi",
+   "pi-magnolfi",
+   "tvp-magnolfi",
+   "tvp-magnolfi-2"
   ],
   "camera": "https://storia.camera.it/deputato/beatrice-maria-magnolfi-19510814",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Provincia",
+    "testo": [
+     "Dal 1987 al 1994 fu assessora alla Provincia di Firenze: cultura, turismo, scuola e pari opportunità."
+    ]
+   },
+   {
+    "titolo": "Il Comune trasparente",
+    "testo": [
+     "Dal 1995 al 2001 fu assessora a Prato. Seguiva la trasparenza, il personale e i servizi on line. Nel 1999 raccontò quel lavoro in un libro, “Dalla parte dei cittadini”, con la prefazione di Giuliano Amato."
+    ]
+   },
+   {
+    "titolo": "Meno carta",
+    "testo": [
+     "Alla Camera propose incentivi per la banda larga e la firma digitale per i referendum. Nel 2006 diventò sottosegretaria alle Riforme e all’Innovazione nella pubblica amministrazione.",
+     "Notò che negli uffici le tecnologie “si sono sovrapposte all’uso della carta”. Per lei le leggi c’erano già: mancava la cultura digitale."
+    ]
+   },
+   {
+    "titolo": "Il teatro",
+    "testo": [
+     "Era stata nel consiglio del Metastasio. Dal 2011 al 2021 presiedette la Fondazione Toscana Spettacolo. Dal 2020 presiede il Politeama Pratese, che apre anche la mattina agli studenti. “Voglio che il Politeama viva sempre con ogni sua parte”, ha detto."
+    ]
+   }
+  ]
  },
  {
   "id": "motta",
@@ -21283,17 +21567,49 @@
    "Senatrice",
    "Governo"
   ],
-  "sintesi": "Neuroradiologa, è stata sottosegretaria con delega al turismo.",
-  "biografia": "Entrò alla Camera nel 2001 e ne uscì nel 2018, con cinque anni al Senato in mezzo. Medica, seguì soprattutto la sanità e fu vicepresidente della commissione Affari sociali. Al Senato partecipò alle inchieste sui morti sul lavoro e sul traffico dei rifiuti. Al ministero dei Beni culturali ebbe la delega al turismo: nel 2017 guidò in Vietnam un gruppo di operatori italiani.",
+  "sintesi": "Neuroradiologa, dopo diciassette anni in Parlamento tornò in ospedale.",
+  "biografia": "Era medica quando fu eletta alla Camera, nel 2001, nel collegio di Crotone.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-17846",
    "qs-bianchi",
-   "mic-bianchi"
+   "mic-bianchi",
+   "gov-renzi",
+   "gov-gentiloni",
+   "tre-bianchi",
+   "legge-40-2004",
+   "udc-bianchi",
+   "si-bianchi"
   ],
   "camera": "https://storia.camera.it/deputato/dorina-bianchi-19660603",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Fu tra i relatori alla Camera della legge sulla procreazione assistita, approvata nel 2004. Due anni dopo diventò vicepresidente della commissione Affari sociali."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Vi rimase dal 2008 al 2013. Partecipò alle inchieste sui morti sul lavoro e sul traffico dei rifiuti. Nel 2011 si candidò a sindaca di Crotone, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "Il turismo",
+    "testo": [
+     "Dal gennaio del 2016 al 2018 fu sottosegretaria ai Beni culturali, con la delega al turismo. Nel 2017 guidò in Vietnam un gruppo di operatori italiani."
+    ]
+   },
+   {
+    "titolo": "Il ritorno in ospedale",
+    "testo": [
+     "Nel 2018 scelse di non ricandidarsi. Riprese a lavorare come radiologa all’Istituto tumori Regina Elena di Roma: “una professione per cui ho studiato tanto”."
+    ]
+   }
+  ]
  },
  {
   "id": "deiana",
