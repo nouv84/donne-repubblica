@@ -18234,7 +18234,7 @@
    "Sindaca"
   ],
   "sintesi": "Guidò la Provincia di Roma per tre anni, poi fu sindaca del suo paese.",
-  "biografia": "Impiegata e funzionaria di partito, diventò presidente della Provincia il 30 luglio 1987 e lo restò fino all’agosto del 1990. Nel programma mise l’ambiente, i servizi sociali e l’idea di un ente metropolitano. Continuò a chiederlo anche dal Senato, nel 1994. L’anno dopo la elessero sindaca di Olevano Romano, dove rimase fino al 1999. Negli ultimi mesi in Senato, dal dicembre 2000, presiedette i parlamentari che vigilano sulla Cassa depositi e prestiti. Fra le sue proposte ci fu quella di cedere al Comune di Fiumicino il Villaggio dei pescatori.",
+  "biografia": "Impiegata e funzionaria di partito, guidò la Provincia di Roma prima di arrivare in Parlamento.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2185",
@@ -18246,7 +18246,28 @@
   ],
   "camera": "https://storia.camera.it/deputato/maria-antonietta-sartori-19471009",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre anni in Provincia",
+    "testo": [
+     "Diventò presidente il 30 luglio 1987 e lo restò fino all’agosto del 1990. Nel programma mise la tutela dell’ambiente e dei beni culturali, i servizi sociali e i trasporti. Voleva anche trasformare la Provincia in un ente metropolitano."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Continuò a chiederlo dal Senato, nel 1994: i problemi della capitale, a cominciare dal traffico, andavano affrontati in un ambito più ampio.",
+     "Fra le sue proposte ci fu quella di cedere al Comune di Fiumicino il Villaggio dei pescatori. Negli ultimi mesi, dal dicembre del 2000, presiedette i parlamentari che vigilano sulla Cassa depositi e prestiti."
+    ]
+   },
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Nel 1995 la elessero a Olevano Romano, il suo paese. Vi rimase fino al 1999."
+    ]
+   }
+  ]
  },
  {
   "id": "giuntella",
@@ -19537,7 +19558,7 @@
   ],
   "sintesi": "Ha guidato la Provincia di Avellino dopo essere stata sindaca di Atripalda.",
   "biografia": "Nata a Montella, insegnò lettere nei licei di Ariano, Avellino e Mirabella.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La data in cui lasciò la Camera è da verificare.",
   "fonti": [
    "ol-desimone",
    "min-2006",
@@ -43748,7 +43769,7 @@
    "Consigliera regionale"
   ],
   "sintesi": "Insegnava all’università ed entrò in politica nel 1996, con una lista civica.",
-  "biografia": "Cominciò nella lista dei Cittadini di Riccardo Illy e fu eletta prima in Comune e poi in Consiglio regionale. Nel 2006 vinse il ballottaggio per la Provincia di Trieste con il 50,8 per cento dei voti. Un secondo mandato cominciò il 1º giugno 2011. Come presidente rappresentò la Provincia nel protocollo del 5 aprile 2016 sulla Ferriera di Servola: gli enti si impegnavano a scambiarsi informazioni per prevenire le malattie professionali degli operai. Dal luglio 2016 fu consigliera comunale di Trieste.",
+  "biografia": "Docente universitaria, cominciò nella lista dei Cittadini di Riccardo Illy. Fu eletta prima in Comune e poi in Consiglio regionale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2010",
@@ -43756,7 +43777,27 @@
    "regione-bassa-poropat"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Provincia di Trieste",
+    "testo": [
+     "Nel 2006 vinse il ballottaggio con il 50,8 per cento dei voti. Un secondo mandato cominciò il 1º giugno 2011."
+    ]
+   },
+   {
+    "titolo": "La Ferriera di Servola",
+    "testo": [
+     "Il 5 aprile 2016 rappresentò la Provincia nel protocollo sullo stabilimento. Gli enti si impegnavano a scambiarsi informazioni per prevenire le malattie professionali degli operai."
+    ]
+   },
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Dal luglio del 2016 fu consigliera comunale di Trieste."
+    ]
+   }
+  ]
  },
  {
   "id": "casagrande-esposto",
@@ -44091,16 +44132,39 @@
    "Assessora"
   ],
   "sintesi": "Insegnante alle medie, guidò la Provincia di Bologna per due mandati.",
-  "biografia": "Dal 1974 insegnò nelle scuole medie di Bologna e provincia, e anche nell’istituto di osservazione minorile di via del Pratello. Aveva studiato Filosofia. Nel 1996 entrò in Provincia come assessora all’Istruzione e all’Edilizia scolastica, poi anche alla Formazione professionale. Presidente dal 2004, tenne per sé le Politiche di pace e il governo metropolitano. Il bilancio di metà mandato contava 45 milioni di euro per nuove aule. Fu rieletta nel 2009. Il 9 luglio 2013 presentò il patto del Piano strategico metropolitano.",
+  "biografia": "Laureata in Filosofia, fu per anni dirigente dell’Azione Cattolica, a Bologna e a livello nazionale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2010",
    "provinci-draghetti",
    "provinci-draghetti-2",
-   "comune-d-draghetti"
+   "comune-d-draghetti",
+   "alt-draghetti",
+   "upi-draghetti"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Dal 1974 insegnò nelle medie di Bologna e provincia, e anche nell’istituto di osservazione minorile di via del Pratello. Nel 1996 entrò in Provincia come assessora all’Istruzione e all’Edilizia scolastica, poi anche alla Formazione professionale."
+    ]
+   },
+   {
+    "titolo": "Presidente",
+    "testo": [
+     "Eletta nel 2004, tenne per sé le Politiche di pace e il governo metropolitano. Il bilancio di metà mandato contava 45 milioni di euro per le aule. Fu rieletta nel 2009.",
+     "Il 9 luglio 2013 presentò il patto del Piano strategico metropolitano, preparato in tre incontri pubblici e quattro gruppi di lavoro. Disse che era servito “un pensiero lungo”, poi largo, poi profondo."
+    ]
+   },
+   {
+    "titolo": "Il lavoro delle donne",
+    "testo": [
+     "Nell’ottobre del 2014 salutò un convegno sulle lotte agrarie. Ricordò che le contadine emiliane avevano contribuito in modo decisivo all’economia, spesso senza un riconoscimento adeguato."
+    ]
+   }
+  ]
  },
  {
   "id": "giudici",
@@ -44119,7 +44183,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Nel 2010 il Consiglio provinciale si riunì con lei sull’isola dell’Asinara per parlare di lavoro.",
-  "biografia": "Laureata, negli elenchi del Ministero figura tra gli imprenditori. Diventò presidente della Provincia di Sassari nel maggio 2005 e cominciò un secondo mandato nel giugno 2010. Poche settimane dopo ci fu la seduta all’Asinara, dove erano i cassintegrati della Vinyls: chiese unità e pianificazione per difendere l’occupazione, a partire dalla chimica. Nel 2012 la Provincia fu tra gli enti dell’accordo per la mobilità ciclabile nell’area di Sassari, con la Regione e i Comuni. L’incarico terminò nel maggio 2015.",
+  "biografia": "Laureata, negli elenchi del Ministero figura tra gli imprenditori. Diventò presidente della Provincia di Sassari nel maggio del 2005.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2012",
@@ -44127,7 +44191,22 @@
    "regione-giudici"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Consiglio all’Asinara",
+    "testo": [
+     "Cominciò un secondo mandato nel giugno del 2010. Poche settimane dopo il Consiglio si riunì sull’isola, a Cala Reale. Da oltre quattro mesi i cassintegrati della Vinyls occupavano l’ex supercarcere.",
+     "Chiese unità e pianificazione per difendere l’occupazione, a partire dalla chimica. Finita la seduta, gli amministratori raggiunsero gli operai."
+    ]
+   },
+   {
+    "titolo": "Gli ultimi anni",
+    "testo": [
+     "Nel 2012 la Provincia fu tra gli enti dell’accordo per la mobilità ciclabile nell’area di Sassari, con la Regione e i Comuni. L’incarico terminò nel maggio del 2015."
+    ]
+   }
+  ]
  },
  {
   "id": "degani",
@@ -44210,17 +44289,33 @@
    "Consigliera regionale"
   ],
   "sintesi": "Era alla guida della Provincia di Ferrara durante il terremoto dell’Emilia del 2012.",
-  "biografia": "Impiegata amministrativa, nel 2004 entrò nel Consiglio provinciale di Ferrara con i Democratici di sinistra. Cinque anni dopo diventò presidente della Provincia. Il 29 maggio 2012, dopo nuove scosse, chiese all’Ufficio scolastico regionale di chiudere in anticipo l’anno scolastico, garantendo gli esami di Stato. Dal dicembre 2014 è consigliera regionale dell’Emilia-Romagna, confermata nel 2020 con 5.406 preferenze. Nel dicembre 2024 l’Assemblea legislativa la elesse questora con 33 voti.",
+  "biografia": "Impiegata amministrativa, nel 2004 entrò nel Consiglio provinciale di Ferrara con i Democratici di sinistra. Cinque anni dopo diventò presidente.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2012",
    "blitz-qu-zappaterra",
    "il-resto-zappaterra",
    "il-resto-zappaterra-2",
-   "regione-zappaterra"
+   "regione-zappaterra",
+   "un-zappaterra"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il terremoto del 2012",
+    "testo": [
+     "Il 29 maggio, dopo nuove scosse, chiese all’Ufficio scolastico regionale di chiudere in anticipo l’anno scolastico, garantendo gli esami di Stato. In settembre, con i lavori avviati, disse che lì solidarietà e istituzioni “funzionano ancora”."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "È consigliera dell’Emilia-Romagna dal dicembre del 2014. Confermata nel 2020 con 5.406 preferenze, diventò capogruppo del Partito Democratico. Fece notare che nella maggioranza le donne erano 16 su 29.",
+     "Nel dicembre del 2024 l’Assemblea legislativa la elesse questora con 33 voti."
+    ]
+   }
+  ]
  },
  {
   "id": "giuliano-monica",
@@ -44445,7 +44540,7 @@
    "Sindaca"
   ],
   "sintesi": "Dai servizi sociali per i disabili a dieci anni alla guida della Provincia reggiana.",
-  "biografia": "Diplomata all’Istituto Magistrale di Castelnovo ne’ Monti, lavorò nei servizi sociali reggiani per l’inserimento dei disabili e come operatrice culturale. Dal 1985 al 1995 fu sindaca di Ramiseto, in montagna. In Consiglio provinciale entrò nel 1990; dal 2000 al 2004 fu vicepresidente della Provincia. Eletta presidente nel giugno 2004, fu confermata nel 2009. Dopo le frane del 2013 riunì sindaci e parlamentari per chiedere più fondi per il territorio. Aveva interrotto gli studi di Lettere per gli impegni pubblici: li concluse con la laurea nel 2018.",
+  "biografia": "Diplomata all’Istituto Magistrale di Castelnovo ne’ Monti, lavorò nei servizi sociali reggiani per l’inserimento dei disabili e come operatrice culturale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2013",
@@ -44454,7 +44549,28 @@
    "reggionl-masini-sonia"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sindaca in montagna",
+    "testo": [
+     "Dal 1985 al 1995 amministrò Ramiseto, il paese dove era nata. Per tre anni fu anche vicepresidente della Comunità montana."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Reggio Emilia",
+    "testo": [
+     "Entrò in Consiglio provinciale nel 1990 e fu vicepresidente dal 2000 al 2004. Quell’anno, in giugno, la elessero presidente con oltre il 67 per cento dei voti. Fu confermata nel 2009.",
+     "Dopo le frane del 2013 riunì sindaci e parlamentari per chiedere più fondi. Gli interventi urgenti costavano oltre 12 milioni di euro e ne erano stati assegnati meno di cinque."
+    ]
+   },
+   {
+    "titolo": "Gli studi ripresi",
+    "testo": [
+     "Aveva interrotto Lettere per gli impegni pubblici. Si laureò nel 2018."
+    ]
+   }
+  ]
  },
  {
   "id": "murrighile",
@@ -44473,7 +44589,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Avvocata di Olbia, fu la prima a presiedere la nuova Provincia della Gallura.",
-  "biografia": "Avvocata, nel 2005 vinse con il centrosinistra le prime elezioni della Provincia di Olbia-Tempio, istituita con una legge regionale del 2001. Nell’agosto 2008 presentò il progetto della nuova Sassari-Olbia a quattro corsie, 78 chilometri per collegare porti e aeroporti delle due province. In quei giorni annunciò anche che la Provincia avrebbe comprato gli autovelox per la strada e li avrebbe dati in comodato ai comuni senza fondi. Rimase in carica cinque anni, fino al giugno 2010.",
+  "biografia": "Avvocata, nel 2005 vinse con il centrosinistra le prime elezioni della Provincia di Olbia-Tempio.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2009",
@@ -44482,7 +44598,22 @@
    "la-nuova-murrighile-2"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Una Provincia nuova",
+    "testo": [
+     "L’aveva istituita una legge regionale del 2001, dopo una richiesta nata in Gallura negli anni Sessanta. Il primo Consiglio si riunì a La Maddalena nel giugno del 2005."
+    ]
+   },
+   {
+    "titolo": "La Sassari-Olbia",
+    "testo": [
+     "Nell’agosto del 2008 presentò il progetto della nuova strada a quattro corsie, 78 chilometri per collegare porti e aeroporti delle due province. Annunciò anche che la Provincia avrebbe comprato gli autovelox e li avrebbe dati in comodato ai comuni senza fondi.",
+     "Rimase in carica cinque anni, fino al giugno del 2010."
+    ]
+   }
+  ]
  },
  {
   "id": "virgili",
@@ -44503,7 +44634,7 @@
    "Assessora"
   ],
   "sintesi": "Medica, guidò la Provincia di Rovigo e il suo paese, Fratta Polesine.",
-  "biografia": "Medica, dal 2004 al 2009 fu assessora provinciale a Rovigo. Nel giugno 2009 diventò presidente della Provincia. Durante il mandato l’ente allestì spazi espositivi al secondo piano di Villa Badoer, a Fratta Polesine, e con fondi europei finanziò la sezione dedicata al Rinascimento nel Museo dei Grandi Fiumi. Il territorio si diede anche un marchio turistico comune, “Polesine”, dopo incontri con oltre 400 soggetti. Dal 2012 al 2017 fu sindaca di Fratta Polesine, dove poi sedette in Consiglio comunale.",
+  "biografia": "Medica, dal 2004 al 2009 fu assessora provinciale a Rovigo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2013",
@@ -44512,7 +44643,27 @@
    "blitz-qu-virgili"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Presidente della Provincia",
+    "testo": [
+     "Guidò l’ente dal giugno del 2009 all’ottobre del 2014. In quegli anni furono allestiti spazi espositivi al secondo piano di Villa Badoer, a Fratta Polesine. I fondi europei pagarono la sezione sul Rinascimento del Museo dei Grandi Fiumi e i collegamenti con le piste ciclabili europee."
+    ]
+   },
+   {
+    "titolo": "Un nome per il territorio",
+    "testo": [
+     "Nel 2011 presentò il marchio “Polesine”, per il turismo e i prodotti locali. Prima ci furono incontri con oltre 400 soggetti."
+    ]
+   },
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Dal 2012 al 2017 amministrò Fratta Polesine, dove poi sedette in Consiglio comunale."
+    ]
+   }
+  ]
  },
  {
   "id": "fratoni",
@@ -44533,16 +44684,39 @@
    "Consigliera regionale"
   ],
   "sintesi": "Prima donna alla guida della Provincia di Pistoia.",
-  "biografia": "Nel 1997 si laureò in Economia e commercio a Firenze con una tesi sul Centro di sperimentazione vivaistica di Pistoia. Lavorò al Comune di Buggiano come responsabile dei servizi finanziari. Nel 2009 fu eletta presidente della Provincia di Pistoia. Cinque anni dopo la rielessero, con il nuovo voto riservato agli amministratori locali. Nel 2015 entrò nella giunta della Toscana come assessora all’Ambiente e alla difesa del suolo, con delega alla Protezione civile. Tornò in Consiglio regionale con il voto del 2020.",
+  "biografia": "Nel 1997 si laureò in Economia e commercio a Firenze. La tesi, sul Centro di sperimentazione vivaistica di Pistoia, ebbe il secondo premio in un concorso locale. Lavorò al Comune di Buggiano come responsabile dei servizi finanziari.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2013",
    "provinci-fratoni",
    "regione-fratoni",
-   "pd-tosca-fratoni"
+   "pd-tosca-fratoni",
+   "gn-fratoni",
+   "gn-fratoni-2",
+   "naz-fratoni"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Provincia di Pistoia",
+    "testo": [
+     "Nel 2009 fu eletta presidente. Cinque anni dopo la rielessero, con il nuovo voto riservato agli amministratori locali."
+    ]
+   },
+   {
+    "titolo": "L’ambiente in Toscana",
+    "testo": [
+     "Nel 2015 entrò nella giunta regionale come assessora all’Ambiente e alla difesa del suolo, con delega alla Protezione civile. Seguì le politiche per il riuso e il riciclo dei rifiuti. Nel luglio del 2020 difese la legge sull’economia circolare che il Consiglio aveva approvato da poco."
+    ]
+   },
+   {
+    "titolo": "In Consiglio regionale",
+    "testo": [
+     "Vi tornò con il voto del 2020 e fece parte dell’Ufficio di presidenza. Nel 2024, fermato il progetto per l’impianto di Tana Termini, chiese un piano perché l’area non restasse abbandonata."
+    ]
+   }
+  ]
  },
  {
   "id": "serrani",
@@ -49286,7 +49460,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "A 27 anni vinse il ballottaggio per la Provincia di Gorizia.",
-  "biografia": "Era alla prima esperienza politica quando la Lega la candidò alla Provincia di Gorizia. Nel giugno 1993, a 27 anni, vinse il ballottaggio contro il democristiano Alberto Bergamin, vicepresidente uscente. Restò in carica fino al maggio 1997. In quegli anni fu anche vicepresidente per Gorizia dell’ente Friuli nel Mondo. Continuò poi come consigliera provinciale della Lega Nord fino al giugno 2001.",
+  "biografia": "Aveva un negozio di animali e nessuna esperienza politica quando la Lega la candidò alla Provincia di Gorizia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1993",
@@ -49295,7 +49469,21 @@
    "forum-go-marcolini"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il ballottaggio del 1993",
+    "testo": [
+     "I due sfidanti erano separati da una manciata di voti. Lei, a 27 anni, batté il democristiano Alberto Bergamin, vicepresidente uscente, con il 58,7 per cento."
+    ]
+   },
+   {
+    "titolo": "In carica",
+    "testo": [
+     "Fu presidente fino al maggio del 1997. In quegli anni fu anche vicepresidente per Gorizia dell’ente Friuli nel Mondo, che tiene i legami con gli emigrati. Continuò poi come consigliera provinciale della Lega Nord fino al giugno del 2001."
+    ]
+   }
+  ]
  },
  {
   "id": "rossi-lucia",
@@ -49430,14 +49618,29 @@
    "Consigliera regionale"
   ],
   "sintesi": "Insegnante, presiedette la Provincia di Vicenza dal 1993 al 1995.",
-  "biografia": "Laureata, insegnava nelle scuole superiori. Dal 1985 al 1990 fu segretaria del Consiglio regionale del Veneto. Nel maggio 1990 fu eletta al Consiglio provinciale di Vicenza con la Democrazia Cristiana e nell’agosto 1993 prese il posto di Delio Giacometti alla presidenza. Restò in carica fino all’aprile 1995, quando la Provincia passò al nuovo ordinamento con l’elezione diretta del presidente.",
+  "biografia": "Laureata, insegnava nelle scuole superiori.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1994",
    "provinci-dal-santo"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Dal 1985 al 1990 fu segretaria del Consiglio regionale del Veneto."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Vicenza",
+    "testo": [
+     "Nel maggio del 1990 la elessero al Consiglio provinciale con la Democrazia Cristiana. Tre anni dopo, in agosto, prese il posto di Delio Giacometti alla presidenza.",
+     "Restò in carica fino all’aprile del 1995. Fu l’ultima scelta con le vecchie regole: da allora il presidente lo elessero direttamente i cittadini."
+    ]
+   }
+  ]
  },
  {
   "id": "vindigni",
@@ -49457,7 +49660,7 @@
    "Assessora"
   ],
   "sintesi": "Alla guida della Provincia di Ragusa quando la città ottenne il corso in Scienze tropicali.",
-  "biografia": "Impiegata, fu presidente della Provincia di Ragusa dal luglio 1989 all’ottobre 1991. In quel periodo la Provincia e il Comune ottennero per Ragusa il corso di laurea in Scienze tropicali e subtropicali, collegato all’Università di Catania. Assessora provinciale una prima volta tra il 1992 e il 1993, tornò in Giunta dal 2002 al 2004 con i servizi sociali. Predispose un contributo ai disabili per adattare l’auto alla guida e rinnovò il servizio telefonico “Ponte”, che metteva in contatto persone sorde e udenti.",
+  "biografia": "Impiegata, fu presidente della Provincia di Ragusa dal luglio del 1989 all’ottobre del 1991.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1990",
@@ -49466,7 +49669,22 @@
    "provinci-vindigni-3"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’università a Ragusa",
+    "testo": [
+     "In quel periodo la Provincia e il Comune ottennero per la città il corso di laurea in Scienze tropicali e subtropicali, collegato all’Università di Catania. In Italia ce n’era soltanto un altro, a Firenze."
+    ]
+   },
+   {
+    "titolo": "I servizi sociali",
+    "testo": [
+     "Era già stata assessora provinciale tra il 1992 e il 1993. Tornò in Giunta dal 2002 al 2004 con i servizi sociali.",
+     "Predispose un contributo ai disabili per adattare l’auto alla guida, e un’auto già attrezzata fu messa a disposizione delle 49 autoscuole della provincia. Rinnovò il servizio telefonico “Ponte”, che metteva in contatto persone sorde e udenti."
+    ]
+   }
+  ]
  },
  {
   "id": "barbarella",
