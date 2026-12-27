@@ -10183,7 +10183,7 @@
    "Presidente di Regione"
   ],
   "sintesi": "Prima donna in Italia a presiedere una Regione, l’Abruzzo.",
-  "biografia": "Insegnava, con una laurea in Lettere. Cominciò come assessora a San Vito Chietino. Fu consigliera provinciale e, dal 1970, consigliera regionale: era il primo Consiglio dell’Abruzzo. Guidò gli assessorati all’Industria e alla Sanità, poi la giunta, dal 1981 al 1983. Alla Camera restò tre legislature e fu vicepresidente del gruppo democristiano dal 1990. La sua fotografia è a Montecitorio, nello spazio dedicato alle prime donne delle istituzioni.",
+  "biografia": "Insegnava, con una laurea in Lettere. La chiamavano a parlare nei comizi in tutto l’Abruzzo.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "cap-dantonio",
@@ -10191,7 +10191,28 @@
   ],
   "camera": "https://storia.camera.it/deputato/anna-nenna-19270802",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli inizi",
+    "testo": [
+     "Cominciò come assessora a San Vito Chietino, il suo paese, e fu poi consigliera provinciale. Nel 1970 entrò nel primo Consiglio regionale. Guidò gli assessorati all’Industria e alla Sanità."
+    ]
+   },
+   {
+    "titolo": "Prima in Italia",
+    "testo": [
+     "Presiedette la giunta dal 1981 al 1983: nessuna donna, prima di lei, aveva guidato una Regione. In quegli anni, raccontò, molte fabbriche si insediarono in Abruzzo."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi restò tre legislature, fino al 1994, e dal 1990 fu vicepresidente del gruppo democristiano. La sua fotografia è a Montecitorio, nello spazio dedicato alle prime donne delle istituzioni.",
+     "A novantaquattro anni disse ai giovani: “Non mollate mai, perché la vita è troppo preziosa per essere svenduta”."
+    ]
+   }
+  ]
  },
  {
   "id": "di-lascia",
@@ -11097,17 +11118,41 @@
    "Tredicesima legislatura (1996–2001)",
    "Deputata",
    "Sindaca",
-   "Presidente di Regione"
+   "Presidente di Regione",
+   "Assessora"
   ],
-  "sintesi": "Sindaca di Foligno a ventinove anni, poi presidente dell’Umbria.",
-  "biografia": "Fu eletta alla Camera per quattro legislature e lavorò sempre nella Commissione Ambiente e Lavori pubblici. La presiedette dal 1996: fu la prima donna a farlo, secondo La Nazione. Nel 2000 lasciò Montecitorio per la Regione Umbria. Il giornale la indica come la prima donna eletta direttamente dai cittadini alla presidenza di una Regione. Fu confermata nel 2005 e restò fino al 2010.",
+  "sintesi": "Sindaca di Foligno a trent’anni, poi presidente dell’Umbria.",
+  "biografia": "Veniva dai gruppi cattolici di base e si avvicinò alla politica con il Sessantotto. Dopo la laurea in filosofia lavorò alla Provincia di Perugia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Prima di lei Anna Nenna D’Antonio aveva presieduto l’Abruzzo, quando il presidente era scelto dal Consiglio regionale.",
   "fonti": [
-   "naz-lorenzetti"
+   "naz-lorenzetti",
+   "isuc-lorenzetti",
+   "isuc-raggi"
   ],
   "camera": "https://storia.camera.it/deputato/maria-rita-lorenzetti-19530316",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Foligno",
+    "testo": [
+     "Entrò in Consiglio comunale nel 1975. Da assessora ai Servizi sociali fece costruire nuove scuole materne e aprì un centro per il servizio civile, il primo in Umbria. Fu sindaca dal gennaio del 1984 al maggio dell’anno dopo."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi fu eletta quattro volte, dal 1987, e lavorò sempre nella commissione Ambiente e Lavori pubblici. La presiedette dal 1996: fu la prima donna a farlo, secondo La Nazione.",
+     "L’anno successivo il terremoto colpì l’Umbria e le Marche. La commissione contribuì alle leggi per ricostruire."
+    ]
+   },
+   {
+    "titolo": "Alla guida dell’Umbria",
+    "testo": [
+     "Nel 2000 lasciò Montecitorio per la Regione. La Nazione la indica come la prima donna eletta direttamente dai cittadini a quell’incarico. Fu confermata nel 2005 e restò fino al 2010. Poi presiedette per tre anni Italferr, la società di progettazione delle Ferrovie."
+    ]
+   }
+  ]
  },
  {
   "id": "manieri",
@@ -15204,7 +15249,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Figlia di un muratore, guidò la Lombardia negli anni di Tangentopoli.",
-  "biografia": "Si laureò in Economia alla Cattolica di Milano pagandosi gli studi come baby-sitter. Nella Cisl cominciò dai metalmeccanici di Lodi, passò ai tessili e fu alla guida della Cisl milanese dal 1981 al 1990. Eletta in Consiglio regionale, nel dicembre del 1992 diventò presidente. Dal 1994 fu per dieci anni al Parlamento europeo. Lì, dal 1997, guidò la commissione delle donne socialiste. A Palazzo Pirelli una sala porta il suo nome. Le è dedicata anche un’associazione, nata un anno dopo la sua morte, che aiuta le ragazze a continuare gli studi.",
+  "biografia": "Nacque vicino a Cremona, figlia di un muratore. Si diplomò in ragioneria, trovò un impiego in un’industria e si iscrisse alla Cattolica di Milano, dove si laureò in Economia nel 1972. Per pagarsi gli studi fece anche la baby-sitter.",
   "nota": "Il Dictionary of Women Worldwide la indica a capo del Consiglio regionale; la pubblicazione del Consiglio stesso la dice presidente della Regione, e la seguiamo.",
   "fonti": [
    "lq-ghilardotti",
@@ -15212,10 +15257,38 @@
    "enc-ghilardotti",
    "cisl-ghilardotti",
    "assoc-ghilardotti",
-   "ep-2024"
+   "ep-2024",
+   "tesi-ghilardotti"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Cisl",
+    "testo": [
+     "Insegnò ai corsi delle 150 ore, le lezioni conquistate dai metalmeccanici nel contratto del 1973. Due anni più tardi diventò sindacalista di quella categoria a Lodi: era la prima donna della zona e dovette vincere molti pregiudizi.",
+     "Passò poi ai tessili e fu alla guida della Cisl milanese dal 1981 al 1990."
+    ]
+   },
+   {
+    "titolo": "Presidente della Lombardia",
+    "testo": [
+     "Eletta in Consiglio regionale come indipendente, nel dicembre del 1992 diventò presidente, nel mezzo di Tangentopoli. Restò fino al 1994. Una sala di Palazzo Pirelli porta il suo nome."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu per dieci anni al Parlamento europeo e dal 1997 guidò la commissione delle donne socialiste. Scrisse la relazione sui bilanci di genere, che misurano come la spesa pubblica pesa sulla vita di donne e uomini. L’Aula la approvò nel 2003."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Un anno dopo la sua morte è nata un’associazione che porta il suo nome e aiuta le ragazze a continuare gli studi."
+    ]
+   }
+  ]
  },
  {
   "id": "guerra",
@@ -15233,8 +15306,8 @@
    "Consigliera regionale",
    "Assessora"
   ],
-  "sintesi": "Presidente del Friuli Venezia Giulia a poco più di trent’anni.",
-  "biografia": "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta. Fra il 1995 e il 1996 presiedette anche la Conferenza delle Regioni. Lasciata la presidenza, tornò assessora fino al dicembre del 1996. Dal 2001 al 2003 fu vicepresidente. Nel 2003 si candidò alla presidenza e perse contro Riccardo Illy. Uscita dalla Lega, nel 2009 si iscrisse al Partito Democratico, nel circolo di Tricesimo. È giornalista, insegnante e storica dell’arte.",
+  "sintesi": "Presidente del Friuli Venezia Giulia a trent’anni.",
+  "biografia": "È giornalista, insegnante e storica dell’arte.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’archivio del Ministero dell’Interno fa finire la presidenza il 23 ottobre 1995. Nel curriculum si presenta come prima presidente di Regione in Italia: prima di lei ci furono Anna Nenna D’Antonio in Abruzzo e Fiorella Ghilardotti in Lombardia. Friulisera la chiama anche presidente del Consiglio regionale, ma guidava la giunta.",
   "fonti": [
    "min-reg-1994",
@@ -15247,7 +15320,28 @@
   "raccolta": "locali",
   "stato": "dati-verificati",
   "luogo": "Udine",
-  "nataIn": "Friuli-Venezia Giulia"
+  "nataIn": "Friuli-Venezia Giulia",
+  "capitoli": [
+   {
+    "titolo": "Presidente a trent’anni",
+    "testo": [
+     "Entrò in Consiglio regionale nel 1993 e fu assessora all’istruzione e alla cultura. L’anno dopo il Consiglio la scelse per guidare la giunta del Friuli Venezia Giulia.",
+     "Fra il 1995 e il 1996 presiedette anche la Conferenza delle Regioni."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in giunta",
+    "testo": [
+     "Lasciata la presidenza, tornò assessora fino al dicembre del 1996. Dal 2001 al 2003 fu vicepresidente. Poi si candidò alla guida della Regione e perse contro Riccardo Illy."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Uscita dalla Lega, nel 2009 si iscrisse al Partito Democratico, nel circolo di Tricesimo. Si occupa di beni culturali, in Italia e all’estero."
+    ]
+   }
+  ]
  },
  {
   "id": "cogo",
@@ -15265,18 +15359,41 @@
   "ruoli": [
    "Presidente di Regione",
    "Consigliera regionale",
-   "Sindaca"
+   "Sindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Da insegnante a sindaca, poi prima presidente donna del Trentino-Alto Adige.",
-  "biografia": "Insegnava materie letterarie. Nel 1985 entrò nel Consiglio comunale di Tione, di cui fu sindaca dal 1993: nel 1995 la confermarono direttamente gli elettori. Fece approvare il piano regolatore e sostenne le associazioni. Dal 1999 guidò la giunta regionale e lavorò alla riforma dello Statuto d’autonomia, che permise a Trento di darsi una propria legge elettorale. Si dimise nel gennaio del 2002. Fu rieletta in Consiglio nel 2003 e nel 2008, e fu vicepresidente della Provincia di Trento.",
+  "biografia": "Insegnava materie letterarie.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. L’archivio del Ministero dell’Interno fa finire la presidenza il 27 dicembre 2001.",
   "fonti": [
    "min-reg-1999",
    "tn-cogo",
-   "dol-cogo"
+   "dol-cogo",
+   "adige-cogo"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tione",
+    "testo": [
+     "Nel 1985 entrò nel Consiglio comunale del suo paese, di cui fu sindaca dal 1993: due anni dopo la confermarono direttamente gli elettori. Fece approvare il piano regolatore e sostenne le associazioni."
+    ]
+   },
+   {
+    "titolo": "Presidente della Regione",
+    "testo": [
+     "Dal 1999 guidò la giunta del Trentino-Alto Adige. Lavorò alla riforma dello Statuto d’autonomia, che permise a Trento di darsi una propria legge elettorale. Si dimise nel gennaio del 2002.",
+     "Vent’anni più tardi era ancora l’unica donna ad avere avuto quell’incarico."
+    ]
+   },
+   {
+    "titolo": "In Provincia",
+    "testo": [
+     "Fu rieletta in Consiglio nel 2003 e nel 2008. È stata anche vicepresidente della Provincia di Trento e assessora alla cultura."
+    ]
+   }
+  ]
  },
  {
   "id": "bresso",
@@ -15299,15 +15416,33 @@
    "Parlamento europeo"
   ],
   "sintesi": "Economista dell’ambiente, guidò la Provincia di Torino e poi il Piemonte.",
-  "biografia": "Insegnava Economia al Politecnico di Torino. Entrò in Consiglio regionale nel 1985 e nel 1994 fu assessora ai parchi e alla pianificazione del territorio. Dal 1995 al 2004 presiedette la Provincia di Torino e l’unione delle Province piemontesi. Nel 2005 fu eletta presidente del Piemonte. Cinque anni dopo vinse Roberto Cota; lei fece ricorso e nel 2014 i giudici amministrativi annullarono quel voto. Intanto aveva presieduto il Comitato delle Regioni dell’Unione europea. Fu eletta al Parlamento europeo nel 2014 e vi è tornata fra il 2023 e il 2024.",
+  "biografia": "Economista, insegnava al Politecnico di Torino. I suoi studi riguardano soprattutto l’ambiente; ha scritto anche gialli e romanzi sulla crisi del clima.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-bresso",
    "bu-bresso",
-   "ep-28346"
+   "ep-28346",
+   "feps-bresso",
+   "ae-bresso"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Torino e il Piemonte",
+    "testo": [
+     "Entrò in Consiglio regionale nel 1985 e nel 1994 fu assessora ai parchi e alla pianificazione del territorio. Dal 1995 al 2004 presiedette la Provincia di Torino e l’unione delle Province piemontesi.",
+     "Nel 2005 fu eletta presidente della Regione. Cinque anni dopo vinse Roberto Cota; lei fece ricorso e nel 2014 i giudici amministrativi annullarono quel voto."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Il 10 febbraio 2010 fu eletta presidente del Comitato delle Regioni dell’Unione europea, prima donna nella sua storia. Invitò le europee a partecipare di più alla vita pubblica.",
+     "È stata al Parlamento europeo fra il 2004 e il 2005, dal 2014 al 2019 e ancora fra il 2023 e il 2024."
+    ]
+   }
+  ]
  },
  {
   "id": "polverini",
@@ -15329,14 +15464,37 @@
    "Deputata"
   ],
   "sintesi": "Prima donna a capo di un sindacato confederale e poi della Regione Lazio.",
-  "biografia": "Cominciò molto giovane a fare la sindacalista, prima nella Cisnal e poi nell’Ugl. Dal 1996 ne seguì i rapporti internazionali e dal 1998 la rappresentò nel Comitato economico e sociale europeo. Da vicesegretaria si occupò di vertenze come quelle dell’Alitalia, della Fiat di Melfi e della Thyssen-Krupp di Terni. Guidò il sindacato dal 2006 al 2010, quando fu eletta presidente del Lazio. Restò in carica fino al 2013. Fu poi deputata per due legislature, fino al 2022, e per tutte e due vicepresidente della commissione Lavoro.",
+  "biografia": "Cominciò molto giovane a fare la sindacalista, prima nella Cisnal e poi nell’Ugl.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. I due primati sono indicati dalla Treccani.",
   "fonti": [
-   "tre-polverini"
+   "tre-polverini",
+   "crl-polverini",
+   "qs-polverini"
   ],
   "camera": "https://storia.camera.it/deputato/renata-polverini-19620514",
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il sindacato",
+    "testo": [
+     "Dal 1996 ne seguì i rapporti internazionali e dal 1998 lo rappresentò nel Comitato economico e sociale europeo. Da vicesegretaria si occupò di vertenze come quelle dell’Alitalia, della Fiat di Melfi e della Thyssen-Krupp di Terni.",
+     "Lo guidò dal 2006 al 2010: nessuna donna, in Italia, aveva mai diretto una confederazione sindacale."
+    ]
+   },
+   {
+    "titolo": "Presidente del Lazio",
+    "testo": [
+     "Eletta nel 2010, nel primo discorso disse di voler “conoscere e vivere i problemi e non solo raccontarli nei convegni”. Con la sua giunta il Consiglio approvò un piano regionale per i malati di Alzheimer. Restò in carica fino al 2013."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu deputata per due legislature, fino al 2022, e per tutte e due vicepresidente della commissione Lavoro."
+    ]
+   }
+  ]
  },
  {
   "id": "marini",
@@ -15357,7 +15515,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Sindaca di Todi per due mandati, guidò l’Umbria per nove anni.",
-  "biografia": "Fece ricerca, anche all’estero, dopo gli studi in Scienze politiche. Fu consigliera comunale e vicesindaca di Todi, poi sindaca dal 1998 al 2007. L’Unicef la nominò sindaca difensora ideale dei bambini. Presiedette l’associazione dei Comuni umbri e diresse Legacoop nella regione. Seguì progetti di cooperazione in Burkina Faso, nei Balcani e nei territori palestinesi. Fu al Parlamento europeo fra il 2008 e il 2009 e nel 2010 vinse le regionali con il 57 per cento. Rieletta nel 2015, si dimise nel maggio del 2019.",
+  "biografia": "Dopo gli studi in Scienze politiche fece ricerca, anche all’estero.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "um-marini2010",
@@ -15365,10 +15523,33 @@
    "um-dimissioni",
    "dait-2010",
    "dait-2017",
-   "ep-41006"
+   "ep-41006",
+   "pse-marini",
+   "pse-marini-2"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Todi",
+    "testo": [
+     "Nella sua città fu consigliera comunale, vicesindaca e poi sindaca dal 1998 al 2007. L’Unicef la nominò sindaca difensora ideale dei bambini. Seguì progetti di cooperazione in Burkina Faso, nei Balcani e nei territori palestinesi.",
+     "Presiedette l’associazione dei Comuni umbri e diresse Legacoop nella regione."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu al Parlamento europeo fra il 2008 e il 2009, nella commissione sul mercato interno. Più tardi guidò il gruppo socialista nel Comitato europeo delle Regioni. Sull’arrivo dei rifugiati chiese una politica comune, fondata sulla solidarietà."
+    ]
+   },
+   {
+    "titolo": "Alla guida dell’Umbria",
+    "testo": [
+     "Vinse le regionali del 2010 con il 57 per cento e fu rieletta nel 2015. Si dimise nel maggio del 2019."
+    ]
+   }
+  ]
  },
  {
   "id": "serracchiani",
@@ -15391,15 +15572,37 @@
    "Deputata"
   ],
   "sintesi": "Un discorso all’assemblea del suo partito, nel 2009, la fece conoscere in tutta Italia.",
-  "biografia": "Avvocata, vive a Udine. Entrò nel Consiglio provinciale nel 2006 e si occupò di ambiente ed energia. Nel 2009 fu eletta al Parlamento europeo con 144.000 preferenze e lavorò nella commissione Trasporti e turismo. Guidò il Friuli Venezia Giulia dal 2013 al 2018 e intanto fu vicesegretaria del Partito democratico. È deputata dal 2018. Presiedette la commissione Lavoro dal luglio 2020 all’aprile 2021 e fu vicepresidente della commissione d’inchiesta sulla morte di Giulio Regeni. Dal 2021 al 2023 ha guidato il gruppo del partito alla Camera.",
+  "biografia": "Avvocata, vive a Udine. Entrò nel Consiglio provinciale nel 2006 e si occupò di ambiente ed energia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "tre-serracchiani",
-   "ep-96865"
+   "ep-96865",
+   "io-serracchiani",
+   "post-serracchiani"
   ],
   "camera": "https://storia.camera.it/deputato/debora-serracchiani-19701110",
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un discorso",
+    "testo": [
+     "Nel 2009 parlò all’assemblea dei circoli del Partito Democratico e criticò la dirigenza. L’intervento la fece conoscere. Nello stesso anno fu eletta al Parlamento europeo con 144.000 preferenze e lavorò nella commissione Trasporti e turismo."
+    ]
+   },
+   {
+    "titolo": "Il Friuli Venezia Giulia",
+    "testo": [
+     "Guidò la Regione dal 2013 al 2018. Volle la riforma dello Statuto speciale che abolì le quattro Province, poi reintrodotte da una legge del 2026. Intanto fu vicesegretaria del partito."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "È deputata dal 2018. Presiedette la commissione Lavoro dal luglio del 2020 all’aprile del 2021 e fu vicepresidente della commissione d’inchiesta sulla morte di Giulio Regeni. Dal 2021 al 2023 ha guidato il gruppo del partito."
+    ]
+   }
+  ]
  },
  {
   "id": "spelgatti",
@@ -15421,17 +15624,38 @@
    "Senatrice"
   ],
   "sintesi": "Prima donna presidente della Valle d’Aosta, eletta con diciotto voti su trentacinque.",
-  "biografia": "Il Consiglio regionale la elesse il 27 giugno 2018: diciotto voti a favore, sedici schede bianche e una nulla. Alle colleghe e ai colleghi disse: “Saremo il governo del fare”. Durò meno di sei mesi e cadde su una mozione di sfiducia. Tornò sui banchi del Consiglio. Nel 2022 si candidò al Senato e vinse per 227 voti, dopo un lungo testa a testa. È la prima donna eletta a Palazzo Madama nella storia della Valle d’Aosta.",
+  "biografia": "È la prima donna che ha presieduto la Valle d’Aosta e la prima eletta al Senato nella storia della regione.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Il primato è indicato da Gazzetta Matin.",
   "fonti": [
    "vda-giunta15",
    "vda-elezione2018",
    "gm-spelgatti",
    "gm-spelgatti2022",
-   "op-spelgatti"
+   "op-spelgatti",
+   "qs-spelgatti"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Diciotto voti",
+    "testo": [
+     "Il Consiglio regionale la elesse il 27 giugno 2018: diciotto voti a favore, sedici schede bianche e una nulla. Alle colleghe e ai colleghi disse: “Saremo il governo del fare”."
+    ]
+   },
+   {
+    "titolo": "Meno di sei mesi",
+    "testo": [
+     "A dicembre una mozione di sfiducia passò per un solo voto, diciotto contro diciassette. Al suo posto fu eletto Antonio Fosson e lei tornò sui banchi del Consiglio."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Si candidò nel 2022 e vinse per 227 voti, dopo un lungo testa a testa."
+    ]
+   }
+  ]
  },
  {
   "id": "tesei",
@@ -15454,17 +15678,40 @@
    "Consigliera regionale"
   ],
   "sintesi": "Avvocata, per dieci anni sindaca di Montefalco.",
-  "biografia": "È avvocata dal 1984, abilitata alla Cassazione. Amministrò Montefalco dal 2009 al 2019. Nel 2018 fu eletta al Senato nel collegio di Terni e presiedette la commissione Difesa. L’anno dopo vinse le regionali e lasciò il seggio: dal 1970 l’Umbria era sempre stata governata dal centrosinistra. Da presidente seguì la ricostruzione dopo il terremoto del 2016 e gli aiuti a chi aveva perso la casa in quello del 2023: nell’estate del 2024 riferì in Consiglio che quasi seicento persone potevano ricevere il contributo per l’alloggio. Nel novembre 2024 si ricandidò e perse contro Stefania Proietti. Da allora siede in Consiglio regionale.",
+  "biografia": "Avvocata dal 1984, abilitata alla Cassazione, fu anche pretore onorario a Montefalco e a Spoleto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "um-tesei",
    "open-tesei",
    "post-proietti",
    "naz-tesei-sisma",
-   "senato-32720"
+   "senato-32720",
+   "isuc-tesei"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Montefalco",
+    "testo": [
+     "Ne fu sindaca dal 2009 al 2019. Guidò l’unione dei Comuni della zona, che prende il nome dall’olio e dal Sagrantino, e coordinò le Città del vino umbre."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Vi fu eletta nel 2018, nel collegio di Terni, e presiedette la commissione Difesa."
+    ]
+   },
+   {
+    "titolo": "Presidente dell’Umbria",
+    "testo": [
+     "L’anno dopo vinse le regionali e lasciò il seggio: dal 1970 la regione era sempre stata governata dal centrosinistra.",
+     "Seguì la ricostruzione dopo il terremoto del 2016 e gli aiuti a chi aveva perso la casa in quello del 2023. Nell’estate del 2024 riferì che quasi seicento persone potevano ricevere il contributo per l’alloggio.",
+     "A novembre si ricandidò e perse contro Stefania Proietti. Da allora siede in Consiglio regionale."
+    ]
+   }
+  ]
  },
  {
   "id": "santelli",
@@ -15549,14 +15796,38 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Ingegnera e studiosa del clima, passò dal comune di Assisi alla Regione.",
-  "biografia": "È ingegnera, specializzata in energia, e insegna all’università. Ha pubblicato oltre settanta lavori scientifici su sostenibilità e cambiamenti climatici e ha dei brevetti. Diventò sindaca di Assisi nel 2016 e presidente della Provincia di Perugia nel 2021, senza iscriversi a nessun partito. Nel novembre 2024 vinse le regionali con 182.394 voti e batté la presidente uscente Donatella Tesei. Dal 2000 l’Umbria è sempre stata guidata da una donna: lei è la quarta.",
+  "biografia": "È ingegnera, specializzata in energia, e insegna all’università, ora in aspettativa. Ha pubblicato oltre settanta lavori scientifici su sostenibilità e cambiamenti climatici e ha dei brevetti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Incarico verificato a dicembre 2026.",
   "fonti": [
    "um-proietti",
-   "post-proietti"
+   "post-proietti",
+   "acs-proietti",
+   "acs-proietti-2",
+   "naz-proietti"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Assisi e Perugia",
+    "testo": [
+     "Diventò sindaca di Assisi nel 2016 e presidente della Provincia di Perugia nel 2021, senza iscriversi a nessun partito."
+    ]
+   },
+   {
+    "titolo": "Presidente dell’Umbria",
+    "testo": [
+     "Nel novembre del 2024 vinse le regionali con 182.394 voti e batté la presidente uscente Donatella Tesei. Dal 2000 l’Umbria è sempre stata guidata da una donna: lei è la quarta."
+    ]
+   },
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Tenne per sé la delega alla sanità. Nel febbraio del 2025 ricevette i comitati di Spoleto e Orvieto, con le firme di oltre 17mila persone per i loro ospedali.",
+     "Alla fine del 2026 indicò fra i lavori dell’anno il piano sociosanitario e il progetto del nuovo ospedale di Terni, discusso con i cittadini."
+    ]
+   }
+  ]
  },
  {
   "id": "todde",
