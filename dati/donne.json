@@ -36132,17 +36132,43 @@
    "Consigliera regionale"
   ],
   "sintesi": "Consigliera nazionale di parità, dal 2022 è sottosegretaria alla Difesa.",
-  "biografia": "Insegnante e giornalista, ha un dottorato in pedagogia. Dal 2003 al 2007 fu consigliera nazionale di parità al Ministero del Lavoro e poi diresse il dipartimento per le Pari opportunità. Nel 2010 entrò nel Consiglio regionale del Lazio. Eletta in Senato nel 2018 dal collegio di Mantova, fece parte dell’inchiesta sul femminicidio e propose incentivi per chi assume donne vittime di violenza. È sottosegretaria alla Difesa nel governo Meloni.",
+  "biografia": "Insegnante e giornalista, ha un dottorato in pedagogia. Ha scritto libri sulla presenza delle donne nelle istituzioni e sulle rivolte contadine di fine Settecento.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32699",
    "tre-rauti",
    "ir-rauti",
    "ddl-54740",
-   "ddl-49833"
+   "ddl-49833",
+   "gov-meloni",
+   "an-rauti",
+   "inc-rauti",
+   "mon-rauti",
+   "gu-rauti"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La parità",
+    "testo": [
+     "Dal 2003 al 2007 fu consigliera nazionale di parità al Ministero del Lavoro e poi diresse il dipartimento per le Pari opportunità. Dal 2013 al 2015 fu consigliera del ministro dell’Interno contro la violenza sulle donne.",
+     "Presiede l’associazione Hands Off Women, che si occupa di questo tema."
+    ]
+   },
+   {
+    "titolo": "Regione e Senato",
+    "testo": [
+     "Sedette nel Consiglio regionale del Lazio dal 2010 al 2013. Eletta in Senato nel 2018 dal collegio di Mantova, fece parte dell’inchiesta sul femminicidio e propose incentivi per chi assume donne vittime di violenza."
+    ]
+   },
+   {
+    "titolo": "Alla Difesa",
+    "testo": [
+     "È sottosegretaria nel governo Meloni dal 31 ottobre 2022. Segue l’Esercito, la formazione del personale, la parità fra uomini e donne e lo sport militare."
+    ]
+   }
+  ]
  },
  {
   "id": "testor",
@@ -36942,10 +36968,11 @@
    "Parlamento europeo",
    "Consigliera regionale",
    "Assessora",
-   "Senatrice"
+   "Senatrice",
+   "Consigliera comunale"
   ],
   "sintesi": "Assessora a ventun anni, poi eurodeputata, senatrice e sottosegretaria.",
-  "biografia": "Nel 1993 entrò nella giunta di Rosà: era l’assessora più giovane del Veneto. Dal 2000 fu consigliera regionale e dal 2009 parlamentare europea; a Strasburgo presiedette la delegazione per i rapporti con Australia e Nuova Zelanda. Eletta al Senato nel 2022, ha proposto un tribunale della Pedemontana e norme contro lo spreco di cibo. Nell’aprile 2026 è diventata sottosegretaria alle Imprese.",
+  "biografia": "Nel 1993 fu eletta a Rosà, nel Vicentino, ed entrò in giunta a ventun anni. Era l’assessora più giovane del Veneto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-36386",
@@ -36953,10 +36980,42 @@
    "ddl-57055",
    "ddl-57820",
    "ddl-58625",
-   "ep-97198"
+   "ep-97198",
+   "gov-meloni",
+   "mimit-bizzotto",
+   "an-bizzotto",
+   "sito-bizzotto",
+   "gu-bizzotto",
+   "mimit-bizzotto-2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Comuni e Regione",
+    "testo": [
+     "Restò consigliera a Rosà fino al 2004, poi lo fu a Tezze sul Brenta. Dal 2000 sedette anche in Consiglio regionale, dove promosse una legge per fermare la costruzione di nuovi capannoni."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu parlamentare europea dal 2009 al 2022. Presiedette la delegazione per i rapporti con Australia e Nuova Zelanda e dal 2018 guidò gli eletti della Lega."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Eletta nel 2022, ha proposto un tribunale della Pedemontana e norme contro lo spreco di cibo."
+    ]
+   },
+   {
+    "titolo": "Alle Imprese",
+    "testo": [
+     "È sottosegretaria dal 22 aprile 2026. Si occupa di piccole aziende, cooperative e consumatori: a luglio ha presieduto il consiglio nazionale che riunisce le loro associazioni."
+    ]
+   }
+  ]
  },
  {
   "id": "campione",
@@ -37440,15 +37499,43 @@
    "Governo"
   ],
   "sintesi": "Commercialista e insegnante, è sottosegretaria all’Economia dal 2022.",
-  "biografia": "Insegnava informatica. Entrò alla Camera nell’ottobre 2020, al posto di Francesco Acquaroli, eletto presidente delle Marche. In Commissione Finanze rimase fino al 2022. Nell’ultimo anno presentò una proposta per permettere classi più piccole nei Comuni fino a cinquemila abitanti. Rieletta, dal 31 ottobre 2022 è sottosegretaria all’Economia nel governo Meloni.",
+  "biografia": "Studiò economia ad Ancona e lavorò per alcuni anni in una grande società di consulenza. Tornata nelle Marche, fece la commercialista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-albano-lucia",
    "cam-18-albano-lucia",
-   "opo-albano-lucia"
+   "opo-albano-lucia",
+   "gov-meloni",
+   "meet-albano",
+   "ca-albano",
+   "mef-albano",
+   "gu-albano",
+   "vita-albano"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Dal 2001 al 2020 insegnò informatica alle superiori, a Grottammare. La docenza, ha raccontato, è tra le esperienze “che più mi hanno segnato ed insegnato”.",
+     "Ha presieduto anche un consorzio di cooperative sociali che si occupa di disabilità."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi entrò nell’ottobre del 2020, al posto di Francesco Acquaroli, eletto presidente delle Marche. In commissione Finanze rimase fino al 2022. Nell’ultimo anno presentò una proposta per permettere classi più piccole nei Comuni fino a cinquemila abitanti."
+    ]
+   },
+   {
+    "titolo": "All’Economia",
+    "testo": [
+     "Rieletta, è sottosegretaria nel governo Meloni dal 31 ottobre 2022. Segue gli investimenti, la ricostruzione dopo il terremoto e l’economia sociale, cioè cooperative, associazioni e terzo settore.",
+     "Per quest’ultima il governo ha esaminato un piano nazionale nel luglio del 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "andreuzza",
@@ -37572,15 +37659,41 @@
    "Governo"
   ],
   "sintesi": "Psicologa, è viceministra del Lavoro e delle Politiche sociali.",
-  "biografia": "La sindrome di Sjögren, una malattia rara, era al centro di una sua proposta del 2019, confluita due anni dopo nella legge sulle malattie rare. È psicoterapeuta, e da deputata chiese un servizio di psicologia nelle scuole, un accesso più facile alla psicoterapia e parchi giochi adatti ai bambini con disabilità. Nominata sottosegretaria al Lavoro nell’ottobre 2022, è viceministra dal 15 dicembre dello stesso anno.",
+  "biografia": "Psicologa dal 1998 e psicoterapeuta, ha insegnato Psicologia generale alla Sapienza. Da studentessa era volontaria con bambini affidati ai servizi sociali e persone senza dimora.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-bellucci",
    "cam-18-bellucci",
-   "opo-bellucci"
+   "opo-bellucci",
+   "gov-meloni",
+   "tre-bellucci",
+   "cv-bellucci",
+   "sito-bellucci",
+   "gu-bellucci"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Scuola e volontariato",
+    "testo": [
+     "Dal 2008 al 2013 lavorò nei servizi educativi di Roma. Guidò poi per quattro anni il Modavi, un movimento di associazioni di volontariato."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi fu eletta nel 2018. La sindrome di Sjögren, una malattia rara, era al centro di una sua proposta del 2019, confluita due anni dopo nella legge sulle malattie rare.",
+     "Chiese anche un servizio di psicologia nelle scuole, un accesso più facile alla psicoterapia e parchi giochi adatti ai bambini con disabilità."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Nominata sottosegretaria nell’ottobre del 2022, è viceministra dal 15 dicembre dello stesso anno. Segue la lotta alla povertà, l’integrazione degli immigrati e il terzo settore."
+    ]
+   }
+  ]
  },
  {
   "id": "bisa",
@@ -37836,20 +37949,54 @@
    "Governo",
    "Presidente di Provincia",
    "Consigliera regionale",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Guidò la Provincia di Catanzaro. Dal 2022 è sottosegretaria all’Interno.",
-  "biografia": "Assessora comunale a Catanzaro dal 2001 al 2006, fu poi presidente della Provincia. Alle regionali del 2014 era candidata alla presidenza della Calabria per Forza Italia; vinse Mario Oliverio. Sedette in Consiglio regionale dal 2017, fino all’elezione alla Camera. Nella Commissione antimafia fu segretaria. Una sua proposta sui crediti delle imprese verso lo Stato passò alla Camera; un’altra offriva sgravi a chi denuncia l’usura e il pizzo. È al governo dal 31 ottobre 2022.",
+  "biografia": "Laureata in lettere moderne, entrò nel Consiglio comunale di Catanzaro nel 1997. Dal 1999 vi presiedette la commissione Pari opportunità.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-ferro",
    "cam-18-ferro",
    "opo-ferro",
    "qn-ferro",
-   "blitz-ferro"
+   "blitz-ferro",
+   "gov-meloni",
+   "lac-ferro",
+   "an-ferro",
+   "tre-ferro",
+   "int-ferro",
+   "int-ferro-2",
+   "cc-ferro"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Catanzaro",
+    "testo": [
+     "Fu assessora alla Cultura dal 2001 al 2006. Due anni dopo vinse le elezioni provinciali con il 60 per cento dei voti: nessuna donna aveva mai guidato la Provincia. Ne fu presidente fino al 2013."
+    ]
+   },
+   {
+    "titolo": "La Regione",
+    "testo": [
+     "Nel 2014 era candidata alla presidenza della Calabria per Forza Italia; vinse Mario Oliverio. Sedette in Consiglio regionale dal 2017, fino all’elezione alla Camera."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Fu segretaria della commissione Antimafia. Una sua proposta sui crediti delle imprese verso lo Stato passò alla Camera; un’altra offriva sgravi a chi denuncia l’usura e il pizzo."
+    ]
+   },
+   {
+    "titolo": "All’Interno",
+    "testo": [
+     "È sottosegretaria dal 31 ottobre 2022, con delega ai beni confiscati alla criminalità organizzata. Nel marzo del 2025 incontrò a Reggio Calabria i Comuni che li recuperano: fra i 41 progetti ci sono centri contro la violenza e asili."
+    ]
+   }
+  ]
  },
  {
   "id": "fontana-ilaria",
@@ -37867,16 +38014,34 @@
    "Deputata",
    "Governo"
   ],
-  "sintesi": "Biologa, fu sottosegretaria alla Transizione ecologica nel governo Draghi.",
-  "biografia": "Due sue proposte sono arrivate in Gazzetta Ufficiale. Con la prima, del 2023, è stata istituita la commissione d’inchiesta sui rifiuti e sugli illeciti ambientali; la seconda è confluita nella legge del 2025 per la laguna di Orbetello. Fu nel governo dal febbraio 2021 all’ottobre 2022. Tra gli altri testi, uno riguarda i cattivi odori degli impianti e uno la bonifica dell’amianto.",
+  "sintesi": "Attivista per l’ambiente, fu sottosegretaria alla Transizione ecologica.",
+  "biografia": "Ha studiato scienze biologiche. Attivista per l’ambiente, fu eletta alla Camera nel 2018.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-fontana-ilaria",
    "cam-18-fontana-ilaria",
-   "opo-fontana-ilaria"
+   "opo-fontana-ilaria",
+   "gov-draghi",
+   "tre-fontana",
+   "gu-fontana"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Vi rimase dal febbraio del 2021 all’ottobre del 2022, come sottosegretaria alla Transizione ecologica. Seguiva i parchi, il rischio di frane e alluvioni, il mare e la bonifica dei siti più inquinati."
+    ]
+   },
+   {
+    "titolo": "Le sue leggi",
+    "testo": [
+     "Due sue proposte sono arrivate in Gazzetta Ufficiale. Con la prima, del 2023, è stata istituita la commissione d’inchiesta sui rifiuti e sugli illeciti ambientali; la seconda è confluita nella legge del 2025 per la laguna di Orbetello.",
+     "Tra gli altri testi, uno riguarda i cattivi odori degli impianti e uno la bonifica dell’amianto."
+    ]
+   }
+  ]
  },
  {
   "id": "frassini",
@@ -37918,18 +38083,50 @@
    "Diciottesima legislatura (2018–2022)",
    "Diciannovesima legislatura (dal 2022)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Consigliera comunale",
+   "Assessora",
+   "Vicesindaca"
   ],
   "sintesi": "Si è occupata di ambiente in tre governi: Conte, Draghi e Meloni.",
-  "biografia": "Tre mesi dopo la prima elezione, nel giugno 2018, diventò sottosegretaria all’Ambiente. Tornò allo stesso ministero nel febbraio 2021, con Draghi, quando prese il nome di Transizione ecologica. Dal dicembre 2022 è viceministra dell’Ambiente e della sicurezza energetica. Nei mesi fuori dal governo aveva presentato proposte sulla gestione dei rifiuti e delle terre da scavo e sui collegamenti aerei del Friuli Venezia Giulia.",
+  "biografia": "Lavorò nel commercio dei mobili. Dal 1995 al 2004 seguì le vendite in Russia, Medio Oriente, Grecia e Centro America.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-gava",
    "cam-18-gava",
-   "opo-gava"
+   "opo-gava",
+   "gov-conte1",
+   "gov-draghi",
+   "gov-meloni",
+   "mase-gava",
+   "an-gava",
+   "gu-gava",
+   "gu-gava-2",
+   "mase-gava-2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sacile",
+    "testo": [
+     "Nella sua città fu assessora all’Ambiente dal 2009 e vicesindaca dal 2014 al gennaio del 2018."
+    ]
+   },
+   {
+    "titolo": "All’Ambiente",
+    "testo": [
+     "Eletta alla Camera nel marzo del 2018, tre mesi dopo diventò sottosegretaria con Giuseppe Conte. Tornò allo stesso ministero nel febbraio del 2021, con Mario Draghi, quando prese il nome di Transizione ecologica: si occupava di rifiuti e di economia circolare.",
+     "Nei mesi fuori dal governo aveva presentato proposte sulla gestione dei rifiuti e delle terre da scavo e sui collegamenti aerei del Friuli Venezia Giulia."
+    ]
+   },
+   {
+    "titolo": "Viceministra",
+    "testo": [
+     "Lo è dal 15 dicembre 2022, con Giorgia Meloni. Alle deleghe di prima si sono aggiunte le bonifiche e la qualità dell’aria. Dopo una trattativa europea sul clima, nel 2024, parlò di “un negoziato intenso”."
+    ]
+   }
+  ]
  },
  {
   "id": "giuliano",
@@ -38137,20 +38334,48 @@
    "Deputata",
    "Governo",
    "Consigliera regionale",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Da una sua proposta viene il Giorno del ricordo dei bambini di Gorla.",
-  "biografia": "Assessora a San Mauro Torinese, entrò nel Consiglio regionale del Piemonte nel 2010. Fu sottosegretaria all’Università dall’ottobre 2022 al febbraio 2023. Si dimise dopo la condanna definitiva a un anno e sei mesi per peculato, per l’uso dei fondi dei gruppi del Consiglio regionale; si è dichiarata innocente. Alla Camera ha proposto il Giorno del ricordo dei piccoli martiri di Gorla, i bambini uccisi a Milano dalle bombe del 20 ottobre 1944: è legge dal maggio 2026.",
+  "biografia": "Avvocata penalista, cominciò a fare politica nel 1999 fra gli studenti di Torino.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-montaruli",
    "cam-18-montaruli",
    "opo-montaruli",
    "post-montaruli",
-   "gno-gorla"
+   "gno-gorla",
+   "gov-meloni",
+   "meet-montaruli",
+   "an-montaruli",
+   "tre-montaruli",
+   "legge-85-2026",
+   "vp-montaruli"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Piemonte",
+    "testo": [
+     "Fu consigliera di circoscrizione a Torino, poi assessora a San Mauro Torinese dal 2007 al 2011. Sedette in Consiglio regionale dal 2010 al 2014."
+    ]
+   },
+   {
+    "titolo": "All’Università",
+    "testo": [
+     "Deputata dal 2018, fu sottosegretaria dall’ottobre del 2022 al febbraio del 2023. Si dimise dopo la condanna definitiva a un anno e sei mesi per peculato, per l’uso dei fondi dei gruppi del Consiglio regionale; si è dichiarata innocente."
+    ]
+   },
+   {
+    "titolo": "I bambini di Gorla",
+    "testo": [
+     "Nel novembre del 2023 presentò la proposta per ricordare i piccoli martiri di Gorla, uccisi a Milano dalle bombe del 20 ottobre 1944. È legge dal maggio del 2026.",
+     "La memoria, disse dopo il voto finale, “è un dovere che dobbiamo alle vittime”."
+    ]
+   }
+  ]
  },
  {
   "id": "orrico",
