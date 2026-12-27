@@ -24031,7 +24031,7 @@
    "Governo"
   ],
   "sintesi": "Farmacista, fu sindaca della sua città e sottosegretaria all’Ambiente.",
-  "biografia": "Laureata a Pisa, fu consigliera comunale e poi, per due mandati, sindaca di Campiglia Marittima. Deputata dal 2006, fu rieletta due volte. Dal maggio del 2008 al marzo del 2013 fu vicepresidente della commissione Trasporti. Propose collegamenti garantiti per l’isola d’Elba, norme sulla sicurezza stradale e aiuti alle isole minori. Anche un suo testo confluì nella legge per le famiglie delle vittime del disastro ferroviario di Viareggio. Restò al ministero dell’Ambiente dal 2014 al 2018, con i governi Renzi e Gentiloni.",
+  "biografia": "Si laureò a Pisa in Chimica e tecnologia farmaceutica. Nel 1995 entrò in Consiglio comunale a Campiglia Marittima, dov’è nata.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-velo1",
@@ -24039,11 +24039,38 @@
    "ddl-26647",
    "ddl-31296",
    "ddl-31527",
-   "cam-atti-velo"
+   "cam-atti-velo",
+   "mase-velo",
+   "onu-velo",
+   "arpae-velo",
+   "gov-renzi",
+   "gov-gentiloni"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-velo-19670502",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Guidò il Comune dal 1999 al 2009. Presiedeva anche il circondario della Val di Cornia e seguì i programmi locali per l’ambiente."
+    ]
+   },
+   {
+    "titolo": "I trasporti",
+    "testo": [
+     "Deputata dal 2006, dal 2008 al 2013 fu vicepresidente della commissione Trasporti. Propose collegamenti garantiti per l’isola d’Elba, norme sulla sicurezza stradale e aiuti alle isole minori.",
+     "Anche un suo testo confluì nella legge per le famiglie delle vittime del disastro ferroviario di Viareggio."
+    ]
+   },
+   {
+    "titolo": "Il mare",
+    "testo": [
+     "Dal 2014 al 2018 fu sottosegretaria all’Ambiente, con i governi Renzi e Gentiloni. Si occupava di mare, energie rinnovabili e mobilità.",
+     "Nel novembre del 2014 promosse la Carta di Livorno, un documento per tutelare le acque e chi ci lavora. Il mare, scrisse, non è più “solo un bacino di acqua salata”: è “un super-organismo vivente da monitorare e curare”."
+    ]
+   }
+  ]
  },
  {
   "id": "craxi",
@@ -24065,15 +24092,45 @@
    "Governo"
   ],
   "sintesi": "Produttrice televisiva, nel 2000 creò la fondazione intitolata al padre Bettino.",
-  "biografia": "Lasciò la televisione dopo la morte del padre, che era stato presidente del Consiglio. Guidò la fondazione fino al 2006, quando fu eletta alla Camera. Dal 2008 fu sottosegretaria agli Esteri, con la delega per il Mediterraneo e l’Asia. È tornata in Parlamento nel 2018, al Senato. Nel maggio del 2022 è diventata presidente della commissione Esteri e Difesa, di cui era vicepresidente, e l’ha guidata per quasi quattro anni. Dal 26 marzo 2026 è capogruppo di Forza Italia.",
+  "biografia": "Cominciò in televisione, come segretaria di produzione di programmi quali “W le donne”. Nel 1986 fondò una società tutta sua.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22914",
-   "xv-craxi1"
+   "xv-craxi1",
+   "interno-craxi",
+   "qn-craxi",
+   "voceny-craxi"
   ],
   "camera": "https://storia.camera.it/deputato/stefania-gabriella-anastasia-craxi-19601025",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La fondazione",
+    "testo": [
+     "Lasciò quel lavoro nel 2000, dopo la morte del padre, che era stato presidente del Consiglio. Creò la Fondazione Craxi e la guidò fino al 2006, quando fu eletta alla Camera."
+    ]
+   },
+   {
+    "titolo": "Gli Esteri",
+    "testo": [
+     "Dal maggio del 2008 al novembre del 2011 fu sottosegretaria agli Esteri, con la delega per il Mediterraneo e l’Asia."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "È tornata in Parlamento nel 2018. Dal maggio del 2022 ha presieduto per quasi quattro anni la commissione Esteri e Difesa, di cui era vicepresidente.",
+     "Nel 2023 parlò delle giovani afghane che non rinunciano ai diritti acquisiti: “A loro dobbiamo dare voce e sostegno”."
+    ]
+   },
+   {
+    "titolo": "Capogruppo",
+    "testo": [
+     "Dal 26 marzo 2026 guida i senatori di Forza Italia."
+    ]
+   }
+  ]
  },
  {
   "id": "di-salvo",
@@ -24996,16 +25053,37 @@
    "Governo"
   ],
   "sintesi": "Imprenditrice umbra, nel 2011 diventò sottosegretaria allo Sviluppo economico.",
-  "biografia": "Ha una laurea in economia bancaria e un dottorato in scienze della formazione. In Parlamento ha seguito soprattutto l’industria e il commercio: fu più volte capogruppo in commissione Attività produttive e, fra il 2010 e il 2011, in quella d’inchiesta sulla contraffazione. Propose incentivi per la sicurezza sul lavoro e misure contro i ritardi nei pagamenti dello Stato. È stata rieletta nel 2013, nel 2018 e nel 2022. Dal 2021 fu vicepresidente della delegazione italiana all’assemblea del Consiglio d’Europa.",
+  "biografia": "Ha una laurea in economia bancaria e un dottorato in scienze della formazione. È imprenditrice.",
   "nota": "Fra il 2010 e il 2013 fece parte anche di altri gruppi: Futuro e libertà, Misto, Popolo e territorio. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-polidori",
    "ddl-32897",
-   "ddl-37968"
+   "ddl-37968",
+   "blitz-polidori"
   ],
   "camera": "https://storia.camera.it/deputato/catia-polidori-19670703",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le imprese",
+    "testo": [
+     "Alla Camera dal 2008, fu più volte capogruppo in commissione Attività produttive. Propose incentivi per la sicurezza sul lavoro e misure contro i ritardi nei pagamenti dello Stato."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Nel maggio del 2011 diventò sottosegretaria allo Sviluppo economico, a pochi mesi dalla fine del governo Berlusconi. “Dobbiamo ingranare subito la quarta”, disse."
+    ]
+   },
+   {
+    "titolo": "Le altre legislature",
+    "testo": [
+     "È stata rieletta nel 2013, nel 2018 e nel 2022. Dal 2021 fu vicepresidente della delegazione italiana all’assemblea del Consiglio d’Europa."
+    ]
+   }
+  ]
  },
  {
   "id": "braga",
@@ -25051,17 +25129,40 @@
    "Deputata",
    "Governo"
   ],
-  "sintesi": "Magistrata militare, nel 2011 rinunciò all’incarico di sottosegretaria prima ancora di cominciare.",
-  "biografia": "Era stata nominata allo Sviluppo economico e lasciò con una lettera al presidente del Consiglio. Presiedeva il partito dei Liberaldemocratici. A Montecitorio ebbe l’incarico di segretaria della commissione Giustizia. Propose di adeguare le leggi italiane allo statuto della Corte penale internazionale. Il testo fu unito ad altri tre e la Camera lo approvò l’8 giugno 2011; al Senato passò, con modifiche, l’anno dopo.",
+  "sintesi": "Magistrata militare, propose la legge che mette l’Italia in regola con la Corte penale internazionale.",
+  "biografia": "Veniva dalla magistratura militare.",
   "nota": "Eletta nelle liste del Popolo della libertà, passò al gruppo Misto nel giugno 2008. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-melchiorre2",
    "ddl-31945",
-   "iter-c1439"
+   "iter-c1439",
+   "gov-prodi2",
+   "uil-melchiorre",
+   "legge-237-2012"
   ],
   "camera": "https://storia.camera.it/deputato/daniela-melchiorre-19700512",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Giustizia",
+    "testo": [
+     "Dal maggio del 2006 al marzo del 2008 fu sottosegretaria alla Giustizia, nel secondo governo Prodi. Nell’ottobre del 2006 incontrò i sindacati della polizia penitenziaria per parlare degli istituti minorili."
+    ]
+   },
+   {
+    "titolo": "La Corte dell’Aia",
+    "testo": [
+     "Presiedeva i Liberaldemocratici. Eletta alla Camera nel 2008, a luglio presentò un testo per adeguare le leggi italiane allo statuto della Corte penale internazionale. Unito ad altri tre, diventò legge nel dicembre del 2012."
+    ]
+   },
+   {
+    "titolo": "La rinuncia",
+    "testo": [
+     "Nel maggio del 2011 fu nominata sottosegretaria allo Sviluppo economico. Rinunciò prima di cominciare, con una lettera al presidente del Consiglio in cui ricordava “di essere un magistrato”."
+    ]
+   }
+  ]
  },
  {
   "id": "bergamini",
@@ -25082,18 +25183,48 @@
    "Governo"
   ],
   "sintesi": "Giornalista, prima della politica si occupava di marketing strategico alla Rai.",
-  "biografia": "Aveva lavorato per l’agenzia Bloomberg. Alla Camera fu vicepresidente della commissione d’inchiesta sulla contraffazione e poi, per tutta la legislatura successiva, della commissione Trasporti. Propose un museo nazionale della cartapesta a Viareggio, dov’è nata, e una giornata contro la contraffazione. Nel novembre del 2009 presentò una proposta per i familiari delle vittime e i superstiti del disastro ferroviario di Viareggio, poi unita ad altre e diventata legge. Ha fatto parte della delegazione italiana al Consiglio d’Europa. È stata sottosegretaria nel governo di Mario Draghi.",
+  "biografia": "Cominciò come giornalista in Toscana e lavorò per l’agenzia Bloomberg. Nel 2002 passò alla Rai, dove si occupò di marketing strategico.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-bergamini3",
    "xvi-bergamini2",
    "ddl-33642",
    "ddl-38092",
-   "cam-atti-bergamini"
+   "cam-atti-bergamini",
+   "legge-106-2010",
+   "coe-bergamini",
+   "domani-bergamini"
   ],
   "camera": "https://storia.camera.it/deputato/deborah-bergamini-19671024",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Viareggio",
+    "testo": [
+     "È la città in cui è nata. Dopo il disastro ferroviario del 2009 presentò la proposta per i familiari delle vittime e per i superstiti. Unita ad altre due, diventò legge nel luglio del 2010.",
+     "Chiese anche un museo nazionale della cartapesta, il materiale dei carri di carnevale."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Nell’aprile del 2009 diventò presidente del Centro Nord-Sud, l’organismo del Consiglio d’Europa che ha sede a Lisbona. Ha fatto parte anche della delegazione italiana all’assemblea di Strasburgo."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu vicepresidente della commissione d’inchiesta sulla contraffazione e, nella legislatura successiva, della commissione Trasporti."
+    ]
+   },
+   {
+    "titolo": "Con Draghi",
+    "testo": [
+     "Nel febbraio del 2021 entrò nel governo come sottosegretaria ai rapporti con il Parlamento. Vi rimase fino al 2022, quando fu rieletta deputata."
+    ]
+   }
+  ]
  },
  {
   "id": "ferranti",
@@ -26377,18 +26508,48 @@
    "Senatrice"
   ],
   "sintesi": "Porta il suo nome la legge che protegge i minori stranieri arrivati in Italia da soli.",
-  "biografia": "Giornalista, partecipò alla nascita dell’agenzia Dire. Dal 2004 lavorò con Romano Prodi e guidò l’ufficio stampa di Palazzo Chigi. Della commissione parlamentare per l’infanzia e l’adolescenza fu vicepresidente. La legge Zampa fu approvata nel 2017. Dal settembre 2019 al febbraio 2021 fu sottosegretaria alla Salute, nel primo anno della pandemia. Da deputata propose anche una giornata per la lettura fra i bambini e i ragazzi. Tornata in Parlamento nel 2022, da senatrice, ha presentato un testo sui diritti delle persone con epilessia.",
+  "biografia": "Studiò Scienze politiche a Bologna, con una tesi sulla povertà nell’ordine francescano. Per alcuni anni fece ricerca storica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "ansa-zampa",
    "gu-47-2017",
    "senato-24016",
    "ddl-44262",
-   "ddl-56324"
+   "ddl-56324",
+   "esteri-zampa",
+   "post-zampa",
+   "avv-zampa"
   ],
   "camera": "https://storia.camera.it/deputato/sandra-zampa-19560516",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Giornalista",
+    "testo": [
+     "Nel 1988 fu tra i fondatori dell’agenzia Dire. Lavorò poi con Romano Prodi e dal 2006 al 2008 diresse l’ufficio stampa di Palazzo Chigi."
+    ]
+   },
+   {
+    "titolo": "I ragazzi arrivati da soli",
+    "testo": [
+     "Eletta alla Camera nel 2008, tre anni dopo promosse un’indagine sui minori stranieri senza genitori, con attenzione alla Sicilia. Nell’ottobre del 2013 ne ricavò una proposta, nata con Save the Children.",
+     "Fu approvata il 29 marzo 2017: regole per accertare l’età, accesso alla scuola e alle cure, tutori volontari in ogni tribunale per i minorenni. Tutti la chiamano legge Zampa."
+    ]
+   },
+   {
+    "titolo": "Alla Salute",
+    "testo": [
+     "Dal settembre del 2019 al febbraio del 2021 fu sottosegretaria alla Salute, nel primo anno della pandemia."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in Parlamento",
+    "testo": [
+     "È senatrice dal 2022. Ha presentato un testo sui diritti delle persone con epilessia. Dei tutori dice che “fanno da guida a questi ragazzi”, senza prendere un euro."
+    ]
+   }
+  ]
  },
  {
   "id": "rossi-mariarosaria",
@@ -26677,16 +26838,44 @@
    "Governo"
   ],
   "sintesi": "Dagli scout al governo, si è occupata soprattutto di volontariato.",
-  "biografia": "Fu responsabile nazionale dell’Agesci, l’associazione degli scout cattolici, dal 1983 al 1988. Nel 2000 lavorò al centro che coordinava i volontari del Giubileo e da quell’esperienza fondò l’associazione Vola. Nel secondo governo Prodi fu sottosegretaria alla Solidarietà sociale. Entrò al Senato a legislatura avanzata e nel 2012 presentò un testo sulle entrate dello Stato dal gioco d’azzardo. Dal 2022 ha guidato il Centro di servizio per il volontariato del Lazio.",
+  "biografia": "Cominciò con gli scout. Dal 1983 al 1988 fu responsabile nazionale dell’Agesci, l’associazione di quelli cattolici.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-23266",
    "vita-deluca",
    "meeting-deluca",
-   "ddl-38131"
+   "ddl-38131",
+   "gov-prodi2",
+   "csv-deluca"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Giubileo",
+    "testo": [
+     "Nel 2000 lavorò al centro che coordinava i volontari dell’Anno santo. Da quell’esperienza fondò l’associazione Vola."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal 2006 al 2008 fu sottosegretaria alla Solidarietà sociale. Il ministro era Paolo Ferrero."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Vi entrò nel febbraio del 2012, a legislatura avanzata. Propose un testo sulle entrate dello Stato dal gioco d’azzardo."
+    ]
+   },
+   {
+    "titolo": "I volontari del Lazio",
+    "testo": [
+     "Nel luglio del 2022 fu eletta presidente del Centro di servizio per il volontariato. In un incontro sull’impegno civico chiese: “Che cosa vuol dire oggi partecipazione?”."
+    ]
+   }
+  ]
  },
  {
   "id": "donaggio",
@@ -26793,7 +26982,7 @@
    "Governo"
   ],
   "sintesi": "Lavorava in ospedale ad Arona; per quattro anni fu sottosegretaria al Lavoro.",
-  "biografia": "Figlia di un partigiano, lavorò per l’azienda sanitaria di Novara nel presidio di Arona. Nel sindacato della Cisl guidò la categoria del pubblico impiego in provincia. Nel 2007 fu eletta in consiglio comunale a Borgomanero. Al Senato si occupò di sanità: propose un fondo per le persone con disabilità grave e norme sull’autismo. Dal 2014 al 2018 fu sottosegretaria al Lavoro nei governi Renzi e Gentiloni.",
+  "biografia": "Figlia di un partigiano, lavorò per l’azienda sanitaria di Novara, nell’ospedale di Arona. Nella Cisl guidò i lavoratori pubblici della provincia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25196",
@@ -26801,10 +26990,40 @@
    "sole-biondelli",
    "camera-biondelli",
    "ddl-37874",
-   "ddl-36791"
+   "ddl-36791",
+   "gov-renzi",
+   "gov-gentiloni",
+   "disabili-biondelli",
+   "ofcs-biondelli"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Borgomanero",
+    "testo": [
+     "Nel 2007 fu eletta in Consiglio comunale nella sua città."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Dal 2008 al 2013 si occupò di sanità. Propose un fondo per le persone con disabilità grave e norme sull’autismo."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Dal 2014 al 2018 fu sottosegretaria al Lavoro. Le furono affidate la famiglia, la disabilità e l’integrazione. Appena nominata disse che per il riconoscimento dell’invalidità si aspettavano quasi 400 giorni: “sono davvero troppi”."
+    ]
+   },
+   {
+    "titolo": "Dopo di noi",
+    "testo": [
+     "Le stava a cuore il futuro delle persone disabili che restano senza familiari. La legge che se ne occupa arrivò nel giugno del 2016. L’anno dopo la citava fra i provvedimenti “attesi da sempre”."
+    ]
+   }
+  ]
  },
  {
   "id": "bugnano",
@@ -27216,20 +27435,53 @@
    "Senatrice",
    "Sindaca",
    "Consigliera regionale",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Architetta, fu sindaca di Cefalù per dieci anni.",
-  "biografia": "Entrò all’Assemblea regionale siciliana negli anni Novanta e ne fece parte per tre legislature. Dal 1997 al 2007 guidò il Comune di Cefalù. Al Senato fu segretaria di presidenza nella prima legislatura. Dal 2013 fu sottosegretaria allo Sviluppo economico, poi alle Infrastrutture, fino al 2017. Nel 2012 aveva proposto interventi per le donne vittime di violenza.",
+  "biografia": "Architetta, fu consigliera comunale a Palermo. Negli anni Novanta entrò all’Assemblea regionale siciliana, dove rimase per tre legislature.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25270",
    "treccani-vicari",
    "ars-vicari",
    "giglio-vicari",
-   "ddl-38719"
+   "ddl-38719",
+   "gov-renzi",
+   "gov-gentiloni",
+   "corcom-vicari",
+   "blog-vicari",
+   "lasic-vicari"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Cefalù",
+    "testo": [
+     "Ne fu sindaca per due mandati, dal 1997 al 2007."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Eletta nel 2008, fu segretaria di presidenza. Quattro anni dopo propose interventi per le donne vittime di violenza."
+    ]
+   },
+   {
+    "titolo": "Le città intelligenti",
+    "testo": [
+     "Fu sottosegretaria allo Sviluppo economico dal 2013. Nel 2014 ebbe l’incarico di seguire le “smart city”, un tema che nessun governo aveva ancora affidato a qualcuno. Per lei la tecnologia doveva rendere “più semplice la vita dei cittadini”.",
+     "Nel gennaio del 2016 passò alle Infrastrutture, dove rimase fino al maggio dell’anno seguente."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Nel novembre del 2021 annunciò di volersi ricandidare a Cefalù. Ha fatto parte del consiglio di amministrazione dell’ospedale Giglio, che ha lasciato nell’ottobre del 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "marinaro",
