@@ -31126,15 +31126,43 @@
    "Governo"
   ],
   "sintesi": "Sottosegretaria per il Sud nel governo Draghi.",
-  "biografia": "A Tropea curò l’ufficio stampa di un premio letterario e di un festival del libro. È giornalista e ha studiato giurisprudenza. Fu eletta alla Camera a 26 anni; nel 2015 fu per sei mesi vicepresidente della commissione Politiche dell’Unione europea. Presentò proposte sui commissari che gestiscono la sanità delle Regioni in debito e sullo scioglimento dei Comuni infiltrati dalle mafie. Nel 2021 entrò nel governo come sottosegretaria per il Sud e la Coesione territoriale.",
+  "biografia": "Ha studiato giurisprudenza a Reggio Calabria ed è giornalista. A Tropea curò l’ufficio stampa di un premio letterario e di un festival del libro.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cv-nesci",
-   "gov-draghi"
+   "gov-draghi",
+   "sito-nesci",
+   "cz-nesci",
+   "nc-nesci",
+   "dm-nesci",
+   "legge-99-2018",
+   "legge-92-2019-n"
   ],
   "camera": "https://storia.camera.it/deputato/dalila-nesci-19860923",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi fu eletta a 26 anni; nel 2015 fu per sei mesi vicepresidente della commissione Politiche dell’Unione europea.",
+     "Presentò proposte sui commissari che gestiscono la sanità delle Regioni in debito e sullo scioglimento dei Comuni infiltrati dalle mafie. Altri suoi testi, uniti a quelli di colleghi, confluirono nelle leggi sulla commissione Antimafia e sull’educazione civica."
+    ]
+   },
+   {
+    "titolo": "Per il Sud",
+    "testo": [
+     "Dal febbraio del 2021 all’ottobre del 2022 fu sottosegretaria per il Sud e la Coesione territoriale.",
+     "Seguì un piano da 227 milioni di euro per la cultura e il paesaggio della Calabria. Nell’autunno del 2021 incontrò i sindaci per raccogliere i progetti; il contratto fu firmato a Tropea nel giugno seguente."
+    ]
+   },
+   {
+    "titolo": "Di nuovo al lavoro",
+    "testo": [
+     "Nel 2026 il governo l’ha nominata responsabile di quel contratto, che prevede 110 interventi."
+    ]
+   }
+  ]
  },
  {
   "id": "gribaudo",
@@ -31179,19 +31207,45 @@
    "Diciassettesima legislatura (2013–2018)",
    "Diciottesima legislatura (2018–2022)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Vicesindaca"
   ],
   "sintesi": "Fu al ministero dell’Economia in tre governi di seguito.",
-  "biografia": "Fu eletta alla Camera a 26 anni e rappresentò il suo gruppo nella commissione Bilancio. Propose di far partecipare i cittadini alla scrittura dei bilanci e di misurare gli effetti delle leggi sull’economia e sulla società. Fu vicepresidente della commissione d’inchiesta sulle periferie. Nel 2018 diventò sottosegretaria all’Economia nel primo governo Conte. Nel secondo governo Conte e nel governo Draghi fu viceministra.",
+  "biografia": "Laureata in economia aziendale, lavorò nel settore fiscale. Seguiva il bilancio per il suo gruppo nel Consiglio regionale del Piemonte.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-conte1",
    "gov-conte2",
-   "gov-draghi"
+   "gov-draghi",
+   "tre-castelli",
+   "io-castelli",
+   "pc-castelli",
+   "md-castelli"
   ],
   "camera": "https://storia.camera.it/deputato/laura-castelli-19860914",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi fu eletta a 26 anni e rappresentò il suo gruppo nella commissione Bilancio. Propose di far partecipare i cittadini alla scrittura dei bilanci e di misurare gli effetti delle leggi sull’economia e sulla società. Fu vicepresidente della commissione d’inchiesta sulle periferie."
+    ]
+   },
+   {
+    "titolo": "All’Economia",
+    "testo": [
+     "Nel giugno del 2018 diventò sottosegretaria nel primo governo Conte. Ebbe il titolo di viceministra in tutti e tre i governi di cui fece parte: con Conte dal 2019 e dal settembre del 2020, con Mario Draghi dall’aprile del 2021.",
+     "Si occupava di revisione della spesa e dei conti dei Comuni. Nell’aprile del 2020, in piena pandemia, annunciò un fondo di 3,5 miliardi per gli enti locali."
+    ]
+   },
+   {
+    "titolo": "A Messina",
+    "testo": [
+     "Dal 2024 presiede il movimento Sud chiama Nord. Il 22 giugno 2026 è diventata vicesindaca della città."
+    ]
+   }
+  ]
  },
  {
   "id": "taverna",
@@ -31926,17 +31980,49 @@
    "Assessora"
   ],
   "sintesi": "Sottosegretaria alla Cultura e al turismo, poi presidente del I Municipio di Roma.",
-  "biografia": "Diresse la comunicazione dell’Auditorium Parco della Musica dal 2001 al 2006 e lavorò al ministero delle Comunicazioni e alla Regione Lazio. Da deputata propose nuove regole sui diritti televisivi dello sport. Dopo il mandato fu assessora regionale al Turismo. Nel settembre 2019 entrò nel secondo governo Conte come sottosegretaria alla Cultura e al turismo. In seguito diventò presidente del I Municipio, quello del centro storico.",
+  "biografia": "Studiò storia economica a Milano. Lavorò per la Regione Lazio e dal 2001 al 2006 diresse la comunicazione dell’Auditorium Parco della Musica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "fsa-bonaccorsi",
    "gov-conte2",
    "foglio-bonaccorsi",
-   "st-bonaccorsi"
+   "st-bonaccorsi",
+   "mic-bonaccorsi",
+   "mic-bonaccorsi-2",
+   "ar-bonaccorsi",
+   "rc-bonaccorsi",
+   "rep-bonaccorsi"
   ],
   "camera": "https://storia.camera.it/deputato/lorenza-bonaccorsi-19680720",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Nel 2006 guidò la segreteria politica di Paolo Gentiloni al ministero delle Comunicazioni."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Deputata dal 2013 al 2018, propose nuove regole sui diritti televisivi dello sport. Fece parte della commissione di vigilanza sulla Rai."
+    ]
+   },
+   {
+    "titolo": "Il turismo",
+    "testo": [
+     "Fu assessora regionale al Turismo e alle Pari opportunità dal marzo del 2018. L’anno dopo entrò nel secondo governo Conte, come sottosegretaria ai Beni culturali: il turismo era fra le sue deleghe."
+    ]
+   },
+   {
+    "titolo": "Il centro di Roma",
+    "testo": [
+     "Nell’ottobre del 2021 fu eletta presidente del I Municipio, con quasi il 66 per cento dei voti. Il centro storico, dice, è patrimonio dell’umanità, “ma prima di tutto è casa di migliaia di cittadini”.",
+     "Nel maggio del 2026 ha firmato un accordo con il distretto di Manhattan per scambi fra musei, archivi e biblioteche."
+    ]
+   }
+  ]
  },
  {
   "id": "mucci",
@@ -33188,15 +33274,54 @@
    "Governo"
   ],
   "sintesi": "Presidente del Fai, poi sottosegretaria ai Beni culturali con delega al paesaggio.",
-  "biografia": "Nel 1993 contribuì alla nascita di Amref Italia, che sostiene programmi sanitari e scolastici in Africa orientale, e ne fu presidente. Dal 2011 al 2013 guidò il Fondo per l’ambiente italiano. Eletta alla Camera, nell’aprile 2013 fu nominata sottosegretaria ai Beni culturali; rimase al ministero con i governi Letta, Renzi e Gentiloni. Si occupava di paesaggio e di Unesco. Un decreto del gennaio 2017 le affidò la guida dell’Osservatorio nazionale per la qualità del paesaggio.",
+  "biografia": "Si laureò in scienze politiche. Visse quasi dieci anni in Inghilterra, dove fece l’imprenditrice nei giornali di annunci e nella tecnologia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-17-borletti-buitoni",
    "cidim-borletti",
-   "gu-borletti"
+   "gu-borletti",
+   "gov-letta",
+   "gov-renzi",
+   "gov-gentiloni",
+   "ara-borletti",
+   "sito-borletti",
+   "vita-borletti",
+   "fai-borletti",
+   "fai-borletti-2",
+   "ac-borletti",
+   "hoe-borletti",
+   "edd-borletti"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Kenya",
+    "testo": [
+     "Dal 1985 al 1995 passò un mese all’anno come volontaria in un ospedale del nord del Paese. Ne nacque un libro di fotografie e racconti orali dei popoli nomadi.",
+     "Nel 1993 contribuì alla nascita di Amref Italia, che sostiene programmi sanitari e scolastici in Africa orientale. Ne lasciò la presidenza nel 2010."
+    ]
+   },
+   {
+    "titolo": "Il Fai",
+    "testo": [
+     "Dal 1º gennaio 2010 guidò il Fondo per l’ambiente italiano, dopo Giulia Maria Crespi. Lo lasciò all’inizio del 2013 per candidarsi alla Camera."
+    ]
+   },
+   {
+    "titolo": "Ai Beni culturali",
+    "testo": [
+     "Fu sottosegretaria con i governi Letta, Renzi e Gentiloni. Si occupava di paesaggio e di Unesco. Dal gennaio del 2017 guidò l’Osservatorio nazionale per la qualità del paesaggio.",
+     "Nel marzo del 2018 presentò la Carta nazionale del paesaggio, che chiede di tutelarlo e di insegnarlo."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Non si ricandidò. “Mi ero illusa di avere con la politica qualche carta in più”, disse. Presiede la Società del Quartetto di Milano ed è vicepresidente del Fai. Le sue memorie si intitolano “Cammino controcorrente”."
+    ]
+   }
+  ]
  },
  {
   "id": "bragantini-paola",
@@ -34165,20 +34290,56 @@
    "Diciottesima legislatura (2018–2022)",
    "Diciannovesima legislatura (dal 2022)",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Sottosegretaria alla Cultura in tre governi, si occupa di cinema.",
-  "biografia": "Ha studiato arte. Eletta in Senato nel 2018, poche settimane dopo entrò al Ministero dei beni culturali come sottosegretaria del primo governo Conte. Tornò allo stesso incarico con Mario Draghi e poi con Giorgia Meloni; nell’estate 2025 seguiva le nuove regole sui contributi pubblici al cinema. Tra gennaio e febbraio 2021 aveva depositato sei disegni di legge sulla cultura: riguardavano, tra l’altro, gli attori di teatro, l’arte contemporanea e le opere chiuse nei depositi dei musei.",
+  "biografia": "Diplomata all’Accademia di Belle Arti di Bologna, espose i suoi quadri e arredò locali pubblici.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32590",
    "fo-borgonzoni",
    "ddl-53683",
    "ddl-53685",
-   "ddl-53734"
+   "ddl-53734",
+   "gov-conte1",
+   "gov-draghi",
+   "gov-meloni",
+   "imola-borgonzoni",
+   "mic-borgonzoni",
+   "ac-borgonzoni",
+   "mic-cinema-2026",
+   "legge-214-2026"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bologna",
+    "testo": [
+     "Dal 2009 al 2011 guidò il gruppo della Lega in Consiglio provinciale. Fu poi consigliera comunale e, nel 2016, candidata a sindaca."
+    ]
+   },
+   {
+    "titolo": "Alla Cultura",
+    "testo": [
+     "Eletta in Senato nel 2018, poche settimane dopo diventò sottosegretaria nel primo governo Conte. Tornò allo stesso ministero nel 2021 con Mario Draghi e nel 2022 con Giorgia Meloni."
+    ]
+   },
+   {
+    "titolo": "Il cinema",
+    "testo": [
+     "Lo seguì nel primo incarico, insieme al piano per la fotografia e alle celebrazioni per Leonardo e Dante. Con Meloni ha di nuovo quella delega, oltre al diritto d’autore; nell’estate del 2025 seguiva le nuove regole sui contributi pubblici. Nel giugno del 2023 firmò a Tokyo l’accordo di coproduzione con il Giappone.",
+     "Nel novembre del 2026 il Senato ha approvato all’unanimità la legge sul cinema; la prima proposta era di Elly Schlein. Per Borgonzoni il settore “non è solo cultura, ma anche industria e lavoro”."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Tra gennaio e febbraio del 2021 aveva depositato sei disegni di legge. Riguardavano, tra l’altro, gli attori di teatro, l’arte contemporanea e le opere chiuse nei depositi dei musei."
+    ]
+   }
+  ]
  },
  {
   "id": "campagna",
@@ -34383,7 +34544,7 @@
    "Governo"
   ],
   "sintesi": "Insegnante di lettere, fu la seconda donna a presiedere la vigilanza sulla Rai.",
-  "biografia": "Insegnava alle superiori e ha una laurea in Lettere moderne. Nella legge del 2019 sull’educazione civica confluì la sua proposta sull’educazione alla cittadinanza. Con il governo Draghi fu sottosegretaria all’Istruzione, poi guidò i senatori del suo gruppo. Il 4 aprile 2023 fu eletta presidente della commissione che vigila sulla Rai con 39 voti su 42: prima di lei c’era stata solo Rosa Russo Iervolino. Si dimise il 2 luglio 2026.",
+  "biografia": "Ha una laurea in Lettere moderne e insegnava alle superiori. Nel 2017 si candidò a sindaca di Venetico, in provincia di Messina, ma non fu eletta.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32634",
@@ -34391,10 +34552,35 @@
    "qn-floridia",
    "op-floridia",
    "ddl-50125",
-   "ddl-51527"
+   "ddl-51527",
+   "gov-draghi",
+   "le-floridia",
+   "mim-floridia",
+   "ansa-floridia"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’educazione civica",
+    "testo": [
+     "Entrò in Senato nel 2018. La legge dell’anno seguente introdusse l’insegnamento in tutte le scuole; vi confluì la sua proposta sull’educazione alla cittadinanza."
+    ]
+   },
+   {
+    "titolo": "All’Istruzione",
+    "testo": [
+     "Fu sottosegretaria con Mario Draghi, dal 2021 al 2022, con la delega alla sostenibilità. Coordinò il comitato del piano RiGenerazione scuola: “le sfide ambientali richiedono un impegno nei decenni”, disse."
+    ]
+   },
+   {
+    "titolo": "La vigilanza sulla Rai",
+    "testo": [
+     "Rieletta nel 2022, guidò i senatori del suo gruppo fino all’aprile del 2023.",
+     "Il 4 di quel mese era stata eletta presidente della commissione che vigila sulla Rai, con 39 voti su 42. Prima di lei c’era stata solo Rosa Russo Iervolino. Si dimise il 2 luglio 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "fregolent-sonia",
@@ -34546,16 +34732,41 @@
    "Governo"
   ],
   "sintesi": "Insegnante, ebbe la delega alla transizione digitale nel governo Draghi.",
-  "biografia": "Docente di liceo con un dottorato in Lettere, fu tra le fondatrici del Partito Democratico; in Puglia ne fu vicepresidente e poi presidente dell’assemblea regionale. In Senato fu segretaria della Commissione Ambiente. Nel febbraio 2021 passò al governo come sottosegretaria alla Presidenza del Consiglio, con la delega all’innovazione tecnologica e alla transizione digitale, e ci restò fino all’ottobre 2022. Il suo disegno di legge, del novembre 2020, riguardava i reati contro gli animali.",
+  "biografia": "Insegnò letteratura italiana e latino alle superiori dal 1992 al 2018. Si era laureata a Bari con una tesi su Pasolini; ha un dottorato in italianistica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32669",
    "tre-messina",
    "cc-messina",
-   "ddl-53476"
+   "ddl-53476",
+   "gov-draghi",
+   "gov-messina",
+   "spd-messina",
+   "rep-messina"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il partito",
+    "testo": [
+     "Fu tra le fondatrici del Partito Democratico. In Puglia ne fu vicepresidente e poi, dal 2016, presidente dell’assemblea regionale."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Eletta nel 2018, fu segretaria della commissione Ambiente. Il suo disegno di legge, del novembre 2020, riguardava i reati contro gli animali."
+    ]
+   },
+   {
+    "titolo": "Il digitale",
+    "testo": [
+     "Dal febbraio del 2021 all’ottobre del 2022 fu sottosegretaria alla Presidenza del Consiglio, per l’innovazione e la transizione digitale.",
+     "Ne parlava da insegnante. Serve “un nuovo umanesimo”, disse: a chi resta fuori dalla rete possono mancare anche il lavoro e l’istruzione."
+    ]
+   }
+  ]
  },
  {
   "id": "minuto",
@@ -34931,17 +35142,41 @@
    "Governo"
   ],
   "sintesi": "Impiegata pubblica, fu sottosegretaria al Lavoro nel governo Draghi.",
-  "biografia": "Lavorava nella pubblica amministrazione e seguiva progetti di formazione pagati con fondi europei. Ha studiato Scienze economiche e bancarie. In Senato entrò nella Commissione Bilancio. Dal 2021 al 2022 fu sottosegretaria al Lavoro e alle politiche sociali. Pochi giorni prima della nomina aveva presentato un disegno di legge sul calcolo delle pensioni contributive; uno precedente riguardava il referendum per cambiare i confini delle Regioni.",
+  "biografia": "Pugliese, ha studiato scienze economiche e bancarie. Lavorò a lungo nelle Marche.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32577",
    "tre-accoto",
    "lav-accoto",
    "ddl-53736",
-   "ddl-52995"
+   "ddl-52995",
+   "gov-draghi",
+   "sito-accoto",
+   "gu-accoto",
+   "vf-accoto"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Dal 1999 seguiva progetti di formazione pagati con fondi europei. Per circa dieci anni collaborò con i centri per l’impiego di Pesaro e Urbino. Dal 2009 al 2018 tenne i conti del Parco dello Zolfo."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Entrò nella commissione Bilancio e vi rappresentò il suo gruppo. Un suo disegno di legge riguardava il referendum per cambiare i confini delle Regioni; un altro, presentato pochi giorni prima di entrare al governo, il calcolo delle pensioni contributive."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Dal 2021 al 2022 fu sottosegretaria con Mario Draghi. Aveva le deleghe alla formazione, alla lotta alla povertà e alle politiche per l’integrazione degli immigrati."
+    ]
+   }
+  ]
  },
  {
   "id": "castellone",
@@ -35721,16 +35956,47 @@
    "Assessora"
   ],
   "sintesi": "Da assessora ad Arezzo a sottosegretaria al Lavoro.",
-  "biografia": "Nel 2015 diventò assessora ad Arezzo, con le deleghe alla casa, ai giovani e alle pari opportunità. Tre anni dopo entrò in Senato, dove fece parte della Commissione Lavoro. Dal 2021 al 2022 fu sottosegretaria al Lavoro nel governo Draghi. Eletta alla Camera nel 2022, è vicepresidente della Commissione Lavoro. Il suo disegno di legge del 2020 modificava le norme sui taxi e sul noleggio con conducente.",
+  "biografia": "Ha un diploma in ragioneria. Nel 2000 fu assunta alla Banca CR Firenze; si trasferì poi in Toscana.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32750",
    "tre-nisini",
    "opo-nisini",
-   "ddl-52814"
+   "ddl-52814",
+   "gov-draghi",
+   "gu-nisini",
+   "meet-nisini",
+   "an-nisini",
+   "camera-nisini"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Arezzo",
+    "testo": [
+     "Fu assessora dal 2015 al 2020. Seguiva la casa e le pari opportunità, poi anche i giovani e lo sport."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Vi arrivò nel 2018 e fece parte della commissione Lavoro. Un suo disegno di legge del 2020 modificava le norme sui taxi e sul noleggio con conducente."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Dal 2021 al 2022 fu sottosegretaria con Mario Draghi. Si occupava di cassa integrazione, indennità di disoccupazione e controversie fra aziende e dipendenti."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Eletta nel 2022, è vicepresidente della commissione Lavoro."
+    ]
+   }
+  ]
  },
  {
   "id": "nocerino",
@@ -35801,19 +36067,52 @@
    "Diciannovesima legislatura (dal 2022)",
    "Senatrice",
    "Governo",
-   "Consigliera regionale"
+   "Consigliera regionale",
+   "Consigliera comunale"
   ],
   "sintesi": "È stata sottosegretaria alla Difesa e presiede la commissione per i diritti umani.",
-  "biografia": "Consigliera comunale a Santo Stefano di Magra dal 2011, quattro anni dopo entrò nel Consiglio regionale della Liguria. In Senato ha guidato la commissione per i diritti umani due volte: dal novembre 2018 al febbraio 2021 e di nuovo dal 2023. Nel mezzo è stata sottosegretaria alla Difesa del governo Draghi. Una sua proposta contro i matrimoni imposti alle minorenni fu assorbita dalla legge del 2019 detta “Codice rosso”.",
+  "biografia": "Fa politica dal 1993, quando aderì alla Lega Nord.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32697",
    "tre-pucciarelli",
    "sp-pucciarelli",
-   "ddl-50213"
+   "ddl-50213",
+   "gov-draghi",
+   "lig-pucciarelli",
+   "gior-pucciarelli",
+   "gu-pucciarelli",
+   "legge-27-2024"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Liguria",
+    "testo": [
+     "Fu consigliera comunale a Santo Stefano di Magra dal 2011. Quattro anni dopo entrò in Consiglio regionale, che lasciò nell’aprile del 2018 per il Senato."
+    ]
+   },
+   {
+    "titolo": "I diritti umani",
+    "testo": [
+     "Ha guidato due volte la commissione del Senato: dal novembre del 2018 al febbraio del 2021 e di nuovo dal 2023. Il giorno della prima elezione disse che avrebbe affrontato subito il caso di Asia Bibi, cristiana pachistana.",
+     "Una sua proposta contro i matrimoni imposti alle minorenni fu assorbita dalla legge del 2019 detta “Codice rosso”."
+    ]
+   },
+   {
+    "titolo": "Alla Difesa",
+    "testo": [
+     "Fra i due mandati fu sottosegretaria nel governo Draghi. Seguiva la Marina militare, il bilancio e i rapporti con gli enti locali sulle servitù militari e le bonifiche."
+    ]
+   },
+   {
+    "titolo": "La Giornata delle Forze armate",
+    "testo": [
+     "Un suo testo, unito ad altri, è confluito nella legge del 2024 sulla Giornata dell’Unità nazionale e delle Forze armate."
+    ]
+   }
+  ]
  },
  {
   "id": "rauti",
