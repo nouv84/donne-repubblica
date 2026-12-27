@@ -28644,16 +28644,51 @@
    "Governo"
   ],
   "sintesi": "Insegna scienza delle finanze a Modena; è stata al governo al Lavoro e all’Economia.",
-  "biografia": "Studiò a Modena, a Cambridge e a Bologna. Nella ricerca si è occupata di tasse sui capitali, asili nido e assistenza a chi non è autosufficiente. Dal 2003 ha curato con Alberto Zanardi il rapporto annuale “La finanza pubblica italiana”. Entrò nel governo Monti nel novembre 2011, come sottosegretaria al Lavoro. Con il governo Letta diventò viceministra ed ebbe anche la delega alle Pari opportunità. Dal settembre 2019 fu sottosegretaria all’Economia, nei governi Conte e Draghi.",
+  "biografia": "Studiò economia a Modena, a Cambridge e a Bologna. All’università di Modena ha diretto il dipartimento di Economia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-28580",
    "lavoro-guerra",
-   "ai-guerra"
+   "ai-guerra",
+   "gov-monti",
+   "gov-letta",
+   "gov-conte2",
+   "gov-draghi",
+   "tre-guerra",
+   "tirreno-guerra",
+   "rep-guerra"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/maria-cecilia-guerra-19571206"
+  "camera": "https://storia.camera.it/deputato/maria-cecilia-guerra-19571206",
+  "capitoli": [
+   {
+    "titolo": "Gli studi",
+    "testo": [
+     "Nella ricerca si è occupata di tasse sui capitali, asili nido e assistenza a chi non è autosufficiente. Dal 2003 ha curato con Alberto Zanardi il rapporto annuale “La finanza pubblica italiana”.",
+     "Lavorò anche per i ministeri: nel 2006 presiedette la commissione sulla tassazione dei redditi di capitale."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Entrò nel governo Monti nel novembre del 2011, come sottosegretaria. Con Enrico Letta diventò viceministra."
+    ]
+   },
+   {
+    "titolo": "La violenza sulle donne",
+    "testo": [
+     "Nel 2013 ebbe anche la delega alle Pari opportunità, dopo le dimissioni di Josefa Idem. Erano i mesi del decreto contro il femminicidio. “Ci vuole una trasformazione culturale della società italiana”, disse, a partire dalla scuola.",
+     "A novembre andò a Grosseto dal gruppo del Codice rosa, che assiste le vittime. Chi chiede aiuto, ricordò, non è mai solo la ferita da curare."
+    ]
+   },
+   {
+    "titolo": "All’Economia",
+    "testo": [
+     "Vi fu sottosegretaria dal settembre del 2019 all’ottobre del 2022, con i governi Conte e Draghi. È poi tornata in Parlamento, questa volta alla Camera."
+    ]
+   }
+  ]
  },
  {
   "id": "cirinna",
@@ -28787,7 +28822,7 @@
    "Consigliera regionale"
   ],
   "sintesi": "Consigliera regionale a ventinove anni, fu sottosegretaria ai Rapporti con il Parlamento.",
-  "biografia": "Faceva ricerca sociale in una società di consulenza. Entrò in consiglio regionale nel 2005 e fu rieletta nel 2010. Lo lasciò nel marzo 2013 per la Camera. Dal novembre 2018 fu vicepresidente della Commissione per l’infanzia. In Senato propose di prevenire e curare i disturbi alimentari. Un altro testo del 2018 riguardava i dispositivi di allarme per non dimenticare i bambini in auto. Il 31 marzo 2021 fu nominata sottosegretaria nel governo Draghi.",
+  "biografia": "Ha studiato scienze politiche. Faceva ricerca sociale in una società di consulenza e lavorò per il Comune di Firenze.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29282",
@@ -28796,11 +28831,41 @@
    "min-reg-2005",
    "min-reg-2010",
    "ddl-50838",
-   "ddl-50299"
+   "ddl-50299",
+   "gov-draghi",
+   "pdt-bini",
+   "spd-bini"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/caterina-bini-19750911"
+  "camera": "https://storia.camera.it/deputato/caterina-bini-19750911",
+  "capitoli": [
+   {
+    "titolo": "Pistoia",
+    "testo": [
+     "L’interesse per la politica nacque al liceo, insieme al volontariato e allo scautismo. Nel 2002 fu eletta nel consiglio di una circoscrizione della sua città."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Entrò nel Consiglio della Toscana nel 2005 e fu rieletta nel 2010. Nel 2007 aveva guidato la Margherita regionale, nell’ultimo congresso prima della nascita del Partito Democratico."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Lasciò la Regione nel marzo del 2013 per la Camera; cinque anni dopo passò al Senato. Qui propose di prevenire e curare i disturbi alimentari. Un altro testo riguardava gli allarmi per non dimenticare i bambini in auto.",
+     "Dal novembre del 2018 fu vicepresidente della Commissione per l’infanzia."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Il 31 marzo 2021 fu scelta come sottosegretaria ai Rapporti con il Parlamento, con Mario Draghi. “Sento tutta la responsabilità di questo incarico”, scrisse. Vi rimase fino all’ottobre del 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "pezzopane",
@@ -28878,18 +28943,53 @@
   "ruoli": [
    "Diciassettesima legislatura (2013–2018)",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Prima firmataria della legge del 2015 sui bambini in affido.",
-  "biografia": "Si laureò in economia e commercio a Bologna. È giornalista e ha lavorato a lungo nella comunicazione. A Bologna fu consigliera provinciale e comunale. In Senato presiedette la commissione d’inchiesta sul femminicidio. La legge 173 del 2015, di cui fu la prima firmataria, protegge i legami nati durante l’affido: se il bambino diventa adottabile, il tribunale tiene conto del rapporto con la famiglia che lo ha accolto. Lavorò anche alla riforma dei servizi da zero a sei anni. Dal 16 settembre 2019 fu sottosegretaria al Lavoro.",
+  "biografia": "È giornalista, ha una laurea in economia e ha lavorato a lungo nella comunicazione.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29165",
    "lavoro-puglisi",
-   "gu-173-2015"
+   "gu-173-2015",
+   "gov-conte2",
+   "bo-puglisi",
+   "legge-173-2015-n",
+   "rep-puglisi",
+   "spd-puglisi",
+   "pas-puglisi"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bologna",
+    "testo": [
+     "Cominciò nel 1995 con i comitati per Romano Prodi e fu responsabile nazionale dei Giovani dell’Ulivo. In città fu consigliera provinciale e poi, dal 2009, comunale.",
+     "Con Anna Serafini e altre creò la Consulta Gianni Rodari, che si occupa di diritti dei bambini."
+    ]
+   },
+   {
+    "titolo": "L’affido",
+    "testo": [
+     "Nel dicembre del 2013 presentò la proposta diventata la legge 173 del 2015. Protegge i legami nati durante l’affido: se il bambino diventa adottabile, il tribunale tiene conto del rapporto con la famiglia che lo ha accolto.",
+     "Il voto finale alla Camera fu quasi unanime: 385 sì e 2 no."
+    ]
+   },
+   {
+    "titolo": "Il femminicidio",
+    "testo": [
+     "Nel 2017 fu eletta presidente della commissione d’inchiesta del Senato. Lavorò anche alla riforma dei servizi per i bambini da zero a sei anni."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Fu sottosegretaria dal settembre del 2019 al febbraio del 2021, nel secondo governo Conte. Dal 2022 cura relazioni e comunicazione per BolognaFiere e presiede l’Autostazione della città."
+    ]
+   }
+  ]
  },
  {
   "id": "di-giorgi",
@@ -28967,20 +29067,59 @@
    "Diciannovesima legislatura (dal 2022)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Insegnante, nel marzo 2021 fu eletta capogruppo del suo partito al Senato.",
-  "biografia": "Si laureò in lettere moderne alla Cattolica di Milano, con una tesi su Amintore Fanfani. Cominciò a insegnare nel 1997. Per un periodo ha vissuto in Germania, dove insegnava lingua e cultura italiana. Tornata nel 2009, due anni dopo entrò nel consiglio comunale di Pioltello. Alla Camera lavorò nella commissione Cultura. Con il secondo governo Conte diventò sottosegretaria ai Rapporti con il Parlamento, e fu confermata nel 2021. Lasciò l’incarico il 25 marzo di quell’anno, quando i senatori del Pd la elessero capogruppo all’unanimità. Dal luglio 2023 è vicepresidente della commissione parlamentare per l’infanzia. Nel 2024 è diventata legge una sua proposta per il Monteverdi Festival di Cremona.",
+  "biografia": "Studiò lettere alla Cattolica di Milano, con una tesi su Amintore Fanfani. Insegna dal 1997.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29467",
    "blitz-malpezzi",
    "giorno-malpezzi",
-   "ddl-58058"
+   "ddl-58058",
+   "gov-conte2",
+   "gov-draghi",
+   "act-malpezzi",
+   "agi-malpezzi",
+   "rai-malpezzi",
+   "legge-80-2024"
   ],
   "camera": "https://storia.camera.it/deputato/simona-flavia-malpezzi-19720822",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Germania",
+    "testo": [
+     "Vi andò a vivere nel 2005. Ad Aschaffenburg, in Baviera, insegnava italiano agli adulti e partecipava a un centro di incontro per madri."
+    ]
+   },
+   {
+    "titolo": "Pioltello",
+    "testo": [
+     "Tornata nel 2009, due anni dopo entrò in Consiglio comunale e guidò il gruppo del Partito Democratico. Alla Camera, dal 2013, lavorò nella commissione Cultura."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel settembre del 2019 diventò sottosegretaria ai Rapporti con il Parlamento, con Giuseppe Conte. Fu confermata da Mario Draghi, ma lasciò dopo un mese."
+    ]
+   },
+   {
+    "titolo": "Capogruppo",
+    "testo": [
+     "Il 25 marzo 2021 i senatori del Pd l’avevano eletta all’unanimità. Promise “una leadership femminile”, fatta di parole, sapere e capacità di cura. Guidò il gruppo fino al marzo del 2023."
+    ]
+   },
+   {
+    "titolo": "Il festival",
+    "testo": [
+     "Dal luglio del 2023 è vicepresidente della commissione parlamentare per l’infanzia. Nel 2024 è diventata legge una sua proposta, firmata anche da senatori di altri partiti, per il Monteverdi Festival di Cremona."
+    ]
+   }
+  ]
  },
  {
   "id": "boldrini-paola",
@@ -29156,15 +29295,48 @@
    "Governo"
   ],
   "sintesi": "Sottosegretaria all’Istruzione, seguì accademie e conservatori.",
-  "biografia": "Veniva dal lavoro nel settore privato ed era al suo primo incarico politico. Al ministero dell’Istruzione la ministra Giannini le affidò la riforma delle accademie d’arte e dei conservatori, attesa dal 1999. La ministra Fedeli le confermò l’incarico. Alla fine di novembre del 2017 si dimise: la riforma, disse, non era arrivata in fondo. Rimase in Senato fino alla fine della legislatura.",
+  "biografia": "Entrò a ventidue anni nell’azienda di famiglia, a Noci. Quattro anni dopo, morto il padre, ne prese la guida.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29089",
    "tds-donghia",
-   "tds-donghia2"
+   "tds-donghia2",
+   "gov-renzi",
+   "gov-gentiloni",
+   "miur-donghia",
+   "cds-donghia",
+   "miur-deleghe",
+   "flc-donghia",
+   "noci-donghia"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le camicie",
+    "testo": [
+     "Nel 1988 fondò la Nocese Manifatture, che produce abbigliamento da uomo. Fu fra le promotrici di Gipla, una cooperativa di sole donne che arrivò a 150 socie. È Cavaliere del lavoro."
+    ]
+   },
+   {
+    "titolo": "Il ministero",
+    "testo": [
+     "Eletta in Senato nel 2013, l’anno dopo diventò sottosegretaria all’Istruzione. Era il suo primo incarico di governo. Seguiva l’alternanza fra scuola e lavoro, la dispersione scolastica e la formazione professionale."
+    ]
+   },
+   {
+    "titolo": "I conservatori",
+    "testo": [
+     "La ministra Giannini le affidò la riforma delle accademie d’arte e dei conservatori, attesa dal 1999; Valeria Fedeli le confermò l’incarico. Fra i risultati ricordava l’impegno per rendere statale l’istituto musicale Paisiello di Taranto."
+    ]
+   },
+   {
+    "titolo": "Le dimissioni",
+    "testo": [
+     "Le diede alla fine di novembre del 2017, perché la riforma non era arrivata in fondo. La sua, disse, era “una scelta di coscienza”. Rimase in Senato fino al termine della legislatura."
+    ]
+   }
+  ]
  },
  {
   "id": "albano",
@@ -30159,14 +30331,50 @@
    "Governo"
   ],
   "sintesi": "Campionessa olimpica di scherma, fu sottosegretaria allo Sport.",
-  "biografia": "Nel fioretto ha vinto sei ori olimpici, tre dei quali di seguito nella gara individuale. A Londra, nel 2012, portò la bandiera italiana. L’anno dopo fu eletta alla Camera. Propose tutele per la maternità delle atlete non professioniste, l’insegnante di educazione motoria alle elementari e l’ingresso dello sport nella Costituzione. Nel marzo 2021 fu nominata sottosegretaria con delega allo Sport.",
+  "biografia": "Nel fioretto ha vinto nove medaglie olimpiche, sei delle quali d’oro. Dal 1998 gareggiava per la Polizia di Stato.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "sky-vezzali"
+   "sky-vezzali",
+   "gov-draghi",
+   "oly-vezzali",
+   "tre-vezzali",
+   "ps-vezzali",
+   "gov-vezzali",
+   "mim-vezzali",
+   "idea-vezzali",
+   "oa-vezzali"
   ],
   "camera": "https://storia.camera.it/deputato/maria-valentina-vezzali-19740214",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le Olimpiadi",
+    "testo": [
+     "La prima medaglia d’oro arrivò ad Atlanta nel 1996, con la squadra. Seguirono tre vittorie di fila nella gara individuale: Sydney, Atene e Pechino.",
+     "Nella finale del 2008 perdeva 5 a 4 a pochi secondi dalla fine. Pareggiò, poi mise a segno la stoccata del 6 a 5. A Londra, nel 2012, portò la bandiera italiana."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Eletta nel 2013, propose tutele per la maternità delle atlete non professioniste, l’insegnante di educazione motoria alle elementari e l’ingresso dello sport nella Costituzione."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel marzo del 2021 fu nominata sottosegretaria con delega allo Sport. Quell’autunno il governo affidò l’educazione motoria della primaria a insegnanti specializzati, a partire dalle quinte: “una svolta storica”, disse.",
+     "La riforma della Costituzione si fermò a un passo dalla fine e fu approvata nel 2023, nella legislatura seguente."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Ha raccontato la sua vita in due libri, “A viso scoperto” e “Io, Valentina Vezzali”. Dal 2025 cura i rapporti istituzionali della Federazione scherma."
+    ]
+   }
+  ]
  },
  {
   "id": "marzano",
@@ -30296,10 +30504,11 @@
    "Diciassettesima legislatura (2013–2018)",
    "Senatrice",
    "Governo",
-   "Consigliera regionale"
+   "Consigliera regionale",
+   "Consigliera comunale"
   ],
   "sintesi": "Dal gennaio 2016 fu sottosegretaria alla Giustizia.",
-  "biografia": "Entrò nel Consiglio regionale dell’Abruzzo nel gennaio 2009 e ci rimase fino all’elezione in Senato. Nel 2014 presentò due disegni di legge: uno per riconoscere la professione di musicoterapeuta, l’altro per far gestire i siti culturali anche a privati, imprese e associazioni senza scopo di lucro. Il 29 gennaio 2016 fu nominata sottosegretaria alla Giustizia nel governo Renzi. Il governo Gentiloni la confermò.",
+  "biografia": "Commercialista, lavorava nella società di famiglia, che si occupa di istruzione e formazione. Nel 2005 fu eletta presidente dei Giovani imprenditori di Pescara.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29199",
@@ -30307,10 +30516,40 @@
    "gov-gentiloni",
    "min-reg-2010",
    "ddl-43914",
-   "ddl-44912"
+   "ddl-44912",
+   "meet-chiavaroli",
+   "centro-chiavaroli",
+   "bura-chiavaroli",
+   "rete-chiavaroli"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Abruzzo",
+    "testo": [
+     "Entrò in Consiglio regionale con le elezioni del 2008. L’anno dopo fu eletta anche al Comune di Pescara. Lasciò la Regione nel 2013, per il Senato."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Nel 2014 presentò due disegni di legge. Uno riconosceva la professione di musicoterapeuta; l’altro permetteva anche a privati, imprese e associazioni senza scopo di lucro di gestire siti culturali."
+    ]
+   },
+   {
+    "titolo": "Alla Giustizia",
+    "testo": [
+     "Il 29 gennaio 2016 fu nominata sottosegretaria nel governo Renzi. Paolo Gentiloni la confermò."
+    ]
+   },
+   {
+    "titolo": "Il carcere di Chieti",
+    "testo": [
+     "Vi tornò nel maggio del 2017 per inaugurare i nuovi locali della sezione femminile. Durante una visita aveva promesso misure che aiutassero le donne “a riprendere la loro vita fuori di qui”."
+    ]
+   }
+  ]
  },
  {
   "id": "petraglia",
@@ -30632,15 +30871,42 @@
    "Governo"
   ],
   "sintesi": "Fu sottosegretaria allo Sviluppo economico nel secondo governo Conte.",
-  "biografia": "Aveva 28 anni quando diventò deputata. Nella commissione Trasporti e Telecomunicazioni fu segretaria dal 2015 al 2018. Firmò proposte sul diritto d’autore, sulla diffamazione e contro le telefonate pubblicitarie non richieste. Nel 2019 presentò “Borghi digitali”, un programma per i piccoli comuni. Nel settembre dello stesso anno entrò nel governo come sottosegretaria.",
+  "biografia": "Studiò comunicazione a Bari e a Milano. A Roma lavorò per Greenpeace e Amref, poi in un ente di formazione a Matera.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "gov-conte2",
-   "corcom-liuzzi"
+   "corcom-liuzzi",
+   "sito-liuzzi",
+   "rel-liuzzi",
+   "aer-liuzzi",
+   "key-liuzzi",
+   "cor-liuzzi"
   ],
   "camera": "https://storia.camera.it/deputato/mirella-liuzzi-19850227",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Aveva appena compiuto 28 anni quando diventò deputata. Nella commissione Trasporti e Telecomunicazioni fu segretaria dal 2015 al 2018.",
+     "Firmò proposte sul diritto d’autore, sulla diffamazione e contro le telefonate pubblicitarie non richieste. Nel 2019 presentò “Borghi digitali”, un programma per i piccoli comuni."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu sottosegretaria allo Sviluppo economico dal settembre del 2019 al febbraio del 2021. Seguiva telecomunicazioni, digitale, radio e televisione. Presiedette il tavolo che preparava il passaggio al nuovo segnale televisivo.",
+     "Nel 2020 annunciò i buoni per la connessione veloce, “un sostegno importante” per le famiglie."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Dal 2024 è consulente di Huawei per l’Europa."
+    ]
+   }
+  ]
  },
  {
   "id": "ascani",
@@ -30660,17 +30926,48 @@
    "Governo"
   ],
   "sintesi": "Vicepresidente della Camera dal 2022, prima fu viceministra dell’Istruzione.",
-  "biografia": "Si candidò al consiglio comunale di Città di Castello a 18 anni. Fu eletta alla Camera a 25. Lavorò nella commissione Cultura e guidò il gruppo dei giovani parlamentari. Fra le sue proposte ci sono l’educazione digitale a scuola e la ratifica della convenzione di Faro sul patrimonio culturale. Fu viceministra dell’Istruzione nel secondo governo Conte, con la delega all’edilizia scolastica, e sottosegretaria allo Sviluppo economico nel governo Draghi. Il 19 ottobre 2022 fu eletta vicepresidente della Camera.",
+  "biografia": "Studiò filosofia. A 18 anni fu la candidata più giovane al Consiglio comunale di Città di Castello.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-ascani",
    "luiss-ascani",
    "gov-conte2",
-   "gov-draghi"
+   "gov-draghi",
+   "cn-ascani",
+   "rub-ascani",
+   "legge-doppia-laurea",
+   "fatto-ascani"
   ],
   "camera": "https://storia.camera.it/deputato/anna-ascani-19871017",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi fu eletta a 25 anni. Lavorò nella commissione Cultura e guidò il gruppo dei giovani parlamentari. Fra le sue proposte ci sono l’educazione digitale a scuola e la ratifica della convenzione di Faro sul patrimonio culturale.",
+     "Nel 2018 chiese di permettere l’iscrizione a due corsi universitari insieme. Il testo, unito ad altri, è diventato legge nel 2022."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Nel settembre del 2019 diventò sottosegretaria all’Istruzione, con la delega all’edilizia scolastica; dall’agosto del 2020 fu viceministra. Erano i mesi della pandemia. “La scuola deve riaprire, non c’è altra possibilità”, disse in quei giorni."
+    ]
+   },
+   {
+    "titolo": "Altri incarichi",
+    "testo": [
+     "Con Mario Draghi fu sottosegretaria allo Sviluppo economico. Il 19 ottobre 2022 è stata eletta vicepresidente della Camera."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Ha scritto “Accountability”, sulla responsabilità di chi governa, e “Senza maestri”."
+    ]
+   }
+  ]
  },
  {
   "id": "tinagli",
@@ -30766,18 +31063,51 @@
    "Diciassettesima legislatura (2013–2018)",
    "Diciottesima legislatura (2018–2022)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Consigliera comunale",
+   "Assessora"
   ],
   "sintesi": "Fu fra i relatori della legge sul divorzio breve.",
-  "biografia": "Avvocata civilista, seguì alla Camera la legge del 2015 sul divorzio breve, di cui fu relatrice insieme a Luca D’Alessandro. I due proposero poi di permettere accordi prima del matrimonio su come dividere i beni in caso di divorzio. Morani firmò anche proposte sui vaccini negli asili nido e sulle terme. Nel secondo governo Conte fu sottosegretaria allo Sviluppo economico.",
+  "biografia": "Avvocata civilista, si è laureata a Urbino. Fece volontariato fin da giovanissima.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "blitz-morani",
-   "gov-conte2"
+   "gov-conte2",
+   "act-morani",
+   "tre-morani",
+   "sta-morani",
+   "legge-55-2015-n"
   ],
   "camera": "https://storia.camera.it/deputato/alessia-morani-19760103",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Nelle Marche",
+    "testo": [
+     "Nel 1995 fu eletta segretaria provinciale della Sinistra giovanile. Fu consigliera e assessora a Macerata Feltria. Dal 2009 al 2013 ebbe l’istruzione nella giunta provinciale di Pesaro e Urbino."
+    ]
+   },
+   {
+    "titolo": "Il divorzio breve",
+    "testo": [
+     "La legge fu approvata il 22 aprile 2015, con 398 sì. Morani ne era relatrice alla Camera insieme a Luca D’Alessandro; la prima proposta era di Sesa Amici. Bastano sei mesi di separazione, se i coniugi sono d’accordo.",
+     "I due relatori proposero poi di permettere accordi prima del matrimonio su come dividere i beni in caso di divorzio."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Riguardavano i vaccini negli asili nido e le terme."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal settembre del 2019 al febbraio del 2021 fu sottosegretaria allo Sviluppo economico, con Giuseppe Conte."
+    ]
+   }
+  ]
  },
  {
   "id": "nesci",
