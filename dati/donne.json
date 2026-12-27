@@ -21711,14 +21711,44 @@
    "Assessora"
   ],
   "sintesi": "Fece approvare un ordine del giorno per dimezzare l’Imu alle persone con disabilità grave.",
-  "biografia": "Aveva insegnato all’università con contratti a termine. Dal 2001 al 2006 guidò il suo gruppo nella commissione Affari sociali. Fu assessora alla Sanità del Veneto e poi sottosegretaria alla Salute. L’ordine del giorno sull’Imu passò alla Camera con una larga maggioranza. Per le famiglie di chi non è autosufficiente, disse, la casa non è un lusso ma un “luogo di cura”.",
+  "biografia": "Ha una laurea in lingue e aveva insegnato all’università con contratti a termine.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "qs-martini"
+   "qs-martini",
+   "gov-berl4",
+   "fnomceo-martini",
+   "corveneto-martini",
+   "corsera-martini"
   ],
   "camera": "https://storia.camera.it/deputato/francesca-martini-19610831",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Dal 2001 al 2006 guidò il suo gruppo nella commissione Affari sociali della Camera. Nel giugno del 2007 diventò assessora alla Sanità del Veneto e vi rimase circa un anno."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel maggio del 2008 fu nominata sottosegretaria al ministero che univa lavoro e salute. Dal febbraio del 2010 al novembre del 2011 lo fu alla Salute, tornata autonoma."
+    ]
+   },
+   {
+    "titolo": "I cani",
+    "testo": [
+     "Ottenne che fossero riammessi sui treni e che sparisse la lista delle razze pericolose. “Non è giusto che solo i ricchi possano permettersi un cane”, disse."
+    ]
+   },
+   {
+    "titolo": "La casa e la cura",
+    "testo": [
+     "Il suo ordine del giorno sull’Imu passò alla Camera con una larga maggioranza. Per le famiglie di chi non è autosufficiente, spiegò, l’abitazione non è un lusso ma un “luogo di cura”."
+    ]
+   }
+  ]
  },
  {
   "id": "carlucci",
@@ -22114,18 +22144,57 @@
    "Consigliera regionale"
   ],
   "sintesi": "Entrò nel Consiglio regionale dell’Umbria a venticinque anni.",
-  "biografia": "Aveva cominciato nelle organizzazioni studentesche e nel movimento per la pace. In Umbria fu assessora al Bilancio e alle Politiche sociali dal 1993 al 2001. Dal 2013 al 2018 fu vicepresidente della Camera. Nel 2019 diventò viceministra agli Esteri. Tre anni dopo scelse di non ricandidarsi. Da deputata, nel 2002, propose di fare del 4 ottobre la giornata della pace e del dialogo: il testo confluì nella legge che riconosce quel giorno come solennità civile. Nel 2008 chiese statistiche che distinguessero fra donne e uomini.",
+  "biografia": "Cominciò giovanissima, nelle organizzazioni studentesche e nel movimento per la pace.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "mae-sereni",
    "sky-sereni",
    "ddl-16966",
    "ddl-30321",
-   "cam-atti-sereni"
+   "cam-atti-sereni",
+   "mae-sereni-2",
+   "gov-conte2",
+   "gov-draghi",
+   "legge-211-2017",
+   "camera-sereni",
+   "qs-sereni"
   ],
   "camera": "https://storia.camera.it/deputato/marina-sereni-19600508",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Umbria",
+    "testo": [
+     "Fu eletta in Consiglio regionale nel 1985. Dal 1993 al 2001 fu assessora al Bilancio, al personale e alle politiche sociali."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Arrivò alla Camera nel 2001. L’anno dopo propose di fare del 4 ottobre la giornata della pace e del dialogo: il testo confluì nella legge che riconosce quel giorno come solennità civile.",
+     "Chiese poi statistiche distinte per donne e uomini e una giornata in memoria delle donne nella Resistenza. È sua la proposta diventata nel 2017 la legge che sostiene Umbria Jazz."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente",
+    "testo": [
+     "Lo fu dal marzo del 2013 al marzo del 2018, per l’intera legislatura."
+    ]
+   },
+   {
+    "titolo": "Agli Esteri",
+    "testo": [
+     "Entrò al ministero nel settembre del 2019 ed ebbe il titolo di viceministra, che conservò con Mario Draghi. Nel 2022 scelse di non ricandidarsi."
+    ]
+   },
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Se ne è occupata poi per il Partito Democratico. Il problema più grave, per lei, è fuori dagli ospedali: “nel territorio manca tantissimo personale”."
+    ]
+   }
+  ]
  },
  {
   "id": "ottone",
@@ -22316,16 +22385,42 @@
    "Governo"
   ],
   "sintesi": "Insegnante, ha guidato per dieci anni l’Istituto dei fratelli Cervi.",
-  "biografia": "Ha una laurea in pedagogia e fu anche direttrice didattica. Nel primo governo Prodi era sottosegretaria alla Pubblica istruzione; al Senato arrivò nel 2001. È amica di Aung San Suu Kyi ed è andata più volte in Myanmar contro la dittatura. Nel 2020 diventò vicepresidente nazionale dell’ANPI. Ha lasciato la presidenza dell’Istituto Cervi nel novembre 2025.",
+  "biografia": "Insegnò, dopo gli studi di pedagogia, e fu direttrice didattica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-4696",
    "rc-soliani",
    "rc-cervi",
-   "anpi-soliani"
+   "anpi-soliani",
+   "gov-prodi1",
+   "missione-soliani",
+   "anpi-soliani-2",
+   "nd-soliani",
+   "parma-soliani"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal 1996 al 1998 fu sottosegretaria alla Pubblica istruzione, con Romano Prodi. Al Senato arrivò nel 2001 e vi rimase per tre legislature."
+    ]
+   },
+   {
+    "titolo": "La Birmania",
+    "testo": [
+     "È amica di Aung San Suu Kyi ed è andata più volte in Myanmar contro la dittatura. Il 7 agosto 2013 la incontrò a Naypyidaw e le portò dei cd di Verdi: “so che li ascolta, in particolare l’Aida”.",
+     "Per cinque anni aveva presieduto l’associazione dei parlamentari amici della Birmania."
+    ]
+   },
+   {
+    "titolo": "Casa Cervi",
+    "testo": [
+     "Il 25 giugno 2015 fu eletta presidente dell’Istituto Cervi, a Gattatico. Lo guidò per tre mandati, fino al novembre del 2025. Nel 2020 era diventata anche vicepresidente nazionale dell’ANPI."
+    ]
+   }
+  ]
  },
  {
   "id": "franco",
@@ -22997,17 +23092,50 @@
    "Governo"
   ],
   "sintesi": "Laureata in geologia, è tra le fondatrici della Federcasalinghe.",
-  "biografia": "L’associazione lavora dal 1982 per chi si occupa della casa e della famiglia. Fra le sue battaglie ci sono l’assicurazione sugli infortuni domestici, l’assegno di maternità alle disoccupate e la pensione delle casalinghe. È stata sottosegretaria al Lavoro. Da deputata propose di migliorare quell’assicurazione e di creare un fondo di solidarietà per i mutui sulla prima casa. Fu anche capogruppo nella commissione Lavoro.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Insegnava matematica e fisica e faceva la giornalista; si era laureata in geologia.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-gasparrini1",
    "xv-gasparrini2",
    "ddl-26785",
-   "ddl-27992"
+   "ddl-27992",
+   "gov-prodi1",
+   "donneit-gasparrini",
+   "fedcas",
+   "legge-493-1999",
+   "agenparl-gasparrini",
+   "sud-gasparrini"
   ],
   "camera": "https://storia.camera.it/deputato/federica-rossi-19370501",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le casalinghe",
+    "testo": [
+     "La Federcasalinghe nacque nel 1982 da un gruppo di donne. Chiedevano di riconoscere il lavoro di chi si occupa della casa e della famiglia. Rossi Gasparrini ne è stata a lungo presidente.",
+     "Fra le altre battaglie ci furono l’assegno di maternità alle disoccupate e la pensione delle casalinghe."
+    ]
+   },
+   {
+    "titolo": "Al Lavoro",
+    "testo": [
+     "Dal 1996 al 1998 fu sottosegretaria con Romano Prodi. In quegli anni la Camera approvò il testo sull’assicurazione per gli infortuni domestici, una delle battaglie dell’associazione. Diventò legge nel dicembre del 1999."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Deputata dal 2006 al 2008, propose di migliorare quell’assicurazione e di creare un fondo di solidarietà per i mutui sulla prima casa. Fu capogruppo nella commissione Lavoro."
+    ]
+   },
+   {
+    "titolo": "All’Inail",
+    "testo": [
+     "Nel gennaio del 2025 è stata confermata presidente del comitato che amministra il fondo per gli infortuni domestici. Il lavoro di casa, ricorda, “è assicurato ed equiparato, nella tutela, al lavoro retribuito”."
+    ]
+   }
+  ]
  },
  {
   "id": "ceccacci",
@@ -23109,20 +23237,45 @@
    "Deputata",
    "Governo",
    "Consigliera regionale",
-   "Vicesindaca"
+   "Vicesindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Dal 2022 è sottosegretaria ai rapporti con il Parlamento.",
-  "biografia": "Cominciò dal Consiglio comunale di Afragola, dov’è nata, e nel 2000 entrò in quello regionale. È stata deputata per quattro legislature e capogruppo nella commissione d’inchiesta sulla nave Moby Prince. Propose un centro della soprintendenza archeologica ad Afragola, una legge sui musei del mare e un albo dei donatori di sangue. Era già stata sottosegretaria nel primo governo Conte e, dal 2021, vicesindaca della sua città.",
+  "biografia": "Ha studiato lettere moderne a Napoli, al Suor Orsola Benincasa, ed è giornalista pubblicista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-castiello1",
    "ddl-31641",
    "ddl-33929",
-   "ddl-35411"
+   "ddl-35411",
+   "gov-conte1",
+   "gov-meloni",
+   "napoli-castiello",
+   "fatto-castiello"
   ],
   "camera": "https://storia.camera.it/deputato/giuseppina-castiello-19710130",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Afragola",
+    "testo": [
+     "Nel 1997 fu eletta in Consiglio comunale nella sua città e ne diventò vicepresidente. Tre anni dopo entrò in quello regionale. Dal novembre del 2021 fu vicesindaca, fino al 2025."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Deputata per quattro legislature, fu capogruppo nella commissione d’inchiesta sulla nave Moby Prince. Propose un centro della soprintendenza archeologica ad Afragola, una legge sui musei del mare e un albo dei donatori di sangue."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel 2018 fu sottosegretaria per il Sud nel primo governo Conte, fino all’anno seguente. Dal 31 ottobre 2022 lo è ai rapporti con il Parlamento, con Giorgia Meloni."
+    ]
+   }
+  ]
  },
  {
   "id": "fasciani",
@@ -23226,16 +23379,39 @@
    "Governo"
   ],
   "sintesi": "Avvocata, è alla Camera da cinque legislature.",
-  "biografia": "Nel 2010 fu sottosegretaria ai rapporti con il Parlamento. Dal 2013 al 2018 presiedette il comitato parlamentare che controlla l’applicazione dell’accordo di Schengen. Le sue prime proposte riguardavano la trasparenza delle banche e il lavoro di parrucchieri e barbieri. Lasciò Forza Italia per la Lega nel 2020 e la Lega per Futuro Nazionale nel maggio 2026.",
+  "biografia": "Avvocata, fu eletta alla Camera nel 2006. Le sue prime proposte riguardavano la trasparenza delle banche e il lavoro di parrucchieri e barbieri.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-ravetto2",
    "ddl-26550",
-   "ddl-32974"
+   "ddl-32974",
+   "gov-berl4",
+   "policy-ravetto",
+   "gior-ravetto"
   ],
   "camera": "https://storia.camera.it/deputato/laura-ravetto-19710125",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Dal marzo del 2010 al novembre del 2011 fu sottosegretaria ai rapporti con il Parlamento."
+    ]
+   },
+   {
+    "titolo": "Schengen",
+    "testo": [
+     "Dal 2013 al 2018 presiedette il comitato parlamentare che controlla l’applicazione dell’accordo. Nel dicembre del 2015 riunì a Roma i colleghi degli altri Paesi europei. Schengen, disse, “sancisce un diritto, quello alla libera circolazione”."
+    ]
+   },
+   {
+    "titolo": "I partiti",
+    "testo": [
+     "Lasciò Forza Italia per la Lega nel 2020 e ne fu responsabile per le pari opportunità. Dal maggio del 2026 è in Futuro Nazionale."
+    ]
+   }
+  ]
  },
  {
   "id": "de-torre",
@@ -23255,18 +23431,42 @@
    "Assessora"
   ],
   "sintesi": "Insegnante di matematica alle medie, fu sottosegretaria all’Istruzione.",
-  "biografia": "Friulana di nascita, è stata assessora comunale a Trento. Entrò nel secondo governo Prodi e nella legislatura successiva fu segretaria della commissione Cultura. Propose più autogoverno per le scuole statali e un fondo per la loro autonomia. Nel 2011 chiese di riconoscere rom e sinti fra le minoranze linguistiche storiche. Ha presieduto il centro internazionale del Movimento politico per l’unità, nato nell’ambito dei Focolari.",
+  "biografia": "Insegnava matematica alle medie. Friulana di nascita, si trasferì in Trentino.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-detorre1",
    "xv-detorre2",
    "ddl-31644",
    "ddl-38319",
-   "atti-de-torre"
+   "atti-de-torre",
+   "gov-prodi2",
+   "camera-detorre",
+   "prodigio-detorre"
   ],
   "camera": "https://storia.camera.it/deputato/maria-letizia-de-torre-19540818",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Trento",
+    "testo": [
+     "Fu assessora comunale alle Politiche sociali. Nel maggio del 2003, anno europeo delle persone disabili, promosse una conferenza sul loro diritto al lavoro."
+    ]
+   },
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Fu sottosegretaria alla Pubblica istruzione nel secondo governo Prodi, dal 2006 al 2008. Nella legislatura seguente fu segretaria della commissione Cultura della Camera.",
+     "Propose più autogoverno per le scuole statali e un fondo per la loro autonomia. Nel 2011 chiese di riconoscere rom e sinti fra le minoranze linguistiche storiche."
+    ]
+   },
+   {
+    "titolo": "L’unità",
+    "testo": [
+     "Ha presieduto il centro internazionale del Movimento politico per l’unità, nato nell’ambito dei Focolari. Scrive per la rivista Città Nuova."
+    ]
+   }
+  ]
  },
  {
   "id": "codurelli",
@@ -23700,20 +23900,54 @@
    "Diciannovesima legislatura (dal 2022)",
    "Deputata",
    "Senatrice",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Bolzanina, siede in Parlamento dal 2006.",
-  "biografia": "Si iscrisse a Forza Italia nel 1994, l’anno in cui il partito nacque. Nel 2013 fu per pochi mesi sottosegretaria alla Pubblica amministrazione nel governo Letta. Dopo quattro legislature alla Camera è passata al Senato, dove dal 2023 guida il gruppo Civici d’Italia – Noi Moderati. Da deputata propose zone franche al Brennero e a Tarvisio e aiuti alla comunità di lingua italiana di Bolzano.",
+  "biografia": "Si iscrisse a Forza Italia nel 1994, l’anno in cui il partito nacque.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22871",
    "xv-biancofiore1",
    "ddl-33591",
-   "ddl-33155"
+   "ddl-33155",
+   "gov-letta",
+   "gior-biancofiore",
+   "cor-biancofiore",
+   "hoepli-biancofiore",
+   "ir-biancofiore",
+   "legge-27-2024"
   ],
   "camera": "https://storia.camera.it/deputato/michaela-biancofiore-19701228",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bolzano",
+    "testo": [
+     "Dal 2003 al 2006 fu consigliera provinciale. Sedette poi in Consiglio comunale, quasi senza interruzioni, dal 2005 al 2015."
+    ]
+   },
+   {
+    "titolo": "A Roma",
+    "testo": [
+     "Eletta alla Camera nel 2006, propose zone franche al Brennero e a Tarvisio e aiuti alla comunità di lingua italiana della sua provincia."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Nel 2013 fu per cinque mesi sottosegretaria alla Pubblica amministrazione, con Enrico Letta. Si dimise a ottobre.",
+     "L’anno dopo pubblicò un libro sulla sua storia, “Il cuore oltre gli ostacoli”. Voleva dimostrare, spiegò, che “c’è anche una politica con dei buoni sentimenti”."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Vi è arrivata nel 2022 e dal 2023 guida il gruppo Civici d’Italia – Noi Moderati. Un suo testo, unito ad altri, è confluito nella legge sulla Giornata dell’Unità nazionale e delle Forze armate."
+    ]
+   }
+  ]
  },
  {
   "id": "balducci",
@@ -23761,14 +23995,38 @@
    "Assessora"
   ],
   "sintesi": "Si occupa di scuola da quando era assessora in Provincia.",
-  "biografia": "Avvocata, fu eletta in Consiglio provinciale a Milano nel 1997. Dal 2001 al 2004 ebbe l’istruzione e l’edilizia scolastica e coordinò gli assessori all’istruzione di tutte le province lombarde. Entrò alla Camera nel 2006. Nel 2012 fu tra chi fondò Fratelli d’Italia. Rimasta fuori dal Parlamento per cinque anni, vi tornò nel 2018. Alla Camera è stata due volte vicepresidente della commissione Cultura. Dal novembre 2022 è sottosegretaria all’Istruzione.",
+  "biografia": "Liceo classico a Milano, laurea in Giurisprudenza alla Cattolica nel 1983: fa l’avvocata civilista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "xv-frassinetti1"
+   "xv-frassinetti1",
+   "gov-meloni",
+   "mim-frassinetti",
+   "tre-frassinetti",
+   "tds-frassinetti"
   ],
   "camera": "https://storia.camera.it/deputato/paola-frassinetti-19560502",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Provincia",
+    "testo": [
+     "Fu consigliera provinciale a Milano dal 1997 al 2006. Dal 2001 al 2004 ebbe l’istruzione e l’edilizia scolastica: “avevo oltre 200 istituti sotto la mia competenza”, ha ricordato. Coordinò anche gli assessori delle altre province lombarde."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Entrò nel 2006 ed è stata due volte vicepresidente della commissione Cultura. Nel dicembre del 2012 fu tra chi fondò Fratelli d’Italia. Rimasta fuori dal Parlamento per cinque anni, vi tornò nel 2018."
+    ]
+   },
+   {
+    "titolo": "Al ministero",
+    "testo": [
+     "Dal 31 ottobre 2022 è sottosegretaria all’Istruzione. Appena nominata disse di voler ridurre il numero di alunni per classe."
+    ]
+   }
+  ]
  },
  {
   "id": "goisis",
@@ -23841,19 +24099,46 @@
   "ruoli": [
    "Quindicesima legislatura (2006–2008)",
    "Deputata",
-   "Governo"
+   "Governo",
+   "Consigliera comunale"
   ],
   "sintesi": "Viceministra agli Esteri, seguiva la cooperazione e l’Africa subsahariana.",
-  "biografia": "Aveva insegnato alle superiori, fatto la dirigente sindacale della scuola e la consigliera comunale a Roma. Fu nel secondo governo Prodi. Nel 2007 andò più volte in Commissione Esteri: si parlava del fondo contro Aids, tubercolosi e malaria e degli accordi con altri Paesi. Ha poi presieduto AltraMente, un’associazione che organizza scuole di democrazia e invita alla lettura. Nel 2017 intervenne a un seminario nazionale sulla scuola nelle periferie.",
+  "biografia": "Ha studiato economia. Insegnò alle superiori e fu dirigente sindacale della scuola.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-sentinelli1",
    "usr-sentinelli",
-   "dib-sentinelli"
+   "dib-sentinelli",
+   "gov-prodi2",
+   "moenia-sentinelli",
+   "vita-sentinelli",
+   "nd-sentinelli",
+   "karawan-sentinelli"
   ],
   "camera": "https://storia.camera.it/deputato/patrizia-sentinelli-19490630",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Roma",
+    "testo": [
+     "In Consiglio comunale guidò il gruppo di Rifondazione comunista. Nella segreteria nazionale del partito si occupava di ambiente."
+    ]
+   },
+   {
+    "titolo": "La cooperazione",
+    "testo": [
+     "Dal 2006 al 2008 fu viceministra agli Esteri, nel secondo governo Prodi. Nel 2007 andò più volte in commissione alla Camera: si parlava del fondo contro Aids, tubercolosi e malaria e degli accordi con altri Paesi."
+    ]
+   },
+   {
+    "titolo": "AltraMente",
+    "testo": [
+     "Finito il governo tornò alla scuola. Presiede un’associazione nata nel 2009, che a Tor Pignattara offre doposcuola, corsi di italiano per donne migranti e scuole di democrazia. “Abbiamo sentito la necessità di riprendere il gusto allo studio”, ha raccontato.",
+     "Con altri autori ha scritto “Senza soldi”. Nel 2017 intervenne a un seminario nazionale sulla scuola nelle periferie."
+    ]
+   }
+  ]
  },
  {
   "id": "suppa",
@@ -25052,14 +25337,22 @@
    "Deputata",
    "Governo"
   ],
-  "sintesi": "Imprenditrice umbra, nel 2011 diventò sottosegretaria allo Sviluppo economico.",
-  "biografia": "Ha una laurea in economia bancaria e un dottorato in scienze della formazione. È imprenditrice.",
+  "sintesi": "Imprenditrice umbra, nel 2011 fu viceministra allo Sviluppo economico.",
+  "biografia": "Ha studiato economia bancaria e ha un dottorato in scienze della formazione. Lavorò nelle aziende di famiglia, fra costruzioni, lamiere e ceramiche, e presiedette i giovani imprenditori di Confapi.",
   "nota": "Fra il 2010 e il 2013 fece parte anche di altri gruppi: Futuro e libertà, Misto, Popolo e territorio. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-polidori",
    "ddl-32897",
    "ddl-37968",
-   "blitz-polidori"
+   "blitz-polidori",
+   "gov-berl4",
+   "interno-polidori",
+   "cinq-polidori",
+   "gu-polidori",
+   "gu-polidori-2",
+   "sole-polidori",
+   "camera-polidori",
+   "camera-polidori-2"
   ],
   "camera": "https://storia.camera.it/deputato/catia-polidori-19670703",
   "raccolta": "parlamento",
@@ -25072,9 +25365,16 @@
     ]
    },
    {
-    "titolo": "Al ministero",
+    "titolo": "Il commercio con l’estero",
     "testo": [
-     "Nel maggio del 2011 diventò sottosegretaria allo Sviluppo economico, a pochi mesi dalla fine del governo Berlusconi. “Dobbiamo ingranare subito la quarta”, disse."
+     "Nel maggio del 2011 diventò sottosegretaria allo Sviluppo economico. “Dobbiamo ingranare subito la quarta”, disse. Aveva la delega al commercio internazionale: a settembre presentò sei tavoli di lavoro per il made in Italy, guidati da imprenditori.",
+     "Il 24 ottobre ebbe il titolo di viceministra. Il governo Berlusconi finì il mese dopo."
+    ]
+   },
+   {
+    "titolo": "Le donne vittime di violenza",
+    "testo": [
+     "Se ne occupa in molte proposte. Nel 2020 chiese un aiuto economico, il “soccorso di libertà”. Nel 2024 presentò un testo sulla sicurezza nei viaggi in treno."
     ]
    },
    {
@@ -26475,19 +26775,46 @@
   "ruoli": [
    "Sedicesima legislatura (2008–2013)",
    "Governo",
-   "Deputata"
+   "Deputata",
+   "Consigliera regionale",
+   "Consigliera comunale",
+   "Assessora"
   ],
   "sintesi": "Molisana, nel governo Letta tenne i rapporti con il Parlamento.",
-  "biografia": "Ha studiato scienze e tecnologie alimentari e fu vicepresidente del consiglio nazionale dei tecnologi alimentari. Entrò in consiglio regionale nel 1995 e fu rieletta due volte; in giunta seguì attività produttive ed energia. Da deputata fece parte della commissione Agricoltura. Nel maggio 2013 diventò sottosegretaria alla presidenza del Consiglio: il Molise non aveva un posto al governo da molti anni.",
+  "biografia": "È tecnologa alimentare e fu vicepresidente del consiglio nazionale della categoria.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "treccani-decamillis",
    "provcb-decamillis",
-   "isnews-decamillis"
+   "isnews-decamillis",
+   "gov-letta",
+   "cor-decamillis",
+   "gdm-decamillis"
   ],
   "camera": "https://storia.camera.it/deputato/sabrina-de-camillis-19690823",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Molise",
+    "testo": [
+     "Entrò in Consiglio regionale nel 1995 e fu rieletta due volte. In giunta seguì attività produttive ed energia. Dal 2003 al 2008 fu anche consigliera comunale a Larino, dov’è nata."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Deputata dal 2008 al 2013, fece parte della commissione Agricoltura."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Non rieletta, era tornata al suo lavoro. Il 3 maggio 2013 fu nominata sottosegretaria alla Presidenza del Consiglio, per i rapporti con il Parlamento. Il Molise non aveva un posto al governo da molti anni.",
+     "“Sono convinta di aver meritato sul campo l’importante compito che mi è stato affidato”, disse quel giorno. L’incarico finì con il governo Letta, nel febbraio del 2014."
+    ]
+   }
+  ]
  },
  {
   "id": "zampa",
