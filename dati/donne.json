@@ -19536,14 +19536,37 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Ha guidato la Provincia di Avellino dopo essere stata sindaca di Atripalda.",
-  "biografia": "Insegnava lettere nei licei irpini. Rimase diciotto anni nel Comune di Atripalda e fu sindaca all’inizio degli anni Novanta. Lasciò l’incarico nel gennaio del 1994; due mesi dopo si candidò alla Camera e fu eletta. Fu presidente della Provincia dal 2004 al 2009. Tra le cose di cui va più fiera c’è il consultorio di Atripalda, che ricorda come il primo della Campania.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La data in cui lasciò la Camera è da verificare.",
+  "biografia": "Nata a Montella, insegnò lettere nei licei di Ariano, Avellino e Mirabella.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "ol-desimone"
+   "ol-desimone",
+   "min-2006",
+   "dait-2009"
   ],
   "camera": "https://storia.camera.it/deputato/alberta-de-simone-19480508",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Atripalda",
+    "testo": [
+     "Rimase diciotto anni nel Comune e fu sindaca all’inizio degli anni Novanta. Tra le cose di cui va più fiera c’è il consultorio familiare della città, che ricorda come il primo della Campania."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Lasciò l’incarico nel gennaio del 1994. Due mesi dopo si candidò e fu eletta. Restò deputata per tre legislature, fino al 2006."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Avellino",
+    "testo": [
+     "Ne fu presidente dal giugno del 2004 al luglio del 2008. Fra i risultati ricorda l’acquisto e il recupero del castello di Gesualdo e il centro di ricerche oncologiche di Mercogliano.",
+     "Nel 2009 si ricandidò, perse e rimase in Consiglio provinciale. Durante la pandemia tenne un diario, uscito con il titolo “Un insolito inverno”."
+    ]
+   }
+  ]
  },
  {
   "id": "aprea",
@@ -19659,18 +19682,41 @@
    "Assessora"
   ],
   "sintesi": "Attrice e cantante, ha presieduto la Provincia di Milano.",
-  "biografia": "Entrò alla Camera nel giugno del 1995, a legislatura iniziata. È stata anche deputata europea e assessora al Comune di Milano. Da senatrice, nel 2009, propose nuove norme per assegnare le case popolari. Nel 2012 lasciò il Senato perché la carica non era compatibile con quella di sottosegretaria della Regione Lombardia alle pari opportunità.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La Camera la registra come Ombretta Comelli. Le date degli incarichi in Provincia, in Comune e a Strasburgo sono da verificare.",
+  "biografia": "Prima della politica fu attrice e cantante.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La Camera la registra come Ombretta Comelli. Le date degli incarichi in Comune e a Strasburgo sono da verificare.",
   "fonti": [
    "senato-651",
    "gio-colli",
    "bz-colli",
    "ep-2195",
-   "ddl-34032"
+   "ddl-34032",
+   "od2003",
+   "min-2006"
   ],
   "camera": "https://storia.camera.it/deputato/ombretta-comelli-19430921",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Roma e a Strasburgo",
+    "testo": [
+     "Entrò alla Camera nel giugno del 1995, a legislatura iniziata. È stata anche deputata europea."
+    ]
+   },
+   {
+    "titolo": "Milano",
+    "testo": [
+     "Guidò la Provincia dal giugno del 1999 al giugno del 2004, poi vi rimase come consigliera. Fu anche assessora al Comune."
+    ]
+   },
+   {
+    "titolo": "Il Senato e la Regione",
+    "testo": [
+     "Da senatrice, nel 2009, propose nuove norme per assegnare le case popolari. Nel 2012 lasciò il seggio perché non era compatibile con l’incarico di sottosegretaria della Regione Lombardia alle pari opportunità.",
+     "In quel ruolo si concentrò sugli orari delle città, poco adatti a chi lavora e ha figli, e su chi perde il lavoro a cinquant’anni."
+    ]
+   }
+  ]
  },
  {
   "id": "napoli",
@@ -26238,18 +26284,42 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Insegnante di scuola media, presiedette la Provincia di Vicenza per due mandati.",
-  "biografia": "Nel 1995 era vicepresidente della stessa Provincia. Alla Camera guidò la commissione Attività produttive dal maggio 2010 alla fine della legislatura. Propose misure per le persone non autosufficienti e tempi più brevi per i pagamenti fra imprese. Fra gli altri suoi testi, l’abolizione dei senatori a vita e un aiuto alle famiglie che assistono persone con disabilità grave. Nel 2013 si candidò a sindaca di Vicenza ed entrò in Consiglio comunale.",
+  "biografia": "Insegnava alle medie. Nel 1995 era vicepresidente della Provincia di Vicenza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-dallago",
    "min-prov-1995",
    "min-2013",
    "ddl-35243",
-   "ddl-36256"
+   "ddl-36256",
+   "min-1999",
+   "min-2006",
+   "es-dal-lago"
   ],
   "camera": "https://storia.camera.it/deputato/manuela-dal-lago-19460810",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dieci anni da presidente",
+    "testo": [
+     "Fu eletta nel novembre del 1997 e confermata nel 2002, fino al maggio del 2007. Nel 2003 assunse anche la presidenza della Fiera di Vicenza, con il compito di trasformarla in società per azioni."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Guidò la commissione Attività produttive dal maggio del 2010 alla fine della legislatura. Propose misure per le persone non autosufficienti e tempi più brevi per i pagamenti fra imprese.",
+     "Fra gli altri suoi testi, l’abolizione dei senatori a vita e un aiuto alle famiglie che assistono persone con disabilità grave."
+    ]
+   },
+   {
+    "titolo": "Il ritorno in città",
+    "testo": [
+     "Nel 2013 si candidò a sindaca di Vicenza ed entrò in Consiglio comunale."
+    ]
+   }
+  ]
  },
  {
   "id": "lanzarin",
@@ -29158,17 +29228,34 @@
    "Consigliera regionale"
   ],
   "sintesi": "Era presidente della Provincia dell’Aquila la notte del terremoto del 2009.",
-  "biografia": "Dal 1995 sedette in consiglio regionale, dove fu assessora e poi vicepresidente dell’assemblea. Nel 2004 vinse le elezioni per la Provincia dell’Aquila. La guidava il 6 aprile 2009, quando il terremoto colpì la città. L’anno dopo si ricandidò e perse. Dal 2010 al 2013 fu assessora comunale alla Cultura. A dieci anni dal sisma raccontava che la periferia era quasi tutta ricostruita, mentre il centro aveva ancora bisogno di tempo, soldi e personale. Dal 2013 al 2018, in Senato, fu vicepresidente della Giunta delle elezioni.",
+  "biografia": "Dal 1995 sedette nel Consiglio regionale dell’Abruzzo, dove fu assessora e poi vicepresidente dell’assemblea. Nel 2004 vinse le elezioni per la Provincia dell’Aquila.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29162",
    "art-pezzopane",
    "blitz-pezzopane",
-   "min-reg-1999"
+   "min-reg-1999",
+   "dait-2009"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/stefania-pezzopane-19600104"
+  "camera": "https://storia.camera.it/deputato/stefania-pezzopane-19600104",
+  "capitoli": [
+   {
+    "titolo": "Il terremoto",
+    "testo": [
+     "Era presidente il 6 aprile 2009, quando la scossa colpì la città. L’anno dopo si ricandidò e perse.",
+     "Dal 2010 al 2013 fu assessora comunale alla Cultura. Con le case da ricostruire, raccontò, a molti sembrava assurdo occuparsi di musica, cinema e teatro: lei cercò subito luoghi nuovi al posto di quelli distrutti."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Al Senato, dal 2013 al 2018, fu vicepresidente della Giunta delle elezioni. Rivendica la norma che destina alle attività produttive e culturali il quattro per cento dei fondi per la ricostruzione. Fu poi deputata.",
+     "A dieci anni dal sisma disse che la periferia era quasi tutta ricostruita, mentre il centro aveva ancora bisogno di tempo, soldi e personale."
+    ]
+   }
+  ]
  },
  {
   "id": "cantini",
@@ -43689,13 +43776,36 @@
    "Assessora"
   ],
   "sintesi": "Dal Consiglio comunale di Senigallia alla guida della Provincia di Ancona e dell’Upi Marche.",
-  "biografia": "Diplomata, lavorava come impiegata. Cominciò nel Consiglio comunale di Senigallia, la città dove era nata. Nel 1988 entrò nella giunta della Provincia di Ancona. Quasi vent’anni dopo, nel 2007, ne fu eletta presidente, alla testa di una coalizione di centrosinistra. L’Upi è l’associazione che riunisce le Province. Nella sua attività politica si occupò dei diritti delle donne.",
+  "biografia": "Diplomata, lavorava come impiegata. Cominciò nel Consiglio comunale di Senigallia, la città dove era nata.",
   "fonti": [
    "dait-2011",
-   "blitz-qu-casagrande-esposto"
+   "blitz-qu-casagrande-esposto",
+   "min-1999",
+   "min-2006",
+   "anconato-galeazzi-saracinelli"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Quasi vent’anni in Provincia",
+    "testo": [
+     "Nel 1988 entrò nella giunta provinciale di Ancona. Fu poi consigliera e, dal 1998 al 2007, di nuovo assessora."
+    ]
+   },
+   {
+    "titolo": "Presidente",
+    "testo": [
+     "Nel maggio del 2007 la elessero alla guida dell’ente, alla testa di una coalizione di centrosinistra. Finito il mandato, nel 2012, restò come commissaria straordinaria fino all’ottobre del 2014. Fu anche presidente dell’Upi Marche, l’associazione che riunisce le Province."
+    ]
+   },
+   {
+    "titolo": "I diritti delle donne",
+    "testo": [
+     "Se ne occupò per tutta la vita politica. Quando morì Marisa Saracinelli, prima presidente della Provincia, disse: “Molto devo a lei”."
+    ]
+   }
+  ]
  },
  {
   "id": "gancia",
@@ -48706,17 +48816,40 @@
    "Sindaca"
   ],
   "sintesi": "Sindaca di Sant’Angelo dei Lombardi due giorni dopo il terremoto del 1980, eletta sotto una tenda.",
-  "biografia": "Insegnante e poi dirigente scolastica. Il terremoto del 23 novembre 1980 uccise il sindaco di Sant’Angelo dei Lombardi. Due giorni dopo quel che restava del Consiglio comunale votò sotto una tenda ed elesse lei. Coordinò i soccorsi, gli aiuti e la ricostruzione. Entrò in Consiglio provinciale nel 1990 e dal 1993 al 1995 fu presidente della Provincia di Avellino. Tornò sindaca del suo Comune dal 1995 al 1999, dal 2013 al 2018 e ancora dal maggio 2023. Ha presieduto anche il consorzio dei servizi sociali dell’Alta Irpinia.",
+  "biografia": "Insegnante e poi dirigente scolastica, la sera del 23 novembre 1980 era nella biblioteca dell’Episcopio. Uscì in strada e vide crollare il campanile della cattedrale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1994",
    "agi-repole",
    "irpinian-repole",
    "fondazio-repole",
-   "anteprim-repole"
+   "anteprim-repole",
+   "mw-repole",
+   "unina-repole"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Eletta sotto una tenda",
+    "testo": [
+     "A Sant’Angelo dei Lombardi il terremoto uccise 368 persone, fra cui il sindaco. Due giorni dopo quel che restava del Consiglio comunale si riunì sotto una tenda e scelse lei. L’ufficio, raccontò, era la ventiquattrore del segretario comunale.",
+     "Fece distribuire tra i bivacchi la frutta arrivata per il mercato del lunedì. Coordinò i soccorsi, gli aiuti e la ricostruzione."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Avellino",
+    "testo": [
+     "Entrò in Consiglio provinciale nel 1990 e fu presidente dal 1993 al 1995."
+    ]
+   },
+   {
+    "titolo": "Di nuovo sindaca",
+    "testo": [
+     "Tornò alla guida del suo Comune dal 1995 al 1999, dal 2013 al 2018 e ancora dal maggio del 2023. Ha presieduto anche il consorzio dei servizi sociali dell’Alta Irpinia."
+    ]
+   }
+  ]
  },
  {
   "id": "pessina",
@@ -48768,7 +48901,7 @@
    "Assessora"
   ],
   "sintesi": "Insegnante, fu la prima presidente della Provincia di Cagliari.",
-  "biografia": "Insegnò per molti anni all’Itis Grazia Deledda di Cagliari. In Provincia fu assessora all’Ambiente fino al 1990, poi consigliera del Partito Sardo d’Azione. Nel gennaio 1994 ne diventò presidente, prima donna in quell’incarico, e lo tenne fino al maggio 1995. Negli stessi anni fu segretaria nazionale del partito: anche lì non c’era mai stata una donna. Nel novembre 2026 la Regione Sardegna le ha intitolato una sala dell’assessorato alla Programmazione.",
+  "biografia": "Insegnò per molti anni all’Itis Grazia Deledda di Cagliari. Il padre Anselmo, antifascista, era stato il primo presidente del Consiglio regionale sardo.",
   "nota": "Le fonti lette non danno il giorno della morte. I giornali la dicono presidente dal 1992, il Ministero dell’Interno dal gennaio 1994.",
   "fonti": [
    "min-1994",
@@ -48777,7 +48910,28 @@
    "sardinia-contu"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il 25 luglio 1943",
+    "testo": [
+     "Da bambina, nell’estate del 1943, era nascosta in campagna con la famiglia. Una notte bussarono al portone e il padre prese il fucile: erano amici, venuti a dire che il fascismo era caduto."
+    ]
+   },
+   {
+    "titolo": "La Provincia di Cagliari",
+    "testo": [
+     "Fu assessora all’Ambiente fino al 1990, poi consigliera del Partito Sardo d’Azione. Nel gennaio del 1994 diventò presidente, prima donna in quell’incarico, e lo tenne fino al maggio del 1995.",
+     "In quegli stessi anni fu segretaria nazionale del partito: anche lì non c’era mai stata una donna."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Nel novembre del 2026 la Regione Sardegna le ha intitolato una sala dell’assessorato alla Programmazione."
+    ]
+   }
+  ]
  },
  {
   "id": "russo-rosa",
@@ -48796,7 +48950,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Per tutti Rosellina, guidò la Provincia di Napoli dal 1993 al 1995.",
-  "biografia": "Si chiamava Rosa Russo Gargiulo. Entrò in Consiglio provinciale a Napoli nel 1990 con la Democrazia Cristiana. Dal luglio 1993 all’aprile 1995 fu presidente della Provincia, l’unica donna fino ad allora. In seguito fu dirigente regionale di Azzurro Donna, l’organizzazione femminile di Forza Italia. Si occupò anche di associazioni e di tradizioni della penisola sorrentina. Nel 2009 il Comune di Piano di Sorrento le assegnò la Medaglia d’oro.",
+  "biografia": "Si chiamava Rosa Russo Gargiulo, ma per tutti era Rosellina. Entrò in Consiglio provinciale a Napoli nel 1990 con la Democrazia Cristiana.",
   "nota": "Le fonti lette non danno il giorno della morte.",
   "fonti": [
    "min-1994",
@@ -48804,7 +48958,22 @@
    "sciscian-russo-rosa"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Presidente a Napoli",
+    "testo": [
+     "Guidò la Provincia dal luglio del 1993 all’aprile del 1995. Nessun’altra donna l’aveva fatto da quando l’ente esisteva, cioè dal 1806."
+    ]
+   },
+   {
+    "titolo": "Dopo la Provincia",
+    "testo": [
+     "Fu dirigente regionale di Azzurro Donna, l’organizzazione femminile di Forza Italia. Si dedicò alle associazioni, ai libri e alle tradizioni della penisola sorrentina.",
+     "Nel 2009 il Comune di Piano di Sorrento le assegnò la Medaglia d’oro. L’ex senatore Raffaele Lauro ne ricordò le battaglie per i diritti delle donne."
+    ]
+   }
+  ]
  },
  {
   "id": "galeazzi-saracinelli",
@@ -48824,17 +48993,38 @@
    "Assessora"
   ],
   "sintesi": "Insegnante e studiosa dei movimenti delle donne, fu la prima presidente della Provincia di Ancona.",
-  "biografia": "Insegnò storia e italiano alle superiori e fece ricerca sui movimenti delle donne. Nel 1988 curò con Massimo Pacetti e Massimo Papini il volume “La cultura della pace dalla Resistenza al Patto atlantico”. Presiedette l’Istituto di storia del movimento di Liberazione nelle Marche. Assessora provinciale all’Istruzione dal 1992 al 1993, nel giugno 1994 fu eletta presidente della Provincia di Ancona al primo turno, con il 50,14 per cento dei voti. Rimase in carica fino al maggio 1998.",
+  "biografia": "Insegnò storia e italiano alle superiori e fece ricerca sui movimenti delle donne.",
   "nota": "I giornali diedero la notizia della morte il 21 aprile 2014, senza indicare il giorno.",
   "fonti": [
    "min-1995",
    "ansa-galeazzi-saracinelli",
    "anconato-galeazzi-saracinelli",
    "lunita-galeazzi-saracinelli",
-   "istituto-galeazzi-saracinelli"
+   "istituto-galeazzi-saracinelli",
+   "spc-saracinelli"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La storica",
+    "testo": [
+     "Presiedette l’Istituto di storia del movimento di Liberazione nelle Marche. Nel 1988 curò con Massimo Pacetti e Massimo Papini il volume “La cultura della pace dalla Resistenza al Patto atlantico”."
+    ]
+   },
+   {
+    "titolo": "Presidente ad Ancona",
+    "testo": [
+     "Fu assessora provinciale all’Istruzione dal 1992 al 1993. Nel giugno del 1994 vinse al primo turno, con il 50,14 per cento dei voti, e diventò presidente della Provincia, la prima donna. Rimase fino al maggio del 1998."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "“Con lei si cresceva, anche senza accorgersene”, disse Patrizia Casagrande, che guidò la Provincia anni dopo. La rivista “Storia e problemi contemporanei” le dedicò un ricordo."
+    ]
+   }
+  ]
  },
  {
   "id": "cavicchioli",
@@ -48965,7 +49155,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Liberale, fu la prima donna eletta presidente della Provincia di Torino.",
-  "biografia": "Nata Vacca Orrù, militò da ragazza nella Gioventù Liberale. Lavorava alla Regione Piemonte, nel settore della programmazione economica. Già consigliera provinciale, nel luglio 1985 fu eletta presidente della Provincia di Torino: era la prima donna. Guidò anche l’unione regionale delle Province piemontesi. Nel 1988 l’ente contribuì alla prima edizione del Salone del libro. Si impegnò per il collegamento stradale con Pinerolo. Lasciata la Provincia nel 1990, ebbe incarichi in vari enti, tra cui il Cesmeo e l’Ires.",
+  "biografia": "Nata Vacca Orrù, era figlia di un vicequestore di Torino. Militò da ragazza nella Gioventù Liberale, unica ragazza del suo gruppo. Lavorava alla Regione Piemonte, nel settore della programmazione economica.",
   "fonti": [
    "min-1989",
    "citta-me-casiraghi",
@@ -48973,7 +49163,22 @@
    "pannunzi-casiraghi"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Presidente della Provincia",
+    "testo": [
+     "Era già consigliera quando, nel luglio del 1985, fu eletta alla guida della Provincia di Torino: nessuna donna aveva mai avuto quell’incarico. Presiedette anche l’unione delle Province piemontesi.",
+     "Nel 1988 l’ente contribuì alla prima edizione del Salone del libro. Si impegnò per il collegamento stradale con Pinerolo."
+    ]
+   },
+   {
+    "titolo": "Dopo il 1990",
+    "testo": [
+     "Lasciata la Provincia, ebbe incarichi in vari enti, tra cui il Cesmeo e l’Ires. Collaborò con i Radicali. Alla sua morte il presidente Antonio Saitta ricordò il suo impegno per i diritti delle donne."
+    ]
+   }
+  ]
  },
  {
   "id": "ripamonti",
@@ -48992,7 +49197,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Fu la prima donna a presiedere la Provincia di Varese, dal 1992 al 1993.",
-  "biografia": "All’anagrafe Maria Fiorina. Nel 1990 fu eletta in consiglio provinciale a Varese con il Pci, poi diventato Pds. Il 3 agosto 1992 assunse la presidenza della Provincia, mai affidata prima a una donna, e la tenne per un anno. Nel 2007 fu tra le protagoniste del video “La nostra storia”, dedicato alle donne del territorio e presentato a Varese.",
+  "biografia": "All’anagrafe Maria Fiorina, entrò in Consiglio provinciale a Varese nel 1990, eletta con il Pci, poi diventato Pds.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1992",
@@ -49000,7 +49205,21 @@
    "ilbustes-ripamonti"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un anno alla guida",
+    "testo": [
+     "Il 3 agosto 1992 assunse la presidenza della Provincia, mai affidata prima a una donna. La tenne per un anno."
+    ]
+   },
+   {
+    "titolo": "Il riconoscimento",
+    "testo": [
+     "Nel 2007 fu tra le protagoniste di “La nostra storia”, un video sulle donne del territorio. Lo presentarono alle Ville Ponti di Varese, dove fu anche premiata insieme a una trentina di altre."
+    ]
+   }
+  ]
  },
  {
   "id": "nicosia-caruselli",
@@ -49018,7 +49237,7 @@
    "Presidente di Provincia"
   ],
   "sintesi": "Avvocata penalista, guidò la Provincia di Agrigento e la Fidapa nazionale.",
-  "biografia": "All’anagrafe Maria Camilla. Avvocata penalista, esercitò nel foro di Agrigento quando era formato solo da uomini. Fondò la sezione agrigentina della Fidapa, federazione di donne delle arti, delle professioni e degli affari. Entrata in consiglio provinciale nel 1990 con la Democrazia Cristiana, dall’aprile 1993 al giugno 1994 fu presidente della Provincia. Della Fidapa fu presidente nazionale dal 1995 al 1997. Dal 2007 un premio biennale con il suo nome va a giovani avvocate. Nel 2020 il Comune di Agrigento ha scelto di intitolarle una via.",
+  "biografia": "All’anagrafe Maria Camilla, fu una delle prime avvocate penaliste in Italia. Esercitò nel foro di Agrigento quando era formato solo da uomini.",
   "nota": "Dal 2007 un premio è dedicato alla sua memoria, ma le fonti lette non danno la data della morte.",
   "fonti": [
    "min-1993",
@@ -49028,7 +49247,27 @@
    "agrigent-nicosia-caruselli"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Fidapa",
+    "testo": [
+     "Fondò la sezione agrigentina della federazione che riunisce donne delle arti, delle professioni e degli affari. Ne fu presidente nazionale dal 1995 al 1997."
+    ]
+   },
+   {
+    "titolo": "In Provincia",
+    "testo": [
+     "Entrò in Consiglio provinciale nel 1990 con la Democrazia Cristiana. Guidò l’ente dall’aprile del 1993 al giugno dell’anno dopo."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Dal 2007 un premio con il suo nome va, ogni due anni, a giovani avvocate. Nel 2020 il Comune di Agrigento ha scelto di intitolarle una via."
+    ]
+   }
+  ]
  },
  {
   "id": "marcolini",
