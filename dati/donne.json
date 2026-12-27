@@ -38394,16 +38394,43 @@
    "Governo"
   ],
   "sintesi": "Sottosegretaria ai Beni culturali nel secondo governo Conte.",
-  "biografia": "Il centro storico di Cosenza, la sua città, è in due sue proposte: ne chiede il risanamento e la rinascita. Lavorava come imprenditrice nell’innovazione digitale e sociale. Dal settembre 2019 al febbraio 2021 fu sottosegretaria ai Beni culturali. In Commissione Cultura ha presentato testi sulla lingua delle comunità arbëreshë, sulla danza, sui viaggi d’istruzione e su un consiglio nazionale degli studenti.",
+  "biografia": "Si laureò in scienze politiche all’Università della Calabria. Lavorava come imprenditrice nell’innovazione digitale e sociale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-orrico",
    "cam-18-orrico",
    "opo-orrico",
-   "fsa-orrico"
+   "fsa-orrico",
+   "gov-conte2",
+   "tre-orrico",
+   "gu-orrico",
+   "cdc-orrico",
+   "nc-orrico",
+   "cdc-orrico-2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ai Beni culturali",
+    "testo": [
+     "Eletta alla Camera nel 2018, fu sottosegretaria dal settembre del 2019 al febbraio del 2021. Seguiva il paesaggio, il recupero delle città e le imprese culturali."
+    ]
+   },
+   {
+    "titolo": "Cosenza",
+    "testo": [
+     "Nel settembre del 2020 fu firmato un contratto da 90 milioni di euro per il centro storico della sua città: lei presiedeva il tavolo. La politica, disse, ottiene risultati quando “lavora attraverso l’ascolto”.",
+     "Alla stessa zona ha dedicato due proposte, che ne chiedono il risanamento e la rinascita."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "È stata rieletta nel 2022. In commissione Cultura ha presentato testi sulla lingua delle comunità arbëreshë, sulla danza, sui viaggi d’istruzione e su un consiglio nazionale degli studenti."
+    ]
+   }
+  ]
  },
  {
   "id": "prestipino",
@@ -38608,16 +38635,38 @@
    "Governo"
   ],
   "sintesi": "Portò in Parlamento il caso delle baracche di Messina.",
-  "biografia": "Le baraccopoli di Messina hanno più di cento anni. Nell’ottobre 2018 presentò una prima proposta per il risanamento di quei quartieri, e nel febbraio 2020 un’altra, che chiedeva un commissario straordinario. Nel 2021 arrivarono cento milioni e un commissario. Rieletta nel 2022 in Piemonte, è sottosegretaria ai Rapporti con il Parlamento.",
+  "biografia": "Laureata in scienze politiche, scrisse di cronaca politica per Il Tempo e per televisioni siciliane. Dal 2012 lavorò con i gruppi parlamentari.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-siracusano",
    "cam-18-siracusano",
    "opo-siracusano",
-   "ls-messina"
+   "ls-messina",
+   "gov-meloni",
+   "tre-siracusano",
+   "rp-siracusano",
+   "mt-siracusano",
+   "gds-siracusano",
+   "gds-siracusano-2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le baracche di Messina",
+    "testo": [
+     "Le baraccopoli della sua città hanno più di cento anni. Eletta alla Camera, nell’ottobre del 2018 presentò una prima proposta per il risanamento di quei quartieri. Nel febbraio del 2020 ne presentò un’altra, che chiedeva un commissario straordinario.",
+     "Il suo testo fu unito a quelli di altri due deputati messinesi. Nel 2021 il governo lo fece proprio, con un emendamento della ministra Mara Carfagna: arrivarono cento milioni e un commissario.",
+     "Alla fine del 2026 le baracche abbattute erano 747."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Rieletta nel 2022 in Piemonte, è sottosegretaria ai Rapporti con il Parlamento."
+    ]
+   }
+  ]
  },
  {
   "id": "sportiello",
@@ -41108,15 +41157,43 @@
    "Governo"
   ],
   "sintesi": "Sociologa, fu viceministra degli Esteri e inviata europea nel Sahel.",
-  "biografia": "Ricercatrice universitaria, studia i conflitti internazionali. Fu eletta a Roma nel 2018 e dal giugno di quell’anno entrò nel governo: sottosegretaria e poi viceministra degli Esteri, fino al febbraio 2021. Il 30 giugno 2021 lasciò la Camera. Il giorno dopo cominciò a lavorare come rappresentante speciale dell’Unione europea per il Sahel. L’incarico fu prorogato fino al novembre 2024.",
+  "biografia": "Sociologa, ha insegnato alla Sapienza di Roma. Dal 1990 fa ricerca in zone di conflitto: Balcani, Caucaso, Africa e Medio Oriente.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-18-del-re",
    "dait-pol18",
-   "eurlex-2021-1011"
+   "eurlex-2021-1011",
+   "gov-conte2",
+   "esteri-del-re",
+   "gu-del-re",
+   "esteri-del-re-2",
+   "form-del-re",
+   "ansa-del-re",
+   "rub-del-re"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Studi e film",
+    "testo": [
+     "Si occupa di migrazioni, religioni e minoranze. Nel 2014 e nel 2015 realizzò due documentari, sugli yazidi e sui cristiani dell’Iraq. Fra i suoi libri ce n’è uno sulle donne e le frontiere."
+    ]
+   },
+   {
+    "titolo": "Agli Esteri",
+    "testo": [
+     "Fu eletta a Roma nel 2018 e dal giugno di quell’anno entrò nel governo: sottosegretaria e poi viceministra, fino al febbraio del 2021. Seguiva la cooperazione allo sviluppo e i rapporti con l’Africa a sud del Sahara."
+    ]
+   },
+   {
+    "titolo": "Il Sahel",
+    "testo": [
+     "Il 30 giugno 2021 lasciò la Camera. Il giorno dopo cominciò a lavorare come rappresentante speciale dell’Unione europea per quella regione, e vi rimase fino al novembre del 2024.",
+     "L’Europa, disse alla fine, offre all’Africa “un partenariato alla pari senza agende nascoste”."
+    ]
+   }
+  ]
  },
  {
   "id": "del-sesto",
@@ -41893,15 +41970,43 @@
    "Governo"
   ],
   "sintesi": "Avvocata, fu sottosegretaria alla Giustizia nel governo Draghi.",
-  "biografia": "Avvocata civilista, fu eletta a Brindisi. In Commissione Affari costituzionali presentò una proposta per ridurre il numero dei parlamentari e una sui conflitti di interessi. Dal 25 febbraio 2021 all’ottobre 2022 fu sottosegretaria alla Giustizia. Chiese anche che Brindisi avesse il titolo di “città già capitale d’Italia”. Nel 2019 fu la relatrice, in Commissione e in Aula, della riforma costituzionale che riduce deputati e senatori.",
+  "biografia": "Avvocata civilista, dal 2000 ha uno studio a Modugno e a Erchie, nel Brindisino. A Erchie si candidò a sindaca nel 2015, ma non fu eletta.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-18-macina",
    "dait-pol18",
-   "camera-pdl-1585b"
+   "camera-pdl-1585b",
+   "gov-draghi",
+   "cv-macina",
+   "cm-macina",
+   "gu-macina",
+   "pp-macina",
+   "sw-macina"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi entrò nel 2018, eletta a Brindisi. In commissione Affari costituzionali presentò una proposta per ridurre il numero dei parlamentari e una sui conflitti di interessi.",
+     "L’anno dopo fu la relatrice, in commissione e in Aula, della riforma costituzionale che riduce deputati e senatori. Chiese anche che Brindisi avesse il titolo di “città già capitale d’Italia”."
+    ]
+   },
+   {
+    "titolo": "Alla Giustizia",
+    "testo": [
+     "Dal 25 febbraio 2021 all’ottobre del 2022 fu sottosegretaria con Mario Draghi. Seguiva la giustizia minorile, i giudici onorari e il trattamento dei detenuti.",
+     "Visitò il carcere di Brindisi, dove raccolse “le testimonianze di chi vive quotidianamente la realtà carceraria”."
+    ]
+   },
+   {
+    "titolo": "Dopo",
+    "testo": [
+     "Nel 2024 ha aderito al movimento Sud chiama Nord."
+    ]
+   }
+  ]
  },
  {
   "id": "mammi",
@@ -43006,15 +43111,38 @@
    "Governo"
   ],
   "sintesi": "Dal 2022 è sottosegretaria agli Esteri.",
-  "biografia": "Faceva la consulente per enti pubblici e ha una laurea in relazioni internazionali. Alla Camera si occupò di difesa e della commissione d’inchiesta sulla morte di Giulio Regeni. Propose regole per i sindacati dei militari, assorbite da un altro testo. Il 31 ottobre 2022 è stata nominata sottosegretaria agli Affari esteri nel governo Meloni. Nel 2020 chiese al ministro notizie sulla sicurezza dei soldati italiani in Iraq.",
+  "biografia": "Ha studiato relazioni internazionali alla Sapienza di Roma. Faceva la consulente per enti pubblici e lavorò per un gruppo parlamentare alla Camera.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-18-tripodi-maria",
    "dait-pol18",
-   "esteri-tripodi"
+   "esteri-tripodi",
+   "gov-meloni",
+   "cv-tripodi",
+   "gu-tripodi"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli inizi",
+    "testo": [
+     "Dal 2005 militò fra i giovani di Forza Italia e dal 2010 ne guidò l’organizzazione nazionale. Fu anche vicesegretaria dei giovani italiani del Partito popolare europeo."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Eletta in Calabria nel 2018, si occupò di difesa e della commissione d’inchiesta sulla morte di Giulio Regeni. Propose regole per i sindacati dei militari, assorbite da un altro testo. Nel 2020 chiese al ministro notizie sulla sicurezza dei soldati italiani in Iraq."
+    ]
+   },
+   {
+    "titolo": "Agli Esteri",
+    "testo": [
+     "È sottosegretaria nel governo Meloni dal 31 ottobre 2022. Segue la lingua e la cultura italiana nel mondo, l’Unesco e i rapporti con l’Asia e l’America meridionale."
+    ]
+   }
+  ]
  },
  {
   "id": "troiano",
@@ -43639,15 +43767,49 @@
    "Consigliera regionale"
   ],
   "sintesi": "Sostenne la ciclabile Treviso-Ostiglia, sul tracciato di una vecchia ferrovia.",
-  "biografia": "Dal 1994 al 1996 fu assistente parlamentare. Entrò nel Consiglio regionale del Veneto nel 2000 e nel secondo mandato presiedette la commissione Affari istituzionali e bilancio. Nel 2009 fu eletta presidente della Provincia di Padova. Due anni dopo indicò come priorità il completamento della Treviso-Ostiglia, 118 chilometri di ferrovia dismessa da trasformare in pista ciclabile. Nel 2014 fu nominata sottosegretaria all’Ambiente. Con questo incarico guidò la delegazione italiana all’Assemblea per l’ambiente delle Nazioni Unite, a Nairobi, nel maggio 2016.",
+  "biografia": "Cominciò come assistente parlamentare, dal 1994 al 1996.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "dait-2012",
    "minister-degani",
-   "fiab-degani"
+   "fiab-degani",
+   "gov-renzi",
+   "gov-gentiloni",
+   "tre-degani",
+   "an-degani",
+   "mp-degani",
+   "po-degani",
+   "gu-degani",
+   "mp-degani-2"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Veneto",
+    "testo": [
+     "Entrò nel Consiglio regionale nel 2000 e nel secondo mandato presiedette la commissione Affari istituzionali e bilancio. Fu presidente della Provincia di Padova dal 2009 al 2014."
+    ]
+   },
+   {
+    "titolo": "La Treviso-Ostiglia",
+    "testo": [
+     "Nel 2011 indicò come priorità il suo completamento: 118 chilometri di ferrovia dismessa da trasformare in pista ciclabile. Due anni dopo inaugurò i 32 chilometri padovani, partendo in bici da Campodoro con i sindaci e centinaia di ciclisti."
+    ]
+   },
+   {
+    "titolo": "All’Ambiente",
+    "testo": [
+     "Fu sottosegretaria dal 2014 al 2018, con i governi Renzi e Gentiloni. Coordinava l’educazione ambientale e la tutela della biodiversità. Nel maggio del 2016 guidò la delegazione italiana all’Assemblea per l’ambiente delle Nazioni Unite, a Nairobi."
+    ]
+   },
+   {
+    "titolo": "A Padova",
+    "testo": [
+     "Dal 2024 presiede la fondazione che gestisce il museo di storia della medicina."
+    ]
+   }
+  ]
  },
  {
   "id": "zappaterra",
@@ -49339,20 +49501,54 @@
    "Parlamento europeo",
    "Sindaca",
    "Consigliera regionale",
-   "Governo"
+   "Governo",
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Sindaca di Sorgono e consigliera regionale, passò dal Parlamento europeo al governo.",
-  "biografia": "Entrò nel Consiglio regionale della Sardegna nel 2004. Nel maggio 2005 fu eletta anche sindaca di Sorgono, il suo paese. Arrivò al Parlamento europeo nel dicembre 2012, a legislatura in corso, e lavorò nella commissione per lo sviluppo regionale. Lo lasciò nel febbraio 2014 per diventare sottosegretaria ai Beni culturali nel governo Renzi. Si dimise nell’ottobre 2015, quando fu rinviata a giudizio. È stata condannata in via definitiva per peculato, per l’uso dei fondi del gruppo in Consiglio regionale: due anni e nove mesi, pena ricalcolata in appello nel febbraio 2022. Ha sempre respinto le accuse.",
+  "biografia": "Laureata in filosofia e in pedagogia, insegnò lettere e latino alle superiori.",
   "fonti": [
    "ep-116823",
    "tutt-sorgono",
    "fsa-barracciu",
-   "nuova-barracciu"
+   "nuova-barracciu",
+   "gov-renzi",
+   "sole-barracciu",
+   "an-barracciu",
+   "gu-barracciu",
+   "mic-barracciu",
+   "ansa-barracciu"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Sorgono",
+    "testo": [
+     "Nel suo paese fu consigliera comunale dal 1995, assessora dal 2000 e sindaca dal maggio del 2005 al 2010."
+    ]
+   },
+   {
+    "titolo": "La Regione e l’Europa",
+    "testo": [
+     "Entrò nel Consiglio regionale della Sardegna nel 2004. Arrivò al Parlamento europeo nel dicembre del 2012, a legislatura in corso, e lavorò nella commissione per lo sviluppo regionale."
+    ]
+   },
+   {
+    "titolo": "Ai Beni culturali",
+    "testo": [
+     "Lasciò Strasburgo nel febbraio del 2014 per diventare sottosegretaria nel governo Renzi. A novembre la vendita all’asta di una Dea Madre fu sospesa: Barracciu si era attivata perché la statuina tornasse in Sardegna."
+    ]
+   },
+   {
+    "titolo": "Il processo",
+    "testo": [
+     "Si dimise nell’ottobre del 2015, quando fu rinviata a giudizio. È stata condannata in via definitiva per peculato, per l’uso dei fondi del gruppo in Consiglio regionale: due anni e nove mesi, pena ricalcolata in appello nel febbraio del 2022. Ha sempre respinto le accuse."
+    ]
+   }
+  ]
  },
  {
   "id": "de-martini",
@@ -49563,16 +49759,42 @@
    "Governo"
   ],
   "sintesi": "Relatrice sul reddito minimo in Europa, fu poi sottosegretaria agli Affari europei.",
-  "biografia": "Fu eletta al Parlamento europeo nel 2014 e lavorò per cinque anni nella commissione per l’occupazione e gli affari sociali. Ha studiato Sociologia. Fu relatrice della risoluzione che chiedeva un reddito minimo in tutti gli Stati dell’Unione: il 24 ottobre 2017 passò con 451 voti a favore e 147 contrari. Il testo non obbligava gli Stati, ma indicava anche casa, cure e istruzione fra le cose da garantire. Nel settembre 2019 fu nominata sottosegretaria agli Affari europei nel secondo governo Conte.",
+  "biografia": "Umbra, ha studiato sociologia a Urbino. Faceva volontariato per i Paesi più poveri e per l’ambiente; ha pubblicato anche un racconto.",
   "fonti": [
    "ep-124811",
    "eunews-agea-1",
-   "eunews-agea-2"
+   "eunews-agea-2",
+   "gov-conte2",
+   "tre-agea",
+   "ansa-agea",
+   "ansa-agea-2",
+   "gov-agea"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu eletta al Parlamento europeo nel 2014 e lavorò per cinque anni nella commissione per l’occupazione e gli affari sociali. Guidò gli eletti del Movimento 5 Stelle."
+    ]
+   },
+   {
+    "titolo": "Il reddito minimo",
+    "testo": [
+     "Fu relatrice della risoluzione che lo chiedeva in tutti gli Stati dell’Unione: il 24 ottobre 2017 passò con 451 voti a favore e 147 contrari.",
+     "Il testo non obbligava gli Stati, ma indicava anche casa, cure e istruzione fra le cose da garantire. Agea sperava che portasse a una regola “valida per tutti”."
+    ]
+   },
+   {
+    "titolo": "Al governo",
+    "testo": [
+     "Fu sottosegretaria agli Affari europei nel secondo governo Conte, dal settembre del 2019 al febbraio del 2021."
+    ]
+   }
+  ]
  },
  {
   "id": "aiuto",
