@@ -15970,19 +15970,47 @@
   "gruppo": "Democrazia Cristiana, che poi lasciò",
   "ruoli": [
    "Sindaca",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale"
   ],
-  "sintesi": "Pediatra, visitava gratis i bambini dei quartieri poveri di Palermo.",
-  "biografia": "Si laureò in Medicina a Palermo nel 1951 e lavorò all’Ospedale dei Bambini. Fu la prima donna in Italia a presiedere un ordine provinciale dei medici. Da sindaca fece costituire il Comune parte civile in un processo contro la mafia. Il Consiglio comunale la sfiduciò dopo 359 giorni. Sedette al Parlamento europeo dal 1992 al 1994. Nel 1993 si ricandidò a sindaca e perse contro Leoluca Orlando. Ottavia Piccolo ha portato la sua storia a teatro nel 2021.",
+  "sintesi": "Pediatra, prima sindaca di Palermo: volle gare pubbliche per i grandi appalti.",
+  "biografia": "Si laureò in Medicina a Palermo nel 1951 e si specializzò in pediatria. Lavorava all’Ospedale dei Bambini e, finito il turno, visitava gratis i piccoli dei quartieri poveri. Fu la prima donna in Italia a presiedere un ordine provinciale dei medici.",
   "nota": "I primati sono indicati dall’Università di Palermo e dal Giornale di Sicilia.",
   "fonti": [
    "unipa-pucci",
    "iris-pucci",
    "gds-pucci",
-   "ep-1862"
+   "ep-1862",
+   "alt-pucci",
+   "inf-pucci",
+   "esp-pucci",
+   "dom-pucci",
+   "pt-pucci"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Trecentocinquantanove giorni",
+    "testo": [
+     "Entrò in consiglio comunale nel 1980. Il 19 aprile 1983 il Consiglio la elesse sindaca, prima donna alla guida di Palermo. Tutti la chiamavano “signora dottoressa”.",
+     "Volle gare pubbliche per i grandi appalti dell’illuminazione, delle strade e delle fogne, rinnovati fino ad allora di proroga in proroga. Denunciò alla Procura i soldi del Comune finiti a una scuola privata.",
+     "Nell’ottobre 1983 il Comune si costituì parte civile in un processo contro la mafia: non era mai successo. Il 13 aprile 1984 il Consiglio comunale la sfiduciò, dopo 359 giorni."
+    ]
+   },
+   {
+    "titolo": "Dopo il Comune",
+    "testo": [
+     "Il 20 aprile 1985 la mafia fece saltare in aria la sua casa di Piana degli Albanesi. Lei continuò a fare politica. Sedette al Parlamento europeo dal 1992 al 1994. Nel 1993 si ricandidò a sindaca e perse contro Leoluca Orlando."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Ottavia Piccolo ha portato la sua storia a teatro nel 2021, con un testo di Stefano Massini: “Cosa Nostra spiegata ai bambini”."
+    ]
+   }
+  ]
  },
  {
   "id": "vincenzi",
@@ -17578,18 +17606,45 @@
    "Deputata",
    "Parlamento europeo"
   ],
-  "sintesi": "Pediatra, ha lavorato perché i farmaci siano provati anche per i bambini.",
-  "biografia": "Insegnava all’università. Alla Camera seguì la sanità: dal 1987 all’ottobre del 1989 fu vicepresidente della Commissione Affari sociali. In seguito ha guidato la Fondazione Gianni Benzi, che si occupa di ricerca sui farmaci, e ha preso parte alle reti europee per gli studi clinici sui più piccoli. Propose una legge su come raccogliere, conservare e distribuire il sangue, discussa nel 1987. L’anno dopo interrogò il governo sul doping degli atleti.",
+  "sintesi": "Pediatra, dalla sua proposta nacque la legge del 1990 sulle trasfusioni di sangue.",
+  "biografia": "Studiò Medicina a Bari e si specializzò in pediatria e in ematologia. Insegnò pediatria nella stessa università.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il suo ultimo incarico alla Camera si chiude il 18 ottobre 1989: la data in cui lasciò il seggio è da verificare.",
   "fonti": [
    "c4c-ceci",
    "ben-ceci",
    "dib-ceci",
-   "ep-993"
+   "ep-993",
+   "gia-ceci",
+   "ben-ceci-cv",
+   "dis-ceci",
+   "sc-ceci",
+   "nor-107-90"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-ceci-19421209",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge sul sangue",
+    "testo": [
+     "Entrò alla Camera nel 1983 e nel gennaio seguente presentò una prima proposta sulla raccolta e la distribuzione del sangue umano. Ci riprovò il 9 luglio 1987, all’inizio della legislatura successiva.",
+     "Questa volta il testo andò avanti. Passò più volte fra Camera e Senato e diventò la legge 107 del 4 maggio 1990, che regolò le trasfusioni in Italia."
+    ]
+   },
+   {
+    "titolo": "Gli Affari sociali e l’Europa",
+    "testo": [
+     "Dal 1987 all’ottobre del 1989 fu vicepresidente della Commissione Affari sociali. Nel 1988 interrogò il governo sul doping degli atleti. Dal 1989 al 1994 fu deputata europea."
+    ]
+   },
+   {
+    "titolo": "Medicine provate per i bambini",
+    "testo": [
+     "Tornata alla ricerca, nel 2005 fu fra i fondatori di Teddy, rete europea che studia i farmaci per i più piccoli. Fece parte del comitato pediatrico dell’Agenzia europea dei medicinali e guidò la Fondazione Gianni Benzi.",
+     "Coordinò anche un progetto promosso dalla Regione Basilicata per censire i malati di talassemia e le loro cure."
+    ]
+   }
+  ]
  },
  {
   "id": "cecchetto",
@@ -18203,18 +18258,51 @@
    "Parlamento europeo"
   ],
   "sintesi": "Preside delle medie, ha lavorato in tre aule: Camera, Strasburgo e Senato.",
-  "biografia": "Ha tre lauree: filosofia, pedagogia e psicologia. Nel gennaio 1994 diventò presidente del gruppo repubblicano alla Camera. Dal 1994 al 1996 fu vicepresidente della Commissione Cultura della Camera, che si occupa anche di scuola. Poi fu a lungo deputata europea e dal 2008 senatrice. Nel 1996 propose di far tornare il 2 giugno festa nazionale e di tutelare le città d’arte. Il prefetto di Ancona le ha consegnato nel 2017 il titolo di commendatore.",
+  "biografia": "Ha tre lauree: filosofia, pedagogia e psicologia. Insegnò all’università dal 1969 al 1974 e fu preside di scuola media dal 1982 al 1992. Ha scritto di Maria Montessori e di integrazione scolastica.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2194",
    "vj-sbarbati",
    "ddl-713",
    "ddl-718",
-   "ep-4428"
+   "ep-4428",
+   "sc-sbarbati",
+   "mre-sbarbati",
+   "gdi-sbarbati",
+   "nor-336-00",
+   "oe-mediatore",
+   "oe-migrazioni"
   ],
   "camera": "https://storia.camera.it/deputato/luciana-sbarbati-19460510",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola e Urbino",
+    "testo": [
+     "Entrò alla Camera nel 1992. Fra le prime proposte ci furono una seconda lingua straniera alle medie e un piano per il patrimonio artistico dell’antico ducato di Urbino. Il secondo tema arrivò a una legge.",
+     "Nel gennaio 1994 diventò presidente del gruppo repubblicano. Dal 1994 al 1996 fu vicepresidente della Commissione Cultura, che si occupa anche di scuola."
+    ]
+   },
+   {
+    "titolo": "Il 2 giugno",
+    "testo": [
+     "Nel 1996 propose di far tornare il 2 giugno festa nazionale e di tutelare le città d’arte. La festa fu ripristinata nel 2000 con una legge nata da due testi del Senato."
+    ]
+   },
+   {
+    "titolo": "Europa e Senato",
+    "testo": [
+     "Dal 1999 al 2008 fu deputata europea, all’inizio come vicepresidente della commissione per le petizioni. Fu relatrice sul lavoro del Mediatore europeo, che raccoglie i reclami dei cittadini, e sulla rete europea delle migrazioni. Sedette poi in Senato fino al 2013."
+    ]
+   },
+   {
+    "titolo": "I Repubblicani europei",
+    "testo": [
+     "Guida il Movimento dei Repubblicani europei, che l’ha confermata segretaria nel 2026. Il prefetto di Ancona le ha consegnato nel 2017 il titolo di commendatore."
+    ]
+   }
+  ]
  },
  {
   "id": "mazzetto",
@@ -18576,21 +18664,51 @@
    "Diciassettesima legislatura (2013–2018)",
    "Deputata",
    "Senatrice",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale"
   ],
   "sintesi": "Nel 1993 arrivò al ballottaggio per il Comune di Napoli.",
-  "biografia": "Attrice e poi laureata in medicina, è nipote di Benito Mussolini. Dal 1994 al 1996 fu vicepresidente della Commissione Affari sociali della Camera; dal 2008 al 2013 presiedette quella parlamentare per l’infanzia e l’adolescenza. È stata deputata europea in tre periodi: dal 2004 al 2008, dal 2014 al 2019 e dal 2022 al 2024. Nel 1996 propose un registro dei donatori di midollo osseo e una norma contro lo sfruttamento sessuale dei minori.",
+  "biografia": "Attrice e poi laureata in medicina, è nipote di Benito Mussolini. Fu eletta alla Camera per la prima volta nel 1992.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "ppe-mussolini",
    "qf-mussolini",
    "ddl-1202",
    "ddl-1197",
-   "ep-28429"
+   "ep-28429",
+   "min-1996",
+   "sc-mussolini",
+   "sc-infanzia-16",
+   "nor-219-12",
+   "min-media-inf",
+   "rel-europol-eau",
+   "oe-kenya"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-mussolini-19621230",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Napoli e la Camera",
+    "testo": [
+     "Nel 1993 si candidò a sindaca di Napoli e arrivò al ballottaggio. Rimase in consiglio comunale fino al 1997. Dal 1994 al 1996 fu vicepresidente della Commissione Affari sociali della Camera.",
+     "Nel 1996 propose un registro dei donatori di midollo osseo e una norma contro lo sfruttamento sessuale dei minori."
+    ]
+   },
+   {
+    "titolo": "I diritti dei figli",
+    "testo": [
+     "Dal 2008 al 2013 presiedette la commissione parlamentare per l’infanzia e l’adolescenza. In quegli anni la commissione studiò come proteggere i minori davanti alla televisione e ai nuovi media.",
+     "Nel giugno 2009 presentò con altri deputati una proposta sui figli nati fuori dal matrimonio. Unita ad altri sei testi, diventò la legge 219 del 2012: da allora tutti i figli hanno lo stesso stato giuridico."
+    ]
+   },
+   {
+    "titolo": "Tre volte in Europa",
+    "testo": [
+     "È stata deputata europea dal 2004 al 2008, dal 2014 al 2019 e dal 2022 al 2024. Nel 2015 fu relatrice sull’accordo fra Europol ed Emirati arabi uniti contro la criminalità. Seguì poi quello commerciale con il Kenya, approvato dal Parlamento il 29 febbraio 2024."
+    ]
+   }
+  ]
  },
  {
   "id": "biricotti",
@@ -31128,10 +31246,11 @@
    "Deputata",
    "Sindaca",
    "Parlamento europeo",
-   "Vicesindaca"
+   "Vicesindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Sindaca di Pontebba, portò in Parlamento il passaggio di Sappada al Friuli.",
-  "biografia": "È dipendente pubblica. A Pontebba, paese di montagna vicino all’Austria, fu vicesindaca dal 1999 al 2004 e sindaca dal 2009 al 2014. In Senato chiese una zona franca per i comuni friulani lungo il confine. Nel luglio 2013 presentò il disegno di legge per spostare Sappada dal Veneto al Friuli-Venezia Giulia: unito a quello di Raffaela Bellot, diventò legge nel 2017. Lei aveva lasciato il Senato il 30 giugno 2014. Dal 2022 è alla Camera.",
+  "biografia": "Laureata in Giurisprudenza e avvocata, ha lavorato anche come dipendente pubblica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29082",
@@ -31141,10 +31260,49 @@
    "min-1999",
    "min-2009",
    "ddl-43447",
-   "ep-124803"
+   "ep-124803",
+   "min-2000",
+   "min-2014",
+   "min-2017",
+   "pdq-demonte",
+   "ansa-demonte",
+   "oe-turismo-15",
+   "rel-camion-19"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Pontebba",
+    "testo": [
+     "A Pontebba, paese di montagna vicino all’Austria, entrò in consiglio comunale nel 1999. Fu vicesindaca fino al 2004 e sindaca dal 2009 al 2014. Restò poi consigliera per altri cinque anni."
+    ]
+   },
+   {
+    "titolo": "Sappada passa al Friuli",
+    "testo": [
+     "Senatrice dal 2013, chiese una zona franca per i comuni friulani lungo il confine. Nel luglio dello stesso anno presentò il disegno di legge per spostare Sappada dal Veneto al Friuli-Venezia Giulia. Unito a quello di Raffaela Bellot, diventò legge nel 2017.",
+     "Lei aveva lasciato il Senato il 30 giugno 2014, perché eletta al Parlamento europeo."
+    ]
+   },
+   {
+    "titolo": "Il turismo europeo",
+    "testo": [
+     "A Bruxelles lavorò nella commissione per i trasporti e il turismo. Scrisse la relazione su come promuovere i viaggi in Europa, approvata il 29 ottobre 2015: proponeva un marchio comune, “Destinazione Europa”.",
+     "Nel 2019 fu relatrice sul trasporto delle merci su strada dopo l’uscita del Regno Unito dall’Unione."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Dal 2022 è deputata. Nel novembre 2026 è diventata vicepresidente del comitato scientifico dell’Istituto Milton Friedman."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Il turismo è in rapida evoluzione, l’Europa deve dimostrare di saper stare al passo con i tempi.",
+   "dove": "Dopo il voto della commissione sul suo rapporto, ANSA, 15 settembre 2015"
+  }
  },
  {
   "id": "parente",
@@ -43088,18 +43246,44 @@
   "ruoli": [
    "Diciottesima legislatura (2018–2022)",
    "Deputata",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale"
   ],
   "sintesi": "Avvocata, lavorò dalla giustizia alle attività produttive.",
-  "biografia": "Avvocata con un master in politiche di sicurezza locali, fu eletta a trentacinque anni. Cominciò in Commissione Giustizia, passò poi alle Attività produttive e finì la legislatura agli Esteri. Fece parte anche della Giunta per il regolamento e dell’inchiesta sulla comunità Il Forteto. In Aula seguì dall’inizio alla fine la legge sui reati contro il patrimonio culturale: ne parlò nell’ottobre 2018 e nel voto finale del marzo 2022.",
+  "biografia": "Avvocata di Ostuni, si occupa di lavoro e di famiglia. Ha studiato Giurisprudenza all’Università del Salento e ha un master in politiche di sicurezza locali. Prima dell’avvocatura insegnò materie giuridiche in un centro di formazione.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-18-palmisano",
    "dait-pol18",
-   "ep-257135"
+   "ep-257135",
+   "min-2023",
+   "pal-chisono",
+   "rep-palmisano",
+   "nor-22-22"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge sui beni culturali",
+    "testo": [
+     "Fu eletta alla Camera a trentacinque anni. Cominciò in Commissione Giustizia, passò poi alle Attività produttive e finì la legislatura agli Esteri. Fece parte anche della Giunta per il regolamento e dell’inchiesta sulla comunità Il Forteto.",
+     "In Aula seguì dall’inizio alla fine la legge sui reati contro il patrimonio culturale: ne parlò nell’ottobre 2018 e nel voto finale del marzo 2022. Il testo, proposto da Andrea Orlando e Dario Franceschini, è la legge 22 del 2022."
+    ]
+   },
+   {
+    "titolo": "Il consiglio comunale di Ostuni",
+    "testo": [
+     "Nel maggio 2023 fu eletta consigliera comunale a Ostuni e diventò presidente dell’assemblea cittadina."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "È al Parlamento europeo dal luglio 2024. Lavora nelle commissioni per lo sviluppo regionale, le petizioni e la sanità pubblica."
+    ]
+   }
+  ]
  },
  {
   "id": "papiro",
@@ -51033,19 +51217,52 @@
   "gruppo": "Forza Italia",
   "ruoli": [
    "Parlamento europeo",
-   "Consigliera regionale"
+   "Consigliera regionale",
+   "Consigliera comunale",
+   "Assessora"
   ],
   "sintesi": "Più volte deputata regionale in Sicilia, per un anno seguì i conti dell’Unione europea.",
-  "biografia": "Ha fatto politica soprattutto a Marsala, nelle assemblee locali e poi in quella regionale. Entrò al Parlamento europeo nel luglio 2008, a legislatura in corso, e vi rimase fino all’estate successiva. Lavorò in due commissioni: quella per i bilanci e quella che controlla come vengono spesi. Nel novembre 2017 fu eletta all’Assemblea regionale siciliana con l’Udc. In seguito è passata alla Lega, di cui è stata coordinatrice in provincia di Trapani.",
+  "biografia": "Laureata in pedagogia a Palermo, fu maestra elementare e poi direttrice didattica. Dal 2000 fu dirigente scolastica a Marsala.",
   "fonti": [
    "ep-93515",
    "circ-lo-curto",
-   "itaca-lo-curto"
+   "itaca-lo-curto",
+   "min-2000",
+   "min-2006",
+   "min-2012",
+   "min-2017",
+   "ars-lo-curto",
+   "ars-lo-curto-cv",
+   "mar-lo-curto",
+   "tac-insularita",
+   "ars-178"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "L’Assemblea regionale siciliana è il Consiglio regionale della Sicilia: chi ne fa parte ha il titolo di deputata. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "L’Assemblea regionale siciliana è il Consiglio regionale della Sicilia: chi ne fa parte ha il titolo di deputata. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Marsala e Trapani",
+    "testo": [
+     "Cominciò dalla politica locale: alla fine degli anni Novanta presiedette il consiglio comunale di Marsala. Dal luglio 2006 al settembre 2007 fu assessora alla Provincia di Trapani per la scuola e i servizi sociali. Nel 2012 entrò nella giunta di Marsala, dove seguì l’istruzione e lo sport fino al 2014."
+    ]
+   },
+   {
+    "titolo": "Un anno a Strasburgo",
+    "testo": [
+     "Entrò al Parlamento europeo nel luglio 2008, a legislatura in corso, e vi rimase fino all’estate successiva. Lavorò in due commissioni: quella per i bilanci e quella che controlla come vengono spesi."
+    ]
+   },
+   {
+    "titolo": "La Sicilia è un’isola",
+    "testo": [
+     "Fu deputata regionale dal 2001 al 2006 e di nuovo dal novembre 2017, eletta con l’Udc, di cui guidò il gruppo.",
+     "Fu la prima firmataria del testo che chiede di scrivere nello Statuto siciliano gli svantaggi di vivere su un’isola. L’Assemblea lo approvò il 19 febbraio 2020. Per entrare in vigore doveva passare dal Parlamento nazionale.",
+     "In seguito è passata alla Lega, di cui è stata coordinatrice in provincia di Trapani."
+    ]
+   }
+  ]
  },
  {
   "id": "calia",
@@ -51569,17 +51786,48 @@
    "Assessora"
   ],
   "sintesi": "Assessora all’Ambiente in Liguria, in Europa fu vicepresidente della commissione per la pesca.",
-  "biografia": "Laureata in Scienze naturali, lavorò come ricercatrice al Cnr e poi all’agenzia ligure per la protezione dell’ambiente. Fu assessora all’Ambiente della Regione Liguria. Nel marzo 2011 difese in aula i fondi per proteggere pipistrelli e altre specie a rischio. Nel 2014 fu eletta al Parlamento europeo e per cinque anni fu vicepresidente della commissione per la pesca. Dal 2019 si dedica alla cucina ligure, con un blog e alcuni libri.",
+  "biografia": "Laureata in Scienze naturali, lavorò come ricercatrice al Cnr e poi all’agenzia ligure per la protezione dell’ambiente.",
   "fonti": [
    "ep-124787",
    "lecco-briano",
    "lig-11-briano",
-   "kit-briano"
+   "kit-briano",
+   "min-2007",
+   "min-2010",
+   "cor-briano",
+   "eun-briano",
+   "oe-briano",
+   "ibs-briano"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Parchi e animali selvatici",
+    "testo": [
+     "Dal 2002 al 2010 fu assessora alla Provincia di Genova: seguì i parchi, la fauna e l’educazione ambientale. Passò poi alla Regione Liguria, dove ebbe l’Ambiente e la protezione civile fino al giugno 2014. Nel marzo 2011 difese in aula i fondi per proteggere pipistrelli e altre specie a rischio."
+    ]
+   },
+   {
+    "titolo": "Turisti sulle barche dei pescatori",
+    "testo": [
+     "Nel 2014 fu eletta al Parlamento europeo e per cinque anni fu vicepresidente della commissione per la pesca. Scrisse la relazione sul turismo legato alla pesca, approvata il 4 luglio 2017 con 599 voti favorevoli.",
+     "Chiedeva regole comuni per portare i visitatori a bordo dei piccoli pescherecci e ospitarli a terra. Per chi vive di pesca sarebbe stato un reddito in più."
+    ]
+   },
+   {
+    "titolo": "La cucina ligure",
+    "testo": [
+     "Dal 2019 si dedica alla cucina della sua regione, con un blog e alcuni libri. Il primo, “La mia politica in cucina”, è uscito nel 2021."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Aiutare pescatori e turisti a incontrarsi e conoscersi attraverso un mestiere antico, complesso e affascinante.",
+   "dove": "Sulla sua relazione al Parlamento europeo, Eunews, 4 luglio 2017"
+  }
  },
  {
   "id": "spinelli-barbara",
@@ -51937,20 +52185,52 @@
   "ruoli": [
    "Parlamento europeo",
    "Vicesindaca",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Vicesindaca di Busto Arsizio, a trentadue anni entrò al Parlamento europeo.",
-  "biografia": "Cominciò da giovanissima nell’amministrazione di Busto Arsizio, dove fu vicesindaca e assessora all’urbanistica. In giunta seguì soprattutto il recupero dell’area delle Nord. Fu eletta al Parlamento europeo nel maggio 2019 e in agosto lasciò gli incarichi in città. Da allora lavora nella commissione per l’industria, la ricerca e l’energia. Nella prima legislatura fece parte anche di quella per i diritti della donna. È stata rieletta nel 2024.",
+  "biografia": "Ha una laurea in Giurisprudenza. A ventitré anni fu eletta nel consiglio comunale di Busto Arsizio, la sua città.",
   "fonti": [
    "ep-197580",
    "varese-tovaglieri-1",
    "varese-tovaglieri-2",
-   "giornale-sardone-2"
+   "giornale-sardone-2",
+   "min-2011",
+   "min-2016",
+   "min-2017",
+   "min-2021",
+   "min-2025",
+   "mal-tovaglieri"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "L’area delle Nord",
+    "testo": [
+     "Nel giugno 2016 diventò assessora all’urbanistica e in seguito anche vicesindaca. In giunta seguì soprattutto il recupero dell’area delle Nord."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu eletta al Parlamento europeo nel maggio 2019 e in agosto lasciò gli incarichi in città. Da allora lavora nella commissione per l’industria, la ricerca e l’energia. Nella prima legislatura fece parte anche di quella per i diritti della donna.",
+     "Nel 2023 seguì per il suo gruppo il negoziato sulla direttiva che riguarda i consumi energetici delle case. È stata rieletta nel 2024."
+    ]
+   },
+   {
+    "titolo": "Il legame con Busto",
+    "testo": [
+     "Nell’ottobre 2021 è tornata in consiglio comunale, dove siede ancora oggi."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Sono orgogliosa di aver dato il mio piccolo contributo a questa grande Città.",
+   "dove": "Dalla lettera con cui lasciò la giunta di Busto Arsizio, VareseNews, agosto 2019"
+  }
  },
  {
   "id": "gualmini",
@@ -52480,18 +52760,37 @@
    "Consigliera comunale"
   ],
   "sintesi": "Cardiologa all’Aquila, al Parlamento europeo seguì la cooperazione e i fondi regionali.",
-  "biografia": "Specializzata in cardiologia nel 2003, lavorò all’ospedale di Avezzano e poi a quello dell’Aquila. Nel giugno 2017 entrò nel consiglio comunale dell’Aquila, dove seguì le politiche sociali e culturali. Candidata alle europee nel 2019, arrivò a Strasburgo nel novembre 2022, al posto di Andrea Caroppo. Lavorò nella commissione per lo sviluppo, che si occupa dei Paesi più poveri. Dal novembre 2023 passò a quella per lo sviluppo regionale.",
+  "biografia": "Specializzata in cardiologia nel 2003, lavorò all’ospedale di Avezzano e poi a quello dell’Aquila.",
   "fonti": [
    "ep-239262",
    "eco-deblasis",
    "capoluogo-deblasis",
    "abruzzo-deblasis",
-   "eunews-nuovi-2022"
+   "eunews-nuovi-2022",
+   "min-2017",
+   "min-2021",
+   "capo-deblasis-2",
+   "capo-deblasis-3"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il consiglio comunale",
+    "testo": [
+     "Nel giugno 2017 fu eletta in consiglio comunale all’Aquila, dove rimase fino al 2022. Presiedette la commissione che si occupa di politiche sociali, cultura e formazione. Nel dicembre 2019 annunciò che lasciava la guida: non riusciva a conciliarla con il lavoro."
+    ]
+   },
+   {
+    "titolo": "A Strasburgo",
+    "testo": [
+     "Si candidò alle europee nel 2019, prese oltre ventimila voti e fu la seconda dei non eletti. Entrò al Parlamento europeo nel novembre 2022, al posto di Andrea Caroppo.",
+     "Lavorò nella commissione per lo sviluppo, che si occupa dei Paesi più poveri. Seguì da supplente anche la sanità pubblica e la commissione speciale sul Covid-19. Dal novembre 2023 passò allo sviluppo regionale."
+    ]
+   }
+  ]
  },
  {
   "id": "covassi",
@@ -52657,19 +52956,43 @@
   "gruppo": "Fratelli d’Italia",
   "ruoli": [
    "Parlamento europeo",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Da assessora a Viterbo a vicepresidente del Parlamento europeo.",
-  "biografia": "A Viterbo fu assessora ai servizi sociali, alla famiglia e alle politiche europee. In precedenza aveva lavorato al Parlamento europeo. Ci tornò da deputata nel luglio 2024 e il 16 luglio, primo giorno della legislatura, fu eletta fra i quattordici vicepresidenti dell’assemblea con 314 voti. Lavora nella commissione per lo sviluppo regionale. Dal gennaio 2025 ha fatto parte anche della commissione speciale sulla crisi degli alloggi.",
+  "biografia": "Ha studiato marketing e comunicazione alla Iulm di Milano. Fece esperienza al Parlamento europeo e al consolato italiano di Los Angeles, poi lavorò sei anni al Senato.",
   "fonti": [
    "ep-257113",
    "viterbo-sberna",
-   "messaggero-sberna"
+   "messaggero-sberna",
+   "min-2013",
+   "dait-2018",
+   "dait-2022",
+   "mee-sberna",
+   "tre-sberna",
+   "civ-sberna",
+   "ont-sberna"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "A Viterbo",
+    "testo": [
+     "Entrò in consiglio comunale nel 2013. Dal luglio 2018 fu assessora ai servizi sociali, alla famiglia e alle politiche europee, fino alla caduta della giunta alla fine del 2021. Aveva proposto uno sportello del Comune dedicato all’Europa, che non fece in tempo a partire.",
+     "Tornò consigliera nel 2022. Si dimise nel settembre 2024, dopo l’elezione europea, per lasciare il posto a chi poteva seguire la città da vicino."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente a Strasburgo",
+    "testo": [
+     "Entrò al Parlamento europeo nel luglio 2024. Il 16 luglio, primo giorno della legislatura, fu eletta fra i quattordici vicepresidenti dell’assemblea con 314 voti.",
+     "Lavora nella commissione per lo sviluppo regionale. Dal gennaio 2025 ha fatto parte anche della commissione speciale sulla crisi degli alloggi. Da vicepresidente ha incontrato i rappresentanti delle Chiese europee."
+    ]
+   }
+  ]
  },
  {
   "id": "annunziata",
@@ -52937,17 +53260,44 @@
    "Consigliera comunale"
   ],
   "sintesi": "Sindaca di Monfalcone per due mandati, in Europa si occupa di trasporti.",
-  "biografia": "È originaria di Panzano, il quartiere operaio di Monfalcone cresciuto accanto al cantiere navale. Fu eletta sindaca della città nell’autunno 2016, al ballottaggio, e confermata nel giugno 2022 al primo turno. Nel 2024 fu eletta al Parlamento europeo e lasciò la guida del Comune. A Strasburgo lavora nella commissione per i trasporti e il turismo. Dall’aprile 2025 è di nuovo in consiglio comunale a Monfalcone.",
+  "biografia": "È originaria di Panzano, il quartiere operaio di Monfalcone cresciuto accanto al cantiere navale. Dopo gli studi di scienze politiche a Trieste fu dirigente nei Comuni di San Canzian d’Isonzo, Grado e Gorizia, dove si occupava di conti e bilanci.",
   "fonti": [
    "ep-257131",
    "tuttitalia-monfalcone",
    "tuttitalia-monfalcone-2",
-   "foglio-cisint"
+   "foglio-cisint",
+   "min-2011",
+   "min-2025",
+   "sus-cisint",
+   "gor-cisint-1",
+   "gor-cisint-2",
+   "tsc-cisint"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Sindaca di Monfalcone",
+    "testo": [
+     "Entrò in consiglio comunale nel 2011. Fu eletta sindaca nell’autunno 2016, al ballottaggio, e confermata nel giugno 2022 al primo turno.",
+     "Nel luglio 2024 fece il bilancio dei lavori pubblici: circa 130 opere in sette anni, 38 delle quali ancora aperte. C’erano marciapiedi, una pista ciclabile e la scuola Randaccio, resa più sicura in caso di terremoto."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Nel 2024 fu eletta al Parlamento europeo e lasciò la guida del Comune. Lavora nella commissione per i trasporti e il turismo ed è supplente in quella per la pesca. Nel dicembre 2026 ha annunciato che la commissione aveva accolto una sua proposta: più fondi per la pesca e l’acquacoltura nel bilancio europeo 2028–2034."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in Comune",
+    "testo": [
+     "Dall’aprile 2025 è ancora consigliera comunale a Monfalcone. Nel maggio 2026 il sindaco le ha affidato la parte strategica del bilancio."
+    ]
+   }
+  ]
  },
  {
   "id": "tramacere",
