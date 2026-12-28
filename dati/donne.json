@@ -51059,16 +51059,39 @@
    "Parlamento europeo"
   ],
   "sintesi": "Avvocata penalista, eletta in Europa a trent’anni, vi ha lavorato per dieci sulle libertà civili.",
-  "biografia": "Cresciuta a Cosenza, studiò Legge a Bologna e prese un dottorato in teoria e storia dei diritti umani a Firenze. Fu eletta al Parlamento europeo nel 2014, a trent’anni, e rieletta nel 2019. Per dieci anni lavorò nella commissione per le libertà civili, la giustizia e gli affari interni. Nel luglio 2016 diventò capo delegazione del Movimento 5 Stelle. Dal gennaio 2017 al 2019 fu vicepresidente della commissione giuridica.",
+  "biografia": "Cresciuta a Cosenza, studiò Legge a Bologna e prese un dottorato in teoria e storia dei diritti umani a Firenze. Fu eletta al Parlamento europeo nel 2014, a trent’anni, e rieletta nel 2019.",
   "fonti": [
    "ep-124833",
    "eunews-ferrara-1",
-   "eunews-ferrara-2"
+   "eunews-ferrara-2",
+   "e-fer1",
+   "e-fer2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Una legge europea sulle mafie",
+    "testo": [
+     "Nell’ottobre del 2016 il Parlamento approvò una relazione contro la criminalità organizzata di cui era relatrice, con 545 voti favorevoli. Chiedeva regole comuni per confiscare i beni ai clan e usarli a fini sociali. Le imprese legate alla mafia dovevano restare fuori dai fondi europei."
+    ]
+   },
+   {
+    "titolo": "Giustizia e asilo",
+    "testo": [
+     "Per dieci anni lavorò nella commissione per le libertà civili, la giustizia e gli affari interni. Dal gennaio del 2017 al 2019 fu vicepresidente di quella giuridica.",
+     "Nel 2017 seguì per il suo gruppo la riforma delle regole sull’asilo e votò contro: secondo lei il peso restava sui paesi di primo arrivo."
+    ]
+   },
+   {
+    "titolo": "La delegazione",
+    "testo": [
+     "Dal luglio del 2016 al gennaio del 2017 guidò in Europa gli eletti del Movimento 5 Stelle."
+    ]
+   }
+  ]
  },
  {
   "id": "damato",
@@ -51083,16 +51106,39 @@
    "Parlamento europeo"
   ],
   "sintesi": "Da Taranto a Strasburgo, seguì per dieci anni i fondi europei per le regioni.",
-  "biografia": "È laureata in Scienze motorie. Fu eletta al Parlamento europeo nel 2014, nella circoscrizione meridionale, e rieletta nel 2019. Per tutto il tempo lavorò nella commissione per lo sviluppo regionale, che segue i fondi destinati ai territori. Nel gennaio 2017 guidò la delegazione del Movimento 5 Stelle. Nel secondo mandato fu anche nella commissione per la pesca. Lasciò il movimento nel dicembre 2020 e passò al gruppo dei Verdi.",
+  "biografia": "È laureata in Scienze motorie. Fu eletta al Parlamento europeo nel 2014, nella circoscrizione meridionale, e rieletta nel 2019.",
   "fonti": [
    "ep-124835",
    "eunews-damato",
-   "verdi-damato"
+   "verdi-damato",
+   "e-dam1",
+   "e-dam2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I fondi per le regioni",
+    "testo": [
+     "Per tutto il tempo lavorò nella commissione per lo sviluppo regionale, che segue i fondi destinati ai territori. Nel secondo mandato fu anche in quella per la pesca."
+    ]
+   },
+   {
+    "titolo": "Taranto e l’acciaieria",
+    "testo": [
+     "Nel 2017 scrisse alla commissaria Margrethe Vestager per avere notizie sull’Ilva: gli aiuti di Stato, la vendita, le bonifiche.",
+     "Nel giugno del 2023 ospitò a Bruxelles tre giorni di incontri sul futuro della città. Chiese di usare presto i 796 milioni europei destinati a cambiarne l’economia."
+    ]
+   },
+   {
+    "titolo": "Dal Movimento ai Verdi",
+    "testo": [
+     "Nel gennaio del 2017 guidò la delegazione del Movimento 5 Stelle. Lo lasciò nel dicembre del 2020 e passò al gruppo dei Verdi."
+    ]
+   }
+  ]
  },
  {
   "id": "briano",
@@ -51225,7 +51271,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Architetta di Vasto, nel 2014 fu l’unica abruzzese eletta al Parlamento europeo.",
-  "biografia": "Nata in Svizzera, crebbe in Abruzzo e fece l’architetta a Vasto. Si candidò dopo le primarie in rete del Movimento 5 Stelle, vinte con 1.257 voti. Nel maggio 2014 fu eletta al Parlamento europeo, sola dalla sua regione. Per tutto il mandato lavorò in due commissioni: quella per i trasporti e il turismo e quella per i diritti della donna e l’uguaglianza di genere. Dall’ottobre 2018 fu indipendente.",
+  "biografia": "Nata in Svizzera, crebbe in Abruzzo e fece l’architetta a Vasto.",
   "fonti": [
    "ep-124842",
    "chieti-aiuto",
@@ -51234,7 +51280,22 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "L’elezione",
+    "testo": [
+     "Si candidò dopo le primarie in rete del Movimento 5 Stelle, vinte con 1.257 voti. Diceva che l’Abruzzo era in un limbo: non abbastanza povero per essere aiutato, troppo piccolo per essere considerato.",
+     "Nel maggio del 2014 fu eletta al Parlamento europeo, sola dalla sua regione, con oltre 36 mila preferenze."
+    ]
+   },
+   {
+    "titolo": "I trasporti e le donne",
+    "testo": [
+     "Per tutto il mandato lavorò in due commissioni: quella per i trasporti e il turismo e quella per i diritti della donna e l’uguaglianza di genere. Dall’ottobre del 2018 fu indipendente."
+    ]
+   }
+  ]
  },
  {
   "id": "moi",
@@ -51249,7 +51310,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Biologa sarda, in Europa lavorò sull’agricoltura e sul cibo da animali clonati.",
-  "biografia": "Laureata in Scienze biologiche a Cagliari, prese un dottorato in farmacologia al King’s College di Londra, con una ricerca su nuovi farmaci. Nel 2014 fu eletta al Parlamento europeo. Per cinque anni lavorò nella commissione per l’agricoltura e lo sviluppo rurale. Fu relatrice sulla proposta di direttiva che riguardava il cibo ottenuto da animali clonati. Dal gennaio 2019 fu indipendente. In Sardegna ha fondato un’associazione che si occupa di ambiente e di lavoro.",
+  "biografia": "Laureata in Scienze biologiche a Cagliari, prese un dottorato in farmacologia al King’s College di Londra, con una ricerca su nuovi farmaci.",
   "fonti": [
    "ep-124859",
    "ps-moi"
@@ -51257,7 +51318,27 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il cibo da animali clonati",
+    "testo": [
+     "Nel 2014 fu eletta al Parlamento europeo. Per cinque anni lavorò nella commissione per l’agricoltura e lo sviluppo rurale. Fu relatrice sulla proposta di direttiva che riguardava il cibo ottenuto da animali clonati: il Parlamento si pronunciò contro la vendita."
+    ]
+   },
+   {
+    "titolo": "In Colombia",
+    "testo": [
+     "Partecipò alla missione del Parlamento europeo che seguì le elezioni presidenziali nel paese."
+    ]
+   },
+   {
+    "titolo": "In Sardegna",
+    "testo": [
+     "Dal gennaio del 2019 fu indipendente. Nella sua isola ha fondato un’associazione che si occupa di ambiente e di lavoro."
+    ]
+   }
+  ]
  },
  {
   "id": "giuffrida-michela",
@@ -51521,16 +51602,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "Docente a Bari, in Europa si è impegnata per le persone con disabilità e con autismo.",
-  "biografia": "È professoressa ordinaria all’Università di Bari, dove insegna didattica e pedagogia speciale. Nel 2019 fu eletta al Parlamento europeo. Accolse nel suo ufficio tirocinanti con disabilità fisiche e mentali, prima fra i deputati della legislatura secondo il suo gruppo. Ha fondato la rete italiana “Generazione Aut”, che riunisce le famiglie di persone con autismo. Ha lavorato nelle commissioni per lo sviluppo regionale e per l’occupazione. Rieletta nel 2024, è anche in quella per i diritti della donna.",
+  "biografia": "È professoressa ordinaria all’Università di Bari, dove insegna didattica e pedagogia speciale. Ha scritto libri e articoli sulla disabilità.",
   "fonti": [
    "ep-197794",
    "ecr-gemma",
-   "eunews-gemma"
+   "eunews-gemma",
+   "e-gem1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Un ufficio aperto",
+    "testo": [
+     "Nel 2019 fu eletta al Parlamento europeo. Accolse nel suo ufficio tirocinanti con disabilità fisiche e mentali, prima fra i deputati della legislatura secondo il suo gruppo."
+    ]
+   },
+   {
+    "titolo": "L’autismo e lo sport",
+    "testo": [
+     "Ha fondato la rete italiana “Generazione Aut”, che riunisce le famiglie di persone con autismo. Nel maggio del 2025 aprì a Bruxelles la conferenza finale di un progetto europeo su autismo e attività sportiva. Ricordò gli ostacoli che restano: pochi programmi adatti, poco personale formato, costi alti per le famiglie."
+    ]
+   },
+   {
+    "titolo": "Le commissioni",
+    "testo": [
+     "Ha lavorato in quelle per lo sviluppo regionale e per l’occupazione. Eletta con il Movimento 5 Stelle, nel febbraio del 2023 entrò nel gruppo dei Conservatori e Riformisti. Rieletta nel 2024, è anche nella commissione per i diritti della donna."
+    ]
+   }
+  ]
  },
  {
   "id": "basso",
@@ -51545,7 +51647,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Avvocata a Bologna, in Europa seguì il mercato interno e i diritti dei consumatori.",
-  "biografia": "Veneta d’origine, ha lo studio legale a Bologna. Nel 2019 fu eletta al Parlamento europeo. Per cinque anni lavorò nella commissione per il mercato interno e la protezione dei consumatori. Dal settembre 2020 al marzo 2022 fece parte della commissione speciale sull’intelligenza artificiale. Seguì per il suo gruppo le norme sugli affitti brevi e quelle che proteggono i prodotti artigianali legati a un territorio, come le ceramiche di Faenza e i mosaici di Ravenna.",
+  "biografia": "Veneta d’origine, ha lo studio legale a Bologna. Nel 2019 fu eletta al Parlamento europeo.",
   "fonti": [
    "ep-197610",
    "carlino-basso",
@@ -51554,7 +51656,21 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Consumatori e nuove tecnologie",
+    "testo": [
+     "Per cinque anni lavorò nella commissione per il mercato interno e la protezione dei consumatori. Dal settembre del 2020 al marzo del 2022 fece parte della commissione speciale sull’intelligenza artificiale."
+    ]
+   },
+   {
+    "titolo": "Ceramiche e mosaici",
+    "testo": [
+     "Seguì per il suo gruppo le norme sugli affitti brevi e quelle che proteggono i prodotti artigianali legati a un territorio, come le ceramiche di Faenza e i mosaici di Ravenna."
+    ]
+   }
+  ]
  },
  {
   "id": "lizzi",
@@ -51662,16 +51778,35 @@
    "Parlamento europeo"
   ],
   "sintesi": "Sindacalista del commercio e del turismo, portò in Europa i temi del lavoro.",
-  "biografia": "Si laureò in Scienze politiche alla Luiss con una tesi sul dialogo sociale europeo. Lavorò per la Cisl nella federazione del commercio e del turismo, trattò contratti nazionali e aziendali e guidò il coordinamento delle donne. Dal 2010 al 2015 fu consigliera del Comitato economico e sociale europeo, poi entrò nell’ufficio del suo presidente. Nel 2019 fu eletta al Parlamento europeo. Nella commissione per l’occupazione si occupò di salario minimo, trasparenza delle paghe e diritti di chi lavora per le piattaforme digitali.",
+  "biografia": "Si laureò in Scienze politiche alla Luiss con una tesi sul dialogo sociale europeo. Fu tra le prime studentesse Erasmus, a Lovanio, in Belgio.",
   "fonti": [
    "ep-197792",
    "sito-rondinelli",
-   "ic-rondinelli"
+   "ic-rondinelli",
+   "e-ron1",
+   "e-ron2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Vent’anni di sindacato",
+    "testo": [
+     "Lavorò per la Cisl nella federazione del commercio e del turismo, trattò contratti nazionali e aziendali e guidò il coordinamento delle donne. Condusse anche il negoziato per un accordo europeo sul personale degli alberghi che si trasferisce da un paese all’altro.",
+     "Dal 2010 al 2015 fu consigliera del Comitato economico e sociale europeo, poi entrò nell’ufficio del suo presidente."
+    ]
+   },
+   {
+    "titolo": "Il salario minimo",
+    "testo": [
+     "Nel 2019 fu eletta al Parlamento europeo. Nella commissione per l’occupazione si occupò di salario minimo, trasparenza delle paghe e diritti di chi lavora per le piattaforme digitali.",
+     "Nel giugno del 2022, dopo l’accordo europeo sui salari minimi, ricordò i milioni di persone che lavorano e restano povere.",
+     "Eletta con il Movimento 5 Stelle, nel gennaio del 2023 entrò nel gruppo dei Socialisti e Democratici."
+    ]
+   }
+  ]
  },
  {
   "id": "vuolo",
@@ -51686,16 +51821,38 @@
    "Parlamento europeo"
   ],
   "sintesi": "Eletta nel Sud nel 2019, al Parlamento europeo si occupò di trasporti e turismo.",
-  "biografia": "È di Pagani, in provincia di Salerno. Nel maggio 2019 fu eletta al Parlamento europeo nella circoscrizione meridionale, con la Lega. Lavorò nella commissione per i trasporti e il turismo per quasi tutto il mandato. Nel 2021 passò a Forza Italia e al gruppo del Partito popolare europeo. Fece parte anche della commissione d’inchiesta su Pegasus e sugli altri programmi usati per spiare i telefoni. Nel 2024 si ricandidò. In seguito è tornata alla Lega.",
+  "biografia": "È di Pagani, in provincia di Salerno. Studiò da assistente sociale e si occupò della formazione politica dei giovani.",
   "fonti": [
    "ep-197798",
    "mattino-24-europee",
-   "agenda-vuolo"
+   "agenda-vuolo",
+   "e-vuo1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il fiume Sarno",
+    "testo": [
+     "Fu segretaria della commissione d’inchiesta sul Sarno, che attraversa la sua terra ed è fra i corsi d’acqua più inquinati."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Fu eletta nel maggio del 2019 nella circoscrizione meridionale, con la Lega. Come primo atto scrisse ai sindaci del Sud per invitarli a usare meglio i fondi europei. Lavorò nella commissione per i trasporti e il turismo per quasi tutto il mandato.",
+     "Fece parte anche della commissione d’inchiesta su Pegasus e sugli altri programmi usati per spiare i telefoni."
+    ]
+   },
+   {
+    "titolo": "I passaggi di partito",
+    "testo": [
+     "Nel 2021 passò a Forza Italia e al gruppo del Partito popolare europeo. Nel 2024 si ricandidò. In seguito è tornata alla Lega."
+    ]
+   }
+  ]
  },
  {
   "id": "tardino",
@@ -51710,7 +51867,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Avvocata di Licata, in Europa seguì le regole sui dati sanitari. Oggi guida i porti di Palermo.",
-  "biografia": "Avvocata cassazionista, prese a Palermo la laurea in Legge e un dottorato in diritto comparato. Nel 2018 si candidò a sindaca di Licata. L’anno dopo fu eletta al Parlamento europeo. Per tutto il mandato lavorò nella commissione per le libertà civili e la giustizia, dove coordinò il suo gruppo. Fu fra i relatori del regolamento sullo spazio europeo dei dati sanitari. Nell’agosto 2025 fu nominata commissaria dell’autorità portuale della Sicilia occidentale, che comprende Palermo e Trapani. Dal marzo 2026 ne è presidente.",
+  "biografia": "Avvocata cassazionista, prese a Palermo la laurea in Legge e un dottorato in diritto comparato. Nel 2018 si candidò a sindaca di Licata.",
   "fonti": [
    "ep-197806",
    "adsp-tardino",
@@ -51720,7 +51877,27 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I dati sanitari",
+    "testo": [
+     "L’anno dopo fu eletta al Parlamento europeo. Per tutto il mandato lavorò nella commissione per le libertà civili e la giustizia, dove coordinò il suo gruppo. Fu fra i relatori del regolamento sullo spazio europeo dei dati sanitari."
+    ]
+   },
+   {
+    "titolo": "Treni e porti",
+    "testo": [
+     "Fu anche nella commissione per i trasporti. Preparò una relazione sui treni passeggeri a lunga distanza fra un paese e l’altro e chiese di inserire i porti della Sicilia meridionale nella rete europea."
+    ]
+   },
+   {
+    "titolo": "L’autorità portuale",
+    "testo": [
+     "Nell’agosto del 2025 fu nominata commissaria di quella della Sicilia occidentale, che comprende Palermo e Trapani. Dal marzo del 2026 ne è presidente."
+    ]
+   }
+  ]
  },
  {
   "id": "donato",
