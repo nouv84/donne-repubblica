@@ -50038,7 +50038,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Eletta alle prime elezioni europee, si occupò dei conti della Comunità e di agricoltura.",
-  "biografia": "Entrò al Parlamento europeo con le prime elezioni dirette, nel luglio 1979, e vi rimase dieci anni. Cominciò dalla commissione per l’agricoltura. Dal 1982 al gennaio 1987 fu vicepresidente di quella per i bilanci, che esamina le spese della Comunità. Fu anche vicepresidente della delegazione per i rapporti con i paesi dell’America del Sud. Tornata in Italia, seguì l’agricoltura nel governo ombra del Pci. Nell’ottobre 1990, a un dibattito a Milano, disse che la qualità non sta solo nel prodotto finale, ma anche nel modo di produrre.",
+  "biografia": "Entrò al Parlamento europeo con le prime elezioni dirette, nel luglio del 1979, e vi rimase dieci anni.",
   "fonti": [
    "ep-1773",
    "un-90-agricoltura"
@@ -50046,7 +50046,21 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I conti della Comunità",
+    "testo": [
+     "Cominciò dalla commissione per l’agricoltura. Dal 1982 al gennaio del 1987 fu vicepresidente di quella per i bilanci, che esamina le spese della Comunità. Fu anche vicepresidente della delegazione per i rapporti con i paesi dell’America del Sud."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in Italia",
+    "testo": [
+     "Seguì l’agricoltura nel governo ombra del Pci. Nell’ottobre del 1990, a un dibattito a Milano, disse che la qualità non sta solo nel prodotto finale, ma anche nel modo di produrre."
+    ]
+   }
+  ]
  },
  {
   "id": "baduel-glorioso",
@@ -50062,14 +50076,41 @@
    "Parlamento europeo"
   ],
   "sintesi": "Sindacalista, guidò il Comitato economico e sociale europeo prima di entrare al Parlamento di Strasburgo.",
-  "biografia": "Si laureò in Legge a Perugia nel 1953, quando lavorava già all’ufficio studi e formazione della Cisl. Dal 1965 al 1978 fu responsabile delle relazioni internazionali del sindacato. Partecipò alla nascita della Confederazione europea dei sindacati e lavorò perché vi entrasse anche la Cgil. Dal 1970 sedette nel Comitato economico e sociale delle Comunità europee e ne fu presidente fra il 1978 e il 1979. Quell’anno fu eletta al Parlamento europeo, dove si occupò di lavoro e poi di commercio con l’estero. Scrisse da giornalista di sindacato e di Europa. Le sue carte sono agli Archivi storici dell’Unione europea.",
+  "biografia": "Si laureò in Legge a Perugia nel 1953, quando lavorava già all’ufficio studi e formazione della Cisl.",
   "fonti": [
    "ep-906",
-   "eui-baduel"
+   "eui-baduel",
+   "e-bad1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
-  "nota": "Nei registri del Parlamento europeo compare come Maria Fabrizia."
+  "nota": "Nei registri del Parlamento europeo compare come Maria Fabrizia.",
+  "capitoli": [
+   {
+    "titolo": "Il sindacato in Europa",
+    "testo": [
+     "Dal 1965 al 1978 fu responsabile delle relazioni internazionali della Cisl. Partecipò alla nascita della Confederazione europea dei sindacati e lavorò perché vi entrasse anche la Cgil."
+    ]
+   },
+   {
+    "titolo": "Prima donna presidente",
+    "testo": [
+     "Dal 1970 sedette nel Comitato economico e sociale delle Comunità europee, nel gruppo dei lavoratori. Nel 1978 fu la prima donna eletta a presiederlo e lo guidò fino all’anno dopo."
+    ]
+   },
+   {
+    "titolo": "Il Parlamento europeo",
+    "testo": [
+     "Vi entrò nel 1979 con il Pci e vi rimase cinque anni. Si occupò di lavoro e poi di commercio con l’estero."
+    ]
+   },
+   {
+    "titolo": "Gli scritti e le carte",
+    "testo": [
+     "Scrisse da giornalista di sindacato e di Europa. Fu tra i soci fondatori dell’Istituto affari internazionali. Nel 2003 firmò l’accordo per affidare le sue carte agli Archivi storici dell’Unione europea, a Firenze."
+    ]
+   }
+  ]
  },
  {
   "id": "napoletano",
@@ -50109,7 +50150,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Poliziotta, denunciò un’aggressione razzista. Lo stesso anno fu eletta al Parlamento europeo.",
-  "biografia": "Nacque in Somalia e nel 1980 si trasferì a Udine. Entrò in polizia e fu assegnata al servizio scorte. Nel 1989 denunciò un’aggressione razzista subita in servizio e disse che i colleghi di pattuglia non l’avevano difesa. Quell’anno il Pci la candidò alle europee: ebbe circa 76 mila preferenze. Al Parlamento europeo lavorò nella commissione giuridica e per i diritti dei cittadini, poi in quella per le libertà pubbliche e in quella per lo sviluppo. Dal 1991 fu con Rifondazione Comunista. Continuò a occuparsi di diritti civili anche dopo il mandato.",
+  "biografia": "Nacque in Somalia e nel 1980 si trasferì a Udine. Entrò in polizia e fu assegnata al servizio scorte.",
   "fonti": [
    "ep-1066",
    "fatto-valent",
@@ -50117,7 +50158,23 @@
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
-  "nota": "Per le date di nascita e di morte seguiamo il Parlamento europeo. I giornali diedero la notizia il 26 gennaio 2015 e la dicono nata nel 1962."
+  "nota": "Per le date di nascita e di morte seguiamo il Parlamento europeo. I giornali diedero la notizia il 26 gennaio 2015 e la dicono nata nel 1962.",
+  "capitoli": [
+   {
+    "titolo": "Il razzismo",
+    "testo": [
+     "Nel 1985 suo fratello Giacomo, sedicenne, fu ucciso a Udine da due studenti. I giornali parlarono di un delitto razzista.",
+     "Quattro anni più tardi denunciò un’aggressione razzista subita in servizio, sull’autostrada Catania–Palermo. Disse che i colleghi di pattuglia non l’avevano difesa."
+    ]
+   },
+   {
+    "titolo": "A Strasburgo",
+    "testo": [
+     "Quell’anno il Pci la candidò alle europee: ebbe circa 76 mila preferenze. Lavorò nella commissione giuridica e per i diritti dei cittadini, poi in quella per le libertà pubbliche e in quella per lo sviluppo. Dal 1991 fu con Rifondazione Comunista.",
+     "Continuò a occuparsi di diritti civili anche dopo il mandato."
+    ]
+   }
+  ]
  },
  {
   "id": "catasta",
@@ -50203,16 +50260,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "Imprenditrice, a ventisette anni fu eletta in Europa. Più tardi presiedette Poste Italiane.",
-  "biografia": "Laureata in Legge a Roma, entrò nell’impresa di costruzioni della famiglia e ne seguì gli investimenti all’estero. Nel 1994 fu eletta al Parlamento europeo. Lavorò nella commissione per la cultura e l’istruzione, poi in quella per la politica regionale. Dal 2010 al 2012 guidò la federazione europea dei costruttori. Fu consigliera di amministrazione della Rai e, dal maggio 2014 all’aprile 2017, presidente di Poste Italiane.",
+  "biografia": "A diciannove anni cominciò a lavorare nell’impresa di costruzioni della famiglia, all’ufficio del personale. Dopo la laurea in Legge, a Roma, vi creò l’ufficio legale e ne seguì gli investimenti all’estero.",
   "fonti": [
    "ep-2255",
    "post-todini",
-   "net-todini"
+   "net-todini",
+   "e-tod1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Fu eletta nel 1994. Lavorò nella commissione per la cultura e l’istruzione, poi in quella per la politica regionale."
+    ]
+   },
+   {
+    "titolo": "I costruttori europei",
+    "testo": [
+     "Finito il mandato, dal 1999 al 2005 fu presidente della Todini Costruzioni Generali. Dal 2010 al 2012 guidò la federazione europea del settore. Dal 2009 presiedette anche il Comitato Leonardo, che promuove i prodotti italiani all’estero."
+    ]
+   },
+   {
+    "titolo": "La Rai e le Poste",
+    "testo": [
+     "Fu consigliera di amministrazione della Rai dal luglio del 2012. Dal maggio del 2014 all’aprile del 2017 fu presidente di Poste Italiane."
+    ]
+   }
+  ]
  },
  {
   "id": "sartori-amalia",
@@ -50253,16 +50331,39 @@
    "Parlamento europeo"
   ],
   "sintesi": "Italiana eletta in Belgio, guidò per sette anni il gruppo dei Verdi al Parlamento europeo.",
-  "biografia": "Studiò Scienze politiche a Firenze e dal 1983 fu nel Movimento federalista europeo. Nel 1987 andò a Bruxelles come segretaria dei Giovani federalisti. Tre anni dopo cominciò a lavorare per il gruppo dei Verdi, accanto ad Adelaide Aglietta e Alex Langer. Nel 1999 fu eletta al Parlamento europeo in Belgio, nelle liste di Ecolo. Nel 2004 fu rieletta in Italia. Dal gennaio 2002 al 2009 presiedette il gruppo dei Verdi insieme a Daniel Cohn-Bendit. Fino al 2019 fu alla guida del Partito verde europeo. Dal 2010 lavora con un’associazione europea che promuove il risparmio di energia.",
+  "biografia": "Studiò Scienze politiche a Firenze e dal 1983 fu nel Movimento federalista europeo. Nel 1987 andò a Bruxelles come segretaria dei Giovani federalisti.",
   "fonti": [
    "ep-4254",
    "eui-frassoni",
-   "rm-frassoni"
+   "rm-frassoni",
+   "e-fra1",
+   "e-fra2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I Verdi",
+    "testo": [
+     "Tre anni dopo cominciò a lavorare per il loro gruppo, accanto ad Adelaide Aglietta e Alex Langer. Nel 1999 fu eletta al Parlamento europeo in Belgio, nelle liste di Ecolo. Nel 2004 fu rieletta in Italia.",
+     "Dal gennaio del 2002 al 2009 presiedette il gruppo insieme a Daniel Cohn-Bendit. Guidò poi per dieci anni il Partito verde europeo, fino al novembre del 2019."
+    ]
+   },
+   {
+    "titolo": "Osservatrice alle elezioni",
+    "testo": [
+     "Nel 2006 fu a capo di due missioni dell’Unione, in Bolivia e in Venezuela. Dal 2013 presiede un centro europeo che aiuta altri paesi a organizzare il voto."
+    ]
+   },
+   {
+    "titolo": "Il risparmio di energia",
+    "testo": [
+     "Dal 2010 lavora con un’associazione europea che lo promuove, di cui è presidente."
+    ]
+   }
+  ]
  },
  {
   "id": "morgantini",
@@ -50277,16 +50378,43 @@
    "Parlamento europeo"
   ],
   "sintesi": "Sindacalista e pacifista, fu vicepresidente del Parlamento europeo e lavorò per la Palestina.",
-  "biografia": "Figlia di un partigiano della valle dell’Ossola, a diciotto anni prese il treno per Bologna e cominciò a lavorare nel sindacato. A Milano fu la prima donna nella segreteria dei metalmeccanici. Nel 1980, dopo il terremoto, partì per Teora, in Irpinia, per una settimana: vi rimase un anno e aiutò a far nascere una cooperativa di donne. Fu fra le Donne in nero, il gruppo nato nel 1988 con israeliane e palestinesi. Al Parlamento europeo presiedette la delegazione per i rapporti con il Consiglio legislativo palestinese, poi la commissione per lo sviluppo. Fu vicepresidente dal gennaio 2007 al luglio 2009.",
+  "biografia": "Figlia di un partigiano della valle dell’Ossola, a diciotto anni prese il treno per Bologna e cominciò a lavorare nel sindacato.",
   "fonti": [
    "ep-4453",
    "pressenza-morgantini",
-   "peacewomen-morgantini"
+   "peacewomen-morgantini",
+   "e-mor1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Tra Inghilterra e Milano",
+    "testo": [
+     "Senza una laurea insegnò italiano in un college di Cambridge, poi studiò al Ruskin College di Oxford. A Milano fu la prima donna nella segreteria dei metalmeccanici."
+    ]
+   },
+   {
+    "titolo": "Un anno a Teora",
+    "testo": [
+     "Nel 1980, dopo il terremoto, partì per l’Irpinia per una settimana. Vi rimase un anno, in una roulotte, e aiutò a far nascere una cooperativa di donne."
+    ]
+   },
+   {
+    "titolo": "La pace",
+    "testo": [
+     "Fu fra le Donne in nero, il gruppo nato nel 1988 con israeliane e palestinesi. Nel 2002 ricevette il premio Colomba d’oro per la pace."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Vi entrò nel 1999. Presiedette la delegazione per i rapporti con il Consiglio legislativo palestinese, poi la commissione per lo sviluppo. Fu vicepresidente del Parlamento dal gennaio del 2007 al luglio del 2009."
+    ]
+   }
+  ]
  },
  {
   "id": "paciotti",
@@ -50301,16 +50429,38 @@
    "Parlamento europeo"
   ],
   "sintesi": "Magistrata, prima donna eletta al Csm, lavorò alla Carta dei diritti dell’Unione europea.",
-  "biografia": "Entrò in magistratura nel 1967, con il secondo concorso aperto alle donne, e fu a lungo giudice a Milano. Nel 1986 fu la prima donna eletta al Consiglio superiore della magistratura. Presiedette due volte l’Associazione nazionale magistrati, nel 1994–95 e nel 1997–98. Quando fu eletta al Parlamento europeo, nel 1999, si dimise dalla magistratura, anche se nessuna norma lo chiedeva. Fece parte della Convenzione che scrisse la Carta dei diritti fondamentali e di quella che preparò la Costituzione europea. Fino al gennaio 2018 fu presidente della Fondazione Basso.",
+  "biografia": "Lavorava nell’ufficio legale di una multinazionale, con uno stipendio doppio rispetto a quello di una magistrata agli inizi. Entrò in magistratura nel 1967, con il secondo concorso aperto alle donne, e fu a lungo giudice a Milano.",
   "fonti": [
    "ep-4415",
    "tre-paciotti",
-   "edd-paciotti"
+   "edd-paciotti",
+   "e-pac1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il Consiglio superiore",
+    "testo": [
+     "Nel 1986 fu la prima magistrata eletta al Csm. Si dimise in disaccordo con il presidente Cossiga, su chi dovesse decidere l’ordine del giorno del Consiglio.",
+     "Guidò due volte l’Associazione nazionale magistrati, nel 1994–95 e nel 1997–98: nessuna donna l’aveva fatto prima."
+    ]
+   },
+   {
+    "titolo": "La Carta dei diritti",
+    "testo": [
+     "Quando fu eletta al Parlamento europeo, nel 1999, lasciò la magistratura, anche se nessuna norma lo chiedeva. Fece parte della Convenzione che scrisse la Carta dei diritti fondamentali e di quella che preparò la Costituzione europea."
+    ]
+   },
+   {
+    "titolo": "La Fondazione Basso",
+    "testo": [
+     "Ne fu presidente fino al gennaio del 2018. Dal 2006 vi diresse un osservatorio che raccoglie leggi e sentenze europee sui diritti fondamentali."
+    ]
+   }
+  ]
  },
  {
   "id": "gruber",
@@ -50349,7 +50499,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Giurista del lavoro, guidò la commissione che scrisse il testo unico su maternità e paternità.",
-  "biografia": "Si laureò nel 1974 in Economia e commercio e insegnò diritto del lavoro all’Università di Verona fino al 2021. Dal 1995 al 2002 fu viceconsigliera nazionale di parità al ministero del Lavoro. Presiedette la commissione tecnica che preparò il testo unico su maternità, paternità e congedi, diventato decreto nel marzo 2001. Entrò al Parlamento europeo nel maggio 2006 e lavorò nella commissione per i problemi economici e monetari. Poi tornò a Verona, dove ha diretto il dipartimento di Scienze giuridiche ed è stata prorettrice. L’ateneo l’ha nominata professoressa emerita.",
+  "biografia": "Si laureò nel 1974 in Economia e commercio, con una tesi sullo Statuto dei lavoratori. Insegnò diritto del lavoro all’Università di Verona fino al 2021.",
   "fonti": [
    "ep-36395",
    "lde-gottardi",
@@ -50358,7 +50508,27 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il testo unico su maternità e paternità",
+    "testo": [
+     "Dal 1995 al 2002 fu viceconsigliera nazionale di parità al ministero del Lavoro. Fu poi consigliera giuridica della ministra Livia Turco e presiedette la commissione tecnica che preparò il testo unico su maternità, paternità e congedi. Diventò decreto nel marzo del 2001."
+    ]
+   },
+   {
+    "titolo": "A Bruxelles",
+    "testo": [
+     "Entrò al Parlamento europeo nel maggio del 2006 e lavorò nella commissione per i problemi economici e monetari, durante la crisi finanziaria. Fece parte anche di quelle per l’occupazione e per la parità di genere."
+    ]
+   },
+   {
+    "titolo": "Le paghe di donne e uomini",
+    "testo": [
+     "Tornata a Verona, ha diretto il dipartimento di Scienze giuridiche ed è stata prorettrice. Tra il 2014 e il 2016 coordinò una ricerca europea sulle differenze di retribuzione. L’ateneo l’ha nominata professoressa emerita."
+    ]
+   }
+  ]
  },
  {
   "id": "zanicchi",
@@ -50496,14 +50666,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "Farmacista, dopo la strage di via D’Amelio portò nelle scuole la memoria del fratello Paolo.",
-  "biografia": "Lavorava in farmacia a Palermo. Il 19 luglio 1992 la mafia uccise suo fratello Paolo, magistrato, e gli agenti della scorta. Da allora girò le scuole per parlare di legalità. Dal 1995 al 2005 fu vicepresidente di Libera e fu tra chi diede vita alla Carovana antimafie. Nel 2006 si candidò alla presidenza della Regione Siciliana e raccolse più di un milione di voti, senza vincere. Fu eletta al Parlamento europeo nel 2009, con quasi 230 mila preferenze. Lavorò nella commissione per le libertà civili e in quella speciale sulla criminalità organizzata. Dal 2015 presiedette il Centro studi Paolo Borsellino.",
+  "biografia": "Lavorava in farmacia a Palermo. Il 19 luglio 1992 la mafia uccise suo fratello Paolo, magistrato, e gli agenti della scorta.",
   "fonti": [
    "ep-96916",
    "agi-borsellino",
-   "sky-borsellino"
+   "sky-borsellino",
+   "e-bor1",
+   "e-bor2"
   ],
   "raccolta": "europa",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Nelle scuole",
+    "testo": [
+     "Da allora girò le scuole per parlare di legalità. Nel 1994 fu tra chi diede vita alla Carovana antimafie e dal 1995 al 2005 fu vicepresidente di Libera. Rimase ad abitare in via D’Amelio, il luogo della strage. Spiegò perché con una frase: “Io non gliela do vinta”."
+    ]
+   },
+   {
+    "titolo": "La candidatura in Sicilia",
+    "testo": [
+     "Nel 2006 si candidò alla presidenza della Regione e raccolse più di un milione di voti, senza vincere. Entrò all’Assemblea regionale. L’anno dopo fondò il movimento Un’altra Storia."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Fu eletta al Parlamento europeo nel 2009, con quasi 230 mila preferenze. Lavorò nella commissione per le libertà civili e, con Sonia Alfano, si impegnò perché nascesse quella speciale sulla criminalità organizzata. Ne fece parte dal 2012.",
+     "Aveva annunciato che avrebbe fatto un solo mandato. Tornò a lavorare con i ragazzi e dal 2015 presiedette il Centro studi Paolo Borsellino."
+    ]
+   }
+  ]
  },
  {
   "id": "balzani",
@@ -50544,16 +50737,32 @@
    "Parlamento europeo"
   ],
   "sintesi": "Presiedette la commissione del Parlamento europeo contro la criminalità organizzata.",
-  "biografia": "È figlia di Beppe Alfano, il giornalista ucciso da Cosa nostra nel 1993. Fu eletta al Parlamento europeo nel 2009. Fu relatrice del testo che chiedeva una commissione speciale sulle mafie, sostenuto anche da Rita Borsellino e Rosario Crocetta. La commissione nacque nel 2012 e lei ne fu presidente fino alla chiusura, l’anno dopo. Il lavoro finale chiedeva che il reato di associazione mafiosa valesse in tutta l’Unione e che fosse abolito il segreto bancario.",
+  "biografia": "È figlia di Beppe Alfano, il giornalista ucciso da Cosa nostra nel 1993. Fu eletta al Parlamento europeo nel 2009.",
   "fonti": [
    "ep-97086",
    "un-11-antimafia",
-   "esp-alfano"
+   "esp-alfano",
+   "e-alf1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Una commissione sulle mafie",
+    "testo": [
+     "Fu relatrice del testo che la chiedeva, sostenuto anche da Rita Borsellino e Rosario Crocetta. La commissione speciale nacque nel 2012 e lei ne fu presidente fino alla chiusura, l’anno dopo."
+    ]
+   },
+   {
+    "titolo": "Le richieste approvate",
+    "testo": [
+     "Il 23 ottobre 2013 il Parlamento votò il lavoro finale. Chiedeva che il reato di associazione mafiosa valesse in tutta l’Unione e che fosse abolito il segreto bancario. I beni confiscati dovevano tornare a scopi pubblici e sociali.",
+     "In un’intervista del gennaio 2014 insistette sulla prevenzione negli appalti pubblici, a cominciare dalle energie rinnovabili e dai rifiuti."
+    ]
+   }
+  ]
  },
  {
   "id": "barracciu",
@@ -50802,15 +51011,32 @@
    "Parlamento europeo"
   ],
   "sintesi": "Giornalista, fu tra chi fondò “la Repubblica”. A sessantotto anni entrò al Parlamento europeo.",
-  "biografia": "Era figlia di Altiero Spinelli e di Ursula Hirschmann, che si erano conosciuti al confino a Ventotene. Diventò giornalista a ventotto anni e cominciò al “Globo”. Nel 1976 partecipò alla nascita di “la Repubblica”. Scrisse poi per “La Stampa”, il “Corriere della Sera” e “Il Fatto Quotidiano”. Nel saggio “Ricordati che eri straniero” criticò le barriere europee contro chi emigra. Nel 2014 fu eletta al Parlamento europeo. L’anno dopo lasciò la lista e continuò da indipendente. Per tutto il mandato fu vicepresidente della commissione per gli affari costituzionali.",
+  "biografia": "Era figlia di Altiero Spinelli e di Ursula Hirschmann, che si erano conosciuti al confino a Ventotene.",
   "fonti": [
    "ep-124810",
    "qn-spinelli",
    "open-spinelli",
-   "eunews-spinelli"
+   "eunews-spinelli",
+   "e-spi1"
   ],
   "raccolta": "europa",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il giornalismo",
+    "testo": [
+     "Diventò giornalista a ventotto anni e cominciò al “Globo”. Nel 1976 partecipò alla nascita di “la Repubblica”. Negli anni Ottanta fu corrispondente da Parigi, prima per il “Corriere della Sera” e poi per “La Stampa”. Dal 2016 scrisse per “Il Fatto Quotidiano”.",
+     "Nel saggio “Ricordati che eri straniero” criticò le barriere europee contro chi emigra."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Nel 2014 fu eletta con la lista L’Altra Europa con Tsipras. L’anno dopo la lasciò e continuò da indipendente. Per tutto il mandato fu vicepresidente della commissione per gli affari costituzionali.",
+     "Nel luglio del 2016 si discuteva una relazione sul futuro dell’Unione. Chiese almeno due mesi in più per gli emendamenti: senza confronto, sostenne, i cittadini restavano fuori."
+    ]
+   }
+  ]
  },
  {
   "id": "agea",
@@ -50947,17 +51173,38 @@
    "Parlamento europeo"
   ],
   "sintesi": "Studiosa di Gramsci e del femminismo, fu candidata alla presidenza del Parlamento europeo.",
-  "biografia": "Prese un dottorato in Italianistica a Bari e, durante il mandato europeo, un secondo a Napoli: la tesi raccontava le femministe nel Pci fra il 1970 e il 1991. Coordinò a Roma Tre un gruppo che lavorava all’edizione digitale delle opere di Gramsci. Eletta al Parlamento europeo nel 2014, seguì per cinque anni il commercio internazionale. Nel dicembre 2016 il suo gruppo, la Sinistra unitaria europea, la candidò alla presidenza del Parlamento. Dopo il mandato ha insegnato in una scuola superiore di Roma.",
+  "biografia": "Prese un dottorato in Italianistica a Bari e coordinò a Roma Tre un gruppo che lavorava all’edizione digitale delle opere di Gramsci.",
   "fonti": [
    "ep-125193",
    "eunews-forenza",
    "igs-forenza",
-   "master-forenza"
+   "master-forenza",
+   "e-for1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il commercio e i diritti",
+    "testo": [
+     "Eletta al Parlamento europeo nel 2014, seguì per cinque anni il commercio internazionale. Fu relatrice di un testo approvato nel luglio del 2016. Chiedeva che gli accordi dell’Unione contenessero regole vincolanti su diritti umani, lavoro e ambiente."
+    ]
+   },
+   {
+    "titolo": "Candidata alla presidenza",
+    "testo": [
+     "Nel dicembre dello stesso anno il suo gruppo, la Sinistra unitaria europea, la propose per guidare il Parlamento. Si presentò come “una femminista del sud”."
+    ]
+   },
+   {
+    "titolo": "Le donne nel Pci",
+    "testo": [
+     "Durante il mandato prese un secondo dottorato, a Napoli: la tesi raccontava le femministe nel partito fra il 1970 e il 1991. In seguito ha insegnato in una scuola superiore di Roma."
+    ]
+   }
+  ]
  },
  {
   "id": "baldassarre",
