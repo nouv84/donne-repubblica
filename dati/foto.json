@@ -8225,5 +8225,65 @@
   "pagina": "https://commons.wikimedia.org/wiki/File:Grazia_Zuffa.jpg",
   "l": 120,
   "a": 160
+ },
+ "armato": {
+  "autore": "Comune di Napoli",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.napoli.it/persona_pubblica/teresa-armato/",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 420,
+  "a": 525
+ },
+ "beghin": {
+  "autore": "Comune di Genova",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.genova.it/amministrazione/politici/tiziana-beghin",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 336,
+  "a": 420
+ },
+ "bisinella": {
+  "autore": "Comune di Verona",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.verona.it/Amministrazione/Politici/Bisinella-Patrizia",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 400,
+  "a": 500
+ },
+ "boscaini": {
+  "autore": "Comune di Bussolengo",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.bussolengo.vr.it/it/persone/boscaini-maria-paola",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 176,
+  "a": 220
+ },
+ "larese-filon": {
+  "autore": "Comune di Auronzo di Cadore",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.auronzo.bl.it/it/persone/larese-filon-daniela",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 420,
+  "a": 525
+ },
+ "maffioli": {
+  "autore": "Comune di Busto Arsizio",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.comune.bustoarsizio.va.it/it/persone/maffioli-manuela",
+  "da": "sito del Comune",
+  "modifica": "ritagliata",
+  "l": 420,
+  "a": 525
  }
 }
