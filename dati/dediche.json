@@ -6568,5 +6568,52 @@
   "comune": "Narni",
   "regione": "Umbria",
   "fonte": "ee-tedesco-tato-giglia"
+ },
+ {
+  "donna": "colombini",
+  "cosa": "Casa di Leda, per madri detenute con i figli",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2017",
+  "fonte": "edd-colombini"
+ },
+ {
+  "donna": "menapace",
+  "cosa": "Albero sulla Collina dei Saggi",
+  "comune": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "anno": "2021",
+  "fonte": "bgs-menapace"
+ },
+ {
+  "donna": "menapace",
+  "cosa": "Premi della Provincia per studi sulle pari opportunità",
+  "comune": "Bolzano",
+  "regione": "Trentino-Alto Adige",
+  "anno": "2024",
+  "fonte": "ansa-menapace"
+ },
+ {
+  "donna": "guidetti-serra",
+  "cosa": "Biblioteca civica",
+  "comune": "Torino",
+  "regione": "Piemonte",
+  "fonte": "bct-guidetti"
+ },
+ {
+  "donna": "bernetic",
+  "cosa": "Giardino di via Montecchi",
+  "comune": "Trieste",
+  "regione": "Friuli-Venezia Giulia",
+  "anno": "2015",
+  "fonte": "tsp-bernetic"
+ },
+ {
+  "donna": "gessi",
+  "cosa": "Camera del lavoro",
+  "comune": "Argenta",
+  "regione": "Emilia-Romagna",
+  "anno": "2023",
+  "fonte": "est-gessi"
  }
 ]

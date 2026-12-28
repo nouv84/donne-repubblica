@@ -4452,14 +4452,30 @@
    "Resistenza"
   ],
   "sintesi": "Curò con altre due donne il primo numero clandestino di “Noi Donne”.",
-  "biografia": "Durante la Resistenza militò nel Partito d’Azione; aveva studiato Filosofia. Nel giugno del 1944 fu responsabile del primo numero clandestino di “Noi Donne”, il giornale dei Gruppi di difesa della donna, insieme alla comunista Giovanna Barcellona e alla socialista Claudia Maffioli. Dopo la guerra passò al Partito comunista e diresse il sindacato dei tessili di Milano. Da deputata firmò con Teresa Noce le proposte sulla tutela delle madri e sulla parità di salario. Morì a quarantasei anni.",
+  "biografia": "Milanese, laureata in Filosofia, durante la Resistenza militò nel Partito d’Azione. Passò poi al Partito Comunista, al sindacato e alla Camera.",
   "fonti": [
    "ee-martini-fanoli-gina",
-   "cam-atti-martini-fanoli"
+   "cam-atti-martini-fanoli",
+   "anpi-gdd"
   ],
   "camera": "https://storia.camera.it/deputato/gina-martini-fanoli-19190206",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "“Noi Donne”",
+    "testo": [
+     "Nel giugno del 1944 uscì a Milano, ciclostilato, il primo numero clandestino di “Noi Donne”, il giornale dei Gruppi di difesa della donna. Lo dirigevano in tre, di partiti diversi: con lei, detta Ginetta, la comunista Giovanna Barcellona e la socialista Claudia Maffioli.",
+     "Nei mesi successivi il giornale ebbe edizioni in Liguria, Piemonte, Toscana ed Emilia, e servì a preparare scioperi e manifestazioni."
+    ]
+   },
+   {
+    "titolo": "Le tessili e la Camera",
+    "testo": [
+     "Dopo la guerra diresse il sindacato dei tessili di Milano. Da deputata, dal 1948 al 1953, firmò con Teresa Noce le proposte sulla tutela delle madri e sulla parità di salario. Morì a quarantasei anni."
+    ]
+   }
+  ]
  },
  {
   "id": "floreanini",
@@ -4732,19 +4748,46 @@
   "ruoli": [
    "Prima legislatura (1948–1953)",
    "Deputata",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale",
+   "Consigliera regionale",
+   "Assessora"
   ],
   "sintesi": "Figlia di mezzadri, passò dalla staffetta alla Camera e poi alla Regione Toscana.",
-  "biografia": "I suoi erano mezzadri. Fu staffetta partigiana dopo l’8 settembre 1943. Nel 1946 entrò nel Consiglio comunale di Siena e ci rimase fino al 1959. Alla Camera arrivò a venticinque anni: come professione risulta “agricoltore”, al maschile. Nel 1952 firmò una proposta per dare la pensione anche ai mezzadri. Diresse l’Unione Donne Italiane della provincia. Fece parte del primo Consiglio regionale della Toscana, eletto nel 1970. Nel 2005 raccontò sulla rivista dell’Anpi un incontro sulle donne di Siena nella Resistenza: duecento persone in sala, centottanta erano donne.",
+  "biografia": "Figlia di mezzadri di Sovicille, fu staffetta partigiana dopo l’8 settembre 1943. Sedette poi nel Comune di Siena, alla Camera e nel primo Consiglio regionale della Toscana.",
   "nota": "La data di morte viene da “Elette ed eletti”: la pagina della Camera non la riporta.",
   "fonti": [
    "ee-coppi-ilia",
    "anpi-coppi",
-   "cam-atti-coppi"
+   "cam-atti-coppi",
+   "udi-coppi",
+   "gon-coppi"
   ],
   "camera": "https://storia.camera.it/deputato/ilia-coppi-19220906",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Siena",
+    "testo": [
+     "Nel 1946 entrò nel Consiglio comunale e ci rimase fino al 1959. Vi tornò nel 1965, e fu anche assessora. Diresse l’Unione Donne Italiane della provincia."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Arrivò a Montecitorio a venticinque anni. Come professione risulta “agricoltore”, al maschile. Un mese dopo l’inizio dei lavori firmò con Teresa Noce la proposta per la tutela della maternità.",
+     "Nel 1952 firmò quella per dare anche ai mezzadri la pensione di invalidità e vecchiaia."
+    ]
+   },
+   {
+    "titolo": "La Regione e la memoria",
+    "testo": [
+     "Fu consigliera regionale dal 1970 al 1975 e presiedette il Comitato regionale di controllo.",
+     "Nel 2005 raccontò sulla rivista dell’Anpi un incontro sulle donne di Siena nella Resistenza: duecento persone in sala, centottanta erano donne."
+    ]
+   }
+  ]
  },
  {
   "id": "chini-coccoli",
@@ -6415,18 +6458,51 @@
   "ruoli": [
    "Quarta legislatura (1963–1968)",
    "Deputata",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Sarta triestina di famiglia slovena, fu condannata dal Tribunale speciale a sedici anni.",
-  "biografia": "Nella clandestinità si chiamò “Tatiana”, Anna Ferri e “Maria”. Arrestata la prima volta nel 1927, riparò in Francia nel 1932 e fece la spola con l’Italia per tenere in piedi il partito. Nel 1939 la presero a Genova e la torturarono; la condanna arrivò nel 1940. Libera dopo la caduta del fascismo, fu arrestata ancora a Trieste e fatta fuggire dai compagni. In Slovenia organizzò le unità partigiane italiane, con il grado di tenente. Da deputata, nel 1965, firmò per prima una proposta per l’Ente autonomo del porto di Trieste, confluita nella legge che lo istituì. Sedette nel Consiglio comunale di Trieste dal 1955 al 1964 e diresse “Delo”, il giornale del partito in lingua slovena.",
+  "biografia": "Triestina di famiglia slovena, cresciuta nel rione operaio di San Giacomo, fece la sarta e la balia. Fu la prima deputata di lingua slovena nel Parlamento della Repubblica.",
   "nota": "Il cognome si trova scritto anche Bernetič, alla slovena. Usiamo la forma registrata dalla Camera.",
   "fonti": [
    "ee-bernetic-maria",
-   "cam-atti-bernetic"
+   "cam-atti-bernetic",
+   "diz-bernetic",
+   "aned-bernetic",
+   "tsp-bernetic"
   ],
   "camera": "https://storia.camera.it/deputato/maria-bernetic-19020314",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tanti nomi",
+    "testo": [
+     "Nella clandestinità si chiamò “Tatiana”, Anna Ferri e “Maria”. Fu arrestata nel 1927 e condannata a due anni, poi di nuovo nel 1931. L’anno seguente riparò in Francia.",
+     "Lì collaborò a “Noi Donne”, che si stampava a Parigi, e nel 1936 rappresentò le italiane alla Conferenza per la pace di Bruxelles. Intanto faceva la spola con l’Italia per tenere in piedi il partito."
+    ]
+   },
+   {
+    "titolo": "Sedici anni di carcere",
+    "testo": [
+     "Nel 1939 la presero a Genova e la torturarono; il Tribunale speciale la condannò l’anno dopo. Uscì con la caduta del fascismo.",
+     "Tornata a Trieste, fu arrestata ancora una volta e fatta fuggire dai compagni. In Slovenia organizzò le unità partigiane italiane, con il grado di tenente. Rientrò in città il 1º maggio 1945."
+    ]
+   },
+   {
+    "titolo": "Trieste",
+    "testo": [
+     "Fu tra le fondatrici dell’Unione delle donne antifasciste italiane e slave. Sedette nel Consiglio comunale dal 1955 al 1964 e diresse “Delo”, il giornale del partito in lingua slovena."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Da deputata, nel 1965, fu la prima firmataria di una proposta per l’Ente autonomo del porto di Trieste, confluita nella legge che lo istituì. Nel 1991 ebbe la Croce di guerra al merito.",
+     "Dal 2015 un giardino di San Giacomo porta il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "boffardi",
@@ -6801,14 +6877,49 @@
    "Resistenza"
   ],
   "sintesi": "Nell’aprile del 1945 portava, incinta, l’ordine dell’insurrezione.",
-  "biografia": "Figlia di un calzolaio socialista fuggito in Francia, a quindici anni era operaia tessile a Lione. Internata a Rieucros, chiese il rimpatrio su indicazione del partito e fu arrestata appena passato il confine. Dal 1943 lavorò a Milano per il comando delle Brigate Garibaldi. Arrivò in città con l’ordine d’insurrezione il 25 aprile e seppe che il suo compagno, Raffaele Pieragostini, era stato fucilato due giorni prima. Fu segretaria nazionale dei tessili dal 1958 al 1969. Rimase alla Camera per tre legislature.",
+  "biografia": "Figlia di un calzolaio socialista di Fiesole, crebbe in Francia, dove la famiglia si era rifugiata nel 1923. Fu operaia, partigiana, sindacalista e deputata per tre legislature.",
   "nota": "Il portale della Camera non riporta la data della morte, che prendiamo da “Elette ed eletti”.",
   "fonti": [
-   "ee-fibbi-giulietta-lina"
+   "ee-fibbi-giulietta-lina",
+   "coll-fibbi",
+   "fdv-fibbi",
+   "ps-fibbi"
   ],
   "camera": "https://storia.camera.it/deputato/giulietta-fibbi-19200804",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lione e Rieucros",
+    "testo": [
+     "A quindici anni lavorava in una fabbrica tessile di Lione, a diciassette guidava le ragazze comuniste del Rodano. Quando scoppiò la guerra fu internata nel campo di Rieucros, con Teresa Noce e Baldina Di Vittorio.",
+     "Nel 1941 chiese il rimpatrio, su indicazione del partito. L’arrestarono appena passato il confine, a Ventimiglia, e fece sei mesi di carcere a Firenze."
+    ]
+   },
+   {
+    "titolo": "Milano",
+    "testo": [
+     "Dopo la caduta del fascismo lavorò per il comando delle Brigate Garibaldi. Alla fine del 1943, con Giovanna Barcellona, Ada Gobetti, Lina Merlin e Rina Picolato, diede forma ai Gruppi di difesa della donna.",
+     "Nell’aprile del 1945 portava, incinta, l’ordine d’insurrezione. Arrivò in città il 25 e seppe che il suo compagno, Raffaele Pieragostini, era stato fucilato due giorni prima."
+    ]
+   },
+   {
+    "titolo": "Il sindacato dei tessili",
+    "testo": [
+     "Nel dopoguerra passò un anno a Parigi, alla segreteria della Federazione internazionale delle donne. Dal 1958 al 1969 fu segretaria nazionale dei tessili della Cgil."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu deputata dal 1963 al 1976. Portano anche la sua firma la proposta sui licenziamenti individuali, diventata legge, e quella del 1965 per migliorare la tutela delle lavoratrici madri. Morì a Roma a novantasette anni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Secondo me i Gdd hanno rappresentato una delle colonne della Resistenza.",
+   "dove": "sui Gruppi di difesa della donna, novembre 2003"
+  }
  },
  {
   "id": "gessi",
@@ -6827,13 +6938,44 @@
    "Resistenza"
   ],
   "sintesi": "Mondina e operaia, in Parlamento lavorò alla legge per le madri lavoratrici.",
-  "biografia": "Cominciò a lavorare da ragazzina, nelle risaie e poi in fabbrica. Fu partigiana combattente nell’Argentano e a Bologna. Dal 1953 al 1961 seguì le donne della Federbraccianti in tutta Italia: le mondine al Nord, le raccoglitrici di olive e arance al Sud. Nei due mandati alla Camera si impegnò per riscrivere la legge del 1950 sulle lavoratrici madri e per averne una sugli asili nido. Entrambe furono approvate nel dicembre del 1971. Negli anni Ottanta presiedette i partigiani di Ferrara.",
+  "biografia": "Mondina e operaia di Argenta, non aveva titoli di studio. Fu partigiana, dirigente delle braccianti e deputata, e tornò infine a occuparsi della sua terra.",
   "fonti": [
-   "ee-gessi-nives"
+   "ee-gessi-nives",
+   "alt-gessi",
+   "est-gessi",
+   "ps-fibbi"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
-  "camera": "https://storia.camera.it/deputato/nives-gessi-19231223"
+  "camera": "https://storia.camera.it/deputato/nives-gessi-19231223",
+  "capitoli": [
+   {
+    "titolo": "Le risaie e la Resistenza",
+    "testo": [
+     "Cominciò a lavorare da ragazzina, nelle risaie e poi in fabbrica. Fu staffetta nell’Argentano, poi partigiana combattente nella 28ª Brigata Garibaldi e nei Gap, a Bologna."
+    ]
+   },
+   {
+    "titolo": "Mondine e raccoglitrici",
+    "testo": [
+     "Dal 1953 al 1961 seguì le donne della Federbraccianti in tutta Italia: le mondine al Nord, le raccoglitrici di olive e arance al Sud. Nel 1962 guidò il sindacato dei braccianti di Ferrara."
+    ]
+   },
+   {
+    "titolo": "Le madri e i nidi",
+    "testo": [
+     "Fu deputata dal 1963 al 1972. Nell’ottobre del 1965 fu la prima firmataria della proposta per riscrivere la legge del 1950 sulle lavoratrici madri. Si batté anche per una legge sugli asili nido: entrambe furono approvate nel dicembre del 1971.",
+     "Lavorò alla riforma del diritto di famiglia, pensando soprattutto alle donne delle famiglie contadine."
+    ]
+   },
+   {
+    "titolo": "Il ritorno a Ferrara",
+    "testo": [
+     "Presiedette l’Alleanza dei contadini e fu commissaria del Consorzio di bonifica. Negli anni Ottanta fu presidente dei partigiani della provincia.",
+     "La Camera del lavoro di Argenta, ricostruita dopo un incendio, porta dal 2023 il suo nome."
+    ]
+   }
+  ]
  },
  {
   "id": "giugni-lattari",
@@ -7395,19 +7537,51 @@
   "ruoli": [
    "Quarta legislatura (1963–1968)",
    "Deputata",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Fra le fondatrici del “manifesto”, raccontò la sua vita in “La ragazza del secolo scorso”.",
-  "biografia": "Allieva del filosofo Antonio Banfi, entrò nella Resistenza a Milano con il nome di “Miranda”. Dal 1951 al 1963 diresse la Casa della Cultura della città. Eletta deputata, fu chiamata a Roma a guidare la commissione culturale del partito. Nel 1968 criticò l’invasione della Cecoslovacchia. L’anno dopo fondò con altri la rivista “il manifesto”, e per questo fu radiata dal partito. La rivista diventò quotidiano nel 1971 e lei ne fu più volte direttrice. Lo lasciò nel 2012.",
+  "biografia": "Istriana di Pola, crebbe fra Venezia e Milano. Fu organizzatrice di cultura, deputata, giornalista e scrittrice.",
   "nota": "Alla sua nascita Pola era italiana; oggi è in Croazia. Morì a Roma nella notte fra il 19 e il 20 settembre 2020.",
   "fonti": [
    "ee-rossanda-rossana",
    "treccani-rossanda",
-   "int-rossanda"
+   "int-rossanda",
+   "asfi-rossanda",
+   "cdc-rossanda",
+   "ps-rossanda"
   ],
   "camera": "https://storia.camera.it/deputato/rossana-rossanda-19240423",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Allieva di Banfi",
+    "testo": [
+     "Studiò Lettere alla Statale di Milano con il filosofo Antonio Banfi. Attraverso di lui entrò nella Resistenza, con il nome di “Miranda”. Si laureò nel 1946 e trovò lavoro all’Enciclopedia Hoepli."
+    ]
+   },
+   {
+    "titolo": "Uno scantinato in via Borgogna",
+    "testo": [
+     "Aveva ventisette anni quando, nel 1951, le affidarono la Casa della Cultura: uno scantinato con i topi. In dodici anni ne fece uno dei luoghi più autorevoli della città. Vi si proiettavano anche film censurati.",
+     "Nel 1960 le lezioni sul fascismo ebbero tanto pubblico che si dovette ricorrere al Teatro Lirico. In quegli anni sedette anche nel Consiglio comunale."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1963 e chiamata a Roma a guidare la commissione culturale del partito, fino al 1965. Appena eletta chiese un’inchiesta parlamentare sulla ricerca nella fisica nucleare. Nel 1964 propose di istituire università statali in Calabria e in Abruzzo."
+    ]
+   },
+   {
+    "titolo": "“Il manifesto”",
+    "testo": [
+     "Nel 1968 criticò l’invasione della Cecoslovacchia. Nel giugno del 1969 uscì “il manifesto”, la rivista che dirigeva con Lucio Magri, e a novembre il partito la radiò insieme agli altri fondatori.",
+     "Dal 1971 la rivista fu un quotidiano, di cui fu più volte direttrice e che lasciò nel 2012. Nel 2005 raccontò la prima parte della sua vita in “La ragazza del secolo scorso”. Le sue carte sono all’Archivio di Stato di Firenze."
+    ]
+   }
+  ]
  },
  {
   "id": "sbriziolo",
@@ -8952,19 +9126,47 @@
    "Settima legislatura (1976–1979)",
    "Ottava legislatura (1979–1983)",
    "Nona legislatura (1983–1987)",
-   "Deputata"
+   "Deputata",
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Nel 1978 intervenne sulla “causa d’onore”, che riduceva la pena a chi uccideva.",
-  "biografia": "Marchigiana, insegnante, era consigliera provinciale a Modena quando entrò alla Camera. Sedette sempre nella Commissione Giustizia. Erano gli anni della riforma del codice sui delitti d’onore e delle leggi contro il terrorismo. Intervenne 124 volte in aula e in commissione. Nel dicembre del 1978 prese la parola sulla “causa d’onore”, che riduceva la pena a chi uccideva, e nel 1984 sulle norme contro la violenza sessuale. Era sua la proposta di riformare il corpo degli agenti di custodia, discussa nel 1986.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e sulle liste dei candidati pubblicate dal giornale del partito.",
+  "biografia": "Marchigiana, laureata in Filosofia a Bologna, insegnò e amministrò due territori prima di arrivare alla Camera. Sedette sempre nella Commissione Giustizia.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "un-76b",
    "un-79b",
-   "dib-granati-caruso"
+   "dib-granati-caruso",
+   "cdd-granati",
+   "san-granati",
+   "ps-granati"
   ],
   "camera": "https://storia.camera.it/deputato/maria-teresa-granati-19370930",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Potenza Picena e Modena",
+    "testo": [
+     "Nella sua famiglia tre generazioni sedettero nel Consiglio comunale di Potenza Picena. Lei vi entrò nel 1964, prima donna eletta. Due anni più tardi si trasferì a Modena, dove fece l’insegnante.",
+     "Lì diventò consigliera provinciale e poi assessora: nel 1974 e nel 1975 si occupava di sport."
+    ]
+   },
+   {
+    "titolo": "In Commissione Giustizia",
+    "testo": [
+     "Fu deputata dal 1976 al 1987, negli anni delle leggi contro il terrorismo e della riforma del codice sui delitti d’onore. Nel dicembre del 1978 prese la parola sulla “causa d’onore”, che riduceva la pena a chi uccideva.",
+     "Firmò nel 1977 e nel 1979 le proposte per la tutela della libertà sessuale presentate da Angela Bottari. Intervenne sullo stesso tema nel 1984.",
+     "Era sua la proposta di riformare il corpo degli agenti di custodia, discussa nel 1986."
+    ]
+   },
+   {
+    "titolo": "Le sue carte",
+    "testo": [
+     "A Modena il Centro documentazione donna conserva il suo archivio: atti parlamentari, articoli e appunti su maternità, infanzia e giustizia."
+    ]
+   }
+  ]
  },
  {
   "id": "gravina",
@@ -9178,18 +9380,54 @@
   "ruoli": [
    "Settima legislatura (1976–1979)",
    "Senatrice",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Figlia di pittori, da ragazza lanciava volantini nella Roma occupata.",
-  "biografia": "I genitori erano Mario Mafai e Antonietta Raphaël, che era ebrea: nel 1938 lei e le sorelle dovettero lasciare la scuola pubblica. A Roma distribuì l’“Unità” clandestina e fece piovere volantini dal loggione di un teatro. Nel 1952 andò a vivere in Sicilia. Al Senato fu segretaria della presidenza e, nel gennaio del 1977, prima firmataria di una proposta sulle cure ai bambini e ai ragazzi con disabilità. Dal 1963, ricordava il testo, se ne discuteva senza arrivare a una legge. Dal 1980 guidò il gruppo comunista nel Consiglio comunale di Palermo, negli anni dei delitti di mafia. Fu tra le fondatrici della rivista “Mezzocielo”.",
+  "biografia": "Seconda delle tre figlie di due artisti, Mario Mafai e Antonietta Raphaël, crebbe fra Roma e Genova. La sua vita politica si svolse soprattutto in Sicilia.",
   "fonti": [
    "senato-6809",
    "edd-mafai",
    "ars-siciliane",
-   "sen7-485"
+   "sen7-485",
+   "gds-mafai",
+   "ibl-mafai"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Fuori dalla scuola",
+    "testo": [
+     "La madre era ebrea. Nel 1938, con le leggi razziali, Simona, Miriam e Giulia dovettero lasciare la scuola pubblica. La famiglia si spostò a Genova, dove nessuno conosceva le loro origini e poterono tornare in classe.",
+     "Un giorno lanciarono delle sigarette fra i piedi dei prigionieri russi che passavano sotto casa, scortati dai tedeschi."
+    ]
+   },
+   {
+    "titolo": "Roma occupata",
+    "testo": [
+     "Tornata a Roma dopo il 25 luglio 1943, distribuiva l’“Unità” clandestina. Dal loggione di un teatro fece piovere volantini. Poi il partito la prese come dattilografa: batteva a macchina i “Quaderni” di Gramsci."
+    ]
+   },
+   {
+    "titolo": "In Sicilia e al Senato",
+    "testo": [
+     "Nel 1952 andò a vivere in Sicilia, prima a Messina e poi a Palermo. Fu eletta al Senato nel 1976 e fece la segretaria della presidenza.",
+     "Nel gennaio del 1977 fu la prima firmataria di una proposta sulle cure ai bambini e ai ragazzi con disabilità. Dal 1963, ricordava il testo, se ne discuteva senza arrivare a una legge."
+    ]
+   },
+   {
+    "titolo": "Palermo",
+    "testo": [
+     "Dal 1980 al 1990 fu consigliera comunale e guidò il gruppo comunista, negli anni dei delitti di mafia. Promosse una campagna sui grandi appalti del Comune.",
+     "Nel 1991 fu tra le fondatrici di “Mezzocielo”, rivista fatta da donne e rivolta a tutti. Fece parte del direttivo dell’Associazione donne siciliane per la lotta contro la mafia."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Per quanto mi riguarda quel che ho fatto ho fatto: qualcosa di buono, nulla di cattivo, molto di inutile.",
+   "dove": "“Un lungo incantesimo”"
+  }
  },
  {
   "id": "marchi",
@@ -10744,16 +10982,55 @@
    "Resistenza"
   ],
   "sintesi": "Bracciante da bambina, pretese subito dal padrone il rispetto dell’orario.",
-  "biografia": "Lasciò la scuola dopo la quinta elementare. Durante la guerra faceva calze e maglioni per i partigiani. Nel 1949 entrò nella segreteria nazionale della Federbraccianti e organizzò gli scioperi delle mondine, che viaggiavano verso le risaie sui carri bestiame. Consigliera regionale del Lazio dal 1970, fu assessora ai Servizi sociali. Alla Camera lavorò alla legge sul volontariato. Nel 1987 firmò per prima una proposta sui diritti delle persone con disabilità, confluita nella legge quadro. Fondò “A Roma Insieme”, per i bambini che vivono in carcere con le madri. Morì all’uscita di Regina Coeli, dopo una riunione dedicata a loro.",
+  "biografia": "Bracciante da bambina nella Bassa reggiana, diventò dirigente sindacale, assessora regionale e deputata. Dedicò gli ultimi anni ai bambini che vivono in carcere con le madri.",
   "fonti": [
    "laz-colombini",
    "cam-colombini",
    "edd-colombini",
-   "cam-atti-colombini"
+   "cam-atti-colombini",
+   "vat-colombini",
+   "garb-colombini"
   ],
   "camera": "https://storia.camera.it/deputato/leda-colombini-19290110",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Fabbrico",
+    "testo": [
+     "Lasciò la scuola dopo la quinta elementare e andò nei campi. Piccola com’era, pretese dal padrone il rispetto dell’orario. Durante la guerra faceva calze e maglioni per i partigiani."
+    ]
+   },
+   {
+    "titolo": "Le mondine",
+    "testo": [
+     "Nel 1949 entrò nella segreteria nazionale della Federbraccianti. Organizzò gli scioperi delle mondine, che viaggiavano verso le risaie su carri bestiame senza sedili né servizi. Nei quaranta giorni della monda girava da una risaia all’altra per controllare che il contratto fosse rispettato."
+    ]
+   },
+   {
+    "titolo": "La Regione Lazio",
+    "testo": [
+     "Consigliera regionale dal 1970, fu assessora ai Servizi sociali. Si occupò di asili nido, di anziani e di persone con disabilità, e propose di abbattere le barriere architettoniche."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Eletta nel 1983, parlò per la prima volta a favore degli asili nido. Una sua proposta di quell’anno, sull’indennità di accompagnamento per gli invalidi, diventò legge.",
+     "Lavorò alla legge sul volontariato e nel 1987 fu la prima firmataria di una proposta sui diritti delle persone con disabilità, confluita nella legge quadro."
+    ]
+   },
+   {
+    "titolo": "A Roma Insieme",
+    "testo": [
+     "Lasciato il Parlamento, fondò l’associazione “A Roma Insieme” per i bambini da zero a tre anni reclusi con le madri. Morì il 6 dicembre 2011, dopo una riunione a Regina Coeli dedicata a loro.",
+     "Dal 2017 a Roma la Casa di Leda, in una villa confiscata alla criminalità organizzata, accoglie madri detenute con i figli: non ci sono sbarre."
+    ]
+   }
+  ],
+  "letture": [
+   "Francesco Piva, “La storia di Leda”, Franco Angeli, 2009"
+  ]
  },
  {
   "id": "conti-laura",
@@ -11100,14 +11377,46 @@
    "Assessora"
   ],
   "sintesi": "Lasciato il Campidoglio, partì per l’India a lavorare con un sindacato di donne.",
-  "biografia": "Si laureò in Filosofia nel 1972, nella Torino delle lotte studentesche e operaie. Chiamava il femminismo “la grande scoperta della mia vita”. Fece la giornalista al manifesto, alla Rai e al Lavoro, e nel 1985 diventò direttrice di Noi donne. Da deputata seguì gli affari sociali. A Roma fu assessora con i sindaci Rutelli e Veltroni. Dell’India, dove arrivò nel 2007, scrisse in “Indiana”.",
+  "biografia": "Nata a Ivrea, si laureò in Filosofia nel 1972, nella Torino delle lotte studentesche e operaie. Fu giornalista, deputata e assessora a Roma.",
   "fonti": [
    "rep-gramaglia",
-   "res-gramaglia"
+   "res-gramaglia",
+   "mess-gramaglia",
+   "ing-gramaglia",
+   "abr-gramaglia"
   ],
   "camera": "https://storia.camera.it/deputato/mariella-gramaglia-19490504",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il giornalismo",
+    "testo": [
+     "Si trasferì a Roma e incontrò il femminismo, “la grande scoperta della mia vita”. Scrisse per il “manifesto” e per il “Lavoro”, collaborò con la Rai e nel 1985 diventò direttrice di “Noi donne”."
+    ]
+   },
+   {
+    "titolo": "Dal Parlamento al Campidoglio",
+    "testo": [
+     "Fu deputata dal 1987 al 1992 e seguì gli affari sociali. Alla fine del 1993 contribuì a fondare la rivista “Reset”, poi il sindaco Rutelli la chiamò a occuparsi dei rapporti fra il Comune e i cittadini.",
+     "Con Veltroni, dal 2001, fu assessora alla semplificazione e alle pari opportunità. Insegnò comunicazione pubblica all’Università di Teramo."
+    ]
+   },
+   {
+    "titolo": "In India",
+    "testo": [
+     "Nel 2007 lasciò l’incarico e partì per Ahmedabad, nel Gujarat, a lavorare con Sewa, un sindacato autonomo di donne. Ne nacque il libro “Indiana”. Sul suo blog scrisse che si stava facendo “un bellissimo regalo di libertà”.",
+     "Nel 2024 l’Assemblea capitolina ha chiesto di intitolarle una via o un parco."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "I diritti dei cittadini non si esercitano solo una volta ogni cinque anni per votare, ma sono il sale della democrazia ogni giorno.",
+   "dove": "dal suo blog"
+  },
+  "letture": [
+   "Mariella Gramaglia, “Indiana. Nel cuore della democrazia più complicata del mondo”"
+  ]
  },
  {
   "id": "guidetti-serra",
@@ -11126,14 +11435,52 @@
    "Consigliera comunale"
   ],
   "sintesi": "Da ragazza strappava dai muri di Torino i manifesti contro gli ebrei.",
-  "biografia": "Era amica di Primo Levi. Si laureò in Legge nel luglio del 1943 e durante l’occupazione entrò nei Gruppi di difesa della donna: diffondeva un bollettino, teneva comizi volanti e fu fermata più volte. Da avvocata difese gli operai delle fabbriche torinesi e negli anni Settanta affrontò il caso delle schedature politiche alla Fiat. Fu anche consigliera comunale. Nel 1977 pubblicò “Compagne”. Da deputata fu segretaria dell’Antimafia. Nel 1990 fu la prima firmataria di una proposta per vietare l’amianto e proteggere chi ci lavorava, confluita nella legge che ne fermò l’impiego.",
+  "biografia": "Torinese, avvocata per più di cinquant’anni, difese operai, donne, minori e detenuti. Fu amica di Primo Levi fin dalla giovinezza.",
   "fonti": [
    "anpi-guidetti-serra",
-   "cam-atti-guidetti-serra"
+   "cam-atti-guidetti-serra",
+   "cent-guidetti",
+   "trec-guidetti",
+   "pa-guidetti",
+   "bct-guidetti"
   ],
   "camera": "https://storia.camera.it/deputato/bianca-guidetti-serra-19190819",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "“Siamo tutti italiani”",
+    "testo": [
+     "Le leggi razziali del 1938 colpirono i suoi amici ebrei. Con alcuni di loro strappò in via Roma i manifesti contro gli ebrei. Fu a lei che Levi fece arrivare per posta le poche notizie da Auschwitz.",
+     "Si laureò in Legge il 3 luglio 1943 con una tesi sui ragazzi del riformatorio. Durante l’occupazione organizzò con Ada Gobetti i Gruppi di difesa della donna, tenne comizi volanti e fu fermata più volte."
+    ]
+   },
+   {
+    "titolo": "Lo sciopero delle donne",
+    "testo": [
+     "Il 14 luglio 1945 organizzò a Torino uno sciopero di sole lavoratrici. Il governo aveva fissato per loro un’indennità più bassa di quella degli uomini, e dovette revocare la misura."
+    ]
+   },
+   {
+    "titolo": "In tribunale",
+    "testo": [
+     "Cominciò nel 1947: le avvocate, a Torino, erano sei su ottocento. Si batté per la parità di salario e contro i contratti che licenziavano le donne quando si sposavano.",
+     "Negli anni Settanta seguì il processo sulle schedature alla Fiat e quello sulla fabbrica chimica Ipca di Ciriè; più tardi quello sull’Eternit di Casale. Lasciò la professione nel 2001."
+    ]
+   },
+   {
+    "titolo": "Alla Camera, contro l’amianto",
+    "testo": [
+     "Fu consigliera comunale dal 1985 al 1987 e dal 1990 al 1999. Da deputata, eletta nel 1987, fu segretaria dell’Antimafia.",
+     "Nel 1990 fu la prima firmataria della proposta per vietare l’amianto e proteggere chi ci lavorava, confluita nella legge che due anni dopo ne fermò l’impiego.",
+     "Le sue carte, più di seicento faldoni, sono al Centro studi Piero Gobetti. Una biblioteca civica di Torino porta il suo nome."
+    ]
+   }
+  ],
+  "letture": [
+   "Bianca Guidetti Serra, “Compagne”, Einaudi, 1977",
+   "Bianca Guidetti Serra con Santina Mobiglia, “Bianca la rossa”, Einaudi, 2009"
+  ]
  },
  {
   "id": "lagorio",
@@ -26154,15 +26501,56 @@
    "Assessora"
   ],
   "sintesi": "Staffetta con il nome di Bruna, non volle mai toccare le armi.",
-  "biografia": "Si chiamava Lidia Brisca. Fu partigiana in val d’Ossola e a fine guerra rifiutò il grado di sottotenente e il compenso: ciò che aveva fatto, spiegava, non si paga. Si laureò a ventun anni alla Cattolica. A Bolzano, nel 1964, fu la prima donna eletta in Consiglio provinciale e la prima in giunta, con la Dc. Perse l’insegnamento all’università per essersi detta marxista e nel 1969 partecipò alla nascita del “manifesto”. Entrò in Senato a ottantadue anni. Dal febbraio 2007 presiedette la commissione d’inchiesta sui militari ammalati per l’uranio impoverito.",
+  "biografia": "Si chiamava Lidia Brisca; Menapace era il cognome del marito. Staffetta partigiana, assessora a Bolzano, insegnante e saggista, entrò in Senato a ottantadue anni.",
   "fonti": [
    "senato-22719",
    "xv-menapace1",
    "xv-menapace2",
-   "xv-menapace3"
+   "xv-menapace3",
+   "pat-menapace",
+   "alp-menapace",
+   "ansa-menapace",
+   "bgs-menapace"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "“Bruna”",
+    "testo": [
+     "Fu partigiana fra la Valsesia e la val d’Ossola. Non volle portare armi, ma esplosivo sì: far saltare un ponte o una ferrovia, spiegava, fermava le truppe ed evitava vittime.",
+     "A guerra finita rifiutò il grado di sottotenente e il compenso, perché ciò che aveva fatto non si poteva pagare. Si laureò in Lettere a ventun anni, alla Cattolica di Milano."
+    ]
+   },
+   {
+    "titolo": "A Bolzano",
+    "testo": [
+     "Nel 1964 fu la prima donna eletta nel Consiglio provinciale, con la Democrazia Cristiana, e la prima in giunta: ebbe gli affari sociali e la sanità.",
+     "Nel 1968 lasciò il partito. L’Università Cattolica, dove insegnava, non le rinnovò l’incarico dopo un saggio in cui si diceva marxista. Nel 1969 partecipò alla nascita del “manifesto”."
+    ]
+   },
+   {
+    "titolo": "Pace e femminismo",
+    "testo": [
+     "Per il resto della vita si occupò di pace e di diritti delle donne, con un’attenzione speciale alle parole. Dal 2011 fece parte del comitato nazionale dell’Anpi."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Eletta nel 2006, dal febbraio dell’anno seguente presiedette la commissione d’inchiesta sui militari ammalati per l’uranio impoverito.",
+     "A Bolzano le sono dedicati un albero sulla Collina dei Saggi e, dal 2024, i premi della Provincia per gli studi sulle pari opportunità."
+    ]
+   }
+  ],
+  "letture": [
+   "Lidia Menapace, “Io, partigiana. La mia Resistenza”, Manni, 2014",
+   "Lidia Menapace, “Canta il merlo sul frumento. Il romanzo della mia vita”, Manni, 2015"
+  ],
+  "frase": {
+   "testo": "Perché nominare nei generi, prima le donne? Mica per galanteria. Semplicemente perché le donne sono di più…",
+   "dove": "riportata da Patria Indipendente, 2022"
+  }
  },
  {
   "id": "capelli",
