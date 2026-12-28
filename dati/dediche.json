@@ -6507,5 +6507,21 @@
   "regione": "Lombardia",
   "anno": "2012",
   "fonte": "edd-stella-vecchio"
+ },
+ {
+  "donna": "anselmi",
+  "cosa": "Sala della Giunta comunale",
+  "comune": "Ciampino",
+  "regione": "Lazio",
+  "anno": "2026",
+  "fonte": "ded-ciampino-anselmi"
+ },
+ {
+  "donna": "conti-laura",
+  "cosa": "Magnolia nel giardino della biblioteca",
+  "comune": "Spilimbergo",
+  "regione": "Friuli-Venezia Giulia",
+  "anno": "2026",
+  "fonte": "ded-spilimbergo-conti"
  }
 ]
