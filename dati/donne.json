@@ -4402,13 +4402,39 @@
    "Resistenza"
   ],
   "sintesi": "Deputata e sindaca di Montagnana, vi fondò un centro di studi sui castelli.",
-  "biografia": "Insegnava e traduceva libri di filosofia. Dopo l’8 settembre 1943 fu staffetta partigiana e con altre cattoliche antifasciste gestì un centro di assistenza per ex internati e partigiani torturati. Dopo la Liberazione guidò le donne democristiane della provincia di Padova. Scuola e diritti delle donne furono i suoi temi alla Camera. Per otto anni, dal 1950 al 1958, fu anche sindaca della sua città. Nel 1954 vi creò un centro di studi sulle fortificazioni.",
+  "biografia": "Laureata in Lettere e filosofia, insegnava e traduceva libri di filosofia. Fu deputata per dieci anni e, quasi per lo stesso tempo, sindaca di Montagnana.",
   "fonti": [
-   "ee-valandro-gigliola"
+   "ee-valandro-gigliola",
+   "ps-valandro-1",
+   "ps-valandro-2",
+   "matt-valandro"
   ],
   "camera": "https://storia.camera.it/deputato/gigliola-valandro-19090109",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Resistenza",
+    "testo": [
+     "Dopo l’8 settembre 1943 fu staffetta partigiana. Con altre cattoliche antifasciste gestì un centro di assistenza per chi tornava dai campi di concentramento e per i partigiani torturati.",
+     "Dopo la Liberazione guidò le donne democristiane della provincia di Padova."
+    ]
+   },
+   {
+    "titolo": "Dieci anni alla Camera",
+    "testo": [
+     "Fu eletta nel 1948 e nel 1953. Scuola e diritti delle donne furono i suoi temi: firmò con le colleghe proposte sui maestri elementari e sul cinema per i ragazzi.",
+     "Portano anche la sua firma le proposte da cui nacquero i collegi delle infermiere professionali e l’assistenza di malattia per i coltivatori diretti."
+    ]
+   },
+   {
+    "titolo": "Le mura di Montagnana",
+    "testo": [
+     "Fu sindaca dal 1950 al 1958. Nel 1954 creò un centro di studi sulle fortificazioni del Medioevo, che prese poi il nome di Centro di studi sui castelli.",
+     "Dal febbraio 2026 le è dedicato il nuovo asilo nido comunale."
+    ]
+   }
+  ]
  },
  {
   "id": "martini-fanoli",
@@ -6148,15 +6174,48 @@
    "Resistenza"
   ],
   "sintesi": "Passò l’infanzia al confino con i genitori; in Val d’Ossola fu la staffetta “Lola”.",
-  "biografia": "Non aveva un anno quando raggiunse il padre, confinato a Lipari. Fece le elementari a Ponza, dove la famiglia era stata mandata di nuovo al confino. Dopo l’8 settembre 1943 fu staffetta delle Brigate Garibaldi; arrestata a fine gennaio del 1945, fu rilasciata perché minorenne. Negli anni Cinquanta andò in Puglia a organizzare il sindacato delle tabacchine, poi guidò quello dei tessili. Da senatrice firmò, nel 1969, il piano per gli asili nido presentato da Angiola Minella. In Parlamento si occupò di lavoro e di sanità, e dal 1976 al 1979 fu vicepresidente della Commissione Sanità della Camera. Le sue memorie, “Donne contro”, sono conservate a Pieve Santo Stefano.",
+  "biografia": "Bresciana, figlia di due sindacalisti antifascisti, passò dal confino alla Resistenza e poi al sindacato. Fu senatrice e deputata, e raccontò la sua storia nelle scuole.",
   "fonti": [
    "senato-9702",
    "ee-abbiati-dolores",
-   "sen5-420"
+   "sen5-420",
+   "anpi-abbiati",
+   "diari-abbiati",
+   "ps-abbiati",
+   "udg-abbiati"
   ],
   "camera": "https://storia.camera.it/deputato/dolores-abbiati-19270317",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Un’infanzia al confino",
+    "testo": [
+     "Non aveva un anno quando raggiunse il padre, confinato a Lipari. Nel 1937 i genitori furono arrestati e mandati di nuovo al confino, a Ponza, dove lei fece le elementari. Durante la guerra la famiglia fu trasferita alle Tremiti.",
+     "I soldi non bastavano per tutti: Dolores fu mandata da una nonna a Intra, sul lago Maggiore, e lavorò in panetteria."
+    ]
+   },
+   {
+    "titolo": "La staffetta “Lola”",
+    "testo": [
+     "Dopo l’8 settembre 1943 portò messaggi, cibo e munizioni alle Brigate Garibaldi in Val d’Ossola. Arrestata a fine gennaio del 1945 e chiusa nel carcere di Pallanza, fu rilasciata perché minorenne."
+    ]
+   },
+   {
+    "titolo": "Il sindacato e il Parlamento",
+    "testo": [
+     "Negli anni Cinquanta andò in Puglia a organizzare il sindacato delle tabacchine e fu nella segreteria della Cgil di Lecce. Guidò poi quello dei tessili.",
+     "Da senatrice firmò, nel 1969, il piano per gli asili nido presentato da Angiola Minella. Alla Camera firmò la proposta che nel 1975 sciolse l’Opera nazionale maternità e infanzia e dal 1976 al 1979 fu vicepresidente della Commissione Sanità."
+    ]
+   },
+   {
+    "titolo": "Nelle scuole",
+    "testo": [
+     "Tornata a Brescia, si impegnò contro l’inquinamento delle fabbriche e incontrò a lungo gli studenti. La Commissione scuola dell’Anpi provinciale porta il suo nome.",
+     "La sua memoria “Donne contro”, scritta nel 1980 e dedicata alla vita della madre, è conservata a Pieve Santo Stefano."
+    ]
+   }
+  ]
  },
  {
   "id": "anselmi",
@@ -6251,14 +6310,38 @@
    "Resistenza"
   ],
   "sintesi": "Staffetta e deputata, fu poi per quindici anni sindaca del suo paese.",
-  "biografia": "Nel dopoguerra lavorò nella federazione comunista del Polesine e nell’Unione Donne Italiane. Candidata nel 1963, entrò alla Camera a legislatura iniziata, dopo la morte di un collega. Fu rieletta nel 1972. Finito il mandato tornò a casa: alla fine degli anni Settanta presiedeva il consiglio di amministrazione dell’ospedale di Adria. Nel 1980 fu eletta sindaca di Polesella, dov’era nata, e lo rimase fino al 1995.",
+  "biografia": "Staffetta partigiana, lavorò nel dopoguerra per il Partito Comunista e per l’Unione Donne Italiane del Polesine. Guidò per quindici anni Polesella, dov’era nata.",
   "nota": "“Elette ed eletti” colloca l’ingresso alla Camera nel 1968. Il portale della Camera la registra nel gruppo comunista dal 25 marzo 1965.",
   "fonti": [
-   "ee-astolfi-maruzza"
+   "ee-astolfi-maruzza",
+   "ps-astolfi-1",
+   "ps-astolfi-2",
+   "voce-astolfi"
   ],
   "camera": "https://storia.camera.it/deputato/maruzza-astolfi-19280217",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Candidata nel 1963, entrò nel marzo del 1965, dopo la morte di un collega. Fu eletta di nuovo nel 1972."
+    ]
+   },
+   {
+    "titolo": "Il Delta e le alluvioni",
+    "testo": [
+     "Nel gennaio del 1967 propose di chiudere la Sacca di Scardovari e di bonificare le valli dell’isola della Donzella, a Porto Tolle, nel Delta del Po.",
+     "Firmò con altri anche una proposta per i territori alluvionati nell’autunno del 1966 e, nel 1972, quella che confluì nella legge per la salvaguardia di Venezia."
+    ]
+   },
+   {
+    "titolo": "Sindaca di Polesella",
+    "testo": [
+     "Finito il mandato, presiedette il consiglio di amministrazione dell’ospedale di Adria. Nel 1980 fu eletta sindaca e lo rimase fino al 1995. Nel novembre 2026 Rovigo l’ha ricordata in una serata dedicata alle donne del Polesine."
+    ]
+   }
+  ]
  },
  {
   "id": "balconi",
@@ -6275,17 +6358,49 @@
    "Deputata",
    "Sindaca",
    "Assessora",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Neuropsichiatra infantile, aprì a Novara un centro per bambini nel 1949.",
-  "biografia": "Si laureò in Medicina nel luglio del 1943 e l’anno dopo entrò nella Resistenza come ispettrice sanitaria in Valtellina. Nel dopoguerra studiò neuropsichiatria infantile in Belgio, a Parigi e in Svizzera. Tornata a Novara, fondò il Centro medico-pedagogico da cui sarebbe nato il servizio dell’ospedale, che diresse fino al 1980. Trasformò in casa per “bambini difficili” un orfanotrofio per figli di partigiani. Alla Camera si occupò di ospedali psichiatrici e scuola materna. La sua proposta del 1965 sulla salute mentale confluì nella legge sull’assistenza psichiatrica. Eletta sindaca di Grignasco nel 1964, introdusse il tempo pieno; da assessora a Novara fece risistemare il Parco dei bambini, che dal 2012 porta il suo nome.",
+  "biografia": "Medica e partigiana, fu fra chi introdusse in Italia la neuropsichiatria infantile. Portò lo stesso impegno alla Camera e nei Comuni di Grignasco e di Novara.",
   "fonti": [
    "ee-balconi-marcella",
-   "cam-atti-balconi"
+   "cam-atti-balconi",
+   "isrn-balconi",
+   "due-balconi",
+   "nov-balconi"
   ],
   "camera": "https://storia.camera.it/deputato/marcella-balconi-19190208",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Medica nella Resistenza",
+    "testo": [
+     "Figlia di un medico socialista mandato al confino, si laureò nel luglio del 1943. L’anno dopo fu ispettrice sanitaria dei partigiani in Valtellina. Una ricetta per curare una cancrena la rese sospetta e dovette spostarsi a Torino, al comando piemontese delle Brigate Garibaldi.",
+     "Finita la guerra le chiesero di raccogliere foto e biografie dei partigiani caduti. Decise allora di dedicarsi ai bambini."
+    ]
+   },
+   {
+    "titolo": "Il centro di Novara",
+    "testo": [
+     "Studiò neuropsichiatria infantile a Parigi e in Svizzera. Nel 1949 aprì a Novara il Centro medico-pedagogico, da cui nacque il servizio dell’ospedale, che diresse fino al 1980.",
+     "Trasformò in casa per “bambini difficili” un orfanotrofio per figli di partigiani. Con Maria Elvira Berrini studiò mille bambini di prima elementare che faticavano ad adattarsi alla scuola. Nel 1987 pubblicò con Giulia Del Carlo Giannini un libro sul disegno infantile."
+    ]
+   },
+   {
+    "titolo": "Deputata e sindaca",
+    "testo": [
+     "Fu consigliera provinciale a Novara e nel 1963 entrò alla Camera, dove si occupò di ospedali e di scuola materna. La sua proposta del 1965 sulla salute mentale confluì nella legge sull’assistenza psichiatrica.",
+     "Eletta sindaca di Grignasco nel 1964, introdusse il tempo pieno. Da assessora a Novara fece risistemare il Parco dei bambini, che dal 2012 porta il suo nome."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Al ritorno ho giurato che avrei fatto il possibile per rendere più facile e piacevole la vita dei bambini…",
+   "dove": "“Quaderni di psicoterapia infantile”, 1984"
+  },
+  "nota": "L’istituto storico di Novara la dice laureata a Milano, “Elette ed eletti” e l’Università di Bologna a Pavia."
  },
  {
   "id": "bernetic",
@@ -6622,18 +6737,51 @@
    "Sindaca",
    "Assessora",
    "Vicesindaca",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Maestra e staffetta, governò Meldola quando il prefetto ne sospese il sindaco.",
-  "biografia": "Veniva da una famiglia di venditori ambulanti. Dopo l’8 settembre 1943, con i due fratelli maggiori, entrò in contatto con la Resistenza. Nel 1947 lasciò la scuola per la politica e nel 1949 guidava il sindacato tessile di Forlì. L’anno dopo il prefetto sospese il sindaco di Meldola e per un anno toccò a lei; nel 1956 fu eletta sindaca a pieno titolo, e poi rieletta. Al Senato lavorò alla riforma della scuola. Nel novembre del 1969 fu la prima firmataria di una proposta per la scuola pubblica dell’infanzia: lo Stato avrebbe dovuto aprirla dappertutto. Negli anni Settanta tornò in Comune come vicesindaca. A Forlì una fondazione porta il suo nome.",
+  "biografia": "Maestra elementare e staffetta partigiana, fu consigliera comunale, assessora provinciale, sindaca e senatrice. Tornò infine a lavorare per il suo paese.",
   "nota": "“Elette ed eletti” la dice nata a Meldola, il Senato a Forlimpopoli: seguiamo la biografia.",
   "fonti": [
    "senato-6717",
    "ee-farneti-ariella",
-   "sen5-931"
+   "sen5-931",
+   "rer-madri",
+   "isto-farneti",
+   "rom-farneti"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Ribella",
+    "testo": [
+     "Veniva da una famiglia di venditori ambulanti. Il padre, socialista, l’aveva chiamata Ribella. Nel 1933 il direttore della scuola serale la costrinse, per ragioni politiche, a diventare Ariella.",
+     "Dopo l’8 settembre 1943, con i due fratelli maggiori, entrò in contatto con la Resistenza."
+    ]
+   },
+   {
+    "titolo": "Meldola",
+    "testo": [
+     "Nel 1946 fu tra le prime due donne elette nel Consiglio comunale. L’anno dopo lasciò la scuola per la politica e nel 1949 guidava il sindacato tessile di Forlì.",
+     "Nel 1950 il prefetto sospese il sindaco e per un anno toccò a lei. Entrò poi nella giunta della Provincia, con la delega all’istruzione. Nel 1956 fu eletta sindaca a pieno titolo e rimase in carica anche nel mandato successivo."
+    ]
+   },
+   {
+    "titolo": "Al Senato, per i bambini",
+    "testo": [
+     "Eletta nel 1963 e nel 1968, lavorò alla riforma della scuola. Chiedeva di chiudere l’Opera nazionale maternità e infanzia, che in tutta Italia aveva appena 514 asili, e di aprire servizi per tutti.",
+     "Nel novembre del 1969 fu la prima firmataria di una proposta per la scuola pubblica dell’infanzia: lo Stato avrebbe dovuto aprirla dappertutto. Si batté anche per finire il nuovo ospedale di Meldola."
+    ]
+   },
+   {
+    "titolo": "Il ritorno in Comune",
+    "testo": [
+     "Negli anni Settanta fu di nuovo in giunta, anche come vicesindaca. A Forlì una fondazione porta il suo nome e ha promosso il libro di Letizia Magnani sulla sua vita."
+    ]
+   }
+  ]
  },
  {
   "id": "fibbi",
@@ -6758,16 +6906,52 @@
    "Consigliera comunale"
   ],
   "sintesi": "Assessora a Bologna, fece aprire nel 1969 il nido Patini.",
-  "biografia": "Figlia di operai, a quindici anni lavorava in una fabbrica di dolciumi, poi in una saponeria. A sedici le compagne la elessero nella commissione interna: chiedeva per le ragazze un premio di produzione più giusto. Guidò il sindacato dei chimici e si occupò delle braccianti, il cui lavoro valeva per legge meno di quello degli uomini. Consigliera comunale a Bologna dal 1960, fu l’unica donna della giunta Dozza. Da assessora andò a sue spese a Stoccolma a vedere gli asili nido: fotografava quello che poteva e disegnava il resto. Il nido Patini aprì il 9 novembre 1969. Lei intanto era stata chiamata alla Camera, dove lavorò alla legge nazionale sui nidi del 1971. Dal 1980 al 1985 fu di nuovo consigliera comunale, dal 1983 al 1987 vicepresidente della commissione Lavoro.",
-  "nota": "“Elette ed eletti” la dice eletta nel 1968 e in carica fino al 1983. Il portale della Camera la registra dal 3 luglio 1969 alla fine della decima legislatura, nel 1992. Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
+  "biografia": "Operaia a quindici anni, poi sindacalista e assessora a Bologna. Fece aprire nel 1969 il primo nido comunale della città e lavorò alla legge che portò i nidi in tutta Italia.",
+  "nota": "“Elette ed eletti” la dice eletta nel 1968 e in carica fino al 1983. Il portale della Camera la registra dal 3 luglio 1969 alla fine della decima legislatura, nel 1992. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "ee-lodi-faustini-fustini-adriana",
    "alto-lodi",
-   "ing-lodi"
+   "ing-lodi",
+   "sab-lodi-1",
+   "sab-lodi-2",
+   "fuj-lodi"
   ],
   "camera": "https://storia.camera.it/deputato/adriana-lodi-19330929",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In fabbrica e nel sindacato",
+    "testo": [
+     "Figlia di operai, lavorò in una fabbrica di dolciumi e poi in una saponeria. A sedici anni le compagne la elessero nella commissione interna: chiedeva per le ragazze un premio di produzione più giusto.",
+     "Guidò il sindacato dei chimici e si occupò delle braccianti, il cui lavoro valeva per legge meno di quello degli uomini."
+    ]
+   },
+   {
+    "titolo": "Il nido Patini",
+    "testo": [
+     "Consigliera comunale dal 1960, quattro anni dopo entrò nella giunta Dozza, unica donna. Con la giunta Fanti ebbe l’assistenza e i servizi sociali.",
+     "Andò a sue spese a Stoccolma a vedere gli asili nido: fotografava quello che poteva e disegnava il resto. Un industriale offrì i soldi, il Comune mise il terreno. Il Patini aprì il 9 novembre 1969."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Intanto, a luglio, era diventata deputata. Lavorò alla legge nazionale sui nidi del 1971, che si era fermata in commissione Bilancio: il ministro del Tesoro, ha raccontato, non li considerava una spesa produttiva.",
+     "Restò alla Camera fino al 1992 e dal 1983 al 1987 fu vicepresidente della commissione Lavoro. Dal 1980 al 1985 fu di nuovo consigliera comunale."
+    ]
+   },
+   {
+    "titolo": "I riconoscimenti",
+    "testo": [
+     "A cinquant’anni dal primo nido, nel 2019, Bologna le consegnò il Nettuno d’Oro e l’Università la laurea ad honorem in Pedagogia. Nel settembre 2023 ebbe a Roma il premio De Santis. Ha raccontato la sua storia nel libro “Raccontami una favola vera”."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non mi aspettavo tanti riconoscimenti, ma sono felice di riceverli, vuol dire che qualcosa di buono ho fatto.",
+   "dove": "dicembre 2019"
+  }
  },
  {
   "id": "macciocchi",
@@ -6855,19 +7039,58 @@
    "Decima legislatura (1987–1992)",
    "Deputata",
    "Senatrice",
-   "Resistenza"
+   "Resistenza",
+   "Consigliera comunale"
   ],
   "sintesi": "Relatrice della riforma del diritto di famiglia, si dedicò poi al volontariato.",
-  "biografia": "Fu staffetta partigiana e insegnò Lettere nelle medie di Lucca, la città di cui il padre era stato sindaco dopo la Liberazione. Alla Camera lavorò per tredici anni nella Commissione Giustizia. Nel 1972 presentò una proposta sull’obiezione di coscienza, confluita nella legge che la riconobbe. Anche la sua proposta sui consultori familiari, del 1974, confluì in una legge. Presiedeva la Commissione Sanità quando nacque il Servizio sanitario nazionale. Dal 1978 al 1983 fu vicepresidente della Camera. Nel 1984 fondò a Lucca il Centro nazionale per il volontariato. Due anni dopo, da senatrice, propose un tribunale unico per i minorenni e per la famiglia. Nel 1987 firmò la proposta di Mino Martinazzoli da cui nacque la legge quadro sul volontariato del 1991.",
+  "biografia": "Lucchese, laureata in Lettere a Pisa, insegnò nelle scuole medie. Passò quasi trent’anni in Parlamento e lavorò alla riforma del diritto di famiglia e al Servizio sanitario nazionale.",
   "fonti": [
    "senato-1490",
    "ee-martini-maria-eletta",
    "cam-atti-martini",
-   "sen9-1673"
+   "sen9-1673",
+   "edd-martini",
+   "crm-martini",
+   "vit-martini",
+   "lid-martini"
   ],
   "camera": "https://storia.camera.it/deputato/maria-eletta-martini-19220724",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Resistenza e il Comune",
+    "testo": [
+     "Il padre, geometra, fu il primo sindaco eletto di Lucca dopo la caduta del fascismo. D’accordo con lui, e di nascosto dalla madre, fece la staffetta partigiana.",
+     "Nel 1946 si iscrisse alla Democrazia Cristiana. Fu consigliera comunale fino al 1963 e vicepresidente nazionale del Centro Italiano Femminile."
+    ]
+   },
+   {
+    "titolo": "Il nuovo diritto di famiglia",
+    "testo": [
+     "Eletta alla Camera nel 1963, lavorò per tredici anni nella Commissione Giustizia. Fu relatrice della riforma del diritto di famiglia, approvata nel 1975 dopo sette anni di lavori. Vi collaborarono donne di partiti diversi: Franca Falcucci, Nilde Iotti e Giglia Tedesco.",
+     "Una sua proposta del 1972 confluì nella legge che riconobbe l’obiezione di coscienza, un’altra, del 1974, in quella sui consultori familiari."
+    ]
+   },
+   {
+    "titolo": "La sanità e la vicepresidenza",
+    "testo": [
+     "Presiedeva la Commissione Sanità quando nacque il Servizio sanitario nazionale. Nella legge fece inserire il contributo delle associazioni di volontariato.",
+     "Dal 1978 al 1983 fu vicepresidente della Camera. Passata al Senato, nel 1986 propose un tribunale unico per i minorenni e per la famiglia."
+    ]
+   },
+   {
+    "titolo": "Il volontariato",
+    "testo": [
+     "Nel 1984 fondò a Lucca il Centro nazionale per il volontariato, che presiedette fino al 2008. Nel 1987 firmò la proposta di Mino Martinazzoli da cui nacque la legge quadro del 1991.",
+     "L’anno dopo rinunciò a candidarsi: aveva settant’anni e pensava che toccasse a un’altra persona. Nella sua città un centro di ricerca porta il suo nome e conserva le sue carte."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La Costituzione dice: la Repubblica garantisce, non dice lo Stato garantisce, e la Repubblica siamo noi.",
+   "dove": "riportata da Vitamine vaganti, dicembre 2021"
+  }
  },
  {
   "id": "massucco-costa",
@@ -7318,16 +7541,50 @@
    "Senatrice"
   ],
   "sintesi": "Le mancò un esame alla laurea in Legge; di leggi si occupò per ventisei anni.",
-  "biografia": "Nel dopoguerra era impiegata al ministero del Tesoro e studiava Giurisprudenza. Nel 1946 organizzò con Teresa Mattei un convegno di cooperatrici e lavorò poi nella Lega delle cooperative. Dal 1959 al 1973 fece parte della presidenza dell’Unione Donne Italiane. Al Senato seguì il diritto di famiglia, il divorzio e le adozioni, e fu relatrice della legge 194 del 1978 sull’interruzione di gravidanza. Nel dicembre del 1987, dopo la morte di un quindicenne nel carcere minorile di Nisida, chiese di abolire le misure di sicurezza per i ragazzi. Nel dicembre del 1991 propose un reddito di inserimento al lavoro per chi non aveva un impiego. Fu a lungo vicepresidente dell’assemblea. Eletta nel collegio di Arezzo e del Valdarno, seguì le vertenze delle fabbriche dove lavoravano soprattutto donne, come la Lebole.",
+  "biografia": "Romana, nipote di un ministro di Giolitti e figlia di un deputato liberale, fu cattolica e comunista. Si occupò di leggi per ventisei anni; alla laurea in Legge le mancò un esame.",
   "nota": "“Elette ed eletti” data al 1983 la sua ultima elezione. Il Senato le attribuisce sette legislature consecutive, dalla quinta all’undicesima, finita nel 1994.",
   "fonti": [
    "senato-2377",
    "ee-tedesco-tato-giglia",
    "sen10-3123",
-   "sen10-741"
+   "sen10-741",
+   "fni-tedesco-1",
+   "fni-tedesco-2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le cooperative",
+    "testo": [
+     "Nel dopoguerra era impiegata al ministero del Tesoro. Nel 1946 organizzò con Teresa Mattei ed Erminia Romano un convegno di cooperatrici: c’erano sarte, ricamatrici, donne che lavoravano la paglia. Restò nella Lega delle cooperative fino al 1956."
+    ]
+   },
+   {
+    "titolo": "L’Unione Donne Italiane",
+    "testo": [
+     "Dal 1959 al 1973 fece parte della presidenza dell’Udi. Nel 1963 guidava la delegazione italiana al congresso di Mosca, quando l’associazione decise di uscire dalla Federazione internazionale delle donne."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Eletta nel 1968 nel collegio di Arezzo e del Valdarno, lavorò alla riforma del diritto di famiglia, al divorzio e alle adozioni. Fu relatrice della legge 194 del 1978 sull’interruzione di gravidanza. Dal 1983 al 1987 fu vicepresidente dell’assemblea.",
+     "Seguì le vertenze delle fabbriche dove lavoravano soprattutto donne, come la Lebole. Per il convegno in suo ricordo, nel 2017, le operaie vennero a Roma da Arezzo."
+    ]
+   },
+   {
+    "titolo": "I ragazzi e il lavoro",
+    "testo": [
+     "Nel dicembre del 1987, dopo la morte di un quindicenne nel carcere minorile di Nisida, chiese di abolire le misure di sicurezza per i minorenni. Quattro anni più tardi propose un reddito di inserimento per chi non aveva un impiego.",
+     "A Narni la scuola di alta formazione che aveva ideato porta il suo nome. Il Senato ha raccolto in un volume i suoi discorsi."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Ho imparato che noi donne contiamo se siamo in tante, se ogni idea si traduce in cose da fare insieme.",
+   "dove": "intervista del 1985 sulla cooperazione femminile"
+  }
  },
  {
   "id": "vagli",
@@ -7377,15 +7634,42 @@
    "Medaglia di bronzo al valor militare"
   ],
   "sintesi": "Staffetta del padre, fu riconosciuta partigiana con il grado di capitano.",
-  "biografia": "Crebbe in Francia, dove il padre Angelo era emigrato per motivi politici. Rientrò di nascosto nel 1940 e lavorò con lui alla Resistenza reggiana; nell’agosto del 1944 passò al comando regionale di Modena. Il padre fu fucilato l’8 gennaio 1945. Dal 1957 al 1963 fu segretaria della Federazione democratica internazionale delle donne, a Berlino Est. In Parlamento lavorò per sciogliere l’Opera nazionale maternità e infanzia e per aprire asili nido in tutto il Paese. Dal 1972 al 1975 fu vicepresidente della commissione Sanità del Senato.",
+  "biografia": "Nata a Cavriago, crebbe in Francia, dove il padre Angelo era emigrato per motivi politici. Fu partigiana, dirigente di un’organizzazione mondiale di donne, deputata e senatrice.",
   "fonti": [
    "senato-9742",
    "ee-zanti-tondi-carmen-paola",
-   "anpi-decorate"
+   "anpi-decorate",
+   "edd-zanti",
+   "re-zanti",
+   "isto-zanti"
   ],
   "camera": "https://storia.camera.it/deputato/carmen-paola-zanti-19231010",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Paola, Lina, Vitoria, Dina",
+    "testo": [
+     "Rientrò nel 1940 e tre anni dopo entrò con il padre nella Resistenza reggiana. Portava armi in bicicletta, nascoste in pacchi e sporte, e usava quattro nomi di battaglia.",
+     "Nella primavera del 1944 fu arrestata e tenuta in carcere una ventina di giorni. Ad agosto passò al comando regionale di Modena. Il padre fu fucilato il 13 gennaio 1945. Le fu riconosciuto il grado di capitano."
+    ]
+   },
+   {
+    "titolo": "A Berlino Est",
+    "testo": [
+     "Dal 1957 al 1963 fu segretaria della Federazione democratica internazionale delle donne e viaggiò in Africa e in Asia.",
+     "Al congresso di Mosca del 1963 la maggioranza legò l’emancipazione delle donne alla realizzazione del comunismo. Lei votò contro e l’Unione Donne Italiane lasciò la Federazione."
+    ]
+   },
+   {
+    "titolo": "Gli asili nido e i consultori",
+    "testo": [
+     "Fu deputata dal 1963 al 1972, poi senatrice fino al 1976. Lavorò per sciogliere l’Opera nazionale maternità e infanzia, per aprire asili nido in tutto il Paese e per istituire i consultori. Si occupò anche di assistenza psichiatrica.",
+     "Dal 1972 al 1975 fu vicepresidente della commissione Sanità del Senato. Paola Nava e Maria Grazia Ruggerini hanno scritto la sua biografia, uscita nel 1987."
+    ]
+   }
+  ],
+  "nota": "“Elette ed eletti” data all’8 gennaio 1945 la fucilazione del padre. Per l’istituto storico di Reggio Emilia quel giorno fu condannato a morte."
  },
  {
   "id": "agnelli",
@@ -8392,7 +8676,7 @@
   "morte": "2007-02-08",
   "luogo": "Pontebba",
   "regione": "Friuli-Venezia Giulia",
-  "mandati": "Camera, dal 1976 al 1983 e nella decima legislatura",
+  "mandati": "Camera, dal 1976 al dicembre 1978, dal 1979 al 1983 e dal 1987 al maggio 1990",
   "gruppo": "Partito Radicale",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -8402,13 +8686,50 @@
    "Resistenza"
   ],
   "sintesi": "Filologa e staffetta, si fece arrestare per cambiare la legge sull’aborto.",
-  "biografia": "Era parente della scrittrice Sibilla Aleramo. Laureata a Genova, assistente all’università, fece la staffetta partigiana; finita la guerra le chiesero di lasciare il posto all’università a chi tornava dal fronte. Visse a Barcellona dal 1948 al 1953, vicino all’opposizione a Franco, e da lì in poi fu nonviolenta. Nel settembre del 1973 fondò con Guido Tassinari il centro che accompagnava le donne ad abortire in condizioni sicure, sfidando la legge. Fu arrestata a Roma, al teatro Adriano, durante una conferenza sull’aborto. In seguito fu eletta deputata.",
+  "biografia": "Friulana di Pontebba, laureata in Lettere a Genova, era parente della scrittrice Sibilla Aleramo. Fu staffetta, traduttrice e poetessa prima di entrare in Parlamento.",
   "fonti": [
-   "edd-faccio"
+   "edd-faccio",
+   "ps-faccio-1",
+   "ps-faccio-2",
+   "ps-faccio-3",
+   "solo-faccio"
   ],
   "camera": "https://storia.camera.it/deputato/adele-faccio-19201113",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Genova e Barcellona",
+    "testo": [
+     "Dal 1943 fu assistente di filologia romanza all’università e intanto staffetta partigiana. Finita la guerra le chiesero di lasciare il posto a chi tornava dal fronte.",
+     "Dal 1948 al 1953 visse a Barcellona, vicino all’opposizione a Franco, e scrisse per una rivista vietata dal regime. Da lì in poi fu nonviolenta."
+    ]
+   },
+   {
+    "titolo": "La campagna sull’aborto",
+    "testo": [
+     "Nel 1967 fondò con altri il periodico “La via femminile”. Nel settembre del 1973 creò con Guido Tassinari il centro che accompagnava le donne ad abortire in condizioni sicure, sfidando la legge.",
+     "Si autodenunciò e nel gennaio del 1975 fu arrestata a Roma, al teatro Adriano, durante una conferenza sull’aborto. Passò trentasei giorni nel carcere di Santa Verdiana, a Firenze, e cominciò a chiedere la riforma delle prigioni."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1976 con il Partito Radicale: la sua prima proposta, il 5 luglio, riguardava l’aborto. Si dimise nel dicembre del 1978 e fu rieletta l’anno dopo e nel 1987.",
+     "Si occupò di carceri, di ambiente e dell’abolizione della caccia. Lasciò il seggio nel maggio del 1990 per dedicarsi al disegno e alla poesia."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Tradusse autori spagnoli e catalani, fra cui Salvador Espriu. Nel 1975 uscirono le sue poesie, “L’albero della libertà”, e “Le mie ragioni”, conversazioni con settanta donne."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La mia libertà è quella delle rondini: di posarsi sui fili che folgorano l’uomo.",
+   "dove": "poesia del 1975"
+  }
  },
  {
   "id": "francese",
@@ -8988,15 +9309,47 @@
    "Assessora"
   ],
   "sintesi": "Nel 2017 fu la prima donna alla guida dell’Associazione dei partigiani.",
-  "biografia": "Insegnante laureata in Filosofia, era assessora all’istruzione della Provincia di Alessandria quando fu eletta. Alla Camera fece parte delle commissioni Affari costituzionali, di cui fu segretaria, e Istruzione. Al Senato fu vicepresidente prima della commissione Istruzione, poi di quella Ambiente. Il 3 novembre 2017 l’Anpi la scelse come presidente nazionale: era anche la prima volta per qualcuno che non aveva fatto la Resistenza. Mantenne l’incarico fino alla morte.",
+  "biografia": "Novarese di nascita e alessandrina di adozione, veniva da una famiglia di partigiani. Insegnò storia alle superiori e passò sedici anni in Parlamento.",
   "fonti": [
    "senato-1693",
    "rep-nespolo",
-   "un-76a"
+   "un-76a",
+   "anpi-nespolo",
+   "fdv-nespolo",
+   "gold-nespolo",
+   "ps-nespolo"
   ],
   "camera": "https://storia.camera.it/deputato/carla-federica-nespolo-19430304",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Provincia di Alessandria",
+    "testo": [
+     "Fu consigliera provinciale dal 1970 e assessora all’istruzione dal 1975. L’anno dopo diventò la prima parlamentare comunista del Piemonte."
+    ]
+   },
+   {
+    "titolo": "La scuola e i diritti",
+    "testo": [
+     "Alla Camera fu segretaria della commissione Affari costituzionali, presieduta da Nilde Iotti, e fece parte di quella per l’Istruzione. Fu relatrice della riforma della scuola superiore.",
+     "Firmò la proposta che alzò il limite di età per i concorsi pubblici, diventata legge, e altre contro la violenza sessuale e contro le barriere che escludono le persone con disabilità."
+    ]
+   },
+   {
+    "titolo": "Al Senato, per l’ambiente",
+    "testo": [
+     "Dal 1983 al 1992 fu senatrice, vicepresidente prima della commissione Istruzione e poi di quella Ambiente. Si batté contro l’inquinamento dell’Acna di Cengio e per la tutela degli animali."
+    ]
+   },
+   {
+    "titolo": "Alla guida dell’Anpi",
+    "testo": [
+     "Dal 2004 al 2017 presiedette l’istituto storico della Resistenza di Alessandria. Il 3 novembre 2017 l’Anpi la scelse come presidente nazionale: era la prima donna, e la prima persona che non avesse fatto la Resistenza. Mantenne l’incarico fino alla morte."
+    ]
+   }
+  ],
+  "nota": "Il portale della Camera la dice laureata in filosofia, l’Anpi e la Fondazione Di Vittorio in pedagogia."
  },
  {
   "id": "pagliai",
@@ -9291,7 +9644,7 @@
    "Sindaca"
   ],
   "sintesi": "Venticinque anni in Parlamento, poi sindaca della sua città.",
-  "biografia": "Insegnante laureata in Filosofia, entrò alla Camera a trentacinque anni e lavorò nella Commissione Giustizia. I diritti dei detenuti e la lotta alla camorra furono i suoi temi. Passata al Senato, nell’agosto del 1983 propose una commissione per le pari opportunità presso la Presidenza del Consiglio e in novembre un’indennità di maternità per contadine, artigiane e commercianti. Nel dicembre del 1987 fu la prima firmataria di una proposta contro la violenza sessuale presentata da dieci senatrici di gruppi diversi. Nel 1989 propose, con altre nove senatrici, di riscrivere sette articoli della Costituzione, fra cui quelli su famiglia e lavoro. Fu tra i cinque fondatori di Rifondazione comunista, nel 1991, e dal 1993 ne presiedette il gruppo al Senato. Lasciò il partito nel 1998. Dal 1996 al 2001 fu vicepresidente dell’assemblea, dal 2002 al 2004 sindaca di Castellammare di Stabia.",
+  "biografia": "Insegnante laureata in Filosofia a Napoli, restò in Parlamento per sette legislature di seguito. Fu poi la prima sindaca di Castellammare di Stabia, dov’era nata.",
   "fonti": [
    "senato-2142",
    "post-salvato",
@@ -9299,11 +9652,42 @@
    "sen10-1734",
    "sen9-135",
    "sen9-366",
-   "sen10-730"
+   "sen10-730",
+   "fq-salvato",
+   "prov-salvato",
+   "juo-salvato"
   ],
   "camera": "https://storia.camera.it/deputato/ersilia-salvato-19410630",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1976, a trentacinque anni, e lavorò nella Commissione Giustizia. Negli anni Ottanta partecipò alle manifestazioni contro la camorra, insieme a cattolici come il vescovo Antonio Riboldi."
+    ]
+   },
+   {
+    "titolo": "Al Senato, per le donne",
+    "testo": [
+     "Appena passata al Senato, nell’agosto del 1983, propose una commissione per le pari opportunità presso la Presidenza del Consiglio. A novembre chiese un’indennità di maternità per contadine, artigiane e commercianti.",
+     "Nel dicembre del 1987 fu la prima firmataria di una proposta contro la violenza sessuale, presentata da dieci senatrici di gruppi diversi. Due anni più tardi, con altre nove, propose di riscrivere sette articoli della Costituzione, fra cui quelli su famiglia e lavoro."
+    ]
+   },
+   {
+    "titolo": "I diritti dei detenuti",
+    "testo": [
+     "Nel dicembre del 1998 presentò le proposte per istituire un garante dei detenuti e per introdurre il reato di tortura. Quella sul garante, suggerita dall’associazione Antigone, era la prima in Italia.",
+     "Dal 1996 al 2001 fu vicepresidente dell’assemblea. Nel 1991 era stata fra i cinque fondatori di Rifondazione comunista, di cui dal 1993 presiedette il gruppo al Senato; lasciò il partito nel 1998."
+    ]
+   },
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Guidò la sua città dal 2002 al 2004 e chiamò in giunta molte donne. È morta il 19 dicembre 2026, a ottantacinque anni."
+    ]
+   }
+  ]
  },
  {
   "id": "sarri",

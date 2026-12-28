@@ -6546,5 +6546,27 @@
   "comune": "",
   "regione": "",
   "fonte": "unesco-carettoni"
+ },
+ {
+  "donna": "martini",
+  "cosa": "Centro di ricerca",
+  "comune": "Lucca",
+  "regione": "Toscana",
+  "fonte": "crm-martini"
+ },
+ {
+  "donna": "valandro",
+  "cosa": "Asilo nido comunale",
+  "comune": "Montagnana",
+  "regione": "Veneto",
+  "anno": "2026",
+  "fonte": "matt-valandro"
+ },
+ {
+  "donna": "tedesco-tato",
+  "cosa": "Scuola di alta formazione",
+  "comune": "Narni",
+  "regione": "Umbria",
+  "fonte": "ee-tedesco-tato-giglia"
  }
 ]
