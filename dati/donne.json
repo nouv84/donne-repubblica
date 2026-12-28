@@ -6464,18 +6464,52 @@
    "Sesta legislatura (1972–1976)",
    "Settima legislatura (1976–1979)",
    "Deputata",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale",
+   "Assessora"
   ],
   "sintesi": "Da consigliera comunale di Vimercate arrivò alla vicepresidenza del Parlamento europeo.",
-  "biografia": "Si laureò in Economia. Nel 1956 entrò nel Consiglio comunale di Vimercate, poi in Provincia a Milano e nel 1972 alla Camera. Lavorò alla riforma del diritto di famiglia e fu fra le firmatarie della legge sui consultori. La sua proposta era del marzo 1973, due anni prima della legge. Fu eletta nel primo Parlamento europeo votato direttamente dai cittadini, nel 1979. Vi rimase fino al 1994 e ne fu vicepresidente dal 1982 al 1987. Vimercate le ha dedicato una targa nel maggio del 2026.",
+  "biografia": "Conobbe la fame da bambina e perse presto il padre, ha ricordato la sorella Gabriella. Continuò a studiare fino alla laurea in economia e lavorò come dirigente d’azienda.",
   "fonti": [
    "giorno-cassanmagnago",
    "cam-atti-cassanmagnago",
-   "ep-949"
+   "ep-949",
+   "mbn-cassanmagnago",
+   "cam-cas-2265",
+   "eui-cassanmagnago",
+   "bib-cassanmagnago",
+   "citt-cassanmagnago"
   ],
   "camera": "https://storia.camera.it/deputato/maria-luisa-cassanmagnago-19290407",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Da Vimercate a Roma",
+    "testo": [
+     "Nel 1956 entrò nel Consiglio comunale di Vimercate, con la Democrazia Cristiana. Dal 1960 al 1964 fu assessora al bilancio, nel 1970 passò al Consiglio provinciale di Milano e nel 1972 alla Camera."
+    ]
+   },
+   {
+    "titolo": "Le leggi per la famiglia",
+    "testo": [
+     "Lavorò alla riforma del diritto di famiglia del 1975, che rese pari marito e moglie. Il 12 luglio 1973 presentò una proposta per aprire i consultori. Fu unita ad altre e due anni dopo diventò la legge sui consultori familiari."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Arrivò al Parlamento europeo nell’ottobre 1976, quando i deputati erano ancora scelti dai Parlamenti nazionali. Scrisse relazioni sugli scambi fra giovani lavoratori, sulla ricerca per l’ambiente e sugli incidenti causati dai prodotti di consumo.",
+     "Nel 1979 fu eletta nel primo Parlamento votato direttamente dai cittadini e vi rimase fino al 1994. Ne fu vicepresidente dal 1982 al 1987. Accanto ad Altiero Spinelli lavorò per un’Europa federale, e dal 1991 presiedette per quasi un anno la commissione politica."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Fino alla morte guidò il comitato lombardo per lo Stato federale europeo. Vimercate le ha dedicato una targa nel maggio del 2026, nella Giornata dell’Europa. Giulia Vassallo ha scritto la sua biografia."
+    ]
+   }
+  ]
  },
  {
   "id": "di-vittorio",
@@ -6753,15 +6787,53 @@
    "Resistenza"
   ],
   "sintesi": "Giornalista, chiamò Pasolini a scrivere su “Vie Nuove”.",
-  "biografia": "Nella Roma occupata fu staffetta e partigiana con il nome di “Anita”. Diresse “Noi Donne” dal 1950 al 1956 e “Vie Nuove” fino al 1961, poi fu corrispondente dell’“Unità” da Parigi. Eletta nel 1968, pubblicò le lettere critiche verso il partito scritte a Louis Althusser durante la campagna elettorale, e poi un libro sulla Cina di Mao. Il partito non la ricandidò e nel 1977 la espulse. Insegnò a Parigi, all’università di Vincennes. Nel 1979 fu eletta al Parlamento europeo.",
-  "nota": "Il portale della Camera la registra anche nell’ottava legislatura, nel gruppo radicale; “Elette ed eletti” non parla di questo secondo mandato.",
+  "biografia": "Crebbe in una famiglia antifascista. Nella Roma occupata fu staffetta e partigiana con il nome di “Anita”. Dopo la Liberazione si laureò in lettere e filosofia alla Sapienza.",
+  "nota": "Il portale della Camera la registra anche nell’ottava legislatura, nel gruppo radicale, fino alle dimissioni del 16 gennaio 1980; “Elette ed eletti” non parla di questo secondo mandato. Per la direzione di “Vie Nuove” le fonti danno date diverse: 1956–1961 oppure 1961–1965.",
   "fonti": [
    "ee-macciocchi-maria-antonietta",
-   "ep-741"
+   "ep-741",
+   "anpi-macciocchi",
+   "tre-macciocchi",
+   "tesi-macciocchi",
+   "cam-macciocchi-8",
+   "eui-macciocchi",
+   "eui-macciocchi-2",
+   "una-macciocchi"
   ],
   "camera": "https://storia.camera.it/deputato/maria-antonietta-macciocchi-19220723",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I giornali",
+    "testo": [
+     "Diresse “Noi Donne” dal 1950 al 1956, poi “Vie Nuove”, dove affidò una rubrica a Pier Paolo Pasolini. Dal 1961 fu inviata e corrispondente dell’“Unità”, da Algeri, Bruxelles e Parigi."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1968 a Napoli. Pubblicò le lettere critiche verso il partito scritte a Louis Althusser durante la campagna elettorale, e poi un libro sulla Cina di Mao. Il partito non la ricandidò e nel 1977 la espulse. Intanto si era trasferita a Parigi, dove insegnò all’università di Vincennes."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Nel 1979 fu eletta con il Partito radicale sia alla Camera sia al Parlamento europeo. A Montecitorio si dimise dopo sette mesi, il 16 gennaio 1980.",
+     "Il 7 febbraio 1983 l’aula di Strasburgo approvò, su sua proposta, la prima risoluzione europea sull’obiezione di coscienza al servizio militare. Nello stesso anno presentò una relazione sul diritto di votare e candidarsi alle comunali per chi vive in un altro Paese della Comunità. Nel 1982 era passata al gruppo socialista."
+    ]
+   },
+   {
+    "titolo": "I libri",
+    "testo": [
+     "Scrisse una ventina di libri. Fra questi “La donna nera”, sul consenso delle donne al fascismo, e due storie della Napoli del 1799, dedicate a Eleonora Fonseca Pimentel e a Luisa Sanfelice. Nel 1992 ricevette in Francia la Legion d’onore."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La mia emancipazione stava nel mescolarmi agli uomini, ai ragazzi, ai compagni, che avevo visto fino allora solo nell’altra fila di banchi a scuola.",
+   "dove": "Sulla Resistenza a Roma, nella tesi di Eleonora Selvi"
+  }
  },
  {
   "id": "martini",
@@ -9183,18 +9255,51 @@
    "Parlamento europeo"
   ],
   "sintesi": "Prima di entrare in Senato era una voce del “Gazzettino Padano”.",
-  "biografia": "Si trasferì a Milano nel 1954. Era laureata in storia dell’arte, a Padova. Alla Rai cominciò dalla moda, il tema che di solito si affidava alle donne. Nel 1957 conduceva in televisione “Lei e gli altri”. Alla radio fece servizi sul terremoto del Friuli. Fu eletta al Senato nel 1976. In ottobre firmò con altre otto senatrici un testo per chi, finito il matrimonio, restava senza assistenza sanitaria e pensione. Sedette al Parlamento europeo dal 1979 e tornò in Senato nel 1996.",
+  "biografia": "Nacque a Pola. Durante la guerra la famiglia si rifugiò a Cavenzano, in Friuli, il paese della madre, e lei vi fece il primo lavoro da insegnante. Nel 1954 si laureò in storia dell’arte a Padova e si trasferì a Milano.",
   "nota": "Le date dei mandati vengono dai dati della Camera e del Senato. Il ricordo del 2021 le riporta in modo diverso.",
   "fonti": [
    "senato-3843",
    "ema-squarcialupi",
    "un-79a",
    "sen7-256",
-   "ep-1501"
+   "ep-1501",
+   "mv-squarcialupi",
+   "rep-squarcialupi",
+   "ts-squarcialupi",
+   "eui-squarcialupi",
+   "taz-squarcialupi",
+   "uisp-squarcialupi"
   ],
   "camera": "https://storia.camera.it/deputato/vera-squarcialupi-giuffrida-19280805",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Rai",
+    "testo": [
+     "Cominciò dalla moda, il tema che di solito si affidava alle donne. Nel 1957 conduceva in televisione “Lei e gli altri”. Per radio fu una voce del “Gazzettino Padano” e nel maggio 1976 fece servizi sul terremoto del Friuli."
+    ]
+   },
+   {
+    "titolo": "Senatrice",
+    "testo": [
+     "Entrò al Senato poche settimane più tardi, eletta con il Pci. In ottobre firmò con altre otto senatrici un testo per chi, finito il matrimonio, restava senza assistenza sanitaria e pensione. Vi tornò dal 1996 al 2001."
+    ]
+   },
+   {
+    "titolo": "Le relazioni a Strasburgo",
+    "testo": [
+     "Fu al Parlamento europeo dal 1976, prima scelta dal Parlamento italiano e poi, dal 1979 al 1989, eletta. Si occupò di ambiente, salute e consumatori: acque sotterranee, pesticidi, rifiuti, sicurezza sul lavoro.",
+     "Una relazione porta ancora il suo nome. Nel marzo 1984 l’aula chiese, su sua proposta, di fermare le discriminazioni sul lavoro contro lesbiche e gay. Tre anni dopo firmò con l’olandese Hedy d’Ancona la risoluzione sulle donne nello sport."
+    ]
+   },
+   {
+    "titolo": "La casa di Cavenzano",
+    "testo": [
+     "Raccontò gli oggetti delle donne della sua famiglia nel libro “Un museo di persone e del loro amore”. Nel 1992 il Comune di Campolongo le diede la cittadinanza onoraria. Nel 2020 donò le fotografie di famiglia ai Musei civici di Trieste."
+    ]
+   }
+  ]
  },
  {
   "id": "tourn",
@@ -27226,17 +27331,58 @@
    "Parlamento europeo"
   ],
   "sintesi": "Porta il suo nome la legge che riserva alle donne una parte dei posti ai vertici delle società quotate.",
-  "biografia": "Ricercatrice, con un dottorato, presentò il testo nel novembre del 2009. L’altra firma è quella di Lella Golfo, eletta con il Popolo della libertà. Il testo fu approvato il 28 giugno 2011. In dieci anni le donne nei consigli di amministrazione passarono dal 7 a quasi il 40 per cento. Propose regole simili per giunte e consigli degli enti locali. Fu segretaria della commissione Lavoro. Nel 2014 il suo partito la mise in testa alla lista per le europee e a giugno lasciò la Camera.",
+  "biografia": "Studiò filosofia alla Cattolica di Milano e prese un dottorato in scienza della politica a Firenze. Prima di essere eletta fu ricercatrice e lavorò come consulente al Senato, al Parlamento europeo e al governo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "sole-golfomosca",
    "aff-mosca",
    "ddl-35527",
-   "ep-124868"
+   "ep-124868",
+   "l-120",
+   "all-mosca",
+   "iod-mosca",
+   "sito-mosca",
+   "cam-mosca-17",
+   "oe-mos-1",
+   "oe-mos-2",
+   "oe-mos-3",
+   "cielo-mosca"
   ],
   "camera": "https://storia.camera.it/deputato/alessia-maria-mosca-19750523",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge Golfo-Mosca",
+    "testo": [
+     "Deputata dal 2008, nel novembre del 2009 presentò una proposta per portare più donne ai vertici delle società quotate in borsa. Lella Golfo, eletta con il Popolo della libertà, ne aveva depositata una a maggio. La Camera le unì in un solo testo nel dicembre 2010.",
+     "Fu approvato in via definitiva il 28 giugno 2011: almeno un terzo dei posti nei consigli di amministrazione andava al genere meno rappresentato. In dieci anni le donne passarono dal 7 a quasi il 40 per cento."
+    ]
+   },
+   {
+    "titolo": "Gli altri anni alla Camera",
+    "testo": [
+     "Propose regole simili per giunte e consigli degli enti locali. Fu segretaria della commissione Lavoro. Nel 2014 il suo partito la mise in testa alla lista per le europee e il 25 giugno lasciò Montecitorio."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Fino al 2019 si occupò di commercio internazionale. Fu relatrice, con il britannico Daniel Dalton, delle norme che fermano alla dogana le opere d’arte rubate o scavate di nascosto. Il primo voto dell’aula fu nell’ottobre 2018, quello finale nel marzo 2019.",
+     "Sua è anche la relazione sulla difesa di marchi e brevetti fuori dall’Unione, approvata nel giugno 2015."
+    ]
+   },
+   {
+    "titolo": "Dopo la politica",
+    "testo": [
+     "Dal 2017 insegna politica commerciale europea a Sciences Po, a Parigi. Nel 2021 ha fondato con altre “Il Cielo Itinerante”, che porta la scienza ai bambini dove le occasioni sono poche."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Non sono un fine, ma uno strumento.",
+   "dove": "Sulle quote di genere, “Alley Oop”, 25 febbraio 2026"
+  }
  },
  {
   "id": "zamparutti",
@@ -28605,16 +28751,41 @@
    "Parlamento europeo"
   ],
   "sintesi": "Emigrata in Belgio da bambina, nel 1984 fu eletta al Parlamento europeo.",
-  "biografia": "Il padre, contadino in provincia di Enna, aveva trovato lavoro in una fabbrica belga. Lei lo raggiunse nel 1963 con la madre e la sorella. Si pagò gli studi a Bruxelles facendo la donna delle pulizie e la commessa, e si laureò in lettere e filosofia. Dirigeva un giornale per gli emigrati quando il Pci la candidò: ebbe più di 88mila preferenze. A Strasburgo voleva portare uno statuto dei lavoratori emigranti. Al Senato seguì gli affari esteri e le politiche europee.",
+  "biografia": "Il padre, contadino a Villarosa, in provincia di Enna, aveva trovato lavoro in una fabbrica belga. Lei lo raggiunse nel 1963 con la madre e la sorella. Si pagò gli studi a Bruxelles facendo la donna delle pulizie e la commessa. Prese la laurea in lettere e filosofia nel 1978 e si specializzò in giornalismo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25296",
    "friuli-marinaro",
    "ddl-35574",
-   "ep-1597"
+   "ep-1597",
+   "eui-marinaro"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il giornale degli emigrati",
+    "testo": [
+     "Curava un periodico in novemila copie, “L’incontro dei lavoratori”: ne seguiva la direzione, la redazione e quanto altro serviva. Era anche segretaria della federazione belga del Pci. Il partito la candidò nel Nord-Ovest alle europee del 1984 ed ebbe 88.729 preferenze."
+    ]
+   },
+   {
+    "titolo": "A Strasburgo",
+    "testo": [
+     "Voleva che i governi accettassero lo statuto dei lavoratori emigranti, fino ad allora soltanto una risoluzione. Le sue interrogazioni partivano dalla vita di chi si era trasferito. Chiese conto delle impronte digitali prese agli stranieri, delle pensioni tassate due volte, in Belgio e in Italia, e dei problemi di chi ogni giorno passa il confine per lavorare. Il mandato finì nel 1989."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Tornò in Parlamento nel 2008, questa volta a Roma. Fino al 2013 seguì gli affari esteri e le politiche europee."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Adesso tutta l’emigrazione guarda a me. E sento questa responsabilità.",
+   "dove": "“Friuli nel mondo”, luglio 1984"
+  }
  },
  {
   "id": "antezza",
@@ -36343,7 +36514,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Infermiera, è stata deputata europea e poi vicepresidente del Senato.",
-  "biografia": "Cominciò a lavorare come infermiera e coordinò le professioni sanitarie di un istituto milanese. Per anni partì volontaria per il Bangladesh con un gruppo di chirurghi che opera i bambini. Nel 2009 fu eletta al Parlamento europeo. In Senato dal 2018, ha presieduto la commissione per l’infanzia e proposto norme sull’affido condiviso e sul bullismo. Il 23 novembre 2023, dopo un anno da capogruppo, è stata eletta vicepresidente dell’assemblea con 102 voti.",
+  "biografia": "È infermiera, specializzata nella gestione degli ospedali. Dal 2003 coordinò le professioni sanitarie all’Istituto Galeazzi di Milano. Per anni partì volontaria per il Bangladesh con un gruppo di chirurghi che opera i bambini.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32707",
@@ -36352,10 +36523,28 @@
    "ddl-51630",
    "ddl-52825",
    "ddl-57876",
-   "ep-96819"
+   "ep-96819",
+   "tre-ronzulli",
+   "sito-ronzulli",
+   "oe-ron"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Vi arrivò nel 2009 e lavorò nella commissione per l’occupazione e gli affari sociali. Fu vicepresidente della delegazione all’assemblea che riunisce l’Unione e i Paesi di Africa, Caraibi e Pacifico. L’11 giugno 2013 l’aula approvò una sua relazione sulle donne che si spostano in un altro Paese europeo per studiare o lavorare."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Senatrice dal 2018, ha presieduto la commissione parlamentare per l’infanzia e l’adolescenza. Ha proposto norme sull’affido condiviso e sul bullismo.",
+     "Il 23 novembre 2023, dopo un anno da capogruppo, è stata eletta vicepresidente dell’assemblea con 102 voti."
+    ]
+   }
+  ]
  },
  {
   "id": "russo-loredana",
@@ -40141,15 +40330,35 @@
    "Parlamento europeo"
   ],
   "sintesi": "Otto anni al Parlamento europeo, poi alla Camera per l’ambiente.",
-  "biografia": "Fu eletta al Parlamento europeo nel 2014 con il Movimento 5 Stelle e vi rimase fino al 2022. Arrivata alla Camera, è tra le prime firmatarie delle proposte da cui è nata la commissione d’inchiesta sui rifiuti e sugli illeciti ambientali. Ha chiesto regole per i voli dei jet privati, il divieto di importare prodotti ricavati dal canguro e una riconversione graduale degli allevamenti. Nell’aprile 2024 passò da Alleanza Verdi e Sinistra al Partito Democratico.",
+  "biografia": "Studiò design al Politecnico di Milano, poi lavorò in un consorzio dell’ateneo, dove seguiva i rapporti con l’estero. Nel 2009 vinse un bando della Provincia di Milano per giovani imprese: voleva ricavare abiti e accessori dagli scarti di plastica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-evi",
    "opo-evi",
-   "ep-124779"
+   "ep-124779",
+   "sito-evi",
+   "oe-evi-1",
+   "oe-evi-2",
+   "nor-2023-53"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Otto anni a Bruxelles",
+    "testo": [
+     "Entrò al Parlamento europeo nel 2014 con il Movimento 5 Stelle e ne uscì nel 2022. Fece parte delle commissioni per l’ambiente e per le petizioni dei cittadini. Partecipò anche a due inchieste, sulle emissioni delle auto e sul trasporto degli animali vivi.",
+     "Per due volte fu relatrice sul lavoro del Mediatore europeo, l’ufficio che raccoglie i reclami dei cittadini verso le istituzioni dell’Unione. Le sue relazioni furono approvate nel dicembre 2018 e nel febbraio 2022."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Deputata dal 2022, è prima firmataria di una delle cinque proposte da cui è nata la commissione d’inchiesta sui rifiuti e sugli illeciti ambientali. La legge è del 10 maggio 2023.",
+     "Ha chiesto regole per i voli dei jet privati, il divieto di importare prodotti ricavati dal canguro e una riconversione graduale degli allevamenti. Nell’aprile 2024 passò da Alleanza Verdi e Sinistra al Partito Democratico."
+    ]
+   }
+  ]
  },
  {
   "id": "ferrari-sara",
@@ -41142,10 +41351,11 @@
    "Diciannovesima legislatura (dal 2022)",
    "Deputata",
    "Consigliera regionale",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Assessora"
   ],
   "sintesi": "Guida il Partito Democratico dal 2023, prima donna a farlo.",
-  "biografia": "Nata in Svizzera, si laureò in giurisprudenza a Bologna. Fu parlamentare europea dal 2014 al 2019 e vicepresidente dell’Emilia-Romagna dal 2020 al 2022, con la delega alle politiche sociali. Il 26 febbraio 2023 vinse le primarie del Partito Democratico e ne divenne segretaria. La sua proposta per un’Agenzia del cinema è tra quelle confluite nella legge del 2026. Un’altra, che aumentava l’indennità di maternità e dava al padre un congedo uguale, è stata respinta.",
+  "biografia": "Nata in Svizzera, prese la maturità a Lugano e si laureò in giurisprudenza a Bologna, con due tesi sui migranti in carcere e sui diritti degli stranieri. Nel 2008 e nel 2012 andò a Chicago come volontaria nelle campagne elettorali di Barack Obama. Lavorò anche al documentario “Anija - La nave”, sull’arrivo degli albanesi in Italia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-schlein",
@@ -41153,10 +41363,40 @@
    "dait-2020",
    "avv-schlein",
    "sky-schlein",
-   "ep-124804"
+   "ep-124804",
+   "tre-schlein",
+   "sito-schlein",
+   "oe-sch",
+   "oe-sch-2",
+   "er-giunta-xi",
+   "er-schlein",
+   "mon-schlein",
+   "fel-schlein"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Vi rimase dal 2014 al 2019, nella commissione per lo sviluppo. L’8 luglio 2015 l’aula approvò la sua relazione sull’evasione fiscale che toglie risorse ai Paesi più poveri.",
+     "Seguì per il suo gruppo la riforma del regolamento di Dublino, che stabilisce quale Stato deve esaminare una domanda d’asilo. Il Parlamento approvò la propria posizione nel novembre 2017. La riforma non arrivò in fondo e nel 2021 la Commissione europea ritirò la proposta."
+    ]
+   },
+   {
+    "titolo": "In Emilia-Romagna",
+    "testo": [
+     "Dal 2020 al 2022 fu vicepresidente della Regione, con le deleghe al welfare, alla casa, ai giovani e al patto per il clima. Nel primo anno della pandemia il fondo sociale regionale passò da 43 a 55 milioni di euro."
+    ]
+   },
+   {
+    "titolo": "Alla Camera e alla guida del partito",
+    "testo": [
+     "Deputata dal 2022, vinse le primarie del Partito Democratico il 26 febbraio 2023 e ne divenne segretaria. Nessuna donna lo aveva guidato prima.",
+     "La sua proposta per un’Agenzia del cinema è tra quelle confluite nella legge del 2026. Un’altra, che aumentava l’indennità di maternità e dava al padre un congedo uguale, è stata respinta. Ha scritto “La nostra parte” e, con Susanna Turco, “L’imprevista”."
+    ]
+   }
+  ]
  },
  {
   "id": "semenzato",
@@ -50848,18 +51088,50 @@
   "gruppo": "Alleanza Nazionale, Il Popolo della Libertà, poi Nuovo Centrodestra",
   "ruoli": [
    "Parlamento europeo",
-   "Assessora"
+   "Assessora",
+   "Consigliera regionale"
   ],
-  "sintesi": "Vent’anni al Parlamento europeo, cinque da vicepresidente. Poi la Regione Lazio.",
-  "biografia": "Fu eletta al Parlamento europeo nel 1994, a ventinove anni, e vi rimase per quattro legislature. Dal 1997 lavorò nella commissione che si occupa di libertà, giustizia e affari interni. Fra il 2007 e il 2009 fece parte anche di quella per i diritti della donna. Dal luglio 2009 al giugno 2014 fu vicepresidente del Parlamento. In seguito è diventata vicepresidente della Regione Lazio, con la delega allo sviluppo economico, al commercio e all’artigianato.",
+  "sintesi": "Vent’anni al Parlamento europeo: scrisse le relazioni sui diritti dei minori.",
+  "biografia": "Ha studiato scienze politiche, con un master in diritto europeo. Aveva ventinove anni quando, nel 1994, entrò al Parlamento europeo. Vi rimase per quattro legislature.",
   "fonti": [
    "ep-1941",
-   "smau-angelilli"
+   "smau-angelilli",
+   "reg-angelilli",
+   "reg-lazio-giunta",
+   "oe-ang-1",
+   "oe-ang-2",
+   "oe-ang-3",
+   "oe-ang-4",
+   "gdm-angelilli",
+   "eun-angelilli",
+   "ansa-ang",
+   "dait-2023"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I diritti dei minori",
+    "testo": [
+     "Dal 1997 lavorò nella commissione che si occupa di libertà, giustizia e affari interni; fra il 2007 e il 2009 fu anche in quella per i diritti della donna. Scrisse la relazione sul risarcimento alle vittime di reato, votata nel 2003.",
+     "Nel gennaio 2008 l’aula approvò la sua relazione sulla strategia europea per i diritti dei minori: 630 voti a favore e 26 contrari. A ottobre toccò al programma che protegge i ragazzi su internet, anche questo affidato a lei. Fu poi relatrice della direttiva contro l’abuso e lo sfruttamento sessuale dei minori, votata il 27 ottobre 2011 con 541 sì."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente del Parlamento",
+    "testo": [
+     "Tenne l’incarico dal luglio 2009 al giugno 2014. In quegli anni fu anche mediatrice per i bambini portati all’estero da uno dei genitori. Il suo ufficio cercava un accordo fra padre e madre e spiegava a quali autorità rivolgersi. Nell’aprile 2014 raccontò che le richieste di aiuto erano state 93 in dodici mesi."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Dal marzo 2023 è vicepresidente della Regione Lazio. Ha la delega allo sviluppo economico, al commercio, all’artigianato, all’industria e ai rapporti con l’estero. Nel maggio 2026 la Regione ha stanziato 9,5 milioni di euro per le reti d’impresa, i gruppi di negozi e botteghe che lavorano insieme."
+    ]
+   }
+  ]
  },
  {
   "id": "todini",
@@ -53080,17 +53352,43 @@
    "Consigliera comunale"
   ],
   "sintesi": "Agricoltrice di Lonigo, a venticinque anni entrò nel Consiglio regionale del Veneto.",
-  "biografia": "Dal 2014 conduce un’azienda agricola a Lonigo, nel Vicentino, dove coltiva la vite. Fu eletta al Consiglio regionale del Veneto nel 2015, la più giovane dell’aula, e di nuovo nel 2020. Fu vicepresidente della commissione per l’agricoltura e seguì anche ambiente e sanità. Per un anno fu anche consigliera comunale a Lonigo. Nel 2024 fu eletta al Parlamento europeo. Lavora nella commissione per l’agricoltura ed è fra i vicepresidenti di quella che esamina le petizioni dei cittadini.",
+  "biografia": "Dal 2014 conduce un’azienda agricola a Lonigo, nel Vicentino, dove coltiva la vite.",
   "fonti": [
    "ep-257130",
    "dait-guarda",
    "rm-guarda",
-   "eunews-avs-2024"
+   "eunews-avs-2024",
+   "min-2020",
+   "pfas-guarda",
+   "qs-guarda",
+   "sito-guarda",
+   "bur-energia"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Entrò nel Consiglio regionale del Veneto nel 2015, la più giovane dell’aula, e fu rieletta nel 2020. Fu vicepresidente della commissione per l’agricoltura e seguì anche ambiente e sanità. Per un anno fu consigliera comunale a Lonigo."
+    ]
+   },
+   {
+    "titolo": "L’acqua e i Pfas",
+    "testo": [
+     "I Pfas sono sostanze chimiche industriali che hanno inquinato l’acqua di una parte del Veneto. Nel novembre 2016 il Consiglio approvò una sua mozione: chiedeva di cercare tutti gli scarichi che li contengono, anche quelli delle fabbriche. Un’altra, pure approvata, chiedeva consigli chiari per le donne in gravidanza.",
+     "Lavorò anche alle norme sulle comunità energetiche, i gruppi di cittadini che producono energia insieme. La legge regionale è del luglio 2022."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Nel 2024 fu eletta al Parlamento europeo. Lavora nella commissione per l’agricoltura ed è fra i vicepresidenti di quella che esamina le petizioni dei cittadini."
+    ]
+   }
+  ]
  },
  {
   "id": "scuderi",
@@ -53192,19 +53490,56 @@
   "ruoli": [
    "Parlamento europeo",
    "Sindaca",
-   "Assessora"
+   "Assessora",
+   "Vicesindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Imprenditrice agricola, è sindaca di Pavone del Mella e deputata europea.",
-  "biografia": "Laureata in Scienze politiche, è imprenditrice agricola nella Bassa bresciana. In Provincia di Brescia fu assessora ai lavori pubblici e poi consigliera con le deleghe alla scuola, allo sport e all’ambiente. Nel giugno 2024 i cittadini di Pavone del Mella la confermarono sindaca per la terza volta. Negli stessi giorni fu eletta al Parlamento europeo con 18.787 preferenze. Lavora nella commissione per l’occupazione e gli affari sociali e in quella per l’industria e l’energia.",
+  "biografia": "Ha studiato scienze politiche ed è imprenditrice agricola nella Bassa bresciana.",
   "fonti": [
    "ep-257143",
    "quibrescia-vivaldini",
-   "gdb-vivaldini"
+   "gdb-vivaldini",
+   "min-2004",
+   "min-2009",
+   "min-2014",
+   "gdb-viv-2010",
+   "gdp-vivaldini",
+   "gdg-vivaldini",
+   "pav-vivaldini",
+   "oe-viv",
+   "oe-viv-2",
+   "gdb-viv-2025"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Pavone del Mella",
+    "testo": [
+     "Cominciò dal suo paese: assessora nel 2004, vicesindaca nel 2009, sindaca dal 2014. Nel giugno 2024 i cittadini la confermarono per la terza volta. Nella Giunta tiene per sé il personale, l’innovazione, lo sport e la cultura."
+    ]
+   },
+   {
+    "titolo": "In Provincia",
+    "testo": [
+     "Nel Consiglio provinciale di Brescia entrò nel 2004. Dal luglio 2010 al 2014 fu assessora ai lavori pubblici, un incarico che nessuna donna aveva avuto prima a Brescia. Raccontò dei cantieri aperti: trenta chilometri di piste ciclabili in appalto e la variante stradale fra Barghe e Idro. Più tardi, da consigliera, seguì la scuola, lo sport e l’ambiente. Nel 2022 passò al consiglio di amministrazione di Acque Bresciane."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Vi fu eletta nel giugno 2024 con 18.787 preferenze. Lavora nella commissione per l’occupazione e gli affari sociali e in quella per l’industria e l’energia.",
+     "È stata una dei tre relatori del regolamento che apre alle imprese un po’ più grandi alcune regole più leggere, finora riservate alle piccole e medie. L’aula lo ha approvato il 24 novembre 2026 con 572 voti a favore."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "È un impegno che richiede preparazione e capacità di mediazione, ma che offre anche grandi soddisfazioni.",
+   "dove": "Sul primo anno in Europa, “Giornale di Brescia”, 13 settembre 2025"
+  }
  },
  {
   "id": "corrado-annalisa",
@@ -53415,26 +53750,53 @@
   "id": "zambelli",
   "nome": "Stefania",
   "cognome": "Zambelli",
-  "nascita": "1971",
+  "nascita": "1971-04-06",
   "luogo": "Salò",
   "regione": "Lombardia",
   "mandati": "Parlamento europeo, dal 2019 al 2024",
   "gruppo": "Lega, poi Forza Italia",
   "ruoli": [
    "Parlamento europeo",
-   "Vicesindaca"
+   "Vicesindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Fu relatrice della direttiva europea che protegge chi lavora con sostanze cancerogene.",
-  "biografia": "Lavorava nell’amministrazione della sanità. Nel 2009 diventò vicesindaca di Salò, con le deleghe alla sicurezza, al turismo, al commercio e alle pari opportunità. Nel 2019 fu eletta al Parlamento europeo. Nella commissione per l’occupazione fu relatrice, dal 2021, della quarta revisione della direttiva che protegge i lavoratori dalle sostanze cancerogene. Fece parte anche delle commissioni speciali sulla lotta contro il cancro e sulla pandemia. Nel 2023 passò a Forza Italia.",
+  "biografia": "Lavorava nell’amministrazione della sanità.",
   "fonti": [
    "ep-197586",
    "ppe-zambelli",
-   "gdb-zambelli"
+   "gdb-zambelli",
+   "min-2009",
+   "min-2019",
+   "oe-zam",
+   "oe-zam-2",
+   "gdb-zam-2023"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "A Salò",
+    "testo": [
+     "Fu vicesindaca della sua città dal 2009 al 2014, con le deleghe alla sicurezza, al turismo, al commercio, alla protezione civile e alle pari opportunità. Sedette anche nel consiglio di amministrazione dell’agenzia regionale per l’ambiente. Nel 2019 tornò in Consiglio comunale."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Fu eletta nello stesso 2019 con la Lega. Lavorò nella commissione per l’occupazione e in quelle speciali sulla lotta contro il cancro e sulla pandemia. Nel 2023 passò a Forza Italia. Il mandato finì nel luglio 2024."
+    ]
+   },
+   {
+    "titolo": "Le sostanze pericolose sul lavoro",
+    "testo": [
+     "Il Parlamento le affidò la quarta revisione della direttiva che protegge i lavoratori dalle sostanze cancerogene. La nuova versione copre anche quelle che danneggiano la fertilità.",
+     "Il 17 febbraio 2022 passò con 686 voti a favore e 4 contrari. È la direttiva 431 del 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "adamo-giulia",

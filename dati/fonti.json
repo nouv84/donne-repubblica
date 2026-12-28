@@ -28578,5 +28578,330 @@
   "titolo": "Cambiano nome quattordici tra strade e luoghi della città",
   "ente": "PalermoToday, 19 dicembre 2026",
   "url": "https://www.palermotoday.it/cronaca/intitolazione-strade-gigi-burruano-elda-pucci-enzo-tortora.html"
+ },
+ "reg-angelilli": {
+  "titolo": "Roberta Angelilli, vicepresidente",
+  "ente": "Regione Lazio",
+  "url": "https://www.regione.lazio.it/la-regione/giunta/roberta-angelilli"
+ },
+ "reg-lazio-giunta": {
+  "titolo": "Presentata la nuova Giunta",
+  "ente": "Regione Lazio, 12 marzo 2023",
+  "url": "https://www.regione.lazio.it/notizie/presentata-nuova-giunta"
+ },
+ "oe-ang-1": {
+  "titolo": "Strategia europea sui diritti dei minori",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 16 gennaio 2008",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1021276"
+ },
+ "oe-ang-2": {
+  "titolo": "Direttiva contro l’abuso sessuale dei minori",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 27 ottobre 2011",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1173683"
+ },
+ "oe-ang-3": {
+  "titolo": "Programma per la protezione dei minori in rete",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 22 ottobre 2008",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1054225"
+ },
+ "oe-ang-4": {
+  "titolo": "Risarcimento alle vittime di reato",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2002/0247(CNS)"
+ },
+ "gdm-angelilli": {
+  "titolo": "Minori sottratti, un’italiana difende i diritti dei genitori",
+  "ente": "La Gazzetta del Mezzogiorno, novembre 2011",
+  "url": "https://www.lagazzettadelmezzogiorno.it/news/puglia/317395/minori-sottratti-unitaliana-difende-i-diritti-dei-genitori.html"
+ },
+ "eun-angelilli": {
+  "titolo": "Sottrazioni internazionali di minori, la campagna europea",
+  "ente": "Eunews, 15 aprile 2014",
+  "url": "https://www.eunews.it/2014/04/15/sottrazioni-internazionali-di-minori-lue-lancia-campagna-informativa-e-studia-nuove-normative/"
+ },
+ "ansa-ang": {
+  "titolo": "Dalla Regione Lazio 9,5 milioni per le reti d’impresa",
+  "ente": "Ansa, 22 maggio 2026",
+  "url": "https://www.ansa.it/lazio/notizie/2026/05/22/dalla-regione-lazio-95-milioni-per-le-reti-dimpresa-martedi-al-via-il-bando_ed41a87e-5424-44a1-b7fe-9aeb3fb67d42.html"
+ },
+ "tre-ronzulli": {
+  "titolo": "Ronzulli, Licia",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/eol-ronzulli-licia/"
+ },
+ "sito-ronzulli": {
+  "titolo": "Chi sono",
+  "ente": "Sito di Licia Ronzulli",
+  "url": "https://www.liciaronzulli.com/chi-sono/"
+ },
+ "oe-ron": {
+  "titolo": "La mobilità delle donne per studio e lavoro nell’Unione",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 11 giugno 2013",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2013/2009(INI)"
+ },
+ "sito-evi": {
+  "titolo": "Biografia",
+  "ente": "Sito di Eleonora Evi",
+  "url": "https://www.eleonoraevi.com/blank-1"
+ },
+ "oe-evi-1": {
+  "titolo": "Le attività del Mediatore europeo nel 2017",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 13 dicembre 2018",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1566781"
+ },
+ "oe-evi-2": {
+  "titolo": "Le attività del Mediatore europeo nel 2020",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 16 febbraio 2022",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1694131"
+ },
+ "nor-2023-53": {
+  "titolo": "Legge 10 maggio 2023, n. 53, con i lavori preparatori",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-05-10;53"
+ },
+ "tre-schlein": {
+  "titolo": "Schlein, Elly",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/eol-schlein-elly/"
+ },
+ "sito-schlein": {
+  "titolo": "Biografia",
+  "ente": "Sito di Elly Schlein",
+  "url": "https://www.ellyschlein.it/biografia"
+ },
+ "oe-sch": {
+  "titolo": "Evasione fiscale e Paesi in via di sviluppo",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 8 luglio 2015",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2015/2058(INI)"
+ },
+ "oe-sch-2": {
+  "titolo": "La riforma del regolamento di Dublino",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2016/0133(COD)"
+ },
+ "er-giunta-xi": {
+  "titolo": "La Giunta della XI legislatura",
+  "ente": "Regione Emilia-Romagna",
+  "url": "https://www.regione.emilia-romagna.it/storia/xi-legislatura/giunta-della-xi-legislatura"
+ },
+ "er-schlein": {
+  "titolo": "Il sostegno della Regione a persone e famiglie nell’emergenza",
+  "ente": "Regione Emilia-Romagna, 16 febbraio 2021",
+  "url": "https://notizie.regione.emilia-romagna.it/archivio-comunicati/welfare-il-sostegno-della-regione-a-persone-e-famiglie-in-difficolta-nel-perdurare-dell2019emergenza-coronavirus-schlein-201cstanziati-oltre-100-milioni-sul-sociale-dall2019inizio-dell2019emergenza201d"
+ },
+ "mon-schlein": {
+  "titolo": "La nostra parte",
+  "ente": "Mondadori, 2022",
+  "url": "https://www.mondadori.it/libri/la-nostra-parte-elly-schlein/"
+ },
+ "fel-schlein": {
+  "titolo": "L’imprevista",
+  "ente": "Feltrinelli, 2024",
+  "url": "https://www.feltrinellieditore.it/opera/limprevista/"
+ },
+ "eui-marinaro": {
+  "titolo": "Le interrogazioni di Francesca Marinaro, 1984–1986",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=rapport+Marinaro"
+ },
+ "anpi-macciocchi": {
+  "titolo": "Maria Antonietta Macciocchi",
+  "ente": "Anpi",
+  "url": "https://www.anpi.it/biografia/maria-antonietta-macciocchi"
+ },
+ "tre-macciocchi": {
+  "titolo": "Macciocchi, Maria Antonietta",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/maria-antonietta-macciocchi/"
+ },
+ "tesi-macciocchi": {
+  "titolo": "Maria Antonietta Macciocchi, tesi di dottorato di Eleonora Selvi",
+  "ente": "Università Roma Tre",
+  "url": "https://arcadia.sba.uniroma3.it/bitstream/2307/504/1/TesiEleonoraSelvi.pdf"
+ },
+ "cam-macciocchi-8": {
+  "titolo": "Maria Antonietta Macciocchi, ottava legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/maria-antonietta-macciocchi-19220723/leg-repubblica-VIII"
+ },
+ "eui-macciocchi": {
+  "titolo": "L’obiezione di coscienza, riunioni della commissione giuridica, 1982",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=objection+de+conscience+Macciocchi"
+ },
+ "eui-macciocchi-2": {
+  "titolo": "Il voto alle comunali per i cittadini europei, 1983",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=Macciocchi+rapport"
+ },
+ "una-macciocchi": {
+  "titolo": "Maria Antonietta Macciocchi",
+  "ente": "Una donna al giorno",
+  "url": "https://www.unadonnalgiorno.it/maria-antonietta-macciocchi/"
+ },
+ "mv-squarcialupi": {
+  "titolo": "Addio a Vera Squarcialupi",
+  "ente": "Messaggero Veneto, 7 aprile 2021",
+  "url": "https://www.messaggeroveneto.it/cronaca/addio-a-vera-squarcialupi-senatrice-del-pci-ed-eurodeputata-xnfntzzn"
+ },
+ "rep-squarcialupi": {
+  "titolo": "Vera Squarcialupi, voce storica del Gazzettino Padano",
+  "ente": "la Repubblica Milano, 6 aprile 2021",
+  "url": "https://milano.repubblica.it/cronaca/2021/04/06/news/vera_squarcialupi_morta_milano_giornalista_senatrice_europarlamentare-295306658/"
+ },
+ "ts-squarcialupi": {
+  "titolo": "Squarcialupi, Vera",
+  "ente": "Musei civici di Trieste, Fototeca",
+  "url": "https://beniculturali.comune.trieste.it/autore/?s_id=54229"
+ },
+ "eui-squarcialupi": {
+  "titolo": "Le relazioni di Vera Squarcialupi",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=PE1+AP+RP+Squarcialupi"
+ },
+ "taz-squarcialupi": {
+  "titolo": "Tour d’Europa",
+  "ente": "taz, archivio",
+  "url": "https://taz.de/Tour-dEuropa/!1655867/"
+ },
+ "uisp-squarcialupi": {
+  "titolo": "In memoria di Vera Squarcialupi",
+  "ente": "Uisp, 16 aprile 2021",
+  "url": "https://www.uisp.it/nazionale/pagina/in-memoria-di-vera-squarcialupi-al-fianco-delluisp-per-i-diritti"
+ },
+ "gdb-viv-2010": {
+  "titolo": "Broletto, la Vivaldini ai Lavori pubblici",
+  "ente": "Giornale di Brescia, 13 luglio 2010",
+  "url": "https://www.giornaledibrescia.it/brescia-e-hinterland/broletto-la-vivaldini-ai-lavori-pubblici-t1ea1p9i"
+ },
+ "gdp-vivaldini": {
+  "titolo": "Mariateresa Vivaldini nel cda di Acque Bresciane",
+  "ente": "Gardapost, 15 aprile 2022",
+  "url": "https://www.gardapost.it/2022/04/15/mariateresa-vivaldini-nel-cda-di-acque-bresciane/"
+ },
+ "gdg-vivaldini": {
+  "titolo": "Brescia, Mariateresa Vivaldini",
+  "ente": "Giornale del Garda",
+  "url": "https://www.giornaledelgarda.info/brescia-mariateresa-vivaldini/"
+ },
+ "pav-vivaldini": {
+  "titolo": "La sindaca",
+  "ente": "Comune di Pavone del Mella",
+  "url": "https://www.comune.pavone-del-mella.bs.it/amministrazione/persone/persona_1.html"
+ },
+ "oe-viv": {
+  "titolo": "Agevolazioni per le imprese a media capitalizzazione",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 24 novembre 2026",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1925010"
+ },
+ "oe-viv-2": {
+  "titolo": "Il regolamento sulle imprese a media capitalizzazione, le relatrici e i relatori",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2025/0130(COD)"
+ },
+ "gdb-viv-2025": {
+  "titolo": "Vivaldini, il primo anno in Europa",
+  "ente": "Giornale di Brescia, 13 settembre 2025",
+  "url": "https://www.giornaledibrescia.it/politica/vivaldini-europa-tutelo-brescia-imprese-agricoltura-infrastrutture-ksbvz4o4"
+ },
+ "oe-zam": {
+  "titolo": "La protezione dalle sostanze cancerogene sul lavoro",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 17 febbraio 2022",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1694190"
+ },
+ "oe-zam-2": {
+  "titolo": "La direttiva 2022/431, le tappe",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2020/0262(COD)"
+ },
+ "gdb-zam-2023": {
+  "titolo": "Regionali, intervista a Stefania Zambelli",
+  "ente": "Giornale di Brescia, 5 febbraio 2023",
+  "url": "https://www.giornaledibrescia.it/brescia-e-hinterland/regionali-zambelli-lega-la-lombardia-deve-essere-piu-competitiva-e-ricca-di-servizi-nkbyd9hz"
+ },
+ "all-mosca": {
+  "titolo": "Quote di genere, i 15 anni della legge Golfo-Mosca",
+  "ente": "Alley Oop, Il Sole 24 Ore, 25 febbraio 2026",
+  "url": "https://alleyoop.ilsole24ore.com/2026/02/25/quote-di-genere-i-15-anni-della-legge-golfo-mosca-per-le-societa-quotate-e-pubbliche/"
+ },
+ "iod-mosca": {
+  "titolo": "Alessia Mosca, intervista",
+  "ente": "Io donna, 10 settembre 2022",
+  "url": "https://www.iodonna.it/attualita/storie-e-reportage/2022/09/10/alessia-mosca/"
+ },
+ "sito-mosca": {
+  "titolo": "Curriculum",
+  "ente": "Sito di Alessia Mosca",
+  "url": "https://alessiamosca.it/resume/"
+ },
+ "cam-mosca-17": {
+  "titolo": "Alessia Mosca, diciassettesima legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/alessia-maria-mosca-19750523/leg-repubblica-XVII"
+ },
+ "oe-mos-1": {
+  "titolo": "L’importazione di beni culturali",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 25 ottobre 2018",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1559292"
+ },
+ "oe-mos-2": {
+  "titolo": "Il regolamento sui beni culturali, le tappe",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2017/0158(COD)"
+ },
+ "oe-mos-3": {
+  "titolo": "Marchi e brevetti nei Paesi terzi",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 9 giugno 2015",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1392615"
+ },
+ "cielo-mosca": {
+  "titolo": "Chi siamo",
+  "ente": "Il Cielo Itinerante",
+  "url": "https://ilcieloitinerante.it/chi-siamo/"
+ },
+ "pfas-guarda": {
+  "titolo": "Pfas, censimento degli scarichi: mozione approvata",
+  "ente": "Sito di Cristina Guarda, 15 novembre 2016",
+  "url": "https://www.cristinaguarda.it/ambiente/pfas-censimento-degli-scarichi-mozione-approvata/"
+ },
+ "qs-guarda": {
+  "titolo": "Pfas, approvata la mozione per una maternità informata",
+  "ente": "Quotidiano Sanità",
+  "url": "https://www.quotidianosanita.it/regioni-e-asl/pfas-approvata-mozione-per-una-maternit-informata-coletto-attenzione-a-gestanti-e-mamme-scattata-da-tempo/"
+ },
+ "sito-guarda": {
+  "titolo": "Cristina Guarda",
+  "ente": "Sito di Cristina Guarda",
+  "url": "https://www.cristinaguarda.it/cristina-guarda/"
+ },
+ "bur-energia": {
+  "titolo": "Legge regionale 5 luglio 2022, n. 16, sulle comunità energetiche",
+  "ente": "Bollettino ufficiale della Regione Veneto",
+  "url": "https://bur.regione.veneto.it/BurvServices/Pubblica/DettaglioLegge.aspx?id=480529"
+ },
+ "mbn-cassanmagnago": {
+  "titolo": "L’ultimo saluto a Maria Luisa Cassanmagnago",
+  "ente": "MBNews, 6 agosto 2008",
+  "url": "https://www.mbnews.it/2008/08/lultimo-saluto-a-maria-luisa-cassanmagnago/"
+ },
+ "cam-cas-2265": {
+  "titolo": "Proposta di legge 2265 sui consultori, 12 luglio 1973",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/documenti/progetti-legge/19730712-2265-cassanmagnago-cerretti-ed-altri"
+ },
+ "eui-cassanmagnago": {
+  "titolo": "Le relazioni di Maria Luisa Cassanmagnago Cerretti, 1977–1979",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=rapport+Cassanmagnago"
+ },
+ "bib-cassanmagnago": {
+  "titolo": "Giulia Vassallo, Maria Luisa Cassanmagnago Cerretti",
+  "ente": "Biblion edizioni, 2025",
+  "url": "https://www.biblionedizioni.it/prodotto/maria-luisa-cassanmagnago-cerretti/"
+ },
+ "citt-cassanmagnago": {
+  "titolo": "Vimercate, l’Europa e la politica",
+  "ente": "Il Cittadino di Monza e Brianza, 23 marzo 2009",
+  "url": "https://www.ilcittadinomb.it/news/senza-categoria/vimercate-leuropa-e-la-politica-maria-luisa-cassanmagnago/"
  }
 }
