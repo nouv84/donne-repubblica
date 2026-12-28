@@ -31999,17 +31999,60 @@
    "Parlamento europeo"
   ],
   "sintesi": "Economista, ha guidato la commissione Affari economici del Parlamento europeo.",
-  "biografia": "Studiò alla Bocconi e prese il dottorato negli Stati Uniti, alla Carnegie Mellon di Pittsburgh. Insegnava all’università Carlos III di Madrid quando le proposero la candidatura. Da deputata seguì lavoro e pensioni. Il suo primo libro, “Talento da svendere”, parla di chi lascia l’Italia per lavorare all’estero. Nel 2019 fu eletta al Parlamento europeo e a settembre diventò presidente della commissione per i Problemi economici e monetari, fino al 2024. Poi ha guidato la commissione speciale sulla crisi degli alloggi.",
+  "biografia": "Economista, studiò alla Bocconi e prese il dottorato negli Stati Uniti, alla Carnegie Mellon di Pittsburgh. Fu deputata e dal 2019 è al Parlamento europeo, dove ha guidato due commissioni.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "bocconi-tinagli",
    "bruegel-tinagli",
    "eunews-tinagli",
-   "ep-197591"
+   "ep-197591",
+   "tre-tinagli",
+   "este-tinagli",
+   "sc-tinagli",
+   "oe-casa-1",
+   "oe-casa-2",
+   "oe-crediti",
+   "oe-inveu-1",
+   "oe-inveu-2",
+   "oe-banche",
+   "oe-statlav"
   ],
   "camera": "https://storia.camera.it/deputato/irene-tinagli-19740416",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’università e i libri",
+    "testo": [
+     "Dal 2009 insegnò all’università Carlos III di Madrid. Fu consulente delle Nazioni Unite e della Commissione europea.",
+     "Il suo primo libro, “Talento da svendere”, uscì nel 2008 e parla di chi lascia l’Italia per lavorare all’estero. Seguirono “Un futuro a colori”, nel 2014, e “La grande ignoranza”, nel 2019."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Nel 2013 fu eletta in Emilia-Romagna con Scelta civica, quando insegnava ancora a Madrid. Da deputata seguì lavoro e pensioni. Firmò 63 progetti di legge, fra suoi e di colleghi. Dal 2021 al 2023 fu vicesegretaria del Partito democratico."
+    ]
+   },
+   {
+    "titolo": "Le banche e gli investimenti",
+    "testo": [
+     "Nel settembre 2019 diventò presidente della commissione per i Problemi economici e monetari e la guidò fino al luglio 2024.",
+     "Fu relatrice, con José Manuel Fernandes, di InvestEU, il programma che usa la garanzia dell’Unione per sostenere gli investimenti. Il testo passò il 9 marzo 2021 con 496 voti favorevoli, 57 contrari e 144 astensioni.",
+     "Con Esther de Lange seguì la direttiva su chi compra e gestisce i crediti che le banche non riescono a riscuotere, approvata nell’ottobre 2021. Fu relatrice anche delle statistiche europee sul lavoro nelle imprese, nel 2025, e delle regole per le banche in crisi, nel marzo 2026."
+    ]
+   },
+   {
+    "titolo": "La crisi degli alloggi",
+    "testo": [
+     "Dal gennaio 2025 presiede la commissione speciale sulla crisi degli alloggi. La relazione della commissione, scritta da Borja Giménez Larraz, fu approvata il 10 marzo 2026 con 367 voti favorevoli, 166 contrari e 84 astensioni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Ho sempre amato scrivere e analizzare le questioni complesse.",
+   "dove": "intervista dell’Università Bocconi, marzo 2024"
+  }
  },
  {
   "id": "ruocco",
@@ -51548,19 +51591,56 @@
   "ruoli": [
    "Parlamento europeo",
    "Sindaca",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
-  "sintesi": "Avvocata, fu sindaca di Lula, il suo paese, e poi per un anno al Parlamento europeo.",
-  "biografia": "Si laureò in Legge a Cagliari e divenne avvocata nel 1990. Dal 1988 al 1992 fu nella giunta comunale di Lula, dove si occupò di servizi sociali. Fece poi parte della commissione regionale per le pari opportunità. Nel maggio 2002 fu eletta sindaca di Lula, a quarantatré anni, e lo rimase fino al 2007. Entrò al Parlamento europeo nel settembre 2008, a legislatura in corso. Lavorò nella commissione per le libertà civili, la giustizia e gli affari interni e nella delegazione per i rapporti con il Maghreb.",
+  "sintesi": "Avvocata, nel 2002 diventò sindaca di Lula, che da dieci anni non ne aveva uno.",
+  "biografia": "Si laureò in Legge a Cagliari e divenne avvocata nel 1990. Nel 2002 fu eletta sindaca di Lula, il suo paese, che non ne aveva uno da dieci anni. Nel 2008 entrò al Parlamento europeo.",
   "fonti": [
    "ep-93776",
    "tutt-lula",
-   "pb-calia"
+   "pb-calia",
+   "od2003",
+   "dait-2007",
+   "dait-2023",
+   "sap-calia",
+   "cor-calia",
+   "man-calia",
+   "nsa-lula",
+   "nsa-calia-1",
+   "nsa-calia-2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Un paese senza sindaco",
+    "testo": [
+     "Dal 1988 al 1992 fu nella giunta comunale di Lula, dove si occupò di servizi sociali. Nell’estate del 1992 la sindaca Mariangela Marras e tutta la giunta si dimisero, dopo anni di attentati. Nessuno volle più candidarsi e il Comune passò a un commissario.",
+     "Fece poi parte della commissione regionale per le pari opportunità."
+    ]
+   },
+   {
+    "titolo": "Il voto del maggio 2002",
+    "testo": [
+     "Dieci anni dopo guidò l’unica lista in gara. Per rendere valido il voto doveva andare alle urne più della metà degli elettori. Nelle settimane prima una bomba era esplosa davanti alla caserma dei carabinieri.",
+     "Il 27 maggio 2002 i voti validi furono 767. Il presidente della Camera, Pier Ferdinando Casini, le telefonò per farle gli auguri. Aveva quarantatré anni e restò sindaca fino al 2007."
+    ]
+   },
+   {
+    "titolo": "In Europa e di nuovo a Lula",
+    "testo": [
+     "Entrò al Parlamento europeo nel settembre 2008, a legislatura in corso, al posto di Giuseppe Castiglione. Lavorò nella commissione per le libertà civili, la giustizia e gli affari interni e nella delegazione per i rapporti con il Maghreb. Il mandato finì nel luglio 2009.",
+     "A Lula sedette all’opposizione dal 2007 all’aprile 2011. Nel giugno 2022 si ripresentò come sindaca: vinse un altro candidato e lei tornò in consiglio."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Lavorerò per l’unità e ho molta fiducia nel cuore buono dei cittadini di Lula.",
+   "dove": "il giorno dell’elezione a sindaca, maggio 2002"
+  }
  },
  {
   "id": "giuntini",
@@ -51702,16 +51782,55 @@
    "Vicesindaca"
   ],
   "sintesi": "Avvocata tributarista, seguì i conti di Genova, dell’Unione europea e di Milano.",
-  "biografia": "Lavorava come avvocata tributarista a Genova. Nel 2007 la sindaca Marta Vincenzi la chiamò in giunta come assessora al Bilancio. Due anni dopo fu eletta al Parlamento europeo con più di 45 mila preferenze ed entrò nella commissione per i bilanci. Rappresentò il Parlamento nella trattativa sul bilancio dell’Unione per il 2012. Dal 2013 fu assessora al Bilancio a Milano con il sindaco Giuliano Pisapia. Nel luglio 2015 diventò vicesindaca. L’anno dopo si presentò alle primarie del centrosinistra per il sindaco di Milano.",
+  "biografia": "Avvocata tributarista di Genova, fu allieva di Victor Uckmar e lavorò con lui fino al 2007. Da allora seguì i conti pubblici di due città e dell’Unione europea.",
   "fonti": [
    "ep-96979",
    "pan-balzani",
-   "aff-balzani"
+   "aff-balzani",
+   "min-2008",
+   "dait-2015",
+   "mit-balzani",
+   "class-balzani",
+   "oe-bil12-1",
+   "oe-bil12-2",
+   "oe-banane-1",
+   "oe-banane-2",
+   "gio-balzani",
+   "vita-balzani",
+   "esp-balzani",
+   "ansa-balzani"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Assessora a Genova",
+    "testo": [
+     "Nel 2007 la sindaca Marta Vincenzi la chiamò in giunta, al Bilancio. Vi restò due anni, fino all’elezione europea."
+    ]
+   },
+   {
+    "titolo": "Il bilancio dell’Unione",
+    "testo": [
+     "Nel 2009 entrò al Parlamento europeo con più di 45 mila preferenze e lavorò nella commissione per i bilanci. Fu relatrice, con José Manuel Fernandes, del bilancio dell’Unione per il 2012 e rappresentò il Parlamento nella trattativa con i governi. L’accordo passò il 1º dicembre 2011 con 453 voti favorevoli, 124 contrari e 26 astensioni.",
+     "All’inizio dello stesso anno era stata relatrice dell’accordo di Ginevra sul commercio delle banane con i Paesi dell’America Latina, approvato il 3 febbraio 2011."
+    ]
+   },
+   {
+    "titolo": "Milano e i fondi pensione",
+    "testo": [
+     "Nel marzo 2013 diventò assessora al Bilancio di Milano, con il sindaco Giuliano Pisapia. Due anni dopo il Comune lasciò scegliere ai cittadini come spendere nove milioni di euro, uno per ogni zona. I voti furono oltre 30 mila.",
+     "Nel luglio 2015 fu nominata vicesindaca. L’anno dopo si presentò alle primarie del centrosinistra per il sindaco di Milano.",
+     "Dal febbraio 2022 fu commissaria della Covip, l’autorità che vigila sui fondi pensione. Nel marzo 2025 ne era presidente facente funzioni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Dietro un bilancio partecipativo che funziona, c’è un passo indietro della politica e un passo in avanti dei cittadini.",
+   "dove": "intervista a Vita, ottobre 2015"
+  }
  },
  {
   "id": "alfano",
@@ -52381,16 +52500,39 @@
    "Assessora"
   ],
   "sintesi": "Medica del lavoro, lasciò Strasburgo nel 2023 per la giunta della Regione Lazio.",
-  "biografia": "Nata nel Salento, è medica chirurga, specialista in medicina del lavoro. Cominciò la politica a Roma: nel 2013 fu eletta consigliera del I Municipio. Nel 2019 entrò al Parlamento europeo. Lavorò nella commissione per l’ambiente e la sanità pubblica e, dal febbraio 2020, in quella per i diritti della donna e l’uguaglianza di genere. Lasciò il seggio nell’aprile 2023, dopo la nomina ad assessora della Regione Lazio. Le sono affidate la cultura, le pari opportunità, le politiche giovanili e della famiglia, il servizio civile.",
+  "biografia": "Nata nel Salento, è medica chirurga, specialista in medicina del lavoro. Fu eletta al Parlamento europeo nel 2019. Dal marzo 2023 è assessora della Regione Lazio.",
   "fonti": [
    "ep-197789",
    "lazio-baldassarre",
-   "lazio-giunta-2023"
+   "lazio-giunta-2023",
+   "dait-2023",
+   "oe-farmaci",
+   "lazio-servizi",
+   "riv-baldassarre",
+   "lazio-famiglia",
+   "ansa-famiglia"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Da Roma a Strasburgo",
+    "testo": [
+     "Cominciò la politica a Roma: nel 2013 fu eletta consigliera del I Municipio.",
+     "Al Parlamento europeo lavorò nella commissione per l’ambiente e la sanità pubblica e, dal febbraio 2020, in quella per i diritti della donna e l’uguaglianza di genere. Seguì per il suo gruppo la relazione sulla strategia europea per i farmaci, votata il 24 novembre 2021."
+    ]
+   },
+   {
+    "titolo": "In Regione Lazio",
+    "testo": [
+     "Lasciò il seggio nell’aprile 2023, dopo la nomina nella giunta di Francesco Rocca. Le sono affidate la cultura, le pari opportunità, le politiche giovanili e della famiglia, il servizio civile.",
+     "Nel luglio 2024 la giunta approvò su sua proposta un piano da oltre 15 milioni di euro per circa 400 biblioteche, musei, archivi e istituti culturali. Quello del 2026 ne prevede 19.",
+     "Nel maggio 2025 presentò una proposta di legge regionale sulla famiglia, che aggiorna quella del 2001. Nell’aprile 2026 il testo era all’esame del Consiglio regionale."
+    ]
+   }
+  ]
  },
  {
   "id": "regimenti",
@@ -52433,17 +52575,50 @@
    "Consigliera regionale"
   ],
   "sintesi": "Dal consiglio di zona a Milano al Parlamento europeo, dove è stata eletta due volte.",
-  "biografia": "Cresciuta a Sesto San Giovanni, si laureò in Legge alla Bocconi e lavorò come giuslavorista. Entrò in politica con Forza Italia nel consiglio di Zona 2, a Milano, e poi nel consiglio comunale. Nel marzo 2018 fu eletta al Consiglio regionale della Lombardia con 11.312 preferenze, più di ogni altra donna. Passata alla Lega, nel 2019 lasciò la Regione per il Parlamento europeo, dove è stata confermata nel 2024. Ha lavorato soprattutto nella commissione per l’ambiente e la sanità pubblica.",
+  "biografia": "Cresciuta a Sesto San Giovanni, si laureò in Legge alla Bocconi e lavorò come giuslavorista. Fu eletta a Milano, poi in Regione Lombardia. Siede al Parlamento europeo dal 2019.",
   "fonti": [
    "ep-197578",
    "giorno-sardone",
    "giornale-sardone-1",
-   "giornale-sardone-2"
+   "giornale-sardone-2",
+   "dait-2016",
+   "dait-2018",
+   "dait-2024",
+   "crl-sardone",
+   "lq-sardone",
+   "mt-sardone",
+   "welf-lr18"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Milano e la Regione",
+    "testo": [
+     "Entrò in politica con Forza Italia nel consiglio di Zona 2, a Milano. Nel giugno 2016 arrivò in consiglio comunale con 2.336 preferenze e nel 2021 fu rieletta.",
+     "Nel marzo 2018 passò al Consiglio regionale della Lombardia con 11.312 preferenze, più di ogni altra donna. Si dimise il 1º luglio 2019, dopo il voto europeo."
+    ]
+   },
+   {
+    "titolo": "Le telecamere nei nidi",
+    "testo": [
+     "In Regione propose contributi per installare telecamere negli asili nido. Il suo testo fu unito a quello dell’assessora Silvia Piani e il Consiglio lo approvò il 27 novembre 2018, con 57 voti favorevoli e 16 contrari.",
+     "La legge regionale 18 del 2018 stanziò 300 mila euro all’anno per il 2019 e il 2020. L’adesione dei nidi era volontaria. Altre somme erano destinate alla formazione e alla sensibilizzazione."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Eletta nel 2019 con la Lega, è stata confermata nel 2024. Ha lavorato soprattutto nella commissione per l’ambiente e la sanità pubblica. Dall’aprile 2026 fa parte anche di quella per gli affari esteri."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "La sicurezza dei più piccoli deve essere una priorità assoluta.",
+   "dove": "dopo il voto sulla legge per i nidi, novembre 2018"
+  }
  },
  {
   "id": "tovaglieri",
@@ -52541,20 +52716,52 @@
   "ruoli": [
    "Parlamento europeo",
    "Sindaca",
-   "Consigliera comunale"
+   "Consigliera comunale",
+   "Assessora"
   ],
   "sintesi": "Sindaca di Cascina a ventinove anni, dal 2019 è al Parlamento europeo.",
-  "biografia": "Nel 2011 fu eletta consigliera comunale a Cascina, vicino a Pisa. Cinque anni dopo vinse il ballottaggio e diventò sindaca, a ventinove anni: era la prima donna della Lega a guidare un Comune toscano. Nel 2019 fu eletta al Parlamento europeo e lasciò il Comune, perché i due incarichi non sono compatibili. Nel 2020 si candidò alla presidenza della Toscana. A Strasburgo ha lavorato nella commissione per gli affari esteri e, dopo la rielezione del 2024, in quella per le libertà civili e la giustizia.",
+  "biografia": "A ventinove anni diventò sindaca di Cascina, vicino a Pisa: era la prima donna della Lega a guidare un Comune toscano. Dal 2019 è al Parlamento europeo.",
   "fonti": [
    "ep-197786",
    "fatto-ceccardi",
    "tuttitalia-cascina",
-   "nazione-ceccardi"
+   "nazione-ceccardi",
+   "dait-2011",
+   "dait-2016",
+   "dait-2019",
+   "tir-ceccardi",
+   "tre-ceccardi",
+   "cv-ceccardi",
+   "dait-cv-ceccardi",
+   "qnp-ceccardi",
+   "oe-libia",
+   "oe-sicuri"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Sindaca di Cascina",
+    "testo": [
+     "Entrò nel consiglio comunale nel 2011. Cinque anni dopo, quando studiava Giurisprudenza all’Università di Pisa, vinse il ballottaggio per 101 voti, 8.897 contro 8.796.",
+     "A metà mandato indicò fra le cose fatte la videosorveglianza, l’assunzione di quattro vigili, le asfaltature e i contributi ai negozi del Corso. Dal settembre 2018 lavorò anche come consigliera del ministero dell’Interno.",
+     "Nel giugno 2019 il consiglio comunale prese atto della decadenza, perché la carica di sindaca non è compatibile con quella europea. A luglio rientrò in giunta come assessora, con la sicurezza e il decoro urbano."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Nel 2020 si candidò alla presidenza della Toscana, ma non fu eletta. A Strasburgo ha lavorato nella commissione per gli affari esteri e, dopo la rielezione del 2024, in quella per le libertà civili e la giustizia.",
+     "Per il suo gruppo ha seguito due testi scritti da altri relatori: la raccomandazione sulla Libia, votata nel novembre 2022, e la lista europea dei Paesi di origine sicuri, approvata nel febbraio 2026."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Il mandato di sindaco è quello che mi sta più a cuore.",
+   "dove": "intervista a QUInews Pisa, dicembre 2018"
+  }
  },
  {
   "id": "gemma",
@@ -52650,20 +52857,49 @@
   "gruppo": "Lega",
   "ruoli": [
    "Parlamento europeo",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
-  "sintesi": "Assessora a Buja, in Europa seguì il lavoro e poi l’agricoltura.",
-  "biografia": "Vive a Buja, in Friuli, e si diplomò all’istituto Manzini di San Daniele. Era assessora nel suo Comune quando, nel maggio 2019, fu eletta al Parlamento europeo. Per tutto il mandato lavorò nella commissione per l’occupazione e gli affari sociali, dal 2022 anche in quella per l’agricoltura. Si occupò della tutela dei prodotti alimentari tradizionali contro le imitazioni. Portò più volte a Bruxelles e a Strasburgo le classi delle scuole friulane, a vedere come nasce una legge europea.",
+  "sintesi": "Assessora a Buja e nella Provincia di Udine, in Europa seguì il lavoro e poi l’agricoltura.",
+  "biografia": "Vive a Buja, in Friuli, e si diplomò all’istituto Manzini di San Daniele. Per molti anni fu assessora nel suo Comune, poi anche nella Provincia di Udine. Dal 2019 al 2024 fece parte del Parlamento europeo.",
   "fonti": [
    "ep-197611",
    "mv-lizzi",
    "manzini-lizzi",
-   "friulioggi-lizzi"
+   "friulioggi-lizzi",
+   "min-2000",
+   "od2003",
+   "dait-2009",
+   "dait-2012",
+   "dait-2018",
+   "dait-2023",
+   "stn-lizzi",
+   "nen-lizzi",
+   "gfvg-lizzi",
+   "stn-lizzi-2",
+   "oe-disab"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Buja e la Provincia di Udine",
+    "testo": [
+     "Il suo nome compare nella giunta di Buja già dal giugno 1998. Tornò assessora dopo il voto del 2002, del 2007, del 2017 e del 2022. Nel 2006 era a Vicenza per l’apertura della mostra itinerante sulle medaglie del terremoto, organizzata dal Comune.",
+     "Dal maggio 2008 al 2013 fu assessora della Provincia di Udine. Seguì l’istruzione, la cultura, l’identità e le pari opportunità. In quegli anni la guida ai musei della provincia diventò anche un sito internet."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Quando fu eletta, nel maggio 2019, era assessora a Buja. Per tutto il mandato lavorò nella commissione per l’occupazione e gli affari sociali, dall’ottobre 2022 anche in quella per l’agricoltura. Si occupò della tutela dei prodotti alimentari tradizionali contro le imitazioni.",
+     "Per il suo gruppo seguì la nascita della carta europea della disabilità e del contrassegno di parcheggio valido in tutta l’Unione. Il Parlamento approvò il testo il 24 aprile 2024.",
+     "Portò più volte a Bruxelles e a Strasburgo le classi delle scuole friulane, a vedere come nasce una legge europea. Nel marzo 2024 era ancora assessora a Buja, con la delega al bilancio."
+    ]
+   }
+  ]
  },
  {
   "id": "conte",
@@ -52679,18 +52915,43 @@
    "Consigliera comunale",
    "Consigliera regionale"
   ],
-  "sintesi": "Consigliera a Caorle, in Europa lavorò per cinque anni sulla pesca.",
-  "biografia": "Era consigliera comunale di minoranza a Caorle, sulla costa veneziana, quando nel 2019 fu eletta al Parlamento europeo. In quell’estate presentò in Comune un’interrogazione su possibili infiltrazioni mafiose nell’economia del paese. Ricevette in un plico minacce e la foto di un proiettile, e le rese pubbliche. A Bruxelles lavorò per tutto il mandato nella commissione per la pesca e per un periodo in quella per lo sviluppo regionale. Nel novembre 2025 è stata eletta al Consiglio regionale del Veneto.",
+  "sintesi": "Avvocata e consigliera a Caorle, in Europa lavorò per cinque anni sulla pesca.",
+  "biografia": "Avvocata di Caorle, sulla costa veneziana, dal 2019 al 2024 fece parte del Parlamento europeo. Dal novembre 2025 è consigliera regionale del Veneto.",
   "fonti": [
    "ep-197616",
    "open-conte",
    "tuttitalia-veneto",
-   "gazzettino-conte"
+   "gazzettino-conte",
+   "dait-2016",
+   "dait-2020",
+   "dait-2025",
+   "gaz-conte-1",
+   "gaz-conte-2",
+   "oe-tonni-1",
+   "oe-tonni-2",
+   "oe-rifiuti-mare"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "In consiglio a Caorle",
+    "testo": [
+     "Entrò in consiglio comunale nel giugno 2016, fra i banchi della minoranza. Era ancora consigliera quando, nel 2019, fu eletta in Europa con oltre 19 mila voti.",
+     "Quell’estate presentò in Comune un’interrogazione su possibili infiltrazioni mafiose nell’economia del paese. Ricevette in un plico minacce e la foto di un proiettile, e le rese pubbliche."
+    ]
+   },
+   {
+    "titolo": "La pesca, dall’Adriatico all’Atlantico",
+    "testo": [
+     "A Bruxelles lavorò per tutto il mandato nella commissione per la pesca, dove coordinava il gruppo Identità e democrazia. Dal marzo 2021 all’ottobre 2022 fece parte anche di quella per lo sviluppo regionale.",
+     "Fu relatrice sulle modifiche alla convenzione internazionale per la conservazione dei tonni dell’Atlantico. Il Parlamento diede il consenso il 13 maggio 2020 con 667 voti favorevoli, 2 contrari e 13 astensioni.",
+     "Seguì per il suo gruppo anche la relazione sui danni che i rifiuti in mare fanno alla pesca, votata nel marzo 2021."
+    ]
+   }
+  ]
  },
  {
   "id": "pignedoli-sabrina",
@@ -52926,16 +53187,48 @@
    "Consigliera comunale"
   ],
   "sintesi": "Giornalista di Spoleto, prese a Strasburgo il posto di David Sassoli.",
-  "biografia": "Giornalista professionista, vive a Spoleto. Nel 2016 fu assessora comunale alla cultura e al turismo. Due anni dopo perse il ballottaggio per il sindaco per pochi voti, poi guidò il gruppo del suo partito in consiglio. Nel gennaio 2022, alla morte di David Sassoli, presidente del Parlamento europeo, entrò al suo posto. Lavora nella commissione per l’agricoltura e nella prima legislatura seguì anche i bilanci. Rieletta nel 2024, è diventata vicepresidente del gruppo dei Socialisti e democratici.",
+  "biografia": "Giornalista professionista, si laureò in Storia contemporanea alla Sapienza di Roma e vive a Spoleto. Fu assessora comunale alla cultura. Dal gennaio 2022 è al Parlamento europeo.",
   "fonti": [
    "ep-230085",
    "nazione-laureti",
-   "watcher-laureti"
+   "watcher-laureti",
+   "dait-2018",
+   "dait-2021",
+   "cv-laureti",
+   "dmn-laureti",
+   "tut-laureti",
+   "oe-bio-1",
+   "oe-bio-2",
+   "eun-laureti",
+   "oe-pac",
+   "fbio-laureti"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Dai giornali alla giunta di Spoleto",
+    "testo": [
+     "Dal 2013 al 2016 fu portavoce dell’assessora al lavoro della Regione Lazio. Nell’ottobre 2016 il sindaco Fabrizio Cardarelli la chiamò nella giunta di Spoleto, con le deleghe alla cultura e al turismo.",
+     "Lavorò alle celebrazioni per i sessant’anni del Festival dei Due Mondi e a un programma culturale lungo tutto l’anno. Con la Regione seguì la salvaguardia dei beni danneggiati dal terremoto del 2016.",
+     "Nel giugno 2018 si candidò a sindaca e perse il ballottaggio per pochi voti. Rimase in consiglio, dove guidò il gruppo del suo partito, e fu rieletta nell’ottobre 2021."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Alla morte di David Sassoli, presidente del Parlamento europeo, prese il suo posto. Lavora nella commissione per l’agricoltura e nella prima legislatura seguì anche i bilanci. Rieletta nel 2024, è diventata vicepresidente del gruppo dei Socialisti e democratici.",
+     "Fu relatrice delle nuove regole sul biologico. Un prodotto importato può portare il marchio europeo solo se rispetta standard equivalenti a quelli dell’Unione. Il Parlamento le approvò il 24 novembre 2026 con 486 voti favorevoli, 39 contrari e 140 astensioni.",
+     "Per il suo gruppo aveva già seguito la relazione sul futuro dell’agricoltura dopo il 2027, votata nel settembre 2025."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Viviamo in un tempo in cui i musei si stanno reinventando, grazie alle nuove tecnologie e non solo.",
+   "dove": "da assessora alla cultura di Spoleto, gennaio 2017"
+  }
  },
  {
   "id": "ghidoni",
@@ -53122,16 +53415,53 @@
    "Consigliera regionale"
   ],
   "sintesi": "Da Todi all’Europa: in Umbria lavorò a due leggi per le persone con disabilità.",
-  "biografia": "Entrò nel consiglio comunale di Todi nel 2017. Due anni dopo fu eletta in quello regionale dell’Umbria, dove era la consigliera più giovane. Lavorò alla legge che istituì il garante regionale dei diritti delle persone con disabilità e a quella contro la doppia discriminazione delle donne disabili. Nell’aprile 2023 entrò al Parlamento europeo, a ventinove anni, la più giovane fra gli italiani. Fece parte della commissione per l’ambiente e la sanità pubblica e del gruppo di deputati che segue la disabilità.",
+  "biografia": "Studiò Economia all’Università di Perugia. Fu consigliera comunale a Todi e regionale in Umbria. Nell’aprile 2023 entrò al Parlamento europeo, a ventinove anni, la più giovane fra gli italiani.",
   "fonti": [
    "ep-243979",
    "umbria7-peppucci",
-   "nazione-peppucci"
+   "nazione-peppucci",
+   "dait-2017",
+   "dait-2020",
+   "dait-2022",
+   "sat-peppucci",
+   "tam-peppucci",
+   "alu-garante",
+   "alu-garante-2",
+   "welf-lr16",
+   "alu-donne-dis",
+   "dait-cv-peppucci",
+   "agi-peppucci"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Da Todi alla Regione",
+    "testo": [
+     "A ventiquattro anni, nel giugno 2017, fu eletta nel consiglio comunale di Todi e guidò il gruppo della Lega. Due anni dopo passò a quello regionale dell’Umbria, dove era la consigliera più giovane. Alla fine del 2022 entrò in Forza Italia."
+    ]
+   },
+   {
+    "titolo": "Due leggi sulla disabilità",
+    "testo": [
+     "Fu la prima firmataria della legge che istituì il garante regionale dei diritti delle persone con disabilità. L’Assemblea la approvò il 26 gennaio 2022 con 15 voti favorevoli, uno contrario e un’astensione.",
+     "L’8 marzo 2021 aveva annunciato una seconda proposta, per le donne con disabilità, che subiscono una doppia discriminazione. La legge regionale 16 del 2022 le inserì nelle norme umbre sulle politiche di genere, dai servizi sanitari al lavoro."
+    ]
+   },
+   {
+    "titolo": "Un anno in Europa",
+    "testo": [
+     "Nel 2019 si era candidata anche alle europee e aveva raccolto 22.163 preferenze. Il posto si liberò quando Luisa Regimenti e Simona Baldassarre entrarono nella giunta della Regione Lazio.",
+     "Fece parte della commissione per l’ambiente e la sanità pubblica e del gruppo di deputati che segue la disabilità. Il mandato finì nel luglio 2024."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Si chiede che tutte le persone possano essere messe sullo stesso piano e che a tutti vengano date le stesse opportunità, indipendentemente dalla propria condizione.",
+   "dove": "all’Assemblea dell’Umbria, sulla legge per il garante, gennaio 2022"
+  }
  },
  {
   "id": "rossi-veronica",
@@ -53325,17 +53655,47 @@
    "Parlamento europeo",
    "Assessora"
   ],
-  "sintesi": "Preside di liceo a Reggio Calabria, inventò il percorso biomedico diffuso in molte scuole.",
-  "biografia": "Per dodici anni diresse il liceo scientifico Leonardo da Vinci di Reggio Calabria. Lì ideò il percorso di biologia con curvatura biomedica, fatto con gli ordini dei medici e poi arrivato in 206 licei italiani. Nel novembre 2021 diventò vicepresidente della Regione Calabria, con le deleghe all’istruzione, all’università e al lavoro. Nel 2024 fu eletta al Parlamento europeo. Lavora nelle commissioni per la cultura e l’istruzione e per i diritti della donna e presiede la delegazione per i rapporti con l’Asia centrale.",
+  "sintesi": "Preside di liceo a Reggio Calabria, fu tra gli ideatori del percorso biomedico nelle scuole.",
+  "biografia": "Per dodici anni diresse il liceo scientifico Leonardo da Vinci di Reggio Calabria. Fu poi vicepresidente della Regione e dal 2024 è al Parlamento europeo.",
   "fonti": [
    "ep-257128",
    "tecnica-princi-1",
-   "tecnica-princi-2"
+   "tecnica-princi-2",
+   "dait-2021",
+   "vinci-princi",
+   "stw-princi-1",
+   "stw-princi-2",
+   "cal-princi",
+   "oe-csw",
+   "stw-princi-3"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il liceo biomedico",
+    "testo": [
+     "Nel 2011 ideò con Pasquale Veneziano, presidente dell’Ordine dei medici di Reggio Calabria, il percorso di biologia con curvatura biomedica. Voleva offrire nella scuola pubblica un’alternativa ai corsi privati per i test di medicina.",
+     "Nel 2021 lo seguivano 206 licei italiani e tre anni dopo circa 300, con quasi 41 mila studenti. Dal 2024 la sperimentazione è autorizzata da un decreto del ministero dell’Istruzione."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente della Calabria",
+    "testo": [
+     "Nel novembre 2021 entrò nella giunta di Roberto Occhiuto come vicepresidente. Seguiva l’istruzione, l’università e il lavoro, ma anche il bilancio, lo sport, i musei e le pari opportunità.",
+     "Propose la legge sul sistema integrato di educazione da zero a sei anni, che il Consiglio regionale approvò all’unanimità nel maggio 2024. A luglio la giunta fissò i requisiti dei servizi per l’infanzia."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Lavora nelle commissioni per la cultura e l’istruzione e per i diritti della donna. Dal settembre 2024 presiede la delegazione per i rapporti con l’Asia centrale.",
+     "È stata relatrice del testo con le priorità dell’Unione per la Commissione delle Nazioni Unite sulla condizione femminile. Chiede fra l’altro parità di salario e servizi per l’infanzia più accessibili. Il Parlamento lo ha approvato il 16 dicembre 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "guarda",
@@ -53650,16 +54010,47 @@
    "Consigliera comunale"
   ],
   "sintesi": "Vicesindaca di Aradeo, nel Salento, e operatrice culturale. È in Europa dal febbraio 2026.",
-  "biografia": "Lavorò come operatrice culturale nel Salento, vicina al Teatro Koreja di Lecce, che la sua famiglia ha contribuito a fondare. Fu eletta consigliera comunale ad Aradeo nel 2017, poi diventò vicesindaca e assessora alla cultura. Alle europee del 2024 fu la prima dei non eletti della sua lista nel Sud. Entrò al Parlamento europeo nel febbraio 2026, quando Antonio Decaro diventò presidente della Puglia. Lavora nella commissione per il mercato interno e la protezione dei consumatori e in quella per le petizioni.",
+  "biografia": "Operatrice culturale nel Salento, dal 2017 fu vicesindaca di Aradeo. È entrata al Parlamento europeo nel febbraio 2026.",
   "fonti": [
    "ep-275087",
    "fatto-tramacere",
-   "csf-tramacere"
+   "csf-tramacere",
+   "dait-2017",
+   "dait-2022",
+   "qn-tramacere",
+   "repba-tramacere",
+   "csal-tramacere"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il teatro Koreja",
+    "testo": [
+     "La sua famiglia ha contribuito a fondare il teatro Koreja, nato ad Aradeo negli anni Ottanta e trasferito a Lecce nel 1998. Ne diventò socia e lavoratrice, come responsabile dei progetti internazionali."
+    ]
+   },
+   {
+    "titolo": "Vicesindaca di Aradeo",
+    "testo": [
+     "Alle comunali del giugno 2017 fu eletta consigliera e nello stesso mese diventò vicesindaca. Fu confermata nel 2022 dal sindaco Giovanni Mauro. Seguiva la cultura, i giovani, il turismo e l’ambiente.",
+     "Si occupò anche del Carnevale del paese e della Giornata mondiale della marionetta."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Alle europee del 2024 raccolse circa 35 mila voti e fu la prima dei non eletti della sua lista nel Sud. Prese il posto di Antonio Decaro, diventato presidente della Puglia.",
+     "Lavora nella commissione per il mercato interno e la protezione dei consumatori e, dal settembre 2026, in quella per le petizioni. Fa parte anche della delegazione per i rapporti con l’Albania."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Proverò a portare la voce dei piccoli borghi…",
+   "dove": "prima di entrare al Parlamento europeo, novembre 2025"
+  }
  },
  {
   "id": "salis-ilaria",
