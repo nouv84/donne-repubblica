@@ -51912,16 +51912,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "Avvocata, fondò un’associazione critica verso l’euro e nel 2019 fu eletta in Europa.",
-  "biografia": "Crebbe tra il Veneto e l’Emilia-Romagna, si laureò in Legge a Modena e si trasferì a Palermo, dove fece l’avvocata. Nel 2012 fondò il progetto “Eurexit”, critico verso la moneta unica. Si candidò alle europee del 2014 e fu eletta a quelle del 2019, nelle Isole. Lavorò nelle commissioni per lo sviluppo regionale, per i problemi economici e per le petizioni. Lasciò la Lega nel settembre 2021. Nel 2022 si candidò a sindaca di Palermo con una lista indipendente, poi aderì alla Democrazia Cristiana.",
+  "biografia": "Crebbe tra il Veneto e l’Emilia-Romagna, si laureò in Legge a Modena e si trasferì a Palermo, dove fece l’avvocata.",
   "fonti": [
    "ep-197822",
    "balarm-donato",
-   "livesicilia-donato"
+   "livesicilia-donato",
+   "e-don1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Contro la moneta unica",
+    "testo": [
+     "Nel 2012 fondò il progetto “Eurexit”, critico verso l’euro. Si candidò alle europee del 2014 in due circoscrizioni, senza essere eletta."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Entrò nel 2019, nelle Isole, con 28.460 preferenze. Lavorò nelle commissioni per lo sviluppo regionale, per i problemi economici e per le petizioni."
+    ]
+   },
+   {
+    "titolo": "La candidatura a Palermo",
+    "testo": [
+     "Lasciò la Lega nel settembre del 2021. L’anno dopo si candidò a sindaca di Palermo con la lista indipendente “Rinascita Palermo” ed ebbe 6.510 voti. Poi aderì alla Democrazia Cristiana, di cui fu vicesegretaria."
+    ]
+   }
+  ]
  },
  {
   "id": "laureti",
@@ -51962,17 +51983,33 @@
    "Parlamento europeo"
   ],
   "sintesi": "Commercialista a Padova, in Europa si occupò di agricoltura.",
-  "biografia": "Nata nel Vicentino, lavorava a Padova come commercialista. Alle europee del 2019 fu fra le prime dei non eletti della sua lista nel Nord-Est. Entrò al Parlamento europeo nel novembre 2022, quando Mara Bizzotto passò al Senato. Fino alla fine della legislatura, nel luglio 2024, lavorò nella commissione per l’agricoltura e lo sviluppo rurale. Nel primo discorso da deputata indicò fra i suoi temi l’energia e la tutela dei prodotti italiani.",
+  "biografia": "Nata nel Vicentino, lavorava a Padova come commercialista.",
   "fonti": [
    "ep-239256",
    "padova-ghidoni",
    "piazza-ghidoni",
-   "eunews-nuovi-2022"
+   "eunews-nuovi-2022",
+   "e-ghi1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "L’ingresso in Europa",
+    "testo": [
+     "Alle europee del 2019 fu fra le prime dei non eletti della sua lista nel Nord-Est. L’anno dopo si candidò anche alle regionali. Entrò al Parlamento europeo nel novembre del 2022, quando Mara Bizzotto passò al Senato."
+    ]
+   },
+   {
+    "titolo": "Campi e lavoro",
+    "testo": [
+     "Fino alla fine della legislatura, nel luglio del 2024, fece parte della commissione per l’agricoltura e lo sviluppo rurale. Nel primo discorso da deputata indicò fra i suoi temi l’energia e la tutela dei prodotti italiani.",
+     "L’8 marzo del 2024 ricordò che sulla parità nel lavoro molte norme restavano da applicare per intero."
+    ]
+   }
+  ]
  },
  {
   "id": "danzi",
@@ -52123,7 +52160,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Ciociara, a trentaquattro anni entrò al Parlamento europeo.",
-  "biografia": "È di Ferentino, in provincia di Frosinone, dove guidò i giovani del suo partito. Alle europee del 2019 prese oltre 23.000 preferenze, che non bastarono per essere eletta. Entrò al Parlamento europeo nell’aprile 2023, quando due colleghe diventarono assessore della Regione Lazio. Lavorò nella commissione per l’ambiente e la sanità pubblica e in quella per i diritti della donna. Restò a Strasburgo fino alla fine della legislatura, nel luglio 2024.",
+  "biografia": "È di Ferentino, in provincia di Frosinone, dove guidò i giovani del suo partito.",
   "fonti": [
    "ep-243912",
    "ciociaria-rossi",
@@ -52132,7 +52169,22 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Ottava nel 2019",
+    "testo": [
+     "Alle europee di quell’anno prese oltre 23.000 preferenze, che non bastarono per essere eletta. Entrò al Parlamento europeo nell’aprile del 2023, quando due colleghe diventarono assessore della Regione Lazio."
+    ]
+   },
+   {
+    "titolo": "Un anno a Strasburgo",
+    "testo": [
+     "Disse di voler pensare al lavoro, all’agricoltura e ai giovani della sua provincia. Lavorò nella commissione per l’ambiente e la sanità pubblica e in quella per i diritti della donna.",
+     "Nell’aprile del 2024 lasciò la Lega per Fratelli d’Italia. Restò in carica fino alla fine della legislatura, nel luglio dello stesso anno."
+    ]
+   }
+  ]
  },
  {
   "id": "strada",
@@ -52147,7 +52199,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Operatrice umanitaria, guidò Emergency e poi salvò vite nel Mediterraneo con ResQ.",
-  "biografia": "Figlia di Teresa Sarti e di Gino Strada, fu presidente di Emergency. Più tardi lavorò con ResQ, che soccorre in mare chi attraversa il Mediterraneo. Raccontò che a farle scegliere la politica fu un naufragio del settembre 2023, vissuto a bordo della nave. L’anno dopo si candidò da indipendente e fu eletta al Parlamento europeo con oltre 282.000 preferenze. Lavora nella commissione per le libertà civili e la giustizia, che segue anche le migrazioni.",
+  "biografia": "Figlia di Teresa Sarti e di Gino Strada, fu presidente di Emergency.",
   "fonti": [
    "ep-257101",
    "varese-strada",
@@ -52157,7 +52209,27 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "In mare con ResQ",
+    "testo": [
+     "Più tardi lavorò con ResQ, che soccorre chi attraversa il Mediterraneo. Raccontò che a farle scegliere la politica fu un naufragio del settembre 2023, vissuto a bordo della nave: l’equipaggio salvò 47 persone e recuperò il corpo di una donna."
+    ]
+   },
+   {
+    "titolo": "L’elezione",
+    "testo": [
+     "L’anno dopo si candidò da indipendente e fu eletta al Parlamento europeo con oltre 282.000 preferenze, nel Nord-Ovest."
+    ]
+   },
+   {
+    "titolo": "Le migrazioni",
+    "testo": [
+     "Lavora nella commissione per le libertà civili e la giustizia, che segue anche questo tema. Fra le priorità indicò una missione europea di ricerca e soccorso in mare e il controllo sul rispetto del diritto d’asilo."
+    ]
+   }
+  ]
  },
  {
   "id": "sberna",
@@ -52295,16 +52367,32 @@
    "Parlamento europeo"
   ],
   "sintesi": "Portavoce dei giovani Verdi europei, fu eletta a Strasburgo a trentadue anni.",
-  "biografia": "Laureata in Legge, prese un master in sostenibilità ed energia alla Bocconi e uno in politiche pubbliche a Londra. Partecipò alla fondazione dei Giovani Verdi italiani e fu portavoce della federazione dei giovani Verdi europei. Nel 2024 fu eletta al Parlamento europeo nella circoscrizione del Nord-Ovest. Lavora nella commissione per l’industria, la ricerca e l’energia e in quella per i diritti della donna e l’uguaglianza di genere.",
+  "biografia": "Laureata in Legge, prese un master in sostenibilità ed energia alla Bocconi e uno in politiche pubbliche a Londra. Fece la consulente per le imprese sulla sostenibilità.",
   "fonti": [
    "ep-257139",
    "rm-scuderi",
-   "eunews-avs-2024"
+   "eunews-avs-2024",
+   "e-scu1",
+   "e-scu2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "I giovani Verdi",
+    "testo": [
+     "Partecipò alla fondazione dei Giovani Verdi italiani e dal 2022 al 2024 fu portavoce della federazione europea. Nel dicembre del 2023 fu fra i quattro nomi in corsa per guidare la campagna dei Verdi europei. Indicò tre temi: giustizia climatica, femminismo e meno disuguaglianze."
+    ]
+   },
+   {
+    "titolo": "A Strasburgo",
+    "testo": [
+     "Nel 2024 fu eletta al Parlamento europeo nella circoscrizione del Nord-Ovest. Lavora nella commissione per l’industria, la ricerca e l’energia e in quella per i diritti della donna e l’uguaglianza di genere. Appena eletta disse di volersi occupare delle nuove industrie, dalle rinnovabili alle batterie."
+    ]
+   }
+  ]
  },
  {
   "id": "morace",
@@ -52319,16 +52407,40 @@
    "Parlamento europeo"
   ],
   "sintesi": "Attaccante della Nazionale, fu la prima donna ad allenare una squadra maschile di professionisti.",
-  "biografia": "Esordì in Nazionale da ragazzina, nel 1978, e segnò 105 gol in maglia azzurra. Vinse dodici scudetti e lasciò il campo nel 1998. Allenò la Viterbese, in serie C, prima donna alla guida di una squadra maschile di professionisti. Fu poi commissaria tecnica della Nazionale femminile italiana e di quella del Canada. È la prima donna entrata nella Hall of Fame del calcio italiano. Laureata in Legge, fa l’avvocata. Dal 2024 è al Parlamento europeo, nelle commissioni per i diritti della donna e, dal 2026, per gli affari costituzionali.",
+  "biografia": "Cominciò a undici anni in una squadra di Venezia, la sua città. Laureata in Legge, fa l’avvocata.",
   "fonti": [
    "ep-257140",
    "agi-morace",
-   "virgilio-morace"
+   "virgilio-morace",
+   "e-mor1-b",
+   "e-mor2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Quattro gol a Wembley",
+    "testo": [
+     "Esordì in Nazionale da ragazzina, nel 1978: un quarto d’ora contro la Jugoslavia, a Napoli. Segnò 105 gol in 153 partite con la maglia azzurra. Nel 1990 ne fece quattro all’Inghilterra, nello stadio di Wembley.",
+     "Vinse dodici scudetti con otto squadre diverse e lasciò il campo nel 1998. È la prima donna entrata nella Hall of Fame del calcio italiano."
+    ]
+   },
+   {
+    "titolo": "In panchina",
+    "testo": [
+     "Nel giugno del 1999 fu chiamata ad allenare la Viterbese, in serie C, prima donna alla guida di una squadra maschile di professionisti. Si dimise dopo due partite, per le troppe interferenze della proprietà.",
+     "Fu poi commissaria tecnica della Nazionale femminile italiana, dal 2000 al 2005, e di quella del Canada."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "È stata eletta nel 2024. Lavora nella commissione per i diritti della donna e, dal 2026, in quella per gli affari costituzionali."
+    ]
+   }
+  ]
  },
  {
   "id": "vivaldini",
@@ -52369,16 +52481,31 @@
    "Parlamento europeo"
   ],
   "sintesi": "Ingegnera, dal lavoro sulle energie pulite passò al Parlamento europeo.",
-  "biografia": "Ingegnera meccanica, curò progetti per ridurre le emissioni con la società AzzeroCO₂ e lavorò con il Kyoto Club. È fra gli ideatori del progetto “Green Heroes”. Nel 2023 entrò nella segreteria nazionale del Partito Democratico, con l’incarico per il clima e la conversione ecologica. L’anno dopo fu eletta al Parlamento europeo nel Nord-Est. Lavora nella commissione per l’ambiente e, dal marzo 2026, in quella per l’industria, la ricerca e l’energia.",
+  "biografia": "Ingegnera meccanica, curò progetti per ridurre le emissioni con la società AzzeroCO₂ e lavorò con il Kyoto Club. È fra gli ideatori del progetto “Green Heroes”.",
   "fonti": [
    "ep-257169",
    "rm-corrado",
-   "sd-corrado"
+   "sd-corrado",
+   "e-cor1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il clima",
+    "testo": [
+     "Nel 2023 entrò nella segreteria nazionale del Partito Democratico, con l’incarico per il clima e la conversione ecologica. Chiedeva un piano europeo comune per l’energia e l’industria e prezzi più giusti per chi coltiva la terra."
+    ]
+   },
+   {
+    "titolo": "L’acqua",
+    "testo": [
+     "Nel 2024 fu eletta al Parlamento europeo nel Nord-Est. Lavora nella commissione per l’ambiente, dove ha seguito per il suo gruppo la strategia sull’acqua, e dal marzo del 2026 in quella per l’industria, la ricerca e l’energia. Fa parte anche della delegazione per i rapporti con la Palestina."
+    ]
+   }
+  ]
  },
  {
   "id": "cisint",
@@ -52447,7 +52574,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Maestra e supplente di lettere, in Europa si occupa del diritto alla casa.",
-  "biografia": "Cresciuta a Monza, si laureò in Scienze storiche all’Università degli Studi di Milano. Lavorò come educatrice con gli adolescenti e poi come maestra elementare. Nel 2021 prese una seconda laurea, in lettere antiche, e fece supplenze a scuola. Nel giugno 2024 fu eletta al Parlamento europeo con 178.202 preferenze. Lavora nella commissione per le libertà civili e la giustizia ed è supplente in quella speciale sulla crisi degli alloggi. Nell’ottobre 2026 ne ha parlato in aula, ricordando anche gli alloggi popolari vuoti.",
+  "biografia": "Cresciuta a Monza, visse da bambina tre anni in Inghilterra. Si laureò in Scienze storiche all’Università degli Studi di Milano.",
   "fonti": [
    "ep-257127",
    "lapresse-salis",
@@ -52457,7 +52584,22 @@
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "A scuola",
+    "testo": [
+     "Da studentessa dava ripetizioni di latino e greco. Lavorò come educatrice con gli adolescenti e poi come maestra elementare. Nel 2021 prese una seconda laurea, in lettere antiche, e fece supplenze di italiano e latino nelle superiori."
+    ]
+   },
+   {
+    "titolo": "Il diritto alla casa",
+    "testo": [
+     "Nel giugno del 2024 fu eletta al Parlamento europeo con 178.202 preferenze. Lavora nella commissione per le libertà civili e la giustizia ed è supplente in quella speciale sulla crisi degli alloggi.",
+     "Nell’ottobre del 2026 ne ha parlato in aula con un mazzo di chiavi in mano, ricordando anche gli alloggi popolari vuoti."
+    ]
+   }
+  ]
  },
  {
   "id": "comi",
@@ -52472,16 +52614,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "In Europa seguì il mercato interno e la relazione sulle norme tecniche comuni.",
-  "biografia": "Studiò economia all’Università Cattolica e alla Bocconi di Milano. A 19 anni cominciò a fare politica a Saronno, come portavoce di Forza Italia. Eletta al Parlamento europeo nel 2009, fu vicepresidente della commissione per il mercato interno e la protezione dei consumatori fino al gennaio 2012. Quell’anno la commissione approvò la sua relazione sulla normazione europea, cioè sulle regole tecniche comuni per i prodotti. Rieletta nel 2014, fu vicepresidente del gruppo del Partito popolare europeo fino al 2019. Tornò in Parlamento dal novembre 2022 al luglio 2024.",
+  "biografia": "Studiò economia all’Università Cattolica e alla Bocconi di Milano. A 19 anni cominciò a fare politica a Saronno, come portavoce di Forza Italia, poi coordinò i giovani del partito in Lombardia.",
   "fonti": [
    "ep-96775",
    "comi-sito",
-   "ecos-comi"
+   "ecos-comi",
+   "e-com1"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Regole comuni per i prodotti",
+    "testo": [
+     "Eletta al Parlamento europeo nel 2009, fu vicepresidente della commissione per il mercato interno e la protezione dei consumatori fino al gennaio del 2012. Quell’anno la commissione approvò la sua relazione sulla normazione europea, cioè sulle regole tecniche comuni per i prodotti."
+    ]
+   },
+   {
+    "titolo": "Il mercato unico",
+    "testo": [
+     "Rieletta nel 2014, fu vicepresidente del gruppo del Partito popolare europeo fino al 2019. Preparò la relazione sulla strategia per il mercato unico, approvata dal Parlamento nel 2016, e nel 2018 quella sui ritardi nei pagamenti alle imprese."
+    ]
+   },
+   {
+    "titolo": "Il ritorno",
+    "testo": [
+     "Fu di nuovo deputata dal novembre del 2022 al luglio del 2024, nella stessa commissione."
+    ]
+   }
+  ]
  },
  {
   "id": "zambelli",
