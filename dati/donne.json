@@ -11207,17 +11207,38 @@
    "Parlamento europeo"
   ],
   "sintesi": "Restò al Parlamento europeo per venticinque anni.",
-  "biografia": "Giornalista con una laurea in Filosofia, fu consigliera comunale a Milano dal 1980 al 1990 e poi a Varese. Alla Camera fece parte della Commissione Sanità e nel 1985 chiese al governo che cosa facesse contro le piogge acide. Nel 1989 fu eletta a Strasburgo e poi confermata quattro volte. Lì si occupò soprattutto di commercio internazionale, ambiente e cultura.",
+  "biografia": "Giornalista con una laurea in Filosofia, fu consigliera comunale a Milano dal 1980 al 1990 e poi a Varese.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. La Camera le attribuisce anche un mandato dal 2008 al 2013, che non coincide con gli anni a Strasburgo: è da chiarire.",
   "fonti": [
    "eui-muscardini",
    "pe-muscardini",
    "dib-muscardini",
-   "ep-1073"
+   "ep-1073",
+   "e-mus1"
   ],
   "camera": "https://storia.camera.it/deputato/cristiana-muscardini-19481106",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Montecitorio",
+    "testo": [
+     "Eletta nel 1983, fece parte della Commissione Sanità. Nel 1985 chiese al governo che cosa facesse contro le piogge acide."
+    ]
+   },
+   {
+    "titolo": "Venticinque anni a Strasburgo",
+    "testo": [
+     "Entrò al Parlamento europeo nel 1989 e fu confermata quattro volte. Si occupò soprattutto di commercio internazionale, ambiente e cultura. Dal 2001 al 2009 fu segretaria generale dell’Alleanza per l’Europa delle nazioni."
+    ]
+   },
+   {
+    "titolo": "“Made in”",
+    "testo": [
+     "Voleva che abiti, scarpe e gioielli importati portassero scritto il paese d’origine. Nel gennaio del 2013 una sua relazione chiese alla Commissione europea di ripresentare quella legge, appena ritirata."
+    ]
+   }
+  ]
  },
  {
   "id": "poli-bortone",
@@ -15930,10 +15951,12 @@
   "gruppo": "Democratici di Sinistra, poi Partito Democratico",
   "ruoli": [
    "Sindaca",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Presidente di Provincia",
+   "Assessora"
   ],
   "sintesi": "Figlia di un operaio dell’Ansaldo, fu la prima sindaca di Genova.",
-  "biografia": "Studiò con le borse di studio e si laureò in Filosofia. Guidò la Provincia di Genova per due mandati, dal 1993 al 2002, e nel 2004 andò al Parlamento europeo. Vinse le elezioni comunali al primo turno, il 28 maggio 2007, con il 51,2 per cento dei voti. Per l’alluvione del 4 novembre 2011, che uccise sei persone, fu condannata per disastro e omicidio colposi: tre anni, pena concordata in appello nel 2020.",
+  "biografia": "Studiò con le borse di studio e si laureò in Filosofia. Fu preside.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Nel 2022 Primocanale la indicava come l’unica sindaca che Genova avesse avuto fino ad allora. Nel 2019 la Cassazione confermò la responsabilità e fece cadere un’accusa di falso; la pena, prima di cinque anni, fu ricalcolata.",
   "fonti": [
    "min-2007",
@@ -15941,10 +15964,33 @@
    "cm-vincenzi",
    "fq-vincenzi",
    "dire-vincenzi",
-   "ep-28335"
+   "ep-28335",
+   "min-1997",
+   "od2003"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Provincia",
+    "testo": [
+     "Nel 1990 era consigliera comunale del Pci. Guidò la Provincia di Genova per due mandati, dal 1993 al 2002. Fu poi assessora comunale fino al 2004, quando andò al Parlamento europeo."
+    ]
+   },
+   {
+    "titolo": "A Palazzo Tursi",
+    "testo": [
+     "Alle primarie ebbe il 60 per cento, davanti a Stefano Zara e al poeta Edoardo Sanguineti. Vinse le elezioni comunali al primo turno, il 28 maggio 2007, con il 51,2 per cento dei voti. Chiamò Renzo Piano per un nuovo progetto sulla città.",
+     "Nel 2012 perse le primarie contro Marco Doria."
+    ]
+   },
+   {
+    "titolo": "L’alluvione",
+    "testo": [
+     "Per quella del 4 novembre 2011, che uccise sei persone, fu condannata per disastro e omicidio colposi: tre anni, pena concordata in appello nel 2020."
+    ]
+   }
+  ]
  },
  {
   "id": "mancinelli",
@@ -18201,18 +18247,42 @@
    "Parlamento europeo"
   ],
   "sintesi": "Si oppose alla nuova base americana di Vicenza.",
-  "biografia": "Era stata per anni dirigente del Pci veneto. Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera e presiedette il Comitato per le pari opportunità. Propose due volte una legge sulla pensione dei lavoratori delle Poste. Lo fece nel 2002 e di nuovo nel 2007. Nel 2007 prese parte alla discussione sulla base, all’aeroporto Dal Molin.",
-  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il nome all’anagrafe è Osvalda. È da documentare un mandato al Parlamento europeo negli anni Ottanta.",
+  "biografia": "Era stata per anni dirigente del Pci veneto. Nel 1983 guidava la sezione femminile nazionale del partito.",
+  "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica. Il nome all’anagrafe è Osvalda.",
   "fonti": [
    "gdv-trupia",
    "man-trupia",
    "ddl-16883",
    "ddl-28064",
-   "ep-1497"
+   "ep-1497",
+   "e-tru1",
+   "e-tru2",
+   "pan-turco"
   ],
   "camera": "https://storia.camera.it/deputato/osvalda-trupia-19480531",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne comuniste",
+    "testo": [
+     "Nel marzo del 1984 fu relatrice alla settima Conferenza delle donne comuniste. Pochi mesi prima aveva denunciato i ritardi della legge sulla violenza sessuale.",
+     "Dal 1984 al 1989 fu al Parlamento europeo. Livia Turco ricorda una riunione della direzione del Pci, nel 1987: quaranta uomini e tre donne, loro due e Nilde Iotti."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Dal 2001 al 2006 fece parte dell’ufficio di presidenza e presiedette il Comitato per le pari opportunità. Propose due volte, nel 2002 e nel 2007, una legge sulla pensione dei lavoratori delle Poste."
+    ]
+   },
+   {
+    "titolo": "La base al Dal Molin",
+    "testo": [
+     "Nel 2007 prese parte alla discussione sulla nuova base americana all’aeroporto di Vicenza, la sua città. Era contraria, anche se il governo era sostenuto dal suo partito, e andò a Washington con altri parlamentari per parlarne con i deputati americani."
+    ]
+   }
+  ]
  },
  {
   "id": "sartori",
@@ -18978,7 +19048,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel 1963 raccontò in un libro come era nato il movimento femminile cattolico.",
-  "biografia": "All’università, a filosofia, fu allieva di Carlo Antoni. Insegnò poi nei licei e negli atenei. Fu eletta al primo Parlamento europeo scelto dai cittadini e vi rimase dal 1979 al 1984 con la Dc, che poi lasciò. Presiedette la Lega democratica, un’associazione di cattolici. Alla Camera seguì la politica estera. A ottantatré anni pubblicò le sue memorie, “Passare la mano”.",
+  "biografia": "All’università, a filosofia, fu allieva di Carlo Antoni. Insegnò poi nei licei e negli atenei.",
   "nota": "Alcuni ricordi le attribuiscono 95 anni: quando morì, a Roma, ne aveva 94.",
   "fonti": [
    "edd-gaiotti",
@@ -18987,7 +19057,34 @@
   ],
   "camera": "https://storia.camera.it/deputato/paola-de-biase-gaiotti-19270826",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La storia delle donne cattoliche",
+    "testo": [
+     "Dal 1951 lavorò alla formazione delle donne nella Democrazia Cristiana. Nel 1963 pubblicò “Le origini del movimento femminile cattolico”. Più tardi scrisse un libro sui cattolici e il voto alle donne."
+    ]
+   },
+   {
+    "titolo": "Con Spinelli in Europa",
+    "testo": [
+     "Fu eletta al primo Parlamento europeo scelto dai cittadini e vi rimase dal 1979 al 1984. Partecipò al Club del Coccodrillo, il gruppo di Altiero Spinelli che voleva un’Europa più unita."
+    ]
+   },
+   {
+    "titolo": "La Lega democratica",
+    "testo": [
+     "Era fra i cattolici che nel 1974 votarono per mantenere il divorzio. Con Pietro Scoppola e altri fondò la Lega democratica e ne fu presidente dal 1984 al 1987. Nel 1984 lasciò la Dc."
+    ]
+   },
+   {
+    "titolo": "Con i Progressisti",
+    "testo": [
+     "Nel 1991 aderì al Pds e nel 1994 fu eletta alla Camera, dove seguì la politica estera. Chiese anche di dare spazio alle donne nei libri di storia per le scuole.",
+     "A ottantatré anni pubblicò le sue memorie, “Passare la mano”."
+    ]
+   }
+  ]
  },
  {
   "id": "mafai-miriam",
@@ -20609,8 +20706,8 @@
    "Parlamento europeo"
   ],
   "sintesi": "Eletta alla Camera nel 1994, sedette anche al Parlamento europeo.",
-  "biografia": "Era insegnante, laureata in pedagogia. Eletta con la Lega Nord, nel settembre del 1994 passò al gruppo misto e a dicembre ai Federalisti e liberaldemocratici. Nel 2025 ha raccontato che Bossi voleva chiamare il nuovo partito Alleanza Nord e che fu lei a proporre Lega Nord.",
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Le date del mandato europeo sono da verificare.",
+  "biografia": "Era insegnante, laureata in pedagogia. Con Franco Rocchetta, che poi sposò, lavorò per anni nella Liga Veneta.",
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "ene-marin",
    "lor-marin",
@@ -20619,7 +20716,22 @@
   ],
   "camera": "https://storia.camera.it/deputato/marilena-marin-19470724",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il nome della Lega",
+    "testo": [
+     "Nel 2025 Rocchetta ha raccontato che Umberto Bossi voleva chiamare il nuovo partito Alleanza Nord e che fu lei a proporre Lega Nord."
+    ]
+   },
+   {
+    "titolo": "Alla Camera e in Europa",
+    "testo": [
+     "Nel 1994 fu eletta con la Lega Nord in tutti e due i parlamenti. Lei e Rocchetta contestarono la rottura con il primo governo Berlusconi e furono espulsi dal partito.",
+     "A settembre di quell’anno passò al gruppo misto e a dicembre ai Federalisti e liberaldemocratici. A Strasburgo restò fino al luglio del 1999."
+    ]
+   }
+  ]
  },
  {
   "id": "fuscagni",
@@ -21990,18 +22102,43 @@
    "Quattordicesima legislatura (2001–2006)",
    "Quindicesima legislatura (2006–2008)",
    "Deputata",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Vicesindaca"
   ],
   "sintesi": "Avvocata e interprete, passò da Montecitorio a Strasburgo.",
-  "biografia": "Si laureò alla Sapienza dopo il diploma alla scuola per interpreti. Entrò in politica nel 1994 con il Ccd, poi confluito nell’Udc. Dal 2004 al 2007 si occupò di giustizia per il partito e dal 2005 ne fu vicesegretaria. Alla Camera guidò il suo gruppo nella commissione Giustizia. Eletta al Parlamento europeo nel 2009, si occupò dei fondi di coesione per il periodo dal 2014 al 2020.",
+  "biografia": "Si laureò alla Sapienza dopo il diploma alla scuola per interpreti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "epp-mazzoni",
-   "ep-96817"
+   "ep-96817",
+   "min-2008",
+   "dait-2016",
+   "e-maz1"
   ],
   "camera": "https://storia.camera.it/deputato/erminia-mazzoni-19650428",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La giustizia",
+    "testo": [
+     "Entrò in politica nel 1994 con il Ccd, poi confluito nell’Udc. Dal 2004 al 2007 si occupò di giustizia per il partito e dal 2005 ne fu vicesegretaria. Alla Camera guidò il suo gruppo nella commissione Giustizia."
+    ]
+   },
+   {
+    "titolo": "Le petizioni dei cittadini",
+    "testo": [
+     "Eletta al Parlamento europeo nel 2009, presiedette la commissione che riceve le richieste dei cittadini. Nell’ottobre del 2012 una missione andò a vedere come si gestivano i rifiuti in Lazio e in Campania.",
+     "Preparò la relazione sul Fondo di coesione per il periodo dal 2014 al 2020."
+    ]
+   },
+   {
+    "titolo": "A Benevento",
+    "testo": [
+     "Dal 2008 era stata anche consigliera provinciale. Nel giugno del 2016 diventò vicesindaca della città."
+    ]
+   }
+  ]
  },
  {
   "id": "bimbi",
@@ -22448,7 +22585,7 @@
    "Parlamento europeo"
   ],
   "sintesi": "Ha affidato le sue carte agli Archivi storici dell’Unione europea.",
-  "biografia": "Architetta e urbanista, cominciò come consigliera di quartiere a Pistoia. Fu parlamentare europea dal 1994 al 1999. Nell’assemblea con i Paesi di Africa, Caraibi e Pacifico guidò il gruppo sul clima nelle piccole isole. Nella commissione Esteri della Camera ebbe il compito di segretaria. Propose un osservatorio sulle donne italiane all’estero e un Consiglio per la lingua italiana.",
+  "biografia": "Architetta e urbanista, si laureò a Firenze e cominciò come consigliera di quartiere a Pistoia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "eui-baldi",
@@ -22459,7 +22596,27 @@
   ],
   "camera": "https://storia.camera.it/deputato/monica-stefania-baldi-19590426",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cultura e le isole",
+    "testo": [
+     "Fu parlamentare europea dal 1994 al 1999 e prima vicepresidente della commissione per la cultura e i giovani. Nell’assemblea con i Paesi di Africa, Caraibi e Pacifico guidò il gruppo sul clima nelle piccole isole."
+    ]
+   },
+   {
+    "titolo": "Gli italiani all’estero",
+    "testo": [
+     "Nella commissione Esteri della Camera ebbe il compito di segretaria. Propose un osservatorio sulle donne italiane all’estero e un Consiglio per la lingua italiana."
+    ]
+   },
+   {
+    "titolo": "Le sue carte",
+    "testo": [
+     "Nel giugno del 2020 le ha affidate agli Archivi storici dell’Unione europea, a Firenze: discorsi, relazioni, documenti delle missioni umanitarie."
+    ]
+   }
+  ]
  },
  {
   "id": "sereni",
@@ -23314,16 +23471,37 @@
    "Parlamento europeo"
   ],
   "sintesi": "Eletta deputata, si dimise il primo giorno per restare in giunta.",
-  "biografia": "Era in Consiglio regionale dal 2000 e assessora del Veneto dal 2005. Le due cariche non si potevano tenere insieme e il 28 aprile 2006 lasciò la Camera. In Regione ha avuto a lungo la scuola, la formazione e il lavoro. Nel 2024 è stata eletta al Parlamento europeo. Lì è vicepresidente della commissione per l’industria e la ricerca.",
+  "biografia": "Cominciò da ragazza nel Fronte della gioventù. Nel 1997, a venticinque anni, entrò nel consiglio provinciale di Vicenza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-donazzan1",
    "xv-donazzan2",
-   "ep-257095"
+   "ep-257095",
+   "e-dnz1"
   ],
   "camera": "https://storia.camera.it/deputato/elena-donazzan-19720622",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vent’anni in giunta",
+    "testo": [
+     "Era in Consiglio regionale dal 2000 e assessora del Veneto dal 2005. Ha avuto a lungo la scuola, la formazione e il lavoro, e per un periodo anche la protezione civile, i trasporti e le pari opportunità."
+    ]
+   },
+   {
+    "titolo": "La Camera per un giorno",
+    "testo": [
+     "Nel 2006 fu eletta deputata. Le due cariche non si potevano tenere insieme e il 28 aprile lasciò Montecitorio."
+    ]
+   },
+   {
+    "titolo": "Le regole per lo spazio",
+    "testo": [
+     "Nel 2024 è stata eletta al Parlamento europeo con 63 mila preferenze. Lì è vicepresidente della commissione per l’industria e la ricerca. Nel marzo del 2026 ha presentato la relazione sulla proposta di legge europea per le attività spaziali: chiede permessi più semplici per le imprese che lavorano in più paesi."
+    ]
+   }
+  ]
  },
  {
   "id": "gardini",
@@ -23344,18 +23522,46 @@
    "Parlamento europeo"
   ],
   "sintesi": "Attrice e conduttrice di “Unomattina” e “Domenica In”, entrò in politica nel 2004.",
-  "biografia": "Si candidò alle Europee del 2004 e non fu eletta, ma diventò portavoce nazionale di Forza Italia. È stata consigliera regionale in Veneto, deputata ed europarlamentare, fino a guidare la delegazione del partito a Strasburgo. Da deputata, nel 2006, propose di riconoscere la lingua dei segni e un corso di laurea in servizio sociale. Nel 2019 passò a Fratelli d’Italia, con cui è tornata alla Camera nel 2022.",
+  "biografia": "Si formò alla Bottega teatrale di Vittorio Gassman, a Firenze.",
   "nota": "La data in cui lasciò la Camera per il Parlamento europeo è da verificare. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-gardini1",
    "xv-gardini2",
    "ddl-25812",
    "ddl-25449",
-   "ep-58758"
+   "ep-58758",
+   "e-gar1",
+   "e-gar2"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-gardini-19560603",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Teatro e televisione",
+    "testo": [
+     "Recitò Pirandello con Giorgio Albertazzi e Shakespeare con Benno Besson. In televisione condusse “Unomattina” e “Domenica In” e recitò in “Una donna per amico”."
+    ]
+   },
+   {
+    "titolo": "Portavoce",
+    "testo": [
+     "Si candidò alle Europee del 2004 e non fu eletta, ma diventò portavoce nazionale di Forza Italia. È stata consigliera regionale in Veneto e poi deputata. Nel 2006 propose di riconoscere la lingua dei segni e un corso di laurea in servizio sociale."
+    ]
+   },
+   {
+    "titolo": "La protezione civile europea",
+    "testo": [
+     "Entrata al Parlamento europeo nel 2008, arrivò a guidare la delegazione del partito. Fu relatrice delle norme che permettono ai paesi di aiutarsi nelle catastrofi, approvate nel dicembre del 2013, e della loro riforma nel 2018."
+    ]
+   },
+   {
+    "titolo": "Il ritorno alla Camera",
+    "testo": [
+     "Nel 2019 passò a Fratelli d’Italia, con cui è tornata a Montecitorio nel 2022."
+    ]
+   }
+  ]
  },
  {
   "id": "rampi",
@@ -31922,20 +32128,46 @@
    "Diciassettesima legislatura (2013–2018)",
    "Diciannovesima legislatura (dal 2022)",
    "Deputata",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Assessora"
   ],
   "sintesi": "Al Parlamento europeo fu relatrice delle norme sull’economia circolare.",
-  "biografia": "Entrò alla Camera nel 2013 e l’anno dopo passò al Parlamento europeo, dove restò otto anni. Ha una laurea in scienze politiche. Seguì la riforma di quattro direttive sui rifiuti, approvata il 18 aprile 2018 con 580 voti su 661. I Paesi dell’Unione devono riciclare almeno il 65 per cento dei rifiuti urbani entro il 2035 e portarne in discarica non più del 10. Nel 2022 è tornata alla Camera, eletta in Toscana.",
+  "biografia": "Ha una laurea in scienze politiche. Dal 2004 al 2013 fu assessora a Scandicci, vicino a Firenze, dove seguì l’ambiente.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "rm-bonafe",
    "cam-bonafe",
    "pt-bonafe",
-   "ep-124814"
+   "ep-124814",
+   "min-2007",
+   "dait-2012",
+   "e-bon1",
+   "e-bon2"
   ],
   "camera": "https://storia.camera.it/deputato/simona-bonafe-19730712",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I rifiuti che tornano materia",
+    "testo": [
+     "Entrò alla Camera nel 2013 e l’anno dopo passò al Parlamento europeo, dove restò otto anni. Seguì la riforma di quattro direttive sui rifiuti, approvata il 18 aprile 2018 con 580 voti su 661.",
+     "I Paesi dell’Unione devono riciclare almeno il 65 per cento dei rifiuti urbani entro il 2035 e portarne in discarica non più del 10. La riforma introdusse anche l’impegno a ridurre lo spreco di cibo."
+    ]
+   },
+   {
+    "titolo": "Il partito in Toscana",
+    "testo": [
+     "Nell’ottobre del 2018 vinse le primarie e diventò segretaria regionale del Partito Democratico."
+    ]
+   },
+   {
+    "titolo": "Di nuovo deputata",
+    "testo": [
+     "Nel 2022 è tornata alla Camera, eletta in Toscana. Dal giugno del 2023 è vicepresidente vicaria del suo gruppo."
+    ]
+   }
+  ]
  },
  {
   "id": "dieni",
@@ -32171,17 +32403,38 @@
    "Parlamento europeo"
   ],
   "sintesi": "Fu presidente dell’Internazionale socialista delle donne.",
-  "biografia": "Insegnò per alcuni anni e poi fu imprenditrice tessile fino al 2000. A Bergamo fu consigliera comunale ed entrò nel consiglio di amministrazione dell’università. Guidò l’Internazionale socialista delle donne dal 2003 e fu parlamentare europea dal 2004 al 2009. Alla Camera presiedette il comitato sui diritti umani. Propose leggi sul consenso informato alle cure, sulle unioni civili e sul cognome dei figli.",
+  "biografia": "Laureata in lingue e poi in economia, insegnò inglese per alcuni anni e fu imprenditrice tessile fino al 2000.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "feps-locatelli",
    "pt-locatelli",
    "wt-locatelli",
-   "ep-28976"
+   "ep-28976",
+   "e-loc1"
   ],
   "camera": "https://storia.camera.it/deputato/pia-elda-locatelli-19490813",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Bergamo",
+    "testo": [
+     "Fu consigliera comunale dal 1980 al 1995 e guidò il gruppo socialista. Entrò anche nel consiglio di amministrazione dell’università. Presiede la fondazione A.J. Zaninoni."
+    ]
+   },
+   {
+    "titolo": "Le socialiste nel mondo",
+    "testo": [
+     "Guidò l’Internazionale socialista delle donne dal 2003, eletta al congresso in Brasile e confermata ad Atene nel 2008. Ne è presidente onoraria."
+    ]
+   },
+   {
+    "titolo": "Strasburgo e Montecitorio",
+    "testo": [
+     "Fu parlamentare europea dal 2004 al 2009, nelle commissioni per i diritti della donna e per l’industria e la ricerca. Alla Camera presiedette il comitato sui diritti umani. Propose leggi sul consenso informato alle cure, sulle unioni civili e sul cognome dei figli."
+    ]
+   }
+  ]
  },
  {
   "id": "costantino",
@@ -35082,18 +35335,44 @@
    "Diciottesima legislatura (2018–2022)",
    "Senatrice",
    "Assessora",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera regionale"
   ],
   "sintesi": "Ex sciatrice, passò dal Senato alla giunta della Lombardia.",
-  "biografia": "Era stata una sciatrice professionista e aveva un albergo a Selvino, nella Bergamasca. Nel marzo 2018 fu eletta sia in Senato sia nel Consiglio regionale della Lombardia. Scelse Milano: diventò assessora regionale al Turismo, alla moda e al marketing territoriale, e a luglio finì il suo mandato a Palazzo Madama.",
+  "biografia": "Sciatrice professionista, partecipò a tre Olimpiadi, fra il 1992 e il 1998. Ha avuto un albergo a Selvino, nella Bergamasca.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32657",
    "bn-magoni",
-   "ep-257149"
+   "ep-257149",
+   "min-2008",
+   "dait-2017",
+   "e-mag1",
+   "e-mag2"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’argento di Sestriere",
+    "testo": [
+     "Ebbe tre rotture del tendine d’Achille e diverse fratture. Nel 1997 arrivò seconda nello slalom ai Mondiali, dietro Deborah Compagnoni, e poco dopo vinse la sua unica gara di Coppa del Mondo a Vail, negli Stati Uniti."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Cominciò dal consiglio comunale di Selvino. Dal 2013 fu consigliera regionale della Lombardia. Nel marzo del 2018 fu eletta sia in Senato sia di nuovo in Regione e scelse Milano: diventò assessora al Turismo, alla moda e al marketing territoriale. A luglio finì il suo mandato a Palazzo Madama.",
+     "Fu poi sottosegretaria regionale allo Sport e ai giovani."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Vi è entrata nel luglio del 2024, eletta nel Nord-Ovest. Da candidata chiedeva all’Europa più attenzione per i grandi eventi sportivi."
+    ]
+   }
+  ]
  },
  {
   "id": "messina-assuntela",
