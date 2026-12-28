@@ -7103,7 +7103,7 @@
    "Resistenza"
   ],
   "sintesi": "Archeologa di formazione, fu vicepresidente del Senato per sette anni.",
-  "biografia": "Figlia del grecista Ettore Romagnoli, partecipò alla Resistenza a Roma, dove poi insegnò Storia dell’arte al liceo Tasso. Nel 1964 fu nominata vicepresidente della commissione d’indagine sul patrimonio artistico, quella da cui viene l’espressione “bene culturale”. Nel maggio dello stesso anno si occupò delle maestre: vincevano il concorso, ma molti posti erano riservati agli uomini. Propose di abolire la divisione. Dopo il colpo di Stato in Grecia, nel 1967, fondò un comitato per la libertà di quel Paese. Dal maggio del 1972 all’aprile del 1979 fu vicepresidente del Senato. Lavorò alle leggi sul divorzio e sul diritto di famiglia. Nel luglio del 1976 propose norme per l’uguaglianza fra i sessi e un’indagine del Parlamento sulla condizione delle donne; un mese dopo, più garanzie nelle adozioni. A settembre chiese per le poliziotte gli stessi compiti dei colleghi uomini. Presiedette la Commissione italiana per l’Unesco dal 1985 al 2004.",
+  "biografia": "Figlia del grecista Ettore Romagnoli, si laureò in archeologia a Roma. Dalla scuola passò al Senato, di cui fu vicepresidente per sette anni.",
   "fonti": [
    "senato-6924",
    "ee-romagnoli-carettoni-tullia",
@@ -7111,10 +7111,53 @@
    "sen7-124",
    "sen7-144",
    "sen4-589",
-   "ep-900"
+   "ep-900",
+   "uf-carettoni-1",
+   "uf-carettoni-2",
+   "aad-carettoni",
+   "vit-carettoni",
+   "eui-carettoni",
+   "unesco-carettoni",
+   "unimi-carettoni"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Resistenza e la scuola",
+    "testo": [
+     "Partecipò alla Resistenza a Roma ed ebbe la Croce di guerra. Cominciò a insegnare a Latina nel 1947; dal 1956 al 1960 ebbe la cattedra di Storia dell’arte al liceo Tasso di Roma. Era fra le prime donne a insegnare la materia nei licei."
+    ]
+   },
+   {
+    "titolo": "I beni culturali e le maestre",
+    "testo": [
+     "Eletta al Senato nel 1963, l’anno dopo fu nominata vicepresidente della commissione d’indagine sul patrimonio artistico, quella da cui viene l’espressione “bene culturale”.",
+     "Nel maggio 1964 si occupò delle maestre: vincevano il concorso, ma molti posti erano riservati agli uomini. Propose di abolire la divisione.",
+     "Dopo il colpo di Stato in Grecia, nel 1967, fondò un comitato per la libertà di quel Paese."
+    ]
+   },
+   {
+    "titolo": "I diritti delle donne",
+    "testo": [
+     "Il 1º luglio 1970 parlò in Senato a favore del divorzio e il discorso fu stampato. Sostenne poi il nuovo diritto di famiglia. Dal maggio del 1972 all’aprile del 1979 fu vicepresidente del Senato.",
+     "Nel luglio del 1976 propose norme per l’uguaglianza fra i sessi e un’indagine del Parlamento sulla condizione delle donne. La proposta non passò intera, ma i primi due articoli, su matrimonio riparatore e delitto d’onore, confluirono in un altro testo approvato nel 1981.",
+     "Un mese dopo chiese più garanzie nelle adozioni e a settembre, per le poliziotte, gli stessi compiti dei colleghi uomini."
+    ]
+   },
+   {
+    "titolo": "L’Europa e l’Unesco",
+    "testo": [
+     "Dal 1971 al 1976 fece parte della delegazione italiana al Parlamento europeo. Nel 1975 scrisse il rapporto sulla scuola per i figli dei migranti. Vi tornò dal 1979 al 1984, con le prime elezioni dirette.",
+     "Presiedette la Commissione italiana per l’Unesco dal 1985 al 2004. Nel 1992 fu nominata presidente del Forum internazionale delle donne del Mediterraneo.",
+     "Le sue carte sono all’Unione Femminile Nazionale. Michela Minesso e Paola Stelliferi le hanno dedicato due libri."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Durante la guerra di liberazione sognammo un mondo libero e di uguali: ci parve di averlo a portata di mano.",
+   "dove": "citata da Vitamine vaganti, gennaio 2023"
+  }
  },
  {
   "id": "rossanda",
@@ -7416,7 +7459,7 @@
   "morte": "2000-05-20",
   "luogo": "Torino",
   "regione": "Piemonte",
-  "mandati": "Camera, dal gennaio 1979 al 1992. Parlamento europeo, dal 1989 al 1999",
+  "mandati": "Camera, fra il gennaio 1979 e il gennaio 1990. Parlamento europeo, dal 1989 al 1999",
   "gruppo": "Partito Radicale",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -7427,15 +7470,57 @@
    "Parlamento europeo"
   ],
   "sintesi": "Segretaria di partito, nel 1978 fece la giurata al processo contro le Brigate Rosse.",
-  "biografia": "Si avvicinò ai radicali torinesi nel 1974, per l’obiezione di coscienza. Nel 1976 il congresso di Napoli la elesse segretaria nazionale: guidò la raccolta di firme per otto referendum. Due anni dopo fu sorteggiata per la giuria popolare di Torino. L’anno prima era stato ucciso il presidente dell’Ordine degli avvocati, Fulvio Croce, e più di cento cittadini avevano rinunciato. Lei accettò e rifiutò la scorta. Entrò alla Camera nel gennaio del 1979 e dal 20 agosto presiedette il gruppo radicale. Si occupò di esteri, giustizia e ambiente, e digiunò per le condizioni delle carceri.",
+  "biografia": "Torinese, fu la prima donna a guidare un partito nell’Italia repubblicana. Nel 1978, da segretaria dei radicali, fece la giurata al processo contro le Brigate Rosse.",
   "nota": "Fu eletta già nel 1976, ma si dimise per lasciare il posto a un compagno di partito. La Camera la registra dal 23 gennaio 1979.",
   "fonti": [
    "150-aglietta",
-   "ep-1114"
+   "ep-1114",
+   "us-aglietta",
+   "lindau-aglietta",
+   "arc-aglietta",
+   "rif-aglietta",
+   "ps-aglietta-1",
+   "ps-aglietta-2",
+   "ps-aglietta-3",
+   "oe-comit-1",
+   "oe-comit-2"
   ],
   "camera": "https://storia.camera.it/deputato/maria-adelaide-aglietta-19400604",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Segretaria del Partito Radicale",
+    "testo": [
+     "Si avvicinò ai radicali torinesi nel 1974, per l’obiezione di coscienza. Il 4 novembre 1976 il congresso di Napoli la elesse segretaria nazionale: guidò la raccolta di firme per otto referendum."
+    ]
+   },
+   {
+    "titolo": "La giurata",
+    "testo": [
+     "Il 1º marzo 1978 fu sorteggiata per la giuria popolare di Torino, che doveva giudicare i capi delle Brigate Rosse. L’anno prima era stato ucciso il presidente dell’Ordine degli avvocati, Fulvio Croce, e più di cento cittadini avevano rinunciato.",
+     "Lei accettò, rifiutò la scorta e rimase in aula fino alla fine del processo, il 19 giugno. Lo raccontò nel “Diario di una giurata popolare al processo delle Brigate Rosse”, uscito nel 1979 e ristampato nell’ottobre 2026."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Vi entrò nel gennaio del 1979 e dal 20 agosto presiedette il gruppo radicale. Si occupò di esteri, giustizia e ambiente, e digiunò per le condizioni delle carceri.",
+     "Nel 1980 chiese una commissione d’inchiesta sulla morte di Giorgiana Masi, uccisa a Roma nel maggio 1977. Una sua proposta sui fondi pubblici ai partiti confluì in una legge. Si dimise nel settembre 1986, fu rieletta l’anno dopo e lasciò definitivamente il seggio nel gennaio 1990."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Fu eletta nel 1989 e confermata cinque anni dopo. Dal novembre 1990 al luglio 1994 presiedette il gruppo dei Verdi.",
+     "Fu relatrice sulle regole per i poteri affidati alla Commissione europea: voleva che il Parlamento contasse quanto il Consiglio. La decisione fu adottata nel giugno 1999."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Penso che il coraggio consista nel superare la paura, non nel non provarla.",
+   "dove": "“Diario di una giurata popolare al processo delle Brigate Rosse”, 1979"
+  }
  },
  {
   "id": "barbarossa",
@@ -7900,7 +7985,7 @@
   "vivente": true,
   "luogo": "Roma",
   "regione": "Lazio",
-  "mandati": "Camera, dal 1976 al 1987 e nell’undicesima legislatura. Parlamento europeo, dal 1979 al 1999",
+  "mandati": "Camera, fra il 1976 e il 1984 e per poche settimane nel 1992. Parlamento europeo, dal 1979 al 1999",
   "gruppo": "Partito di Unità Proletaria per il Comunismo, Partito Comunista Italiano, Rifondazione comunista, poi Comunisti unitari",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -7911,15 +7996,57 @@
    "Parlamento europeo"
   ],
   "sintesi": "Giornalista e scrittrice, sedette alla Camera e al Parlamento europeo.",
-  "biografia": "Iscritta al Pci dal 1947, fu radiata nel 1969 perché fra i fondatori del “Manifesto”. Eletta alla Camera nel 1976, dal luglio dell’anno dopo presiedette il gruppo di Democrazia proletaria e Pdup. Sedette anche al Parlamento europeo, dal 1979 al 1999, e vi presiedette due commissioni: prima quella per la cultura, i giovani e l’istruzione, poi quella per le relazioni economiche esterne. Dal 1992 al 1994 diresse “Liberazione”. Ha scritto di Europa e di cinema. “La scoperta del mondo”, il suo romanzo autobiografico, arrivò in finale allo Strega nel 2011.",
+  "biografia": "Romana, laureata in giurisprudenza, unì sempre la politica e il giornalismo. Per vent’anni fu al Parlamento europeo, dove guidò due commissioni.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "treccani-castellina",
-   "ep-947"
+   "ep-947",
+   "luiss-castellina",
+   "ps-castellina-1",
+   "ps-castellina-2",
+   "ps-castellina-3",
+   "ps-castellina-4",
+   "oe-telecom",
+   "eui-castellina",
+   "cccb-castellina"
   ],
   "camera": "https://storia.camera.it/deputato/luciana-castellina-19290809",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I giornali",
+    "testo": [
+     "Iscritta al Pci dal 1947, cominciò a scrivere nei primi anni Cinquanta su “Nuova Generazione”, il giornale dei giovani comunisti, che poi diresse. Nel 1967 era in Grecia per “Paese Sera” durante il colpo di Stato dei colonnelli.",
+     "Fu radiata dal partito nel 1969 perché fra i fondatori del “Manifesto”. Dal 1992 al 1994 diresse “Liberazione”."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Eletta nel 1976, dal luglio dell’anno dopo presiedette il gruppo di Democrazia proletaria e Pdup. Una sua proposta su amnistia e indulto confluì in una legge. Nell’ottobre 1978 chiese una commissione d’inchiesta sul rapimento e l’uccisione di Aldo Moro.",
+     "Fu rieletta altre tre volte, ma lasciò sempre il seggio prima di un anno: nell’ottobre 1979, nel maggio 1984 e nel maggio 1992."
+    ]
+   },
+   {
+    "titolo": "Vent’anni in Europa",
+    "testo": [
+     "Sedette al Parlamento europeo dal 1979 al 1999. Nei primi anni lavorò, fra l’altro, a un rapporto sull’esportazione di alimenti per neonati verso i Paesi in via di sviluppo.",
+     "Dal luglio 1994 presiedette la commissione per la cultura, i giovani e l’istruzione, poi, fino all’ottobre 1998, quella per le relazioni economiche esterne. Nel 1997 fu relatrice sull’accordo mondiale per le telecomunicazioni."
+    ]
+   },
+   {
+    "titolo": "Il cinema e i libri",
+    "testo": [
+     "Dal 1998 al 2003 presiedette Italia Cinema, l’agenzia che promuoveva i film italiani all’estero. Ha scritto di Europa e di cinema, come in “Eurollywood”.",
+     "“La scoperta del mondo”, il suo romanzo autobiografico, arrivò in finale allo Strega nel 2011. L’anno dopo “Siberiana” vinse il premio Vallombrosa."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Fare la giornalista per me è stato divertimento. Significava andare fuori dal proprio circuito.",
+   "dove": "incontro alla Scuola di giornalismo Luiss, maggio 2023"
+  }
  },
  {
   "id": "castelli-migali",
@@ -10881,7 +11008,7 @@
   "morte": "2010-04-19",
   "luogo": "Rho",
   "regione": "Lombardia",
-  "mandati": "Senato, dal 1983 al 1994. Parlamento europeo, dal 1994 al 1999",
+  "mandati": "Senato, dal 1983 al 1987 e dal 1991 al 1994. Parlamento europeo, dal 1994 al 1999",
   "gruppo": "Democrazia Cristiana",
   "ruoli": [
    "Nona legislatura (1983–1987)",
@@ -10891,20 +11018,60 @@
    "Consigliera regionale",
    "Assessora",
    "Vicesindaca",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale"
   ],
   "sintesi": "Nel 1996 fece approvare all’Europa le prime linee guida contro la tratta.",
-  "biografia": "Eletta a Monza nel 1970, fu vicesindaca e assessora ai Servizi sociali. In Regione Lombardia preparò il primo piano dei servizi socio-assistenziali. Al Senato lavorò alle leggi sul volontariato, sulle cooperative sociali e sugli enti locali. Dal 1988 guidò le donne della Democrazia Cristiana. Nel 1992 propose un fondo per aprire centri di sostegno alle vittime di maltrattamenti e violenza sessuale, affidati a Regioni e Comuni. Lo stesso giorno chiese di riconoscere il valore sociale del lavoro casalingo. Al Parlamento europeo scrisse la risoluzione sulla tratta degli esseri umani, che chiedeva anche servizi per proteggere le vittime.",
+  "biografia": "Nata a Rho, studiò Scienze politiche alla Cattolica di Milano. Dai servizi sociali di Monza arrivò all’Europa, dove scrisse la risoluzione contro la tratta degli esseri umani.",
   "fonti": [
    "senato-642",
    "fon-svevo",
    "chi-svevo",
    "sen11-238",
    "sen11-229",
-   "ep-2051"
+   "ep-2051",
+   "oe-tratta96",
+   "oe-paga96",
+   "oe-coop98",
+   "sede-svevo",
+   "ric-svevo",
+   "disc-svevo",
+   "cariplo-svevo",
+   "lat-svevo",
+   "man-svevo"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Monza e la Lombardia",
+    "testo": [
+     "Eletta in Consiglio comunale a Monza nel 1970, fu vicesindaca e assessora ai Servizi sociali.",
+     "Nel 1975 entrò nel Consiglio regionale. Dal 1980 al 1983 fu assessora ai Servizi sociali della Lombardia e preparò il primo piano dei servizi socio-assistenziali."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Fu eletta nel 1983 e tornò a Palazzo Madama nel marzo 1991. Contribuì alle leggi sul volontariato, sulle cooperative sociali e sugli enti locali: il 30 maggio 1991 parlò in aula nella discussione sul volontariato.",
+     "Dal 1988 guidò le donne della Democrazia Cristiana. Nel 1992 propose un fondo per aprire centri di sostegno alle vittime di maltrattamenti e violenza sessuale, affidati a Regioni e Comuni. Lo stesso giorno chiese di riconoscere il valore sociale del lavoro casalingo."
+    ]
+   },
+   {
+    "titolo": "La risoluzione contro la tratta",
+    "testo": [
+     "Al Parlamento europeo fu vicepresidente della commissione per le libertà pubbliche. Il 18 gennaio 1996 fu approvata la sua risoluzione sulla tratta degli esseri umani, che chiedeva più collaborazione fra polizie e giudici e servizi per proteggere le vittime.",
+     "Un mese dopo passò la sua relazione sulla parità di paga fra donne e uomini. Nel 1998 ne scrisse una sulle cooperative come occasione di lavoro per le donne."
+    ]
+   },
+   {
+    "titolo": "L’insegnamento e il ricordo",
+    "testo": [
+     "Lasciata la politica, insegnò Politiche sociali europee alla Cattolica. Con l’associazione Irene, che aveva contribuito a fondare nel 1991, seguì progetti per le vittime di tratta.",
+     "Dopo la morte ebbe il premio Rosa Camuna della Regione Lombardia e il Giovannino d’Oro del Comune di Monza. Maria Chiara Mattesini ha scritto la sua biografia, pubblicata da Laterza."
+    ]
+   }
+  ]
  },
  {
   "id": "tossi-brutti",
@@ -18978,7 +19145,7 @@
    "Consigliera comunale"
   ],
   "sintesi": "A Napoli era Graziella. Morì a una settimana dal voto, da candidata.",
-  "biografia": "Insegnante, dal 1987 fu consigliera comunale a Napoli. In Senato rimase quattro legislature. Nel marzo del 1993 chiese più fondi per la Stazione zoologica Anton Dohrn, l’istituto di ricerca sul mare della sua città. Nel 1996 firmò per prima una proposta sui lavori urgenti negli edifici scolastici, diventata legge in un mese. Dal 2008 al 2009 sedette al Parlamento europeo e fra il 2010 e il 2011 fu assessora al Turismo nella sua città. Nei Ds era stata responsabile della scuola e poi delle donne. Nel settembre del 2022 era candidata alla Camera.",
+  "biografia": "Laureata in filosofia, insegnò per molti anni materie letterarie. Tutti la chiamavano Graziella. Dalla scuola passò al Comune di Napoli e poi al Senato.",
   "nota": "I giornali le attribuiscono 77 anni; per il Senato era nata il 5 novembre 1945, quindi ne aveva 76. Morì nella notte fra il 17 e il 18 settembre 2022: i giornali indicano il 18, il Senato il 17.",
   "fonti": [
    "senato-1752",
@@ -18986,10 +19153,49 @@
    "qn-pagano",
    "ddl-7625",
    "sen11-1056",
-   "ep-72727"
+   "ep-72727",
+   "cdm-pagano",
+   "rep-pagano",
+   "lex-edil",
+   "lex-sordi1",
+   "nap-pagano",
+   "oe-penale",
+   "re-penale",
+   "matt-pagano"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola, a Napoli e in Senato",
+    "testo": [
+     "Consigliera comunale dal 1987, presiedette la commissione per l’edilizia scolastica e seguì la costruzione di alcune scuole, soprattutto a Chiaiano.",
+     "Entrò in Senato nel 1992 e vi rimase quattro legislature. Nel 1996 firmò per prima una proposta sui lavori urgenti negli edifici scolastici, diventata legge in un mese: portò a 456 miliardi di lire i mutui per costruire e sistemare le scuole.",
+     "Nei Ds era stata responsabile della scuola e poi delle donne."
+    ]
+   },
+   {
+    "titolo": "Il mare e i Giochi silenziosi",
+    "testo": [
+     "Nel marzo del 1993 chiese più fondi per la Stazione zoologica Anton Dohrn, l’istituto di ricerca sul mare della sua città.",
+     "Una sua proposta confluì nella legge del 2001 che finanziava i Giochi mondiali silenziosi, le gare internazionali degli atleti sordi."
+    ]
+   },
+   {
+    "titolo": "In Europa e di nuovo a Napoli",
+    "testo": [
+     "Con il secondo governo Prodi fu consigliera politica del presidente del Consiglio per i rapporti con il Parlamento e le pari opportunità. I giornali le attribuiscono la prima bozza dei Dico, il disegno di legge sui diritti dei conviventi.",
+     "Dal 2008 al 2009 sedette al Parlamento europeo. Fu relatrice della raccomandazione su uno spazio europeo di giustizia penale, che chiedeva regole minime comuni per i processi e per le carceri. Fu approvata con 427 voti.",
+     "Fra il 2010 e il 2011 fu assessora al Turismo del Comune, nella giunta di Rosa Russo Iervolino."
+    ]
+   },
+   {
+    "titolo": "Il ricordo",
+    "testo": [
+     "Nel settembre del 2022 era candidata alla Camera. Morì una settimana prima del voto. Il Senato la ricordò con un minuto di silenzio."
+    ]
+   }
+  ]
  },
  {
   "id": "minucci-daria",
@@ -25508,18 +25714,44 @@
    "Diciassettesima legislatura (2013–2018)",
    "Diciottesima legislatura (2018–2022)",
    "Senatrice",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Consigliera comunale"
   ],
   "sintesi": "Cominciò nel Partito socialista e a venticinque anni era in Consiglio comunale.",
-  "biografia": "Dal 1988 al 1992 sedette nel Consiglio di Riva del Garda, dov’è nata. In Senato fu segretaria di presidenza e lavorò per tre legislature alla commissione Bilancio. Fece parte dell’inchiesta parlamentare sui morti sul lavoro e, più tardi, della Commissione antimafia. Dal maggio 2015 al febbraio 2017 presiedette in Senato il gruppo dei Conservatori e riformisti. Nel 2018 fu vicepresidente della commissione per le Politiche dell’Unione europea. Lasciò Palazzo Madama nel luglio 2019 per il Parlamento europeo, dove restò fino al 2024.",
+  "biografia": "Nata a Riva del Garda, aderì da giovanissima al Partito Socialista. Fu senatrice dal 2006 al 2019, poi per cinque anni al Parlamento europeo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22717",
    "xv-bonfrisco1",
-   "ep-197788"
+   "ep-197788",
+   "cdv-bonfrisco",
+   "lex-banche",
+   "sole-banche"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dal Comune al Senato",
+    "testo": [
+     "Dal settembre 1988 al dicembre 1992 sedette nel Consiglio comunale della sua città. Nel 2006 fu eletta al Senato in Veneto.",
+     "A Palazzo Madama fu segretaria di presidenza e lavorò per tre legislature alla commissione Bilancio. Fece parte dell’inchiesta parlamentare sui morti sul lavoro e, più tardi, della Commissione antimafia."
+    ]
+   },
+   {
+    "titolo": "L’inchiesta sulle banche",
+    "testo": [
+     "Propose per prima firmataria una commissione parlamentare d’inchiesta sul sistema bancario. Il suo testo fu unito ad altri dodici: il Senato approvò quello comune nell’aprile 2017, con 167 voti favorevoli, 4 contrari e 40 astensioni. Diventò legge a luglio.",
+     "Dal maggio 2015 al febbraio 2017 aveva presieduto in Senato il gruppo dei Conservatori e riformisti. Nel 2018 fu vicepresidente della commissione per le Politiche dell’Unione europea."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Lasciò il Senato nel luglio 2019, dopo l’elezione a Strasburgo. Fino al 2024 si occupò di affari esteri e di bilanci, e fece parte delle delegazioni per i rapporti con Israele e con l’Assemblea parlamentare della Nato."
+    ]
+   }
+  ]
  },
  {
   "id": "menapace",
@@ -26658,18 +26890,50 @@
    "Parlamento europeo"
   ],
   "sintesi": "Nel gennaio 2022 fu eletta vicepresidente del Parlamento europeo con 527 voti.",
-  "biografia": "Era l’unica italiana fra le quattordici persone scelte per affiancare la presidente Roberta Metsola. Era arrivata alla Camera a ventisei anni, dopo aver guidato i giovani della Margherita. Propose una giornata del servizio civile e un premio per i giovani volontari, gli “angeli del fango”. Alle europee del 2014 prese oltre 200 mila preferenze. A Strasburgo si è occupata di diritti delle donne e di violenza di genere. Rieletta nel 2024, fu confermata vicepresidente. Nel giugno 2026 ha lasciato il Partito Democratico e ha fondato il movimento Spazio Pubblico.",
+  "biografia": "Laureata in Scienze della comunicazione a Salerno, scrisse testi per la televisione. Arrivò alla Camera a ventisei anni e nel 2014 passò al Parlamento europeo.",
   "nota": "All’anagrafe Giuseppina. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-picierno2",
    "ddl-33142",
    "ddl-33166",
    "ep-124846",
-   "pm-picierno"
+   "pm-picierno",
+   "trec-picierno",
+   "civil-picierno",
+   "ansa-picierno",
+   "oe-molestie",
+   "re-molestie",
+   "oe-violenza-1",
+   "oe-violenza-2",
+   "cv-picierno"
   ],
   "camera": "https://storia.camera.it/deputato/giuseppina-picierno-19810510",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Aveva guidato i giovani della Margherita e poi quelli del Partito Democratico. Fu eletta deputata nel 2008 e nel 2013; lavorò nelle commissioni per la cultura e per la giustizia e, dall’ottobre 2013, nell’Antimafia.",
+     "Propose una giornata del servizio civile e un premio per i giovani volontari, gli “angeli del fango”."
+    ]
+   },
+   {
+    "titolo": "Contro le molestie e la violenza",
+    "testo": [
+     "Alle europee del 2014 prese oltre 200 mila preferenze. A Strasburgo si è occupata di diritti delle donne e di violenza di genere.",
+     "Fu relatrice della risoluzione contro il mobbing e le molestie sessuali, approvata l’11 settembre 2018 con 528 voti. Il testo chiedeva alla Commissione una direttiva contro tutte le forme di violenza sulle donne.",
+     "Quando la direttiva arrivò, Picierno la seguì per il suo gruppo. Il Parlamento la votò nell’aprile 2024."
+    ]
+   },
+   {
+    "titolo": "Vicepresidente del Parlamento",
+    "testo": [
+     "Il 18 gennaio 2022 fu eletta vicepresidente al primo turno, seconda per numero di voti. Era l’unica italiana fra le quattordici persone scelte per affiancare la presidente Roberta Metsola. Fra le sue deleghe ci fu il premio di giornalismo Daphne Caruana Galizia.",
+     "Rieletta nel 2024, fu confermata vicepresidente. Nel giugno 2026 ha lasciato il Partito Democratico e ha fondato il movimento Spazio Pubblico."
+    ]
+   }
+  ]
  },
  {
   "id": "argentin",
@@ -31006,10 +31270,11 @@
    "Deputata",
    "Parlamento europeo",
    "Consigliera regionale",
-   "Vicesindaca"
+   "Vicesindaca",
+   "Assessora"
   ],
   "sintesi": "Vicesindaca di Vicenza, poi deputata in Italia e in Europa.",
-  "biografia": "Avvocata, nel maggio 2008 diventò vicesindaca di Vicenza. Fu eletta alla Camera nel 2013. In un anno propose di accorciare i tempi del divorzio: è uno dei testi da cui nacque la legge del 2015. Altre proposte riguardavano i patti di convivenza, l’equilibrio fra donne e uomini ai vertici degli enti pubblici e la dignità delle persone in rete. Nel 2014 passò al Parlamento europeo, con oltre 230.000 voti. A novembre si candidò alla presidenza del Veneto; nel maggio 2015 entrò nel consiglio regionale. Nel luglio 2019 è tornata al Parlamento europeo.",
+  "biografia": "Avvocata civilista di Vicenza, cominciò nella giunta della sua città. È stata deputata in Italia e consigliera regionale. Siede al Parlamento europeo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2008",
@@ -31017,11 +31282,43 @@
    "post-moretti",
    "pt-moretti",
    "cam-1053",
-   "ep-124799"
+   "ep-124799",
+   "ps-moretti",
+   "gilda-moretti",
+   "corr-divorzio",
+   "legge-55-2015-n",
+   "oe-ecodesign-1",
+   "oe-ecodesign-2",
+   "oe-penuria",
+   "oe-penuria-2"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-moretti-19730624",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vicesindaca a Vicenza",
+    "testo": [
+     "Dal maggio 2008 al maggio 2013 fu vicesindaca, con le deleghe all’istruzione e alle politiche giovanili. Nel settembre 2009 fece partire un piano per distribuire meglio gli alunni stranieri fra le prime elementari della città: all’inizio riguardava 26 classi."
+    ]
+   },
+   {
+    "titolo": "Il divorzio breve",
+    "testo": [
+     "Entrò alla Camera nel 2013. Propose di accorciare i tempi del divorzio e fu relatrice, con Luca D’Alessandro, del testo che la Camera approvò il 29 maggio 2014.",
+     "La legge arrivò nel maggio 2015, quando lei non era più deputata. Prima servivano tre anni di separazione: ne basta uno, o sei mesi se marito e moglie sono d’accordo.",
+     "Altre sue proposte riguardavano i patti di convivenza, l’equilibrio fra donne e uomini ai vertici degli enti pubblici e la dignità delle persone in rete."
+    ]
+   },
+   {
+    "titolo": "L’Europa e il Veneto",
+    "testo": [
+     "Nel 2014 passò al Parlamento europeo, con oltre 230.000 voti. A novembre si candidò alla presidenza del Veneto; nel maggio 2015 entrò nel consiglio regionale.",
+     "Dal luglio 2019 è di nuovo al Parlamento europeo. Per il suo gruppo seguì la relazione sulla mancanza di medicinali, votata nel 2020.",
+     "Fu poi relatrice del regolamento sulla progettazione ecocompatibile, che chiede prodotti più sostenibili per tutta la loro durata. Il voto finale fu il 23 aprile 2024: 455 favorevoli, 99 contrari, 54 astenuti."
+    ]
+   }
+  ]
  },
  {
   "id": "terrosi",
@@ -50747,10 +51044,12 @@
    "Sindaca",
    "Assessora",
    "Consigliera regionale",
-   "Parlamento europeo"
+   "Parlamento europeo",
+   "Vicesindaca",
+   "Consigliera comunale"
   ],
   "sintesi": "Medica, da Cerignola passò alla Regione Puglia e poi al Parlamento europeo.",
-  "biografia": "Medica specialista, fu sindaca di Cerignola tra il 1991 e il 1992. Nel 2005 entrò nel Consiglio regionale della Puglia e nella Giunta, dove rimase assessora fino al 2014. Seguì il welfare, le pari opportunità e poi anche la sanità. All’inizio del 2014 il suo assessorato presentò ai centri antiviolenza una proposta di legge regionale per prevenire la violenza di genere e sostenere le donne e i minori che la subiscono. Eletta al Parlamento europeo con il Partito Democratico, vi rimase fino al 2019 e fece parte della commissione per l’occupazione e gli affari sociali.",
+  "biografia": "Pediatra all’ospedale di Cerignola, si era laureata in medicina a Padova. Dal Comune passò alla Regione Puglia e poi al Parlamento europeo.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-1991",
@@ -50758,10 +51057,45 @@
    "dols-mag-gentile",
    "universi-gentile",
    "parltrac-gentile",
-   "ep-124847"
+   "ep-124847",
+   "dait-2013",
+   "fimmg-gentile",
+   "inapp-gentile",
+   "stato-gentile",
+   "bar-gentile",
+   "pu-lex29"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Cerignola",
+    "testo": [
+     "Entrò in Consiglio comunale nel 1985 e fu subito vicesindaca, per un anno, con la sanità, l’ambiente e i servizi sociali. Rimase in giunta anche dopo.",
+     "Fu sindaca fra il luglio 1991 e l’agosto 1992."
+    ]
+   },
+   {
+    "titolo": "In Regione Puglia",
+    "testo": [
+     "Nel 2005 entrò nel Consiglio regionale e nella Giunta di Nichi Vendola, dove rimase assessora fino al 2014. Seguì il welfare, il lavoro e le pari opportunità; dal marzo 2013 anche la sanità.",
+     "Nel maggio 2009 portò in giunta l’adesione della Puglia alla Convenzione dell’Onu sui diritti delle persone con disabilità. A ottobre propose un fondo per le famiglie di chi era morto sul lavoro, compresi gli incidenti in casa."
+    ]
+   },
+   {
+    "titolo": "La legge contro la violenza",
+    "testo": [
+     "All’inizio del 2014 il suo assessorato presentò ai centri antiviolenza una proposta per prevenire la violenza di genere e sostenere le donne e i minori che la subiscono.",
+     "La legge regionale porta la data del 4 luglio 2014, tre giorni dopo la fine del suo incarico. Sostiene i centri antiviolenza e le case rifugio."
+    ]
+   },
+   {
+    "titolo": "In Europa",
+    "testo": [
+     "Eletta al Parlamento europeo con il Partito Democratico, vi rimase fino al 2019 e fece parte della commissione per l’occupazione e gli affari sociali."
+    ]
+   }
+  ]
  },
  {
   "id": "pieralli",
@@ -51008,15 +51342,50 @@
    "Consigliera regionale"
   ],
   "sintesi": "Dal Consiglio regionale del Lazio all’Europa, dove lavorò sui rapporti con i paesi del Mediterraneo.",
-  "biografia": "Si iscrisse al Pci nel 1971 e a Roma fu responsabile della sezione femminile. Nel 1980 entrò nel Consiglio regionale del Lazio, dove fu anche capogruppo. Arrivò al Parlamento europeo nel 1989. Seguì lo sviluppo, i diritti delle donne e i conti della Comunità, e fu vicepresidente della commissione per il controllo dei bilanci e poi di quella per la politica regionale. Tornò a Strasburgo nel novembre 1996 e vi restò fino al 2009. In quegli anni si occupò soprattutto di politica estera e di Maghreb, e per dieci anni fu fra i vicepresidenti del gruppo socialista.",
+  "biografia": "Pugliese di Molfetta, logopedista, fece politica a Roma e poi per quasi vent’anni al Parlamento europeo.",
   "fonti": [
    "ep-1065",
-   "eui-napoletano"
+   "eui-napoletano",
+   "min-1999",
+   "man-napoletano",
+   "oe-citta98",
+   "oe-vicini",
+   "oe-barcellona",
+   "re-barcellona",
+   "vlr-napoletano"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Roma e il Lazio",
+    "testo": [
+     "Si iscrisse al Pci nel 1971 e a Roma fu responsabile della sezione femminile. Nel 1980 entrò nel Consiglio regionale del Lazio, dove fu anche capogruppo.",
+     "Nel novembre 1998 si candidò alla presidenza della Provincia di Roma. Non fu eletta e restò in Consiglio provinciale fino al 2003."
+    ]
+   },
+   {
+    "titolo": "I primi anni a Strasburgo",
+    "testo": [
+     "Arrivò al Parlamento europeo nel 1989. Seguì lo sviluppo, i diritti delle donne e i conti della Comunità, e fu vicepresidente della commissione per il controllo dei bilanci.",
+     "Tornata nel novembre 1996, fu vicepresidente di quella per la politica regionale. Nel 1998 scrisse la relazione sulle città nell’Unione europea."
+    ]
+   },
+   {
+    "titolo": "I Paesi del Mediterraneo",
+    "testo": [
+     "Dal 1999 al 2009 si occupò soprattutto di politica estera e di Maghreb, e fu fra i vicepresidenti del gruppo socialista.",
+     "Nel 2003 fu relatrice sui rapporti con i Paesi vicini, a est e sulla sponda sud del Mediterraneo. Nel febbraio 2009 lo fu anche sull’Unione per il Mediterraneo: la risoluzione passò con 521 voti favorevoli.",
+     "Lasciato il Parlamento, ha continuato a scrivere di Europa e di migrazioni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Io a Strasburgo mi sono occupata proprio di politiche urbane.",
+   "dove": "intervista al manifesto, novembre 1998"
+  }
  },
  {
   "id": "valent",
@@ -51110,15 +51479,50 @@
    "Consigliera comunale"
   ],
   "sintesi": "Consigliera comunale a Milano, mise in rete le elette dei Comuni e delle Regioni d’Europa.",
-  "biografia": "Giornalista pubblicista, per vent’anni lavorò nel Centro studi cinematografici e tenne corsi sull’immagine nelle scuole milanesi. Dal 1985 al 1993 fu consigliera comunale a Milano, dove fece parte della commissione donne. Nel 1991, con altre amministratrici, fondò la commissione delle elette nel Consiglio dei Comuni e delle Regioni d’Europa. Nel maggio 1993 entrò al Parlamento europeo, nelle commissioni per l’ambiente e per le petizioni. Dal 2004 fece parte della Commissione nazionale per la parità. Nel 2005 era nella delegazione italiana alla conferenza dell’Onu a New York, dieci anni dopo quella di Pechino.",
+  "biografia": "Milanese, giornalista pubblicista dal 1977. Portò il cinema nelle scuole, poi lavorò per mettere in rete le donne elette nei Comuni e nelle Regioni d’Europa.",
   "fonti": [
    "ep-1879",
-   "gu-coppo"
+   "gu-coppo",
+   "chi-coppo",
+   "eui-coppo"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Il curriculum pubblicato in Gazzetta indica il 1992 come inizio del mandato europeo. Seguiamo i registri del Parlamento, che danno il 18 maggio 1993. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Il curriculum pubblicato in Gazzetta indica il 1992 come inizio del mandato europeo. Seguiamo i registri del Parlamento, che danno il 18 maggio 1993. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il cinema e la scuola",
+    "testo": [
+     "Per vent’anni, dal 1964, fu nella direzione del Centro studi cinematografici. Tenne corsi sull’immagine nelle scuole di Milano e della provincia, per gli alunni e per gli insegnanti.",
+     "Presiedette un consiglio scolastico di distretto e fece parte di quello provinciale. Dal 1979 al 1989 diresse la rivista “Per crescere insieme”."
+    ]
+   },
+   {
+    "titolo": "In Consiglio comunale",
+    "testo": [
+     "Dal 1985 al 1993 fu consigliera comunale a Milano, dove fece parte della commissione donne. Si occupò anche di pari opportunità fra i dipendenti del Comune. Nell’ultimo anno ebbe la delega al Centro Azione Milano Donne."
+    ]
+   },
+   {
+    "titolo": "Le elette d’Europa",
+    "testo": [
+     "Nel 1991, con altre amministratrici, fondò la commissione delle elette nel Consiglio dei Comuni e delle Regioni d’Europa. Ne nacque una rete europea di donne elette, e lei vi rappresentò l’Italia per molti anni.",
+     "Nel maggio 1993 entrò al Parlamento europeo, nelle commissioni per l’ambiente e per le petizioni. Vi restò fino al luglio 1994. Fra le sue interrogazioni ce n’è una sulle frodi nella produzione del pane."
+    ]
+   },
+   {
+    "titolo": "Per le pari opportunità",
+    "testo": [
+     "Dal 2004 fece parte della Commissione nazionale per la parità. Nel 2005 era nella delegazione italiana alla conferenza dell’Onu a New York, dieci anni dopo quella di Pechino.",
+     "Nell’ottobre 2025 presiedeva il Centro Italiano Femminile della città metropolitana di Milano e coordinava il convegno per gli ottant’anni dell’associazione."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Dopo avere incoraggiato le donne a impegnarsi nel lavoro, nella politica e in altri ambiti, ora dobbiamo interrogarci relativamente al loro ruolo nella società e nella Chiesa.",
+   "dove": "per gli ottant’anni del Cif, ottobre 2025"
+  }
  },
  {
   "id": "angelilli",
@@ -51233,19 +51637,54 @@
   "ruoli": [
    "Parlamento europeo",
    "Consigliera regionale",
-   "Assessora"
+   "Assessora",
+   "Consigliera comunale"
   ],
   "sintesi": "Prima donna alla presidenza del Consiglio regionale del Veneto, poi quindici anni a Strasburgo.",
-  "biografia": "Insegnante, si dedicò alla politica dal 1980. Nel 1985 entrò nel Consiglio regionale del Veneto con il Partito Socialista, sola eletta in una lista di dieci candidati. Nel 1990 fu la prima donna a presiederlo: durò quaranta giorni, perché passò in giunta come vicepresidente e assessora alle infrastrutture. Tornò alla presidenza nella legislatura cominciata nel 1995. Dal 1999 fu al Parlamento europeo. Per molti anni lavorò nella commissione per i diritti della donna e dal 2012 al 2014 presiedette quella per l’industria, la ricerca e l’energia.",
+  "biografia": "Laureata in Lettere a Padova, insegnò e dal 1980 si dedicò alla politica. Tutti la chiamano Lia. Fu la prima donna nei posti di guida della Regione Veneto.",
   "fonti": [
    "ep-4423",
    "marsilio-sartori",
-   "clodia-sartori"
+   "clodia-sartori",
+   "dait-2009",
+   "gazz-sartori",
+   "ven-leg4",
+   "ven-leg5",
+   "oe-eige",
+   "oe-roadmap",
+   "oe-clp",
+   "oe-pazienti",
+   "re-pazienti"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "In Regione Veneto",
+    "testo": [
+     "Nel 1985 entrò nel Consiglio regionale con il Partito Socialista, sola eletta in una lista di dieci candidati. Diventò subito assessora ai Trasporti.",
+     "L’11 giugno 1990 fu la prima donna a presiedere il Consiglio regionale. Vi restò poche settimane, perché passò in giunta come vicepresidente e assessora alle infrastrutture.",
+     "Nel giugno 1992 il presidente si dimise e lei guidò la Regione fino a novembre. Tornò alla presidenza del Consiglio regionale nella legislatura cominciata nel 1995."
+    ]
+   },
+   {
+    "titolo": "La parità in Europa",
+    "testo": [
+     "Dal 1999 fu al Parlamento europeo, dove lavorò per molti anni nella commissione per i diritti della donna. Con la tedesca Lissy Gröner fu relatrice del regolamento che creò l’Istituto europeo per l’uguaglianza di genere, votato nel dicembre 2006.",
+     "L’anno dopo scrisse la risoluzione sulla tabella di marcia per la parità tra donne e uomini."
+    ]
+   },
+   {
+    "titolo": "Salute, industria e ricerca",
+    "testo": [
+     "Fu relatrice delle regole europee su etichette e imballaggi delle sostanze chimiche, approvate nel settembre 2008 con 604 voti favorevoli. Lo fu anche della raccomandazione sulla sicurezza dei pazienti, che chiedeva di ridurre le infezioni prese in ospedale.",
+     "Dal 2012 al 2014 presiedette la commissione per l’industria, la ricerca e l’energia.",
+     "Nel 2008 si era candidata a sindaca di Vicenza: perse al ballottaggio e rimase in Consiglio comunale fino al 2011."
+    ]
+   }
+  ]
  },
  {
   "id": "frassoni",
@@ -51992,16 +52431,49 @@
    "Assessora"
   ],
   "sintesi": "Magistrata dei minori in Sicilia, dal 2014 è al Parlamento europeo.",
-  "biografia": "Si laureò in Legge a ventun anni ed entrò in magistratura, come il padre Rocco, ucciso dalla mafia nel 1983. Dal 1995 al 2008 guidò la procura per i minorenni di Caltanissetta, poi quella di Palermo. Fu assessora della Regione Siciliana dal giugno 2009 e nel 2011 firmò la legge sulla trasparenza degli uffici. Nel luglio 2012 passò al dipartimento per la giustizia minorile. È stata eletta al Parlamento europeo nel 2014, nel 2019 e nel 2024. Lavora nella commissione per le libertà civili e la giustizia. Dal 2019 è fra i vicepresidenti di quella che controlla i bilanci.",
+  "biografia": "Palermitana, si laureò in Legge a ventun anni. A ventiquattro era magistrata, come il padre Rocco, ucciso dalla mafia nel 1983.",
   "fonti": [
    "ep-124861",
    "agi-chinnici",
-   "livesicilia-chinnici"
+   "livesicilia-chinnici",
+   "mond-chinnici",
+   "trec-chinnici",
+   "ars-chinnici",
+   "ars-lex5",
+   "fpa-chinnici",
+   "oe-minori",
+   "re-minori",
+   "oe-frodi19",
+   "re-frodi19"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "La giustizia dei minori",
+    "testo": [
+     "Cominciò come pretora e lavorò poi negli uffici della procura di Caltanissetta. Dal 1995 al 2008 guidò la procura per i minorenni di quella città, poi quella di Palermo. Secondo il suo editore era la persona più giovane in Italia a capo di un ufficio giudiziario.",
+     "Nel luglio 2012 passò al ministero, alla guida del dipartimento per la giustizia minorile. Vi restò fino al 2014."
+    ]
+   },
+   {
+    "titolo": "Assessora in Sicilia",
+    "testo": [
+     "Dal 2009 al 2012 fu assessora della Regione Siciliana, prima alla Famiglia e alle politiche sociali, poi alle Autonomie locali e alla Funzione pubblica.",
+     "Nel 2011 firmò la legge sulla trasparenza degli uffici. Se non c’è un altro termine, le amministrazioni devono rispondere entro trenta giorni; devono anche formare il personale contro la corruzione."
+    ]
+   },
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "È stata eletta nel 2014, nel 2019 e nel 2024. Lavora nella commissione per le libertà civili e la giustizia. Dal 2019 è fra i vicepresidenti di quella che controlla i bilanci.",
+     "Fu relatrice della direttiva sulle garanzie per i minori indagati o imputati, approvata il 9 marzo 2016 con 613 voti favorevoli. Nel luglio 2021 lo fu della risoluzione annuale sulla lotta alle frodi contro il bilancio europeo.",
+     "Nell’estate del 2022 vinse le primarie del centrosinistra per la presidenza della Sicilia; a settembre fu eletto Renato Schifani."
+    ]
+   }
+  ]
  },
  {
   "id": "beghin",
@@ -52018,16 +52490,51 @@
    "Assessora"
   ],
   "sintesi": "Per dieci anni in Europa si occupò di commercio con l’estero. Dal 2025 è assessora a Genova.",
-  "biografia": "Lavorò nell’ufficio esportazioni di un’azienda di macchine utensili, dopo la laurea in Economia presa a Genova nel 1999. Dal 2005 al 2014 fece consulenza alle piccole imprese. Fu eletta al Parlamento europeo nel 2014 e di nuovo nel 2019. Per dieci anni fu nella commissione per il commercio internazionale, e fino al 2019 anche in quella per il lavoro. Nel gennaio 2015 guidò la delegazione del suo movimento. Nel maggio 2025 è stata eletta nel consiglio comunale di Genova; il mese dopo è diventata assessora al Commercio, all’artigianato e al turismo.",
+  "biografia": "Genovese, laureata in Economia nella sua città nel 1999, passò dal lavoro nelle imprese al Parlamento europeo. Dal 2025 è assessora comunale a Genova.",
   "fonti": [
    "ep-124777",
    "ge-beghin",
-   "eunews-beghin"
+   "eunews-beghin",
+   "oe-commercio16",
+   "re-commercio16",
+   "oe-dogane",
+   "re-dogane",
+   "ge-beghin-2",
+   "gt-giunta",
+   "ge-mice",
+   "gq-negozi",
+   "ansa-botteghe"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "I dati del Parlamento europeo non indicano il luogo di nascita: seguiamo il curriculum del Comune di Genova. Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "I dati del Parlamento europeo non indicano il luogo di nascita: seguiamo il curriculum del Comune di Genova. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro con le imprese",
+    "testo": [
+     "Cominciò nell’ufficio esportazioni di un’azienda di macchine utensili. Dal 2005 al 2014 fece consulenza alle piccole e medie imprese."
+    ]
+   },
+   {
+    "titolo": "Il commercio visto da Strasburgo",
+    "testo": [
+     "Fu eletta al Parlamento europeo nel 2014 e di nuovo nel 2019. Per dieci anni fu nella commissione per il commercio internazionale, e fino al 2019 anche in quella per il lavoro. Nel gennaio 2015 guidò la delegazione del suo movimento.",
+     "Fu relatrice della risoluzione sulla nuova strategia commerciale dell’Unione, approvata il 5 luglio 2016 con 534 voti. L’anno dopo lo fu di quella sulle dogane, che chiedeva controlli uguali in tutti i punti d’ingresso in Europa."
+    ]
+   },
+   {
+    "titolo": "Assessora a Genova",
+    "testo": [
+     "Nel maggio 2025 è stata eletta nel consiglio comunale; l’11 giugno è entrata nella giunta di Silvia Salis. Segue il commercio, l’artigianato, i mercati, il turismo e i fondi europei.",
+     "Su sua proposta la giunta ha approvato gli indirizzi per portare in città congressi e incontri di lavoro. Nel giugno 2026 ha fissato nuove regole per aiutare i negozi di quartiere: per i progetti più importanti il contributo può coprire il 90 per cento delle spese."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Le botteghe storiche e i locali di tradizione non sono soltanto presìdi economici, ma punti di riferimento per i quartieri…",
+   "dove": "consegna delle targhe alle botteghe storiche, ottobre 2026"
+  }
  },
  {
   "id": "adinolfi",
@@ -52548,17 +53055,39 @@
    "Assessora"
   ],
   "sintesi": "Medica legale e docente, passò dal Parlamento europeo alla giunta del Lazio.",
-  "biografia": "Specializzata in medicina legale, insegna all’università e presiede un’associazione nazionale di medici legali. Nel 2019 fu eletta al Parlamento europeo. Lavorò prima sul commercio internazionale, poi nella commissione per l’ambiente e la sanità pubblica. Fece parte anche delle commissioni speciali sulla lotta contro il cancro e sulla pandemia di Covid-19. Lasciò il seggio nell’aprile 2023, quando era già assessora della Regione Lazio. Segue il personale, la polizia locale, gli enti locali e la sicurezza urbana; più tardi ha avuto anche l’università.",
+  "biografia": "Medica specializzata in medicina legale, insegna all’Università di Roma Tor Vergata e presiede un’associazione nazionale di medici legali.",
   "fonti": [
    "ep-197790",
    "lazio-regimenti",
    "lazio-giunta-2023",
-   "foglio-regimenti"
+   "foglio-regimenti",
+   "rt-regimenti",
+   "oe-giordania",
+   "re-giordania",
+   "oe-penuria",
+   "lazio-polizia-1",
+   "lazio-sicuro"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Al Parlamento europeo",
+    "testo": [
+     "Eletta nel 2019, lavorò prima sul commercio internazionale, poi nella commissione per l’ambiente e la sanità pubblica. Fece parte anche delle commissioni speciali sulla lotta contro il cancro e sulla pandemia di Covid-19.",
+     "Fu relatrice della decisione che concedeva alla Giordania fino a 500 milioni di euro in prestiti, approvata il 17 dicembre 2019 con 654 voti favorevoli. Per il suo gruppo seguì la relazione sulla mancanza di medicinali."
+    ]
+   },
+   {
+    "titolo": "In Regione Lazio",
+    "testo": [
+     "Entrò nella giunta di Francesco Rocca nel marzo 2023 e il mese dopo lasciò il seggio europeo. Segue il personale, la polizia locale, gli enti locali e la sicurezza urbana; dal febbraio 2024 anche l’università.",
+     "Nel luglio 2025 la giunta approvò su sua proposta un programma di tre anni per la polizia locale, con oltre cinque milioni di euro. Un anno dopo presentò tre bandi da 8,3 milioni in tutto, anche per il riuso dei beni confiscati alla criminalità."
+    ]
+   }
+  ]
  },
  {
   "id": "sardone",
@@ -52683,7 +53212,7 @@
   "id": "gualmini",
   "nome": "Elisabetta",
   "cognome": "Gualmini",
-  "nascita": "1968",
+  "nascita": "1968-05-17",
   "luogo": "Modena",
   "regione": "Emilia-Romagna",
   "mandati": "Parlamento europeo, dal 2019",
@@ -52693,16 +53222,46 @@
    "Assessora"
   ],
   "sintesi": "Politologa, in Europa fu relatrice della direttiva sul lavoro tramite piattaforme digitali.",
-  "biografia": "Insegna Scienza politica all’Università di Bologna, dove si era laureata nel 1991; dal 2005 è professoressa ordinaria. Nel 2011 diventò presidente dell’Istituto Cattaneo, che studia la società e il voto in Italia. Dal 2014 al 2019 fu vicepresidente dell’Emilia-Romagna, con la delega al welfare, e introdusse il Reddito di solidarietà per le famiglie in difficoltà. È stata eletta al Parlamento europeo nel 2019 e nel 2024. Fu relatrice della direttiva sul lavoro tramite piattaforme digitali, quella che riguarda anche i rider.",
+  "biografia": "Politologa, dal 2005 è professoressa ordinaria all’Università di Bologna. Fu vicepresidente dell’Emilia-Romagna e dal 2019 è al Parlamento europeo.",
   "fonti": [
    "ep-197618",
    "unibo-gualmini",
-   "carlino-gualmini"
+   "carlino-gualmini",
+   "dait-2014",
+   "ubm-gualmini",
+   "emr-giunta10",
+   "emr-res",
+   "crr-res",
+   "oe-rider-1",
+   "oe-rider-2"
   ],
   "raccolta": "europa",
   "stato": "dati-verificati",
   "vivente": true,
-  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica."
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Gli studi e l’Istituto Cattaneo",
+    "testo": [
+     "Nata a Modena, si laureò a Bologna nel 1991 con il massimo dei voti. Per un libro sull’amministrazione pubblica nelle democrazie ricevette nel 2005 il premio della Società italiana di scienza politica.",
+     "Nel luglio 2011 diventò presidente dell’Istituto Cattaneo, che studia la società e il voto in Italia. Era la prima donna a guidarlo."
+    ]
+   },
+   {
+    "titolo": "Il Reddito di solidarietà",
+    "testo": [
+     "Dal dicembre 2014 al giugno 2019 fu vicepresidente della Regione e assessora al welfare e alle politiche abitative.",
+     "In quegli anni nacque il Reddito di solidarietà per le famiglie in difficoltà. La legge, del dicembre 2016, legava l’aiuto in denaro a un percorso per tornare al lavoro e alla vita sociale. La Regione vi destinò 35 milioni di euro. Fu operativo dal settembre 2017."
+    ]
+   },
+   {
+    "titolo": "La direttiva sui rider",
+    "testo": [
+     "Eletta al Parlamento europeo nel 2019, fu relatrice della direttiva sul lavoro tramite piattaforme digitali, quella che riguarda anche i rider. Se i fatti mostrano che la piattaforma dirige e controlla, chi lavora si presume dipendente; tocca all’azienda dimostrare il contrario.",
+     "Il Parlamento la approvò il 24 aprile 2024 con 554 voti favorevoli, 56 contrari e 24 astensioni. A giugno Gualmini fu rieletta."
+    ]
+   }
+  ]
  },
  {
   "id": "ceccardi",

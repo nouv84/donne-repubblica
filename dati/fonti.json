@@ -29288,5 +29288,550 @@
   "titolo": "In arrivo una legge sulla famiglia",
   "ente": "ANSA, 3 aprile 2026",
   "url": "https://www.ansa.it/lazio/notizie/2026/04/03/aiuti-alla-natalita-e-ruolo-dei-nonni-in-arrivo-una-legge-sulla_e96d25fc-5c74-495a-a24f-f489f364aa2f.html"
+ },
+ "ubm-gualmini": {
+  "titolo": "Elisabetta Gualmini è la nuova presidente dell’Istituto Cattaneo",
+  "ente": "Unibo Magazine, 14 luglio 2011",
+  "url": "https://magazine.unibo.it/it/articoli/elisabetta_gualmini"
+ },
+ "emr-giunta10": {
+  "titolo": "La giunta della decima legislatura",
+  "ente": "Regione Emilia-Romagna",
+  "url": "https://www.regione.emilia-romagna.it/storia/x-legislatura/giunta-della-x-legislatura"
+ },
+ "emr-res": {
+  "titolo": "Misure di contrasto alla povertà in Emilia-Romagna",
+  "ente": "Assemblea legislativa dell’Emilia-Romagna, 2017",
+  "url": "https://www.assemblea.emr.it/biblioteca/approfondire/selezioni-proposte/tutti-dossier/misure-di-contrasto-alla-poverta-e-allesclusione-sociale/emilia-romagna"
+ },
+ "crr-res": {
+  "titolo": "Il Reddito di solidarietà è legge",
+  "ente": "Corriere Romagna, dicembre 2016",
+  "url": "https://www.corriereromagna.it/rimini/news-economia-20441-emilia-romagna-reddito-solidarieta-legge-html-KFCR20084"
+ },
+ "oe-rider-1": {
+  "titolo": "Le condizioni di lavoro nelle piattaforme digitali",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2021/0414(COD)"
+ },
+ "oe-rider-2": {
+  "titolo": "Lavoro tramite piattaforme digitali, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 24 aprile 2024",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1784342"
+ },
+ "cdv-bonfrisco": {
+  "titolo": "Anna Cinzia Bonfrisco, gli incarichi",
+  "ente": "Corriere del Veneto",
+  "url": "https://corrieredelveneto.corriere.it/veneto/rappresentanti/bonfrisco-anna%20cinzia.shtml?id=1490"
+ },
+ "lex-banche": {
+  "titolo": "Legge 12 luglio 2017, n. 107, commissione d’inchiesta sulle banche",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-07-12;107"
+ },
+ "sole-banche": {
+  "titolo": "Banche, sì del Senato alla commissione d’inchiesta",
+  "ente": "Il Sole 24 Ore, 4 aprile 2017",
+  "url": "https://st.ilsole24ore.com/art/notizie/2017-04-04/banche-si-senato-ddl-commissione-d-inchiesta--211619.shtml"
+ },
+ "gazz-sartori": {
+  "titolo": "Donne nei palazzi della politica veneta, il primo record",
+  "ente": "Il Gazzettino, 19 ottobre 2020",
+  "url": "https://www.ilgazzettino.it/pay/nordest_pay/donne_nei_palazzi_della_politica_il_primo_record_battuto_35_anni_fa-5532799.html"
+ },
+ "ven-leg4": {
+  "titolo": "La quarta legislatura",
+  "ente": "Regione del Veneto",
+  "url": "https://www.regione.veneto.it/web/guest/quarta-legislatura"
+ },
+ "ven-leg5": {
+  "titolo": "La quinta legislatura",
+  "ente": "Regione del Veneto",
+  "url": "https://www.regione.veneto.it/web/guest/quinta-legislatura"
+ },
+ "oe-eige": {
+  "titolo": "Istituto europeo per l’uguaglianza di genere, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 14 dicembre 2006",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=979805"
+ },
+ "oe-roadmap": {
+  "titolo": "Tabella di marcia per la parità tra donne e uomini",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 13 marzo 2007",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=989167"
+ },
+ "oe-clp": {
+  "titolo": "Etichette e imballaggi delle sostanze chimiche, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 3 settembre 2008",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1046349"
+ },
+ "oe-pazienti": {
+  "titolo": "La sicurezza dei pazienti, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 23 aprile 2009",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1075540"
+ },
+ "re-pazienti": {
+  "titolo": "Relazione sulla sicurezza dei pazienti",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-6-2009-0239?format=application%2Fld%2Bjson&language=it"
+ },
+ "cdm-pagano": {
+  "titolo": "È morta Graziella Pagano",
+  "ente": "Corriere del Mezzogiorno, 18 settembre 2022",
+  "url": "https://napoli.corriere.it/notizie/politica/22_settembre_18/morta-graziella-pagano-ha-lottato-contro-cancro-che-raccontava-social-9f290c5c-371c-11ed-bf2a-6c27f3f98290.shtml"
+ },
+ "rep-pagano": {
+  "titolo": "È morta l’ex senatrice Graziella Pagano",
+  "ente": "la Repubblica, 18 settembre 2022",
+  "url": "https://napoli.repubblica.it/cronaca/2022/09/18/news/napoli_e_morta_lex_senatrice_graziella_pagano-366169261/"
+ },
+ "lex-edil": {
+  "titolo": "Legge 8 agosto 1996, n. 431, edilizia scolastica",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1996-08-08;431"
+ },
+ "lex-sordi1": {
+  "titolo": "Legge 1º marzo 2001, n. 39, Giochi mondiali silenziosi",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2001-03-01;39"
+ },
+ "nap-pagano": {
+  "titolo": "Maggio dei Monumenti 2011 a Napoli",
+  "ente": "NapoliToday, 2011",
+  "url": "https://www.napolitoday.it/eventi/maggio-monumenti-2011-napoli.html"
+ },
+ "oe-penale": {
+  "titolo": "Lo spazio europeo di giustizia penale, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 7 maggio 2009",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1076794"
+ },
+ "re-penale": {
+  "titolo": "Relazione sullo spazio di giustizia penale dell’Unione",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-6-2009-0262?format=application%2Fld%2Bjson&language=it"
+ },
+ "matt-pagano": {
+  "titolo": "I funerali di Graziella Pagano a Napoli",
+  "ente": "Il Mattino, settembre 2022",
+  "url": "https://www.ilmattino.it/napoli/politica/morta_graziella_pagano_funerali_a_napoli-6940213.html"
+ },
+ "ps-moretti": {
+  "titolo": "Alessandra Moretti, diciassettesima legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/alessandra-moretti-19730624/leg-repubblica-XVII"
+ },
+ "gilda-moretti": {
+  "titolo": "Gli alunni stranieri nelle classi di Vicenza",
+  "ente": "Gilda degli insegnanti di Venezia, gennaio 2010",
+  "url": "https://win.gildavenezia.it/docs/Archivio/2010/genn2010/inventato_Pd.htm"
+ },
+ "corr-divorzio": {
+  "titolo": "La Camera approva il divorzio breve",
+  "ente": "Corriere della Sera, 29 maggio 2014",
+  "url": "https://www.corriere.it/cronache/14_maggio_29/camera-approva-proposta-legge-divorzio-breve-scatta-l-applauso-88414c02-e720-11e3-891a-a65af8809a36.shtml"
+ },
+ "oe-ecodesign-1": {
+  "titolo": "Progettazione ecocompatibile dei prodotti",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2022/0095(COD)"
+ },
+ "oe-ecodesign-2": {
+  "titolo": "Progettazione ecocompatibile, il voto finale",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 23 aprile 2024",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1784160"
+ },
+ "oe-penuria": {
+  "titolo": "La penuria di medicinali",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2020/2071(INI)"
+ },
+ "oe-penuria-2": {
+  "titolo": "La penuria di medicinali, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1632023"
+ },
+ "oe-commercio16": {
+  "titolo": "Una nuova strategia per il commercio e gli investimenti",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 5 luglio 2016",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1444729"
+ },
+ "re-commercio16": {
+  "titolo": "Relazione sulla strategia per il commercio e gli investimenti",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-8-2016-0220?format=application%2Fld%2Bjson&language=it"
+ },
+ "oe-dogane": {
+  "titolo": "Le dogane e la lotta al commercio illecito, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 16 maggio 2017",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1490351"
+ },
+ "re-dogane": {
+  "titolo": "Relazione sul funzionamento delle dogane",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-8-2017-0162?format=application%2Fld%2Bjson&language=it"
+ },
+ "ge-beghin-2": {
+  "titolo": "Tiziana Beghin, scheda dell’assessora",
+  "ente": "Comune di Genova",
+  "url": "https://www.comune.genova.it/amministrazione/politici/tiziana-beghin"
+ },
+ "gt-giunta": {
+  "titolo": "La giunta Salis, tutte le deleghe",
+  "ente": "GenovaToday, giugno 2025",
+  "url": "https://www.genovatoday.it/politica/nuova-giunta-silvia-salis-tutte-deleghe.html"
+ },
+ "ge-mice": {
+  "titolo": "Il Comune sostiene il turismo dei congressi",
+  "ente": "Comune di Genova, 28 dicembre 2025",
+  "url": "https://smart.comune.genova.it/comunicati-stampa-articoli/turismo-il-comune-di-genova-supporta-il-turismo-congressuale"
+ },
+ "gq-negozi": {
+  "titolo": "Negozi di quartiere, contributi fino al 90 per cento",
+  "ente": "Genova Quotidiana, 4 giugno 2026",
+  "url": "https://genovaquotidiana.com/2026/06/04/negozi-di-quartiere-contributi-fino-al-90-per-cento-degli-investimenti-il-comune-prova-a-fermare-le-saracinesche-abbassate/"
+ },
+ "ansa-botteghe": {
+  "titolo": "Venti nuove botteghe storiche a Genova",
+  "ente": "ANSA, 19 ottobre 2026",
+  "url": "https://www.ansa.it/liguria/notizie/2026/10/19/crescono-le-botteghe-storiche-a-genova-20-locali-entrano-nellalbo_ec297f82-808d-4eb9-9c00-b94391707819.html"
+ },
+ "luiss-castellina": {
+  "titolo": "Luciana Castellina: fare la rivoluzione è obbligatorio",
+  "ente": "Scuola di giornalismo Luiss, 8 maggio 2023",
+  "url": "https://giornalismo.luiss.it/luciana-castellina-fare-la-rivoluzione-e-obbligatorio/"
+ },
+ "ps-castellina-1": {
+  "titolo": "Luciana Castellina, le proposte della settima legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luciana-castellina-19290809/leg-repubblica-VII/atti?firmatario=firmatario&iniziativa=no&approvato=tutti"
+ },
+ "ps-castellina-2": {
+  "titolo": "Luciana Castellina, ottava legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luciana-castellina-19290809/leg-repubblica-VIII"
+ },
+ "ps-castellina-3": {
+  "titolo": "Luciana Castellina, nona legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luciana-castellina-19290809/leg-repubblica-IX"
+ },
+ "ps-castellina-4": {
+  "titolo": "Luciana Castellina, undicesima legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luciana-castellina-19290809/leg-repubblica-XI"
+ },
+ "oe-telecom": {
+  "titolo": "L’accordo mondiale sulle telecomunicazioni",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=1997/0204(CNS)"
+ },
+ "eui-castellina": {
+  "titolo": "Documenti di Luciana Castellina al Parlamento europeo",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=rapport+Castellina"
+ },
+ "cccb-castellina": {
+  "titolo": "Luciana Castellina",
+  "ente": "Centre de Cultura Contemporània de Barcelona, 2016",
+  "url": "https://www.cccb.org/en/w/participants/luciana-castellina"
+ },
+ "rt-regimenti": {
+  "titolo": "Luisa Regimenti ha la delega all’Università",
+  "ente": "RomaToday, 27 febbraio 2024",
+  "url": "https://www.romatoday.it/attualita/luisa-regimenti-nuovo-assessore-universita-regione-lazio.html"
+ },
+ "oe-giordania": {
+  "titolo": "Assistenza finanziaria alla Giordania, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 17 dicembre 2019",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1602832"
+ },
+ "re-giordania": {
+  "titolo": "Relazione sull’assistenza alla Giordania",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-9-2019-0045?format=application%2Fld%2Bjson&language=it"
+ },
+ "lazio-polizia-1": {
+  "titolo": "Polizia locale, il programma per tre anni",
+  "ente": "Regione Lazio, 17 luglio 2025",
+  "url": "https://www.regione.lazio.it/notizie/Polizia-locale-approvato-programma-triennale-oltre-cinque-milioni-migliorare-capacita-operativa"
+ },
+ "lazio-sicuro": {
+  "titolo": "Lazio Sicuro 2026, tre nuovi bandi",
+  "ente": "Regione Lazio, 31 luglio 2026",
+  "url": "https://www.regione.lazio.it/notizie/lazio-sicuro-2026-presentati-3-nuovi-bandi-regionali-dedicati-alla-sicurezza"
+ },
+ "trec-picierno": {
+  "titolo": "Picierno, Pina",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/eol-picierno-pina/"
+ },
+ "civil-picierno": {
+  "titolo": "Pina Picierno",
+  "ente": "Milano Civil Week, Corriere della Sera",
+  "url": "https://eventi.corriere.it/milano-civil-week/ospiti/pina-picierno/"
+ },
+ "ansa-picierno": {
+  "titolo": "Eletti nove vicepresidenti del Parlamento al primo turno",
+  "ente": "ANSA, 18 gennaio 2022",
+  "url": "https://www.ansa.it/europa/notizie/europarlamento/news/2022/01/18/eletti-9-vicepresidenti-del-parlamento-al-primo-turno-ce-anche-picierno_7eb0c33f-d549-4648-868f-656422161e2a.html"
+ },
+ "oe-molestie": {
+  "titolo": "Contro il mobbing e le molestie sessuali, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 11 settembre 2018",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1551933"
+ },
+ "re-molestie": {
+  "titolo": "Relazione su mobbing e molestie sessuali",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-8-2018-0265?format=application%2Fld%2Bjson&language=it"
+ },
+ "oe-violenza-1": {
+  "titolo": "La direttiva sulla violenza contro le donne",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=2022/0066(COD)"
+ },
+ "oe-violenza-2": {
+  "titolo": "La direttiva sulla violenza contro le donne, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 24 aprile 2024",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1784352"
+ },
+ "cv-picierno": {
+  "titolo": "Curriculum di Giuseppina Picierno",
+  "ente": "Ministero dell’Interno, elezioni europee 2024",
+  "url": "https://dait.interno.gov.it/documenti/trasparenza/EUROPEE_20240609/Candidati/CI04/530404/1602598/16975_530404_1602598_giuseppina_picierno_20240518_cv.pdf"
+ },
+ "man-napoletano": {
+  "titolo": "La sfida di Pasqualina Napoletano",
+  "ente": "il manifesto, 28 novembre 1998",
+  "url": "https://ilmanifesto.it/archivio/1998019747"
+ },
+ "oe-citta98": {
+  "titolo": "Le città e l’Unione europea",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=1997/2097(COS)"
+ },
+ "oe-vicini": {
+  "titolo": "I rapporti con i Paesi vicini dell’Unione",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 20 novembre 2003",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=79073"
+ },
+ "oe-barcellona": {
+  "titolo": "L’Unione per il Mediterraneo, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 19 febbraio 2009",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1068778"
+ },
+ "re-barcellona": {
+  "titolo": "Relazione sull’Unione per il Mediterraneo",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-6-2008-0502?format=application%2Fld%2Bjson&language=it"
+ },
+ "vlr-napoletano": {
+  "titolo": "Pasqualina Napoletano",
+  "ente": "Volere la Luna",
+  "url": "https://volerelaluna.it/autori/pasqualina-napoletano/"
+ },
+ "fimmg-gentile": {
+  "titolo": "La nuova giunta regionale della Puglia",
+  "ente": "Fimmg Bari, 13 marzo 2013",
+  "url": "https://fimmg.bari.it/articoli/BGZG9"
+ },
+ "inapp-gentile": {
+  "titolo": "La Puglia e la Convenzione Onu sulla disabilità, delibera 899",
+  "ente": "Inapp, 26 maggio 2009",
+  "url": "https://www.inapp.gov.it/strumenti-normativa/norme-regionali/deliberazione-giunta-regionale-26-maggio-2009-n-899"
+ },
+ "stato-gentile": {
+  "titolo": "La giunta approva il fondo per gli incidenti sul lavoro",
+  "ente": "Stato Quotidiano, 15 ottobre 2009",
+  "url": "https://www.statoquotidiano.it/15/10/2009/regione-giunta-approva-ddl-per-fondi-solidarieta-per-incidenti-sul-lavoro/1846/"
+ },
+ "bar-gentile": {
+  "titolo": "La nuova giunta Vendola",
+  "ente": "BarlettaViva, 27 aprile 2010",
+  "url": "https://www.barlettaviva.it/notizie/la-nuova-giunta-vendola-con-la-barlettana-campese/"
+ },
+ "pu-lex29": {
+  "titolo": "Legge regionale 4 luglio 2014, n. 29, scheda",
+  "ente": "Regione Puglia",
+  "url": "https://trasparenza.regione.puglia.it/sites/default/files/provvedimento_amministrativo/44904_29_04-07-2014_L29_2014.pdf"
+ },
+ "mond-chinnici": {
+  "titolo": "Caterina Chinnici",
+  "ente": "Mondadori",
+  "url": "https://www.mondadori.it/autori/caterina-chinnici/"
+ },
+ "trec-chinnici": {
+  "titolo": "Chinnici, Caterina",
+  "ente": "Enciclopedia Treccani",
+  "url": "https://www.treccani.it/enciclopedia/eol-chinnici-caterina/"
+ },
+ "ars-chinnici": {
+  "titolo": "Caterina Chinnici, gli incarichi di governo",
+  "ente": "Assemblea regionale siciliana",
+  "url": "https://www.ars.sicilia.it/assessori/chinnici-caterina"
+ },
+ "ars-lex5": {
+  "titolo": "Legge regionale 5 aprile 2011, n. 5",
+  "ente": "Assemblea regionale siciliana",
+  "url": "https://w3.ars.sicilia.it/lex/L_2011_005.htm"
+ },
+ "fpa-chinnici": {
+  "titolo": "La burocrazia trasparente in Sicilia",
+  "ente": "Forum PA, 11 maggio 2011",
+  "url": "https://www.forumpa.it/riforma-pa/la-burocrazia-trasparente-in-sicilia-cosa-cambia-con-la-nuova-legge/"
+ },
+ "oe-minori": {
+  "titolo": "Le garanzie per i minori nei processi penali, il voto",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 9 marzo 2016",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1427519"
+ },
+ "re-minori": {
+  "titolo": "Relazione sulle garanzie per i minori indagati o imputati",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-8-2015-0020?format=application%2Fld%2Bjson&language=it"
+ },
+ "oe-frodi19": {
+  "titolo": "La lotta contro la frode, relazione per il 2019",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 7 luglio 2021",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1670185"
+ },
+ "re-frodi19": {
+  "titolo": "Relazione sulla tutela degli interessi finanziari dell’Unione",
+  "ente": "Parlamento europeo, dati aperti",
+  "url": "https://data.europarl.europa.eu/api/v2/documents/A-9-2021-0209?format=application%2Fld%2Bjson&language=it"
+ },
+ "us-aglietta": {
+  "titolo": "La prima donna a capo di un partito",
+  "ente": "L’Unione Sarda, 2026",
+  "url": "https://www.unionesarda.it/3-minuti-con/aglietta-50-anni-fa-la-prima-donna-a-capo-di-un-partito-nagnmpr5"
+ },
+ "lindau-aglietta": {
+  "titolo": "Diario di una giurata popolare al processo delle Brigate Rosse",
+  "ente": "Lindau, 2026",
+  "url": "https://www.lindau.it/ita/Libri/Diario-di-una-giurata-popolare-al-processo-delle-Brigate-Rosse"
+ },
+ "arc-aglietta": {
+  "titolo": "Diario di una giurata popolare, prima edizione",
+  "ente": "Archivio900",
+  "url": "https://www.archivio900.it/it/libri/lib.aspx?id=471"
+ },
+ "rif-aglietta": {
+  "titolo": "Il diario di Adelaide Aglietta",
+  "ente": "Il Riformista, 26 novembre 2026",
+  "url": "https://www.ilriformista.it/il-diario-di-adelaide-aglietta-una-giurata-popolare-al-processo-delle-brigate-rosse-540077/"
+ },
+ "ps-aglietta-1": {
+  "titolo": "Maria Adelaide Aglietta, le proposte dell’ottava legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/maria-adelaide-aglietta-19400604/leg-repubblica-VIII/atti?firmatario=firmatario&iniziativa=no&approvato=tutti"
+ },
+ "ps-aglietta-2": {
+  "titolo": "Maria Adelaide Aglietta, nona legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/maria-adelaide-aglietta-19400604/leg-repubblica-IX"
+ },
+ "ps-aglietta-3": {
+  "titolo": "Maria Adelaide Aglietta, decima legislatura",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/maria-adelaide-aglietta-19400604/leg-repubblica-X"
+ },
+ "oe-comit-1": {
+  "titolo": "I poteri affidati alla Commissione europea",
+  "ente": "Parlamento europeo, Osservatorio legislativo",
+  "url": "https://oeil.europarl.europa.eu/oeil/it/procedure-file?reference=1998/0219(CNS)"
+ },
+ "oe-comit-2": {
+  "titolo": "I poteri affidati alla Commissione, risoluzione",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 16 settembre 1998",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=75501"
+ },
+ "chi-coppo": {
+  "titolo": "Cif, ottant’anni di sostegno alle questioni femminili",
+  "ente": "Chiesa di Milano, 8 ottobre 2025",
+  "url": "https://www.chiesadimilano.it/news/chiesa-diocesi/cif-ottantanni-di-sostegno-alle-questioni-femminili-2850102.html"
+ },
+ "eui-coppo": {
+  "titolo": "Interrogazioni di Maria Teresa Coppo Gavazzi",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=Coppo+Gavazzi"
+ },
+ "oe-tratta96": {
+  "titolo": "La tratta degli esseri umani, risoluzione",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 18 gennaio 1996",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=72905"
+ },
+ "oe-paga96": {
+  "titolo": "La parità di paga fra donne e uomini",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 13 febbraio 1996",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=73109"
+ },
+ "oe-coop98": {
+  "titolo": "Le cooperative e il lavoro delle donne",
+  "ente": "Parlamento europeo, Osservatorio legislativo, 18 settembre 1998",
+  "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=75639"
+ },
+ "sede-svevo": {
+  "titolo": "La Residenza Maria Paola Colombo Svevo",
+  "ente": "Fondazione Maria Paola Colombo Svevo",
+  "url": "https://www.fondazionesvevo.org/sede/"
+ },
+ "ric-svevo": {
+  "titolo": "I riconoscimenti a Maria Paola Colombo Svevo",
+  "ente": "Fondazione Maria Paola Colombo Svevo",
+  "url": "https://www.fondazionesvevo.org/riconoscimenti/"
+ },
+ "disc-svevo": {
+  "titolo": "I discorsi di Maria Paola Colombo Svevo",
+  "ente": "Fondazione Maria Paola Colombo Svevo",
+  "url": "https://www.fondazionesvevo.org/discorsi-m-paola/"
+ },
+ "cariplo-svevo": {
+  "titolo": "Una casa di accoglienza in memoria di Maria Paola Colombo Svevo",
+  "ente": "Fondazione Cariplo, 14 febbraio 2011",
+  "url": "https://www.fondazionecariplo.it/maria-paola-colombo-svevo-una-casa-di-accoglienza-in-sua-memoria/"
+ },
+ "lat-svevo": {
+  "titolo": "Maria Paola Colombo Svevo. Una cattolica democratica libera e forte",
+  "ente": "Laterza",
+  "url": "https://www.laterza.it/scheda-libro/?isbn=9788858143599"
+ },
+ "man-svevo": {
+  "titolo": "Maria Paola Colombo Svevo, decima legislatura",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "https://dati.senato.it/mandato/S_10_642_1"
+ },
+ "uf-carettoni-1": {
+  "titolo": "Profilo di Tullia Romagnoli Carettoni",
+  "ente": "Unione Femminile Nazionale",
+  "url": "https://unionefemminile.it/wp-content/uploads/2016/12/Profilo-Tullia-Carettoni.pdf"
+ },
+ "uf-carettoni-2": {
+  "titolo": "Il fondo Tullia Carettoni Romagnoli",
+  "ente": "Unione Femminile Nazionale",
+  "url": "https://unionefemminile.it/archivi/fondo-tullia-carettoni-romagnoli/"
+ },
+ "aad-carettoni": {
+  "titolo": "Tullia Romagnoli Carettoni",
+  "ente": "Accademia delle Arti del Disegno, Firenze",
+  "url": "https://www.aadfi.it/archivio-accademici/romagnoli-carettoni-tullia/"
+ },
+ "vit-carettoni": {
+  "titolo": "Tullia Romagnoli Carettoni nell’Italia repubblicana",
+  "ente": "Vitamine vaganti, 14 gennaio 2023",
+  "url": "https://vitaminevaganti.com/2023/01/14/tullia-romagnoli-carettoni-nellitalia-repubblicana-una-biografia-politica/"
+ },
+ "eui-carettoni": {
+  "titolo": "Documenti di Tullia Carettoni al Parlamento europeo",
+  "ente": "Archivi storici dell’Unione europea",
+  "url": "https://archives.eui.eu/en/search?utf8=%E2%9C%93&search-terms=Carettoni+Romagnoli"
+ },
+ "unesco-carettoni": {
+  "titolo": "Il premio di laurea Tullia Romagnoli Carettoni",
+  "ente": "Commissione nazionale italiana per l’Unesco, 3 marzo 2017",
+  "url": "https://www.unesco.it/it/news/premio-di-laurea-tullia-romagnoli-carettoni-bandito-dallunione-femminile-nazionale-il-termine-per-la-presentazione-e-il-31-maggio-2017/"
+ },
+ "unimi-carettoni": {
+  "titolo": "Una donna nel Parlamento italiano 1963-1979",
+  "ente": "Università degli Studi di Milano, 2021",
+  "url": "https://air.unimi.it/handle/2434/916949"
  }
 }

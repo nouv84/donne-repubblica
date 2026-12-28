@@ -6531,5 +6531,20 @@
   "regione": "Sicilia",
   "fonte": "pt-pucci",
   "anno": "2026"
+ },
+ {
+  "donna": "colombo-svevo",
+  "cosa": "Residenza",
+  "comune": "Monza",
+  "regione": "Lombardia",
+  "anno": "2013",
+  "fonte": "sede-svevo"
+ },
+ {
+  "donna": "romagnoli-carettoni",
+  "cosa": "Premio di laurea",
+  "comune": "",
+  "regione": "",
+  "fonte": "unesco-carettoni"
  }
 ]
