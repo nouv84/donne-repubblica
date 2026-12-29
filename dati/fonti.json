@@ -31488,5 +31488,370 @@
   "titolo": "Fondo per i viaggi di istruzione, proposta di legge, 30 marzo 2023",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "http://dati.senato.it/ddl/56901"
+ },
+ "ps-cima": {
+  "titolo": "Le proposte di legge di Laura Cima",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/laura-cima-19420804/atti"
+ },
+ "ps-zanotti": {
+  "titolo": "Le proposte di legge di Katia Zanotti",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/katia-zanotti-19520401/atti"
+ },
+ "ps-centemero": {
+  "titolo": "Le proposte di legge di Elena Centemero",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elena-centemero-19681208/atti"
+ },
+ "ps-schirru": {
+  "titolo": "Le proposte di legge di Amalia Schirru",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/amalia-schirru-19530225/atti"
+ },
+ "ps-mascia": {
+  "titolo": "Le proposte di legge di Graziella Mascia",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/graziella-mascia-19530903/atti"
+ },
+ "ps-moroni-chiara": {
+  "titolo": "Le proposte di legge di Chiara Moroni",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/chiara-moroni-19741023/atti"
+ },
+ "ps-deiana": {
+  "titolo": "Le proposte di legge di Elettra Deiana",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elettra-deiana-19410523/atti"
+ },
+ "ps-zamparutti": {
+  "titolo": "Le proposte di legge di Elisabetta Zamparutti",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elisabetta-zamparutti-19641001/atti"
+ },
+ "ps-gnecchi": {
+  "titolo": "Le proposte di legge di Marialuisa Gnecchi",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/marialuisa-gnecchi-19530604/atti"
+ },
+ "po-cima": {
+  "titolo": "Laura Cima, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/laura-cima-19420804/organi"
+ },
+ "po-mascia": {
+  "titolo": "Graziella Mascia, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/graziella-mascia-19530903/organi"
+ },
+ "po-moroni-chiara": {
+  "titolo": "Chiara Moroni, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/chiara-moroni-19741023/organi"
+ },
+ "po-deiana": {
+  "titolo": "Elettra Deiana, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elettra-deiana-19410523/organi"
+ },
+ "po-gnecchi": {
+  "titolo": "Marialuisa Gnecchi, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/marialuisa-gnecchi-19530604/organi"
+ },
+ "po-ciaburro": {
+  "titolo": "Monica Ciaburro, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/monica-ciaburro-19700412/organi"
+ },
+ "lc-2007-1": {
+  "titolo": "Legge costituzionale 2 ottobre 2007, n. 1, abolizione della pena di morte",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge.costituzionale:2007-10-02;1"
+ },
+ "lg-2007-124": {
+  "titolo": "Legge 3 agosto 2007, n. 124, sistema di informazione per la sicurezza della Repubblica",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2007-08-03;124"
+ },
+ "ddl-20494": {
+  "titolo": "Modifica dell’articolo 9 della Costituzione in materia di ambiente, proposta di legge, 24 ottobre 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20494"
+ },
+ "ddl-15130": {
+  "titolo": "Modifica dell’articolo 51 della Costituzione, proposta di legge, 12 luglio 2001",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/15130"
+ },
+ "ddl-18248": {
+  "titolo": "Adozione e diffusione del software libero, proposta di legge, 3 settembre 2002",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/18248"
+ },
+ "ddl-23604": {
+  "titolo": "Bilanci di genere per la pubblica amministrazione, proposta di legge, 16 dicembre 2005",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/23604"
+ },
+ "ddl-26003": {
+  "titolo": "Fondo per il sostegno delle persone non autosufficienti, proposta di legge, 29 giugno 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26003"
+ },
+ "ddl-27238": {
+  "titolo": "Riconoscimento della sordocecità quale disabilità unica, proposta di legge, 21 novembre 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/27238"
+ },
+ "ddl-25636": {
+  "titolo": "Benefici ai familiari delle vittime della strage di Ustica, proposta di legge, 6 giugno 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/25636"
+ },
+ "ddl-28010": {
+  "titolo": "Prevenzione e cura dell’endometriosi, proposta di legge, 29 marzo 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/28010"
+ },
+ "ddl-38133": {
+  "titolo": "Autogoverno delle istituzioni scolastiche statali, proposta di legge, 19 marzo 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/38133"
+ },
+ "ddl-41890": {
+  "titolo": "Centenario del romanzo “Canne al vento” di Grazia Deledda, proposta di legge, 3 settembre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/41890"
+ },
+ "ddl-44534": {
+  "titolo": "Attività della Biblioteca italiana per ciechi “Regina Margherita”, proposta di legge, 11 giugno 2014",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/44534"
+ },
+ "ddl-43232": {
+  "titolo": "Disposizioni transitorie in materia di Province, proposta di legge, 26 novembre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/43232"
+ },
+ "ddl-47557": {
+  "titolo": "Autorità garante della parità nei livelli di vertice, proposta di legge, 10 gennaio 2017",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47557"
+ },
+ "lg-2010-108": {
+  "titolo": "Legge 2 luglio 2010, n. 108, ratifica della Convenzione contro la tratta di esseri umani",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2010-07-02;108"
+ },
+ "ddl-32588": {
+  "titolo": "Ratifica della Convenzione contro la tratta di esseri umani, disegno di legge, 21 ottobre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32588"
+ },
+ "ddl-35820": {
+  "titolo": "Trasparenza, prevenzione e repressione della corruzione, disegno di legge, 21 settembre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35820"
+ },
+ "ddl-35729": {
+  "titolo": "Scambio elettorale politico mafioso, disegno di legge, 28 luglio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35729"
+ },
+ "ddl-36278": {
+  "titolo": "Assunzione di testimoni di giustizia nella pubblica amministrazione, disegno di legge, 23 dicembre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36278"
+ },
+ "ddl-36973": {
+  "titolo": "Autorità nazionale anticorruzione, disegno di legge, 9 giugno 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36973"
+ },
+ "lg-2011-125": {
+  "titolo": "Legge 27 luglio 2011, n. 125, esclusione dalla pensione di reversibilità dei familiari condannati per omicidio",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2011-07-27;125"
+ },
+ "ddl-30344": {
+  "titolo": "Lavoratori che assistono familiari gravemente disabili, proposta di legge, 29 aprile 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/30344"
+ },
+ "ddl-35122": {
+  "titolo": "Esclusione del coniuge uxoricida dalla pensione di reversibilità, proposta di legge, 15 marzo 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35122"
+ },
+ "ddl-33543": {
+  "titolo": "Promozione delle costruzioni in terra cruda, proposta di legge, 2 aprile 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33543"
+ },
+ "ddl-35336": {
+  "titolo": "Inchiesta sulla bonifica dei siti inquinati, proposta di legge, 28 aprile 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35336"
+ },
+ "ddl-25884": {
+  "titolo": "Abolizione della pena di morte, modifica dell’articolo 27 della Costituzione, 22 giugno 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/25884"
+ },
+ "ddl-25690": {
+  "titolo": "Commissione nazionale per i diritti umani, proposta di legge, 12 giugno 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/25690"
+ },
+ "ddl-26101": {
+  "titolo": "Rimborso delle spese per l’adozione internazionale, proposta di legge, 6 luglio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26101"
+ },
+ "ddl-21947": {
+  "titolo": "Riordino delle professioni sanitarie non mediche, proposta di legge, 20 settembre 2004",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/21947"
+ },
+ "ddl-20221": {
+  "titolo": "Servizio di psicologia scolastica, proposta di legge, 31 luglio 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20221"
+ },
+ "ddl-23789": {
+  "titolo": "Disciplina dell’attività di lobbying, proposta di legge, 6 febbraio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/23789"
+ },
+ "ddl-27702": {
+  "titolo": "Commissione parlamentare per le pari opportunità, proposta di legge, 19 febbraio 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/27702"
+ },
+ "ddl-23602": {
+  "titolo": "Riconversione dell’industria bellica e promozione del disarmo, proposta di legge, 15 dicembre 2005",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/23602"
+ },
+ "ddl-19392": {
+  "titolo": "Inchiesta sulle strutture militari straniere in Italia, proposta di legge, 19 marzo 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/19392"
+ },
+ "ddl-28781": {
+  "titolo": "Istituto superiore di studi per i processi di pace, proposta di legge, 23 luglio 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/28781"
+ },
+ "ddl-20531": {
+  "titolo": "Esposizione nelle scuole dei principi della Costituzione, proposta di legge, 31 ottobre 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20531"
+ },
+ "ddl-23284": {
+  "titolo": "Comitato per i sessant’anni della Repubblica, proposta di legge, 28 luglio 2005",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/23284"
+ },
+ "ddl-36292": {
+  "titolo": "Legge quadro per la ricostruzione dopo il sisma del 6 aprile 2009, proposta di legge, 27 dicembre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36292"
+ },
+ "ddl-34821": {
+  "titolo": "Osservatorio nazionale sull’uso del suolo, proposta di legge, 20 gennaio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34821"
+ },
+ "ddl-34778": {
+  "titolo": "Recupero di immobili pubblici inutilizzati, proposta di legge, 11 gennaio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34778"
+ },
+ "ddl-34866": {
+  "titolo": "Energia elettrica gratuita per le famiglie in disagio estremo, proposta di legge, 28 gennaio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34866"
+ },
+ "ddl-37587": {
+  "titolo": "Incontri tra i detenuti e i loro cani, proposta di legge, 28 ottobre 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/37587"
+ },
+ "ddl-52893": {
+  "titolo": "Centri di ascolto per uomini maltrattanti, disegno di legge, 26 marzo 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52893"
+ },
+ "ddl-56969": {
+  "titolo": "Molestie e violenza sessuale nel codice penale militare di pace, disegno di legge, 13 aprile 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56969"
+ },
+ "ddl-52505": {
+  "titolo": "Insegnamento dell’educazione emotiva nelle scuole, disegno di legge, 7 novembre 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52505"
+ },
+ "ddl-58650": {
+  "titolo": "Convivenza con il lupo e l’orso, disegno di legge, 30 ottobre 2024",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/58650"
+ },
+ "ddl-59821": {
+  "titolo": "Prevenzione e contrasto dell’antisemitismo, disegno di legge, 13 gennaio 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/59821"
+ },
+ "lg-2024-16": {
+  "titolo": "Legge 21 febbraio 2024, n. 16, conoscenza della tragedia delle foibe e dell’esodo giuliano-dalmata",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-02-21;16"
+ },
+ "ddl-56422": {
+  "titolo": "Settimana nazionale della scrittura a mano, approvata dalla Camera l’11 febbraio 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56422"
+ },
+ "ddl-53203": {
+  "titolo": "Classi nelle scuole dei Comuni montani e delle piccole isole, proposta di legge, 28 luglio 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/53203"
+ },
+ "ddl-56312": {
+  "titolo": "Memoria storica delle foibe, proposta di legge, 13 dicembre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56312"
+ },
+ "ddl-57715": {
+  "titolo": "Medaglia d’oro alla memoria dei caduti di Nassiriya, proposta di legge, 16 novembre 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57715"
+ },
+ "ddl-57583": {
+  "titolo": "Sostegno della cultura bandistica, proposta di legge, 10 ottobre 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57583"
+ },
+ "ddl-34796": {
+  "titolo": "Riconoscimento previdenziale dei lavori di cura familiare, proposta di legge, 13 gennaio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34796"
+ },
+ "ddl-41809": {
+  "titolo": "Assicurazione contro gli infortuni domestici, proposta di legge, 6 agosto 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/41809"
+ },
+ "ddl-41176": {
+  "titolo": "Rapporto di lavoro tra i parlamentari e i loro collaboratori, proposta di legge, 30 maggio 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/41176"
+ },
+ "ddl-35620": {
+  "titolo": "Pubblicità ingannevole e alterazione dell’apparenza fisica, proposta di legge, 1º luglio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35620"
  }
 }

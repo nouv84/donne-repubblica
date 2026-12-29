@@ -12189,11 +12189,40 @@
   "fonti": [
    "sito-cima",
    "gio-cima",
-   "lvl-cima"
+   "lvl-cima",
+   "ps-cima",
+   "po-cima",
+   "l-51",
+   "ddl-20494",
+   "ddl-15130",
+   "ddl-18248",
+   "ddl-23604"
   ],
   "camera": "https://storia.camera.it/deputato/laura-cima-19420804",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’ambiente",
+    "testo": [
+     "Nel 2003 propose di scrivere l’ambiente e gli ecosistemi nell’articolo 9 della Costituzione. Il testo unificato arrivò nell’ottobre del 2004.",
+     "Presentò proposte sul santuario dei cetacei nel Mediterraneo, sul risparmio dell’acqua e sulle scorie radioattive. Chiese anche di recuperare Bussana Vecchia."
+    ]
+   },
+   {
+    "titolo": "Le donne e la rete",
+    "testo": [
+     "Nel 2001 depositò una modifica dell’articolo 51 della Costituzione, sulla parità nell’accesso alle cariche pubbliche. Unita ad altre, diventò legge costituzionale nel maggio del 2003.",
+     "Si occupò presto di informatica: il costo di internet, il telelavoro, il software libero negli uffici pubblici. Nel 2005 propose i bilanci di genere per la pubblica amministrazione."
+    ]
+   },
+   {
+    "titolo": "In Commissione",
+    "testo": [
+     "Dal 2001 al 2006 fu segretaria della commissione Esteri."
+    ]
+   }
+  ]
  },
  {
   "id": "costa",
@@ -23884,11 +23913,34 @@
    "post-moroni",
    "ddl-17993",
    "ddl-18856",
-   "pl-moroni-chiara-c2003-1"
+   "pl-moroni-chiara-c2003-1",
+   "ps-moroni-chiara",
+   "po-moroni-chiara",
+   "legge-43-2006",
+   "ddl-21947",
+   "ddl-20221",
+   "ddl-23789",
+   "ddl-27702"
   ],
   "camera": "https://storia.camera.it/deputato/chiara-moroni-19741023",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Per tutta la legislatura del 2001 fu segretaria della commissione Affari sociali. Una sua proposta sulle professioni sanitarie fu assorbita, nel gennaio del 2006, in quella diventata legge pochi giorni dopo.",
+     "Si occupò di malattie rare, di erboristeria e di medicina legale. Nel 2003 propose lo psicologo nelle scuole."
+    ]
+   },
+   {
+    "titolo": "Gli altri temi",
+    "testo": [
+     "Fra il 2006 e il 2012 presentò tre volte norme per regolare il lobbying, cioè il lavoro di chi rappresenta interessi davanti alle istituzioni. Altri testi riguardavano le pensioni degli sportivi e gli istruttori cinofili.",
+     "Nel 2007 chiese una commissione parlamentare per le pari opportunità."
+    ]
+   }
+  ]
  },
  {
   "id": "bianchi-dorina",
@@ -23974,11 +24026,33 @@
    "sl-deiana",
    "mo-deiana",
    "crs-deiana",
-   "rr-deiana"
+   "rr-deiana",
+   "ps-deiana",
+   "po-deiana",
+   "ddl-23602",
+   "ddl-19392",
+   "ddl-28781",
+   "ddl-20531",
+   "ddl-23284"
   ],
   "camera": "https://storia.camera.it/deputato/elettra-deiana-19410523",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La pace e la Difesa",
+    "testo": [
+     "Propose di riconvertire le industrie belliche e di dare ai militari nuove regole per la loro rappresentanza. Nel 2003 chiese un’inchiesta parlamentare sulle basi militari straniere in Italia.",
+     "Nel 2007 presentò un testo per creare un istituto superiore di studi sui processi di pace."
+    ]
+   },
+   {
+    "titolo": "La memoria e la Costituzione",
+    "testo": [
+     "Voleva i principi della Costituzione esposti in tutte le scuole statali e un archivio storico dei movimenti giovanili in Europa. Nel 2005 propose un comitato per celebrare i sessant’anni della Repubblica."
+    ]
+   }
+  ]
  },
  {
   "id": "mazzoni",
@@ -24257,11 +24331,33 @@
    "gi-mascia",
    "mi-mascia",
    "ddl-18989",
-   "ddl-19492"
+   "ddl-19492",
+   "ps-mascia",
+   "po-mascia",
+   "lg-2007-124",
+   "lc-2007-1",
+   "ddl-25884",
+   "ddl-25690",
+   "ddl-26101"
   ],
   "camera": "https://storia.camera.it/deputato/graziella-mascia-19530903",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro la pena di morte",
+    "testo": [
+     "Nel giugno del 2006 propose di modificare l’articolo 27 della Costituzione per abolire del tutto la pena di morte. Unito ad altri, il suo testo confluì in ottobre in quello unificato. La modifica diventò definitiva un anno dopo."
+    ]
+   },
+   {
+    "titolo": "I diritti",
+    "testo": [
+     "Alla Camera guidò per due legislature il suo gruppo nella commissione Affari costituzionali. La sua proposta sul diritto di asilo arrivò in aula nel luglio del 2004.",
+     "Nel 2006 chiese una commissione nazionale per i diritti umani e un fondo per rimborsare in parte le spese delle adozioni internazionali. Un suo testo sui servizi di informazione confluì nella legge 124 del 2007."
+    ]
+   }
+  ]
  },
  {
   "id": "bertolini",
@@ -24336,11 +24432,32 @@
    "rer-zanotti",
    "ddl-17496",
    "ddl-22134",
-   "pl-zanotti-2007-56"
+   "pl-zanotti-2007-56",
+   "ps-zanotti",
+   "lg-2007-124",
+   "ddl-26003",
+   "ddl-27238",
+   "ddl-25636",
+   "ddl-28010"
   ],
   "camera": "https://storia.camera.it/deputato/katia-zanotti-19520401",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cura delle persone",
+    "testo": [
+     "Nel 2006 propose un fondo per le persone non autosufficienti e tutele per chi ha una grave disabilità e non ha più una famiglia che lo aiuti. Chiese che la sordocecità fosse riconosciuta come disabilità unica.",
+     "Presentò testi sulla lingua dei segni, sull’epilessia, sull’endometriosi e sull’assistenza sanitaria a chi non ha una casa."
+    ]
+   },
+   {
+    "titolo": "Le vittime e lo Stato",
+    "testo": [
+     "Voleva estendere i benefici di legge ai familiari delle vittime della strage di Ustica. Una sua proposta sui servizi di informazione, unita ad altre, diventò la legge 124 del 2007."
+    ]
+   }
+  ]
  },
  {
   "id": "milanato",
@@ -25265,11 +25382,33 @@
   "fonti": [
    "xv-schirru4",
    "xv-schirru5",
-   "pl-schirru-2010-109"
+   "pl-schirru-2010-109",
+   "ps-schirru",
+   "lg-2011-125",
+   "ddl-30344",
+   "ddl-35122",
+   "ddl-33543",
+   "ddl-35336"
   ],
   "camera": "https://storia.camera.it/deputato/amalia-schirru-19530225",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le famiglie e le pensioni",
+    "testo": [
+     "Più volte propose di aiutare chi lavora e intanto assiste un familiare con una grave disabilità. Il testo del 2008 confluì in quello unificato nel maggio del 2010.",
+     "Un’altra sua proposta toglieva la pensione di reversibilità a chi ha ucciso il coniuge. Fu assorbita in quella diventata legge nel luglio del 2011."
+    ]
+   },
+   {
+    "titolo": "La Sardegna e il lavoro",
+    "testo": [
+     "Nel 2009 presentò norme per promuovere le case in terra cruda e per i lavoratori esposti a sostanze nocive nei siti industriali. Chiese poi un’inchiesta parlamentare sulla bonifica dei siti inquinati.",
+     "Propose anche regole per gli assistenti sociali e la figura dello psicologo di base."
+    ]
+   }
+  ]
  },
  {
   "id": "filipponio",
@@ -28645,11 +28784,34 @@
   "biografia": "Fu capogruppo in commissione Cultura e poi segretaria degli Affari costituzionali. Ha studiato lettere classiche. Racconta di aver fatto togliere da una legge il comma che aboliva il Consiglio superiore della pubblica istruzione. Anni dopo il Cnel l’ha designata a farne parte. Intanto era tornata a dirigere una scuola e coordinava una rete di 120 istituti contro la violenza di genere.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "xvi-centemero4"
+   "xvi-centemero4",
+   "ps-centemero",
+   "legge-55-2015-n",
+   "ddl-38133",
+   "ddl-41890",
+   "ddl-44534",
+   "ddl-43232",
+   "ddl-47557"
   ],
   "camera": "https://storia.camera.it/deputato/elena-centemero-19681208",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola e la cultura",
+    "testo": [
+     "Nel 2012 un suo testo sull’autogoverno delle scuole confluì in quello unificato. Propose una giornata della letteratura e, nel 2013, le celebrazioni per i cento anni di “Canne al vento” di Grazia Deledda.",
+     "Chiese più fondi per la Biblioteca italiana per ciechi di Monza e norme per le scuole italiane all’estero."
+    ]
+   },
+   {
+    "titolo": "Le altre leggi",
+    "testo": [
+     "Una sua proposta del 2013 è fra quelle da cui nacque, nel maggio del 2015, la legge che ha accorciato i tempi del divorzio. Un’altra, sulle Province, fu assorbita nel testo approvato dalla Camera nel dicembre del 2013.",
+     "Nel 2017 presentò norme sul congedo di paternità e per un’Autorità garante della parità nei posti di vertice."
+    ]
+   }
+  ]
  },
  {
   "id": "munerato",
@@ -29545,11 +29707,32 @@
    "ddl-36324",
    "ddl-36107",
    "ddl-35062",
-   "ddl-36363"
+   "ddl-36363",
+   "ps-gnecchi",
+   "po-gnecchi",
+   "ddl-34796",
+   "ddl-41809",
+   "ddl-41176",
+   "ddl-35620"
   ],
   "camera": "https://storia.camera.it/deputato/marialuisa-gnecchi-19530604",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro che non si vede",
+    "testo": [
+     "Nel 2010 propose di riconoscere, ai fini della pensione, il lavoro di cura svolto dai genitori in famiglia. Ripresentò il testo nel 2013. Chiese anche di modificare l’assicurazione contro gli infortuni in casa."
+    ]
+   },
+   {
+    "titolo": "Gli altri testi",
+    "testo": [
+     "Dal 2013 al 2018 guidò il suo gruppo in commissione Lavoro. In quegli anni presentò regole per i collaboratori dei parlamentari, aiuti per i giovani calciatori e nuovi criteri per la Stella al merito del lavoro.",
+     "Nel 2010 si era occupata delle pubblicità che ritoccano il corpo delle persone."
+    ]
+   }
+  ]
  },
  {
   "id": "marchioni",
@@ -29750,11 +29933,32 @@
    "hoc-chi",
    "ddl-32009",
    "ddl-35124",
-   "ddl-35121"
+   "ddl-35121",
+   "ps-zamparutti",
+   "ddl-36292",
+   "ddl-34821",
+   "ddl-34778",
+   "ddl-34866",
+   "ddl-37587"
   ],
   "camera": "https://storia.camera.it/deputato/elisabetta-zamparutti-19641001",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il territorio",
+    "testo": [
+     "Nel dicembre del 2010 presentò una legge quadro per ricostruire i territori colpiti dal terremoto del 6 aprile 2009.",
+     "Propose un osservatorio sull’uso del suolo, un piano di dieci anni contro lo smog nelle città e il recupero degli immobili pubblici inutilizzati per farne case popolari."
+    ]
+   },
+   {
+    "titolo": "Le persone",
+    "testo": [
+     "Nel 2010 chiese l’elettricità gratuita per le famiglie con figli in condizioni economiche estreme. L’anno dopo propose che i detenuti potessero incontrare il proprio cane."
+    ]
+   }
+  ]
  },
  {
   "id": "repetti",
@@ -30620,10 +30824,33 @@
    "nazione-dellamonica",
    "ddl-30860",
    "ddl-31627",
-   "ddl-37669"
+   "ddl-37669",
+   "lg-2010-108",
+   "legge-anticorruzione",
+   "ddl-32588",
+   "ddl-35820",
+   "ddl-35729",
+   "ddl-36278",
+   "ddl-36973"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro la tratta e le mafie",
+    "testo": [
+     "Nel 2008 chiese di ratificare la Convenzione europea contro la tratta di esseri umani. Il testo fu assorbito in quello diventato legge nel luglio del 2010.",
+     "Propose di cambiare le norme sullo scambio di voti con la mafia e di far assumere i testimoni di giustizia negli uffici pubblici."
+    ]
+   },
+   {
+    "titolo": "Contro la corruzione",
+    "testo": [
+     "Il suo disegno di legge del settembre 2010 fu assorbito, nel giugno seguente, in quello da cui venne la legge anticorruzione del 2012. Nel giugno del 2011 ne presentò anche uno per un’Autorità nazionale anticorruzione.",
+     "Si occupò pure dei tempi dei processi e del riciclaggio."
+    ]
+   }
+  ]
  },
  {
   "id": "biondelli",
@@ -39593,10 +39820,30 @@
    "ddl-51010",
    "ddl-55307",
    "ddl-57704",
-   "ddl-57859"
+   "ddl-57859",
+   "ddl-52893",
+   "ddl-56969",
+   "ddl-52505",
+   "ddl-58650",
+   "ddl-59821"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La violenza e la scuola",
+    "testo": [
+     "Nel 2020 propose centri di ascolto per gli uomini maltrattanti. Un altro testo, presentato nel 2019 e poi nel 2023, inserisce le molestie e la violenza sessuale fra i reati del codice penale militare.",
+     "Nel 2019 chiese che nelle scuole si insegnasse l’educazione emotiva."
+    ]
+   },
+   {
+    "titolo": "Gli animali e le istituzioni",
+    "testo": [
+     "Ha presentato norme per ridurre la sofferenza degli animali durante la macellazione e per la convivenza con il lupo e l’orso. Altri testi riguardano la disciplina dei partiti, i sindaci metropolitani e, nel 2026, il contrasto all’antisemitismo."
+    ]
+   }
+  ]
  },
  {
   "id": "mantovani",
@@ -41686,15 +41933,38 @@
    "Sindaca"
   ],
   "sintesi": "Sindaca di Argentera, a 1.600 metri, porta in Parlamento la montagna.",
-  "biografia": "Diplomata in didattica della musica, insegnava alle medie. Dal 2017 è sindaca di Argentera, un Comune alpino al confine con la Francia, e la montagna è nelle sue proposte: zone franche, alpeggi e transumanza, legno, apicoltura. Quella che istituisce la Giornata nazionale della scrittura a mano è stata approvata dalla Camera e trasmessa al Senato. È vicepresidente della Commissione Difesa.",
+  "biografia": "Diplomata in didattica della musica, insegnava alle medie. Dal 2017 è sindaca di Argentera, un Comune alpino al confine con la Francia, e la montagna è nelle sue proposte: zone franche, alpeggi e transumanza, legno, apicoltura. Quella che istituisce la Settimana nazionale della scrittura a mano è stata approvata dalla Camera nel febbraio del 2026 e trasmessa al Senato. È vicepresidente della Commissione Difesa.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-19-ciaburro",
    "cam-18-ciaburro",
-   "opo-ciaburro"
+   "opo-ciaburro",
+   "po-ciaburro",
+   "lg-2024-16",
+   "ddl-56422",
+   "ddl-53203",
+   "ddl-56312",
+   "ddl-57715",
+   "ddl-57583"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I piccoli Comuni",
+    "testo": [
+     "Nel 2020 propose di togliere il numero minimo di alunni per formare le classi nei Comuni di montagna e nelle piccole isole. Chiese anche aiuti per rendere digitali gli archivi comunali e una tessera di riconoscimento per i sindaci.",
+     "Dal luglio 2020 all’ottobre 2022 fu segretaria della commissione Agricoltura."
+    ]
+   },
+   {
+    "titolo": "La memoria",
+    "testo": [
+     "Una sua proposta sulla memoria delle foibe fu assorbita, nel febbraio del 2024, nel testo diventato legge pochi giorni dopo. Un’altra chiede la medaglia d’oro al valor militare per i caduti di Nassiriya.",
+     "Nel 2023 presentò norme per sostenere le bande."
+    ]
+   }
+  ]
  },
  {
   "id": "di-lauro",
