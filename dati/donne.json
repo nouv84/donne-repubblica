@@ -23010,11 +23010,32 @@
    "un-buffo",
    "ddl-3102",
    "ddl-5861",
-   "atti-buffo"
+   "atti-buffo",
+   "ddl-21128",
+   "ddl-20641",
+   "ddl-20760",
+   "ddl-21130",
+   "ddl-16246"
   ],
   "camera": "https://storia.camera.it/deputato/gloria-buffo-19540914",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Resistenza e la memoria",
+    "testo": [
+     "Nel 2004 propose una Giornata delle donne della Resistenza. Il testo tornò alla Camera nel dicembre del 2007.",
+     "Presentò anche norme per le vittime delle stragi nazifasciste, emerse dai fascicoli ritrovati alla Procura generale militare di Roma. Chiese un parco nazionale della memoria e della pace a Carrara e in Lunigiana."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e la salute",
+    "testo": [
+     "Propose aiuti per le lavoratrici che avevano avuto un infortunio e per chi perdeva il posto troppo presto. Altri testi riguardavano le persone esposte all’amianto e le medicine non convenzionali.",
+     "Nel 2001 chiese che ci fossero luoghi adatti per i funerali civili."
+    ]
+   }
+  ]
  },
  {
   "id": "bianchi-clerici",
@@ -27139,11 +27160,34 @@
   "biografia": "Ragioniera, nel 1999 organizzò la campagna di Antonio Di Pietro per le elezioni europee. Quell’anno vendette l’azienda per lavorare con lui alla nascita dell’Italia dei Valori, di cui fu tesoriera. Nel 2004 entrò nella giunta comunale di Bologna, con le attività produttive, il commercio e il turismo. In entrambe le legislature fu segretaria di presidenza della Camera. Si occupò dei costi della politica e della violenza contro le donne.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "xv-mura3"
+   "xv-mura3",
+   "ps-mura",
+   "po-mura",
+   "ddl-27418",
+   "ddl-31125",
+   "ddl-36382",
+   "ddl-37681",
+   "ddl-30782",
+   "ddl-29491"
   ],
   "camera": "https://storia.camera.it/deputato/silvana-mura-19580722",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne",
+    "testo": [
+     "Nel dicembre del 2006 presentò un testo per equilibrare le candidature di uomini e donne. Uno del 2008 contro le molestie insistenti, lo stalking, fu assorbito in quello votato dalla Camera nel gennaio del 2009.",
+     "Propose due volte misure per portare più donne al lavoro. Nel 2011 chiese un servizio di “mamme di giorno” per accudire i bambini in casa."
+    ]
+   },
+   {
+    "titolo": "La trasparenza e la musica",
+    "testo": [
+     "Più volte propose regole per rendere pubblici gli incarichi negli enti pubblici e per ridurre le spese delle istituzioni. Nel 2008 presentò un testo per sostenere la musica leggera e lo spettacolo dal vivo."
+    ]
+   }
+  ]
  },
  {
   "id": "velo",
@@ -28079,11 +28123,41 @@
    "senato-22787",
    "xv-calipari1",
    "ddl-26920",
-   "ddl-31261"
+   "ddl-31261",
+   "ps-calipari",
+   "po-calipari",
+   "ddl-27186",
+   "ddl-39682",
+   "ddl-39120",
+   "ddl-31260",
+   "ddl-34180",
+   "ddl-48319"
   ],
   "camera": "https://storia.camera.it/deputato/rosa-maria-villecco-19581124",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La memoria",
+    "testo": [
+     "Nel novembre del 2006 propose un giorno del ricordo per i civili e i militari caduti nelle missioni internazionali.",
+     "Chiese poi una medaglia d’onore per gli italiani deportati e internati nella seconda guerra mondiale. Presentò due volte norme per celebrare i settant’anni della Resistenza."
+    ]
+   },
+   {
+    "titolo": "La Difesa",
+    "testo": [
+     "Guidò il suo gruppo nella commissione Difesa dal 2008 al 2010 e ne fu vicepresidente per tutta la legislatura del 2013. Propose la riforma del codice penale militare di pace.",
+     "Nel 2017 presentò un testo per far nascere nuove imprese della sicurezza informatica."
+    ]
+   },
+   {
+    "titolo": "I diritti e il mare",
+    "testo": [
+     "Voleva scrivere nella Costituzione la tutela delle vittime dei reati. Nel 2009 chiese un’inchiesta parlamentare sulle navi affondate con carichi di rifiuti tossici davanti alla Calabria."
+    ]
+   }
+  ]
  },
  {
   "id": "rebuzzi",
@@ -28416,11 +28490,34 @@
   "fonti": [
    "xvi-saltamartini",
    "ddl-33278",
-   "ddl-32128"
+   "ddl-32128",
+   "ps-saltamartini",
+   "lg-2010-38",
+   "ddl-33031",
+   "ddl-34664",
+   "ddl-38839",
+   "ddl-49273",
+   "ddl-52265"
   ],
   "camera": "https://storia.camera.it/deputato/barbara-saltamartini-19720827",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le cure e la famiglia",
+    "testo": [
+     "La sua proposta sulle cure palliative e sulle terapie del dolore, unita ad altre, diventò legge nel marzo del 2010.",
+     "In tutte e tre le legislature presentò un testo per i diritti e l’integrazione delle persone con epilessia. Nel 2009 propose più sostegno alla maternità e il congedo obbligatorio per i padri."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e le imprese",
+    "testo": [
+     "Propose norme sulle dimissioni dei lavoratori e sulle professioni del turismo di montagna. Nel 2018 presentò testi per rendere più rapida la ricostruzione dopo le calamità e per seguire il percorso dei prodotti, a tutela di chi compra.",
+     "Nel 2019 chiese regole per estetiste e tatuatori."
+    ]
+   }
+  ]
  },
  {
   "id": "polidori",
@@ -32411,10 +32508,34 @@
    "senato-29107",
    "umbria-ginetti",
    "min-2004",
-   "min-2012"
+   "min-2012",
+   "lg-2016-41",
+   "lg-2017-103",
+   "l-69",
+   "ddl-49168",
+   "ddl-51053",
+   "ddl-53443",
+   "ddl-46793",
+   "ddl-49864"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La giustizia",
+    "testo": [
+     "Un suo disegno di legge del 2014 è fra quelli da cui nacque, nel marzo del 2016, la legge sull’omicidio stradale. Altri due confluirono nella riforma penale del giugno 2017.",
+     "Propose misure per rieducare i detenuti e aiutarli a tornare nella società. Un testo contro i matrimoni forzati fu assorbito nel luglio del 2019 in quello sulla violenza domestica e di genere."
+    ]
+   },
+   {
+    "titolo": "L’Umbria e la scuola",
+    "testo": [
+     "Nel 2018 presentò norme per proteggere le mura, le torri e i centri storici dei borghi. Nel 2020 chiese interventi urgenti per il lago Trasimeno.",
+     "Voleva che a scuola si insegnassero la cultura costituzionale e la cittadinanza europea. Un’altra proposta riguardava il voto degli studenti universitari fuori sede."
+    ]
+   }
+  ]
  },
  {
   "id": "ferrara-elena",
@@ -32873,11 +32994,35 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29406",
-   "itu-fregolent"
+   "itu-fregolent",
+   "ps-fregolent",
+   "po-fregolent",
+   "ddl-54186",
+   "ddl-54699",
+   "ddl-46018",
+   "ddl-48943",
+   "ddl-57164",
+   "ddl-60614"
   ],
   "camera": "https://storia.camera.it/deputato/silvia-fregolent-19720125",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Due suoi testi confluirono in testi unificati della Camera. Quello sul reclutamento dei ricercatori passò al Senato nel giugno del 2021, quello sulle regole per chi rappresenta interessi nel gennaio del 2022.",
+     "Nel 2015 propose norme per le società che, oltre al guadagno, cercano un beneficio comune. Nel 2018 presentò testi sulla Via Francigena, sulla prevenzione dei terremoti e sull’educazione al risparmio."
+    ]
+   },
+   {
+    "titolo": "L’inchiesta e il Senato",
+    "testo": [
+     "Dal giugno 2021 all’ottobre 2022 fu segretaria della commissione d’inchiesta sul disastro della nave Moby Prince.",
+     "Da senatrice ha proposto di allargare l’Art bonus, un credito d’imposta. Nel novembre del 2026 ha presentato un testo sulla filiera della birra."
+    ]
+   }
+  ]
  },
  {
   "id": "iori",
@@ -32900,11 +33045,41 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29443",
-   "avv-iori"
+   "avv-iori",
+   "ps-iori",
+   "po-iori",
+   "lg-2017-71",
+   "ddl-44480",
+   "ddl-44890",
+   "ddl-45254",
+   "ddl-48114",
+   "ddl-49164"
   ],
   "camera": "https://storia.camera.it/deputato/vanna-iori-19481023",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I ragazzi",
+    "testo": [
+     "Nel 2014 presentò due proposte contro il bullismo, una sul cyberbullismo. Nel settembre del 2016 furono assorbite nel testo della Camera da cui venne, l’anno dopo, la legge a tutela dei minori.",
+     "Si occupò anche del carcere minorile e dei rapporti fra i detenuti e i loro figli. Un testo sull’integrazione degli alunni immigrati fu assorbito nel maggio del 2015."
+    ]
+   },
+   {
+    "titolo": "Le famiglie",
+    "testo": [
+     "Propose corsi per diventare genitori, la mediazione e l’affiancamento familiare.",
+     "Al Senato chiese una fondazione per il museo nazionale di psichiatria del San Lazzaro, a Reggio Emilia. Nel 2022 presentò un fondo per le comunità educanti."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Dal luglio 2015 al marzo 2018 fu segretaria della commissione Giustizia della Camera."
+    ]
+   }
+  ]
  },
  {
   "id": "padua",
@@ -33110,10 +33285,32 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29044",
-   "naz-bencini"
+   "naz-bencini",
+   "ddl-46420",
+   "ddl-46593",
+   "ddl-42452",
+   "ddl-46605",
+   "ddl-46905",
+   "ddl-47831"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le vittime e le madri",
+    "testo": [
+     "Nel gennaio del 2016 propose una commissione parlamentare contro la violenza sulle donne. Due mesi dopo chiese un fondo per risarcire le vittime dei reati violenti.",
+     "Presentò norme sulla pensione delle lavoratrici madri e sulle sanzioni per chi aggredisce persone con disabilità."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e le botteghe",
+    "testo": [
+     "Il suo primo disegno di legge, nell’ottobre del 2013, riguardava i negozi che comprano oro usato. Ne presentò altri per i lavoratori dello spettacolo, per i negozi storici e per le botteghe artigiane.",
+     "Nel 2014 propose dispositivi di sicurezza per le persone a bordo delle auto. Nel 2017 chiese una giornata del risparmio energetico."
+    ]
+   }
+  ]
  },
  {
   "id": "bellot",
@@ -41857,10 +42054,33 @@
   "fonti": [
    "cam-19-caretta",
    "cam-18-caretta",
-   "opo-caretta"
+   "opo-caretta",
+   "ddl-54157",
+   "ddl-54113",
+   "ddl-53646",
+   "ddl-55152",
+   "ddl-50521",
+   "ddl-53238",
+   "ddl-60554"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I boschi e la terra",
+    "testo": [
+     "Nel 2021 propose di recuperare e curare i castagneti e di usare il laser per censire i boschi italiani. Presentò il primo testo sulla birra artigianale nel gennaio dello stesso anno.",
+     "Dal 2022 chiede di riconoscere la figura dell’agricoltore custode dell’ambiente e del territorio. Altri testi riguardano la caccia e gli istituti regionali per la fauna selvatica."
+    ]
+   },
+   {
+    "titolo": "Il servizio e le famiglie",
+    "testo": [
+     "Nel 2018 presentò una proposta per un servizio civile o militare obbligatorio. Nel 2020 chiese la medaglia d’oro al valor civile per i medici e i sanitari morti di Covid.",
+     "Nell’ottobre del 2026 ha proposto agevolazioni per i datori di lavoro che pagano mensilità in più a chi ha un figlio."
+    ]
+   }
+  ]
  },
  {
   "id": "cattoi-vanessa",
@@ -42815,10 +43035,34 @@
    "cam-19-sportiello",
    "cam-18-sportiello",
    "opo-sportiello",
-   "avv-sportiello"
+   "avv-sportiello",
+   "lg-2024-176",
+   "lg-2023-193",
+   "ddl-56085",
+   "ddl-56936",
+   "ddl-58071",
+   "ddl-58072",
+   "ddl-56088",
+   "po-sportiello"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Una sua proposta del 2022 sull’assistenza sanitaria a chi vive senza dimora fu assorbita in quella diventata legge nel novembre del 2024.",
+     "Quella sulla prevenzione e la lotta contro l’Hiv e l’Aids è arrivata in aula nel febbraio del 2026. Altri testi riguardano la fibromialgia e l’endometriosi."
+    ]
+   },
+   {
+    "titolo": "I bambini e la scuola",
+    "testo": [
+     "Nel 2024 propose norme per proteggere i minori che compaiono nei video delle piattaforme digitali. Un altro testo chiede più sostegno per gli alunni con disabilità.",
+     "Dal 2019 al 2021 rappresentò il suo gruppo nella commissione d’inchiesta sulla morte di Giulio Regeni."
+    ]
+   }
+  ]
  },
  {
   "id": "torto",
@@ -42870,10 +43114,39 @@
    "cam-18-varchi",
    "opo-varchi",
    "avv-varchi",
-   "tds-pedagogisti"
+   "tds-pedagogisti",
+   "po-varchi",
+   "lg-2024-55",
+   "ddl-52991",
+   "ddl-56247",
+   "ddl-54942",
+   "ddl-59174",
+   "ddl-58533",
+   "ddl-56428"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Sicilia",
+    "testo": [
+     "Nel 2020 propose agevolazioni fiscali per chi vive a Lampedusa e Linosa. Nel novembre del 2022 chiese un’inchiesta parlamentare sulla strage di via D’Amelio, in cui furono uccisi il giudice Paolo Borsellino e gli agenti della scorta."
+    ]
+   },
+   {
+    "titolo": "La giustizia e la sicurezza",
+    "testo": [
+     "Dal 2018 al 2022 guidò il suo gruppo nella commissione Giustizia. Presentò un testo per punire di più chi aggredisce gli arbitri durante le gare.",
+     "Nel 2025 ha proposto nuclei speciali per cercare le persone scomparse. La sua proposta sul legittimo impedimento degli avvocati risale al 2024."
+    ]
+   },
+   {
+    "titolo": "Gli altri testi",
+    "testo": [
+     "Nel 2023 chiese di riconoscere l’apnea nel sonno come malattia cronica. Nel 2024 propose una medaglia d’oro per i caduti italiani di Nassiriya."
+    ]
+   }
+  ]
  },
  {
   "id": "alifano",
@@ -43823,10 +44096,34 @@
    "dait-2007",
    "dait-2010",
    "dait-2014",
-   "dait-2018"
+   "dait-2018",
+   "lg-2025-26",
+   "ddl-57023",
+   "ddl-57151",
+   "ddl-57580",
+   "ddl-58132",
+   "ddl-57528",
+   "ddl-58826",
+   "ddl-60265"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Chi cura",
+    "testo": [
+     "Quasi tutte le sue proposte riguardano la salute. Nel 2023 chiese di istituire l’infermiere, il fisioterapista e l’ostetrica di famiglia o di comunità, e lo psicologo di cure primarie.",
+     "Un testo del 2024 sull’accesso ai corsi universitari di area sanitaria fu assorbito in quello diventato legge nel marzo del 2025."
+    ]
+   },
+   {
+    "titolo": "Chi è malato e chi assiste",
+    "testo": [
+     "La sua proposta per sostenere chi assiste un familiare è stata assorbita nell’ottobre del 2026 in un altro testo. Ne ha presentate anche sull’endometriosi, sull’epilessia e sulla talassemia.",
+     "Nel 2025 ha proposto una giornata per i fratelli e le sorelle delle persone con malattie rare. Nel luglio del 2026 ha chiesto un fondo per dare un alloggio a chi vive senza dimora."
+    ]
+   }
+  ]
  },
  {
   "id": "marchetto-aliprandi",
