@@ -30628,5 +30628,275 @@
   "titolo": "Le proposte di legge di Paola Mariani",
   "ente": "Camera dei deputati, portale storico",
   "url": "https://storia.camera.it/deputato/paola-mariani-19590510/atti"
+ },
+ "ps-napoli": {
+  "titolo": "Le proposte di legge di Angela Napoli",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/angela-napoli-19451126/atti"
+ },
+ "ps-mazzuca": {
+  "titolo": "Le proposte di legge di Carla Mazzuca Poggiolini",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/carla-mazzuca-19430719/atti"
+ },
+ "ps-zanella": {
+  "titolo": "Le proposte di legge di Luana Zanella",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luana-zanella-19501004/atti"
+ },
+ "ps-comaroli": {
+  "titolo": "Le proposte di legge di Silvana Comaroli",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/silvana-andreina-comaroli-19670327/atti"
+ },
+ "ps-poretti": {
+  "titolo": "Le proposte di legge di Donatella Poretti",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/donatella-poretti-19680214/atti"
+ },
+ "ps-cordoni": {
+  "titolo": "Le proposte di legge di Elena Emma Cordoni",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elena-emma-cordoni-19490122/atti"
+ },
+ "ps-pistone": {
+  "titolo": "Le proposte di legge di Gabriella Pistone",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/gabriella-pistone-19510729/atti"
+ },
+ "ps-formisano": {
+  "titolo": "Le proposte di legge di Anna Teresa Formisano",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/anna-teresa-formisano-19560325/atti"
+ },
+ "ddl-1653": {
+  "titolo": "Norme per lo sviluppo del teatro di prosa, proposta di legge, 18 giugno 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/1653"
+ },
+ "ddl-4704": {
+  "titolo": "Terzo centenario della morte di Mattia Preti, proposta di legge, 30 gennaio 1998",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/4704"
+ },
+ "ddl-14143": {
+  "titolo": "Riconoscimento dell’italiano come lingua ufficiale, proposta di legge, 12 giugno 2001",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/14143"
+ },
+ "ddl-7991": {
+  "titolo": "Istituzione del Garante del minore, disegno di legge, 2 agosto 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/7991"
+ },
+ "ddl-10632": {
+  "titolo": "Partecipazione dei giovani e delle donne all’attività politica, disegno di legge, 17 novembre 1998",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/10632"
+ },
+ "ddl-19873": {
+  "titolo": "Separazione dei genitori e affidamento condiviso dei figli, proposta di legge, 16 giugno 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/19873"
+ },
+ "ddl-21593": {
+  "titolo": "Riconversione del polo chimico di Porto Marghera, proposta di legge, 9 giugno 2004",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/21593"
+ },
+ "ddl-24356": {
+  "titolo": "Bilanci di genere per la pubblica amministrazione, proposta di legge, 28 aprile 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/24356"
+ },
+ "ddl-57152": {
+  "titolo": "Tutela dei diritti delle persone guarite da malattie oncologiche, proposta di legge, 1º giugno 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57152"
+ },
+ "ddl-54547": {
+  "titolo": "Tutela dell’ambiente nella Costituzione, articoli 9 e 41, approvazione definitiva, 8 febbraio 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/54547"
+ },
+ "ddl-18002": {
+  "titolo": "Diritto all’acqua come bene comune pubblico, disegno di legge, 11 luglio 2002",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/18002"
+ },
+ "ddl-39507": {
+  "titolo": "Disposizioni in materia di agricoltura sociale, disegno di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39507"
+ },
+ "ddl-53562": {
+  "titolo": "Riabilitazione storica dei militari condannati alla fucilazione, disegno di legge, 30 novembre 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/53562"
+ },
+ "ddl-49131": {
+  "titolo": "Tutela e sviluppo economico delle città murate, proposta di legge, 24 marzo 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49131"
+ },
+ "ddl-57498": {
+  "titolo": "Incentivo per i giovani nelle botteghe storiche, proposta di legge, 15 settembre 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57498"
+ },
+ "ddl-55438": {
+  "titolo": "Conservazione del posto di lavoro per i malati oncologici e cronici, proposta di legge, 13 ottobre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/55438"
+ },
+ "ddl-26619": {
+  "titolo": "Promozione del parto senza dolore, proposta di legge, 4 settembre 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26619"
+ },
+ "ddl-32827": {
+  "titolo": "Introduzione del reato di tortura, disegno di legge, 26 novembre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32827"
+ },
+ "ddl-33613": {
+  "titolo": "Anagrafe digitale pubblica degli istituti di pena, disegno di legge, 28 aprile 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33613"
+ },
+ "ddl-35955": {
+  "titolo": "Ripristino della festa nazionale del 20 settembre, disegno di legge, 19 ottobre 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/35955"
+ },
+ "ddl-656": {
+  "titolo": "Tutela della salute nelle abitazioni e assicurazione contro gli infortuni domestici, approvazione definitiva, 16 novembre 1999",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/656"
+ },
+ "ddl-6557": {
+  "titolo": "Sicurezza del lavoro nelle cave di marmo delle Alpi Apuane, proposta di legge, 19 ottobre 1999",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/6557"
+ },
+ "ddl-13487": {
+  "titolo": "Parco nazionale della memoria e della pace alle Fosse del Frigido, proposta di legge, 30 maggio 2001",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/13487"
+ },
+ "ddl-20421": {
+  "titolo": "I sentieri della memoria: la Linea gotica, proposta di legge, 13 ottobre 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20421"
+ },
+ "ddl-27233": {
+  "titolo": "Registro nazionale dell’endometriosi, disegno di legge, 23 novembre 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/27233"
+ },
+ "ddl-44471": {
+  "titolo": "Donazione di medicinali non utilizzati, disegno di legge, 26 maggio 2014",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/44471"
+ },
+ "ddl-42265": {
+  "titolo": "Legge quadro per lo spettacolo dal vivo, disegno di legge, 16 ottobre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/42265"
+ },
+ "ddl-46844": {
+  "titolo": "Contrasto dei crimini di genocidio, approvazione definitiva, 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/46844"
+ },
+ "ddl-44311": {
+  "titolo": "Parametri fisici per i concorsi nelle Forze armate e di polizia, approvazione definitiva, 2014",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/44311"
+ },
+ "ddl-39353": {
+  "titolo": "Codice per la tutela degli animali d’affezione, disegno di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39353"
+ },
+ "ddl-45903": {
+  "titolo": "Museo nazionale della comunicazione postale e telegrafica, disegno di legge, 23 luglio 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/45903"
+ },
+ "ddl-49178": {
+  "titolo": "Riconoscimento della cefalea primaria cronica come malattia sociale, disegno di legge, 28 marzo 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49178"
+ },
+ "ddl-49170": {
+  "titolo": "Donazione del corpo alla ricerca scientifica, disegno di legge, 28 marzo 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49170"
+ },
+ "ddl-40435": {
+  "titolo": "Valorizzazione della Via Francigena, disegno di legge, 10 aprile 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/40435"
+ },
+ "ddl-52566": {
+  "titolo": "Contrasto delle molestie sessuali in ambito lavorativo, disegno di legge, 25 novembre 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52566"
+ },
+ "ddl-17464": {
+  "titolo": "Commissione d’inchiesta sull’occultamento dei fascicoli sui crimini nazifascisti, proposta di legge, 2 maggio 2002",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/17464"
+ },
+ "ddl-19843": {
+  "titolo": "Legge quadro per lo spettacolo dal vivo, proposta di legge, 10 giugno 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/19843"
+ },
+ "ddl-20620": {
+  "titolo": "Fondo per la manutenzione degli immobili delle case popolari, proposta di legge, 19 novembre 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20620"
+ },
+ "ddl-33063": {
+  "titolo": "Professioni non organizzate in ordini o collegi, proposta di legge, 20 gennaio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33063"
+ },
+ "ddl-30379": {
+  "titolo": "Difficoltà specifiche di apprendimento, proposta di legge, 29 aprile 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/30379"
+ },
+ "ddl-33199": {
+  "titolo": "Valorizzazione del patrimonio dell’Abbazia di Montecassino, proposta di legge, 5 febbraio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33199"
+ },
+ "lg-2023-193": {
+  "titolo": "Legge 7 dicembre 2023, n. 193, tutela delle persone che hanno avuto malattie oncologiche",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-12-07;193"
+ },
+ "lg-2013-4": {
+  "titolo": "Legge 14 gennaio 2013, n. 4, professioni non organizzate",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2013-01-14;4"
+ },
+ "lg-2020-81": {
+  "titolo": "Legge 14 luglio 2020, n. 81, cefalea primaria cronica come malattia sociale",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-07-14;81"
+ },
+ "lg-2020-10": {
+  "titolo": "Legge 10 febbraio 2020, n. 10, disposizione del proprio corpo a fini di studio e di ricerca",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2020-02-10;10"
+ },
+ "lg-2016-115": {
+  "titolo": "Legge 16 giugno 2016, n. 115, contrasto dei crimini di genocidio",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-06-16;115"
  }
 }

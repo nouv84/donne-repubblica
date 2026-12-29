@@ -21470,18 +21470,38 @@
    "Deputata"
   ],
   "sintesi": "Preside piemontese di nascita, ha combattuto la ’ndrangheta in Calabria.",
-  "biografia": "Rimase alla Camera cinque legislature. Dal 2001 al 2006 fu vicepresidente della Commissione antimafia. Un suo testo confluì nella legge del 2010 che vieta la propaganda elettorale a chi è sottoposto a misure di prevenzione. Visse sotto scorta fino al maggio del 2013, dopo la fine del mandato. Nel 2009 aveva creato Risveglio Ideale, che chiede ai calabresi di partecipare alla vita pubblica. Fra le sue prime proposte c’erano l’educazione motoria alle elementari e la scuola in carcere.",
+  "biografia": "Rimase alla Camera cinque legislature. Dal 2001 al 2006 fu vicepresidente della Commissione antimafia. Un suo testo confluì nella legge del 2010 che vieta la propaganda elettorale a chi è sottoposto a misure di prevenzione. Visse sotto scorta fino al maggio del 2013, dopo la fine del mandato. Nel 2009 aveva creato Risveglio Ideale, che chiede ai calabresi di partecipare alla vita pubblica.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "a21-napoli",
    "ras-napoli",
    "ddl-769",
    "ddl-770",
-   "pl-napoli-2010-175"
+   "pl-napoli-2010-175",
+   "ps-napoli",
+   "ddl-1653",
+   "ddl-4704",
+   "ddl-14143"
   ],
   "camera": "https://storia.camera.it/deputato/angela-napoli-19451126",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola",
+    "testo": [
+     "Era stata preside, e la scuola tornò in decine di proposte. Voleva l’educazione motoria alle elementari, la storia locale fra le materie, libri in prestito agli studenti e regole migliori per insegnare in carcere.",
+     "Chiese anche il riconoscimento della lingua dei segni e una legge per il teatro di prosa. Sul teatro la Camera approvò un testo unificato nel luglio del 1999."
+    ]
+   },
+   {
+    "titolo": "La Calabria",
+    "testo": [
+     "Per la sua regione propose una zona franca a Gioia Tauro e un’autostrada ai piedi dell’Aspromonte. Nel 1998 presentò un testo per ricordare i trecento anni dalla morte del pittore Mattia Preti.",
+     "Nel 2001 propose di scrivere nella Costituzione che l’italiano è la lingua ufficiale della Repubblica. Unita ad altre, la proposta passò alla Camera nel marzo del 2002."
+    ]
+   }
+  ]
  },
  {
   "id": "pennacchi",
@@ -21952,11 +21972,31 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-1537",
-   "min-mazzuca"
+   "min-mazzuca",
+   "ps-mazzuca",
+   "ddl-7991",
+   "ddl-10632",
+   "ddl-19873"
   ],
   "camera": "https://storia.camera.it/deputato/carla-mazzuca-19430719",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I bambini e gli anziani",
+    "testo": [
+     "Nel 1996 propose un Garante del minore e nuove regole per l’adozione, unite poi ad altri testi. Chiese anche una Consulta nazionale degli anziani e norme contro i reati ai danni delle persone anziane.",
+     "Nel 2003 firmò una proposta sull’affidamento condiviso dei figli dopo la separazione: due anni dopo la Camera approvò un testo unificato."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Si occupò di temi molto diversi: la coltivazione della canapa tessile, un fondo per i cartoni animati, il secondo centenario della morte di Giacomo Casanova. Nel 1998 presentò un testo per avvicinare i giovani e le donne alla politica.",
+     "Tre anni dopo propose di cambiare la Costituzione in materia di pari opportunità nelle cariche elettive."
+    ]
+   }
+  ]
  },
  {
   "id": "cordoni",
@@ -21976,17 +22016,38 @@
    "Deputata"
   ],
   "sintesi": "Presiedette la giuria del premio per i sessant’anni del voto alle donne.",
-  "biografia": "Ragioniera, lavorava alla Banca d’Italia. Alla Camera seguì il lavoro e le pensioni: guidò il suo gruppo in commissione dal 2001 al 2004 e poi presiedette la commissione che controlla gli enti di previdenza. Dopo il Parlamento, a Massa, ha sostenuto i cittadini contrari a un parcheggio per camion. Nel 1996 presentò proposte sui congedi per i genitori, sulle molestie sessuali nei luoghi di lavoro e sugli incidenti in casa.",
+  "biografia": "Ragioniera, lavorava alla Banca d’Italia. Alla Camera seguì il lavoro e le pensioni: guidò il suo gruppo in commissione dal 2001 al 2004 e poi presiedette la commissione che controlla gli enti di previdenza. Dopo il Parlamento, a Massa, ha sostenuto i cittadini contrari a un parcheggio per camion.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "va-cordoni",
    "ddl-657",
    "ddl-659",
-   "ddl-654"
+   "ddl-654",
+   "ps-cordoni",
+   "ddl-656",
+   "ddl-6557",
+   "ddl-13487",
+   "ddl-20421"
   ],
   "camera": "https://storia.camera.it/deputato/elena-emma-cordoni-19490122",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La casa e il lavoro",
+    "testo": [
+     "Nel 1996 presentò una proposta sugli incidenti domestici. Unita ad altre, diventò la legge 493 del 1999, che istituì l’assicurazione contro gli infortuni in casa.",
+     "Altri suoi testi riguardavano le molestie sessuali nei luoghi di lavoro, i congedi per i genitori e i tempi delle città. Su questi ultimi due temi la Camera approvò un testo unificato nell’ottobre del 1999."
+    ]
+   },
+   {
+    "titolo": "Le Apuane e la memoria",
+    "testo": [
+     "Chiese più sicurezza nelle cave di marmo delle Alpi Apuane. Nel 2001 propose un Parco della memoria e della pace alle Fosse del Frigido, a Massa, e due anni dopo una legge per i sentieri della Linea gotica.",
+     "Sempre nel 2001 presentò una modifica dell’articolo 51 della Costituzione, per la parità nell’accesso alle cariche elettive."
+    ]
+   }
+  ]
  },
  {
   "id": "servodio",
@@ -22403,11 +22464,30 @@
   "biografia": "Per tutta la seconda legislatura fu segretaria di commissione, quasi sempre alle Finanze. Nella terza guidò il suo gruppo nella stessa commissione. Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera, che le affidò il comitato per la tutela del patrimonio artistico e architettonico. È stata presidente onoraria del comitato nazionale per i cento anni dalla nascita di Lucio Libertini, con Fausto Bertinotti presidente.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "rif-libertini"
+   "rif-libertini",
+   "ps-pistone",
+   "ddl-17464",
+   "ddl-19843",
+   "ddl-20620"
   ],
   "camera": "https://storia.camera.it/deputato/gabriella-pistone-19510729",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le tasse e la casa",
+    "testo": [
+     "Propose di alleggerire le imposte per chi restaura un edificio, per gli anziani ricoverati che possiedono una casa e per le famiglie che pagano gli studi ai figli. Chiese più fondi per costruire e riparare le case popolari."
+    ]
+   },
+   {
+    "titolo": "L’arte e lo spettacolo",
+    "testo": [
+     "Si occupò del Teatro dell’Opera di Roma e delle accademie di belle arti. Nel 2003 presentò una legge quadro sullo spettacolo dal vivo e aiuti alle scuole e alle università che comprano strumenti musicali.",
+     "L’anno prima aveva chiesto un’inchiesta parlamentare sui fascicoli dei crimini nazifascisti rimasti nascosti."
+    ]
+   }
+  ]
  },
  {
   "id": "marin",
@@ -24229,11 +24309,32 @@
    "cam-zanella",
    "ddl-15693",
    "ddl-16880",
-   "ddl-16602"
+   "ddl-16602",
+   "ps-zanella",
+   "ddl-21593",
+   "ddl-24356",
+   "ddl-57152",
+   "lg-2023-193"
   ],
   "camera": "https://storia.camera.it/deputato/luana-zanella-19501004",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’ambiente e gli animali",
+    "testo": [
+     "Nel 2004 chiese di riconvertire le produzioni più nocive di Porto Marghera e di tutelare la salute degli operai esposti al cloruro di vinile. Propose anche di trasformare le ferrovie dismesse in percorsi di mobilità dolce.",
+     "Una sua proposta per la tutela degli animali fu unita ad altre e passò alla Camera nel gennaio del 2003."
+    ]
+   },
+   {
+    "titolo": "Le proposte più recenti",
+    "testo": [
+     "Già nel 2006 aveva chiesto bilanci pubblici che mostrassero gli effetti delle spese su donne e uomini. Tornata alla Camera, firmò una delle proposte da cui è nata la legge del dicembre 2023 sull’oblio oncologico.",
+     "Quella legge evita che chi è guarito da un tumore sia discriminato per la malattia passata. Un altro suo testo, del 2024, riguardava chi si prende cura di un familiare."
+    ]
+   }
+  ]
  },
  {
   "id": "coluccini",
@@ -24850,10 +24951,28 @@
    "senato-17552",
    "tr-bianconi",
    "rc-bianconi",
-   "ddl-38912"
+   "ddl-38912",
+   "ddl-27233",
+   "ddl-44471",
+   "ddl-42265"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Nel 2006 propose un registro nazionale dell’endometriosi e la figura del medico specialista senologo. Due anni dopo chiese più ricerca sulle malattie rare e cure palliative per i malati gravi.",
+     "Nel 2014 presentò un testo per donare i medicinali non utilizzati. Un altro chiedeva ordini professionali per infermieri, ostetriche e tecnici sanitari."
+    ]
+   },
+   {
+    "titolo": "Il volontariato e lo spettacolo",
+    "testo": [
+     "Per due volte propose di aggiornare la legge sul volontariato. Il suo testo sullo spettacolo dal vivo, del 2013, fu assorbito in quello approvato dal Senato nel settembre del 2017."
+    ]
+   }
+  ]
  },
  {
   "id": "boldi",
@@ -24902,15 +25021,41 @@
    "Assessora"
   ],
   "sintesi": "Organizzò i referendum contro il nucleare, la caccia e i pesticidi.",
-  "biografia": "Nel 1989 fu tra chi fondò i Verdi arcobaleno ed entrò in Consiglio comunale a Roma. Fu poi assessora all’Ambiente e all’agricoltura della città, e nel 2005 della Provincia. Al Senato fu segretaria dell’inchiesta parlamentare sui rifiuti e, dal 2006, segretaria di presidenza. Dal 2013 al 2022 guidò il gruppo misto. Contro la riforma costituzionale del governo Renzi presentò circa seimila emendamenti. Ne passò anche uno suo, a scrutinio segreto, sulle minoranze linguistiche: 140 voti contro 135.",
+  "biografia": "Laureata in filosofia alla Sapienza, negli anni Ottanta fu nel movimento contro il nucleare. Nel 1989 fu tra chi fondò i Verdi arcobaleno ed entrò in Consiglio comunale a Roma. Fu poi assessora all’Ambiente e all’agricoltura della città, e nel 2005 della Provincia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Per la nomina ad assessora la Treccani indica il 1994, il sito del gruppo misto il 1995.",
   "fonti": [
    "senato-17578",
    "tr-depetris",
-   "gm-depetris"
+   "gm-depetris",
+   "ddl-54547",
+   "ddl-18002",
+   "ddl-39507",
+   "ddl-53562"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Al Senato fu segretaria dell’inchiesta parlamentare sui rifiuti e, dal 2006, segretaria di presidenza. Dal 2013 al 2022 guidò il gruppo misto. Contro la riforma costituzionale del governo Renzi presentò circa seimila emendamenti. Ne passò anche uno suo, a scrutinio segreto, sulle minoranze linguistiche: 140 voti contro 135."
+    ]
+   },
+   {
+    "titolo": "L’ambiente nella Costituzione",
+    "testo": [
+     "Nel 2018 presentò due testi per portare la tutela dell’ambiente nella Costituzione. Uniti ad altri, diventarono la riforma approvata in via definitiva l’8 febbraio 2022, che cambiò gli articoli 9 e 41.",
+     "Già nel 2002 aveva chiesto di scrivere fra i principi fondamentali il diritto all’acqua come bene comune."
+    ]
+   },
+   {
+    "titolo": "La terra e il cibo",
+    "testo": [
+     "Propose regole per il vino, l’olio d’oliva, le api e l’acquacoltura biologica, e una denominazione per il gelato tradizionale italiano. Il suo testo sull’agricoltura sociale fu assorbito in quello approvato nel luglio del 2015.",
+     "Nel 2020 chiese di riabilitare i soldati italiani condannati alla fucilazione dai tribunali militari nella prima guerra mondiale."
+    ]
+   }
+  ]
  },
  {
   "id": "dato",
@@ -25092,17 +25237,38 @@
    "Assessora"
   ],
   "sintesi": "Garante delle persone con disabilità nel Lazio dal 2026.",
-  "biografia": "Cominciò in Consiglio comunale a Cassino, la sua città. Dal 2002 fu assessora regionale ai servizi sociali, poi deputata per due legislature. Alla Camera seguì soprattutto le attività produttive. Propose un permesso retribuito per chi assiste un familiare in coma e la provincia di Cassino, Formia e Sora. Nel 2015 pubblicò “Papà, avevi ragione tu”, nel 2024 “Politica. Storia di una ragazza”.",
+  "biografia": "Cominciò in Consiglio comunale a Cassino, la sua città. Dal 2002 fu assessora regionale ai servizi sociali, poi deputata per due legislature. Alla Camera guidò il suo gruppo nella commissione Attività produttive. Propose un permesso retribuito per chi assiste un familiare in coma e la provincia di Cassino, Formia e Sora. Nel 2015 pubblicò “Papà, avevi ragione tu”, nel 2024 “Politica. Storia di una ragazza”.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xv-formisano1",
    "xv-formisano2",
    "ddl-25542",
-   "ddl-25446"
+   "ddl-25446",
+   "ps-formisano",
+   "ddl-33063",
+   "ddl-30379",
+   "ddl-33199",
+   "lg-2013-4",
+   "legge-dsa"
   ],
   "camera": "https://storia.camera.it/deputato/anna-teresa-formisano-19560325",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Una sua proposta del 2009 fu unita ad altre nella legge 4 del 2013, sulle professioni senza un ordine o un collegio.",
+     "Il suo testo sulle difficoltà di apprendimento, presentato nel 2007 e di nuovo nel 2008, fu assorbito in quello diventato legge nell’ottobre del 2010."
+    ]
+   },
+   {
+    "titolo": "Cassino e la disabilità",
+    "testo": [
+     "Nel 2009 propose una legge per valorizzare il patrimonio dell’abbazia di Montecassino, con il suo archivio e i suoi libri. Propose anche uno sportello unico per le persone con disabilità in ogni Asl e regole per le terapie con gli animali."
+    ]
+   }
+  ]
  },
  {
   "id": "fontana-cinzia",
@@ -26931,16 +27097,43 @@
    "Consigliera regionale"
   ],
   "sintesi": "Prima donna a presiedere il Consiglio regionale delle Marche.",
-  "biografia": "Biologa, insegnò a Medicina ad Ancona e si occupò di microscopia elettronica. In Regione guidò la scrittura del nuovo Statuto regionale. Al Senato fu la prima firmataria del disegno di legge contro il negazionismo della Shoah, approvato dall’aula nel febbraio 2015. “Un inaccettabile abuso di diritto”, lo definì, che non può nascondersi dietro la libertà di espressione. Porta la sua firma anche la legge del dicembre 2021 contro il finanziamento di chi produce mine antipersona e bombe a grappolo.",
+  "biografia": "Laureata in scienze biologiche, insegnò a Medicina ad Ancona e si occupò di microscopia elettronica. A Senigallia fu consigliera comunale e assessora alla Cultura. In Regione guidò la scrittura del nuovo Statuto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22706",
    "xv-amati1",
    "xv-amati2",
-   "ddl-51734"
+   "ddl-51734",
+   "ddl-46844",
+   "ddl-44311",
+   "ddl-39353",
+   "ddl-45903",
+   "lg-2016-115"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro il negazionismo",
+    "testo": [
+     "Al Senato fu la prima firmataria del disegno di legge contro il negazionismo della Shoah. In una prima versione la terza firma era di Rita Levi Montalcini.",
+     "“Un inaccettabile abuso di diritto”, lo definì, che non può nascondersi dietro la libertà di espressione. L’aula lo approvò nel febbraio del 2015 e il testo diventò legge nel giugno del 2016."
+    ]
+   },
+   {
+    "titolo": "Le altre leggi",
+    "testo": [
+     "Nel gennaio del 2015 diventò legge anche la sua proposta sui parametri fisici richiesti nei concorsi per militari, poliziotti e vigili del fuoco. Quella del dicembre 2021 contrasta il finanziamento di chi produce mine antipersona e bombe a grappolo."
+    ]
+   },
+   {
+    "titolo": "Gli animali e la pace",
+    "testo": [
+     "Presentò testi sul randagismo, sulla tutela del cavallo e sulle terapie con gli animali. Altri riguardavano i corpi civili di pace e il commercio equo e solidale.",
+     "Nel 2015 propose un museo nazionale della comunicazione postale, con un archivio dell’arte spedita per posta."
+    ]
+   }
+  ]
  },
  {
   "id": "bassoli",
@@ -28762,11 +28955,30 @@
    "ddl-36542",
    "ddl-35738",
    "pl-comaroli-2019-92",
-   "pl-comaroli-2026-134"
+   "pl-comaroli-2026-134",
+   "ps-comaroli",
+   "ddl-49131",
+   "ddl-57498",
+   "ddl-55438"
   ],
   "camera": "https://storia.camera.it/deputato/silvana-andreina-comaroli-19670327",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I paesi e le botteghe",
+    "testo": [
+     "Diverse sue proposte riguardavano i piccoli comuni: agevolazioni per chi vi apre un negozio, sostegno agli antichi mestieri, tutela delle città murate. Nel 2023 chiese un incentivo per i giovani assunti nelle botteghe storiche."
+    ]
+   },
+   {
+    "titolo": "La vita di ogni giorno",
+    "testo": [
+     "Propose regole sulla data di scadenza indicata sulle confezioni e segnali acustici o tattili agli attraversamenti pedonali, per chi non vede.",
+     "Un suo testo voleva garantire il posto di lavoro e permessi per le visite ai malati di tumore e ai malati cronici. Unito ad altri, passò alla Camera nel marzo del 2025."
+    ]
+   }
+  ]
  },
  {
   "id": "pastore",
@@ -29933,11 +30145,32 @@
   "fonti": [
    "senato-23048",
    "antigone-poretti",
-   "nove-poretti"
+   "nove-poretti",
+   "ps-poretti",
+   "ddl-26619",
+   "ddl-32827",
+   "ddl-33613",
+   "ddl-35955"
   ],
   "camera": "https://storia.camera.it/deputato/donatella-poretti-19680214",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute e i diritti",
+    "testo": [
+     "Alla Camera guidò il suo gruppo in commissione Affari sociali e ne fu segretaria. Propose norme sul parto senza dolore, sul consenso alle cure e sul riconoscimento della lingua dei segni.",
+     "Nel 2006 presentò una proposta per permettere a gruppi di cittadini di andare insieme davanti al giudice. In Senato ne scrisse una per introdurre il reato di tortura."
+    ]
+   },
+   {
+    "titolo": "Le carceri e la memoria",
+    "testo": [
+     "Nel 2009 chiese di pubblicare in rete i dati di ogni istituto di pena. Propose anche una giornata per la protezione civile e il volontariato, dedicata alle vittime dei disastri naturali.",
+     "Nel 2010 volle riportare fra le feste nazionali il 20 settembre."
+    ]
+   }
+  ]
  },
  {
   "id": "de-luca-cristina",
@@ -30194,10 +30427,31 @@
    "senato-25198",
    "enpam-rizzotti",
    "ddl-35758",
-   "ddl-35747"
+   "ddl-35747",
+   "ddl-49178",
+   "ddl-49170",
+   "ddl-40435",
+   "ddl-52566",
+   "lg-2020-81",
+   "lg-2020-10"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I malati",
+    "testo": [
+     "Nel 2013 chiese di riconoscere la cefalea cronica come malattia sociale. Ripresentato nel 2018, il testo fu assorbito in quello diventato legge nel luglio del 2020.",
+     "Lo stesso percorso ebbe la proposta sulla donazione del corpo alla ricerca scientifica, confluita nella legge del febbraio 2020. Nel 2017 volle una giornata nazionale per prevenire i disturbi alimentari."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2013 si occupò anche degli autisti soccorritori e della Via Francigena. Più tardi presentò testi contro le molestie sul lavoro e per istituire un’Autorità garante della persona disabile."
+    ]
+   }
+  ]
  },
  {
   "id": "adamo",
