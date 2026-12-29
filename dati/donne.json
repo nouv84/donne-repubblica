@@ -6134,9 +6134,10 @@
    "Assessora"
   ],
   "sintesi": "Laureata in Matematica e in Fisica, fu sindaca e presidente della Provincia di Bari.",
-  "biografia": "Laureata in Matematica e in Fisica, insegnava. Candidata alla Camera nel 1958, vi entrò tre anni dopo al posto di un altro deputato e lavorò nella Commissione Finanze e tesoro. Poi scelse gli enti locali: fu sindaca di Castellana Grotte dal 1964 al 1970 e di nuovo dal 1975. Nel 1980 passò alla Provincia di Bari, prima come assessora ai Lavori pubblici e poi, dal 1982 al 1984, come presidente.",
+  "biografia": "Laureata in Matematica e in Fisica, insegnava. Candidata alla Camera nel 1958, vi entrò tre anni dopo al posto di un altro deputato e lavorò nella Commissione Finanze e tesoro. Firmò sei proposte di legge, fra cui una per un assegno agli anziani e una per aiutare i circhi. Poi scelse gli enti locali: fu sindaca di Castellana Grotte dal 1964 al 1970 e di nuovo dal 1975. Nel 1980 passò alla Provincia di Bari, prima come assessora ai Lavori pubblici e poi, dal 1982 al 1984, come presidente.",
   "fonti": [
-   "ee-miccolis-maria"
+   "ee-miccolis-maria",
+   "ps-miccolis"
   ],
   "camera": "https://storia.camera.it/deputato/maria-miccolis-19250419",
   "raccolta": "parlamento",
@@ -7687,15 +7688,38 @@
    "Consigliera comunale"
   ],
   "sintesi": "Con la licenza elementare e il lavoro a domicilio, arrivò alla Camera e al Senato.",
-  "biografia": "Il padre, ferroviere, era stato licenziato perché non aveva la tessera fascista. Lei cominciò lavorando in casa per conto di altri. Dal 1960 al 1970 fu sindacalista a Ferrara, prima con i braccianti e poi con le operaie tessili, e intanto consigliera comunale. In Parlamento si occupò di maternità, lavoro a domicilio e agricoltura, e fu vicepresidente della Commissione Agricoltura del Senato. Nel 1976 firmò, con altre senatrici, una proposta sull’assistenza sanitaria dopo il divorzio. Nel 1985 entrò in Provincia, dove fu assessora alle pari opportunità. Presiedette anche i partigiani ferraresi.",
+  "biografia": "Il padre, ferroviere, era stato licenziato perché non aveva la tessera fascista. Lei cominciò lavorando in casa per conto di altri, subito dopo la guerra.",
   "fonti": [
    "senato-6982",
    "altobelli-talassi",
-   "sen7-256"
+   "sen7-256",
+   "ps-talassi",
+   "pi-talassi"
   ],
   "camera": "https://storia.camera.it/deputato/renata-talassi-giorgi-19330524",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il sindacato",
+    "testo": [
+     "Studiò alla scuola femminile del partito, a Faggeto Lario. Dal 1960 al 1970 fu sindacalista a Ferrara, prima con i braccianti e poi con le operaie tessili. Difese anche chi, come lei un tempo, lavorava a domicilio. Fu consigliera comunale per tre mandati."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Nel 1972 firmò la proposta per sciogliere l’Opera nazionale maternità e infanzia, che diventò legge, e nel 1974 una per finanziare gli asili nido.",
+     "Passata al Senato, fu vicepresidente della Commissione Agricoltura. Nel 1976 firmò, con altre senatrici, una proposta sull’assistenza sanitaria dopo il divorzio."
+    ]
+   },
+   {
+    "titolo": "Ferrara",
+    "testo": [
+     "Dal 1985 fu in Provincia, da vicepresidente e assessora alle Pari opportunità e alla Formazione. Presiedette i partigiani ferraresi fino al marzo del 2007. L’anno dopo pubblicò “Una vita fortunata tra politica e affetti”."
+    ]
+   }
+  ]
  },
  {
   "id": "tedesco-tato",
@@ -8781,14 +8805,35 @@
    "Sindaca"
   ],
   "sintesi": "Stava con le tabacchine del Salento e fu tre volte sindaca di Copertino.",
-  "biografia": "Alla fine degli anni Quaranta partecipò alle lotte contadine dell’Arneo. Fu eletta sindaca di Copertino il 25 ottobre 1953, poi ancora nel 1978 e nel 1983. Difese soprattutto le tabacchine, pagate molto meno degli uomini. Alla Camera firmò 31 proposte di legge, fra cui una per l’indennità di maternità di coltivatrici, artigiane e commercianti. Dal 1997 al 2001 presiedette il Consiglio comunale di Copertino.",
+  "biografia": "Nata a Brindisi e cresciuta a Mesagne, arrivò in politica alla fine degli anni Quaranta, durante le lotte contadine dell’Arneo. A Copertino per tutti era “la signora”.",
   "fonti": [
    "gdm-conchiglia",
-   "lib-conchiglia"
+   "lib-conchiglia",
+   "ps-conchiglia"
   ],
   "camera": "https://storia.camera.it/deputato/cristina-conchiglia-19230104",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le tabacchine",
+    "testo": [
+     "Erano pagate circa la metà degli uomini. Lei organizzò le loro battaglie e contribuì a fondarne il sindacato nazionale. Nel 1972 nacque a Copertino una cooperativa del tabacco, dove lavorarono centinaia di persone."
+    ]
+   },
+   {
+    "titolo": "Tre volte sindaca",
+    "testo": [
+     "La elessero il 25 ottobre 1953 e restò in carica quattro anni. Tornò in municipio dal dicembre del 1978 all’aprile del 1980, e ancora dal 1983 al 1987. Dal 1997 al 2001 presiedette il Consiglio comunale."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu deputata dal 1976 al 1983 e firmò 31 proposte di legge. Una, del 1979, riguardava l’indennità di maternità di coltivatrici, artigiane e commercianti. Un’altra finanziava il recupero della Cavtat, una nave affondata con il suo carico di piombo: diventò legge."
+    ]
+   }
+  ]
  },
  {
   "id": "conterno",
@@ -10097,16 +10142,56 @@
    "Consigliera comunale"
   ],
   "sintesi": "Partigiana a quindici anni, finì nel carcere di San Giovanni in Monte.",
-  "biografia": "Figlia di braccianti, entrò nei Gruppi di difesa della donna di Castel Maggiore e nella quarta brigata Sap “Venturoli”. Arrestata, non cedette alle percosse. Dopo la guerra fu consigliera comunale a Bologna e segretaria dell’Unione Donne Italiane. Nel 1958 si trasferì a Varese, dove guidò il sindacato dell’abbigliamento. Alla Camera passò dall’Industria ai Lavori pubblici e agli Esteri.",
-  "nota": "La Camera la registra come Ivanne Trebbi Aloardi, i giornali come Ivonne.",
+  "biografia": "Figlia di braccianti, crebbe nella pianura bolognese. Da partigiana si chiamava Bruna, e nascondeva i volantini nel tubo della bicicletta.",
+  "nota": "La Camera la registra come Ivanne Trebbi Aloardi, i giornali come Ivonne. VareseNews, nel 2021, la dice nata a Castel Maggiore; Camera e Regione indicano Argelato.",
   "fonti": [
    "rer-trebbi",
    "vn-trebbi",
-   "un-79a"
+   "un-79a",
+   "ps-trebbi",
+   "vn-trebbi-gallarate",
+   "vn-trebbi-bruna",
+   "vn-trebbi-cgil"
   ],
   "camera": "https://storia.camera.it/deputato/ivanne-trebbi-19280131",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bruna",
+    "testo": [
+     "Entrò nei Gruppi di difesa della donna di Castel Maggiore e nella quarta brigata Sap “Venturoli”. Con gli altri girava i cartelli stradali, per far perdere tempo ai tedeschi, e bruciava gli elenchi dell’anagrafe, perché non trovassero i renitenti."
+    ]
+   },
+   {
+    "titolo": "San Giovanni in Monte",
+    "testo": [
+     "Le brigate nere andarono a prenderla la sera del 5 gennaio 1945. In carcere la picchiarono per sapere che cosa sapesse, ma non parlò. Uscì con la liberazione di Bologna, in aprile. Ebbe la croce al merito di guerra."
+    ]
+   },
+   {
+    "titolo": "Da Bologna a Varese",
+    "testo": [
+     "Nel 1951 fu eletta consigliera comunale a Bologna, dove fu anche segretaria dell’Unione Donne Italiane. Nel 1958 si trasferì a Varese e guidò il sindacato dell’abbigliamento. Anche lì entrò in Consiglio comunale."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Restò a Montecitorio per due legislature. Fu la prima firmataria di sei proposte. Una, del 1980, voleva dare regole al mestiere di estetista. Ne firmò anche contro le barriere architettoniche e per l’adozione dei bambini stranieri."
+    ]
+   },
+   {
+    "titolo": "I ragazzi",
+    "testo": [
+     "Continuò a raccontare la Resistenza nelle scuole. Nel 2020 uscì un libro sulla sua vita, “Ivonne. Una vita da partigiana”. Morì il 2 gennaio 2026, a pochi giorni dai novantotto anni."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Dobbiamo imparare a non essere indifferenti.",
+   "dove": "a Varese, aprile 2021"
+  }
  },
  {
   "id": "vietti",
@@ -10125,14 +10210,40 @@
    "Assessora"
   ],
   "sintesi": "Sindaca del suo paese nel 1958 e di nuovo ventiquattro anni dopo.",
-  "biografia": "Insegnava Lettere alle medie quando diventò sindaca di Lanzo. Fu poi consigliera provinciale e, dal 1969, presidente degli Ospedali psichiatrici di Torino, che avevano più di quattromila ricoverati. L’anno dopo passò alla Regione Piemonte, dove fu assessora ai Servizi sociali. Fu segretaria della Commissione Interni della Camera. Tornò a fare la sindaca dal 1982 al 1988. Nel 2024 è uscita una sua biografia.",
+  "biografia": "Insegnava Lettere alle medie e veniva dall’Azione cattolica. Visse sempre a Lanzo, anche quando gli incarichi la portarono a Torino e a Roma.",
   "fonti": [
    "ris-vietti",
-   "iris-vietti"
+   "iris-vietti",
+   "ps-vietti"
   ],
   "camera": "https://storia.camera.it/deputato/anna-maria-vietti-19230223",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Torino",
+    "testo": [
+     "Diventò sindaca nel 1958 e poi, per due volte, consigliera provinciale. Nel 1969 lasciò la Provincia per presiedere gli Ospedali psichiatrici di Torino, che avevano più di quattromila ricoverati.",
+     "L’anno dopo entrò nel primo Consiglio regionale del Piemonte. Fu assessora ai Servizi sociali e si occupò anche di immigrazione."
+    ]
+   },
+   {
+    "titolo": "Roma",
+    "testo": [
+     "Fu deputata dal 1979 al 1983 e segretaria della Commissione Interni. Firmò 110 proposte di legge. Nell’estate del 1979 ne sostenne tre per accogliere i profughi, due delle quali per chi fuggiva dall’Indocina."
+    ]
+   },
+   {
+    "titolo": "Di nuovo a Lanzo",
+    "testo": [
+     "Tornò a fare la sindaca dal 1982 al 1988. Ai giovani consigliava di occuparsi di politica. Nel 2024 è uscita una sua biografia."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Il confronto con gli altri arricchisce la personalità e responsabilizza.",
+   "dove": "il suo consiglio ai giovani, riportato da “Il Risveglio” nel 2016"
+  }
  },
  {
   "id": "arisi",
@@ -11052,15 +11163,52 @@
    "Consigliera regionale"
   ],
   "sintesi": "Prigioniera nel Lager di Bolzano, ne fece arrivare la descrizione fino a Radio Londra.",
-  "biografia": "Studiava Medicina a Milano quando fu arrestata, il 4 luglio 1944. Passò da San Vittore al campo di Gries, dove aiutò a organizzare la resistenza interna. Dopo la guerra si laureò, si specializzò in ortopedia e lavorò all’Inail fino al 1982. Era consigliera regionale quando la diossina dell’Icmesa colpì Seveso, nel 1976. Ne scrisse in “Visto da Seveso” e in un romanzo, “Una lepre con la faccia di bambina”. Alla Camera sedette nella Commissione Agricoltura.",
+  "biografia": "Era nata a Udine, ma considerò sempre Milano la sua città. Fu partigiana, medico, scrittrice e deputata. Spiegò l’ecologia agli italiani quando in Parlamento se ne parlava ancora poco.",
   "nota": "Le date sono quelle della Camera. L’Università di Bologna indica il 1º marzo 1921 e il 24 maggio 1993.",
   "fonti": [
    "unibo-conti",
-   "edd-conti"
+   "edd-conti",
+   "an-conti",
+   "ic-conti"
   ],
   "camera": "https://storia.camera.it/deputato/laura-conti-19210331",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Bolzano",
+    "testo": [
+     "Studiava Medicina e faceva propaganda davanti alle caserme, con il Fronte della gioventù. La arrestarono il 4 luglio 1944, insieme ad Ada Buffulini e Maria Arata. Passò da San Vittore al campo di Gries, a Bolzano.",
+     "Con Buffulini organizzò la resistenza interna. I prigionieri scrissero insieme un articolo sulla vita del Lager e lo fecero uscire di nascosto. Lo pubblicò l’“Avanti!” clandestino e lo lesse Radio Londra. Lei lo seppe da una guardiana, furibonda."
+    ]
+   },
+   {
+    "titolo": "Il camice",
+    "testo": [
+     "Si laureò nel 1949 e si specializzò in ortopedia. Fino al 1982 lavorò all’Inail e in alcune scuole della provincia, dove curava i bambini.",
+     "Intanto scriveva. “Cecilia e le streghe”, il suo primo romanzo, vinse il premio Pozzale nel 1963. Due anni dopo raccontò il campo di Bolzano in “La condizione sperimentale”."
+    ]
+   },
+   {
+    "titolo": "Le auto ferme",
+    "testo": [
+     "Fu consigliera provinciale a Milano dal 1960 al 1970, poi consigliera regionale. Nell’estate del 1970, sull’“Unità”, spiegava che le mosche ci difendono e che le automobili avvelenano anche da ferme. Non era d’accordo con il suo partito sull’energia nucleare, e lo diceva."
+    ]
+   },
+   {
+    "titolo": "Seveso",
+    "testo": [
+     "Era in Consiglio regionale quando la diossina dell’Icmesa colpì Seveso, il 10 luglio 1976. Ne fece un saggio, “Visto da Seveso”, e un romanzo raccontato dai ragazzi, “Una lepre con la faccia di bambina”."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu eletta nel 1987 e lavorò nella Commissione Agricoltura. Firmò le proposte da cui nacquero la legge sulle aree protette e quella sulle azioni positive per le donne nel lavoro. Era anche nel comitato scientifico di Legambiente.",
+     "Le sue carte sono alla Fondazione Micheletti di Brescia. Dal 2007 il suo nome è nel Famedio di Milano."
+    ]
+   }
+  ]
  },
  {
   "id": "cordati",
@@ -26362,17 +26510,47 @@
    "Consigliera comunale"
   ],
   "sintesi": "Nel 1984 fu la prima sindaca di Sesto San Giovanni.",
-  "biografia": "Si era iscritta ragazza alla Federazione giovanile comunista e nel 1970 era già consigliera comunale. Da sindaca affrontò la crisi delle grandi fabbriche e la perdita di migliaia di posti di lavoro. In Regione fu vicepresidente del Consiglio e si batté per la sanità di territorio. Poi vennero le due legislature al Senato. Propose leggi per le persone sordocieche e per la cura di chi ha avuto la poliomielite. La prima fu approvata nel maggio del 2010.",
+  "biografia": "Arrivò a Sesto da Reggiolo, con una famiglia antifascista emigrata dall’Emilia. Era perito chimico e lavorò per più di vent’anni all’“Unità” di Milano.",
   "fonti": [
    "senato-22711",
    "xv-bassoli1",
    "xv-bassoli2",
    "ddl-30751",
    "ddl-31624",
-   "ddl-34203"
+   "ddl-34203",
+   "ig-bassoli",
+   "vn-bassoli"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In municipio",
+    "testo": [
+     "Si era iscritta ragazza alla Federazione giovanile comunista. Nel 1970 era già consigliera comunale, fra le più giovani della città, poi fu assessora all’Istruzione. Passò anche dalla Provincia di Milano."
+    ]
+   },
+   {
+    "titolo": "Le fabbriche",
+    "testo": [
+     "Da sindaca affrontò la prima crisi delle grandi fabbriche e la perdita di migliaia di posti di lavoro. Restò in carica fino al 1994."
+    ]
+   },
+   {
+    "titolo": "La Regione e il Senato",
+    "testo": [
+     "Fu consigliera regionale dal 1995 al 2005 e vicepresidente del Consiglio. Si batté per la sanità di territorio.",
+     "Al Senato propose leggi per le persone sordocieche e per la cura di chi ha avuto la poliomielite. La prima fu approvata nel maggio del 2010."
+    ]
+   },
+   {
+    "titolo": "Le aree Falck",
+    "testo": [
+     "Fu tra le prime a volere la Città della Salute e della Ricerca sui terreni delle ex acciaierie. Finito il Senato, continuò a lavorarci come volontaria e ne guidò il comitato scientifico."
+    ]
+   }
+  ],
+  "nota": "MilanoToday la dice sindaca dal 1984, il Consiglio regionale della Lombardia dal 1985."
  },
  {
   "id": "binetti",
