@@ -26569,11 +26569,42 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22980",
-   "xv-incostante1"
+   "xv-incostante1",
+   "l-215-12",
+   "ddl-27373",
+   "ddl-29151",
+   "ddl-32693",
+   "ddl-36468",
+   "ddl-33274",
+   "ddl-33341",
+   "ddl-36209",
+   "ddl-32469"
   ],
   "camera": "https://storia.camera.it/deputato/maria-fortuna-incostante-19520710",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro la violenza",
+    "testo": [
+     "Nel dicembre del 2006 presentò alla Camera norme contro la violenza sessuale. L’anno dopo ne fu staccata la parte sulle molestie assillanti, lo stalking, che fece un percorso a sé.",
+     "Al Senato propose case protette per chi subisce violenza e regole sul risarcimento delle vittime."
+    ]
+   },
+   {
+    "titolo": "Le donne nelle assemblee",
+    "testo": [
+     "Un suo disegno di legge del 2011 sulla presenza delle donne nei consigli locali e regionali fu assorbito, nell’ottobre del 2012, nel testo diventato legge il mese dopo."
+    ]
+   },
+   {
+    "titolo": "I diritti",
+    "testo": [
+     "Il suo testo per riconoscere la lingua dei segni, unito ad altri, fu approvato dal Senato nel marzo del 2011. Nel 2009 propose un Garante nazionale per le persone detenute.",
+     "Nel 2010 presentò una riforma del servizio civile. Voleva anche dare il voto a sedici anni."
+    ]
+   }
+  ]
  },
  {
   "id": "lagana",
@@ -26808,11 +26839,40 @@
   "fonti": [
    "xv-nicchi1",
    "xv-nicchi2",
-   "cam-atti-nicchi"
+   "cam-atti-nicchi",
+   "lg-2007-188",
+   "lg-2016-166",
+   "ddl-40336",
+   "ddl-40337",
+   "ddl-43730",
+   "ddl-47360",
+   "ddl-29295"
   ],
   "camera": "https://storia.camera.it/deputato/marisa-nicchi-19540913",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge sulle dimissioni",
+    "testo": [
+     "La sua legge è dell’ottobre 2007. Fissava le modalità per lasciare un lavoro con le dimissioni volontarie."
+    ]
+   },
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Nel 2013 propose un registro e una giornata nazionale per l’endometriosi. Chiese di riconoscere come malattia cronica la sindrome che può seguire la poliomielite, e scritte più chiare sui farmaci che contengono glutine o lattosio.",
+     "Una sua proposta contro gli sprechi di cibo e di farmaci, unita ad altre, diventò legge nel 2016."
+    ]
+   },
+   {
+    "titolo": "I diritti e le età",
+    "testo": [
+     "Nel 2014 la Camera approvò un testo sul cognome da dare ai figli, che riuniva anche il suo. Nel 2016 presentò norme per far partecipare le persone anziane ad attività utili a tutti.",
+     "Nel 2007 aveva proposto misure per proteggere i ragazzi che fanno sport."
+    ]
+   }
+  ]
  },
  {
   "id": "bafile",
@@ -27542,10 +27602,36 @@
    "senato-22704",
    "xv-allegrini1",
    "ddl-25366",
-   "ddl-25872"
+   "ddl-25872",
+   "ddl-29367",
+   "ddl-28354",
+   "ddl-29274",
+   "ddl-36717",
+   "ddl-28559",
+   "ddl-39039"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il Viterbese",
+    "testo": [
+     "Due volte propose lavori per consolidare la rupe di Civita di Bagnoregio. Chiese anche una sezione della corte d’appello a Viterbo."
+    ]
+   },
+   {
+    "titolo": "Le professioni e le imprese",
+    "testo": [
+     "Presentò norme per chi conserva i beni culturali e per chi pratica lo shiatsu. Nel 2011 propose tempi certi per pagare i prodotti agricoli e alimentari."
+    ]
+   },
+   {
+    "titolo": "I minori e la famiglia",
+    "testo": [
+     "In entrambe le legislature chiese norme contro la pedofilia e a tutela dei bambini nei processi. Nel 2012 presentò la ratifica della Convenzione europea contro la violenza sulle donne."
+    ]
+   }
+  ]
  },
  {
   "id": "amati",
@@ -27914,10 +28000,35 @@
   "fonti": [
    "senato-22725",
    "xv-carloni2",
-   "iter-c3391"
+   "iter-c3391",
+   "l-62",
+   "lg-2010-108",
+   "ddl-27607",
+   "ddl-32590",
+   "ddl-31687",
+   "ddl-28748",
+   "ddl-31692",
+   "ddl-35883",
+   "ddl-46654"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne",
+    "testo": [
+     "Nel 2007 propose una commissione parlamentare per le pari opportunità e norme per sostenere le attività culturali promosse dalle donne.",
+     "Un suo testo sulle madri in carcere con i figli fu assorbito nel marzo del 2011 in quello diventato legge il mese dopo. Lo stesso era successo l’anno prima con la ratifica della Convenzione europea contro la tratta di esseri umani."
+    ]
+   },
+   {
+    "titolo": "La cultura e le città",
+    "testo": [
+     "In tre legislature chiese una rete dei musei nazionali di scienza e tecnica. Presentò norme per proteggere le città storiche e, nel 2008, per insegnare l’educazione ambientale a scuola.",
+     "Nel 2010 propose pene contro il grave sfruttamento del lavoro. Un suo testo sulla trasparenza dei partiti fu unito ad altri e approvato dalla Camera nel giugno del 2016."
+    ]
+   }
+  ]
  },
  {
   "id": "emprin",
@@ -29087,11 +29198,40 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25449",
-   "xvi-munerato"
+   "xvi-munerato",
+   "ddl-41223",
+   "ddl-41225",
+   "ddl-45438",
+   "ddl-46792",
+   "ddl-41226",
+   "ddl-46815",
+   "ddl-47816",
+   "ddl-42046"
   ],
   "camera": "https://storia.camera.it/deputato/emanuela-munerato-19660106",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Appena arrivata al Senato presentò dieci disegni di legge in un giorno, il 5 giugno 2013. Molti riguardavano i contratti precari, le madri lavoratrici e chi cerca un impiego dopo i quaranta o i cinquant’anni.",
+     "Nel 2015 chiese di prorogare “opzione donna”, che permetteva alle lavoratrici di andare prima in pensione."
+    ]
+   },
+   {
+    "titolo": "Il suo territorio",
+    "testo": [
+     "Nel 2016 propose una zona franca per il Polesine. Ne aveva chiesta una anche per i comuni colpiti dal terremoto del maggio 2012."
+    ]
+   },
+   {
+    "titolo": "Gli altri testi",
+    "testo": [
+     "Presentò norme sulle telecamere negli asili, sulle truffe agli anziani e sul mal di testa cronico come malattia sociale. Nel dicembre del 2017 firmò un testo a favore degli animali."
+    ]
+   }
+  ]
  },
  {
   "id": "rivolta",
@@ -29952,11 +30092,43 @@
   "fonti": [
    "ddl-37132",
    "ddl-36553",
-   "ddl-31835"
+   "ddl-31835",
+   "ps-miotto",
+   "po-miotto",
+   "lg-2012-167",
+   "lg-2016-112",
+   "lg-2017-24",
+   "ddl-44172",
+   "ddl-42827",
+   "ddl-40766",
+   "ddl-41829",
+   "ddl-41601"
   ],
   "camera": "https://storia.camera.it/deputato/anna-margherita-miotto-19480116",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre leggi",
+    "testo": [
+     "Il testo sui trapianti fra persone viventi, nato anche dalla sua proposta, è legge dal settembre del 2012.",
+     "Un’altra sua proposta confluì nella legge del giugno 2016 per le persone con grave disabilità che restano senza l’aiuto della famiglia. Quella sulla responsabilità di medici e infermieri entrò nella legge del marzo 2017."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2013 chiese più diritti per le persone con epilessia e un nuovo ordinamento per gli assistenti sociali.",
+     "Un testo sugli indennizzi per i danni del talidomide, unito ad altri, fu approvato dalla Camera nel luglio del 2015."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Dal 2010 al 2013 guidò i deputati del suo gruppo nella commissione Affari sociali."
+    ]
+   }
+  ]
  },
  {
   "id": "gnecchi",
@@ -30524,11 +30696,37 @@
   "fonti": [
    "coscioni-farina",
    "ddl-31737",
-   "ddl-31672"
+   "ddl-31672",
+   "ps-farina-coscioni",
+   "po-farina-coscioni",
+   "lg-2010-38",
+   "lg-2012-177",
+   "ddl-35434",
+   "ddl-31736",
+   "ddl-35677",
+   "ddl-34707",
+   "ddl-31734",
+   "ddl-37997"
   ],
   "camera": "https://storia.camera.it/deputato/maria-antonietta-farina-19691205",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Il testo sulle cure palliative diventò legge nel marzo del 2010. Un’altra sua proposta, sulla sicurezza di chi disinnesca gli ordigni bellici, confluì in una legge dell’ottobre 2012.",
+     "Nel 2008 chiese di ratificare la Convenzione dell’Onu sui diritti delle persone con disabilità: il testo fu assorbito nel febbraio seguente."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2010 presentò norme contro l’obesità grave e per togliere le barriere architettoniche. Voleva congedi più lunghi per chi vive con un familiare gravemente disabile.",
+     "Propose un fondo per aiutare chi adotta un bambino all’estero e regole per risparmiare acqua nelle case. Nel 2012 chiese una giornata per la libertà della ricerca scientifica."
+    ]
+   }
+  ]
  },
  {
   "id": "de-camillis",
@@ -32029,11 +32227,34 @@
    "ddl-4426",
    "ddl-12527",
    "ddl-6186",
-   "atti-santandrea"
+   "atti-santandrea",
+   "ddl-13301",
+   "ddl-11746",
+   "ddl-11749",
+   "ddl-13298",
+   "ddl-11864",
+   "ddl-11753",
+   "ddl-4585"
   ],
   "camera": "https://storia.camera.it/deputato/daniela-santandrea-19580407",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Romagna",
+    "testo": [
+     "Dopo quelle per Ravenna e Bologna, nel maggio del 1999 presentò proposte uguali per le altre province emiliane e romagnole. Nel marzo del 2001 chiese di istituire la Regione Romagna.",
+     "Nel 2000 propose di tutelare le parlate romagnole e quelle emiliane, con le loro varianti locali. Un altro testo riguardava la nascita di un’università a Ravenna."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel marzo del 2000 presentò norme per valorizzare la ceramica artistica e tradizionale. Un testo dello stesso mese riguardava la prevenzione e la cura dell’osteoporosi.",
+     "Chiese anche di recuperare la località di Oriolo, nel 1997, e di indicare sempre la provenienza delle pellicce in vendita."
+    ]
+   }
+  ]
  },
  {
   "id": "gambato",
@@ -35985,10 +36206,34 @@
    "norm-133-2020",
    "ddl-50297",
    "ddl-44900",
-   "ddl-51008"
+   "ddl-51008",
+   "ddl-54198",
+   "ddl-51829",
+   "ddl-50173",
+   "ddl-55102",
+   "ddl-54989",
+   "ddl-51827",
+   "ddl-41434",
+   "ddl-54305"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il patrimonio",
+    "testo": [
+     "Dal 2018 chiese più volte norme per i centri storici. Un altro testo, del 2019, voleva trovare fondi per recuperare i beni culturali.",
+     "Si occupò anche delle fondazioni liriche e della danza italiana. Nel 2018 propose di rendere libero l’accesso all’informazione scientifica."
+    ]
+   },
+   {
+    "titolo": "La scuola e i diritti",
+    "testo": [
+     "Nel 2022 presentò un testo sui patti educativi di comunità, contro l’abbandono scolastico. Nel 2019 chiese di riconoscere la figura dell’interprete della lingua dei segni.",
+     "Nel 2013 aveva proposto un’inchiesta parlamentare sul commercio illecito delle armi. Nel 2021 chiese un’Autorità garante dei diritti umani."
+    ]
+   }
+  ]
  },
  {
   "id": "paglini",
@@ -39335,7 +39580,7 @@
    "Consigliera comunale"
   ],
   "sintesi": "Biologa, ha presentato molte proposte sulla salute.",
-  "biografia": "Dal 2013 al 2018 fu consigliera comunale a Orbassano, vicino a Torino. In Senato ha firmato per prima oltre venti disegni di legge, in gran parte sulla sanità: l’assistenza psicologica ai malati di tumore, le cure a casa per chi non è autosufficiente, i diritti delle persone con epilessia e con fibromialgia. Con una proposta costituzionale chiese che la tutela della salute fosse di competenza esclusiva dello Stato.",
+  "biografia": "Dal 2013 al 2018 fu consigliera comunale a Orbassano, vicino a Torino. In Senato ha firmato per prima oltre venti disegni di legge, in gran parte sulla sanità. Riguardano l’assistenza psicologica ai malati di tumore, le cure a casa per chi non è autosufficiente, i diritti delle persone con epilessia e con fibromialgia. Con una proposta costituzionale chiese che la tutela della salute fosse di competenza esclusiva dello Stato.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-32691",
@@ -39345,10 +39590,39 @@
    "ddl-53425",
    "ddl-55300",
    "ddl-56789",
-   "ddl-55292"
+   "ddl-55292",
+   "ddl-54922",
+   "ddl-56508",
+   "ddl-58201",
+   "ddl-56507",
+   "ddl-55289",
+   "ddl-56121",
+   "ddl-57040",
+   "ddl-60632"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le giornate",
+    "testo": [
+     "Ha proposto più giornate nazionali: per l’uso precoce del defibrillatore, per la donazione del midollo osseo, per l’affidamento familiare e per la morte dei bambini intorno alla nascita."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e la scuola",
+    "testo": [
+     "Nel 2022 chiese di considerare usurante il lavoro di chi costruisce elettrodotti. Altri testi riguardano le pensioni dei ferrovieri e le guardie giurate.",
+     "Nel maggio del 2023 ha proposto un servizio di aiuto psicologico nelle scuole e nelle università."
+    ]
+   },
+   {
+    "titolo": "Gli alloggi per tutti",
+    "testo": [
+     "Nel novembre del 2026 ha presentato un testo sui siti che affittano case e alberghi ai turisti. Chiede che dicano con chiarezza se gli alloggi sono accessibili."
+    ]
+   }
+  ]
  },
  {
   "id": "riccardi",
@@ -39672,10 +39946,41 @@
    "opo-castellone",
    "ddl-50920",
    "ddl-52766",
-   "ddl-55285"
+   "ddl-55285",
+   "lg-2019-29",
+   "lg-2023-193",
+   "ddl-51684",
+   "ddl-55712",
+   "ddl-55310",
+   "ddl-57135",
+   "ddl-59518",
+   "ddl-55330",
+   "ddl-55309"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La ricerca e i medici",
+    "testo": [
+     "Ha proposto di cambiare le norme sui dottorati di ricerca, sulla formazione degli specialisti e sulla scelta dei dirigenti della sanità.",
+     "Un testo del 2022 riguarda il modo in cui università ed enti pubblici assumono chi fa ricerca."
+    ]
+   },
+   {
+    "titolo": "Le cure",
+    "testo": [
+     "Un suo disegno di legge sul diritto all’oblio per chi ha superato un tumore fu assorbito nel dicembre del 2023 in quello diventato legge.",
+     "Nel maggio del 2023 ha presentato un testo sulla diagnosi precoce dell’autismo. Nel settembre del 2025 ha chiesto centri dedicati ai tumori dell’ovaio."
+    ]
+   },
+   {
+    "titolo": "Il voto e il lavoro",
+    "testo": [
+     "Nel 2022 presentò norme sul salario minimo, sul conflitto di interessi e sull’astensione involontaria, quella di chi non riesce ad andare al seggio."
+    ]
+   }
+  ]
  },
  {
   "id": "drago",
@@ -42417,10 +42722,38 @@
   "fonti": [
    "cam-19-cavandoli",
    "cam-18-cavandoli",
-   "opo-cavandoli"
+   "opo-cavandoli",
+   "ddl-55614",
+   "ddl-59187",
+   "ddl-55961",
+   "ddl-55599",
+   "ddl-53856",
+   "ddl-57596",
+   "ddl-58222"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Parma e la cultura",
+    "testo": [
+     "Nel 2022 propose di dichiarare monumento nazionale il Teatro Regio di Parma. Tre anni dopo ha chiesto più fondi per il Festival Verdi di Parma e Busseto.",
+     "Altri testi riguardano le scuole di musica e l’industria della ceramica."
+    ]
+   },
+   {
+    "titolo": "I ragazzi",
+    "testo": [
+     "Ha presentato norme per proteggere i minori su internet e un fondo per rinfrescare le aule. Nel 2023 ha proposto di insegnare il primo soccorso a scuola."
+    ]
+   },
+   {
+    "titolo": "La memoria",
+    "testo": [
+     "La sua proposta di una giornata per gli italiani deportati e internati nei campi nazisti fu assorbita nel settembre del 2024 in un altro testo."
+    ]
+   }
+  ]
  },
  {
   "id": "ciaburro",
