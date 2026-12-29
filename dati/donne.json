@@ -12453,7 +12453,7 @@
    "Senatrice"
   ],
   "sintesi": "Al Senato fu eletta per cinque legislature di seguito.",
-  "biografia": "Insegnava all’Università del Salento. I suoi studi riguardano l’umanesimo, il rapporto fra politica e morale, le donne e la famiglia nella filosofia moderna. Fece politica nel Partito socialista. Nel febbraio del 1988 presentò un testo per dare regole alle coppie che vivevano insieme senza sposarsi. Nel 1991 propose un assegno di maternità di trecentomila lire al mese, fino ai tre anni del bambino. All’inizio della legislatura del 1994 depositò testi sulla violenza sessuale e sulla scelta del cognome di famiglia. Nel 1996 tornò a chiedere un assegno di maternità, i congedi per i genitori e norme per l’impresa familiare. Fu prima firmataria anche di una proposta sull’adozione e l’affido: unita ad altre, diventò legge nel marzo del 2001. Lasciò il Senato nel 2006. Ha ricevuto il premio Donna Mediterranea.",
+  "biografia": "Insegnava all’Università del Salento. I suoi studi riguardano l’umanesimo, il rapporto fra politica e morale, le donne e la famiglia nella filosofia moderna. Fece politica nel Partito socialista. Ha ricevuto il premio Donna Mediterranea.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-1435",
@@ -12465,10 +12465,36 @@
    "sen10-2733",
    "sen12-60",
    "sen12-53",
-   "sen10-861"
+   "sen10-861",
+   "ddl-6820",
+   "ddl-8547",
+   "ddl-13283",
+   "ddl-8020"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La famiglia e le donne",
+    "testo": [
+     "Nel febbraio del 1988 presentò un testo per dare regole alle coppie che vivevano insieme senza sposarsi. Nel 1991 propose un assegno di maternità di trecentomila lire al mese, fino ai tre anni del bambino.",
+     "All’inizio della legislatura del 1994 depositò testi sulla violenza sessuale e sulla scelta del cognome di famiglia. Nel 1996 tornò a chiedere un assegno di maternità, i congedi per i genitori e norme per l’impresa familiare."
+    ]
+   },
+   {
+    "titolo": "Le leggi sull’adozione",
+    "testo": [
+     "Fu prima firmataria della proposta sull’adozione e l’affido da cui vennero due leggi. La prima, del dicembre 1998, ratificò la Convenzione dell’Aja sulle adozioni internazionali. La seconda arrivò nel marzo del 2001.",
+     "Una sua proposta sul registro dei donatori di midollo osseo, unita ad altre, diventò legge nello stesso mese."
+    ]
+   },
+   {
+    "titolo": "Il barocco di Lecce",
+    "testo": [
+     "Più volte chiese fondi per restaurare il barocco di Lecce e della provincia. Il Senato approvò un testo unificato nel febbraio del 2001, a fine legislatura. Nel 1996 aveva proposto anche una Soprintendenza con sede a Lecce."
+    ]
+   }
+  ]
  },
  {
   "id": "muscardini",
@@ -24217,11 +24243,30 @@
    "ddl-20469",
    "ddl-18593",
    "pl-bertolini-2009-162",
-   "pl-bertolini-2010-38"
+   "pl-bertolini-2010-38",
+   "ps-bertolini",
+   "ddl-26037",
+   "ddl-33299",
+   "ddl-31643"
   ],
   "camera": "https://storia.camera.it/deputato/isabella-bertolini-19630721",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’Emilia e la memoria",
+    "testo": [
+     "Propose di celebrare i cento anni dalla nascita di Giovannino Guareschi e, nel 2009, i cento anni dal Nobel a Guglielmo Marconi."
+    ]
+   },
+   {
+    "titolo": "La salute e i diritti",
+    "testo": [
+     "Chiese che le confezioni segnalassero i farmaci pericolosi per chi guida e che scendesse l’Iva sui prodotti per la prima infanzia. Fra il 2006 e il 2008 presentò due proposte sulle pari opportunità nelle cariche elettive.",
+     "Il suo testo contro le molestie persistenti, lo stalking, fu assorbito in quello votato dalla Camera nel gennaio del 2009."
+    ]
+   }
+  ]
  },
  {
   "id": "zanotti",
@@ -24836,10 +24881,29 @@
    "ddl-20863",
    "ddl-18235",
    "ddl-19488",
-   "ddl-35537"
+   "ddl-35537",
+   "ddl-21120",
+   "ddl-23087",
+   "ddl-37049",
+   "ddl-37050"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cultura",
+    "testo": [
+     "Nel 2004 propose di trasformare la Galleria del costume di Palazzo Pitti, a Firenze, in un museo della moda. Chiese poi un museo nazionale degli studi dell’universo e un fondo per la lingua italiana."
+    ]
+   },
+   {
+    "titolo": "I bambini e le donne",
+    "testo": [
+     "Nel 2005 presentò un testo sul diritto dei più piccoli all’educazione, dalla nascita fino a sei anni. Per tre volte propose di valutare gli effetti di ogni legge sulle donne e sugli uomini.",
+     "Nel 2011 chiese un congedo di paternità obbligatorio."
+    ]
+   }
+  ]
  },
  {
   "id": "levi-montalcini",
@@ -24922,10 +24986,29 @@
   "fonti": [
    "senato-17541",
    "blitz-baio",
-   "qs-baio"
+   "qs-baio",
+   "ddl-13791",
+   "ddl-28987",
+   "ddl-25363",
+   "ddl-29910"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Brianza",
+    "testo": [
+     "Il suo primo disegno di legge, nel giugno del 2001, chiedeva la provincia di Monza e della Brianza. Fu assorbito nel testo approvato nel maggio del 2004."
+    ]
+   },
+   {
+    "titolo": "La salute e la famiglia",
+    "testo": [
+     "Propose esami obbligatori alla nascita per scoprire presto le malattie metaboliche ereditarie. Chiese più sostegno alla ricerca sulle malattie rare e congedi rafforzati per i genitori dei bambini nati prematuri.",
+     "Il suo testo sulle cure palliative fu assorbito nel gennaio del 2010 in quello approvato dal Senato. Altri riguardavano le persone non autosufficienti e la dipendenza dal gioco d’azzardo."
+    ]
+   }
+  ]
  },
  {
   "id": "bianconi",
@@ -25736,11 +25819,37 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22910",
-   "xv-cosenza1"
+   "xv-cosenza1",
+   "ps-cosenza",
+   "lg-2013-10",
+   "l-112",
+   "ddl-33598",
+   "ddl-58420"
   ],
   "camera": "https://storia.camera.it/deputato/giulia-cosenza-19680125",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il verde e il mare",
+    "testo": [
+     "Una sua proposta del 2010 per far crescere gli spazi verdi nelle città fu unita ad altri testi e diventò la legge 10 del 2013.",
+     "Per la Campania chiese di salvare i limoneti di Procida e di valorizzare i Campi Flegrei. Presentò norme sul vuoto a rendere e contro la dispersione dei mozziconi di sigaretta."
+    ]
+   },
+   {
+    "titolo": "I bambini",
+    "testo": [
+     "Fin dal 2007 propose un Garante per l’infanzia e l’adolescenza. Il suo testo del 2009 fu assorbito in quello da cui nacque l’Autorità garante, nel luglio del 2011."
+    ]
+   },
+   {
+    "titolo": "Il ritorno in Senato",
+    "testo": [
+     "Nel 2024 presentò disegni di legge per le librerie storiche, per le imprese familiari del turismo e per un museo campano del vino. Un altro prevede un premio per i giovani maestri artigiani."
+    ]
+   }
+  ]
  },
  {
   "id": "castiello",
@@ -28330,16 +28439,37 @@
    "Deputata"
   ],
   "sintesi": "Magistrata, presiedette la commissione Giustizia della Camera per un’intera legislatura.",
-  "biografia": "Fu sostituta procuratrice a Viterbo fino al 1999, poi lavorò al Consiglio superiore della magistratura, di cui diventò segretaria generale nel novembre 2004. A Montecitorio guidò il suo gruppo in commissione Giustizia, e dal 2013 al 2018 la commissione stessa. Propose norme contro la corruzione nella pubblica amministrazione e sulle carceri per i minorenni. In dieci anni prese la parola 1.471 volte.",
+  "biografia": "Fu sostituta procuratrice a Viterbo fino al 1999, poi lavorò al Consiglio superiore della magistratura, di cui diventò segretaria generale nel novembre 2004. A Montecitorio guidò il suo gruppo in commissione Giustizia, e dal 2013 al 2018 la commissione stessa. In dieci anni prese la parola 1.471 volte.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "xvi-ferranti",
    "ddl-36068",
-   "ddl-36164"
+   "ddl-36164",
+   "ps-ferranti",
+   "l-62",
+   "ddl-43806",
+   "ddl-45073",
+   "ddl-48084"
   ],
   "camera": "https://storia.camera.it/deputato/donatella-ferranti-19570603",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Una sua proposta sulle madri detenute con i figli piccoli, unita ad altre, diventò la legge 62 del 2011.",
+     "Fu poi prima firmataria di altre due leggi. Quella del 2014 introdusse la messa alla prova per gli adulti: il processo si sospende e l’imputato svolge un programma. Quella del 2015 cambiò le regole della custodia cautelare."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Propose norme contro la corruzione, sulle carceri per i minorenni e per proteggere chi segnala illeciti sul lavoro. Nel 2011 chiese di istituire l’ufficio per il processo.",
+     "Nel 2017 presentò un testo per l’equilibrio fra donne e uomini nel Consiglio superiore della magistratura."
+    ]
+   }
+  ]
  },
  {
   "id": "mattesini",
@@ -28725,16 +28855,43 @@
    "Senatrice"
   ],
   "sintesi": "Viveva a Berlino e per tre legislature ha rappresentato chi è emigrato in Europa.",
-  "biografia": "Nata nel Modenese, laureata in scienze politiche, in Germania aveva un incarico dirigenziale. Alla Camera presentò o firmò 319 proposte di legge e 792 fra interrogazioni e altri atti. Una proponeva un osservatorio sulle donne italiane all’estero, un’altra incentivi per far assumere i ricercatori che lavorano fuori dall’Italia. Fu segretaria della Giunta per le autorizzazioni dal 2014 al 2018, poi passò al Senato. Nel settembre 2019 entrò nel nuovo gruppo di Italia viva e ne fu vicepresidente fino al 2022. Nel 2020 presiedette per cinque mesi la commissione Difesa, poi passò alla vicepresidenza della commissione Esteri.",
+  "biografia": "Nata nel Modenese, laureata in scienze politiche, in Germania aveva un incarico dirigenziale. Alla Camera presentò o firmò 319 proposte di legge e 792 fra interrogazioni e altri atti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25498",
    "ddl-32003",
-   "ddl-33493"
+   "ddl-33493",
+   "ps-garavini",
+   "ddl-41324",
+   "ddl-41321",
+   "ddl-49844",
+   "ddl-52938"
   ],
   "camera": "https://storia.camera.it/deputato/laura-garavini-19660723",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro le mafie",
+    "testo": [
+     "Fu prima firmataria della legge che nel luglio del 2013 istituì la Commissione parlamentare antimafia di quella legislatura. Un suo testo sulle aziende sequestrate e confiscate voleva salvare i posti di lavoro."
+    ]
+   },
+   {
+    "titolo": "Gli italiani nel mondo",
+    "testo": [
+     "Propose un osservatorio sulle donne italiane all’estero e incentivi per far assumere i ricercatori che lavorano fuori dall’Italia. Nel 2018 chiese che le donne che avevano perso la cittadinanza sposando uno straniero potessero riaverla.",
+     "Presentò anche norme per far conoscere la storia dell’emigrazione italiana."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Fu segretaria della Giunta per le autorizzazioni dal 2014 al 2018, poi passò al Senato. Nel settembre 2019 entrò nel nuovo gruppo di Italia viva e ne fu vicepresidente fino al 2022.",
+     "Nel 2020 presiedette per cinque mesi la commissione Difesa, poi passò alla vicepresidenza della commissione Esteri. In quegli anni propose sostegni per gli orti urbani e per il riciclo dei telefoni cellulari."
+    ]
+   }
+  ]
  },
  {
   "id": "molteni",
@@ -30653,7 +30810,7 @@
    "Senatrice"
   ],
   "sintesi": "Senatrice di Viareggio, chiese un’inchiesta sul disastro ferroviario del 2009.",
-  "biografia": "Dirigente dell’Inps, guidava a Viareggio l’Auser, l’associazione di volontariato degli anziani. Il 29 giugno 2009 un treno carico di gas deragliò nella stazione della sua città. Pochi mesi dopo propose una commissione parlamentare d’inchiesta. Nel 2012 diventò legge una sua proposta per i familiari delle vittime e i superstiti. Nel 2015 prese la parola sulla lettera dei familiari al presidente Mattarella. Al Senato fu segretaria della commissione Sanità. Presentò anche un testo per un garante degli animali.",
+  "biografia": "Dirigente dell’Inps, guidava a Viareggio l’Auser, l’associazione di volontariato degli anziani. Il 29 giugno 2009 un treno carico di gas deragliò nella stazione della sua città. Pochi mesi dopo propose una commissione parlamentare d’inchiesta. Nel 2012 diventò legge una sua proposta per i familiari delle vittime e i superstiti. Nel 2015 prese la parola sulla lettera dei familiari al presidente Mattarella. Al Senato fu segretaria della commissione Sanità.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25229",
@@ -30661,10 +30818,28 @@
    "versilia-granaiola",
    "ddl-34575",
    "ddl-38579",
-   "ddl-38407"
+   "ddl-38407",
+   "ddl-38289",
+   "ddl-39211",
+   "ddl-39488",
+   "ddl-42037"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Viareggio e il turismo",
+    "testo": [
+     "Nel 2012 propose norme per il Festival pucciniano e per il Carnevale di Viareggio. Si occupò spesso di turismo: chiese un’accademia nazionale per formare chi ci lavora e aiuti per far andare in vacanza le persone con meno mezzi."
+    ]
+   },
+   {
+    "titolo": "La salute e gli animali",
+    "testo": [
+     "Presentò testi sulla salute mentale, sulle malattie rare e per permettere alle persone con disabilità gravissime di restare a casa. Voleva anche un garante degli animali e, nel 2015, il riconoscimento dei conigli domestici come animali d’affezione."
+    ]
+   }
+  ]
  },
  {
   "id": "fioroni",
@@ -32143,17 +32318,37 @@
    "Assessora"
   ],
   "sintesi": "Avvocata, dal febbraio 2019 ha presieduto la commissione d’inchiesta sul femminicidio.",
-  "biografia": "Cominciò nell’Unione degli studenti, che coordinò a Napoli. Entrò in consiglio comunale nel 1997 e vi restò fino al 2006. Poi fu assessora al Turismo, agli Spettacoli e alle Pari opportunità, fino al 2010. Alla Camera guidò il comitato per le pari opportunità. Nel 2016 si candidò a sindaca di Napoli e tornò in consiglio comunale, dove rimase due anni. Al Senato, nella legislatura cominciata nel 2018, fu vicepresidente del gruppo del Pd e fu scelta per presiedere la commissione sul femminicidio e sulla violenza di genere. Una sua proposta perché lo Stato raccolga i dati sulla violenza contro le donne diventò legge nel maggio del 2022.",
+  "biografia": "Cominciò nell’Unione degli studenti, che coordinò a Napoli. Entrò in consiglio comunale nel 1997 e vi restò fino al 2006. Poi fu assessora al Turismo, agli Spettacoli e alle Pari opportunità, fino al 2010. Alla Camera guidò il comitato per le pari opportunità. Nel 2016 si candidò a sindaca di Napoli e tornò in consiglio comunale, dove rimase due anni. Al Senato, nella legislatura cominciata nel 2018, fu vicepresidente del gruppo del Pd e fu scelta per presiedere la commissione sul femminicidio e sulla violenza di genere.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29604",
    "int-valente",
    "min-2016",
-   "ddl-53554"
+   "ddl-53554",
+   "ddl-56498",
+   "ddl-52499",
+   "ddl-51261",
+   "ddl-47981"
   ],
   "camera": "https://storia.camera.it/deputato/valeria-valente-19760916",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le due leggi",
+    "testo": [
+     "Una sua proposta perché lo Stato raccolga i dati sulla violenza contro le donne diventò legge nel maggio del 2022.",
+     "Nella legislatura successiva fu prima firmataria anche della legge del febbraio 2023 che istituì la nuova commissione d’inchiesta sul femminicidio."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e le città",
+    "testo": [
+     "Presentò testi contro le molestie nei luoghi di lavoro e per introdurre il reato di omicidio sul lavoro. Nel 2019 propose misure per prevenire i suicidi in carcere.",
+     "Già da deputata chiese che i cittadini eleggessero direttamente il sindaco della città metropolitana e che ci fossero regole per chi rappresenta interessi particolari davanti alle istituzioni."
+    ]
+   }
+  ]
  },
  {
   "id": "malpezzi",
@@ -34990,18 +35185,38 @@
    "Deputata"
   ],
   "sintesi": "Prima firmataria della legge sulla medaglia d’oro alla Brigata ebraica.",
-  "biografia": "Ha un dottorato in economia. Lavorò come economista in Mozambico e poi all’Ispi, un istituto di studi internazionali, dove si occupava di Africa. Alla Camera è sempre stata nella commissione Esteri, di cui è vicepresidente dal novembre 2022. Nel 2015 propose la medaglia d’oro per i cinquemila soldati della Brigata ebraica che avevano combattuto in Italia: la legge arrivò nel luglio 2017. Presentò anche un piano di cooperazione con i Paesi africani.",
+  "biografia": "Ha un dottorato in economia. Lavorò come economista in Mozambico e poi all’Ispi, un istituto di studi internazionali, dove si occupava di Africa. Alla Camera è sempre stata nella commissione Esteri, di cui è vicepresidente dal novembre 2022. Nel 2015 propose la medaglia d’oro per i cinquemila soldati della Brigata ebraica che avevano combattuto in Italia: la legge arrivò nel luglio 2017.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "eln-quartapelle",
    "cam-3187",
    "norm-114-2017",
    "moked-brigata",
-   "cam-quartapelle"
+   "cam-quartapelle",
+   "ps-quartapelle",
+   "ddl-50500",
+   "ddl-50046",
+   "ddl-54248"
   ],
   "camera": "https://storia.camera.it/deputato/lia-quartapelle-procopio-19820815",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I trattati",
+    "testo": [
+     "Il 6 agosto 2018 depositò in un solo giorno più di trenta proposte, quasi tutte per ratificare accordi internazionali. Riguardavano il mercurio, il traffico di organi umani, i diritti dei popoli indigeni e molto altro.",
+     "Quella sulla Convenzione di Faro, che tratta il valore del patrimonio culturale per la società, fu assorbita nel testo approvato nel settembre del 2020."
+    ]
+   },
+   {
+    "titolo": "Gli altri temi",
+    "testo": [
+     "Dal 2019 al 2021 presiedette il comitato della Camera sull’Agenda 2030 per lo sviluppo sostenibile. Presentò un piano di cooperazione con i Paesi africani e una proposta per dare all’Italia una commissione nazionale sui diritti umani.",
+     "Chiese anche nuove regole per i Comitati degli italiani all’estero e, nel 2022, una riforma del congedo di paternità."
+    ]
+   }
+  ]
  },
  {
   "id": "piccoli-nardelli",
@@ -36100,10 +36315,29 @@
    "ddl-50312",
    "ddl-50318",
    "ddl-48352",
-   "ddl-50446"
+   "ddl-50446",
+   "ddl-47824",
+   "ddl-48573",
+   "ddl-50701",
+   "ddl-53004"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La terra e il mare",
+    "testo": [
+     "Propose un attestato di qualità della terra, regole per riconoscere l’origine dei prodotti italiani e nuove sanzioni per chi pesca pesci troppo piccoli. Chiese di considerare usurante il lavoro dei pescatori."
+    ]
+   },
+   {
+    "titolo": "La scuola e i diritti",
+    "testo": [
+     "Nel 2018 presentò un testo per aprire la carriera militare a chi soffre di celiachia. L’anno dopo propose modifiche alla legge sul cyberbullismo e pari trattamento per i daltonici.",
+     "Nel 2020 chiese di promuovere lo studio del diritto nei licei."
+    ]
+   }
+  ]
  },
  {
   "id": "esposito-lucia",
@@ -40911,10 +41145,29 @@
   "fonti": [
    "cam-19-ascari",
    "cam-18-ascari",
-   "opo-ascari"
+   "opo-ascari",
+   "ddl-55821",
+   "ddl-56565",
+   "ddl-56023",
+   "ddl-56438"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La violenza sulle donne",
+    "testo": [
+     "Nel 2022 propose di inserire le donne che hanno subito violenza fra le categorie protette per il lavoro. L’anno dopo il suo testo per una commissione d’inchiesta sul femminicidio fu assorbito in quello approvato dalla Camera."
+    ]
+   },
+   {
+    "titolo": "La salute, il lavoro, il territorio",
+    "testo": [
+     "Nel 2023 chiese diagnosi più rapide e cure per l’endometriosi, e un’inchiesta parlamentare sui suicidi nelle forze di polizia. Un’altra proposta vuole fermare il consumo di suolo e riusare le aree già costruite.",
+     "Nella legislatura precedente era stata segretaria della Giunta delle elezioni."
+    ]
+   }
+  ]
  },
  {
   "id": "baldino",
