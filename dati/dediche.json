@@ -6647,5 +6647,20 @@
   "regione": "Toscana",
   "anno": "2025",
   "fonte": "nazione-carloni"
+ },
+ {
+  "donna": "siragusa",
+  "cosa": "Auditorium della scuola media Virgilio",
+  "comune": "Palermo",
+  "regione": "Sicilia",
+  "anno": "2014",
+  "fonte": "ls-siragusa"
+ },
+ {
+  "donna": "coscia",
+  "cosa": "Scuola dell’infanzia",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "fonte": "edu-coscia"
  }
 ]

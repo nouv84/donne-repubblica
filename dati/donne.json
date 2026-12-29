@@ -4677,9 +4677,10 @@
    "Senatrice"
   ],
   "sintesi": "Preside a Troia, laureata in Lettere e in Teologia, sedette alla Camera e al Senato.",
-  "biografia": "Laureata in Lettere e in Teologia, insegnò e poi diresse la scuola media della sua città, in provincia di Foggia. Alla Camera lavorò per tutta la legislatura nella Commissione Agricoltura e foreste. Tornò in Parlamento dieci anni dopo, al Senato, nella Commissione Industria, commercio e turismo. Fu commissaria dell’Opera nazionale maternità e infanzia e presiedette il consiglio di amministrazione dell’istituto agrario di Cerignola.",
+  "biografia": "Laureata in Lettere e in Teologia, insegnò e poi diresse la scuola media della sua città, in provincia di Foggia. Alla Camera lavorò per tutta la legislatura nella Commissione Agricoltura e foreste. Nel gennaio del 1953 propose che lo Stato pagasse a Troia un monumento ad Antonio Salandra, presidente del Consiglio nel 1915. Tornò in Parlamento dieci anni dopo, al Senato, nella Commissione Industria, commercio e turismo. Fu commissaria dell’Opera nazionale maternità e infanzia e presiedette il consiglio di amministrazione dell’istituto agrario di Cerignola.",
   "fonti": [
-   "ee-giuntoli-grazia"
+   "ee-giuntoli-grazia",
+   "ps-giuntoli"
   ],
   "camera": "https://storia.camera.it/deputato/grazia-giuntoli-19060701",
   "raccolta": "parlamento",
@@ -7605,14 +7606,30 @@
    "Consigliera regionale"
   ],
   "sintesi": "Architetta e urbanista, lavorò per Napoli da tecnica e da politica.",
-  "biografia": "Era funzionaria del Genio civile quando le donne architetto erano poche. Presiedette l’Ordine degli architetti della Campania e del Molise. Fu deputata per due legislature e, dal 1990 al 1995, consigliera regionale; guidò anche l’assessorato regionale all’Urbanistica. Nel 2005 creò la fondazione dedicata al marito, l’architetto Ezio De Felice, nel teatro di Palazzo Donn’Anna a Posillipo. La diresse fino alla morte.",
+  "biografia": "Era funzionaria del Genio civile quando le donne architetto erano poche. Presiedette l’Ordine degli architetti della Campania e del Molise.",
   "fonti": [
    "fdf-sbriziolo",
-   "campania-sbriziolo"
+   "campania-sbriziolo",
+   "ps-sbriziolo"
   ],
   "camera": "https://storia.camera.it/deputato/eirene-sbriziolo-19240215",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dal Parlamento alla Regione",
+    "testo": [
+     "Fu deputata per due legislature. Firmò proposte sulla casa, sulla difesa del suolo e per un parco pubblico sull’Appia Antica. Dal 1990 al 1995 fu consigliera regionale; guidò anche l’assessorato all’Urbanistica. Fu poi assessora alla Provincia di Avellino."
+    ]
+   },
+   {
+    "titolo": "Il teatro sul mare",
+    "testo": [
+     "Fu tra i fondatori della Fondazione Mezzogiorno-Europa e scrisse spesso per la sua rivista. Nel 2005 creò la fondazione dedicata al marito, l’architetto Ezio De Felice, nel teatro di Palazzo Donn’Anna a Posillipo. La diresse fino alla morte.",
+     "Dieci anni dopo la scomparsa la fondazione la ricordò con un concerto in quello stesso teatro."
+    ]
+   }
+  ]
  },
  {
   "id": "seroni",
@@ -8052,14 +8069,36 @@
    "Assessora"
   ],
   "sintesi": "Tenne i conti del Comune di Siena prima di entrare alla Camera.",
-  "biografia": "Fu nella direzione nazionale dei giovani comunisti e dirigente provinciale della Cgil. Eletta nel Consiglio comunale di Siena nel 1968, dal 1970 al 1974 fu assessora al bilancio e al decentramento. Alla Camera lavorò per tre legislature nella Commissione Lavoro, con 91 interventi. Quando il Pci si sciolse passò a Rifondazione comunista, di cui fu segretaria provinciale fino al 1998.",
+  "biografia": "Veniva da Buonconvento, nel Senese. Fu nella direzione nazionale dei giovani comunisti e dirigente provinciale della Cgil.",
   "fonti": [
    "chiusi-belardi",
-   "un-76b"
+   "un-76b",
+   "ps-belardi"
   ],
   "camera": "https://storia.camera.it/deputato/eriase-belardi-19340212",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Entrò nel Consiglio comunale di Siena nel 1968. Dal 1970 al 1974 fu assessora al bilancio e al decentramento."
+    ]
+   },
+   {
+    "titolo": "Il lavoro delle donne",
+    "testo": [
+     "Rimase alla Camera undici anni, nella Commissione Lavoro. Nel 1977 si occupò dei contributi per chi lavorava a domicilio. Nel 1983 propose nuove regole sull’indennità di maternità per contadine, artigiane e commercianti.",
+     "Due anni dopo chiese che una quota delle assunzioni fosse riservata alle donne e che nascessero centri per la parità sul lavoro. Nel 1986 presentò un testo sulle pari opportunità."
+    ]
+   },
+   {
+    "titolo": "Dopo il Pci",
+    "testo": [
+     "Quando il partito si sciolse passò a Rifondazione comunista, di cui fu segretaria provinciale fino al 1998. Aderì poi al Partito dei comunisti italiani."
+    ]
+   }
+  ]
  },
  {
   "id": "bernini-lavezzo",
@@ -9684,7 +9723,7 @@
    "Consigliera comunale"
   ],
   "sintesi": "Assessora a ventisei anni, deputata a trenta.",
-  "biografia": "Entrò nella giunta di Civitanova nel 1978, prima donna assessora della città, e fu poi vicesindaca con delega all’urbanistica. Lasciò il municipio nel 1982 per la Camera, dove subentrò a legislatura in corso e seguì bilancio e lavori pubblici. Fra il 1982 e il 1983 intervenne sugli aiuti agli abitanti di Ancona colpiti dalla frana del 13 dicembre. Poi parlò di linee elettriche, espropri e abusi edilizi. Dal 1988 fu di nuovo consigliera comunale.",
+  "biografia": "Cominciò con i giovani comunisti; il padre Vincenzo era un dirigente marchigiano del partito. Entrò nella giunta di Civitanova nel 1978, prima donna assessora della città, e fu poi vicesindaca con delega all’urbanistica. Lasciò il municipio nel 1982 per la Camera, dove subentrò a legislatura in corso e seguì bilancio e lavori pubblici. Fra il 1982 e il 1983 intervenne sugli aiuti agli abitanti di Ancona colpiti dalla frana del 13 dicembre. Poi parlò di linee elettriche, espropri e abusi edilizi. Dal 1988 fu di nuovo consigliera comunale.",
   "fonti": [
    "ca-palmini",
    "rdc-palmini",
@@ -13320,7 +13359,7 @@
    "Senatrice"
   ],
   "sintesi": "Dai lavori sull’infanzia alla Camera al piano nazionale per i bambini.",
-  "biografia": "Era dirigente di partito. Alla Camera passò dagli Esteri al Bilancio. Propose un parco museo nelle miniere dell’Amiata, la montagna dov’è nata: se ne discusse nel 1989 e il testo confluì nella legge quadro sulle aree protette. Nel 1996 fu vicepresidente della Commissione Giustizia. Dal 1998 fece parte della Commissione parlamentare per l’infanzia: ne fu presidente dal 2006 al 2008 e vicepresidente fino al 2013. Due ministri, nel 2022, le affidarono il coordinamento della Garanzia infanzia, il piano europeo per i minori più poveri.",
+  "biografia": "Laureata in filosofia, era dirigente di partito. Alla Camera passò dagli Esteri al Bilancio e nel 1996 fu vicepresidente della Commissione Giustizia.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2247",
@@ -13330,7 +13369,27 @@
   ],
   "camera": "https://storia.camera.it/deputato/anna-maria-serafini-19530304",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Siena e l’Amiata",
+    "testo": [
+     "Propose un parco museo nelle miniere dell’Amiata, la montagna dov’è nata: il testo confluì nella legge quadro sulle aree protette. Un’altra entrò nella legge del 1992 che riordinò la scuola di italiano per stranieri di Siena."
+    ]
+   },
+   {
+    "titolo": "La casa",
+    "testo": [
+     "Nel 1993 chiese di istituire le case per le donne maltrattate, e lo ripropose nelle due legislature seguenti. Una sua proposta sull’assicurazione contro gli infortuni domestici, unita ad altre, fu approvata dalla Camera."
+    ]
+   },
+   {
+    "titolo": "L’infanzia",
+    "testo": [
+     "Dal 1998 fece parte della Commissione parlamentare per l’infanzia: ne fu presidente dal 2006 al 2008 e vicepresidente fino al 2013. Due ministri, nel 2022, le affidarono il coordinamento della Garanzia infanzia, il piano europeo per i minori più poveri."
+    ]
+   }
+  ]
  },
  {
   "id": "staller",
@@ -18926,15 +18985,30 @@
    "Consigliera comunale"
   ],
   "sintesi": "Con la licenza media arrivò alla Camera e propose di mettere al bando l’amianto.",
-  "biografia": "Era funzionaria del suo partito a Piacenza, dove fu anche consigliera comunale e assessora provinciale. Seguì i primi passi del progetto per il nuovo ospedale della città. In Parlamento presentò una proposta per vietare l’amianto: la legge arrivò nel 1992. Presiedette poi l’associazione Ambiente e Lavoro, che porta nelle scuole il tema della sicurezza, e vi rimase fino alla morte. Un anno dopo la Cgil di Piacenza le dedicò un convegno intitolato “Grazie Nanda”.",
+  "biografia": "Era funzionaria del suo partito a Piacenza, dove fu consigliera comunale e assessora provinciale. Seguì i primi passi del progetto per il nuovo ospedale della città.",
   "fonti": [
    "pc24-montanari",
    "ilp-montanari",
-   "lib-montanari"
+   "lib-montanari",
+   "ps-montanari-fornari"
   ],
   "camera": "https://storia.camera.it/deputato/nanda-montanari-fornari-19340217",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La sicurezza sul lavoro",
+    "testo": [
+     "In Parlamento presentò una proposta per vietare l’amianto: la legge arrivò nel 1992. Nel 1989 chiese controlli su macchine e impianti, l’anno dopo un nuovo istituto nazionale per la prevenzione. Si occupò anche degli incidenti in casa."
+    ]
+   },
+   {
+    "titolo": "Nelle scuole",
+    "testo": [
+     "Presiedette l’associazione Ambiente e Lavoro, che porta nelle scuole il tema della sicurezza, e vi rimase fino alla morte. Un anno dopo un convegno alla Cgil di Piacenza prese il titolo “Grazie Nanda”."
+    ]
+   }
+  ]
  },
  {
   "id": "grosso",
@@ -20697,18 +20771,39 @@
    "Senatrice"
   ],
   "sintesi": "Nel quartiere Libertà di Bari, dove abitava, un giardino porta il suo nome.",
-  "biografia": "Insegnante e femminista, fu eletta alla Camera nel 1994. Nel 2000 presiedette per sei mesi il Comitato per la legislazione, che controlla come sono scritte le leggi. Nello stesso anno una sua proposta confluì nella legge sui congedi per madri e padri. Tornò a Montecitorio nel 2005 e l’anno dopo passò al Senato. Da deputata propose un’inchiesta parlamentare su come spendeva il ministero della Difesa. Presentò anche una legge quadro sull’alcol.",
+  "biografia": "Insegnante e femminista, viveva nel quartiere Libertà di Bari. Entrò alla Camera nel 1994.",
   "fonti": [
    "senato-1674",
    "ba-nardini",
    "gm-nardini",
    "ddl-1970",
    "ddl-1111",
-   "pl-nardini-2000-53"
+   "pl-nardini-2000-53",
+   "ps-nardini"
   ],
   "camera": "https://storia.camera.it/deputato/maria-celeste-nardini-19420928",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Madri, padri, cure",
+    "testo": [
+     "Una sua proposta confluì nella legge del 2000 sui congedi per madri e padri. Ne presentò altre sull’alcolismo e sul ritorno al lavoro dei dipendenti degli ospedali psichiatrici chiusi."
+    ]
+   },
+   {
+    "titolo": "Le spese militari",
+    "testo": [
+     "Fra il 1996 e il 1997 chiese un’inchiesta parlamentare su come spendeva il ministero della Difesa. Propose anche un comitato di deputati e senatori per controllare l’operato delle Forze armate fuori dall’Italia."
+    ]
+   },
+   {
+    "titolo": "Gli ultimi incarichi",
+    "testo": [
+     "Nel 2000 presiedette per sei mesi il Comitato per la legislazione, che controlla come sono scritte le leggi. Tornò a Montecitorio nel 2005 e l’anno dopo passò al Senato."
+    ]
+   }
+  ]
  },
  {
   "id": "manzini",
@@ -20728,18 +20823,34 @@
    "Assessora"
   ],
   "sintesi": "Dal Comune di Vignola arrivò all’ufficio di presidenza della Camera.",
-  "biografia": "Cominciò nella sua città, poi fu vicepresidente della Provincia di Modena. Nella terza legislatura da deputata, dal 2001 al 2006, fu questore della Camera. Passò quindi alla Regione, come assessora alla scuola, alla formazione professionale e alle pari opportunità. Ricopriva ancora quell’incarico quando morì, a 53 anni. Alla Camera propose regole nuove per il commercio, gli orari dei negozi e le fiere. Una di quelle proposte è diventata legge.",
+  "biografia": "Cominciò nel Comune della sua città, poi fu vicepresidente della Provincia di Modena.",
   "fonti": [
    "m2-manzini",
    "pr-manzini",
    "pd-manzini",
    "ddl-2043",
    "ddl-2169",
-   "ddl-2166"
+   "ddl-2166",
+   "ps-manzini"
   ],
   "camera": "https://storia.camera.it/deputato/paola-manzini-19550403",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Negozi, fiere, sentieri",
+    "testo": [
+     "Alla Camera si occupò soprattutto di commercio: gli orari dei negozi, la vendita all’ingrosso, le fiere. Una di quelle proposte diventò legge nel marzo del 1997. Nel 1995 chiese di riconoscere la professione di guida ambientale escursionistica.",
+     "Nella terza legislatura, dal 2001 al 2006, fu questore della Camera."
+    ]
+   },
+   {
+    "titolo": "In Regione",
+    "testo": [
+     "Passò quindi all’Emilia-Romagna, come assessora alla scuola, alla formazione professionale e alle pari opportunità. Ricopriva ancora quell’incarico quando morì, a 53 anni."
+    ]
+   }
+  ]
  },
  {
   "id": "stampacchia",
@@ -26081,16 +26192,32 @@
    "Assessora"
   ],
   "sintesi": "Insegnante di lettere, passò diciassette anni nel Consiglio comunale di Este.",
-  "biografia": "Entrò nella Lega Nord nel 1995 e in Comune fu anche assessora. Nel 2011 mancò di poco l’elezione a sindaca. Alla Camera propose una legge per portare a scuola la storia e le tradizioni locali, che si fermò al Senato. Un’altra proposta riguardava i circhi. Dal 2013 continuò l’attività politica con altri movimenti. Un suo testo confluì nella riforma dell’università del 2010.",
+  "biografia": "Insegnava lettere e storia alle superiori. Entrò nella Lega Nord nel 1995 e due anni dopo era in Consiglio comunale.",
   "fonti": [
    "xv-goisis1",
    "xv-goisis2",
    "ddl-33410",
-   "pl-goisis-2010-240"
+   "pl-goisis-2010-240",
+   "ps-goisis"
   ],
   "camera": "https://storia.camera.it/deputato/paola-goisis-19460608",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "A Este",
+    "testo": [
+     "Rimase in Consiglio per diciassette anni, un po’ all’opposizione e un po’ in maggioranza, e fu anche assessora. Nel 2011 mancò di poco l’elezione a sindaca."
+    ]
+   },
+   {
+    "titolo": "La scuola e il Veneto",
+    "testo": [
+     "Lavorò in commissione Cultura. Propose una legge per portare a scuola la storia e le tradizioni locali, che si fermò al Senato. Un suo testo confluì nella riforma dell’università del 2010.",
+     "Chiese anche fondi per restaurare il monastero del Monte Venda, sui Colli Euganei, e regole per i circhi e i giochi storici. Dal 2013 continuò l’attività politica con altri movimenti."
+    ]
+   }
+  ]
  },
  {
   "id": "pelino",
@@ -27308,14 +27435,36 @@
    "Assessora"
   ],
   "sintesi": "Da assessora alla Scuola di Palermo smise di affittare aule dalle imprese mafiose.",
-  "biografia": "Insegnava lettere al liceo scientifico Galilei. Eletta in Consiglio comunale nel 1990, nel dicembre 1993 fu scelta dal sindaco Leoluca Orlando per la scuola, e tenne l’incarico sette anni. Alla Camera continuò a occuparsi di istruzione, con 142 proposte di legge presentate o firmate. Morì a cinquant’anni. Il Comune fece allestire la camera ardente a Villa Niscemi, la sua sede di rappresentanza.",
+  "biografia": "Cominciò dal Tribunale per i diritti del malato. Insegnava lettere al liceo scientifico Galilei. Nel 1985 entrò in un consiglio di circoscrizione, cinque anni dopo in Consiglio comunale.",
   "fonti": [
    "xvi-siragusa",
-   "xvi-siragusa4"
+   "xvi-siragusa4",
+   "ls-siragusa",
+   "ps-siragusa"
   ],
   "camera": "https://storia.camera.it/deputato/alessandra-siragusa-19630630",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola a Palermo",
+    "testo": [
+     "Nel dicembre 1993 il sindaco Leoluca Orlando la scelse per la Pubblica istruzione. Tenne l’incarico sette anni e mise fine agli affitti di locali scolastici dalle imprese mafiose."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Continuò a occuparsi di istruzione. Firmò 142 proposte di legge, dieci da prima firmataria. Una diventò legge nel 2010: faceva rifare in Sicilia il concorso per presidi bandito nel 2004. Un’altra riguardava le scuole di montagna e delle piccole isole."
+    ]
+   },
+   {
+    "titolo": "Il ricordo della città",
+    "testo": [
+     "Morì a cinquant’anni. Il Comune fece allestire la camera ardente a Villa Niscemi, la sua sede di rappresentanza. Nel 2014 le dedicò l’auditorium della scuola media Virgilio."
+    ]
+   }
+  ]
  },
  {
   "id": "di-giuseppe",
@@ -28338,16 +28487,38 @@
    "Consigliera comunale"
   ],
   "sintesi": "Fu assessora alla Scuola di Roma per sette anni.",
-  "biografia": "Cominciò nel mondo cattolico e passò poi al Pci. Fu dirigente pubblica, consigliera comunale e assessora con Walter Veltroni. In quegli anni, ricordò una collega di partito, la rete comunale dei servizi per l’infanzia raddoppiò. Alla Camera restò sempre in commissione Cultura. Nel 2009 propose di insegnare in classe la Costituzione e l’inno di Mameli. Dopo la sua morte il Campidoglio approvò una mozione per intitolarle una scuola.",
+  "biografia": "Laureata in psicologia, fu dirigente pubblica. Cominciò la politica nel mondo cattolico e passò poi al Pci.",
   "fonti": [
    "post-coscia",
    "rt-coscia",
    "leggo-coscia",
-   "ddl-33154"
+   "ddl-33154",
+   "edu-coscia",
+   "ps-coscia"
   ],
   "camera": "https://storia.camera.it/deputato/maria-coscia-19480201",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La scuola a Roma",
+    "testo": [
+     "Fu consigliera comunale e poi, per sette anni, assessora con Walter Veltroni. In quel periodo, ricordò una collega di partito, la rete comunale dei servizi per l’infanzia raddoppiò."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Restò sempre in commissione Cultura. Nel 2009 propose di insegnare in classe la Costituzione e l’inno di Mameli. Una sua proposta, unita a un’altra, diventò la legge del 2016 sui fondi per i giornali e per radio e televisioni locali."
+    ]
+   },
+   {
+    "titolo": "Una scuola con il suo nome",
+    "testo": [
+     "Nel 2021 il Campidoglio approvò una mozione per intitolarle una scuola. Oggi si chiama Maria Coscia una scuola dell’infanzia del settimo municipio."
+    ]
+   }
+  ]
  },
  {
   "id": "murer",
