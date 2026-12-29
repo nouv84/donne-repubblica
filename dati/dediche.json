@@ -6631,5 +6631,21 @@
   "regione": "Lazio",
   "anno": "2016",
   "fonte": "berici-fontana"
+ },
+ {
+  "donna": "carloni",
+  "cosa": "Ritratto nella Sala delle Donne di Palazzo Montecitorio",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": "2024",
+  "fonte": "arezzo-80"
+ },
+ {
+  "donna": "carloni",
+  "cosa": "Ritratto a Palazzo del Pegaso, sede del Consiglio regionale",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "anno": "2025",
+  "fonte": "nazione-carloni"
  }
 ]
