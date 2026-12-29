@@ -9736,16 +9736,31 @@
    "Assessora"
   ],
   "sintesi": "Insegnante e assessora a Pesaro, seguì in Parlamento la riforma della polizia.",
-  "biografia": "Insegnava. Fu eletta nelle Marche nel 1976, mentre era nella giunta comunale di Pesaro. Alla Camera lavorò nella Commissione Interni; dopo la rielezione fu segretaria di commissione dal luglio del 1979 alla fine della legislatura. Intervenne sulla riforma della polizia, sui profughi, sui vigili del fuoco e, nel luglio del 1982, sulla legge per la difesa del mare.",
+  "biografia": "Laureata in Lettere, insegnava. Fu eletta nelle Marche nel 1976, mentre era nella giunta comunale di Pesaro.",
   "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati della Camera e sulle liste dei candidati pubblicate dal giornale del partito.",
   "fonti": [
    "un-76b",
    "un-79b",
-   "dib-pecchia"
+   "dib-pecchia",
+   "ps-pecchia"
   ],
   "camera": "https://storia.camera.it/deputato/maria-augusta-pecchia-19380520",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La polizia",
+    "testo": [
+     "Lavorò nella Commissione Interni. Già nel dicembre del 1976 firmò una proposta per riordinare la pubblica sicurezza, e nella legislatura seguente intervenne nella discussione della riforma."
+    ]
+   },
+   {
+    "titolo": "Gli altri temi",
+    "testo": [
+     "Si occupò anche di profughi, di vigili del fuoco e di teatro di prosa. Nel 1978 chiese aiuti per le zone di Marche, Emilia-Romagna e Toscana colpite da calamità naturali. Dopo la rielezione fu segretaria di commissione fino al 1983."
+    ]
+   }
+  ]
  },
  {
   "id": "quarenghi",
@@ -10106,7 +10121,7 @@
   "morte": "2011-10-03",
   "luogo": "Torre Pellice",
   "regione": "Piemonte",
-  "mandati": "Senato, nella settima legislatura",
+  "mandati": "Senato, dal 7 luglio 1977 al 1979",
   "gruppo": "Partito Comunista Italiano",
   "ruoli": [
    "Settima legislatura (1976–1979)",
@@ -10114,7 +10129,7 @@
    "Assessora"
   ],
   "sintesi": "Insegnava all’università ed era assessora a Grugliasco.",
-  "biografia": "Nata a Torre Pellice, nelle valli valdesi, nel 1976 fu candidata nel collegio di Torino Centro. A Palazzo Madama cambiò tre commissioni: dal settembre del 1977 il Lavoro, poi per qualche mese gli Affari costituzionali, infine la Sanità, dal luglio del 1978. Il partito la ricandidò nel 1979, senza che fosse eletta.",
+  "biografia": "Nata a Torre Pellice, nelle valli valdesi, nel 1976 fu candidata nel collegio di Torino Centro. Entrò in Senato un anno dopo, il 7 luglio 1977. A Palazzo Madama cambiò tre commissioni: dal settembre del 1977 il Lavoro, poi per qualche mese gli Affari costituzionali, infine la Sanità, dal luglio del 1978. Il partito la ricandidò nel 1979, senza che fosse eletta.",
   "nota": "Non abbiamo ancora trovato una biografia: la scheda si basa sui dati del Senato e sulle liste dei candidati pubblicate dal giornale del partito.",
   "fonti": [
    "senato-6991",
@@ -10789,7 +10804,7 @@
   "nome": "Liliana",
   "cognome": "Albertini",
   "nascita": "1946-06-23",
-  "morte": "2023-09",
+  "morte": "2023-09-14",
   "luogo": "Vignola",
   "regione": "Emilia-Romagna",
   "mandati": "Camera, nella nona legislatura e poi dal 1987 al gennaio 1988",
@@ -10802,14 +10817,36 @@
    "Consigliera comunale"
   ],
   "sintesi": "Per qualche tempo fu insieme sindaca del suo paese e deputata.",
-  "biografia": "Guidò il Comune di Vignola dal 1981 al 1987. Alla Camera lavorò nelle commissioni Trasporti, Istruzione e Difesa, poi si dimise e lasciò il posto a Onelio Prandini. Tornò alla politica locale: consigliera comunale, poi provinciale dal 1990 al 1995. Presiedette anche l’Atcm, l’azienda dei trasporti pubblici di Modena. Con Paola Manzini chiese più spazio per le donne nel partito e nelle istituzioni.",
-  "nota": "Il giornale locale la dice eletta nel 1983, ma la Camera registra il suo primo incarico solo nel dicembre del 1986. La notizia della morte è del 14 settembre 2023: il giorno esatto è da verificare.",
+  "biografia": "Cominciò dal sindacato: negli anni Settanta era segretaria della Camera del lavoro di Vignola, poi guidò la sezione del partito.",
+  "nota": "Il giornale locale la dice eletta nel 1983, ma la Camera registra il suo primo incarico solo nel dicembre del 1986.",
   "fonti": [
-   "mo-albertini"
+   "mo-albertini",
+   "auris-albertini",
+   "ps-albertini"
   ],
   "camera": "https://storia.camera.it/deputato/liliana-albertini-19460623",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Vignola",
+    "testo": [
+     "Fu sindaca dal 1981 al 1987. Con Paola Manzini chiese più spazio per le donne nel partito e nelle istituzioni."
+    ]
+   },
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Lavorò nelle commissioni Trasporti, Istruzione e Difesa. Nell’ottobre del 1987 firmò la proposta di un concorso internazionale per dare un altro uso alla base di Comiso, una volta tolti i missili nucleari. Pochi mesi dopo si dimise e lasciò il posto a Onelio Prandini."
+    ]
+   },
+   {
+    "titolo": "Le cernitrici",
+    "testo": [
+     "Tornò alla politica locale, in Comune e in Provincia. Presiedette l’Atcm, l’azienda dei trasporti pubblici di Modena. Con Dunnia Berveglieri scrisse “Le cernitrici”, un libro sulle donne che selezionavano la frutta: un lavoro di stagione, faticoso e con poche tutele."
+    ]
+   }
+  ]
  },
  {
   "id": "amadei",
@@ -11227,14 +11264,31 @@
    "Consigliera regionale"
   ],
   "sintesi": "Professoressa di matematica, aiutò a rendere pubblico il teatro della Spezia.",
-  "biografia": "Nata in provincia di Lucca, visse alla Spezia. Fu assessora alla Pubblica istruzione e alla Cultura nelle giunte degli anni Settanta: lavorò sul tempo pieno e sull’inserimento a scuola degli alunni con disabilità. Nel 1972 fu fra chi portò il teatro Civico alla gestione comunale. Passò poi al Consiglio regionale e alla Camera, nella Commissione Cultura.",
+  "biografia": "Nata a Barga, in provincia di Lucca, visse alla Spezia. Insegnava matematica e fu una guida per molti studenti degli anni Sessanta.",
   "nota": "La notizia della morte è del 22 luglio 2024.",
   "fonti": [
-   "sp-cordati"
+   "sp-cordati",
+   "ps-cordati"
   ],
   "camera": "https://storia.camera.it/deputato/luigia-cordati-19260215",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Comune",
+    "testo": [
+     "Negli anni Settanta fu assessora alla Pubblica istruzione e alla Cultura. Lavorò sul tempo pieno e sull’inserimento a scuola degli alunni con disabilità.",
+     "Nel 1972 fu fra chi portò il teatro Civico alla gestione comunale. L’esempio era il Piccolo Teatro di Milano."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Passò dal Consiglio regionale alla Camera, nella Commissione Cultura. Firmò 72 proposte di legge, cinque da prima firmataria. Nel 1987 chiese un posto fisso alle superiori per i professori delle medie che già insegnavano nelle classi sperimentali.",
+     "Ne firmò anche per proteggere i bambini davanti alla televisione e per rendere statale l’Accademia di belle arti di Genova."
+    ]
+   }
+  ]
  },
  {
   "id": "d-antonio",
@@ -19354,17 +19408,42 @@
    "Assessora"
   ],
   "sintesi": "Preside, si occupò per dieci anni dei trasporti di Torino.",
-  "biografia": "Entrò in Consiglio comunale a Torino nel 1978. Due anni dopo era assessora all’Istruzione della Provincia, nel 1985 consigliera regionale. Dopo la legislatura alla Camera tornò in città, e dal 2001 al 2011 fu assessora alla viabilità e ai trasporti. Presiedette l’Anpi provinciale, che con lei sostenne un documentario sulle partigiane, “Nome di battaglia Donna”.",
+  "biografia": "Insegnante e poi preside, entrò in Consiglio comunale a Torino nel 1978. Due anni dopo era assessora all’Istruzione della Provincia, nel 1985 consigliera regionale.",
   "nota": "Morì a Torino nella notte fra il 31 dicembre 2024 e il 1º gennaio 2025. La Camera la registra come Maria Grazia Sestero Gianotti.",
   "fonti": [
    "min-reg-1986",
    "tc-sestero",
    "anpi-sestero",
-   "spi-sestero"
+   "spi-sestero",
+   "ps-sestero"
   ],
   "camera": "https://storia.camera.it/deputato/maria-grazia-sestero-19420507",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Fu deputata dal 1992 al 1994. Firmò proposte per la salute di chi lavora, per la tutela dell’ambiente in Costituzione e per la chiusura dell’Acna di Cengio."
+    ]
+   },
+   {
+    "titolo": "Torino si muove",
+    "testo": [
+     "Dal 2001 al 2011 fu assessora alla viabilità e ai trasporti. Toccò a lei preparare la città alle Olimpiadi invernali del 2006."
+    ]
+   },
+   {
+    "titolo": "L’Anpi",
+    "testo": [
+     "Presiedette i partigiani della provincia di Torino e fu presidente onoraria nazionale. Con lei l’associazione sostenne “Nome di battaglia Donna”, il documentario di Daniele Segre sulle partigiane."
+    ]
+   }
+  ],
+  "frase": {
+   "testo": "Nelle riunioni di partito parlavi se avevi studiato e se avevi qualcosa da dire, altrimenti non parlavi.",
+   "dove": "intervista di Piera Egidi Bouchard, “Il cuore della memoria”"
+  }
  },
  {
   "id": "zanferrari",
@@ -25002,7 +25081,7 @@
    "Consigliera comunale"
   ],
   "sintesi": "Pugliese di nascita e milanese d’adozione, guidò la commissione Sanità del Senato.",
-  "biografia": "Era stata consigliera comunale a Milano. Alla Camera si occupò di cultura: lo spettacolo dal vivo, il cinema, l’equo compenso ai giornalisti autonomi. Al Senato lavorò alle leggi sulle professioni sanitarie, sulla ricerca clinica e sulle disposizioni anticipate di trattamento. Nel dicembre 2020 era diventata presidente del consiglio di indirizzo del Golgi Redaelli.",
+  "biografia": "Nata a San Severo, in Puglia, visse a Milano. Negli anni Novanta era nel Consiglio comunale della città.",
   "nota": "Morì nella notte fra il 4 e il 5 gennaio 2021.",
   "fonti": [
    "senato-22917",
@@ -25011,7 +25090,27 @@
   ],
   "camera": "https://storia.camera.it/deputato/emilia-grazia-de-biasi-19580206",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cultura",
+    "testo": [
+     "Alla Camera lavorò sullo spettacolo dal vivo, sugli aiuti fiscali al cinema e sull’indennità di disoccupazione per gli artisti. Si occupò anche dell’equo compenso ai giornalisti autonomi."
+    ]
+   },
+   {
+    "titolo": "La sanità",
+    "testo": [
+     "Al Senato presiedette la commissione Sanità dal 2013. Seguì le leggi sulle professioni sanitarie, sulla ricerca clinica e sulle disposizioni anticipate di trattamento. Nel 2016 la Fondazione Gimbe le diede il premio “Salviamo il nostro Ssn”."
+    ]
+   },
+   {
+    "titolo": "Gli ultimi incarichi",
+    "testo": [
+     "Continuò a lavorare nella Conferenza delle donne democratiche. Nel dicembre del 2020 era diventata presidente del consiglio di indirizzo del Golgi Redaelli."
+    ]
+   }
+  ]
  },
  {
   "id": "rossi-gasparrini",
