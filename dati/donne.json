@@ -19521,11 +19521,34 @@
   "fonti": [
    "man-fumo",
    "unita-utero-2002",
-   "pl-bolognesi-2001-12"
+   "pl-bolognesi-2001-12",
+   "ps-bolognesi",
+   "po-bolognesi",
+   "lg-2005-219",
+   "lg-1999-68",
+   "ddl-84",
+   "ddl-4110",
+   "ddl-21375"
   ],
   "camera": "https://storia.camera.it/deputato/marida-bolognesi-19520918",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Nel 2001 presentò un testo sulle trasfusioni e sulla produzione nazionale dei farmaci ricavati dal sangue. Fu assorbito in quello diventato legge nell’ottobre del 2005.",
+     "Chiese norme per i pazienti stomizzati e una nuova organizzazione del Comitato nazionale per la bioetica."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e i bambini",
+    "testo": [
+     "Una sua proposta del 1996 sul lavoro delle persone con disabilità fu assorbita nel testo da cui venne la legge del marzo 1999.",
+     "Voleva tutelare i diritti dei bambini in televisione e nell’informazione. Fra il 2003 e il 2005 si occupò di adozioni: propose un fondo per quelle internazionali e permessi per i genitori adottivi e affidatari."
+    ]
+   }
+  ]
  },
  {
   "id": "sestero",
@@ -23810,11 +23833,33 @@
   "biografia": "Diventò deputata a ventinove anni. In commissione Giustizia guidò il suo gruppo in tre legislature diverse e dal 2008 al 2010 ne fu vicepresidente. Fu vicepresidente anche dell’inchiesta parlamentare sulla morte di Ilaria Alpi e Miran Hrovatin. Dal settembre 2011 al luglio 2012 presiedette il Comitato per la legislazione, che controlla come sono scritte le leggi. Nel novembre 2023 il Consiglio di presidenza della giustizia tributaria l’ha eletta con tredici voti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "gn-lussana"
+   "gn-lussana",
+   "ps-lussana",
+   "po-lussana",
+   "lg-2006-85",
+   "lg-2012-86",
+   "ddl-30662",
+   "ddl-16709",
+   "ddl-33723"
   ],
   "camera": "https://storia.camera.it/deputato/carolina-lussana-19711109",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Fu prima firmataria della legge del febbraio 2006 che ha modificato i reati di opinione nel codice penale.",
+     "Dal 2006 chiese più sicurezza per le protesi al seno: il suo testo fu assorbito in quello da cui nacque, nel 2012, il registro nazionale degli impianti. Anche una sua proposta contro lo stalking fu assorbita, nel gennaio del 2009."
+    ]
+   },
+   {
+    "titolo": "Gli altri testi",
+    "testo": [
+     "Propose di riconoscere le bande musicali fra le organizzazioni di volontariato e di aiutare i negozi che aprono un bagno per bambini. Nel 2009 presentò norme sul diritto all’oblio su internet."
+    ]
+   }
+  ]
  },
  {
   "id": "moroni-chiara",
@@ -27629,17 +27674,39 @@
    "Deputata"
   ],
   "sintesi": "La legge che protegge l’olio italiano porta il suo nome.",
-  "biografia": "La legge fu approvata il 19 dicembre 2012, all’ultimo momento utile. Inasprisce le sanzioni per le frodi e fissa regole per le etichette e i marchi ingannevoli. Nel 2017 ha raccontato i cinque anni di lavoro nel libro “In nome dell’olio italiano”, con la prefazione del magistrato Gian Carlo Caselli. Prima, in Senato, aveva proposto norme sull’educazione alimentare a scuola e sulle molestie nel lavoro.",
+  "biografia": "La legge fu approvata il 19 dicembre 2012, all’ultimo momento utile. Inasprisce le sanzioni per le frodi e fissa regole per le etichette e i marchi ingannevoli. Nel 2017 ha raccontato i cinque anni di lavoro nel libro “In nome dell’olio italiano”, con la prefazione del magistrato Gian Carlo Caselli.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22763",
    "xv-mongiello5",
    "xv-mongiello4",
    "ddl-32161",
-   "ddl-31874"
+   "ddl-31874",
+   "lg-2017-127",
+   "lg-2016-166",
+   "l-199",
+   "ddl-32187",
+   "ddl-45982",
+   "ddl-30764"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La terra e il cibo",
+    "testo": [
+     "Nel 2008 propose di recuperare gli agrumeti storici delle isole e delle coste. Ripresentò il testo alla Camera nel 2013: unito ad altri, diventò legge nel luglio del 2017.",
+     "Un’altra sua proposta, sul cibo e sui farmaci donati a chi ha bisogno, confluì nella legge contro gli sprechi dell’agosto 2016. Voleva anche portare la dieta mediterranea nelle mense e l’educazione alimentare a scuola."
+    ]
+   },
+   {
+    "titolo": "Il lavoro nei campi",
+    "testo": [
+     "Dal 2011 presentò più testi contro il caporalato, cioè lo sfruttamento di chi lavora nei campi reclutato da intermediari. Tre furono assorbiti, nell’ottobre del 2016, nella legge contro lo sfruttamento in agricoltura.",
+     "Per Foggia chiese più volte una sezione della corte d’appello."
+    ]
+   }
+  ]
  },
  {
   "id": "palermo",
@@ -28666,11 +28733,33 @@
    "senato-25492",
    "xvi-giammanco",
    "ddl-32175",
-   "ddl-34748"
+   "ddl-34748",
+   "ps-giammanco",
+   "lg-2012-220",
+   "ddl-36565",
+   "ddl-36831",
+   "ddl-49980",
+   "ddl-54990"
   ],
   "camera": "https://storia.camera.it/deputato/gabriella-giammanco-19770613",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli animali",
+    "testo": [
+     "Nel 2011 propose di riconoscere il diritto di tenere in casa animali da compagnia. Il testo fu assorbito in quello sul condominio, diventato legge nel dicembre del 2012.",
+     "Tornò sull’argomento in tutte e tre le legislature, con proposte per inserire la tutela degli animali nel codice civile."
+    ]
+   },
+   {
+    "titolo": "I bambini e la salute",
+    "testo": [
+     "Più volte propose misure per prevenire i maltrattamenti dei bambini negli asili. Chiese che l’adozione fosse più facile per le famiglie che hanno già un minore in affido.",
+     "In Senato presentò testi sulle protesi per lo sport delle persone con disabilità, sulla sicurezza di chi lavora nei pronto soccorso e sul riconoscimento della vulvodinia come malattia invalidante."
+    ]
+   }
+  ]
  },
  {
   "id": "negro",
@@ -29377,11 +29466,32 @@
    "meteo-cenni",
    "ddl-34247",
    "ddl-37042",
-   "ddl-37621"
+   "ddl-37621",
+   "ps-cenni",
+   "lg-2022-23",
+   "ddl-51224",
+   "ddl-49870",
+   "ddl-53780"
   ],
   "camera": "https://storia.camera.it/deputato/susanna-cenni-19630417",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Dalla parte di chi coltiva",
+    "testo": [
+     "Nel 2018 presentò un testo sull’agricoltura biologica, che unito ad altri diventò legge nel marzo del 2022.",
+     "Un’altra sua proposta limitava la vendita di prodotti agricoli sottocosto e vietava le aste al doppio ribasso. La Camera la approvò nel giugno del 2019, poi passò al Senato."
+    ]
+   },
+   {
+    "titolo": "Il paesaggio e le donne",
+    "testo": [
+     "Chiese un registro dei paesaggi rurali storici e norme per recuperare i terreni abbandonati. Nel 2021 propose misure per il lavoro e le imprese delle donne in agricoltura e nella pesca.",
+     "Altri testi riguardavano le terme, i tartufi, la pesca ricreativa e gli avanzi dei ristoranti."
+    ]
+   }
+  ]
  },
  {
   "id": "miotto",
@@ -29802,11 +29912,34 @@
   "fonti": [
    "cataldi-savino",
    "ddl-36072",
-   "ddl-38115"
+   "ddl-38115",
+   "ps-savino-elvira",
+   "po-savino-elvira",
+   "legge-173-2015-n",
+   "ddl-40868",
+   "ddl-47191",
+   "ddl-50279",
+   "ddl-52876"
   ],
   "camera": "https://storia.camera.it/deputato/elvira-savino-19770606",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte arrivate in fondo",
+    "testo": [
+     "Un suo testo del 2013 sull’affido dei minori fu assorbito in quello diventato legge nell’ottobre del 2015. La legge tutela i legami fra i bambini e le famiglie affidatarie.",
+     "Anche le sue due proposte sulla professione di podologo furono assorbite, nell’ottobre del 2017, nel testo sulle professioni sanitarie."
+    ]
+   },
+   {
+    "titolo": "Brindisi e la scuola",
+    "testo": [
+     "Chiese di dare a Brindisi il titolo di “città già capitale d’Italia”. Nel 2020 propose corsi di arti marziali e difesa personale nelle scuole, contro il bullismo.",
+     "Dal 2013 al 2018 guidò il suo gruppo nella commissione per le Politiche dell’Unione europea, di cui fu anche segretaria."
+    ]
+   }
+  ]
  },
  {
   "id": "pes",
@@ -30196,11 +30329,32 @@
    "ntc-bernardini",
    "vita-bernardini",
    "ddl-34186",
-   "ddl-33548"
+   "ddl-33548",
+   "ps-bernardini",
+   "l-62",
+   "legge-237-2012",
+   "ddl-31735",
+   "ddl-37675",
+   "ddl-34771"
   ],
   "camera": "https://storia.camera.it/deputato/rita-bernardini-19521227",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte sulle carceri",
+    "testo": [
+     "In una sola legislatura firmò 5.889 fra interrogazioni e altri atti di controllo. Una sua proposta sulle madri detenute e i figli piccoli, unita ad altre, diventò la legge 62 del 2011.",
+     "Presentò testi sugli affetti e la famiglia dei detenuti, sulle visite negli istituti e contro il sovraffollamento. Propose anche di introdurre il reato di tortura."
+    ]
+   },
+   {
+    "titolo": "La Corte penale internazionale",
+    "testo": [
+     "Nel 2009 depositò norme per adeguare le leggi italiane allo statuto della Corte penale internazionale. Confluirono nella legge approvata nel dicembre del 2012."
+    ]
+   }
+  ]
  },
  {
   "id": "golfo",
@@ -32443,11 +32597,32 @@
    "senato-31143",
    "unife-boldrini",
    "int-boldrini",
-   "gu-3-2018"
+   "gu-3-2018",
+   "lg-2020-81",
+   "lg-2021-116",
+   "ddl-49453",
+   "ddl-52038",
+   "ddl-52849",
+   "ddl-49676"
   ],
   "camera": "https://storia.camera.it/deputato/paola-boldrini-19600808",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Al Senato una sua proposta per riconoscere la cefalea cronica come malattia sociale fu assorbita nella legge del luglio 2020. Quella sui defibrillatori confluì nella legge dell’agosto 2021.",
+     "Presentò testi sulla fibromialgia, sui registri dei tumori e sul tumore al seno metastatico. Voleva l’infermiere di famiglia e lo psicologo di cure primarie."
+    ]
+   },
+   {
+    "titolo": "La musica e la storia",
+    "testo": [
+     "Nel 2018 chiese sostegni per le bande musicali e per chi organizza rievocazioni storiche."
+    ]
+   }
+  ]
  },
  {
   "id": "fregolent",
@@ -33463,11 +33638,34 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-2010",
-   "domani-manzi"
+   "domani-manzi",
+   "ps-manzi",
+   "lg-2024-55",
+   "ddl-55901",
+   "ddl-55902",
+   "ddl-56929",
+   "ddl-57295",
+   "ddl-56901"
   ],
   "camera": "https://storia.camera.it/deputato/irene-manzi-19770816",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cultura",
+    "testo": [
+     "Nell’ottobre del 2022 presentò cinque proposte in un giorno. Riguardavano i cento anni dalla nascita di Italo Calvino, il melodramma, i “Sentieri della Liberazione”, le comunità educanti e una carta cultura per i lavoratori.",
+     "Per la sua città propose un sostegno al Macerata Opera Festival, che si tiene all’arena Sferisterio."
+    ]
+   },
+   {
+    "titolo": "La scuola e la memoria",
+    "testo": [
+     "Un suo testo sui pedagogisti e gli educatori scolastici, unito ad altri, diventò legge nell’aprile del 2024.",
+     "Nel 2023 chiese di aiutare le scuole a pagare i viaggi di istruzione e di sostenere l’Istituto Parri, che riunisce gli istituti storici della Resistenza. Nel 2025 propose una giornata per l’istruzione degli adulti."
+    ]
+   }
+  ]
  },
  {
   "id": "nardi",
@@ -34603,17 +34801,40 @@
    "Deputata"
   ],
   "sintesi": "Relatrice della legge del 2021 sulla parità di paga fra donne e uomini.",
-  "biografia": "Alla Camera si è occupata quasi sempre di lavoro. La legge sulla parità salariale riunì più proposte: Gribaudo ne aveva firmata una nel maggio 2018 e ne fu relatrice. Le aziende con più di 50 dipendenti devono presentare un rapporto sulle paghe di donne e uomini, e chi riduce le differenze può avere una certificazione e uno sconto sui contributi. Propose anche un parco nazionale delle Alpi Marittime. Dal giugno 2023 presiede la commissione d’inchiesta sulle condizioni di lavoro e sulla sicurezza.",
+  "biografia": "Alla Camera si è occupata quasi sempre di lavoro. La legge sulla parità salariale riunì più proposte: Gribaudo ne aveva firmata una nel maggio 2018 e ne fu relatrice. Le aziende con più di 50 dipendenti devono presentare un rapporto sulle paghe di donne e uomini, e chi riduce le differenze può avere una certificazione e uno sconto sui contributi. Dal giugno 2023 presiede la commissione d’inchiesta sulle condizioni di lavoro e sulla sicurezza.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-522",
    "gu-162-2021",
    "sky-parita",
-   "cam-gribaudo"
+   "cam-gribaudo",
+   "lg-2017-81",
+   "lg-2022-106",
+   "lg-2023-49",
+   "ddl-60550",
+   "ddl-47507",
+   "ddl-49715",
+   "ddl-57853"
   ],
   "camera": "https://storia.camera.it/deputato/chiara-gribaudo-19810516",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Altre sue proposte sono state assorbite in testi diventati legge: quella del 2015 sul lavoro autonomo, quella del 2020 sui lavoratori dello spettacolo e quella del 2022 sull’equo compenso dei professionisti.",
+     "Il 23 dicembre 2026 il Parlamento ha approvato in via definitiva un suo testo sul patrocinio a spese dello Stato per gli infortuni sul lavoro più gravi, quando non sono state rispettate le norme di sicurezza."
+    ]
+   },
+   {
+    "titolo": "Le montagne e la memoria",
+    "testo": [
+     "Dal 2016 chiede un parco nazionale delle Alpi Marittime. Nel 2018 propose di tutelare il patrimonio storico della seconda guerra mondiale e della lotta partigiana.",
+     "Nel 2023 presentò norme per le madri con disabilità, nel 2024 per il lavoro delle donne che hanno subito violenza."
+    ]
+   }
+  ]
  },
  {
   "id": "castelli",
@@ -35449,11 +35670,31 @@
    "stol-gebhard-2",
    "cam-gebhard",
    "st-gebhard",
-   "pl-gebhard-2018-117"
+   "pl-gebhard-2018-117",
+   "po-gebhard",
+   "ddl-39586",
+   "ddl-42011",
+   "ddl-51160",
+   "ddl-60292"
   ],
   "camera": "https://storia.camera.it/deputato/renate-gebhard-19770502",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Fra il 2013 e il 2018 fu segretaria della commissione Finanze e di quella per il federalismo fiscale. Nella legislatura seguente guidò il suo gruppo nella commissione Affari costituzionali."
+    ]
+   },
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Dal 2013 chiede che il 19 marzo, San Giuseppe, torni a essere festa. Si è occupata anche di cose molto concrete, come le luci dei semafori.",
+     "Nel 2019 propose una commissione parlamentare per i diritti della donna. Nel luglio del 2026 ha presentato un testo per vietare i social network a chi ha meno di quindici anni."
+    ]
+   }
+  ]
  },
  {
   "id": "bonaccorsi",
@@ -40917,10 +41158,30 @@
    "ddl-56146",
    "ddl-58115",
    "ddl-57983",
-   "ddl-60462"
+   "ddl-60462",
+   "po-paita",
+   "ddl-50551",
+   "ddl-54326",
+   "ddl-57056",
+   "ddl-60025"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Liguria e le infrastrutture",
+    "testo": [
+     "Nel settembre del 2018, tre settimane dopo il crollo del ponte Morandi, presentò una proposta per la città di Genova. Dal luglio 2020 all’ottobre 2022 presiedette la commissione Trasporti della Camera.",
+     "Propose poi norme in favore di chi subisce danni per errori nella costruzione o nella manutenzione delle infrastrutture."
+    ]
+   },
+   {
+    "titolo": "In Senato",
+    "testo": [
+     "Ha presentato testi sulla casa per i giovani e gli studenti, sulle cure per le ustioni e sul recupero dei centri storici. Uno del 2026 vuole insegnare nelle scuole superiori a riconoscere le notizie false."
+    ]
+   }
+  ]
  },
  {
   "id": "versace",

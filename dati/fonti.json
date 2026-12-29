@@ -31143,5 +31143,350 @@
   "titolo": "Promozione dello studio del diritto nei licei, disegno di legge, 19 maggio 2020",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "http://dati.senato.it/ddl/53004"
+ },
+ "ps-giammanco": {
+  "titolo": "Le proposte di legge di Gabriella Giammanco",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/gabriella-giammanco-19770613/atti"
+ },
+ "ps-bernardini": {
+  "titolo": "Le proposte di legge di Rita Bernardini",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/rita-bernardini-19521227/atti"
+ },
+ "ps-bolognesi": {
+  "titolo": "Le proposte di legge di Marida Bolognesi",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/marida-bolognesi-19520918/atti"
+ },
+ "ps-cenni": {
+  "titolo": "Le proposte di legge di Susanna Cenni",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/susanna-cenni-19630417/atti"
+ },
+ "ps-savino-elvira": {
+  "titolo": "Le proposte di legge di Elvira Savino",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elvira-savino-19770606/atti"
+ },
+ "ps-lussana": {
+  "titolo": "Le proposte di legge di Carolina Lussana",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/carolina-lussana-19711109/atti"
+ },
+ "ps-manzi": {
+  "titolo": "Le proposte di legge di Irene Manzi",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/irene-manzi-19770816/atti"
+ },
+ "po-bolognesi": {
+  "titolo": "Marida Bolognesi, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/marida-bolognesi-19520918/organi"
+ },
+ "po-lussana": {
+  "titolo": "Carolina Lussana, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/carolina-lussana-19711109/organi"
+ },
+ "po-savino-elvira": {
+  "titolo": "Elvira Savino, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/elvira-savino-19770606/organi"
+ },
+ "po-gebhard": {
+  "titolo": "Renate Gebhard, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/renate-gebhard-19770502/organi"
+ },
+ "po-paita": {
+  "titolo": "Raffaella Paita, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/raffaella-paita-19741123/organi"
+ },
+ "lg-2017-127": {
+  "titolo": "Legge 25 luglio 2017, n. 127, salvaguardia degli agrumeti caratteristici",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-07-25;127"
+ },
+ "lg-2016-166": {
+  "titolo": "Legge 19 agosto 2016, n. 166, donazione di alimenti e farmaci e limitazione degli sprechi",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2016-08-19;166"
+ },
+ "ddl-32187": {
+  "titolo": "Recupero e salvaguardia degli agrumeti caratteristici, disegno di legge, 1º agosto 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32187"
+ },
+ "ddl-45982": {
+  "titolo": "Contrasto del caporalato in agricoltura, proposta di legge, 10 settembre 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/45982"
+ },
+ "ddl-30764": {
+  "titolo": "Istituzione in Foggia di una sezione della corte d’appello di Bari, disegno di legge, 7 maggio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/30764"
+ },
+ "lg-2012-220": {
+  "titolo": "Legge 11 dicembre 2012, n. 220, disciplina del condominio negli edifici",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-12-11;220"
+ },
+ "ddl-36565": {
+  "titolo": "Diritto di detenere animali domestici nelle abitazioni private, proposta di legge, 10 marzo 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36565"
+ },
+ "ddl-36831": {
+  "titolo": "Adozione dei minori da parte delle persone affidatarie, proposta di legge, 2 maggio 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36831"
+ },
+ "ddl-49980": {
+  "titolo": "Ausili e protesi per l’attività sportiva delle persone con disabilità, disegno di legge, 3 luglio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49980"
+ },
+ "ddl-54990": {
+  "titolo": "Riconoscimento della vulvodinia come malattia invalidante, disegno di legge, 12 maggio 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/54990"
+ },
+ "ddl-31735": {
+  "titolo": "Relazioni affettive e familiari dei detenuti, proposta di legge, 17 giugno 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/31735"
+ },
+ "ddl-37675": {
+  "titolo": "Riduzione del sovraffollamento degli istituti di pena, proposta di legge, 24 novembre 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/37675"
+ },
+ "ddl-34771": {
+  "titolo": "Introduzione del reato di tortura, proposta di legge, 5 gennaio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34771"
+ },
+ "lg-2005-219": {
+  "titolo": "Legge 21 ottobre 2005, n. 219, attività trasfusionali e produzione nazionale degli emoderivati",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2005-10-21;219"
+ },
+ "lg-1999-68": {
+  "titolo": "Legge 12 marzo 1999, n. 68, diritto al lavoro dei disabili",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1999-03-12;68"
+ },
+ "ddl-84": {
+  "titolo": "Collocamento al lavoro delle persone disabili, proposta di legge, 9 maggio 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/84"
+ },
+ "ddl-4110": {
+  "titolo": "Diritti dei bambini nelle comunicazioni radiotelevisive, proposta di legge, 23 giugno 1997",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/4110"
+ },
+ "ddl-21375": {
+  "titolo": "Fondo per il sostegno all’adozione internazionale, proposta di legge, 22 aprile 2004",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/21375"
+ },
+ "lg-2022-23": {
+  "titolo": "Legge 9 marzo 2022, n. 23, produzione agricola con metodo biologico",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-03-09;23"
+ },
+ "ddl-51224": {
+  "titolo": "Limiti alla vendita sottocosto dei prodotti agricoli e divieto delle aste al doppio ribasso, approvata dalla Camera il 27 giugno 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/51224"
+ },
+ "ddl-49870": {
+  "titolo": "Registro nazionale dei paesaggi rurali di interesse storico, proposta di legge, 18 giugno 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49870"
+ },
+ "ddl-53780": {
+  "titolo": "Lavoro e imprenditoria femminile in agricoltura e pesca, proposta di legge, 8 marzo 2021",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/53780"
+ },
+ "ddl-40868": {
+  "titolo": "Affidamento dei minori, proposta di legge, 9 maggio 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/40868"
+ },
+ "ddl-47191": {
+  "titolo": "Disciplina della professione di podologo, proposta di legge, 27 luglio 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47191"
+ },
+ "ddl-50279": {
+  "titolo": "Titolo di “città già capitale d’Italia” a Brindisi, proposta di legge, 19 luglio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/50279"
+ },
+ "ddl-52876": {
+  "titolo": "Corsi di arti marziali e difesa personale nelle scuole, proposta di legge, 11 marzo 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52876"
+ },
+ "lg-2021-116": {
+  "titolo": "Legge 4 agosto 2021, n. 116, utilizzo dei defibrillatori",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-08-04;116"
+ },
+ "ddl-49453": {
+  "titolo": "Riconoscimento della cefalea primaria cronica quale malattia sociale, disegno di legge, 30 aprile 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49453"
+ },
+ "ddl-52038": {
+  "titolo": "Diffusione dei defibrillatori, disegno di legge, 11 luglio 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52038"
+ },
+ "ddl-52849": {
+  "titolo": "Infermiere di famiglia e di comunità, disegno di legge, 4 marzo 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52849"
+ },
+ "ddl-49676": {
+  "titolo": "Sostegno e valorizzazione delle bande musicali, disegno di legge, 30 maggio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49676"
+ },
+ "lg-2017-81": {
+  "titolo": "Legge 22 maggio 2017, n. 81, tutela del lavoro autonomo",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-05-22;81"
+ },
+ "lg-2022-106": {
+  "titolo": "Legge 15 luglio 2022, n. 106, disposizioni in materia di spettacolo",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2022-07-15;106"
+ },
+ "lg-2023-49": {
+  "titolo": "Legge 21 aprile 2023, n. 49, equo compenso delle prestazioni professionali",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2023-04-21;49"
+ },
+ "ddl-60550": {
+  "titolo": "Patrocinio a spese dello Stato per le persone offese, approvazione definitiva, 23 dicembre 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60550"
+ },
+ "ddl-47507": {
+  "titolo": "Istituzione del Parco nazionale delle Alpi Marittime, proposta di legge, 15 dicembre 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47507"
+ },
+ "ddl-49715": {
+  "titolo": "Patrimonio storico della seconda guerra mondiale e della lotta partigiana, proposta di legge, 11 maggio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49715"
+ },
+ "ddl-57853": {
+  "titolo": "Inserimento lavorativo delle donne vittime di violenza, proposta di legge, 11 gennaio 2024",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57853"
+ },
+ "ddl-39586": {
+  "titolo": "Ripristino della festività di San Giuseppe, proposta di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39586"
+ },
+ "ddl-42011": {
+  "titolo": "Luci delle lanterne semaforiche, proposta di legge, 26 settembre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/42011"
+ },
+ "ddl-51160": {
+  "titolo": "Commissione parlamentare per i diritti della donna, proposta di legge, 17 gennaio 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/51160"
+ },
+ "ddl-60292": {
+  "titolo": "Divieto dei social network ai minori di quindici anni, proposta di legge, 10 luglio 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60292"
+ },
+ "lg-2006-85": {
+  "titolo": "Legge 24 febbraio 2006, n. 85, reati di opinione",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2006-02-24;85"
+ },
+ "lg-2012-86": {
+  "titolo": "Legge 5 giugno 2012, n. 86, registro nazionale degli impianti protesici mammari",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2012-06-05;86"
+ },
+ "ddl-30662": {
+  "titolo": "Delitto di molestia insistente, proposta di legge, 30 aprile 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/30662"
+ },
+ "ddl-16709": {
+  "titolo": "Bande musicali fra le organizzazioni di volontariato, proposta di legge, 30 gennaio 2002",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/16709"
+ },
+ "ddl-33723": {
+  "titolo": "Diritto all’oblio su internet, proposta di legge, 20 maggio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33723"
+ },
+ "ddl-50551": {
+  "titolo": "Disposizioni per la città di Genova, proposta di legge, 4 settembre 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/50551"
+ },
+ "ddl-54326": {
+  "titolo": "Norme in favore delle vittime di eventi dannosi legati alle infrastrutture, proposta di legge, 30 luglio 2021",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/54326"
+ },
+ "ddl-57056": {
+  "titolo": "Indipendenza abitativa giovanile e degli studenti, disegno di legge, 11 maggio 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57056"
+ },
+ "ddl-60025": {
+  "titolo": "Educazione al riconoscimento delle false informazioni, disegno di legge, 31 marzo 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60025"
+ },
+ "lg-2024-55": {
+  "titolo": "Legge 15 aprile 2024, n. 55, professioni pedagogiche ed educative",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2024-04-15;55"
+ },
+ "ddl-55901": {
+  "titolo": "Centenario della nascita di Italo Calvino, proposta di legge, 25 ottobre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/55901"
+ },
+ "ddl-55902": {
+  "titolo": "Realizzazione dei “Sentieri della Liberazione”, proposta di legge, 25 ottobre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/55902"
+ },
+ "ddl-56929": {
+  "titolo": "Riconoscimento e contributo all’Istituto nazionale Ferruccio Parri, proposta di legge, 4 aprile 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56929"
+ },
+ "ddl-57295": {
+  "titolo": "Disposizioni per il Macerata Opera Festival, proposta di legge, 11 luglio 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57295"
+ },
+ "ddl-56901": {
+  "titolo": "Fondo per i viaggi di istruzione, proposta di legge, 30 marzo 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56901"
  }
 }
