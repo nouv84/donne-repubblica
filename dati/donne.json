@@ -13358,11 +13358,33 @@
    "enpa-procacci",
    "cam-atti-procacci",
    "sen11-680",
-   "sen11-163"
+   "sen11-163",
+   "lg-1998-434",
+   "lg-2001-125",
+   "ddl-12894",
+   "ddl-5820",
+   "ddl-4272",
+   "ddl-11448"
   ],
   "camera": "https://storia.camera.it/deputato/annamaria-procacci-19490917",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Una legge e molte battaglie",
+    "testo": [
+     "È la prima firmataria della legge del dicembre 1998 che finanziò la tutela degli animali di affezione e la prevenzione del randagismo.",
+     "Contro i combattimenti fra animali vide approvare un testo unificato alla Camera, nel novembre del 2000. Il Senato lo cambiò nel marzo seguente."
+    ]
+   },
+   {
+    "titolo": "Gli altri temi",
+    "testo": [
+     "Propose un Garante per i diritti degli animali e regole per il benessere negli allevamenti intensivi. Nel 1999 presentò norme per proteggere la biodiversità.",
+     "Una sua proposta sulla cura e il reinserimento di chi dipende dall’alcol confluì nella legge quadro del marzo 2001."
+    ]
+   }
+  ]
  },
  {
   "id": "sanna-anna",
@@ -21094,11 +21116,38 @@
    "bn-pozza",
    "ddl-285",
    "ddl-288",
-   "ddl-1484"
+   "ddl-1484",
+   "lg-2000-53",
+   "ddl-4531",
+   "ddl-4067",
+   "ddl-5489",
+   "ddl-6499",
+   "ddl-6380"
   ],
   "camera": "https://storia.camera.it/deputato/elisa-pozza-tasca-19410329",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I congedi",
+    "testo": [
+     "La sua proposta sulla maternità, depositata il primo giorno della legislatura del 1996, è la prima fra quelle riunite nella legge del marzo 2000. È la legge che ha riformato i congedi dei genitori."
+    ]
+   },
+   {
+    "titolo": "I bambini",
+    "testo": [
+     "Propose un difensore civico per l’infanzia e l’affidamento congiunto dei figli. Nel 1998 presentò un testo contro la tratta degli esseri umani, che la Camera approvò insieme ad altri nel febbraio del 2001.",
+     "Si occupò anche dei minori arruolati nelle guerre e della sottrazione dei minori."
+    ]
+   },
+   {
+    "titolo": "La parità",
+    "testo": [
+     "Nel 1999 propose di cambiare la Costituzione per equilibrare la presenza di donne e uomini nelle assemblee elette. Chiese anche un difensore civico per i diritti della donna."
+    ]
+   }
+  ]
  },
  {
   "id": "bandoli",
@@ -22181,11 +22230,33 @@
    "senato-1685",
    "mn-negri",
    "ddl-32148",
-   "ddl-36317"
+   "ddl-36317",
+   "ddl-37942",
+   "ddl-37933",
+   "ddl-27168",
+   "ddl-28573",
+   "ddl-32945",
+   "ddl-39215"
   ],
   "camera": "https://storia.camera.it/deputato/magda-negri-19491214",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le regole della politica",
+    "testo": [
+     "Al Senato presentò norme sui rimborsi elettorali, sulla democrazia dentro i partiti e sulla trasparenza dei finanziamenti privati. Una sua proposta riguardava le ricandidature di sindaci e presidenti di Regione e di Provincia.",
+     "Un testo del 2008 per una commissione d’inchiesta sui rifiuti fu assorbito nel gennaio dell’anno dopo."
+    ]
+   },
+   {
+    "titolo": "Gli altri disegni di legge",
+    "testo": [
+     "Nel 2006, e di nuovo nel 2008, propose una legge sulla libertà religiosa. Nel 2007 ne presentò una per incentivare chi produce film in Italia.",
+     "Chiese di estendere ai militari i congedi di maternità e paternità. Nel dicembre del 2012 propose defibrillatori e personale di soccorso su navi, aerei e treni."
+    ]
+   }
+  ]
  },
  {
   "id": "vascon",
@@ -23857,11 +23928,41 @@
    "spi-motta",
    "isrec-motta",
    "ddl-23716",
-   "ddl-24650"
+   "ddl-24650",
+   "ps-motta",
+   "po-motta",
+   "lg-2012-206",
+   "ddl-31831",
+   "ddl-37287",
+   "ddl-29559",
+   "ddl-33775",
+   "ddl-21096"
   ],
   "camera": "https://storia.camera.it/deputato/carmen-motta-19520406",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge per Verdi",
+    "testo": [
+     "Nel giugno del 2008 propose di celebrare i duecento anni dalla nascita di Giuseppe Verdi. Il testo, unito ad altri, diventò legge nel novembre del 2012.",
+     "Per Parma chiese anche di riconoscere il valore nazionale della Fondazione Toscanini e del Teatro Regio, e una sezione della corte d’appello."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e i diritti",
+    "testo": [
+     "La Camera approvò nel dicembre del 2012 una sua proposta per coordinare le norme sulle barriere architettoniche.",
+     "Presentò due volte un testo per riportare al lavoro chi lo aveva perso dopo i quarantacinque anni. Altri riguardavano le pensioni di invalidità e i bambini in affido."
+    ]
+   },
+   {
+    "titolo": "La mobilità dolce",
+    "testo": [
+     "Nel 2009 propose di recuperare le ferrovie dismesse e di sostenere gli itinerari culturali europei."
+    ]
+   }
+  ]
  },
  {
   "id": "lussana",
@@ -26410,11 +26511,41 @@
    "xv-ghizzoni2",
    "ddl-30443",
    "ddl-30442",
-   "pl-ghizzoni-2010-170"
+   "pl-ghizzoni-2010-170",
+   "ps-ghizzoni",
+   "po-ghizzoni",
+   "ddl-36283",
+   "ddl-28602",
+   "ddl-31469",
+   "lg-2010-240",
+   "ddl-44446",
+   "ddl-37925"
   ],
   "camera": "https://storia.camera.it/deputato/manuela-ghizzoni-19610904",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Fossoli e la storia",
+    "testo": [
+     "Nel dicembre del 2010, e ancora nel 2013, propose di dichiarare monumento nazionale il campo di concentramento di Fossoli e di sostenere la Fondazione che lo cura.",
+     "Presentò anche un testo per riordinare gli istituti storici nazionali."
+    ]
+   },
+   {
+    "titolo": "L’università e la musica",
+    "testo": [
+     "Una sua proposta sui giovani ricercatori fu assorbita nel novembre del 2010 nella riforma dell’università. Nel 2014 presentò norme sulle tasse pagate dagli studenti.",
+     "Più volte chiese attenzione per i conservatori e gli istituti musicali: voleva regole per accreditare le scuole di musica e un insegnamento di repertorio vocale."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Guidò il suo gruppo in commissione Cultura dal 2006 al 2012. Ne fu poi presidente fino al marzo del 2013 e vicepresidente fino all’agosto del 2014."
+    ]
+   }
+  ]
  },
  {
   "id": "incostante",
@@ -28608,11 +28739,36 @@
   "fonti": [
    "xvi-braga2",
    "esp-braga",
-   "atti-braga"
+   "atti-braga",
+   "ps-braga",
+   "po-braga",
+   "lg-2017-30",
+   "nor-2023-53",
+   "ddl-57121",
+   "ddl-50002",
+   "ddl-50778",
+   "ddl-55613",
+   "ddl-60432"
   ],
   "camera": "https://storia.camera.it/deputato/chiara-braga-19790902",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "È la prima firmataria della legge del marzo 2017 che ha affidato al governo il riordino della protezione civile.",
+     "Nel 2022 presentò anche la proposta da cui è nata, unita ad altre, la commissione d’inchiesta sui rifiuti di questa legislatura. La legge è del maggio 2023."
+    ]
+   },
+   {
+    "titolo": "L’ambiente e le città",
+    "testo": [
+     "Nel 2018 e nel 2023 ha proposto di limitare il consumo di suolo e di recuperare le aree già costruite.",
+     "Altri testi riguardano le miniere abbandonate, le barriere architettoniche e il divieto di produrre le sostanze chimiche chiamate Pfas. Nel settembre del 2026 ha presentato norme per proteggere le città dalle ondate di calore."
+    ]
+   }
+  ]
  },
  {
   "id": "melchiorre",
@@ -29611,11 +29767,34 @@
   "fonti": [
    "ddl-35514",
    "ddl-38708",
-   "ddl-36818"
+   "ddl-36818",
+   "ps-murer",
+   "ddl-38420",
+   "ddl-40922",
+   "ddl-41969",
+   "ddl-40036",
+   "ddl-34720",
+   "ddl-45899"
   ],
   "camera": "https://storia.camera.it/deputato/delia-murer-19550125",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne e il lavoro",
+    "testo": [
+     "Nel 2012 e nel 2013 propose contributi ridotti per le lavoratrici madri. Un altro testo del 2013 riguardava il contrasto della violenza sulle donne e l’assistenza alle vittime.",
+     "La sua proposta sulla medicina di genere, che studia le differenze fra uomini e donne nelle malattie, fu assorbita nell’ottobre del 2017 in un altro testo."
+    ]
+   },
+   {
+    "titolo": "Chi arriva e chi resta indietro",
+    "testo": [
+     "Chiese un programma per insegnare agli immigrati la lingua e la cultura italiana. Due volte presentò norme per far lavorare le persone svantaggiate.",
+     "Nel 2015 propose di riordinare il mercato dell’usato."
+    ]
+   }
+  ]
  },
  {
   "id": "sbrollini",
@@ -30602,11 +30781,39 @@
    "tirreno-faenzi",
    "tirreno-faenzi2",
    "ddl-38363",
-   "ddl-38380"
+   "ddl-38380",
+   "ps-faenzi",
+   "po-faenzi",
+   "lg-2016-166",
+   "ddl-45803",
+   "ddl-40637",
+   "ddl-41945",
+   "ddl-41453"
   ],
   "camera": "https://storia.camera.it/deputato/monica-faenzi-19650521",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La campagna e i cavalli",
+    "testo": [
+     "Nel 2015 presentò una proposta contro gli sprechi di cibo e di farmaci. Unita ad altre, diventò legge nell’agosto del 2016.",
+     "Si occupò a lungo del settore ippico: voleva un’unica organizzazione al posto dell’agenzia statale soppressa e regole per il lavoro nelle scuderie. Nel 2012 chiese aiuti per le aziende agricole colpite dalla siccità."
+    ]
+   },
+   {
+    "titolo": "La Toscana e il turismo",
+    "testo": [
+     "Nel 2013 propose interventi per le zone toscane alluvionate nel novembre dell’anno prima. Altri testi riguardavano i campi da golf e il calendario delle scuole."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Nella commissione Agricoltura guidò i deputati del suo gruppo dal 2013 al 2015 e di nuovo dal 2016 al 2018."
+    ]
+   }
+  ]
  },
  {
   "id": "bernardini",
@@ -34167,11 +34374,35 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "min-reg-2008",
-   "min-reg-2010"
+   "min-reg-2010",
+   "ps-savino-sandra",
+   "po-savino-sandra",
+   "ddl-45535",
+   "ddl-51305",
+   "ddl-43723",
+   "ddl-50221",
+   "ddl-50877",
+   "ddl-52877"
   ],
   "camera": "https://storia.camera.it/deputato/sandra-savino-19600207",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il confine",
+    "testo": [
+     "Propose di aggiornare la legge del 1991 che sostiene l’economia del Friuli-Venezia Giulia e la cooperazione con i Paesi vicini.",
+     "Nel 2019 presentò una modifica della Costituzione per dare una rappresentanza in Parlamento alle minoranze linguistiche."
+    ]
+   },
+   {
+    "titolo": "Le tasse e le imprese",
+    "testo": [
+     "Due volte chiese una riforma del processo tributario. Nel 2018 propose una tassa unica sugli affitti di negozi e botteghe e aiuti per i campi danneggiati dalla cimice asiatica.",
+     "Nel marzo del 2020 propose di detrarre dalle tasse le spese per le vacanze in Italia."
+    ]
+   }
+  ]
  },
  {
   "id": "gasparini",
@@ -36550,17 +36781,50 @@
    "Diciottesima legislatura (2018–2022)",
    "Deputata"
   ],
-  "sintesi": "Propose di rivedere il divieto di benefici per i detenuti che non collaborano.",
+  "sintesi": "È la prima firmataria della legge che ha portato a diciotto anni il voto per il Senato.",
   "biografia": "Conosciuta come Enza, è laureata in filosofia e prima del Parlamento dirigeva un’azienda informatica. Nel maggio del 2015 propose di cambiare le norme che negano i benefici penitenziari a chi non collabora con la giustizia. Presentò una proposta anche nella legislatura seguente: fu tra quelle riunite nel testo sull’ergastolo ostativo. Dal 2019 al 2022 fu segretaria della commissione Trasporti e seguì il digitale e le telecomunicazioni.",
   "fonti": [
    "cam-3091",
    "cam-1951-a",
-   "cnit-bossio"
+   "cnit-bossio",
+   "ps-bruno-bossio",
+   "po-bruno-bossio",
+   "lc-1-21",
+   "lg-2014-65",
+   "lg-2020-113",
+   "ddl-51157",
+   "ddl-41777",
+   "ddl-50471",
+   "ddl-43731",
+   "ddl-53576",
+   "ddl-46370"
   ],
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "camera": "https://storia.camera.it/deputato/vincenza-bruno-bossio-19570415",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il voto a diciotto anni",
+    "testo": [
+     "Nel gennaio del 2019 propose di cambiare l’articolo 58 della Costituzione, sul voto per il Senato. Da quel testo, unito ad altri, venne la legge costituzionale dell’ottobre 2021.",
+     "Prima per votare al Senato bisognava avere venticinque anni. Ora ne bastano diciotto, come per la Camera."
+    ]
+   },
+   {
+    "titolo": "Le donne e la scuola",
+    "testo": [
+     "Una sua proposta del 2013 sull’equilibrio fra donne e uomini nel voto europeo fu assorbita in un testo diventato legge nell’aprile del 2014.",
+     "Chiese due volte l’educazione di genere a scuola e la fine del numero chiuso all’università. Nel 2020 propose più aiuti per le donne che hanno subito violenza."
+    ]
+   },
+   {
+    "titolo": "La giustizia",
+    "testo": [
+     "Nel 2018 presentò un testo contro le violenze sui medici, assorbito in quello diventato legge nel 2020. Propose anche norme a tutela dei bambini quando un genitore viene arrestato."
+    ]
+   }
+  ]
  },
  {
   "id": "leonori",
@@ -39790,10 +40054,32 @@
    "anmvi-cantu",
    "ddl-57313",
    "ddl-56477",
-   "ddl-51382"
+   "ddl-51382",
+   "lg-2025-49",
+   "ddl-60622",
+   "ddl-55862",
+   "ddl-55865",
+   "ddl-57723",
+   "ddl-54338",
+   "ddl-54775"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I medici e le cure",
+    "testo": [
+     "Nel novembre del 2026 il Senato ha approvato un suo testo sulla prevenzione e la cura delle malattie croniche degli occhi, in particolare della maculopatia. Ora è alla Camera.",
+     "Ha proposto di riordinare i soccorsi d’emergenza fuori e dentro gli ospedali e di rafforzare la medicina del territorio. Altri disegni di legge riguardano le cure reumatologiche e la salute mentale."
+    ]
+   },
+   {
+    "titolo": "Chi soccorre",
+    "testo": [
+     "Nel 2021 chiese un ristoro per i medici morti o rimasti invalidi a causa del Covid. L’anno dopo propose di riconoscere la figura di chi soccorre e guida l’ambulanza."
+    ]
+   }
+  ]
  },
  {
   "id": "conzatti",
@@ -46637,10 +46923,34 @@
   "fonti": [
    "cam-18-muroni",
    "dait-pol18",
-   "dait-cv-muroni"
+   "dait-cv-muroni",
+   "po-muroni",
+   "lg-2018-100",
+   "ddl-48915",
+   "ddl-52023",
+   "ddl-49271",
+   "ddl-49243",
+   "ddl-52819",
+   "ddl-53913"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il territorio",
+    "testo": [
+     "Chiese di ridurre il consumo di suolo e di abbattere le case abusive. Nel 2019 propose un Parco nazionale del fiume Magra.",
+     "Un suo testo per l’inchiesta sui rifiuti fu assorbito nel luglio del 2018 in quello che istituì la commissione."
+    ]
+   },
+   {
+    "titolo": "I consumi e gli animali",
+    "testo": [
+     "Presentò norme sul commercio equo e solidale, sul riciclo della plastica e sui carburanti fatti con olio di palma. Voleva un contributo sulle emissioni di anidride carbonica.",
+     "Per gli animali propose telecamere nei macelli, un marchio di qualità per il benessere negli allevamenti e un’anagrafe nazionale di quelli di casa."
+    ]
+   }
+  ]
  },
  {
   "id": "nanni",
