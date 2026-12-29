@@ -18466,15 +18466,35 @@
    "Assessora"
   ],
   "sintesi": "Ha insegnato fisioterapia, ed è la prima sindaca di Bergamo.",
-  "biografia": "Fisioterapista, negli anni Novanta presiedette l’Associazione disabili bergamaschi e si impegnò perché agli Ospedali Riuniti nascesse un’unità spinale. Entrò in Consiglio comunale nel 1999 e dal 2004 al 2009 fu assessora alle Politiche sociali. Deputata dal 2013 al 2022, si occupò di sanità e disabilità, e guidò il suo gruppo nella commissione Affari sociali. Fu relatrice del rapporto sull’accoglienza dei minori migranti. Nel 2024 vinse al primo turno con il 54,95 per cento dei voti.",
+  "biografia": "Fisioterapista, negli anni Novanta presiedette l’Associazione disabili bergamaschi e si impegnò perché agli Ospedali Riuniti nascesse un’unità spinale.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Risulta in carica nei dati del Ministero aggiornati al 24 agosto 2026.",
   "fonti": [
    "bg-carnevali",
    "min-2026",
-   "ig-carnevali"
+   "ig-carnevali",
+   "ps-carnevali",
+   "ddl-49254",
+   "ddl-50697",
+   "ddl-52405"
   ],
   "raccolta": "locali",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Deputata dal 2013 al 2022, propose norme per la vita indipendente delle persone con disabilità: il testo fu assorbito nella legge delega del 2021. Un’altra proposta voleva proteggere chi lavora nella sanità dalle aggressioni.",
+     "Guidò il suo gruppo nella commissione Affari sociali e fu relatrice del rapporto sull’accoglienza dei minori migranti. Nel 2019 chiese un contributo dello Stato per il festival dedicato a Donizetti."
+    ]
+   },
+   {
+    "titolo": "Bergamo",
+    "testo": [
+     "Entrò in Consiglio comunale nel 1999 e dal 2004 al 2009 fu assessora alle Politiche sociali. Nel 2024 vinse al primo turno con il 54,95 per cento dei voti."
+    ]
+   }
+  ],
+  "camera": "https://storia.camera.it/deputato/elena-carnevali-19640830"
  },
  {
   "id": "cittadin",
@@ -21541,16 +21561,39 @@
    "Senatrice"
   ],
   "sintesi": "Fu tra le fondatrici del Melograno, che aiuta le madri in gravidanza e dopo il parto.",
-  "biografia": "Assistente sociale, ha scritto libri sull’allattamento e sulle pappe dei bambini. Veronese d’adozione, rimase in Parlamento quattro legislature. Nella prima fu segretaria della commissione speciale per l’infanzia; dal 2001 guidò il suo gruppo in commissione Affari sociali. Si occupò anche di che cosa mangiano i bambini a scuola. Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera. Passò poi al Senato, dove lavorò ancora alla commissione Sanità.",
+  "biografia": "Assistente sociale, ha scritto libri sull’allattamento e sulle pappe dei bambini. Veronese d’adozione, rimase in Parlamento quattro legislature.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-2460",
    "gl-valpiana",
-   "ar-valpiana"
+   "ar-valpiana",
+   "ps-valpiana",
+   "ddl-4684"
   ],
   "camera": "https://storia.camera.it/deputato/tiziana-valpiana-19511121",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Madri e bambini",
+    "testo": [
+     "Nel 1994 propose una legge sui diritti della partoriente e del neonato, che ripresentò nelle due legislature seguenti. Chiese l’indennità di maternità anche per le lavoratrici a termine e, dal 2000, banche per conservare il sangue del cordone ombelicale.",
+     "Si occupò anche di che cosa mangiano i bambini a scuola."
+    ]
+   },
+   {
+    "titolo": "La salute di tutti",
+    "testo": [
+     "Un’altra proposta riguardava i farmaci gratuiti per i titolari di pensione di guerra: confluì nella legge 203 del 2000. Presentò testi sulla salute di chi lavora con il cloruro di vinile e sulle terapie non convenzionali."
+    ]
+   },
+   {
+    "titolo": "Gli incarichi",
+    "testo": [
+     "Dal 2001 al 2006 fece parte dell’ufficio di presidenza della Camera e guidò il suo gruppo in commissione Affari sociali. Passò poi al Senato, dove lavorò ancora alla commissione Sanità."
+    ]
+   }
+  ]
  },
  {
   "id": "modolo",
@@ -21858,16 +21901,34 @@
    "Senatrice"
   ],
   "sintesi": "Ha legato quattro legislature ai diritti dei bambini.",
-  "biografia": "Giornalista e scrittrice, dal 2001 al 2006 presiedette la Commissione parlamentare per l’infanzia, che indagò sui minori in stato di abbandono. Propose leggi sull’affidamento, sugli asili nido e per creare un garante dell’infanzia. Aveva presentato anche, nel 1996, proposte sui giovani in agricoltura e sugli insegnanti di sostegno alle elementari e alla materna. Nel 2023 è stata nominata coordinatrice nazionale della Garanzia europea per l’infanzia.",
+  "biografia": "Giornalista e scrittrice, presentò da prima firmataria centouno proposte di legge alla Camera.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "lav-burani",
    "ddl-1230",
-   "ddl-1239"
+   "ddl-1239",
+   "ps-burani-procaccini",
+   "ddl-5335",
+   "ddl-20202"
   ],
   "camera": "https://storia.camera.it/deputato/maria-burani-procaccini-19420527",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’infanzia",
+    "testo": [
+     "Dal 2001 al 2006 presiedette la Commissione parlamentare per l’infanzia, che indagò sui minori in stato di abbandono. Nel 1998 aveva proposto un numero gratuito di soccorso per minori, disabili e anziani.",
+     "Nel 2003 chiese di creare un garante dell’infanzia. Altre proposte riguardavano gli asili nido, le adozioni e l’affidamento. Nel 2023 è stata nominata coordinatrice nazionale della Garanzia europea per l’infanzia."
+    ]
+   },
+   {
+    "titolo": "La scuola e la terra",
+    "testo": [
+     "Nel 1996 propose una riforma dell’esame di maturità e nuove regole sui posti di sostegno alle elementari e alla materna. Si occupò anche dei giovani in agricoltura e della maternità delle braccianti."
+    ]
+   }
+  ]
  },
  {
   "id": "mazzuca",
@@ -22490,16 +22551,26 @@
    "Sindaca"
   ],
   "sintesi": "Prima donna vicepresidente della Provincia di Macerata.",
-  "biografia": "Fu sindaca di Monte San Giusto e poi deputata per tre legislature. Pensava di aver chiuso con la politica e si era iscritta a scienze politiche, quando nel 2011 arrivò la nomina in Provincia. Era l’unica donna della giunta. Il suo proposito era “non fare la politica come gli uomini”. Nel 1999 propose di istituire per legge il marchio “made in Italy”.",
+  "biografia": "Fu sindaca di Monte San Giusto e poi deputata per tre legislature. Pensava di aver chiuso con la politica e si era iscritta a scienze politiche, quando nel 2011 arrivò la nomina in Provincia. Era l’unica donna della giunta. Il suo proposito era “non fare la politica come gli uomini”.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cm-mariani",
    "cm-pettinari",
-   "ddl-6365"
+   "ddl-6365",
+   "ps-mariani"
   ],
   "camera": "https://storia.camera.it/deputato/paola-mariani-19590510",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Nel 1997 chiese di rinviare gli sfratti dei contadini in affitto. Due anni dopo propose di istituire per legge il marchio “made in Italy”, e ci riprovò nel 2001.",
+     "Dall’ottobre del 2004 al 2006 guidò il suo gruppo nella commissione che segue le politiche dell’Unione europea."
+    ]
+   }
+  ]
  },
  {
   "id": "pizzicara",
@@ -23302,11 +23373,21 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-3915",
-   "cam-castellani"
+   "cam-castellani",
+   "ps-castellani"
   ],
   "camera": "https://storia.camera.it/deputato/carla-castellani-19440113",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte",
+    "testo": [
+     "Nel 2001 propose di regolare le terapie con gli animali e di istituire un albo per gli informatori scientifici del farmaco. L’anno dopo chiese aiuti per le persone anziane non autosufficienti.",
+     "Nel 2006 presentò una proposta sui defibrillatori: dove metterli e come insegnare a usarli."
+    ]
+   }
+  ]
  },
  {
   "id": "de-zulueta",
@@ -23903,16 +23984,33 @@
    "Sindaca"
   ],
   "sintesi": "Conduttrice televisiva, nel 2010 diventò sindaca di Margherita di Savoia.",
-  "biografia": "Aveva due lauree, in lingue e in storia dell’arte. Enzo Tortora la scelse per “Portobello” nel 1983. Nel 1994 si iscrisse a Forza Italia e ne fondò il dipartimento per lo spettacolo. Alla Camera fu segretaria della commissione Cultura e firmò quasi milleottocento progetti di legge. Dal 2008 al 2013 fu vicepresidente della Commissione per l’infanzia. Una proposta riguardava le mura medievali dei paesi a nord di Bari.",
+  "biografia": "Ha due lauree, in lingue e in storia dell’arte. Enzo Tortora la scelse per “Portobello” nel 1983.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "blitz-carlucci",
    "dilei-carlucci",
-   "ddl-21452"
+   "ddl-21452",
+   "ps-carlucci",
+   "ddl-20942"
   ],
   "camera": "https://storia.camera.it/deputato/gabriella-carlucci-19590228",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lo spettacolo",
+    "testo": [
+     "Nel 1994 si iscrisse a Forza Italia e ne fondò il dipartimento per lo spettacolo. Alla Camera fu segretaria della commissione Cultura e propose più volte una legge sullo spettacolo dal vivo. Nel 2007 chiese agevolazioni per il cinema."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Firmò quasi milleottocento progetti di legge, centoquarantuno come prima firmataria. Nel 2004 ne presentò uno per riequilibrare la presenza di donne e uomini nelle istituzioni elettive. Un altro riguardava le mura medievali dei paesi a nord di Bari.",
+     "Dal 2008 al 2013 fu vicepresidente della Commissione per l’infanzia."
+    ]
+   }
+  ]
  },
  {
   "id": "mondello",
@@ -23932,16 +24030,33 @@
    "Sindaca"
   ],
   "sintesi": "Campionessa del Rischiatutto, fu sindaca di Lavagna per ventiquattro anni.",
-  "biografia": "Insegnava lettere al liceo classico di Chiavari. Nel 1973 vinse al quiz di Mike Bongiorno rispondendo su Giovanni Verga. Guidò Lavagna dal 1980 al 2004, senza interruzioni, e alla Camera lavorò nella commissione Ambiente. Propose di creare la provincia del Tigullio e un museo del leudo, la barca da carico, e della vela latina. Nel 2026 ha raccontato tutto in un libro.",
+  "biografia": "Insegnava lettere al liceo classico di Chiavari.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "ml-mondello",
    "ddl-15980",
-   "ddl-20520"
+   "ddl-20520",
+   "ps-mondello",
+   "esv-mondello"
   ],
   "camera": "https://storia.camera.it/deputato/gabriella-mondello-19440501",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il quiz",
+    "testo": [
+     "Cresciuta a Bedonia, dove la famiglia aveva una bottega, si laureò in lettere a Genova nel 1968. Mandò quasi per scherzo la domanda per il Rischiatutto. Nel 1973 rispose a Mike Bongiorno sui romanzi di Giovanni Verga e restò campionessa per sei puntate."
+    ]
+   },
+   {
+    "titolo": "Lavagna e la Camera",
+    "testo": [
+     "Guidò Lavagna dal 1980 al 2004, senza interruzioni. Alla Camera fu due volte segretaria della commissione Ambiente. Propose di creare la provincia del Tigullio e un museo del leudo, la barca da carico, e della vela latina.",
+     "Chiese anche fondi per le strade di Lavagna e Chiavari e per proteggere la costa. Nel 2026 ha raccontato la sua storia in un libro, “Una prof al Rischiatutto”."
+    ]
+   }
+  ]
  },
  {
   "id": "reduzzi",
@@ -26908,17 +27023,36 @@
    "Deputata"
   ],
   "sintesi": "Neuropsichiatra infantile, ha guidato i parlamentari impegnati sulle malattie rare.",
-  "biografia": "Ha insegnato storia della medicina al Campus Bio-Medico di Roma e ha fatto parte del Comitato nazionale per la bioetica. È rimasta in Parlamento per quattro legislature, lavorando soprattutto su sanità, infanzia e diritti umani: della commissione del Senato che se ne occupa fu vicepresidente dal 2018 al 2022. Propose una rete di cure palliative e misure contro la dipendenza dal gioco d’azzardo. È autrice di oltre trecento pubblicazioni.",
+  "biografia": "Ha insegnato storia della medicina al Campus Bio-Medico di Roma e ha fatto parte del Comitato nazionale per la bioetica. È autrice di oltre trecento pubblicazioni.",
   "nota": "Nell’ultima legislatura era iscritta al gruppo di Forza Italia. Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22712",
    "xv-binetti1",
    "xv-binetti2",
    "ddl-29336",
-   "ddl-30003"
+   "ddl-30003",
+   "ps-binetti",
+   "ddl-49298",
+   "ddl-51368"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le cure",
+    "testo": [
+     "La sua proposta per una rete di cure palliative, unita ad altre, diventò la legge 38 del 2010, che garantisce anche la terapia del dolore. Propose inoltre misure contro la dipendenza dal gioco d’azzardo.",
+     "Nel 2018 chiese più sostegno alla ricerca sulle malattie rare e, l’anno dopo, aiuti alle famiglie dei bambini malati."
+    ]
+   },
+   {
+    "titolo": "La famiglia e i diritti",
+    "testo": [
+     "Alla Camera, nel 2008, propose congedi rafforzati per i genitori dei bambini nati prematuri e aiuti alle giovani famiglie in cerca di casa. Dal 2018 al 2022 fu vicepresidente della commissione del Senato per i diritti umani."
+    ]
+   }
+  ],
+  "camera": "https://storia.camera.it/deputato/paola-binetti-19430329"
  },
  {
   "id": "boccia",
@@ -27248,7 +27382,7 @@
    "Sindaca"
   ],
   "sintesi": "Insegnante di musica, fu sindaca nell’Appennino reggiano e poi senatrice.",
-  "biografia": "Dal 1995 al 2004 fu sindaca del suo paese, poi presidente della Comunità montana. In Senato fu più volte vicepresidente della commissione Agricoltura e nel 2015 propose di insegnare a scuola il valore del cibo. Altre sue proposte riguardavano i terreni di montagna abbandonati, l’agricoltura biologica e il paesaggio rurale. La musica, ha scritto, le è servita in politica: insegna l’elasticità e l’armonia.",
+  "biografia": "Cominciò negli anni Ottanta a occuparsi di cultura e territorio. Dal 1995 al 2004 fu sindaca del suo paese, poi presidente della Comunità montana.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22770",
@@ -27256,10 +27390,29 @@
    "xv-pignedoli2",
    "ddl-28196",
    "ddl-27206",
-   "ddl-31319"
+   "ddl-31319",
+   "ddl-27205",
+   "ddl-40038",
+   "ddl-35076",
+   "ddl-46668"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’agricoltura",
+    "testo": [
+     "In Senato fu più volte vicepresidente della commissione Agricoltura. Le sue prime proposte riguardavano l’acqua, l’agricoltura biologica e i terreni di montagna abbandonati. Poi si occupò del paesaggio rurale e della dieta mediterranea.",
+     "Nel 2015 propose di insegnare a scuola il valore del cibo. L’anno dopo presentò un testo per aiutare le persone con autismo a lavorare nelle aziende agricole."
+    ]
+   },
+   {
+    "titolo": "Matilde e la musica",
+    "testo": [
+     "Nel 2010 chiese una legge per studiare la figura di Matilde di Canossa. La musica, ha scritto, le è servita in politica: insegna l’elasticità e l’armonia."
+    ]
+   }
+  ]
  },
  {
   "id": "rame",
@@ -27672,15 +27825,38 @@
    "Senatrice"
   ],
   "sintesi": "Avvocata penalista, dopo dieci anni alla Camera è passata al Senato.",
-  "biografia": "Torinese, si è laureata in giurisprudenza. Dal 2013 al 2018 fu segretaria dell’Ufficio di presidenza della Camera e guidò il suo gruppo nella Giunta per le autorizzazioni, che decide sulle richieste dei magistrati nei confronti di chi siede in Parlamento. È stata rieletta al Senato nel 2022. Alla Camera aveva proposto norme sui compensi per chi difende le persone senza mezzi, a spese dello Stato.",
+  "biografia": "Torinese, si è laureata in giurisprudenza. Alla Camera propose norme sui compensi per chi difende le persone senza mezzi, a spese dello Stato.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25411",
-   "ddl-34259"
+   "ddl-34259",
+   "ps-rossomando",
+   "post-vicepres",
+   "ddl-47287",
+   "ddl-52954",
+   "ddl-55210",
+   "ddl-57432",
+   "ddl-59354"
   ],
   "camera": "https://storia.camera.it/deputato/anna-rossomando-19630630",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Alla Camera",
+    "testo": [
+     "Dal 2013 al 2018 fu segretaria dell’Ufficio di presidenza e guidò il suo gruppo nella Giunta per le autorizzazioni, che decide sulle richieste dei magistrati nei confronti di chi siede in Parlamento.",
+     "Nel 2016 propose di riconoscere la maternità dell’avvocata come motivo per rinviare un’udienza penale."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Il 28 marzo 2018 è stata eletta vicepresidente del Senato, dove è tornata nel 2022. Ha chiesto un riconoscimento per legge dell’Istituto Parri, la rete degli istituti che studiano la Resistenza.",
+     "Altri suoi testi riguardano il consumo di suolo, i disturbi dell’apprendimento e, nel 2025, il reddito e la sicurezza di chi fa consegne in città."
+    ]
+   }
+  ]
  },
  {
   "id": "calabria",
@@ -28743,15 +28919,41 @@
    "Senatrice"
   ],
   "sintesi": "Firmò una proposta per inserire lo sport nella Costituzione.",
-  "biografia": "Propose anche di far pagare meno tasse a chi si iscrive in palestra o in piscina. Prima di entrare in Parlamento lavorava per l’associazione dei Comuni del Veneto. Alla Camera fu vicepresidente della commissione Affari sociali dal 2013 al 2018; al Senato, dal 2022 al 2025, lo è stata di quella che si occupa di sanità e lavoro. Per il suo partito segue lo sport.",
+  "biografia": "Prima di entrare in Parlamento lavorava per l’associazione dei Comuni del Veneto.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25402",
-   "amb-sbrollini"
+   "amb-sbrollini",
+   "ddl-54151",
+   "ddl-50771",
+   "ddl-58816",
+   "ddl-41695",
+   "ddl-51894"
   ],
   "camera": "https://storia.camera.it/deputato/daniela-sbrollini-19710930",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Lo sport",
+    "testo": [
+     "Nel giugno del 2021 presentò il testo per scrivere lo sport nell’articolo 33 della Costituzione. Confluì nel testo approvato al Senato nel marzo del 2022. Propose anche di far pagare meno tasse a chi si iscrive in palestra o in piscina."
+    ]
+   },
+   {
+    "titolo": "La salute e i bambini",
+    "testo": [
+     "Alla Camera fu vicepresidente della commissione Affari sociali dal 2013 al 2018; al Senato, dal 2022 al 2025, lo è stata di quella che si occupa di sanità e lavoro.",
+     "Ha chiesto che tutti i bambini possano andare alla mensa scolastica. Un altro testo riguarda le persone con fibromialgia."
+    ]
+   },
+   {
+    "titolo": "Vicenza",
+    "testo": [
+     "Nel 2013 propose di dichiarare monumento nazionale la Basilica Palladiana di Vicenza e nel 2019 il Ponte degli alpini sul Brenta."
+    ]
+   }
+  ]
  },
  {
   "id": "albini",
@@ -30153,16 +30355,33 @@
    "Assessora"
   ],
   "sintesi": "Sindaca di Copparo, propose una banca delle terre per i giovani agricoltori.",
-  "biografia": "Dal 1986 insegnò discipline aziendali nelle scuole del Ferrarese. A Copparo fu assessora alla Cultura, alla Scuola e ai Servizi sociali per quasi sette anni. Nel 2004 fu eletta sindaca. Al Senato lavorò dieci anni nella commissione Agricoltura. Nel 2011 presentò, preparato con i giovani del settore, un testo per creare la Banca delle terre agricole. L’idea entrò poi in un’altra legge e fu realizzata da Ismea.",
+  "biografia": "Dal 1986 insegnò discipline aziendali nelle scuole del Ferrarese. Si avvicinò alla politica nel 1995, da indipendente.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25226",
    "pd-bertuzzi",
    "sole-bertuzzi",
-   "ddl-36729"
+   "ddl-36729",
+   "ddl-36790",
+   "ddl-40760"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Copparo",
+    "testo": [
+     "Fu assessora alla Cultura, alla Scuola e ai Servizi sociali per quasi sette anni. Nel giugno del 2004 fu eletta sindaca con il 65,75 per cento dei voti. Dal 2006 presiedette la conferenza dei sindaci dei sei Comuni della zona."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Lavorò dieci anni nella commissione Agricoltura. Nel 2011 presentò, preparato con i giovani del settore, un testo per creare la Banca delle terre agricole. L’idea entrò poi in un’altra legge e fu realizzata da Ismea.",
+     "Nello stesso anno propose norme per avere più donne alla guida degli enti pubblici. Nel 2013 chiese di introdurre il reato di tortura."
+    ]
+   }
+  ]
  },
  {
   "id": "granaiola",
