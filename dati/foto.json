@@ -931,8 +931,8 @@
  },
  "biondelli": {
   "autore": "Camera dei deputati",
-  "licenza": "CC BY 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "licenza": "CC BY-NC-ND 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/17-303028",
   "l": 250,
   "a": 346,
@@ -5846,8 +5846,8 @@
  },
  "nirenstein": {
   "autore": "Camera dei deputati",
-  "licenza": "CC BY 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "licenza": "CC BY-NC-ND 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/16-302766",
   "l": 250,
   "a": 346,
@@ -6007,8 +6007,8 @@
  },
  "pannarale": {
   "autore": "Camera dei deputati",
-  "licenza": "CC BY 4.0",
-  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "licenza": "CC BY-NC-ND 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it",
   "pagina": "https://www.camera.it/deputati/elenco/17-305883",
   "l": 250,
   "a": 346,
@@ -10031,5 +10031,13 @@
   "da": "sito del Parlamento europeo",
   "l": 170,
   "a": 215
+ },
+ "verrotti": {
+  "autore": "autore non noto",
+  "licenza": "Per gentile concessione",
+  "pagina": "https://www.comune.pianella.pe.it/",
+  "da": "Comune di Pianella",
+  "l": 387,
+  "a": 560
  }
 }

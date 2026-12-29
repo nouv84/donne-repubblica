@@ -4262,6 +4262,7 @@
   "id": "verrotti",
   "nome": "Briseide",
   "cognome": "Verrotti",
+  "nascita": "1885-10-11",
   "morte": "1969-12-03",
   "regione": "Abruzzo",
   "comune": "Pianella",
@@ -4273,13 +4274,14 @@
   ],
   "sintesi": "Guidò Pianella nel dopoguerra: scuole, strade, acqua nelle campagne.",
   "biografia": "Veniva da una famiglia di amministratori del paese. Pianella votò il 17 marzo 1946 e il Consiglio la nominò sindaca undici giorni dopo. Nelle carte dell’archivio comunale restano le tracce del suo lavoro: gli elenchi dei bambini che non andavano a scuola e i richiami ai genitori, l’assistenza a madri e neonati, le analisi sui cibi in vendita. Fece progettare i fontanini rurali e un acquedotto per le contrade Astignano e Partenza, e nel 1949 il Comune chiese di entrare nel consorzio della Val Pescara. Nel 2025 la stanza del sindaco ha preso il suo nome.",
-  "nota": "Morì a Pianella a 84 anni, quindi era nata fra il 1884 e il 1885: data e luogo di nascita non sono indicati nelle fonti consultate. Entrambe la chiamano terza sindaca d’Italia; non assegniamo graduatorie, perché le date degli altri Comuni non sono confrontabili con sicurezza.",
+  "nota": "La data di nascita ci è stata comunicata dal Comune di Pianella nel dicembre 2026. Il luogo non è indicato nelle fonti consultate. Più fonti la chiamano terza sindaca d’Italia; non assegniamo graduatorie, perché le date degli altri Comuni non sono confrontabili con sicurezza.",
   "fonti": [
    "dpo-verrotti",
-   "ilpescara-verrotti"
+   "ilpescara-verrotti",
+   "lacerba-verrotti"
   ],
   "raccolta": "sindache-1946",
-  "stato": "date-mancanti"
+  "stato": "dati-verificati"
  },
  {
   "id": "gallo",

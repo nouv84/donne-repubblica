@@ -21,6 +21,8 @@ def righe(d,t,f,largo):
     return r
 def ritaglia(im,w,h,taglio):
     # come object-fit:cover con object-position (di solito 50% 20%)
+    if taglio=='intera':
+        t=Image.new('RGB',(w,h),FONDO);k=min(w/im.width,h/im.height);im=im.resize((round(im.width*k),round(im.height*k)),Image.LANCZOS);t.paste(im,((w-im.width)//2,(h-im.height)//2));return t
     px,py=([float(v.strip('%'))/100 for v in taglio.split()] if taglio else (.5,.2))
     k=max(w/im.width,h/im.height);im=im.resize((max(w,round(im.width*k)),max(h,round(im.height*k))),Image.LANCZOS)
     x=round((im.width-w)*px);y=round((im.height-h)*py);return im.crop((x,y,x+w,y+h))
