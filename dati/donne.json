@@ -13521,7 +13521,7 @@
    "Sindaca"
   ],
   "sintesi": "Fu la prima donna alla guida di Senigallia.",
-  "biografia": "Era insegnante elementare. Da deputata seguì ambiente e lavori pubblici. Quando l’Adriatico si riempì di alghe, nel 1989, intervenne sugli aiuti alla costa. Nella commissione per le questioni regionali continuò a lavorare anche da senatrice. Nel 1992 chiese pedaggi più bassi per il tratto di autostrada adriatica fra Rimini e Termoli. Un’altra proposta di quell’anno riguardava la vendita delle case popolari. Nell’aprile del 2000 fu eletta sindaca e cinque anni dopo la confermarono. A Senigallia istituì, nel 2001, il Consiglio delle Donne.",
+  "biografia": "Era insegnante elementare. Lavorò nella commissione per le questioni regionali, prima da deputata e poi da senatrice.",
   "nota": "Non abbiamo notizie sulla sua morte: trattiamo la scheda come quella di una persona vivente e riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-83",
@@ -13531,11 +13531,27 @@
    "vs-primati",
    "dib-angeloni",
    "sen11-659",
-   "sen11-618"
+   "sen11-618",
+   "ps-angeloni"
   ],
   "camera": "https://storia.camera.it/deputato/luana-angeloni-19520313",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La costa adriatica",
+    "testo": [
+     "Da deputata seguì ambiente e lavori pubblici. Quando l’Adriatico si riempì di alghe, nel 1989, intervenne sugli aiuti alla costa. Due anni dopo propose nuove norme sulle concessioni demaniali.",
+     "Nel 1987 aveva chiesto di rendere gratuito un tratto dell’autostrada adriatica; dal Senato, nel 1992, domandò almeno pedaggi più bassi fra Rimini e Termoli. Un’altra proposta di quell’anno riguardava la vendita delle case popolari."
+    ]
+   },
+   {
+    "titolo": "Sindaca",
+    "testo": [
+     "Nell’aprile del 2000 fu eletta sindaca e cinque anni dopo la confermarono. Nell’ottobre del 2001 istituì il Consiglio delle Donne, che porta in Comune le proposte di cittadine, associazioni e sindacati."
+    ]
+   }
+  ]
  },
  {
   "id": "callari-galli",
@@ -21709,18 +21725,34 @@
    "Deputata"
   ],
   "sintesi": "Cinque legislature in Parlamento e due candidature a sindaca della sua città.",
-  "biografia": "Avvocata, laureata anche in lettere antiche, fu contattata nell’autunno del 1993, quando Forza Italia non esisteva ancora. Nel 1997 e poi una seconda volta provò a guidare Lamezia Terme, senza riuscirci. Ebbe l’incarico di segretaria nella Commissione Giustizia della Camera. Propose norme per la salute e il lavoro dei detenuti; nel 2001, da senatrice, il riconoscimento della lingua dei segni. Nel 2005 diventò presidente della commissione per le pari opportunità del Senato. Nel novembre 2011 passò all’Unione di Centro.",
+  "biografia": "Avvocata, laureata anche in lettere antiche, fu contattata nell’autunno del 1993, quando Forza Italia non esisteva ancora.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-762",
    "cc-dippolito",
    "ddl-3870",
    "ddl-12024",
-   "ddl-16338"
+   "ddl-16338",
+   "ps-dippolito-vitale"
   ],
   "camera": "https://storia.camera.it/deputato/ida-d-ippolito-19480307",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il carcere e i diritti",
+    "testo": [
+     "Ebbe l’incarico di segretaria nella Commissione Giustizia della Camera. Propose norme per la salute e il lavoro dei detenuti. Nel 2001, da senatrice, chiese di riconoscere la lingua dei segni; cinque anni dopo ci riprovò alla Camera.",
+     "Un’altra proposta puniva la violenza morale sul lavoro. Nel 2005 diventò presidente della commissione per le pari opportunità del Senato."
+    ]
+   },
+   {
+    "titolo": "La Calabria",
+    "testo": [
+     "Nel 1997 e poi una seconda volta provò a guidare Lamezia Terme, senza riuscirci. In Parlamento si occupò anche delle riserve marine calabresi. Nel novembre 2011 passò all’Unione di Centro."
+    ]
+   }
+  ]
  },
  {
   "id": "siliquini",
@@ -21998,18 +22030,40 @@
    "Senatrice"
   ],
   "sintesi": "Giornalista, ha unito la politica dei partiti e quella del femminismo.",
-  "biografia": "È figlia di Gerardo Chiaromonte, dirigente del Pci. In Senato lavorò nella Commissione Sanità e sostenne la battaglia per il testamento biologico. Propose anche leggi sul teatro, sullo spettacolo dal vivo e sulla ricerca nelle discipline umanistiche. Con la collaboratrice Antonia Tomassini ha raccontato quegli anni in un libro dal titolo ironico, “Il Parlamento non è un pranzo di gala”.",
+  "biografia": "È figlia di Gerardo Chiaromonte, dirigente del Pci. Laureata in filosofia, ha lavorato come giornalista.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-580",
    "da-chiaromonte",
    "ddl-16590",
    "ddl-17191",
-   "ddl-18135"
+   "ddl-18135",
+   "ps-chiaromonte",
+   "ddl-33275"
   ],
   "camera": "https://storia.camera.it/deputato/franca-chiaromonte-19570106",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La cultura",
+    "testo": [
+     "Propose leggi sul teatro, sullo spettacolo dal vivo, sulle città storiche e sulla ricerca nelle discipline umanistiche. Un suo testo del 2002 sulle copie di libri e documenti da conservare nelle biblioteche confluì nella legge sul deposito legale, del 2004."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Lavorò nella Commissione Sanità e sostenne la battaglia per il testamento biologico, su cui aveva già presentato una proposta nel 2006. Chiese anche una legge per la tutela degli animali."
+    ]
+   },
+   {
+    "titolo": "Il libro",
+    "testo": [
+     "Con la collaboratrice Antonia Tomassini ha raccontato quegli anni in un libro dal titolo ironico, “Il Parlamento non è un pranzo di gala”."
+    ]
+   }
+  ]
  },
  {
   "id": "amici",
@@ -22181,18 +22235,43 @@
    "Assessora"
   ],
   "sintesi": "Da sindaca sostenne i commercianti che dicevano no al pizzo.",
-  "biografia": "Cominciò giovanissima alla Camera del lavoro di San Vito dei Normanni, tra i braccianti. Guidò il Comune negli anni delle estorsioni e appoggiò l’Acias, che BrindisiReport ricorda come il primo comitato antiracket della Puglia. Dopo dodici anni in Parlamento fu nominata assessora regionale al Personale. Alla Camera propose una legge per la cura della sclerosi multipla e una per il recupero delle strade dei pellegrini diretti in Terra Santa. Al Senato propose una Giornata della memoria per i marinai scomparsi in mare: diventò legge nel luglio del 2002.",
+  "biografia": "Cominciò giovanissima alla Camera del lavoro di San Vito dei Normanni, tra i braccianti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Gli anni da sindaca sono da verificare.",
   "fonti": [
    "senato-2321",
    "br-stanisci",
    "ddl-1584",
    "ddl-4167",
-   "ddl-17623"
+   "ddl-17623",
+   "ps-stanisci",
+   "ddl-17502",
+   "ddl-18145",
+   "ddl-22146"
   ],
   "camera": "https://storia.camera.it/deputato/rosa-stanisci-19600604",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Contro le estorsioni",
+    "testo": [
+     "Guidò il Comune negli anni delle estorsioni e appoggiò l’Acias, che BrindisiReport ricorda come il primo comitato antiracket della Puglia."
+    ]
+   },
+   {
+    "titolo": "In Parlamento",
+    "testo": [
+     "Alla Camera propose una legge per la cura della sclerosi multipla e una per il recupero delle strade dei pellegrini diretti in Terra Santa. Al Senato si occupò della malattia di Parkinson e di un centro internazionale di educazione alla pace.",
+     "Nel 2004 chiese che nei negozi, accanto alla frutta e alla verdura, fosse scritto anche il prezzo d’acquisto. Propose una Giornata della memoria per i marinai scomparsi in mare: diventò legge nel luglio del 2002."
+    ]
+   },
+   {
+    "titolo": "Alla Regione",
+    "testo": [
+     "Nel marzo del 2013 fu nominata assessora regionale al Personale nella giunta Vendola."
+    ]
+   }
+  ]
  },
  {
   "id": "cornacchione-milella",
@@ -24373,17 +24452,33 @@
    "Sindaca"
   ],
   "sintesi": "Geologa, è tornata a fare la sindaca nel paese dov’è nata.",
-  "biografia": "In quattro legislature si occupò soprattutto di ambiente e territorio, e per due guidò il suo gruppo in commissione. Nel 2007 propose una legge sui princìpi per il governo del territorio. La legge 4 del 2017, a sostegno degli studi di geologia, riprende anche una sua proposta. Dal 2014 al 2018 fu vicepresidente della commissione che vigila sulla Cassa depositi e prestiti. Oggi amministra San Romano e presiede l’Unione dei Comuni della Garfagnana.",
+  "biografia": "In quattro legislature si occupò soprattutto di ambiente e territorio, e per due guidò il suo gruppo in commissione.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "na-mariani",
    "na-geal",
    "ddl-27767",
-   "pl-mariani-raffaella-2017-4"
+   "pl-mariani-raffaella-2017-4",
+   "ps-mariani-raffaella"
   ],
   "camera": "https://storia.camera.it/deputato/raffaella-mariani-19600422",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il territorio",
+    "testo": [
+     "Nel 2007 propose una legge sui princìpi per il governo del territorio, e la ripresentò nelle due legislature seguenti. La legge 4 del 2017, a sostegno degli studi di geologia, riprende anche una sua proposta.",
+     "Nel 2013 chiese un contributo per le Mura di Lucca, che compivano cinquecento anni. Dal 2014 al 2018 fu vicepresidente della commissione che vigila sulla Cassa depositi e prestiti."
+    ]
+   },
+   {
+    "titolo": "In Garfagnana",
+    "testo": [
+     "Oggi amministra San Romano e presiede l’Unione dei Comuni della Garfagnana."
+    ]
+   }
+  ]
  },
  {
   "id": "de-simone-titti",
@@ -25914,15 +26009,31 @@
    "Assessora"
   ],
   "sintesi": "Già sindaca di Caltagirone, a settantanove anni è tornata in giunta.",
-  "biografia": "Avvocata, è stata viceprocuratrice onoraria e ha presieduto l’agenzia per lo sviluppo del Calatino. Per sette anni fece parte della commissione Giustizia della Camera. Dal 2008 fu segretaria della giunta che decide sulle autorizzazioni a procedere. Nel marzo 2026 ha preso la delega al welfare, per occuparsi, ha detto, “della parte più fragile della comunità”.",
+  "biografia": "Avvocata, è stata viceprocuratrice onoraria e ha presieduto l’agenzia per lo sviluppo del Calatino.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "leg15-302066",
    "xv-samperi1",
-   "ars-siciliane"
+   "ars-siciliane",
+   "ps-samperi"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La giustizia",
+    "testo": [
+     "Per sette anni fece parte della commissione Giustizia della Camera. Dal 2008 fu segretaria della giunta che decide sulle autorizzazioni a procedere.",
+     "In quell’anno propose un nuovo reato contro chi sfrutta gravemente il lavoro degli altri, e norme contro gli atti persecutori. Chiese anche più personale per la polizia penitenziaria e, nel 2010, regole per la riabilitazione con il cavallo."
+    ]
+   },
+   {
+    "titolo": "Di nuovo in giunta",
+    "testo": [
+     "Nel marzo 2026 ha preso la delega al welfare a Caltagirone, per occuparsi, ha detto, “della parte più fragile della comunità”."
+    ]
+   }
+  ]
  },
  {
   "id": "intrieri",
@@ -27223,16 +27334,39 @@
    "Sindaca"
   ],
   "sintesi": "Avvocata, sindaca di Roncade dal 2004 al 2014, sostiene l’autonomia del Veneto.",
-  "biografia": "Avvocata, sostiene da sempre l’autonomia del Veneto: sul referendum del 2017 ha scritto “La spallata”. In Senato sedette nel gruppo Per le Autonomie. Alla Camera propose misure per lasciare nella loro casa le famiglie in difficoltà con il mutuo. Lasciato il Parlamento, ha fondato l’associazione Veneto Vivo e dal 2022 presiede le scuole dell’infanzia paritarie della Fism di Treviso.",
+  "biografia": "Avvocata, è stata per molti anni volontaria nella sua parrocchia. In Senato sedette nel gruppo Per le Autonomie.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-22778",
    "xv-rubinato1",
    "xv-rubinato2",
-   "ddl-32574"
+   "ddl-32574",
+   "ps-rubinato",
+   "ddl-39769"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’autonomia",
+    "testo": [
+     "Sostiene da sempre l’autonomia del Veneto: sul referendum del 2017 ha scritto “La spallata”. Nel 2014 aveva proposto di cambiare gli articoli della Costituzione sull’autonomia di Regioni ed enti locali. Lasciato il Parlamento, ha fondato l’associazione Veneto Vivo."
+    ]
+   },
+   {
+    "titolo": "Case, bollette, commercio equo",
+    "testo": [
+     "Alla Camera propose misure per lasciare nella loro casa le famiglie in difficoltà con il mutuo. Un’altra proposta voleva garantire i servizi essenziali ai minori e alle persone più deboli.",
+     "Il suo testo sul commercio equo e solidale, unito ad altri, passò alla Camera nel marzo del 2016."
+    ]
+   },
+   {
+    "titolo": "Le scuole dell’infanzia",
+    "testo": [
+     "Dal 2022 presiede le scuole dell’infanzia paritarie della Fism di Treviso."
+    ]
+   }
+  ]
  },
  {
   "id": "vano",
@@ -27889,18 +28023,42 @@
    "Assessora"
   ],
   "sintesi": "Magistrata, guidò per due mandati il Comune di Lamezia Terme.",
-  "biografia": "Fu eletta sindaca nel novembre 1993 e di nuovo nel 1997. Più tardi fu assessora regionale alla Sanità. In Parlamento presiedette il Comitato per la legislazione, che controlla come sono scritte le leggi, dal luglio 2012 alla fine della legislatura. Poi passò al Senato, dove per un anno, dal marzo 2014, guidò l’inchiesta sulle intimidazioni agli amministratori locali. Nel 2015 presentò norme per proteggere meglio chi subisce queste minacce, diventate legge nel luglio del 2017. Nel febbraio dello stesso anno era stata tra chi formò il gruppo di Articolo 1. A sessantanove anni, nel 2025, si è ricandidata a sindaca di Lamezia ed è entrata in Consiglio comunale.",
+  "biografia": "Fu eletta sindaca nel novembre 1993 e di nuovo nel 1997. Più tardi fu assessora regionale alla Sanità.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25477",
    "min-1993",
    "min-1997",
    "xvi-lomoro3",
-   "ddl-47010"
+   "ddl-47010",
+   "ps-lo-moro",
+   "ddl-47178",
+   "ddl-48260"
   ],
   "camera": "https://storia.camera.it/deputato/doris-lo-moro-19550812",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le regole e le mafie",
+    "testo": [
+     "Alla Camera presiedette il Comitato per la legislazione, che controlla come sono scritte le leggi, dal luglio 2012 alla fine della legislatura. In quei mesi propose norme per sciogliere Regioni e aziende sanitarie infiltrate dalle mafie."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Per un anno, dal marzo 2014, guidò l’inchiesta sulle intimidazioni agli amministratori locali. Nel 2015 presentò norme per proteggere meglio chi subisce queste minacce, diventate legge nel luglio del 2017.",
+     "Si occupò anche dei trattamenti sanitari obbligatori e dell’equilibrio fra donne e uomini nel Consiglio superiore della magistratura. Nel febbraio del 2017 fu tra chi formò il gruppo di Articolo 1."
+    ]
+   },
+   {
+    "titolo": "Di nuovo a Lamezia",
+    "testo": [
+     "A sessantanove anni, nel 2025, si è ricandidata a sindaca ed è entrata in Consiglio comunale."
+    ]
+   }
+  ]
  },
  {
   "id": "centemero",
@@ -28064,15 +28222,33 @@
    "Senatrice"
   ],
   "sintesi": "Storica dell’arte, nella seconda metà degli anni Novanta diresse la Reggia di Caserta.",
-  "biografia": "Da deputata presentò un disegno di legge per aprire un museo sui Borboni dentro la Reggia e darle una gestione autonoma. Ricordava che mancavano i soldi per la manutenzione di ogni giorno, con un parco lungo tre chilometri. Fu vicepresidente della commissione parlamentare per la semplificazione. È entrata in Senato il 2 luglio 2019 ed è stata rieletta nel 2022.",
+  "biografia": "Fu deputata per dieci anni e vicepresidente della commissione parlamentare per la semplificazione. È entrata in Senato il 2 luglio 2019 ed è stata rieletta nel 2022.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-25429",
-   "xvi-petrenga"
+   "xvi-petrenga",
+   "ps-petrenga",
+   "ddl-52735",
+   "ddl-57053"
   ],
   "camera": "https://storia.camera.it/deputato/giovanna-petrenga-19560706",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La Reggia",
+    "testo": [
+     "Nel 2008 presentò una proposta di legge per aprire un museo sui Borboni dentro la Reggia di Caserta e darle una gestione autonoma. Ricordava che mancavano i soldi per la manutenzione di ogni giorno, con un parco lungo tre chilometri.",
+     "Cinque anni dopo propose una rete di itinerari turistici fra i luoghi della cultura."
+    ]
+   },
+   {
+    "titolo": "Al Senato",
+    "testo": [
+     "Ha chiesto di far tornare festivo il 4 novembre e, nel 2023, di valorizzare il liceo classico."
+    ]
+   }
+  ]
  },
  {
   "id": "picierno",
@@ -31371,14 +31547,15 @@
    "Sindaca"
   ],
   "sintesi": "Per dieci anni sindaca di Castelfiorentino, il paese dove è nata.",
-  "biografia": "Fu eletta sindaca nel giugno 1999, a quarantuno anni, con una lista di centrosinistra. Nel 2004 i cittadini la confermarono. Il secondo mandato finì nel giugno 2009. Quattro anni dopo fu eletta al Senato in Toscana. Da senatrice propose di recuperare le ferrovie dismesse. Nel 2018 passò alla Camera. Lì è intervenuta soprattutto nella commissione Trasporti.",
+  "biografia": "Fu eletta sindaca nel giugno 1999, a quarantuno anni, con una lista di centrosinistra. Nel 2004 i cittadini la confermarono. Il secondo mandato finì nel giugno 2009. Quattro anni dopo fu eletta al Senato in Toscana. Da senatrice propose di recuperare le ferrovie dismesse. Nel 2016 chiese di togliere dal codice civile l’obbligo di fedeltà fra i coniugi. Nel 2018 passò alla Camera. Lì è intervenuta soprattutto nella commissione Trasporti.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "senato-29060",
    "min-1999",
    "min-2005",
    "tutt-cantini",
-   "ddl-44391"
+   "ddl-44391",
+   "ddl-46539"
   ],
   "raccolta": "parlamento",
   "stato": "dati-verificati",
@@ -40887,10 +41064,21 @@
    "cam-19-lazzarini",
    "cam-18-lazzarini",
    "opo-lazzarini",
-   "qs-lazzarini"
+   "qs-lazzarini",
+   "ddl-56420",
+   "ddl-57479",
+   "ddl-57893"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Altre proposte",
+    "testo": [
+     "Nel 2023 ha proposto una Giornata nazionale sul tumore al seno e il riconoscimento della sindrome da fatica cronica. L’anno dopo un testo contro lo spreco di cibo nei ristoranti, per portare a casa quello che resta nel piatto."
+    ]
+   }
+  ]
  },
  {
   "id": "lucaselli",
