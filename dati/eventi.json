@@ -418,7 +418,9 @@
   "quando": "13 maggio",
   "titolo": "Il ricorso di Rosa Oliva",
   "testo": "Era stata esclusa dal concorso per la carriera in prefettura perché donna. La Corte costituzionale le dà ragione e cancella la norma del 1919.",
-  "donne": [],
+  "donne": [
+   "oliva"
+  ],
   "fonti": [
    "cc-33-60",
    "ansa-mostra"
@@ -468,6 +470,19 @@
    "rodano"
   ],
   "fonti": []
+ },
+ {
+  "anno": 1966,
+  "quando": "Dicembre",
+  "titolo": "Il no di Franca Viola",
+  "testo": "A Trapani si processa l’uomo che l’ha rapita. Lei ha rifiutato di sposarlo: per il Codice penale le nozze avrebbero cancellato il reato.",
+  "donne": [
+   "viola"
+  ],
+  "fonti": [
+   "post-viola",
+   "edd-viola"
+  ]
  },
  {
   "anno": 1967,

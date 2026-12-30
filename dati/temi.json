@@ -544,6 +544,7 @@
    "La legge Merlin",
    "L’Europa e il divorzio",
    "La legge sul divorzio",
+   "Il no di Franca Viola",
    "Il nuovo diritto di famiglia",
    "Nascono i consultori",
    "La legge sull’interruzione di gravidanza",
@@ -659,6 +660,7 @@
   ],
   "eventi": [
    "Le violenze di guerra arrivano alla Camera",
+   "Il no di Franca Viola",
    "Reato contro la persona",
    "Un processo per stupro in televisione",
    "Fine del delitto d’onore",
@@ -671,6 +673,12 @@
    "Dieci senatrici contro la violenza sessuale"
   ],
   "gruppi": [
+   {
+    "titolo": "Chi disse di no",
+    "donne": {
+     "viola": "Nel 1966 rifiutò il matrimonio riparatore e affrontò il processo."
+    }
+   },
    {
     "titolo": "In Parlamento, al governo, in Europa",
     "donne": {
@@ -755,6 +763,7 @@
   ],
   "eventi": [
    "Nascono l’Udi e il Centro italiano femminile",
+   "Il ricorso di Rosa Oliva",
    "Via le “attitudini”",
    "Tutte le professioni, anche la magistratura",
    "Parità sul lavoro",
@@ -833,7 +842,8 @@
      "alfonzi": "Partecipò ai gruppi di autocoscienza del movimento femminista.",
      "locatelli-pia": "Guidò l’Internazionale socialista delle donne.",
      "forenza": "Ha studiato le femministe del Pci fra il 1970 e il 1991.",
-     "rondinelli": "Guidò il coordinamento delle donne nella federazione Cisl del commercio e del turismo."
+     "rondinelli": "Guidò il coordinamento delle donne nella federazione Cisl del commercio e del turismo.",
+     "oliva": "Con il suo ricorso aprì alle donne i concorsi pubblici. Nel 2010 fondò la Rete per la Parità."
     }
    },
    {

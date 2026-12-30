@@ -60616,5 +60616,100 @@
     ]
    }
   ]
+ },
+ {
+  "id": "oliva",
+  "nome": "Rosa",
+  "cognome": "Oliva",
+  "nascita": "1934",
+  "vivente": true,
+  "luogo": "Salerno",
+  "regione": "Campania",
+  "titolo": "il ricorso che aprì i concorsi alle donne",
+  "ruoli": [
+   "Diritti civili"
+  ],
+  "sintesi": "Esclusa da un concorso perché donna, fece ricorso. La Corte costituzionale le diede ragione.",
+  "biografia": "Nel 1958 si laureò in Scienze politiche alla Sapienza di Roma e fece domanda per diversi concorsi pubblici. Uno era quello per la carriera in prefettura. Il bando chiedeva di essere uomini, e lei lo sapeva.",
+  "raccolta": "diritti",
+  "stato": "dati-verificati",
+  "fonti": [
+   "cc-33-60",
+   "rete-oliva",
+   "ftnews-oliva",
+   "luce-oliva",
+   "adn-oliva"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Per l’anagrafe si chiama Rosa Oliva, ma è conosciuta anche come Rosanna Oliva de Conciliis. Le fonti lette danno solo l’anno di nascita.",
+  "capitoli": [
+   {
+    "titolo": "Un rifiuto messo per iscritto",
+    "testo": [
+     "La convocarono in commissariato per dirle che la domanda era respinta. Si fece dare la risposta per iscritto e la portò a Costantino Mortati, il professore con cui si era laureata. Mortati era stato alla Costituente e accettò di difenderla.",
+     "La legge del 1919 escludeva le donne dagli uffici pubblici che danno poteri sui cittadini. La Costituzione, all’articolo 51, dice invece che uomini e donne vi accedono in condizioni di eguaglianza."
+    ]
+   },
+   {
+    "titolo": "La sentenza 33",
+    "testo": [
+     "Il 13 maggio 1960 la Corte costituzionale cancellò quella norma. Per le donne si aprirono la carriera in prefettura e quella diplomatica. Tre anni dopo una legge, proposta da Maria Giulia Cocco, aprì anche la magistratura."
+    ]
+   },
+   {
+    "titolo": "Dopo il ricorso",
+    "testo": [
+     "Per tredici anni lavorò nell’amministrazione finanziaria dello Stato. Più tardi fu consulente giuridica alla Camera e al Senato.",
+     "Nel 2006 fondò l’associazione “Aspettare stanca”, per portare più donne dove si decide, e nel 2010 la Rete per la Parità. Nel 2024, a novant’anni, parlò alla commissione Giustizia sul cognome della madre ai figli.",
+     "L’8 marzo 2021 Sergio Mattarella ricordò il suo ricorso al Quirinale. Qualche giorno dopo la ricevette: “L’Italia le deve riconoscenza”, le disse."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "viola",
+  "nome": "Franca",
+  "cognome": "Viola",
+  "nascita": "1948-01-09",
+  "vivente": true,
+  "luogo": "Alcamo",
+  "regione": "Sicilia",
+  "titolo": "il no al matrimonio riparatore",
+  "ruoli": [
+   "Diritti civili"
+  ],
+  "sintesi": "A diciassette anni rifiutò il matrimonio riparatore. Quindici anni dopo la legge lo abolì.",
+  "biografia": "Era figlia di contadini di Alcamo, in provincia di Trapani. Il 26 dicembre 1965 l’uomo con cui era stata fidanzata la rapì, con un gruppo di complici. La tenne prigioniera per giorni e le usò violenza. La liberò la polizia, con l’aiuto dei genitori.",
+  "raccolta": "diritti",
+  "stato": "dati-verificati",
+  "fonti": [
+   "post-viola",
+   "edd-viola",
+   "notches-viola",
+   "unita-viola",
+   "l-onore"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo i fatti pubblici. Per la nascita seguiamo Il Post, che nel gennaio 2018 ne ricordava i settant’anni; l’Enciclopedia delle donne indica il 1947. Anche il giorno della liberazione cambia: il 2 gennaio 1966 per Il Post, il 6 per l’Enciclopedia.",
+  "capitoli": [
+   {
+    "titolo": "Che cosa diceva la legge",
+    "testo": [
+     "L’articolo 544 del Codice penale cancellava il reato se il colpevole sposava la donna che aveva violentato. Si chiamava matrimonio riparatore. Molte lo accettavano, perché rifiutare voleva dire essere considerate disonorate."
+    ]
+   },
+   {
+    "titolo": "Il no",
+    "testo": [
+     "Franca Viola disse di no, e la sua famiglia stette dalla sua parte. Il padre Bernardo si costituì parte civile, nonostante le minacce.",
+     "Il processo si aprì a Trapani nel dicembre del 1966 e lo seguirono i giornali di tutta Italia. Lei andò a ogni udienza. Il rapitore fu condannato a undici anni."
+    ]
+   },
+   {
+    "titolo": "Quindici anni per cambiare il codice",
+    "testo": [
+     "Il matrimonio riparatore restò nel codice fino al 5 agosto 1981. Lo abolì la legge 442, la stessa che cancellò il delitto d’onore. Alla Camera ne fu relatrice Angela Bottari.",
+     "L’8 marzo 2014 Giorgio Napolitano la nominò Grande Ufficiale dell’Ordine al merito della Repubblica, per il “coraggioso gesto di rifiuto del matrimonio riparatore”."
+    ]
+   }
+  ]
  }
 ]
