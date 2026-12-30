@@ -20698,15 +20698,52 @@
    "Deputata"
   ],
   "sintesi": "Storica del cinema, fu tra le fondatrici del Centro delle donne di Bologna.",
-  "biografia": "Insegnò a lungo al Dams. Con l’associazione Orlando, che presiedette dal 1989 al 1992, aprì a Bologna un centro di documentazione delle donne tra i più importanti d’Europa. Da deputata lavorò perché avesse sede nell’ex convento di Santa Cristina. Alla Camera guidò il suo gruppo nella Commissione Cultura. Tra le leggi nate anche da sue proposte c’è quella del 2004 contro il maltrattamento degli animali. Ha scritto saggi sul cinema muto e libri di racconto.",
+  "biografia": "Insegnò a lungo al Dams. Con l’associazione Orlando, che presiedette dal 1989 al 1992, aprì a Bologna un centro di documentazione delle donne tra i più importanti d’Europa. Da deputata lavorò perché avesse sede nell’ex convento di Santa Cristina. Alla Camera guidò il suo gruppo nella Commissione Cultura. È la prima firmataria della legge del 2004 contro il maltrattamento degli animali. Ha scritto saggi sul cinema muto e libri di racconto.",
   "fonti": [
    "bo-grignaffini",
    "bt-grignaffini",
-   "pl-grignaffini-2004-189"
+   "pl-grignaffini-2004-189",
+   "ps-grignaffini",
+   "po-grignaffini",
+   "legge-189-2004",
+   "ddl-13942",
+   "ddl-14932",
+   "ddl-14933",
+   "ddl-13941",
+   "ddl-21184",
+   "ddl-22379",
+   "ddl-18134"
   ],
   "camera": "https://storia.camera.it/deputato/giovanna-grignaffini-19490820",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge sugli animali",
+    "testo": [
+     "La propose nel giugno del 2001, all’inizio della legislatura. Vieta di maltrattare gli animali e di usarli nei combattimenti clandestini. Dopo i passaggi fra Camera e Senato fu approvata nel luglio del 2004."
+    ]
+   },
+   {
+    "titolo": "Il cinema e la musica",
+    "testo": [
+     "Presentò una legge sulla musica, arrivata in aula nell’ottobre del 2005, e una sulla circolazione dei film. Chiese anche di riordinare la Siae e le regole sul diritto d’autore.",
+     "Nel 2004 propose di tutelare le piccole “televisioni di strada”."
+    ]
+   },
+   {
+    "titolo": "Le donne e la cultura",
+    "testo": [
+     "Alla fine di quell’anno depositò un testo per sostenere le iniziative culturali promosse dalle donne."
+    ]
+   },
+   {
+    "titolo": "L’università e le città",
+    "testo": [
+     "Si occupò delle accademie di belle arti e dei professori universitari. Nel 2002 presentò norme a tutela delle città storiche."
+    ]
+   }
+  ]
  },
  {
   "id": "gaiotti-de-biase",
@@ -25531,10 +25568,40 @@
    "ce-ioannucci",
    "ddl-21060",
    "ddl-18053",
-   "ddl-17482"
+   "ddl-17482",
+   "ddl-19359",
+   "ddl-19281",
+   "ddl-19641",
+   "ddl-21285",
+   "ddl-19882",
+   "ddl-19917",
+   "ddl-18169",
+   "ddl-19960",
+   "ddl-17362"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’Abruzzo",
+    "testo": [
+     "Nel 2003 chiese un contributo per il Parco nazionale d’Abruzzo, Lazio e Molise, che era in crisi. Altri testi riguardavano un auditorium ad Avezzano e la canonica della basilica di Trasacco.",
+     "Nel 2004 propose di finanziare a Balsorano il “Paese della Lira”."
+    ]
+   },
+   {
+    "titolo": "I referendum",
+    "testo": [
+     "Nel giugno del 2003 presentò due testi sui referendum: uno cambiava l’articolo 75 della Costituzione, l’altro le norme sulle spese. La commissione cominciò a esaminarli due anni dopo."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Voleva aiutare chi perde il lavoro dopo i quarantacinque anni e semplificare l’iscrizione all’anagrafe degli italiani all’estero. Nel 2002 propose di istituire la provincia della Versilia."
+    ]
+   }
+  ]
  },
  {
   "id": "schirru",
@@ -32199,11 +32266,42 @@
    "sassilive-antezza",
    "lucano-antezza",
    "ddl-36533",
-   "ddl-34177"
+   "ddl-34177",
+   "ps-antezza",
+   "po-antezza",
+   "ddl-40181",
+   "ddl-40672",
+   "ddl-40730",
+   "ddl-40151",
+   "ddl-41487",
+   "ddl-41183",
+   "ddl-41610",
+   "ddl-40182"
   ],
   "camera": "https://storia.camera.it/deputato/maria-antezza-19651110",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I bambini",
+    "testo": [
+     "Dall’ottobre del 2013 al marzo del 2018 fu segretaria della commissione parlamentare per l’infanzia e l’adolescenza.",
+     "Propose un unico percorso educativo dalla nascita ai sei anni e il pediatra fino ai diciotto. Presentò anche norme sulle comunità che accolgono i minori e sulla televisione."
+    ]
+   },
+   {
+    "titolo": "Le donne",
+    "testo": [
+     "Nel 2013 chiese un fondo nazionale per le case e i centri delle donne e uno per risarcire chi ha subito violenza sessuale."
+    ]
+   },
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Voleva un’agenzia nazionale per la sicurezza sul lavoro e tutele per chi era stato esposto all’amianto. Un altro testo riordinava la professione di assistente sociale."
+    ]
+   }
+  ]
  },
  {
   "id": "maraventano",
@@ -34512,11 +34610,41 @@
   "fonti": [
    "min-2004",
    "min-2009",
-   "cam-biologico"
+   "cam-biologico",
+   "ps-incerti",
+   "po-incerti",
+   "ddl-49384",
+   "ddl-51428",
+   "ddl-52237",
+   "ddl-49907",
+   "ddl-48942",
+   "ddl-49151",
+   "ddl-49267"
   ],
   "camera": "https://storia.camera.it/deputato/antonella-incerti-19600707",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La terra",
+    "testo": [
+     "Nel 2018 propose di dare lavoro nei campi a persone con autismo, affiancate da un tutor. L’anno dopo presentò un testo per recuperare i castagneti e uno per il pomodoro riccio di Parma."
+    ]
+   },
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Presentò norme sulle pensioni, sui licenziamenti e sul diritto dei lavoratori a essere informati e consultati. Un’altra proposta riguardava le cooperative di comunità, un’altra ancora la Stella al merito del lavoro."
+    ]
+   },
+   {
+    "titolo": "La parità e le tradizioni",
+    "testo": [
+     "In entrambe le legislature propose una legge quadro per la parità fra donne e uomini.",
+     "Nel 2018 chiese di sostenere i cortei in costume e le rievocazioni storiche."
+    ]
+   }
+  ]
  },
  {
   "id": "casellato",
@@ -34791,11 +34919,43 @@
   "fonti": [
    "min-2010",
    "min-2015",
-   "cam-mura"
+   "cam-mura",
+   "ps-mura-romina",
+   "po-mura-romina",
+   "lg-2017-105",
+   "legge-92-2019-n",
+   "lg-2022-93",
+   "ddl-45787",
+   "ddl-51106",
+   "ddl-49476",
+   "ddl-49479",
+   "ddl-53938"
   ],
   "camera": "https://storia.camera.it/deputato/romina-mura-19700521",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte arrivate in una legge",
+    "testo": [
+     "Nel 2015 chiese di punire chi minaccia o aggredisce gli amministratori locali. Il testo fu assorbito in quello diventato legge nel luglio del 2017.",
+     "La sua proposta sull’educazione civica a scuola fu unita ad altre e approvata dalla Camera nel maggio del 2019. La legge è di agosto.",
+     "Per due volte chiese all’Italia di ratificare la Convenzione di Stoccolma sulle sostanze inquinanti che restano a lungo nell’ambiente. La ratifica arrivò nel luglio del 2022."
+    ]
+   },
+   {
+    "titolo": "I piccoli paesi e la Sardegna",
+    "testo": [
+     "Propose un reddito per chi va a vivere nei comuni con meno di tremila abitanti. Presentò due volte anche norme per garantire i collegamenti marittimi con la Sardegna."
+    ]
+   },
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Nel 2021 depositò una proposta per riordinare le regole sul lavoro agile."
+    ]
+   }
+  ]
  },
  {
   "id": "savino-sandra",
@@ -35736,11 +35896,43 @@
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
    "cam-ruocco",
-   "dait-pol18"
+   "dait-pol18",
+   "ps-ruocco",
+   "po-ruocco",
+   "lg-2019-28",
+   "ddl-49989",
+   "ddl-50023",
+   "ddl-50475",
+   "ddl-51803",
+   "ddl-50042",
+   "ddl-41306",
+   "ddl-40924"
   ],
   "camera": "https://storia.camera.it/deputato/carla-ruocco-19730728",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le banche",
+    "testo": [
+     "Nel giugno del 2018 propose di istituire una commissione d’inchiesta sulle banche. Il testo fu assorbito in quello diventato legge nel marzo del 2019: è la commissione che poi guidò.",
+     "Presentò anche proposte per aiutare le imprese a chiudere i debiti con le banche."
+    ]
+   },
+   {
+    "titolo": "Le tasse",
+    "testo": [
+     "È la prima firmataria della proposta sulla semplificazione fiscale approvata dalla Camera nel maggio del 2019 e passata al Senato.",
+     "In entrambe le legislature chiese di scrivere nella Costituzione i principi generali delle norme sulle tasse."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2013 propose un tetto agli stipendi pagati dallo Stato. Un altro testo impediva per un certo tempo di pignorare la prima casa e il luogo di lavoro."
+    ]
+   }
+  ]
  },
  {
   "id": "grande",
@@ -36074,10 +36266,40 @@
    "ddl-52600",
    "ddl-55005",
    "agi-draghi-senato",
-   "agi-draghi-quaranta"
+   "agi-draghi-quaranta",
+   "ddl-49865",
+   "ddl-50798",
+   "ddl-49867",
+   "ddl-49967",
+   "ddl-45427",
+   "lg-2017-20",
+   "ddl-52422",
+   "ddl-50548"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le isole minori",
+    "testo": [
+     "È la prima firmataria del disegno di legge per le isole minori, approvato dal Senato il 17 ottobre 2018. La Camera cominciò a esaminarlo nel marzo dell’anno dopo."
+    ]
+   },
+   {
+    "titolo": "La terra e gli alberi",
+    "testo": [
+     "Nel 2018 chiese di completare la carta geologica d’Italia e gli studi sul rischio sismico. Presentò anche norme sulle informazioni ambientali in mano alle imprese.",
+     "Un altro testo chiedeva ai comuni di piantare un albero per ogni residente morto prima dei cinquant’anni."
+    ]
+   },
+   {
+    "titolo": "La legalità",
+    "testo": [
+     "Nel 2015 propose una giornata contro la mafia e le immagini di Falcone e Borsellino nelle scuole. Il testo fu assorbito in quello che istituì, nel 2017, la giornata in ricordo delle vittime delle mafie.",
+     "Nel 2019 presentò norme contro le “stese”, gli spari in strada fatti per intimidire."
+    ]
+   }
+  ]
  },
  {
   "id": "spilabotte",
@@ -36710,11 +36932,41 @@
   "biografia": "Era tecnica di laboratorio, con una laurea in ingegneria civile e ambientale. Dopo il terremoto del 24 agosto 2016, che colpì anche le sue Marche, propose una commissione d’inchiesta sui danni e sulla prevenzione. Lavorò nella commissione Ambiente, di cui fu segretaria e poi vicepresidente. Voleva un parco nazionale fra i monti Catria e Nerone e aiuti ai piccoli comuni di montagna.",
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "fonti": [
-   "rdc-terzoni"
+   "rdc-terzoni",
+   "ps-terzoni",
+   "po-terzoni",
+   "ddl-46052",
+   "ddl-52121",
+   "ddl-43798",
+   "ddl-48861",
+   "ddl-41907",
+   "ddl-48859"
   ],
   "camera": "https://storia.camera.it/deputato/patrizia-terzoni-19821005",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il terremoto e il territorio",
+    "testo": [
+     "Nel 2015, un anno prima del sisma, aveva proposto interventi per ridurre il rischio di frane, alluvioni e terremoti. Nel 2019 presentò un testo a favore dei familiari delle vittime."
+    ]
+   },
+   {
+    "titolo": "I parchi e i boschi",
+    "testo": [
+     "Oltre al parco sul Catria e sul Nerone, nel 2014 ne propose uno nazionale sul Matese. Presentò anche norme sui guardiaparco e sulla nomina di chi dirige i parchi.",
+     "Chiese di rendere obbligatorio l’aggiornamento dell’elenco dei terreni percorsi dal fuoco."
+    ]
+   },
+   {
+    "titolo": "Le grotte e i campi",
+    "testo": [
+     "In entrambe le legislature propose una legge quadro per proteggere le grotte e il patrimonio geologico, e regole per chi lavora nel turismo speleologico.",
+     "Un altro testo limitava l’uso dei diserbanti chimici."
+    ]
+   }
+  ]
  },
  {
   "id": "piazzoni",
@@ -37493,12 +37745,42 @@
   "biografia": "Studiava relazioni internazionali quando fu eletta, a ventisette anni. Dopo i terremoti del 2016 presentò una proposta sulle abitazioni costruite nei territori colpiti e una per i produttori alimentari di Abruzzo, Lazio, Marche e Umbria. Nel giugno del 2017 chiese al governo più uomini e più mezzi per i vigili del fuoco impegnati in quelle zone. Dal febbraio di quell’anno era vicepresidente del gruppo di Articolo 1.",
   "fonti": [
    "cam-att-ricciatti",
-   "usb-ricciatti"
+   "usb-ricciatti",
+   "ps-ricciatti",
+   "po-ricciatti",
+   "lg-2017-175",
+   "ddl-44881",
+   "ddl-45638",
+   "ddl-46174",
+   "ddl-46848",
+   "ddl-47347",
+   "ddl-47754"
   ],
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "camera": "https://storia.camera.it/deputato/lara-ricciatti-19850714",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le imprese e il lavoro",
+    "testo": [
+     "Dal luglio del 2014 guidò il suo gruppo nella commissione Attività produttive. Propose di contrastare la delocalizzazione delle aziende e di creare un fondo per chi fatica a trovare lavoro e vuole mettersi in proprio.",
+     "Un altro testo puniva le persecuzioni psicologiche sul posto di lavoro."
+    ]
+   },
+   {
+    "titolo": "I consumi e il turismo",
+    "testo": [
+     "Nel 2015 presentò norme contro i prodotti fatti per durare poco. L’anno dopo propose regole per chi cucina a casa propria per ospiti paganti: il testo fu unito ad altri e approvato dalla Camera nel gennaio del 2017."
+    ]
+   },
+   {
+    "titolo": "Le tradizioni",
+    "testo": [
+     "La sua proposta sui carnevali storici fu assorbita, nel novembre del 2017, nella legge sullo spettacolo. Nello stesso anno chiese aiuti per l’artigianato artistico."
+    ]
+   }
+  ]
  },
  {
   "id": "moretto",
@@ -40687,10 +40969,33 @@
    "adg-conzatti",
    "ddl-54351",
    "ddl-51908",
-   "ddl-49803"
+   "ddl-49803",
+   "ddl-53122",
+   "ddl-51355",
+   "ddl-53455",
+   "ddl-52495",
+   "ddl-50146",
+   "ddl-49624",
+   "ddl-55089"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne",
+    "testo": [
+     "Nel luglio del 2020 presentò anche un disegno di legge per aiutare le vittime e recuperare gli uomini violenti: la commissione cominciò a esaminarlo nel luglio del 2022.",
+     "Propose l’equilibrio fra donne e uomini ai vertici delle società quotate e negli ordini dei commercialisti. Due volte chiese una commissione parlamentare per i diritti della donna."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2018 presentò un testo per lo sport a scuola e uno per istituire un Consiglio superiore della lingua italiana.",
+     "Nel 2022 chiese il diritto all’oblio oncologico, per chi è guarito da un tumore. Si occupò anche di mediazione civile e di sicurezza sul lavoro."
+    ]
+   }
+  ]
  },
  {
   "id": "corrado",
@@ -41491,10 +41796,41 @@
    "ep-pavanelli",
    "ddl-53739",
    "ddl-54103",
-   "ddl-54168"
+   "ddl-54168",
+   "ddl-56118",
+   "ddl-56173",
+   "ddl-56119",
+   "ddl-58120",
+   "ddl-56666",
+   "ddl-58867",
+   "ddl-58356",
+   "ddl-59446",
+   "ddl-60118"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’ambiente",
+    "testo": [
+     "Da deputata ha ripresentato il testo sui bollini della frutta. Nel 2022 ha chiesto di mettere pannelli solari sui parcheggi all’aperto e di proteggere gli insetti.",
+     "Nel 2024 ha proposto barriere contro il rumore che producono energia, lungo autostrade e ferrovie."
+    ]
+   },
+   {
+    "titolo": "Il voto",
+    "testo": [
+     "Nel 2023 ha presentato una proposta per votare anche fuori dal comune di residenza, assorbita in un altro testo a luglio. Una del 2025, sulle liste elettorali digitali, è stata assorbita nel luglio del 2026."
+    ]
+   },
+   {
+    "titolo": "L’intelligenza artificiale e i mestieri",
+    "testo": [
+     "Due proposte riguardano l’intelligenza artificiale: una nel commercio in rete, l’altra negli uffici di comuni ed enti locali.",
+     "Nel maggio del 2026 ha chiesto regole per il lavoro dei truccatori."
+    ]
+   }
+  ]
  },
  {
   "id": "alessandrini",
@@ -42748,10 +43084,40 @@
   "fonti": [
    "cam-19-andreuzza",
    "cam-18-andreuzza",
-   "opo-andreuzza"
+   "opo-andreuzza",
+   "ddl-53438",
+   "ddl-57260",
+   "ddl-56852",
+   "ddl-52061",
+   "ddl-56622",
+   "ddl-60216",
+   "ddl-56659",
+   "ddl-58171"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il turismo",
+    "testo": [
+     "Dal luglio del 2020 all’ottobre del 2022 fu vicepresidente della commissione Attività produttive, commercio e turismo. Nell’ottobre del 2020 propose misure per rilanciare il turismo.",
+     "Nel 2023 ha presentato un testo per vacanze accessibili a tutti e uno sulle guide di pesca. La commissione li ha esaminati entrambi."
+    ]
+   },
+   {
+    "titolo": "Il Veneto",
+    "testo": [
+     "Nel 2019 chiese una zona economica speciale per la città metropolitana di Venezia e il Polesine. Nel 2023 ha proposto un contributo per il festival di musica di Portogruaro.",
+     "Un testo del giugno 2026 riguarda la vendita ai privati di aree demaniali a Sottomarina, nel comune di Chioggia."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Si è occupata dei rifiuti abbandonati, dei prodotti artigianali con indicazione geografica e dei libretti postali."
+    ]
+   }
+  ]
  },
  {
   "id": "ascari",
