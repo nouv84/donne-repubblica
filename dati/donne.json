@@ -21958,10 +21958,40 @@
    "ca-scopelliti",
    "ddl-10121",
    "ddl-10033",
-   "ddl-10122"
+   "ddl-10122",
+   "lg-1998-405",
+   "legge-234-1997",
+   "ddl-7490",
+   "ddl-11391",
+   "ddl-12165",
+   "ddl-9802",
+   "ddl-12461",
+   "ddl-10970"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La giustizia",
+    "testo": [
+     "La legge del novembre 1998 cambiò le norme sulla revisione dei processi: Scopelliti ne è la prima firmataria.",
+     "Nel 1996 presentò un testo sull’abuso d’ufficio. Unito ad altri, diventò legge nel luglio dell’anno dopo.",
+     "Un suo disegno di legge sulle garanzie di chi è imputato fu assorbito in un altro nel dicembre del 2000. Nello stesso anno propose un’amnistia e un indulto."
+    ]
+   },
+   {
+    "titolo": "I bambini",
+    "testo": [
+     "Nel 1997 presentò norme per prevenire gli abusi sessuali sui minori. Il testo era pronto per l’aula nel gennaio del 2001, a fine legislatura."
+    ]
+   },
+   {
+    "titolo": "Le Marche e la ferrovia",
+    "testo": [
+     "Il Senato approvò nel gennaio del 2001 il suo testo sull’ufficio di sorveglianza di Macerata. Nel 1999 propose di costruire la “Ferrovia dei due mari”."
+    ]
+   }
+  ]
  },
  {
   "id": "dippolito-vitale",
@@ -26837,11 +26867,40 @@
    "senato-22988",
    "xv-leddi1",
    "ddl-27085",
-   "ddl-28390"
+   "ddl-28390",
+   "ps-leddi",
+   "ddl-33481",
+   "ddl-38592",
+   "ddl-31488",
+   "ddl-33731",
+   "ddl-37142",
+   "ddl-32982",
+   "ddl-32597"
   ],
   "camera": "https://storia.camera.it/deputato/maria-leddi-19531005",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il denaro spiegato",
+    "testo": [
+     "Per due volte propose di insegnare l’educazione finanziaria e la cittadinanza economica. La commissione esaminò i testi nel 2010 e nel 2012.",
+     "Voleva regole più chiare sui prestiti a chi compra a rate e un ufficio arbitrale per le liti sul credito."
+    ]
+   },
+   {
+    "titolo": "Le imprese",
+    "testo": [
+     "Nel 2011 chiese un fondo per le aziende che aspettavano di essere pagate dagli uffici pubblici. Nel 2008 aveva proposto di riformare le norme su associazioni e fondazioni."
+    ]
+   },
+   {
+    "titolo": "Una casella per ogni nato",
+    "testo": [
+     "Nel 2008 presentò un disegno di legge per dare a ogni bambino, alla nascita, una posta elettronica certificata per i rapporti con gli uffici pubblici."
+    ]
+   }
+  ]
  },
  {
   "id": "merloni",
@@ -29273,11 +29332,42 @@
    "min-2006",
    "min-prov-1995",
    "ddl-32973",
-   "ddl-35632"
+   "ddl-35632",
+   "ps-mattesini",
+   "ddl-33397",
+   "ddl-36763",
+   "ddl-41754",
+   "ddl-40990",
+   "ddl-39863",
+   "ddl-44060",
+   "ddl-48078",
+   "ddl-35660",
+   "ddl-40903"
   ],
   "camera": "https://storia.camera.it/deputato/donella-mattesini-19560406",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’oro e le pietre",
+    "testo": [
+     "La sua proposta sui marchi dei metalli preziosi fu unita ad altre e approvata dalla Camera nel gennaio del 2010. Quella sulle gemme seguì la stessa strada nel novembre del 2011.",
+     "Propose anche di rendere tracciabile la compravendita dell’oro usato. Da senatrice ripresentò tutti e tre i testi."
+    ]
+   },
+   {
+    "titolo": "I minori",
+    "testo": [
+     "Nel 2014 presentò norme sul carcere minorile, che la commissione esaminò due anni dopo. Nel 2017 propose di riformare la legge sulle adozioni e sugli affidamenti."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2010 chiese di valorizzare il monastero e l’eremo di Camaldoli. In Senato ripropose la riforma della professione di assistente sociale."
+    ]
+   }
+  ]
  },
  {
   "id": "lo-moro",
@@ -32383,10 +32473,38 @@
    "ddl-38100",
    "ddl-49677",
    "ddl-53802",
-   "ddl-52348"
+   "ddl-52348",
+   "lg-2018-117",
+   "l-1-22",
+   "ddl-49654",
+   "ddl-50756",
+   "ddl-52570",
+   "ddl-51559",
+   "ddl-54782"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte arrivate in una legge",
+    "testo": [
+     "Nel maggio del 2018 presentò un testo contro l’abbandono dei bambini in auto. Fu assorbito in quello diventato legge a ottobre.",
+     "La riforma che mette l’ambiente nella Costituzione è del febbraio 2022."
+    ]
+   },
+   {
+    "titolo": "L’ambiente e la scuola",
+    "testo": [
+     "Nel 2018 chiese di insegnare l’educazione ambientale a scuola. Propose anche la mediazione nei conflitti sull’ambiente e zone economiche speciali per i piccoli comuni di montagna."
+    ]
+   },
+   {
+    "titolo": "Lo sport",
+    "testo": [
+     "Nel 2022 il suo testo per inserire lo sport nella Costituzione fu unito ad altri e approvato dal Senato in prima lettura."
+    ]
+   }
+  ]
  },
  {
   "id": "castiglione",
@@ -36205,10 +36323,39 @@
    "cam-3504",
    "aff-taverna",
    "ddl-45314",
-   "ddl-44786"
+   "ddl-44786",
+   "ddl-47471",
+   "ddl-41115",
+   "ddl-52901",
+   "ddl-50165",
+   "ddl-52733",
+   "ddl-51700",
+   "ddl-45484"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Nel novembre del 2016, tre mesi dopo la legge, propose una giornata nazionale dedicata all’esame dei neonati.",
+     "Per due volte chiese di affidare solo allo Stato le leggi sulla tutela della salute, cambiando l’articolo 117 della Costituzione. Il primo testo, del 2013, fu assorbito in un altro l’anno seguente."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e gli anziani",
+    "testo": [
+     "In entrambe le legislature presentò un disegno di legge sul diritto al lavoro delle persone con disabilità.",
+     "Nel febbraio del 2020 propose di scrivere nella Costituzione la tutela degli anziani."
+    ]
+   },
+   {
+    "titolo": "La natura",
+    "testo": [
+     "Il testo del 2019 per proteggere gli insetti fu esaminato in commissione nel 2021. Un altro riguardava i volontari che trasportano animali da compagnia."
+    ]
+   }
+  ]
  },
  {
   "id": "bottici",
@@ -36234,10 +36381,40 @@
    "post-bottici",
    "norm-21-2019",
    "ddl-46085",
-   "ddl-49931"
+   "ddl-49931",
+   "lg-2020-17",
+   "ddl-49953",
+   "ddl-50577",
+   "ddl-51485",
+   "ddl-54823",
+   "ddl-50434",
+   "ddl-50132",
+   "ddl-54268"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Due leggi",
+    "testo": [
+     "È la prima firmataria della legge sul Forteto: ripresentò il testo nel giugno del 2018 e fu approvato in via definitiva nel febbraio del 2019.",
+     "È sua la prima firma anche sulla legge del febbraio 2020 che permette di vendere ai privati alcune aree demaniali di Chioggia."
+    ]
+   },
+   {
+    "titolo": "La sua terra",
+    "testo": [
+     "Oltre alle tutele per chi lavora nelle cave, nel 2022 propose norme per il distretto apuo-versiliese, zona di estrazione."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2018 chiese parchi e giardini inclusivi. Presentò due volte uno sconto fiscale per chi produce cibo locale.",
+     "Nel 2021 propose di usare per il turismo alcune tratte ferroviarie."
+    ]
+   }
+  ]
  },
  {
   "id": "moronese",
@@ -38203,10 +38380,41 @@
    "cam-17-lamarca",
    "vny-lamarca",
    "ddl-56001",
-   "ddl-59247"
+   "ddl-59247",
+   "lg-2025-137",
+   "ddl-46906",
+   "ddl-56002",
+   "ddl-56017",
+   "ddl-44745",
+   "ddl-48971",
+   "ddl-57636",
+   "ddl-57379",
+   "ddl-59122"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Gli italiani nel mondo",
+    "testo": [
+     "Alla Camera propose una giornata nazionale a loro dedicata. I deputati la approvarono nel dicembre del 2017, ma la legislatura finì prima del voto del Senato. Da allora l’ha riproposta due volte.",
+     "Presentò anche norme per lo sport italiano all’estero e, nel 2014, per le cure urgenti a chi torna in Italia per un periodo."
+    ]
+   },
+   {
+    "titolo": "La cittadinanza",
+    "testo": [
+     "Il testo per far riavere la cittadinanza a chi l’aveva persa arrivò nell’aula della Camera nel giugno del 2022. In Senato ha chiesto due volte di riaprire i termini per riacquistarla."
+    ]
+   },
+   {
+    "titolo": "Gli accordi e i consolati",
+    "testo": [
+     "È la prima firmataria della legge del settembre 2025 sull’accordo con il Costa Rica. Nel 2023 presentò anche il testo di ratifica degli accordi fra Unione europea e Canada.",
+     "La sua proposta sui consoli onorari è stata assorbita in un altro testo nel gennaio del 2026."
+    ]
+   }
+  ]
  },
  {
   "id": "nugnes",
@@ -40837,10 +41045,39 @@
    "ddl-48616",
    "ddl-48622",
    "ddl-49437",
-   "ddl-55187"
+   "ddl-55187",
+   "lg-2025-82",
+   "ddl-55179",
+   "ddl-55181",
+   "ddl-48628",
+   "ddl-55178",
+   "ddl-55188",
+   "ddl-48619",
+   "ddl-55182"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La famiglia",
+    "testo": [
+     "Ha proposto di cambiare le regole sulla comunione dei beni e di proteggere il coniuge più debole sul piano economico. Un testo del 2018 introduceva il congedo obbligatorio per i padri.",
+     "Quello sul cognome dei figli, ripresentato nel 2022, è all’esame della commissione."
+    ]
+   },
+   {
+    "titolo": "Le lingue e l’Alto Adige",
+    "testo": [
+     "Nel 2022 ha chiesto all’Italia di ratificare la Carta europea delle lingue regionali o minoritarie. Nel 2018 aveva proposto una corte d’appello a Bolzano."
+    ]
+   },
+   {
+    "titolo": "Contro l’odio",
+    "testo": [
+     "Per due volte ha presentato norme contro chi istiga all’odio e alla discriminazione di genere."
+    ]
+   }
+  ]
  },
  {
   "id": "vono",
@@ -41883,10 +42120,47 @@
   "fonti": [
    "senato-36013",
    "cn-minasi",
-   "ddl-58701"
+   "ddl-58701",
+   "lg-2025-63",
+   "ddl-57097",
+   "ddl-59190",
+   "ddl-58767",
+   "ddl-56640",
+   "ddl-57880",
+   "ddl-59914",
+   "ddl-59263",
+   "ddl-59179",
+   "ddl-59290"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge sui crolli",
+    "testo": [
+     "Il testo, di cui è la prima firmataria, è legge dall’aprile del 2025. Vale per i cedimenti di strade e autostrade di rilievo nazionale."
+    ]
+   },
+   {
+    "titolo": "La Calabria e i paesi",
+    "testo": [
+     "Nel 2023 ha chiesto un contributo per il Reggio Calabria Film Fest, nel 2025 norme a favore dei piccoli comuni.",
+     "Un testo del 2024 sostiene il “Festival delle Città Identitarie”, dedicato alla storia e all’arte dei borghi."
+    ]
+   },
+   {
+    "titolo": "I mestieri",
+    "testo": [
+     "Tre disegni di legge riguardano i grafologi, gli acconciatori, gli estetisti e i truccatori. La commissione li sta esaminando."
+    ]
+   },
+   {
+    "titolo": "I diritti",
+    "testo": [
+     "Ha proposto un Garante per le vittime di reato, il reato di manipolazione mentale e regole per non spezzare il legame fra i bambini in affido e chi li ha accolti."
+    ]
+   }
+  ]
  },
  {
   "id": "fallucchi",
@@ -43318,10 +43592,34 @@
   "fonti": [
    "cam-19-bordonali",
    "cam-18-bordonali",
-   "opo-bordonali"
+   "opo-bordonali",
+   "ddl-55584",
+   "ddl-54220",
+   "lg-2023-138",
+   "ddl-51049",
+   "ddl-58956",
+   "ddl-57716",
+   "ddl-55588"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La sicurezza",
+    "testo": [
+     "La proposta sulla polizia locale, presentata nel 2018 e di nuovo nel 2022, è stata assorbita in un altro testo nel maggio del 2026.",
+     "Nel 2021 chiese di punire l’omicidio nautico, cioè le morti provocate per colpa in un incidente in barca. Il reato è stato introdotto nel 2023 con una legge nata da un altro disegno.",
+     "Un altro testo prevede pene più alte per furti e truffe commessi sfruttando un’emergenza sanitaria."
+    ]
+   },
+   {
+    "titolo": "I comuni e la salute",
+    "testo": [
+     "Ha proposto di cambiare le norme sulle circoscrizioni delle città e di compensare i comuni che ospitano un termovalorizzatore.",
+     "Un testo del 2023 promuove l’assistenza centrata sulla famiglia."
+    ]
+   }
+  ]
  },
  {
   "id": "caretta",
@@ -46094,10 +46392,40 @@
   "fonti": [
    "cam-19-tenerini",
    "opo-tenerini",
-   "dait-2019"
+   "dait-2019",
+   "lg-2025-106",
+   "ddl-57477",
+   "ddl-57573",
+   "ddl-57924",
+   "ddl-57847",
+   "ddl-58041",
+   "ddl-58183",
+   "ddl-56720",
+   "ddl-58003"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Chi lavora e chi assiste",
+    "testo": [
+     "La legge per i malati oncologici è del luglio 2025. Un altro suo testo, a favore di chi assiste un familiare, è stato assorbito nell’ottobre del 2026.",
+     "Nel 2024 ha proposto di facilitare il lavoro alle donne che hanno subito violenza. Si è occupata anche delle pensioni di chi è stato esposto all’amianto."
+    ]
+   },
+   {
+    "titolo": "L’intelligenza artificiale",
+    "testo": [
+     "Nel 2024 ha chiesto una commissione parlamentare che ne studi gli effetti sull’economia e sul lavoro. Vorrebbe insegnarne le basi alle medie e alle superiori."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Riguardano la tutela degli animali da compagnia, gli incendi nei boschi e una zona logistica fra Livorno e Piombino."
+    ]
+   }
+  ]
  },
  {
   "id": "vietri",
@@ -47372,10 +47700,38 @@
    "cam-18-gagliardi-manuela",
    "dait-pol18",
    "dait-2017",
-   "dait-2022"
+   "dait-2022",
+   "ddl-53894",
+   "ddl-51810",
+   "ddl-52583",
+   "ddl-52784",
+   "ddl-52487",
+   "ddl-53038",
+   "ddl-52030"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il mare e l’ambiente",
+    "testo": [
+     "Nel 2021 propose di calare in mare relitti e manufatti per creare siti subacquei e ripopolare i fondali. Due anni prima aveva chiesto uno sconto fiscale per i detersivi naturali usati da alberghi e ristoranti nelle aree protette."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e i comuni",
+    "testo": [
+     "Il testo sul lavoro agile è del novembre 2019, pochi mesi prima della pandemia: la commissione lo esaminò nel 2022. Presentò anche norme per stabilizzare i precari degli uffici pubblici.",
+     "Chiese di adeguare le indennità di sindaci e assessori."
+    ]
+   },
+   {
+    "titolo": "Gli appalti e la giustizia",
+    "testo": [
+     "Nel maggio del 2020 propose di semplificare gli appalti durante l’emergenza sanitaria: il testo fu assorbito in un altro due anni dopo. Si occupò anche di fatture elettroniche, pignoramenti e distretti notarili."
+    ]
+   }
+  ]
  },
  {
   "id": "galizia",
