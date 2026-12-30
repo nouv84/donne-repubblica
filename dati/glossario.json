@@ -1,0 +1,383 @@
+[
+ {
+  "id": "resistenza",
+  "titolo": "La dittatura, la guerra, la Resistenza",
+  "voci": [
+   {
+    "id": "comitato-di-liberazione-nazionale",
+    "voce": "Comitato di liberazione nazionale (Cln)",
+    "testo": "L’unione dei partiti antifascisti che guidò la Resistenza. Nacque a Roma dopo l’8 settembre 1943, e altri comitati si formarono nelle città occupate. Alla fine della guerra ne uscirono i primi governi.",
+    "fonti": [
+     "glo-cln"
+    ],
+    "cerca": "Comitat[oi] di liberazione(?: nazionale)?|Cln"
+   },
+   {
+    "id": "confino",
+    "voce": "Confino",
+    "testo": "L’obbligo di vivere in un luogo lontano e isolato. Con il fascismo, dal 1930, diventò una misura di polizia e colpì molti oppositori. In seguito fu dichiarato contrario alla Costituzione.",
+    "fonti": [
+     "glo-confino",
+     "glo-sillabario"
+    ],
+    "cerca": "confino"
+   },
+   {
+    "id": "gappista",
+    "voce": "Gappista",
+    "testo": "Chi faceva parte dei Gap, i Gruppi di azione patriottica: pochi partigiani armati, molto attivi contro fascisti e tedeschi.",
+    "fonti": [
+     "glo-gappista"
+    ],
+    "cerca": "gappist[aei]|Gap"
+   },
+   {
+    "id": "gruppi-di-difesa-della-donna",
+    "voce": "Gruppi di difesa della donna",
+    "testo": "Una rete di donne di partiti diversi, nata nell’Italia occupata alla fine del 1943. Raccoglievano viveri e vestiti, passavano notizie, preparavano scioperi e aiutavano i partigiani e le loro famiglie.",
+    "fonti": [
+     "anpi-gdd"
+    ],
+    "cerca": "Grupp[oi] di difesa della donna"
+   },
+   {
+    "id": "rastrellamento",
+    "voce": "Rastrellamento",
+    "testo": "La ricerca a tappeto in una zona, fatta dai militari per catturare o uccidere i nemici. Nell’Italia occupata lo subirono i partigiani e gli ebrei, come nel Ghetto di Roma il 16 ottobre 1943.",
+    "fonti": [
+     "glo-rastrellamento",
+     "care-evasione"
+    ],
+    "cerca": "rastrellament[oi]"
+   },
+   {
+    "id": "ravensbruck",
+    "voce": "Ravensbrück",
+    "testo": "Il più grande campo di concentramento nazista per donne, aperto nel 1939 a nord di Berlino. Vi furono deportate anche donne italiane.",
+    "fonti": [
+     "glo-ravensbruck",
+     "glo-ushmm"
+    ],
+    "cerca": "Ravensbrück"
+   },
+   {
+    "id": "staffetta",
+    "voce": "Staffetta",
+    "testo": "Chi teneva i contatti tra le formazioni partigiane. Portava ordini, medicine, armi e giornali clandestini, a piedi o in bicicletta, quasi sempre senza armi per difendersi. Spesso era una donna o una ragazza.",
+    "fonti": [
+     "glo-staffette",
+     "glo-sillabario"
+    ],
+    "cerca": "staffett[ae]"
+   },
+   {
+    "id": "tribunale-speciale",
+    "voce": "Tribunale speciale",
+    "testo": "Il tribunale creato dal fascismo nel 1926 per giudicare i reati contro lo Stato e contro il regime.",
+    "fonti": [
+     "glo-fascismo"
+    ],
+    "cerca": "Tribunale speciale"
+   }
+  ]
+ },
+ {
+  "id": "diritti",
+  "titolo": "I diritti e le leggi",
+  "voci": [
+   {
+    "id": "azioni-positive",
+    "voce": "Azioni positive",
+    "testo": "Misure pensate per togliere gli ostacoli che, nei fatti, impediscono alle donne di avere le stesse opportunità sul lavoro. La legge che le introduce è del 1991.",
+    "fonti": [
+     "l-125"
+    ],
+    "cerca": "azioni positive"
+   },
+   {
+    "id": "caporalato",
+    "voce": "Caporalato",
+    "testo": "Un modo illegale di reclutare lavoratori, soprattutto nei campi. Un intermediario, il caporale, li assume a giornata, li paga meno del dovuto e tiene per sé una parte dei soldi.",
+    "fonti": [
+     "glo-caporalato",
+     "l-199"
+    ],
+    "cerca": "caporalato"
+   },
+   {
+    "id": "case-chiuse",
+    "voce": "Case chiuse",
+    "testo": "Le case dove la prostituzione era autorizzata e controllata dallo Stato. Le chiuse nel 1958 la legge che porta il nome di Lina Merlin.",
+    "fonti": [
+     "l-merlin"
+    ],
+    "cerca": "case chiuse"
+   },
+   {
+    "id": "codice-rosso",
+    "voce": "Codice rosso",
+    "testo": "Il nome dato alla legge 69 del 2019 sulla violenza domestica e di genere. Il pubblico ministero deve ascoltare entro tre giorni chi denuncia.",
+    "fonti": [
+     "l-69"
+    ],
+    "cerca": "[Cc]odice rosso"
+   },
+   {
+    "id": "consultorio-familiare",
+    "voce": "Consultorio familiare",
+    "testo": "Un servizio pubblico che dà assistenza e consulenza alle donne, alle coppie e alle famiglie. La legge che istituisce i consultori è del 1975.",
+    "fonti": [
+     "l-consultori",
+     "glo-consultorio"
+    ],
+    "cerca": "consultor(?:io|i)(?: familiar[ei])?"
+   },
+   {
+    "id": "delitto-d-onore",
+    "voce": "Delitto d’onore",
+    "testo": "Fino al 1981 il Codice penale prevedeva una pena più bassa per chi uccideva “per onore”. La legge 442 cancellò questa regola insieme al matrimonio riparatore.",
+    "fonti": [
+     "l-onore"
+    ],
+    "cerca": "delitto d’onore"
+   },
+   {
+    "id": "dimissioni-in-bianco",
+    "voce": "Dimissioni in bianco",
+    "testo": "Una lettera di dimissioni senza data, fatta firmare al momento dell’assunzione. Il datore di lavoro poteva usarla quando voleva. Dal 2015 le dimissioni si danno di regola per via telematica.",
+    "fonti": [
+     "xv-disalvo1",
+     "glo-dimissioni-2007",
+     "glo-dimissioni-2015"
+    ],
+    "cerca": "dimissioni in bianco"
+   },
+   {
+    "id": "doppia-preferenza",
+    "voce": "Doppia preferenza",
+    "testo": "Nei Comuni sopra i cinquemila abitanti chi vota per il Consiglio può scrivere due nomi, purché siano di una donna e di un uomo. La regola è del 2012.",
+    "fonti": [
+     "l-215-12"
+    ],
+    "cerca": "doppia preferenza"
+   },
+   {
+    "id": "matrimonio-riparatore",
+    "voce": "Matrimonio riparatore",
+    "testo": "Fino al 1981, se il colpevole di uno stupro sposava la donna che aveva violentato, il reato si cancellava. Lo diceva l’articolo 544 del Codice penale. Franca Viola, nel 1966, è considerata la prima ad averlo rifiutato pubblicamente.",
+    "fonti": [
+     "l-onore",
+     "post-viola"
+    ],
+    "cerca": "matrimonio riparatore"
+   },
+   {
+    "id": "patria-potesta",
+    "voce": "Patria potestà",
+    "testo": "Il potere di decidere per i figli, che la legge dava al padre. Dal 1975 spetta a tutti e due i genitori.",
+    "fonti": [
+     "glo-potesta",
+     "l-famiglia"
+    ],
+    "cerca": "patria potestà"
+   },
+   {
+    "id": "stalking",
+    "voce": "Stalking",
+    "testo": "Minacciare o molestare qualcuno più volte, fino a fargli paura o a costringerlo a cambiare abitudini. In Italia è un reato dal 2009, con il nome di atti persecutori.",
+    "fonti": [
+     "dl-11"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lavoro",
+  "titolo": "I mestieri",
+  "voci": [
+   {
+    "id": "mezzadria",
+    "voce": "Mezzadria",
+    "testo": "Un contratto agricolo: il proprietario metteva la terra, la famiglia contadina il lavoro, e il raccolto si divideva a metà. Era diffusa soprattutto nell’Italia centrale.",
+    "fonti": [
+     "glo-mezzadria"
+    ],
+    "cerca": "mezzadr(?:ia|i|e|o|a)"
+   },
+   {
+    "id": "mondina",
+    "voce": "Mondina",
+    "testo": "L’operaia che toglieva le erbacce dalle risaie. La stagione andava da fine maggio ai primi di luglio, piegate per ore con le gambe nel fango.",
+    "fonti": [
+     "glo-mondariso",
+     "glo-mondine"
+    ],
+    "cerca": "mondin[ae]"
+   },
+   {
+    "id": "tabacchina",
+    "voce": "Tabacchina",
+    "testo": "L’operaia che lavorava le foglie di tabacco: le infilzava, le faceva essiccare e le sceglieva.",
+    "fonti": [
+     "glo-tabacchino"
+    ],
+    "cerca": "tabacchin[ae]"
+   }
+  ]
+ },
+ {
+  "id": "istituzioni",
+  "titolo": "Il Parlamento, il governo, i Comuni",
+  "voci": [
+   {
+    "id": "assemblea-costituente",
+    "voce": "Assemblea Costituente",
+    "testo": "L’assemblea eletta il 2 giugno 1946 per scrivere la Costituzione. Fu la prima votata anche dalle donne in tutta Italia. Le elette furono ventuno.",
+    "fonti": [
+     "glo-costituente",
+     "glo-75"
+    ],
+    "cerca": "Assemblea Costituente|Costituente(?! europea)"
+   },
+   {
+    "id": "ballottaggio",
+    "voce": "Ballottaggio",
+    "testo": "Il secondo voto fra i due candidati più votati, quando al primo nessuno ha raggiunto i voti necessari.",
+    "fonti": [
+     "glo-ballottaggio"
+    ]
+   },
+   {
+    "id": "commissaria-prefettizia",
+    "voce": "Commissaria prefettizia",
+    "testo": "La persona che il prefetto nomina per amministrare per un periodo un Comune, quando il Consiglio è sospeso in attesa di essere sciolto.",
+    "fonti": [
+     "glo-commissario"
+    ],
+    "cerca": "commissari[ao] prefettizi[ao]"
+   },
+   {
+    "id": "commissione-d-inchiesta",
+    "voce": "Commissione d’inchiesta",
+    "testo": "Un gruppo di parlamentari incaricato di indagare su un fatto di interesse pubblico. Ha gli stessi poteri dei magistrati, e gli stessi limiti.",
+    "fonti": [
+     "glo-parlamento",
+     "glo-inchiesta"
+    ],
+    "cerca": "[Cc]ommission[ei](?: parlamentar[ei])? d(?:’|i )inchiesta"
+   },
+   {
+    "id": "commissione-dei-75",
+    "voce": "Commissione dei 75",
+    "testo": "I settantacinque costituenti che prepararono il progetto della Costituzione, divisi in tre sottocommissioni. Sei delle ventuno elette ne fecero parte.",
+    "fonti": [
+     "glo-75",
+     "senato-2026"
+    ],
+    "cerca": "Commissione dei (?:75|Settantacinque)"
+   },
+   {
+    "id": "consulta-nazionale",
+    "voce": "Consulta nazionale",
+    "testo": "L’assemblea che affiancò il governo dal settembre 1945 al giugno 1946, prima che si potesse votare. I suoi componenti erano nominati, non eletti.",
+    "fonti": [
+     "glo-consulta"
+    ],
+    "cerca": "Consulta nazionale(?! degli)"
+   },
+   {
+    "id": "disegno-di-legge",
+    "voce": "Disegno di legge",
+    "testo": "Il testo di una legge non ancora approvata. Lo possono presentare il governo, ogni parlamentare, oppure cinquantamila elettori. Per diventare legge deve passare alla Camera e al Senato.",
+    "fonti": [
+     "glo-parlamento"
+    ]
+   },
+   {
+    "id": "emendamento",
+    "voce": "Emendamento",
+    "testo": "La proposta di cambiare una parte di una legge mentre il Parlamento la discute.",
+    "fonti": [
+     "glo-emendamento"
+    ]
+   },
+   {
+    "id": "giunta",
+    "voce": "Giunta",
+    "testo": "Il gruppo che governa un Comune, una Provincia o una Regione. La guida chi ne è a capo: per il Comune la sindaca o il sindaco.",
+    "fonti": [
+     "glo-giunta"
+    ]
+   },
+   {
+    "id": "gruppo-misto",
+    "voce": "Gruppo misto",
+    "testo": "Il gruppo parlamentare che riunisce chi appartiene a partiti troppo piccoli per averne uno proprio.",
+    "fonti": [
+     "glo-gruppo"
+    ],
+    "cerca": "[Gg]ruppo misto"
+   },
+   {
+    "id": "interrogazione",
+    "voce": "Interrogazione",
+    "testo": "La domanda che un parlamentare rivolge al governo per avere informazioni o chiarimenti. Esiste anche nei Consigli regionali e comunali.",
+    "fonti": [
+     "glo-interrogazione"
+    ],
+    "cerca": "interrogazion[ei]"
+   },
+   {
+    "id": "legislatura",
+    "voce": "Legislatura",
+    "testo": "Il tempo tra un’elezione del Parlamento e lo scioglimento delle Camere, al massimo cinque anni. La prima della Repubblica cominciò nel 1948.",
+    "fonti": [
+     "glo-legislatura",
+     "glo-parlamento"
+    ]
+   },
+   {
+    "id": "ministra-senza-portafoglio",
+    "voce": "Ministra senza portafoglio",
+    "testo": "Una ministra che non ha un ministero proprio. Si occupa dei compiti che le affida chi presiede il Consiglio, per esempio le pari opportunità.",
+    "fonti": [
+     "glo-portafoglio"
+    ],
+    "cerca": "ministr[ao] senza portafoglio"
+   },
+   {
+    "id": "referendum-abrogativo",
+    "voce": "Referendum abrogativo",
+    "testo": "Il voto con cui i cittadini decidono se cancellare una legge, tutta o in parte. Lo possono chiedere cinquecentomila elettori o cinque Consigli regionali.",
+    "fonti": [
+     "glo-parlamento"
+    ]
+   },
+   {
+    "id": "relatrice",
+    "voce": "Relatrice",
+    "testo": "La parlamentare che studia una proposta di legge e la presenta alla commissione o all’Aula.",
+    "fonti": [
+     "glo-relatore"
+    ]
+   },
+   {
+    "id": "senatrice-a-vita",
+    "voce": "Senatrice a vita",
+    "testo": "Una senatrice che resta in carica per sempre. La nomina il Presidente della Repubblica per altissimi meriti sociali, scientifici, artistici o letterari. Le persone nominate non possono essere più di cinque.",
+    "fonti": [
+     "glo-parlamento"
+    ],
+    "cerca": "senatrice a vita"
+   },
+   {
+    "id": "sottosegretaria",
+    "voce": "Sottosegretaria",
+    "testo": "La persona che aiuta una ministra o un ministro e segue i compiti che le vengono affidati. La nomina il Presidente della Repubblica, su proposta di chi guida il governo.",
+    "fonti": [
+     "glo-sottosegretari"
+    ]
+   }
+  ]
+ }
+]
