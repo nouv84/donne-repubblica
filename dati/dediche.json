@@ -6662,5 +6662,99 @@
   "comune": "Roma",
   "regione": "Lazio",
   "fonte": "edu-coscia"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Parco",
+  "comune": "Ascoli Piceno",
+  "regione": "Marche",
+  "anno": 2024,
+  "fonte": "ps-loi-ascoli"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Via",
+  "comune": "Villamassargia",
+  "regione": "Sardegna",
+  "anno": 2020,
+  "fonte": "ps-loi-2020"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Asilo nido",
+  "comune": "Sestu",
+  "regione": "Sardegna",
+  "fonte": "sestu-loi"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Piazza",
+  "comune": "Signa",
+  "regione": "Toscana",
+  "anno": 2022,
+  "fonte": "gonews-loi"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Via",
+  "comune": "Arezzo",
+  "regione": "Toscana",
+  "anno": 2022,
+  "fonte": "unione-loi-arezzo"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Parco",
+  "comune": "Lodi",
+  "regione": "Lombardia",
+  "anno": 2019,
+  "fonte": "giorno-loi-lodi"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Giardino",
+  "comune": "Massa e Cozzile",
+  "regione": "Toscana",
+  "anno": 2022,
+  "fonte": "nazione-loi-massa"
+ },
+ {
+  "donna": "loi",
+  "cosa": "Parco",
+  "comune": "Empoli",
+  "regione": "Toscana",
+  "anno": 2026,
+  "fonte": "nazione-loi-empoli"
+ },
+ {
+  "donna": "morvillo",
+  "cosa": "Piazza",
+  "comune": "Firenze",
+  "regione": "Toscana",
+  "anno": 2024,
+  "fonte": "firenze-morvillo"
+ },
+ {
+  "donna": "morvillo",
+  "cosa": "Piazza",
+  "comune": "Marsala",
+  "regione": "Sicilia",
+  "anno": 2023,
+  "fonte": "italpress-morvillo"
+ },
+ {
+  "donna": "morvillo",
+  "cosa": "Scuola primaria",
+  "comune": "Monreale",
+  "regione": "Sicilia",
+  "fonte": "blogsicilia-morvillo"
+ },
+ {
+  "donna": "morvillo",
+  "cosa": "Aula dell’Università Roma Tre",
+  "comune": "Roma",
+  "regione": "Lazio",
+  "anno": 2024,
+  "fonte": "romatre-morvillo"
  }
 ]

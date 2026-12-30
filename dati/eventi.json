@@ -1159,14 +1159,15 @@
  },
  {
   "anno": 1992,
-  "quando": "dopo le stragi di mafia",
-  "titolo": "Le donne del digiuno",
-  "testo": "A Palermo un gruppo di donne fa lo sciopero della fame in piazza contro la mafia. C’è anche Pina Maisano Grassi, appena eletta senatrice.",
+  "quando": "23 maggio",
+  "titolo": "La strage di Capaci",
+  "testo": "La mafia uccide i magistrati Francesca Morvillo e Giovanni Falcone e tre agenti della scorta.",
   "donne": [
-   "maisano-grassi"
+   "morvillo"
   ],
   "fonti": [
-   "bal-maisano"
+   "firenze-morvillo",
+   "lavia-morvillo"
   ]
  },
  {
@@ -1180,6 +1181,31 @@
   "fonti": [
    "gi-contri",
    "sky-contri"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "19 luglio",
+  "titolo": "La strage di via D’Amelio",
+  "testo": "A Palermo un’autobomba uccide il giudice Paolo Borsellino e cinque agenti. Fra loro c’è Emanuela Loi, la prima poliziotta morta in servizio.",
+  "donne": [
+   "loi"
+  ],
+  "fonti": [
+   "ps-loi",
+   "ps-loi-ascoli"
+  ]
+ },
+ {
+  "anno": 1992,
+  "quando": "dopo le stragi di mafia",
+  "titolo": "Le donne del digiuno",
+  "testo": "A Palermo un gruppo di donne fa lo sciopero della fame in piazza contro la mafia. C’è anche Pina Maisano Grassi, appena eletta senatrice.",
+  "donne": [
+   "maisano-grassi"
+  ],
+  "fonti": [
+   "bal-maisano"
   ]
  },
  {

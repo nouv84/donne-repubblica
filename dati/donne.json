@@ -60711,5 +60711,100 @@
     ]
    }
   ]
+ },
+ {
+  "id": "loi",
+  "nome": "Emanuela",
+  "cognome": "Loi",
+  "nascita": "1967-10-09",
+  "morte": "1992-07-19",
+  "luogo": "Cagliari",
+  "regione": "Sardegna",
+  "titolo": "agente di Polizia",
+  "ruoli": [
+   "Agente di Polizia"
+  ],
+  "sintesi": "Agente della scorta di Paolo Borsellino, fu la prima poliziotta uccisa in servizio.",
+  "biografia": "Crebbe a Sestu, vicino a Cagliari. Aveva studiato per diventare maestra e le piaceva stare con i bambini. Fece il concorso in Polizia per accompagnare la sorella, ed entrò lei.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "ps-loi",
+   "ps-loi-ascoli",
+   "ps-loi-2020",
+   "mim-loi",
+   "psf-loi",
+   "gonews-loi"
+  ],
+  "nota": "Diverse fonti la dicono nata a Sestu, il paese dove visse. Seguiamo la sorella, che in una lettera letta a Signa nel 2022 scrive che nacque a Cagliari.",
+  "capitoli": [
+   {
+    "titolo": "Da Trieste a Palermo",
+    "testo": [
+     "Entrò in Polizia nel 1989 e frequentò la scuola allievi agenti di Trieste. Due anni dopo la mandarono a Palermo. I primi tempi furono duri: aveva nostalgia di casa e sperava di tornare in Sardegna.",
+     "Fra i suoi incarichi ci furono la guardia alla casa di Sergio Mattarella, allora deputato, e la scorta alla senatrice Pina Maisano, vedova di Libero Grassi."
+    ]
+   },
+   {
+    "titolo": "Via D’Amelio",
+    "testo": [
+     "Dopo la strage di Capaci servivano rinforzi, e nel giugno del 1992 fu assegnata alla scorta di Paolo Borsellino. Era una delle prime donne a fare quel lavoro.",
+     "Domenica 19 luglio accompagnò il giudice a casa della madre, in via D’Amelio. Un’auto carica di esplosivo uccise lui e cinque agenti. Con lei morirono Agostino Catalano, Walter Eddie Cosina, Vincenzo Li Muli e Claudio Traina. Emanuela Loi aveva ventiquattro anni.",
+     "Ebbe la medaglia d’oro al valor civile alla memoria."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "morvillo",
+  "nome": "Francesca",
+  "cognome": "Morvillo",
+  "nascita": "1945-12-14",
+  "morte": "1992-05-23",
+  "luogo": "Palermo",
+  "regione": "Sicilia",
+  "titolo": "magistrata",
+  "ruoli": [
+   "Magistrata"
+  ],
+  "sintesi": "Magistrata per i minorenni e in Corte d’appello, fu uccisa nella strage di Capaci.",
+  "biografia": "Si laureò in Giurisprudenza a ventun anni, con il massimo dei voti. La tesi vinse un premio come migliore dell’anno in diritto penale. Intanto insegnava ai figli dei detenuti, in un quartiere popolare di Palermo.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "gi-morvillo",
+   "lavia-morvillo",
+   "unipa-morvillo",
+   "firenze-morvillo"
+  ],
+  "capitoli": [
+   {
+    "titolo": "Fra le prime magistrate",
+    "testo": [
+     "Le donne potevano diventare magistrate solo dal 1963. Lei vinse il concorso subito dopo la laurea e prese servizio a ventiquattro anni. Il primo incarico fu da giudice al Tribunale di Agrigento."
+    ]
+   },
+   {
+    "titolo": "I ragazzi",
+    "testo": [
+     "Per circa sedici anni fu sostituta procuratrice al Tribunale per i minorenni di Palermo. Suo fratello Alfredo, anche lui magistrato, ricorda che a lungo fu l’unica e che faceva tutto da sola.",
+     "Davanti a un ragazzo cercava prima di capire, poi di aiutarlo a cambiare strada. Dal 1986 al 1990 insegnò le leggi sui minori ai futuri pediatri dell’Università di Palermo."
+    ]
+   },
+   {
+    "titolo": "La Corte d’appello e Capaci",
+    "testo": [
+     "Passò poi alla Corte d’appello di Palermo. Fu fra i giudici del processo sui grandi appalti della città.",
+     "Nel maggio del 1992 era a Roma, nella commissione del concorso per i nuovi magistrati. Finiti gli scritti, il 23 maggio tornò a Palermo con il marito, Giovanni Falcone. A Capaci la mafia fece saltare l’autostrada. Morì in ospedale poche ore dopo.",
+     "Nella strage furono uccisi anche gli agenti Antonio Montinaro, Rocco Dicillo e Vito Schifani."
+    ]
+   },
+   {
+    "titolo": "Non solo la moglie di Falcone",
+    "testo": [
+     "Per molti anni fu ricordata solo come moglie. Dal 2017 colleghi e studiose hanno cominciato a raccontare il suo lavoro, e nel 2022 è uscito il libro “Non solo per amore”."
+    ]
+   }
+  ]
  }
 ]

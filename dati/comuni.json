@@ -2030,5 +2030,33 @@
  "Veneto|Montagnana": [
   228.6,
   125.9
+ ],
+ "Marche|Ascoli Piceno": [
+  336.6,
+  279.0
+ ],
+ "Sardegna|Sestu": [
+  118.0,
+  522.6
+ ],
+ "Toscana|Signa": [
+  214.0,
+  223.2
+ ],
+ "Lombardia|Lodi": [
+  136.5,
+  121.6
+ ],
+ "Toscana|Massa e Cozzile": [
+  201.0,
+  216.3
+ ],
+ "Sicilia|Marsala": [
+  294.1,
+  618.9
+ ],
+ "Sicilia|Monreale": [
+  338.0,
+  597.5
  ]
 }

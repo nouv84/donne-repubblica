@@ -1708,6 +1708,8 @@
    "La mafia nel codice penale",
    "Palermo ha una sindaca",
    "I parenti delle vittime di Ustica si uniscono",
+   "La strage di Capaci",
+   "La strage di via D’Amelio",
    "Le donne del digiuno",
    "Una presidente per l’Antimafia",
    "Case e terreni tolti alla mafia",
@@ -1722,6 +1724,8 @@
    {
     "titolo": "Contro le mafie",
     "donne": {
+     "morvillo": "Magistrata, lavorò con i ragazzi e fu uccisa a Capaci.",
+     "loi": "Agente di scorta, morì con Paolo Borsellino.",
      "guidetti-serra": "Fu segretaria della Commissione antimafia.",
      "pucci-elda": "Da sindaca di Palermo fece costituire il Comune parte civile contro la mafia.",
      "mafai": "Guidò un’opposizione alla mafia nel Consiglio comunale di Palermo.",
