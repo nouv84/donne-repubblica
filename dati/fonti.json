@@ -34998,5 +34998,105 @@
   "titolo": "Aula intitolata a Francesca Morvillo",
   "ente": "Università Roma Tre",
   "url": "https://apps.uniroma3.it/ateneo/memo/files/Locandina_4bff5b85-864a-448e-ace7-aa98ebddcfdd.pdf"
+ },
+ "lincei-sciarra": {
+  "titolo": "Curriculum di Silvana Sciarra",
+  "ente": "Accademia nazionale dei Lincei",
+  "url": "https://lincei.it/sites/default/files/2026/3127_CV_S_Sciarra28052026.pdf"
+ },
+ "cc-sciarra": {
+  "titolo": "Annuario 2022, la Corte",
+  "ente": "Corte costituzionale",
+  "url": "https://www.cortecostituzionale.it/annuario2022/la-corte.html"
+ },
+ "tre-sciarra": {
+  "titolo": "Sciarra, Silvana",
+  "ente": "Treccani",
+  "url": "https://www.treccani.it/enciclopedia/silvana-sciarra/"
+ },
+ "agi-sciarra": {
+  "titolo": "Silvana Sciarra presidente della Corte costituzionale, 20 settembre 2022",
+  "ente": "AGI",
+  "url": "https://www.agi.it/cronaca/news/2022-09-20/silvana-sciarra-presindente-corte-costituzionale-18146805/"
+ },
+ "cass-cassano": {
+  "titolo": "La prima presidente Margherita Cassano",
+  "ente": "Corte di cassazione",
+  "url": "https://www.cortedicassazione.it/page/it/margherita_cassano_it_1?contentId=PPC46631"
+ },
+ "cass-insediamento": {
+  "titolo": "Insediamento di Margherita Cassano, 6 marzo 2023",
+  "ente": "Corte di cassazione",
+  "url": "https://www.cortedicassazione.it/resources/cms/documents/Comunicato_Stampa_Prima_Presidente_Cassano_def_3.pdf"
+ },
+ "avv-cassano": {
+  "titolo": "Chi è Cassano, prima donna presidente della Corte di cassazione, 28 febbraio 2023",
+  "ente": "Avvenire",
+  "url": "https://www.avvenire.it/attualita/chi-e-cassano-prima-donna-presidente-della-corte-di-cassazione_65656"
+ },
+ "sole-dascola": {
+  "titolo": "Corte di cassazione, si insedia il primo presidente D’Ascola",
+  "ente": "Il Sole 24 Ore",
+  "url": "https://ntplusdiritto.ilsole24ore.com/art/corte-cassazione-si-insedia-primo-presidente-d-ascola-AHxF2UXC"
+ },
+ "qg-luccioli": {
+  "titolo": "Intervista a Gabriella Luccioli",
+  "ente": "Questione giustizia",
+  "url": "https://www.questionegiustizia.it/data/rivista/articoli/1381/1-2_2026_qg_60_intervista-luccioli.pdf"
+ },
+ "forum-luccioli": {
+  "titolo": "Diario di una giudice, di Gabriella Luccioli",
+  "ente": "Forum Editrice Universitaria Udinese",
+  "url": "https://forumeditrice.it/percorsi/storia-e-societa/donne-e-societa/diario-di-una-giudice"
+ },
+ "coop-luccioli": {
+  "titolo": "Donne e lavoro, di Cecilia Morandi, 5 marzo 2020",
+  "ente": "Informatore Unicoop Firenze",
+  "url": "https://informatorecoopfi.it/storie/testimonianze/donne-e-lavoro/"
+ },
+ "ansa-luccioli": {
+  "titolo": "Una delle prime magistrate, 28 maggio 2026",
+  "ente": "ANSA",
+  "url": "https://www.ansa.it/lazio/notizie/2026/05/28/una-delle-prime-magistrate-nuove-generazioni-credano-in-se-stesse-possono-farcela_0b6950d2-3f01-4cab-bd9e-29028e2073f7.html"
+ },
+ "net-luccioli": {
+  "titolo": "Le prime giudici d’Italia, intervista a Eliana Di Caro, 17 novembre 2024",
+  "ente": "Networknews24",
+  "url": "https://www.networknews24.it/2024/11/17/eliana-caro-magistrate-finalmente-le-prime-giudici-ditalia/"
+ },
+ "dip-simbolotti": {
+  "titolo": "Graziella Simbolotti, biografia dall’Annuario diplomatico e intervista",
+  "ente": "Storia orale della diplomazia italiana",
+  "url": "https://diplosor.wordpress.com/graziella-simbolotti/"
+ },
+ "dip-brunetti": {
+  "titolo": "Jolanda Brunetti Goetz, biografia dall’Annuario diplomatico e intervista",
+  "ente": "Storia orale della diplomazia italiana",
+  "url": "https://diplosor.wordpress.com/jolanda-brunetti-goetz/"
+ },
+ "gazmez-ambasciatrici": {
+  "titolo": "Farnesina: due donne ambasciatrici di grado, 24 marzo 2005",
+  "ente": "La Gazzetta del Mezzogiorno",
+  "url": "https://www.lagazzettadelmezzogiorno.it/news/italia/31209/farnesina-due-donne-ambasciatrici-di-grado.html"
+ },
+ "ie-ambasciatrici": {
+  "titolo": "Per la prima volta in Italia due donne nominate ambasciatori di grado",
+  "ente": "Italiaestera",
+  "url": "https://www.italiaestera.net/modules.php?name=News&file=article&sid=1873"
+ },
+ "nicosia-ambasciatori": {
+  "titolo": "Gli ambasciatori d’Italia a Cipro",
+  "ente": "Ambasciata d’Italia a Nicosia",
+  "url": "https://ambnicosia.esteri.it/en/chi-siamo/lambasciatore/italian-ambassadors-in-cyprus/"
+ },
+ "argo-brunetti": {
+  "titolo": "Seminario sull’Afghanistan, relazione Tondini",
+  "ente": "Argo",
+  "url": "https://www.argoriente.it/arc/paesi/afghanistan/Afghanistan-sem-03-02-Tondini.pdf"
+ },
+ "luccioli-uguaglianza": {
+  "titolo": "La lezione di Gabriella Luccioli, dalla discriminazione all’uguaglianza",
+  "ente": "Forum Editrice Universitaria Udinese",
+  "url": "https://forumeditrice.it/percorsi/storia-e-societa/donne-e-societa/diario-di-una-giudice/la-lezione-di-gabriella-luccioli-dalla-discriminazione-all2019uguaglianza/file"
  }
 }

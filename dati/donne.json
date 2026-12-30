@@ -60806,5 +60806,233 @@
     ]
    }
   ]
+ },
+ {
+  "id": "luccioli",
+  "nome": "Gabriella",
+  "cognome": "Luccioli",
+  "nascita": "1940",
+  "vivente": true,
+  "luogo": "Terni",
+  "regione": "Umbria",
+  "titolo": "magistrata",
+  "ruoli": [
+   "Magistrata"
+  ],
+  "sintesi": "Fra le prime otto magistrate d’Italia, fu la prima a presiedere una sezione della Cassazione.",
+  "biografia": "Nella sua famiglia le donne insegnavano tutte. Lei scelse Giurisprudenza invece di Lettere. Quando una legge del 1963 aprì la magistratura alle donne, si iscrisse al concorso.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "qg-luccioli",
+   "forum-luccioli",
+   "coop-luccioli",
+   "ansa-luccioli",
+   "net-luccioli",
+   "luccioli-uguaglianza"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. Networknews24 data al 1988 l’arrivo in Cassazione. Seguiamo “Questione giustizia”, che indica il 1990.",
+  "capitoli": [
+   {
+    "titolo": "In otto",
+    "testo": [
+     "Quel concorso lo vinsero otto donne. Gabriella Luccioli prese servizio il 5 aprile 1965 e nel distretto di Roma era l’unica. Alla cerimonia di benvenuto, il procuratore generale definì un gravissimo errore aver ammesso le donne.",
+     "La prima sede fu il Tribunale di Montepulciano. Poi fu pretora a Roma e consigliera della Corte d’appello."
+    ]
+   },
+   {
+    "titolo": "In Cassazione",
+    "testo": [
+     "Nel 1990 diventò consigliera della Corte di cassazione. Nel 2008 fu nominata presidente di sezione: nessuna donna lo era mai stata. Dal 2011 guidò la prima sezione civile, che si occupa anche di famiglia e diritti delle persone.",
+     "Presiedette il collegio che nel 2007 decise sul caso di Eluana Englaro. È in pensione dal 2015."
+    ]
+   },
+   {
+    "titolo": "Il diario",
+    "testo": [
+     "Nel 2016 ha pubblicato “Diario di una giudice”, sui suoi cinquant’anni in magistratura. Alle colleghe più giovani dice che non serve imitare i modelli maschili."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cassano",
+  "nome": "Margherita",
+  "cognome": "Cassano",
+  "nascita": "1955",
+  "vivente": true,
+  "luogo": "Firenze",
+  "regione": "Toscana",
+  "titolo": "prima presidente della Cassazione",
+  "ruoli": [
+   "Magistrata"
+  ],
+  "sintesi": "Nel 2023 fu la prima donna a guidare la Corte di cassazione.",
+  "biografia": "Figlia di un magistrato, entrò in magistratura nel 1980, a venticinque anni. Cominciò alla Procura di Firenze, dove si occupò di stupefacenti, omicidi, infortuni sul lavoro e reati sessuali.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "cass-cassano",
+   "cass-insediamento",
+   "avv-cassano",
+   "sole-dascola"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Le indagini e il Csm",
+    "testo": [
+     "Dal 1991 al 1998 lavorò alla Direzione distrettuale antimafia di Firenze. Fece poi parte del Consiglio superiore della magistratura fino al 2002."
+    ]
+   },
+   {
+    "titolo": "La Cassazione",
+    "testo": [
+     "Passò alla Corte di cassazione e per dieci anni fu consigliera della prima sezione penale. Nel 2016 tornò a Firenze come presidente della Corte d’appello.",
+     "Nel 2020 diventò presidente aggiunta della Cassazione, prima donna in quel ruolo. Il 1º marzo 2023 il Csm la nominò prima presidente, all’unanimità. Rimase in carica fino a settembre del 2025, quando andò in pensione."
+    ]
+   },
+   {
+    "titolo": "Il ricordo di chi venne prima",
+    "testo": [
+     "Il giorno dell’insediamento parlò di Rosa Oliva, che con il suo ricorso aprì alle donne i concorsi pubblici. Ricordò anche le otto magistrate entrate in servizio nel 1965."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sciarra",
+  "nome": "Silvana",
+  "cognome": "Sciarra",
+  "nascita": "1948",
+  "vivente": true,
+  "luogo": "Trani",
+  "regione": "Puglia",
+  "titolo": "presidente della Corte costituzionale",
+  "ruoli": [
+   "Giudice costituzionale"
+  ],
+  "sintesi": "Prima donna eletta dal Parlamento alla Corte costituzionale, la presiedette dal 2022 al 2023.",
+  "biografia": "Studiò Giurisprudenza a Bari e si laureò con Gino Giugni, uno dei padri dello Statuto dei lavoratori. Fra il 1974 e il 1976 proseguì gli studi negli Stati Uniti, a Los Angeles e ad Harvard.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "cc-sciarra",
+   "lincei-sciarra",
+   "tre-sciarra",
+   "agi-sciarra"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
+  "capitoli": [
+   {
+    "titolo": "Il diritto del lavoro",
+    "testo": [
+     "Insegnò Diritto del lavoro all’Università di Firenze e, dal 1994 al 2003, all’Istituto universitario europeo di Fiesole. Lavorò a lungo sulle regole europee: i contratti collettivi, il tempo parziale, i diritti sociali."
+    ]
+   },
+   {
+    "titolo": "Alla Corte",
+    "testo": [
+     "Il Parlamento la elesse giudice costituzionale il 6 novembre 2014. Le donne arrivate prima di lei alla Corte erano state nominate dal presidente della Repubblica.",
+     "Diventò vicepresidente nel gennaio del 2022 e presidente il 20 settembre dello stesso anno, seconda donna dopo Marta Cartabia. Il mandato finì nel novembre del 2023."
+    ]
+   },
+   {
+    "titolo": "Dopo la Corte",
+    "testo": [
+     "Nel 2024 fu eletta presidente della Scuola superiore della magistratura, dove si formano i giudici e i pubblici ministeri."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simbolotti",
+  "nome": "Graziella",
+  "cognome": "Simbolotti",
+  "nascita": "1940-10-16",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "titolo": "ambasciatrice",
+  "ruoli": [
+   "Ambasciatrice"
+  ],
+  "sintesi": "Fra le prime due donne in carriera agli Esteri, nel 1964, e fra le prime ambasciatrici di grado.",
+  "biografia": "Da studentessa dava lezioni di pianoforte e lavorò in uno studio di avvocato. Si laureò in Scienze politiche due giorni prima che scadesse la domanda per il concorso agli Esteri.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "dip-simbolotti",
+   "gazmez-ambasciatrici",
+   "ie-ambasciatrici",
+   "nicosia-ambasciatori"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La nomina al grado fu decisa il 24 marzo 2005, con effetto dal 2 gennaio.",
+  "capitoli": [
+   {
+    "titolo": "Il concorso",
+    "testo": [
+     "Arrivò terza su sei. Entrò in servizio il 1º luglio 1964, nella carriera per l’emigrazione, insieme a un’altra donna. La notizia fece scalpore e furono sommerse dalle richieste di interviste.",
+     "Nel suo primo ufficio un collega chiese alle segretarie di scioperare, perché non voleva una donna in quella stanza. Le segretarie non lo fecero, e glielo raccontarono. Nel 1967 le carriere furono unificate e diventò diplomatica a tutti gli effetti."
+    ]
+   },
+   {
+    "titolo": "Da Ginevra a Mascate",
+    "testo": [
+     "Lavorò a Ginevra, Parigi, Città del Messico e Pechino. Nel 1985 fu nominata ambasciatrice a Seoul. Guidò poi le ambasciate di Nicosia, Manila e Mascate, in Oman."
+    ]
+   },
+   {
+    "titolo": "Il grado più alto",
+    "testo": [
+     "Nel marzo del 2005 il governo la nominò ambasciatrice di grado insieme a Jolanda Brunetti. Era la prima volta per due donne. Il titolo è il più alto della carriera: molti capi di ambasciata non lo hanno. Lasciò il servizio nel 2007."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "brunetti",
+  "nome": "Jolanda",
+  "cognome": "Brunetti Goetz",
+  "nascita": "1938-10-29",
+  "vivente": true,
+  "luogo": "Roma",
+  "regione": "Lazio",
+  "titolo": "ambasciatrice",
+  "ruoli": [
+   "Ambasciatrice"
+  ],
+  "sintesi": "Fra le prime due donne a vincere il concorso diplomatico, nel 1967, guidò l’ambasciata di Kiev.",
+  "biografia": "Si laureò in Scienze politiche a Roma e studiò a Londra e al Collegio d’Europa. Nel 1967 vinse il concorso diplomatico insieme ad Anna della Croce di Dojola. Fino ad allora, raccontò, si cercava di bocciare le candidate.",
+  "raccolta": "servizio",
+  "stato": "dati-verificati",
+  "fonti": [
+   "dip-brunetti",
+   "gazmez-ambasciatrici",
+   "ie-ambasciatrici",
+   "argo-brunetti"
+  ],
+  "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica. La nomina al grado fu decisa il 24 marzo 2005, con effetto dal 2 gennaio.",
+  "capitoli": [
+   {
+    "titolo": "Le sedi",
+    "testo": [
+     "Cominciò da Kuala Lumpur e New York. Nel 1980 andò a Rangoon, in Birmania, come incaricata d’affari. Lavorò poi all’Ocse, a Parigi, e alla cooperazione allo sviluppo.",
+     "Fu ambasciatrice in Uzbekistan dal 1995 e in Ucraina dal 2000 al 2004."
+    ]
+   },
+   {
+    "titolo": "Kabul",
+    "testo": [
+     "Alla fine del 2004 andò in Afghanistan, dove l’Italia coordinava la ricostruzione della giustizia. Vi rimase fino al settembre del 2006. Da quegli anni nacque il libro “Il Paese dei papaveri”."
+    ]
+   },
+   {
+    "titolo": "Ambasciatrice di grado",
+    "testo": [
+     "Nel marzo del 2005 ebbe il grado più alto della carriera, insieme a Graziella Simbolotti. Prima di loro nessuna donna lo aveva raggiunto."
+    ]
+   }
+  ]
  }
 ]

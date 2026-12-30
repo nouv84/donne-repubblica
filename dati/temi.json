@@ -1701,6 +1701,7 @@
   ],
   "eventi": [
    "Tutte le professioni, anche la magistratura",
+   "Le prime otto magistrate",
    "Nuove regole per le carceri",
    "Una giurata al processo alle Brigate Rosse",
    "Fine del delitto d’onore",
@@ -1715,10 +1716,13 @@
    "Case e terreni tolti alla mafia",
    "La prima giudice costituzionale",
    "La legge contro lo sfruttamento dei minori",
+   "Una donna presiede una sezione della Cassazione",
    "Madri in carcere con i figli piccoli",
    "Una donna alla Giustizia",
+   "Una giudice costituzionale scelta dal Parlamento",
+   "Proteggere chi segnala un illecito",
    "La Corte costituzionale ha una presidente",
-   "Proteggere chi segnala un illecito"
+   "Una donna alla guida della Cassazione"
   ],
   "gruppi": [
    {
@@ -1828,7 +1832,10 @@
      "sarti": "Presiedette la Commissione Giustizia della Camera dal 2018 al 2019.",
      "paciotti": "Fu la prima donna eletta al Consiglio superiore della magistratura.",
      "chinnici": "Guidò le procure per i minorenni di Caltanissetta e di Palermo.",
-     "ferrara-laura": "Fu vicepresidente della commissione giuridica del Parlamento europeo."
+     "ferrara-laura": "Fu vicepresidente della commissione giuridica del Parlamento europeo.",
+     "luccioli": "Fra le prime otto magistrate, presiedette una sezione della Cassazione.",
+     "cassano": "Prima presidente della Corte di cassazione dal 2023 al 2025.",
+     "sciarra": "Presiedette la Corte costituzionale dal 2022 al 2023."
     }
    },
    {
@@ -1887,6 +1894,7 @@
   "eventi": [
    "Un’italiana nella Corea in guerra",
    "L’Europa e il divorzio",
+   "Due donne in carriera agli Esteri",
    "Si può rifiutare il fucile",
    "Il Parlamento europeo si elegge",
    "Sei pacifisti a Baghdad",
@@ -1894,6 +1902,7 @@
    "L’Italia vieta le mine antipersona",
    "L’obiezione di coscienza diventa un diritto",
    "La Corte penale internazionale",
+   "Due ambasciatrici di grado",
    "Da ministra degli Esteri a Bruxelles",
    "Un’italiana alla vicepresidenza di Strasburgo"
   ],
@@ -2094,7 +2103,9 @@
      "di-stasio": "Propose la zona economica esclusiva nel mare italiano, legge dal 2021.",
      "strada": "Guidò Emergency e soccorse in mare con ResQ.",
      "annunziata": "Inviata, raccontò le guerre dell’America Centrale.",
-     "covassi": "Lavorò nelle delegazioni europee a Washington e a Londra."
+     "covassi": "Lavorò nelle delegazioni europee a Washington e a Londra.",
+     "simbolotti": "Entrò agli Esteri nel 1964 e fu ambasciatrice a Seoul.",
+     "brunetti": "Vinse il concorso diplomatico nel 1967 e fu ambasciatrice a Kiev."
     }
    }
   ]

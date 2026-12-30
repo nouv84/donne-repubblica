@@ -472,6 +472,33 @@
   "fonti": []
  },
  {
+  "anno": 1964,
+  "quando": "1 luglio",
+  "titolo": "Due donne in carriera agli Esteri",
+  "testo": "Graziella Simbolotti e una collega entrano nella carriera per l’emigrazione. Tre anni dopo due donne vincono anche il concorso diplomatico.",
+  "donne": [
+   "simbolotti",
+   "brunetti"
+  ],
+  "fonti": [
+   "dip-simbolotti",
+   "dip-brunetti"
+  ]
+ },
+ {
+  "anno": 1965,
+  "quando": "5 aprile",
+  "titolo": "Le prime otto magistrate",
+  "testo": "Hanno vinto il primo concorso aperto alle donne. Fra loro c’è Gabriella Luccioli, che nel distretto di Roma è l’unica.",
+  "donne": [
+   "luccioli"
+  ],
+  "fonti": [
+   "qg-luccioli",
+   "ansa-luccioli"
+  ]
+ },
+ {
   "anno": 1966,
   "quando": "Dicembre",
   "titolo": "Il no di Franca Viola",
@@ -1455,6 +1482,20 @@
   ]
  },
  {
+  "anno": 2005,
+  "quando": "24 marzo",
+  "titolo": "Due ambasciatrici di grado",
+  "testo": "Graziella Simbolotti e Jolanda Brunetti raggiungono il livello più alto della diplomazia. Nessuna donna italiana c’era arrivata prima.",
+  "donne": [
+   "simbolotti",
+   "brunetti"
+  ],
+  "fonti": [
+   "gazmez-ambasciatrici",
+   "ie-ambasciatrici"
+  ]
+ },
+ {
   "anno": 2006,
   "quando": "9 gennaio",
   "titolo": "Vietate le mutilazioni genitali",
@@ -1487,6 +1528,19 @@
   ],
   "fonti": [
    "xv-disalvo1"
+  ]
+ },
+ {
+  "anno": 2008,
+  "quando": "",
+  "titolo": "Una donna presiede una sezione della Cassazione",
+  "testo": "Gabriella Luccioli è la prima, quarantatré anni dopo l’ingresso delle donne in magistratura.",
+  "donne": [
+   "luccioli"
+  ],
+  "fonti": [
+   "qg-luccioli",
+   "ansa-luccioli"
   ]
  },
  {
@@ -1640,6 +1694,19 @@
    "mogherini"
   ],
   "fonti": []
+ },
+ {
+  "anno": 2014,
+  "quando": "6 novembre",
+  "titolo": "Una giudice costituzionale scelta dal Parlamento",
+  "testo": "Le Camere eleggono Silvana Sciarra. È la prima donna votata dal Parlamento per la Corte costituzionale.",
+  "donne": [
+   "sciarra"
+  ],
+  "fonti": [
+   "cc-sciarra",
+   "lincei-sciarra"
+  ]
  },
  {
   "anno": 2015,
@@ -2035,6 +2102,19 @@
   "fonti": [
    "tre-meloni",
    "gov-presidente"
+  ]
+ },
+ {
+  "anno": 2023,
+  "quando": "1 marzo",
+  "titolo": "Una donna alla guida della Cassazione",
+  "testo": "Il Consiglio superiore della magistratura nomina Margherita Cassano prima presidente, all’unanimità.",
+  "donne": [
+   "cassano"
+  ],
+  "fonti": [
+   "cass-cassano",
+   "cass-insediamento"
   ]
  },
  {
