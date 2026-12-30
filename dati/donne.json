@@ -21225,11 +21225,42 @@
   "fonti": [
    "lvf-lenti",
    "ddl-1133",
-   "ddl-1489"
+   "ddl-1489",
+   "ps-lenti",
+   "lg-2000-384",
+   "ddl-1491",
+   "ddl-5105",
+   "ddl-4665",
+   "ddl-3027",
+   "ddl-785",
+   "ddl-784",
+   "ddl-3091"
   ],
   "camera": "https://storia.camera.it/deputato/maria-lenti-19411215",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La legge per Urbino",
+    "testo": [
+     "È la prima firmataria della legge del dicembre 2000 che diede nuovi fondi ai lavori edilizi dell’Università di Urbino. L’aveva proposta nel maggio del 1996.",
+     "Nel giugno dello stesso anno chiese di celebrare i cinquecento anni dalla morte di Giovanni Santi. Il testo fu assorbito in un altro nel novembre del 1997."
+    ]
+   },
+   {
+    "titolo": "I libri e la scuola",
+    "testo": [
+     "Una sua proposta per promuovere la lettura fu unita ad altre e approvata dalla Camera nel febbraio del 2001.",
+     "Presentò un testo sullo psicologo scolastico e uno sulla facoltà di scienze motorie."
+    ]
+   },
+   {
+    "titolo": "La casa e il territorio",
+    "testo": [
+     "Propose cooperative per recuperare edifici e farne abitazioni e case popolari per le persone invalide. Voleva anche un parco lungo l’antica via Flaminia."
+    ]
+   }
+  ]
  },
  {
   "id": "li-calzi",
@@ -25448,10 +25479,35 @@
    "eur-dato",
    "do-dato",
    "ddl-16915",
-   "ddl-19014"
+   "ddl-19014",
+   "l-51",
+   "lg-2004-90",
+   "ddl-15107",
+   "ddl-18916",
+   "ddl-23670",
+   "ddl-25196",
+   "ddl-20925",
+   "ddl-26953"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le donne nelle istituzioni",
+    "testo": [
+     "Nel luglio del 2001 propose di cambiare l’articolo 51 della Costituzione. Il testo fu assorbito in quello da cui venne, nel maggio 2003, la norma che promuove le pari opportunità fra donne e uomini nelle cariche pubbliche.",
+     "Due suoi disegni di legge confluirono nella legge dell’aprile 2004 per le elezioni europee.",
+     "Nel 2006 propose il bilancio di genere per la pubblica amministrazione e una Giornata nazionale contro la violenza sulle donne."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Dopo il testo per i paesi terremotati, nel 2004 chiese interventi urgenti per rendere sicure le scuole dell’obbligo.",
+     "Nell’ottobre del 2006 propose un fondo di solidarietà per i familiari delle persone scomparse. Altri testi riguardavano il difensore civico e il diritto d’autore."
+    ]
+   }
+  ]
  },
  {
   "id": "ioannucci",
@@ -26656,11 +26712,40 @@
    "senato-21978",
    "xv-germontani1",
    "ddl-33537",
-   "ddl-34682"
+   "ddl-34682",
+   "l-120",
+   "ddl-34051",
+   "ddl-36987",
+   "ddl-37844",
+   "ddl-32079",
+   "ddl-34998",
+   "ddl-32727",
+   "ddl-39177"
   ],
   "camera": "https://storia.camera.it/deputato/maria-ida-germontani-19450819",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La parità nelle società",
+    "testo": [
+     "Nel luglio del 2009 aveva presentato un suo disegno di legge sulle donne ai vertici delle società quotate. Nel marzo del 2011 fu assorbito nel testo che diventò legge a luglio."
+    ]
+   },
+   {
+    "titolo": "Il lavoro e le imprese",
+    "testo": [
+     "Nel 2011 propose misure per il lavoro a distanza. L’anno dopo presentò un testo a favore delle lavoratrici autonome e delle imprese guidate da donne.",
+     "Si occupò anche di banche popolari, di fondi d’investimento e di pagamenti elettronici."
+    ]
+   },
+   {
+    "titolo": "La famiglia e i militari",
+    "testo": [
+     "Nel 2008 chiese di rendere più semplice la separazione quando non ci sono figli minori. Nel dicembre del 2012 propose di riformare la rappresentanza dei militari."
+    ]
+   }
+  ]
  },
  {
   "id": "leddi",
@@ -27013,11 +27098,35 @@
   "fonti": [
    "xv-balducci2",
    "ddl-26828",
-   "ddl-26608"
+   "ddl-26608",
+   "ps-balducci",
+   "lg-2006-241",
+   "ddl-26260",
+   "ddl-26493",
+   "ddl-29462",
+   "ddl-27917",
+   "ddl-29577",
+   "ddl-26492"
   ],
   "camera": "https://storia.camera.it/deputato/paola-balducci-19491114",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "L’indulto del 2006",
+    "testo": [
+     "Appena entrata alla Camera propose un’amnistia e un indulto. La parte sull’indulto fu separata e assorbita nel testo che diventò legge il 31 luglio 2006."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Voleva pene per chi inquina le acque e regole per custodire i beni sequestrati nei processi. Nel 2008 presentò norme sugli avvocati d’ufficio e sul patrocinio a spese dello Stato.",
+     "Nel 2007 depositò più testi sul diritto d’autore. L’anno dopo chiese il diritto all’oblio su internet per chi era stato indagato o imputato.",
+     "Un’altra proposta riguardava l’autonomia dello sport e la sua giustizia."
+    ]
+   }
+  ]
  },
  {
   "id": "frassinetti",
@@ -27140,11 +27249,41 @@
    "senato-23035",
    "xv-pelino1",
    "xv-pelino2",
-   "ddl-48316"
+   "ddl-48316",
+   "lg-2018-7",
+   "lg-2017-226",
+   "lg-2011-180",
+   "ddl-48088",
+   "ddl-40813",
+   "ddl-26464",
+   "ddl-47260",
+   "ddl-29545"
   ],
   "camera": "https://storia.camera.it/deputato/paola-pelino-19541120",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le leggi",
+    "testo": [
+     "Oltre a quella per Ovidio, è la prima firmataria della legge del gennaio 2018 che riordina la politica spaziale e l’Agenzia spaziale italiana.",
+     "Un suo testo del 2008 sulla libertà d’impresa confluì nello Statuto delle imprese, legge dal novembre del 2011."
+    ]
+   },
+   {
+    "titolo": "L’Abruzzo",
+    "testo": [
+     "Nel 2013 presentò due disegni di legge per ricostruire L’Aquila e i comuni colpiti dal terremoto del 6 aprile 2009. Nel 2006 aveva proposto di istituire la provincia di Sulmona.",
+     "Nel settembre del 2016 chiese aiuti per chi resta orfano nei terremoti e nelle altre calamità."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Alla Camera presentò due volte norme contro la violenza sessuale e i maltrattamenti in famiglia. Si occupò anche delle pensioni di guerra e di quelle ai superstiti."
+    ]
+   }
+  ]
  },
  {
   "id": "sentinelli",
@@ -29610,11 +29749,40 @@
   "fonti": [
    "min-1995",
    "min-2000",
-   "cam-bossa15"
+   "cam-bossa15",
+   "ps-bossa",
+   "ddl-40668",
+   "ddl-46478",
+   "ddl-34725",
+   "ddl-38445",
+   "ddl-33405",
+   "ddl-36538",
+   "ddl-41106"
   ],
   "camera": "https://storia.camera.it/deputato/luisa-bossa-19521111",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "I bambini",
+    "testo": [
+     "Più volte propose una giornata dedicata al gioco, come strumento educativo. Nel 2016 la pensò per le scuole."
+    ]
+   },
+   {
+    "titolo": "Napoli e la cultura",
+    "testo": [
+     "In entrambe le legislature chiese un contributo per l’Emeroteca-Biblioteca Tucci di Napoli."
+    ]
+   },
+   {
+    "titolo": "I diritti e i comuni",
+    "testo": [
+     "Propose un Garante per le persone detenute. Voleva che i soldi destinati dai comuni ai servizi sociali non si potessero pignorare.",
+     "Nel 2013 presentò anche un testo per trasferire al comune di Vico Equense i beni dell’Istituto Santissima Trinità e Paradiso."
+    ]
+   }
+  ]
  },
  {
   "id": "dal-lago",
@@ -31626,10 +31794,35 @@
    "fatto-ghedini",
    "meeting-ghedini",
    "ddl-36001",
-   "ddl-39163"
+   "ddl-39163",
+   "lg-2014-183",
+   "lg-2014-56",
+   "ddl-39478",
+   "ddl-39483",
+   "ddl-39476",
+   "ddl-43920",
+   "ddl-32188",
+   "ddl-39875",
+   "ddl-41683"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Nel marzo del 2013 ripresentò il testo sui genitori, insieme a uno contro le dimissioni in bianco. Furono assorbiti tutti e due nell’ottobre del 2014 nella riforma del lavoro.",
+     "Propose norme sulla rappresentanza dei sindacati e a favore di chi lavora e assiste un familiare con grave disabilità. Nel 2014 presentò un testo per il lavoro in carcere."
+    ]
+   },
+   {
+    "titolo": "Bologna e le terre confiscate",
+    "testo": [
+     "Nel 2008 chiese un fondo di garanzia per chi coltiva i terreni confiscati alle mafie. Nel 2013 propose di celebrare i 250 anni del Teatro comunale di Bologna.",
+     "Un suo testo sulle città metropolitane fu assorbito nel marzo del 2014, pochi giorni prima della legge."
+    ]
+   }
+  ]
  },
  {
   "id": "bertuzzi",
@@ -33922,11 +34115,41 @@
   "fonti": [
    "ars-siciliane",
    "cam-3337",
-   "cc-cancelleri"
+   "cc-cancelleri",
+   "ps-cancelleri",
+   "po-cancelleri",
+   "ddl-44317",
+   "ddl-54911",
+   "ddl-47493",
+   "ddl-52317",
+   "ddl-51915",
+   "ddl-47947"
   ],
   "camera": "https://storia.camera.it/deputato/azzurra-pia-maria-cancelleri-19840505",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Il fisco",
+    "testo": [
+     "Nel 2014 propose di chiudere Equitalia, la società che riscuoteva le tasse, e di affidarne il lavoro all’Agenzia delle entrate. Altri testi riguardavano i crediti delle imprese verso lo Stato, il catasto e una tassa unica sugli immobili.",
+     "Nell’aprile del 2022 chiese di insegnare a scuola l’educazione finanziaria."
+    ]
+   },
+   {
+    "titolo": "La salute",
+    "testo": [
+     "Due volte propose di vietare che nelle sfilate e nelle pubblicità lavorassero modelle malnutrite. Nel 2019 presentò norme per prevenire e curare i disturbi alimentari.",
+     "Nello stesso anno chiese di far conoscere le manovre di soccorso contro il soffocamento nelle scuole, negli ospedali e nei ristoranti."
+    ]
+   },
+   {
+    "titolo": "Il turismo",
+    "testo": [
+     "Nel 2017, e di nuovo nel 2018, propose una legge sul turismo all’aria aperta."
+    ]
+   }
+  ]
  },
  {
   "id": "culotta",
@@ -36894,12 +37117,37 @@
    "gu-162-2021",
    "pp-parita",
    "fq-ciprini",
-   "cam-3120"
+   "cam-3120",
+   "ps-ciprini",
+   "po-ciprini",
+   "lg-2021-62",
+   "lg-2017-81",
+   "ddl-45636",
+   "ddl-50395",
+   "ddl-50394",
+   "ddl-43456",
+   "ddl-54441"
   ],
   "nota": "Scheda di una persona vivente: riportiamo solo l’attività pubblica.",
   "camera": "https://storia.camera.it/deputato/tiziana-ciprini-19760204",
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le altre leggi",
+    "testo": [
+     "È la prima firmataria anche della legge dell’aprile 2021 sul personale assunto a contratto nelle ambasciate, nei consolati e negli istituti italiani di cultura.",
+     "Una sua proposta sui lavoratori autonomi e quella sugli orari flessibili furono assorbite nel marzo del 2017. Il testo che le accolse diventò legge due mesi dopo."
+    ]
+   },
+   {
+    "titolo": "Il lavoro",
+    "testo": [
+     "Nel 2018 propose di provare le assunzioni “anonime”, in cui chi seleziona non sa chi ha davanti. Un altro testo riguardava le cooperative fra lavoratori licenziati.",
+     "Nel 2013 chiese di esentare dal lavoro notturno una parte del personale di volo. Nel 2021 presentò norme per mandare prima in pensione chi fa lavori faticosi e rischiosi."
+    ]
+   }
+  ]
  },
  {
   "id": "cominelli",
@@ -38268,10 +38516,40 @@
    "cam-18-gadda",
    "cam-19-gadda",
    "vita-gadda",
-   "gdc-gadda"
+   "gdc-gadda",
+   "lg-2016-166",
+   "lg-2017-161",
+   "lg-2022-23",
+   "ddl-48946",
+   "ddl-53056",
+   "ddl-49762",
+   "ddl-45502",
+   "ddl-59013"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Tre leggi",
+    "testo": [
+     "È la prima firmataria di tre leggi. Dopo quella sul cibo donato venne, nell’ottobre del 2017, la riforma del codice antimafia. La terza, del marzo 2022, riguarda l’agricoltura biologica: l’aveva proposta il primo giorno della legislatura del 2018."
+    ]
+   },
+   {
+    "titolo": "La terra e i cavalli",
+    "testo": [
+     "Nel 2020, e di nuovo nel 2022, ha proposto una legge su chi alleva cavalli. Altri testi riguardano il pane e la toelettatura degli animali.",
+     "Ha presentato norme per il commercio equo e solidale e un marchio ecologico per i cosmetici."
+    ]
+   },
+   {
+    "titolo": "La memoria e le inchieste",
+    "testo": [
+     "Nel 2015 propose una giornata per Sergio De Simone e i bambini di Bullenhuser Damm.",
+     "Dieci anni dopo ha chiesto un’inchiesta parlamentare sull’uccisione in Congo dell’ambasciatore Luca Attanasio e del carabiniere Vittorio Iacovacci."
+    ]
+   }
+  ]
  },
  {
   "id": "giacobbe",
@@ -40767,10 +41045,34 @@
    "fr-naturale",
    "ddl-59282",
    "ddl-60676",
-   "ddl-56788"
+   "ddl-56788",
+   "ddl-56333",
+   "ddl-55726",
+   "ddl-60675",
+   "ddl-60674",
+   "ddl-52460",
+   "ddl-57297",
+   "ddl-60178",
+   "ddl-59800"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "La campagna",
+    "testo": [
+     "Nel 2022 ha presentato un testo a sostegno dell’agroecologia e uno per portare più innovazione nei campi. Il disegno di legge sul pane è stato assorbito in un altro nell’aprile del 2026.",
+     "Nel dicembre del 2026 ha depositato sei testi sull’olio in un solo giorno: uno prevede un centro di cultura dell’olio extravergine."
+    ]
+   },
+   {
+    "titolo": "Le altre proposte",
+    "testo": [
+     "Nel 2019 chiese di ridurre l’uso della plastica. Nel 2023 ha proposto la tessera elettorale digitale.",
+     "Un testo del giugno 2026 riguarda la figura del biologo nelle brigate di cucina. Un altro, della fine del 2025, vuole un registro nazionale dei pizzaioli."
+    ]
+   }
+  ]
  },
  {
   "id": "nisini",
@@ -42160,10 +42462,41 @@
    "ddl-56868",
    "ddl-59035",
    "ddl-56478",
-   "pl-murelli-2021-35"
+   "pl-murelli-2021-35",
+   "lg-2018-117",
+   "ddl-49830",
+   "ddl-51740",
+   "ddl-50583",
+   "ddl-57433",
+   "ddl-57535",
+   "ddl-59869",
+   "ddl-57827",
+   "ddl-59007"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "capitoli": [
+   {
+    "titolo": "Le proposte da deputata",
+    "testo": [
+     "Nel giugno del 2018 presentò un testo per non lasciare i bambini chiusi in auto. Fu assorbito in quello diventato legge a ottobre, che obbliga a installare un dispositivo in macchina.",
+     "Nel 2019 propose norme sul lavoro e sull’occupazione. Si occupò anche dell’Inps."
+    ]
+   },
+   {
+    "titolo": "Le proposte da senatrice",
+    "testo": [
+     "Chiede che le associazioni dei malati partecipino alle scelte sulla salute. Nel 2023 ha proposto di aprire la carriera militare a chi è celiaco.",
+     "Un testo del febbraio 2026 prevede esami per scoprire presto il rischio di fibrosi cistica."
+    ]
+   },
+   {
+    "titolo": "Piacenza e l’auto italiana",
+    "testo": [
+     "Nel dicembre del 2023 ha chiesto di dichiarare monumento nazionale il Teatro municipale di Piacenza. Nel 2025 ha proposto di riconoscere la Fiat 500 come bene culturale."
+    ]
+   }
+  ]
  },
  {
   "id": "paita",

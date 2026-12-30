@@ -33188,5 +33188,480 @@
   "titolo": "Giornata nazionale per la libertà di ricerca scientifica, proposta di legge, 20 febbraio 2012",
   "ente": "Senato della Repubblica, dati aperti",
   "url": "http://dati.senato.it/ddl/37997"
+ },
+ "ps-cancelleri": {
+  "titolo": "Le proposte di legge di Azzurra Cancelleri",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/azzurra-pia-maria-cancelleri-19840505/atti"
+ },
+ "ps-ciprini": {
+  "titolo": "Le proposte di legge di Tiziana Ciprini",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/tiziana-ciprini-19760204/atti"
+ },
+ "ps-balducci": {
+  "titolo": "Le proposte di legge di Paola Balducci",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/paola-balducci-19491114/atti"
+ },
+ "ps-bossa": {
+  "titolo": "Le proposte di legge di Luisa Bossa",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/luisa-bossa-19521111/atti"
+ },
+ "ps-lenti": {
+  "titolo": "Le proposte di legge di Maria Lenti",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/maria-lenti-19411215/atti"
+ },
+ "po-cancelleri": {
+  "titolo": "Azzurra Cancelleri, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/azzurra-pia-maria-cancelleri-19840505/organi"
+ },
+ "po-ciprini": {
+  "titolo": "Tiziana Ciprini, incarichi parlamentari",
+  "ente": "Camera dei deputati, portale storico",
+  "url": "https://storia.camera.it/deputato/tiziana-ciprini-19760204/organi"
+ },
+ "ddl-44317": {
+  "titolo": "Soppressione di Equitalia, proposta di legge, 11 aprile 2014",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/44317"
+ },
+ "ddl-54911": {
+  "titolo": "Educazione finanziaria a scuola, proposta di legge, 11 aprile 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/54911"
+ },
+ "ddl-47493": {
+  "titolo": "Divieto di impiegare modelle in stato di malnutrizione, proposta di legge, 7 dicembre 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47493"
+ },
+ "ddl-52317": {
+  "titolo": "Prevenzione e cura dei disturbi alimentari, proposta di legge, 2 ottobre 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52317"
+ },
+ "ddl-51915": {
+  "titolo": "Primo soccorso in caso di soffocamento, proposta di legge, 17 giugno 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/51915"
+ },
+ "ddl-47947": {
+  "titolo": "Turismo all’aria aperta, proposta di legge, 13 aprile 2017",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47947"
+ },
+ "lg-2021-62": {
+  "titolo": "Legge 29 aprile 2021, n. 62, personale a contratto delle rappresentanze diplomatiche",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2021-04-29;62"
+ },
+ "ddl-45636": {
+  "titolo": "Tutela dei lavoratori autonomi, proposta di legge, 7 maggio 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/45636"
+ },
+ "ddl-50395": {
+  "titolo": "Reclutamento anonimo in ambito lavorativo, proposta di legge, 31 luglio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/50395"
+ },
+ "ddl-50394": {
+  "titolo": "Cooperative tra lavoratori licenziati, proposta di legge, 31 luglio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/50394"
+ },
+ "ddl-43456": {
+  "titolo": "Lavoro notturno del personale di volo, proposta di legge, 10 dicembre 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/43456"
+ },
+ "ddl-54441": {
+  "titolo": "Accesso anticipato alla pensione per i lavori gravosi, proposta di legge, 23 settembre 2021",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/54441"
+ },
+ "lg-2006-241": {
+  "titolo": "Legge 31 luglio 2006, n. 241, concessione di indulto",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2006-07-31;241"
+ },
+ "ddl-26260": {
+  "titolo": "Concessione di indulto, proposta di legge, 18 luglio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26260"
+ },
+ "ddl-26493": {
+  "titolo": "Reato di inquinamento idrico, proposta di legge, 31 luglio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26493"
+ },
+ "ddl-29462": {
+  "titolo": "Difesa d’ufficio e patrocinio a spese dello Stato, proposta di legge, 21 gennaio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/29462"
+ },
+ "ddl-27917": {
+  "titolo": "Comitato di garanzia per il diritto d’autore, proposta di legge, 20 marzo 2007",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/27917"
+ },
+ "ddl-29577": {
+  "titolo": "Diritto all’oblio su internet, proposta di legge, 4 febbraio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/29577"
+ },
+ "ddl-26492": {
+  "titolo": "Ordinamento sportivo e giustizia sportiva, proposta di legge, 31 luglio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26492"
+ },
+ "lg-2018-7": {
+  "titolo": "Legge 11 gennaio 2018, n. 7, politica spaziale e aerospaziale",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2018-01-11;7"
+ },
+ "lg-2017-226": {
+  "titolo": "Legge 29 dicembre 2017, n. 226, istituzione dell’anno ovidiano",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-12-29;226"
+ },
+ "lg-2011-180": {
+  "titolo": "Legge 11 novembre 2011, n. 180, Statuto delle imprese",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2011-11-11;180"
+ },
+ "ddl-48088": {
+  "titolo": "Politica spaziale e aerospaziale, testo passato alla Camera, 24 maggio 2017",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/48088"
+ },
+ "ddl-40813": {
+  "titolo": "Ricostruzione dell’Aquila e dei comuni del cratere, disegno di legge, 8 maggio 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/40813"
+ },
+ "ddl-26464": {
+  "titolo": "Istituzione della provincia di Sulmona, proposta di legge, 27 luglio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26464"
+ },
+ "ddl-47260": {
+  "titolo": "Disposizioni in favore degli orfani di terremoti e calamità, disegno di legge, 15 settembre 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/47260"
+ },
+ "ddl-29545": {
+  "titolo": "Lotta contro la violenza sessuale e i maltrattamenti in famiglia, proposta di legge, 30 gennaio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/29545"
+ },
+ "ddl-40668": {
+  "titolo": "Accesso alle informazioni sulle origini, proposta di legge, 16 aprile 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/40668"
+ },
+ "ddl-46478": {
+  "titolo": "Giorno scolastico del gioco, proposta di legge, 5 febbraio 2016",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/46478"
+ },
+ "ddl-34725": {
+  "titolo": "Giorno del gioco, proposta di legge, 16 dicembre 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34725"
+ },
+ "ddl-38445": {
+  "titolo": "Emeroteca-Biblioteca Tucci di Napoli, proposta di legge, 30 maggio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/38445"
+ },
+ "ddl-33405": {
+  "titolo": "Garante dei diritti delle persone detenute, proposta di legge, 11 marzo 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/33405"
+ },
+ "ddl-36538": {
+  "titolo": "Impignorabilità delle somme per i servizi sociali, proposta di legge, 8 marzo 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36538"
+ },
+ "ddl-41106": {
+  "titolo": "Istituto Santissima Trinità e Paradiso di Vico Equense, proposta di legge, 28 maggio 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/41106"
+ },
+ "lg-2017-161": {
+  "titolo": "Legge 17 ottobre 2017, n. 161, modifiche al codice antimafia",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2017-10-17;161"
+ },
+ "ddl-48946": {
+  "titolo": "Agricoltura con metodo biologico, proposta di legge, 23 marzo 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/48946"
+ },
+ "ddl-53056": {
+  "titolo": "Disciplina dell’ippicoltura, proposta di legge, 4 giugno 2020",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/53056"
+ },
+ "ddl-49762": {
+  "titolo": "Commercio equo e solidale, proposta di legge, 24 maggio 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49762"
+ },
+ "ddl-45502": {
+  "titolo": "Giornata in ricordo dei bambini di Bullenhuser Damm, proposta di legge, 8 aprile 2015",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/45502"
+ },
+ "ddl-59013": {
+  "titolo": "Inchiesta sull’omicidio dell’ambasciatore Luca Attanasio, proposta di legge, 26 marzo 2025",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/59013"
+ },
+ "ddl-56333": {
+  "titolo": "Sostegno all’agroecologia, disegno di legge, 20 dicembre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/56333"
+ },
+ "ddl-55726": {
+  "titolo": "Innovazione nel settore agricolo, disegno di legge, 19 ottobre 2022",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/55726"
+ },
+ "ddl-60675": {
+  "titolo": "Centro di cultura dell’olio extravergine di oliva, disegno di legge, 22 dicembre 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60675"
+ },
+ "ddl-60674": {
+  "titolo": "Piano olivicolo nazionale, disegno di legge, 22 dicembre 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60674"
+ },
+ "ddl-52460": {
+  "titolo": "Riduzione dell’uso di prodotti in plastica, disegno di legge, 23 ottobre 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/52460"
+ },
+ "ddl-57297": {
+  "titolo": "Tessera elettorale digitale, disegno di legge, 13 luglio 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57297"
+ },
+ "ddl-60178": {
+  "titolo": "Biologo in brigata di cucina, disegno di legge, 3 giugno 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/60178"
+ },
+ "ddl-59800": {
+  "titolo": "Pizzaiolo professionista e registro nazionale, disegno di legge, 22 dicembre 2025",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/59800"
+ },
+ "lg-2018-117": {
+  "titolo": "Legge 1º ottobre 2018, n. 117, dispositivi contro l’abbandono di bambini nei veicoli",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2018-10-01;117"
+ },
+ "ddl-49830": {
+  "titolo": "Prevenzione dell’abbandono di bambini nei veicoli chiusi, proposta di legge, 12 giugno 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/49830"
+ },
+ "ddl-51740": {
+  "titolo": "Lavoro, occupazione e produttività, proposta di legge, 2 maggio 2019",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/51740"
+ },
+ "ddl-50583": {
+  "titolo": "Ordinamento dell’Inps, proposta di legge, 12 settembre 2018",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/50583"
+ },
+ "ddl-57433": {
+  "titolo": "Partecipazione delle associazioni di malati, disegno di legge, 10 agosto 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57433"
+ },
+ "ddl-57535": {
+  "titolo": "Accesso alla carriera militare per persone celiache, disegno di legge, 27 settembre 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57535"
+ },
+ "ddl-59869": {
+  "titolo": "Identificazione precoce del rischio di fibrosi cistica, disegno di legge, 3 febbraio 2026",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/59869"
+ },
+ "ddl-57827": {
+  "titolo": "Teatro municipale di Piacenza monumento nazionale, disegno di legge, 22 dicembre 2023",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/57827"
+ },
+ "ddl-59007": {
+  "titolo": "Riconoscimento della Fiat 500 come bene culturale, disegno di legge, 26 marzo 2025",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/59007"
+ },
+ "lg-2000-384": {
+  "titolo": "Legge 11 dicembre 2000, n. 384, edilizia nell’Università di Urbino",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-12-11;384"
+ },
+ "ddl-1491": {
+  "titolo": "Quinto centenario della morte di Giovanni Santi, proposta di legge, 4 giugno 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/1491"
+ },
+ "ddl-5105": {
+  "titolo": "Promozione della lettura e dell’editoria di progetto, proposta di legge, 3 giugno 1998",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/5105"
+ },
+ "ddl-4665": {
+  "titolo": "Istituzione dello psicologo scolastico, proposta di legge, 21 gennaio 1998",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/4665"
+ },
+ "ddl-3027": {
+  "titolo": "Facoltà universitaria di scienze motorie, proposta di legge, 28 novembre 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/3027"
+ },
+ "ddl-785": {
+  "titolo": "Cooperative di autorecupero di immobili, proposta di legge, 10 maggio 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/785"
+ },
+ "ddl-784": {
+  "titolo": "Alloggi pubblici ai cittadini invalidi, proposta di legge, 10 maggio 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/784"
+ },
+ "ddl-3091": {
+  "titolo": "Parco della via Flaminia, proposta di legge, 10 dicembre 1996",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/3091"
+ },
+ "lg-2004-90": {
+  "titolo": "Legge 8 aprile 2004, n. 90, elezioni dei membri del Parlamento europeo",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2004-04-08;90"
+ },
+ "ddl-15107": {
+  "titolo": "Modifica dell’articolo 51 della Costituzione, disegno di legge, 12 luglio 2001",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/15107"
+ },
+ "ddl-18916": {
+  "titolo": "Elezioni dei membri del Parlamento europeo, disegno di legge, 17 gennaio 2003",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/18916"
+ },
+ "ddl-23670": {
+  "titolo": "Bilancio di genere per la pubblica amministrazione, disegno di legge, 11 gennaio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/23670"
+ },
+ "ddl-25196": {
+  "titolo": "Giornata nazionale contro la violenza sulle donne, proposta di legge, 16 maggio 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/25196"
+ },
+ "ddl-20925": {
+  "titolo": "Protezione antisismica delle scuole, disegno di legge, 4 febbraio 2004",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/20925"
+ },
+ "ddl-26953": {
+  "titolo": "Ricerca delle persone scomparse e fondo per i familiari, proposta di legge, 12 ottobre 2006",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/26953"
+ },
+ "ddl-34051": {
+  "titolo": "Parità di accesso agli organi delle società quotate, disegno di legge, 24 luglio 2009",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34051"
+ },
+ "ddl-36987": {
+  "titolo": "Sviluppo del lavoro a distanza, disegno di legge, 14 giugno 2011",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/36987"
+ },
+ "ddl-37844": {
+  "titolo": "Lavoro autonomo e imprese femminili, disegno di legge, 19 gennaio 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/37844"
+ },
+ "ddl-32079": {
+  "titolo": "Banche popolari cooperative, disegno di legge, 23 luglio 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32079"
+ },
+ "ddl-34998": {
+  "titolo": "Incentivi alle transazioni elettroniche, disegno di legge, 23 febbraio 2010",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/34998"
+ },
+ "ddl-32727": {
+  "titolo": "Separazione consensuale in assenza di figli minori, disegno di legge, 12 novembre 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32727"
+ },
+ "ddl-39177": {
+  "titolo": "Rappresentanza del personale militare, disegno di legge, 13 dicembre 2012",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39177"
+ },
+ "lg-2014-183": {
+  "titolo": "Legge 10 dicembre 2014, n. 183, riforma del lavoro",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-12-10;183"
+ },
+ "lg-2014-56": {
+  "titolo": "Legge 7 aprile 2014, n. 56, città metropolitane, province, unioni e fusioni di comuni",
+  "ente": "Normattiva",
+  "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2014-04-07;56"
+ },
+ "ddl-39478": {
+  "titolo": "Sostegno della genitorialità, disegno di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39478"
+ },
+ "ddl-39483": {
+  "titolo": "Contrasto delle dimissioni in bianco, disegno di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39483"
+ },
+ "ddl-39476": {
+  "titolo": "Rappresentanza sindacale, disegno di legge, 15 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39476"
+ },
+ "ddl-43920": {
+  "titolo": "Sostegno del lavoro penitenziario, disegno di legge, 10 febbraio 2014",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/43920"
+ },
+ "ddl-32188": {
+  "titolo": "Fondo di garanzia per gli assegnatari di beni confiscati, disegno di legge, 1º agosto 2008",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/32188"
+ },
+ "ddl-39875": {
+  "titolo": "250º anniversario del Teatro comunale di Bologna, disegno di legge, 21 marzo 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/39875"
+ },
+ "ddl-41683": {
+  "titolo": "Istituzione delle città metropolitane, disegno di legge, 24 luglio 2013",
+  "ente": "Senato della Repubblica, dati aperti",
+  "url": "http://dati.senato.it/ddl/41683"
  }
 }
