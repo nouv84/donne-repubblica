@@ -10262,5 +10262,50 @@
   "modifica": "ritagliata e raddrizzata",
   "l": 408,
   "a": 540
+ },
+ "cerasuolo": {
+  "autore": "autore non noto, collezione di Gennaro Morgese",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Maddalena_Cerasuolo_in_1943.jpg",
+  "l": 403,
+  "a": 560
+ },
+ "antinori": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Leda_Antinori.jpg",
+  "l": 406,
+  "a": 560
+ },
+ "binda": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Teresa_Adele_Binda_-_Italian_partisan.jpg",
+  "l": 306,
+  "a": 450
+ },
+ "guarnieri-calo-carducci": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Rosa_Carducci_Cal%C3%B2_Guarnieri_-_Medaglia_d%27Oro_al_Valor_Civile.jpg",
+  "l": 233,
+  "a": 332
+ },
+ "galeotti-bianchi": {
+  "autore": "autore non noto",
+  "licenza": "Pubblico dominio",
+  "pagina": "https://it.wikipedia.org/wiki/File:Gina_Galeotti_Bianchi.jpg",
+  "da": "Wikipedia",
+  "l": 389,
+  "a": 549
+ },
+ "mileo": {
+  "autore": "Comune di Bologna",
+  "licenza": "CC BY 4.0",
+  "licenzaUrl": "https://creativecommons.org/licenses/by/4.0/deed.it",
+  "pagina": "https://www.storiaememoriadibologna.it/archivio/persone/mileo-adele-dettoa-lina",
+  "l": 336,
+  "a": 560,
+  "da": "Storia e Memoria di Bologna"
  }
 }

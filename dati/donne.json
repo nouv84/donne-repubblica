@@ -54569,6 +54569,7 @@
   "nome": "Anna",
   "cognome": "Cisero Dati",
   "nascita": "1923-07-26",
+  "morte": "2017-11-24",
   "luogo": "Montafia",
   "regione": "Valle d’Aosta",
   "nataIn": "Piemonte",
@@ -54576,7 +54577,7 @@
   "formazione": "13° gruppo “Émile Chanoux”, poi SAP “Giorgio Elter”",
   "sintesi": "Impiegata nella caserma Testafochi di Aosta, passava notizie e munizioni ai partigiani.",
   "biografia": "Era nata nell’Astigiano. A vent’anni entrò nel 13° gruppo “Émile Chanoux”, che operava a Trois-Villes, sulla collina sopra Quart.",
-  "nota": "La Regione scrive “Mortafia (AT)”: si tratta con ogni probabilità di Montafia. Le fonti dell’Istituto storico confermano solo la detenzione ad Aosta e la presenza nel consiglio direttivo. Il volume del 2024 la ricorda come scomparsa, ma la data di morte non è stata trovata.",
+  "nota": "La Regione e l’ANPI scrivono “Mortafia (AT)”: si tratta con ogni probabilità di Montafia. Le fonti dell’Istituto storico confermano solo la detenzione ad Aosta e la presenza nel consiglio direttivo. La data di morte viene dal catalogo dell’ANPI.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -54587,7 +54588,8 @@
    "part-cisero-dati",
    "part-cisero-dati-2",
    "part-cisero-dati-3",
-   "cisero-sezione"
+   "cisero-sezione",
+   "cisero-anpi"
   ],
   "stato": "dati-verificati",
   "capitoli": [
@@ -54623,13 +54625,14 @@
   "nome": "Ida",
   "cognome": "Désandré",
   "nascita": "1922-10-10",
+  "morte": "2019-03-06",
   "luogo": "Saint-Christophe",
   "regione": "Valle d’Aosta",
   "attiva": "Aosta",
   "formazione": "Banda “Chanoux”",
   "sintesi": "Nella sua stanza di Aosta si rifugiarono due partigiani in fuga: fu arrestata e deportata.",
   "biografia": "Perse la madre a due anni e crebbe con i nonni a Saint-Christophe. A nove anni passò agli zii di Aosta, che la fecero lavorare per loro e non le lasciarono continuare gli studi.",
-  "nota": "L’Istituto storico e l’ANED indicano Saint-Christophe come luogo di nascita, la Regione Aosta. Per l’arresto si trovano il 15 e il 17 luglio 1944; per la partenza da Bolzano il 5, il 7 e il 10 ottobre. Nessuna fonte letta indica la morte: nel 2013 la Regione la dava vivente.",
+  "nota": "L’Istituto storico e l’ANED indicano Saint-Christophe come luogo di nascita, la Regione e Gazzetta Matin Aosta. Per l’arresto si trovano il 15 e il 17 luglio 1944; per la partenza da Bolzano il 5, il 7 e il 10 ottobre. La data di morte viene da Gazzetta Matin.",
   "raccolta": "resistenza",
   "ruoli": [
    "Resistenza",
@@ -54639,7 +54642,8 @@
    "part-cisero-dati-2",
    "part-desandre-2",
    "part-desandre-3",
-   "part-desandre-4"
+   "part-desandre-4",
+   "desandre-gazzetta"
   ],
   "stato": "dati-verificati",
   "capitoli": [
