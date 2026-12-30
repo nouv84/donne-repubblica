@@ -25301,18 +25301,49 @@
    "Quattordicesima legislatura (2001–2006)",
    "Quindicesima legislatura (2006–2008)",
    "Sedicesima legislatura (2008–2013)",
-   "Senatrice"
+   "Senatrice",
+   "Premio Nobel"
   ],
   "sintesi": "Premio Nobel per la medicina, fu senatrice a vita dai novantadue anni.",
-  "biografia": "Studiò medicina a Torino con Giuseppe Levi. Le leggi razziali la cacciarono dall’università e lei montò un laboratorio in camera da letto. Nel dopoguerra andò a Saint Louis per un semestre e restò ventisei anni. Lì studiò con Stanley Cohen la proteina che fa crescere i neuroni: il Nobel arrivò nel 1986. Nel 2001 Carlo Azeglio Ciampi la nominò senatrice a vita. Con la sorella gemella Paola aveva creato una fondazione che paga l’università a giovani africane.",
+  "biografia": "Dovette convincere il padre a lasciarle studiare medicina. A Torino il suo maestro fu Giuseppe Levi. Si laureò nel 1936.",
   "fonti": [
    "senato-18431",
    "post-levi",
    "sky-levi",
-   "inaf-levi"
+   "inaf-levi",
+   "nobel-levi"
   ],
   "raccolta": "parlamento",
-  "stato": "dati-verificati"
+  "stato": "dati-verificati",
+  "nota": "Sugli anni passati a Saint Louis le fonti non concordano: ventisei per Il Post, trenta per il sito del Nobel.",
+  "capitoli": [
+   {
+    "titolo": "Un laboratorio in camera da letto",
+    "testo": [
+     "Nel 1938 le leggi razziali la cacciarono dall’università. Montò un laboratorio in camera da letto e continuò a studiare come si forma il sistema nervoso."
+    ]
+   },
+   {
+    "titolo": "Il Nobel",
+    "testo": [
+     "Nel dopoguerra andò a Saint Louis, negli Stati Uniti, per un semestre. Rimase più di vent’anni. Lì studiò con Stanley Cohen la proteina che fa crescere i neuroni: il Nobel per la medicina arrivò nel 1986, a tutti e due.",
+     "A Roma diresse i laboratori di neurobiologia e di biologia cellulare del Consiglio nazionale delle ricerche. Dal 1993 al 1998 fu presidente dell’Istituto della Enciclopedia Italiana."
+    ]
+   },
+   {
+    "titolo": "Senatrice a vita",
+    "testo": [
+     "Il 1º agosto 2001 Carlo Azeglio Ciampi la nominò senatrice a vita, per i meriti nel campo scientifico e sociale. Aveva novantadue anni.",
+     "Fece parte della commissione Giustizia fino al 2006, poi della commissione che si occupa di scuola, università e cultura. Per due legislature fu anche in quella per i diritti umani. Nel marzo 2012, a quasi centotré anni, chiese al governo Monti di pensare al futuro dei giovani ricercatori."
+    ]
+   },
+   {
+    "titolo": "Le altre",
+    "testo": [
+     "Con la sorella gemella Paola, pittrice, creò una fondazione che paga l’università a giovani africane. Nei suoi libri tornava spesso sull’istruzione delle donne."
+    ]
+   }
+  ]
  },
  {
   "id": "magistrelli",
@@ -60538,5 +60569,52 @@
    "testo": "Sarebbe troppo bello essere intellettuale nei tempi pacifici, e diventare codardi, o anche semplicemente neutri, quando c’è un pericolo.",
    "dove": "Lettera alla madre dal carcere di San Vittore, 13 settembre 1944"
   }
+ },
+ {
+  "id": "deledda",
+  "nome": "Grazia",
+  "cognome": "Deledda",
+  "nascita": "1871-09-27",
+  "morte": "1936-08-16",
+  "luogo": "Nuoro",
+  "regione": "Sardegna",
+  "ruoli": [
+   "Premio Nobel"
+  ],
+  "sintesi": "Premio Nobel per la letteratura. Nel 1909 fu candidata alla Camera, quando le donne non votavano.",
+  "biografia": "A scuola andò solo quattro anni: per una bambina di Nuoro sembravano abbastanza. Poi prese lezioni private di italiano. Il maestro le consigliò di mandare i suoi racconti a un giornale, e da ragazza era già pubblicata.",
+  "fonti": [
+   "nobel-deledda",
+   "nobel-deledda-bio",
+   "dbi-deledda",
+   "sanna-deledda",
+   "unione-deledda"
+  ],
+  "raccolta": "nobel",
+  "stato": "dati-verificati",
+  "nota": "Deledda morì dieci anni prima della Repubblica: è qui per il Nobel e per la candidatura del 1909. Per la nascita e la morte seguiamo il Dizionario biografico degli italiani. Il sito del Nobel indica il 15 agosto 1936 e ricorda che altre fonti la dicono nata nel 1875.",
+  "capitoli": [
+   {
+    "titolo": "Da Nuoro a Roma",
+    "testo": [
+     "A Cagliari conobbe Palmiro Madesani, un impiegato. Lo sposò e si trasferì con lui a Roma, dove visse fino alla morte. Scriveva quasi un libro all’anno, e quasi sempre della Sardegna.",
+     "“Elias Portolu” la fece conoscere anche all’estero. Seguirono “Cenere”, “L’edera” e, nel 1913, “Canne al vento”."
+    ]
+   },
+   {
+    "titolo": "Una candidata che non poteva votare",
+    "testo": [
+     "Nel 1909 fu candidata alla Camera nel collegio di Nuoro, con i radicali. Le italiane non avevano il diritto di voto. La sua candidatura serviva a chiederlo. Raccolse pochi consensi.",
+     "Non si schierò mai apertamente con il movimento femminista. Aiutò però con il suo denaro la scrittrice Sibilla Aleramo, che ne era una delle voci più note."
+    ]
+   },
+   {
+    "titolo": "Il premio",
+    "testo": [
+     "Il Nobel per la letteratura del 1926 le fu assegnato l’anno dopo. Lo ritirò a Stoccolma il 10 dicembre 1927. La motivazione parla della vita nella sua isola, descritta con chiarezza, e dei problemi umani, trattati con profondità e simpatia.",
+     "“Cosima”, il romanzo della sua giovinezza a Nuoro, uscì dopo la morte."
+    ]
+   }
+  ]
  }
 ]
